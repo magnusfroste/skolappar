@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { useNavigate } from 'react-router-dom';
+import { useNavigate, useSearchParams } from 'react-router-dom';
 import { Lightbulb, Send } from 'lucide-react';
 import { toast } from 'sonner';
 import { Button } from '@/components/ui/button';
@@ -20,7 +20,9 @@ const SUBJECT_OPTIONS = ['Matte', 'Svenska', 'Engelska', 'NO', 'SO', 'Musik', 'B
 export default function NewIdea() {
   const navigate = useNavigate();
   const createIdea = useCreateIdea();
-  const [title, setTitle] = useState('');
+  const [params] = useSearchParams();
+  // ?titel= from a search on the start page that found no app
+  const [title, setTitle] = useState(() => (params.get('titel') || '').slice(0, 80));
   const [description, setDescription] = useState('');
   const [targetAge, setTargetAge] = useState('');
   const [targetSubject, setTargetSubject] = useState('');

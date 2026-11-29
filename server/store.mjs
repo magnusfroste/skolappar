@@ -923,10 +923,6 @@ export function createStore(db, { mailer, curriculum, shipholm, siteUrl = 'https
   function listPublicApps({ search, subjects, ages, types, curriculumArea, sort = 'newest' } = {}) {
     const where = [`status IN ('approved','featured')`];
     const params = [];
-    if (search) {
-      where.push(`(title LIKE ? ESCAPE '\\' OR description LIKE ? ESCAPE '\\')`);
-      params.push(likeEscape(search), likeEscape(search));
-    }
     let rows = db.prepare(`SELECT * FROM apps WHERE ${where.join(' AND ')} ORDER BY ${SORTS[sort] || SORTS.newest}`).all(...params);
     if (sort === 'recommended') {
       const score = rankScores(rows);
@@ -941,7 +937,69 @@ export function createStore(db, { mailer, curriculum, shipholm, siteUrl = 'https
     filterBy('age', ages);
     filterBy('app_type', types);
     if (curriculumArea) apps = apps.filter((a) => a.curriculum.some((p) => p.area_id === curriculumArea || p.id === curriculumArea));
+    if (search) apps = searchApps(apps, search);
     return apps;
+  }
+
+  // Search the catalogue the way a parent or a teacher asks: in the title, the descriptions, the
+  // categories and the points of Lgr22 the app trains. A word matches the start of a word there, also
+  // without its usual ending (klockor → klock…), and å/ä/ö may be typed as a/o. Every word must match;
+  // the whole word in the title weighs most. Only when that finds nothing are the curriculum's own
+  // words tried (klockan → tid) – as whole words, since they are short and general.
+  const fold = (v) => String(v || '').toLocaleLowerCase('sv').normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+  const tokens = (v) => fold(v).split(/[^\p{L}\p{N}]+/u).filter(Boolean);
+  function searchApps(apps, q) {
+    const words = tokens(q).slice(0, 8);
+    if (!words.length) return [];   // only signs ("%"): nothing to look for
+    const docs = apps.map((a, i) => ({
+      a, i,
+      title: tokens(a.title),
+      text: tokens([a.description, a.long_description, ...a.categories.map((c) => c.name),
+        ...a.curriculum.map((p) => `${p.text} ${p.area || ''} ${p.subject_name || ''}`)].join(' ')),
+    }));
+    const rank = (match) => {
+      const scored = [];
+      for (const d of docs) {
+        let score = 0;
+        for (const w of words) {
+          const s = match(w, d);
+          if (!s) { score = 0; break; }
+          score += s;
+        }
+        if (score) scored.push([d, score]);
+      }
+      return scored.sort((x, y) => y[1] - x[1] || x[0].i - y[0].i).map(([d]) => d.a);
+    };
+    const own = (w) => [...new Set([w, fold(curriculum?.stem?.(w) ?? w)])];   // the word and its stem
+    const found = rank((w, d) => {
+      if (d.title.includes(w)) return 4;
+      const alts = own(w);
+      if (d.title.some((t) => alts.some((x) => t.startsWith(x)))) return 3;
+      if (w.length >= 4 && d.title.some((t) => t.includes(w))) return 2;   // a compound: schack → luffarschack
+      return d.text.some((t) => alts.some((x) => t.startsWith(x))) ? 1 : 0;
+    });
+    if (found.length) return found;
+    const theirs = (w) => (curriculum?.synonyms?.(w) || []).flatMap((x) => tokens(x));
+    return rank((w, d) => {
+      const alts = theirs(w);
+      if (!alts.length) return d.title.concat(d.text).some((t) => t.startsWith(w)) ? 1 : 0;
+      return d.title.some((t) => alts.includes(t)) ? 2 : d.text.some((t) => alts.includes(t)) ? 1 : 0;
+    });
+  }
+
+  /** A search on the site that found nothing: the words, counted per day – nothing about who searched. */
+  function recordSearchMiss(q) {
+    const term = fold(q).replace(/\s+/g, ' ').trim();
+    if (term.length < 3 || term.length > 40 || /@|https?:|\d{4,}/.test(term)) return false;
+    db.prepare(`INSERT INTO search_misses (day, term, n) VALUES (?, ?, 1) ON CONFLICT(day, term) DO UPDATE SET n = n + 1`).run(now().slice(0, 10), term);
+    return true;
+  }
+
+  /** The words searched for without a hit in the last `days` days, most often first. */
+  function searchMisses({ days = 30, limit = 50 } = {}) {
+    const from = new Date(Date.now() - (days - 1) * 86400000).toISOString().slice(0, 10);
+    const terms = db.prepare(`SELECT term, SUM(n) AS n, MAX(day) AS last FROM search_misses WHERE day >= ? GROUP BY term ORDER BY n DESC, last DESC LIMIT ?`).all(from, limit);
+    return { days, from, terms };
   }
 
   function listAdminApps({ status, search, limit = 1000, order_by = 'created_at' } = {}) {
@@ -1637,7 +1695,7 @@ export function createStore(db, { mailer, curriculum, shipholm, siteUrl = 'https
   return {
     db, voterHash,
     listCategories, getCategory, createCategory, updateCategory, deleteCategory,
-    listPublicApps, listAdminApps, getApp, topApps, recentApps, relatedApps,
+    listPublicApps, listAdminApps, getApp, recordSearchMiss, searchMisses, topApps, recentApps, relatedApps,
     createApp, updateApp, deleteApp, setAppCategories, trackClick,
     createSubmission, confirmEmail, sendConfirmation, resendMail,
     appKeyMatches, saveCheck, emailConfirmed, appAtHost, findApp, recordEvents, inAppStats, stopDigest, digestApp, weeklyDigests, sendWeeklyDigest, maybeSendWeeklyDigest, sendBroadcast, confirmAddress, recordMcp, mcpUsage, attestedEmail, createReport, listReports, openReportCount, handleReport, notifyReport, dueFollowUps, maybeSendFollowUps, previewMailing, mailingsOverview, proposeChange, listChanges, reviewChange, startKeyRecovery, keyRecoveryValid, finishKeyRecovery, setOwnImage, setCurriculum, curriculumUsed, syncAddress, releaseAddress, listedAt, appStatus, appStats,

@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { Link } from "react-router-dom";
-import { Rocket } from "lucide-react";
+import { Rocket, Search, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Skeleton } from "@/components/ui/skeleton";
 import { PublicNav } from "@/components/PublicNav";
@@ -14,6 +14,7 @@ import { BuildYourOwn } from "@/components/BuildYourOwn";
 import { SEO, buildWebsiteSchema, buildOrganizationSchema, buildFaqSchema } from "@/components/SEO";
 import { useSiteConfig } from "@/hooks/useSiteConfig";
 import { useApps, useCategories } from "@/hooks/useApps";
+import { api } from "@/lib/api";
 import { KottenHello } from "@/components/KottenHello";
 import { ForestEdge } from "@/components/ForestEdge";
 import { WeeklyRocket } from "@/components/WeeklyRocket";
@@ -30,12 +31,30 @@ export default function Index() {
   const [subject, setSubject] = useState<string | null>(null);
   const [age, setAge] = useState<string | null>(null);
 
+  // a small search for parents and teachers ("klockan", "bråk"); the apps stay in focus
+  const [query, setQuery] = useState("");
+  const [search, setSearch] = useState("");
+  useEffect(() => {
+    const t = setTimeout(() => setSearch(query.trim()), 250);
+    return () => clearTimeout(t);
+  }, [query]);
+
   const { data: categories } = useCategories();
   const { data: apps, isLoading } = useApps({
     subjects: subject ? [subject] : undefined,
     ages: age ? [age] : undefined,
+    search: search || undefined,
     sort: "recommended",
   });
+
+  // a search that found nothing tells what the catalogue lacks: the words are counted once the
+  // visitor has stopped typing (nothing about who searched)
+  const nothingFound = Boolean(search) && !subject && !age && apps?.length === 0;
+  useEffect(() => {
+    if (!nothingFound || search.length < 3) return;
+    const t = setTimeout(() => { api.post("/api/search-miss", { q: search }).catch(() => {}); }, 1500);
+    return () => clearTimeout(t);
+  }, [nothingFound, search]);
   // all apps in the same order, for "Mer som det här" (the same query as the gallery without filters)
   const { data: allApps } = useApps({ sort: "recommended" });
   const played = usePlayedInTab();
@@ -56,7 +75,7 @@ export default function Index() {
   // Börja om uppifrån vid nytt ämne eller ny ålder
   useEffect(() => {
     setVisibleCount(HOME_LIMIT);
-  }, [subject, age]);
+  }, [subject, age, search]);
 
   // Fler appar när man scrollar neråt
   useEffect(() => {
@@ -132,6 +151,26 @@ export default function Index() {
                 ))}
               </div>
             )}
+            <label className="relative order-last w-full md:w-56">
+              <span className="sr-only">Sök bland apparna</span>
+              <Search aria-hidden className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-muted-foreground" />
+              <input
+                type="search"
+                value={query}
+                onChange={(e) => setQuery(e.target.value)}
+                placeholder="Sök"
+                enterKeyHint="search"
+                autoComplete="off"
+                maxLength={80}
+                className="h-11 w-full rounded-full bg-card/80 pl-10 pr-10 text-sm placeholder:text-muted-foreground focus:bg-card focus:outline-none focus-visible:ring-2 focus-visible:ring-primary [&::-webkit-search-cancel-button]:hidden"
+              />
+              {query && (
+                <button type="button" aria-label="Rensa sökningen" onClick={() => setQuery("")}
+                  className="absolute right-2 top-1/2 flex h-8 w-8 -translate-y-1/2 items-center justify-center rounded-full text-muted-foreground hover:bg-muted">
+                  <X className="h-4 w-4" />
+                </button>
+              )}
+            </label>
             {ages.length > 0 && (
               <div className="flex gap-2 overflow-x-auto scrollbar-none w-full md:w-auto md:ml-auto md:flex-wrap md:overflow-visible">
                 <Chip active={!age} onClick={() => setAge(null)}>Alla årskurser</Chip>
@@ -155,7 +194,20 @@ export default function Index() {
             ))}
           </div>
         ) : visibleApps.length === 0 ? (
-          <p className="text-center text-muted-foreground py-16">Inga appar hittades.</p>
+          <div className="text-center text-muted-foreground py-16 space-y-2">
+            {search ? (
+              <>
+                <p>Ingen app om ”{search}” än.</p>
+                <p>
+                  <Link to={`/ideer/ny?titel=${encodeURIComponent(search)}`} className="font-medium text-primary underline-offset-4 hover:underline">
+                    Önska den som idé
+                  </Link>{" "}– kanske bygger någon den.
+                </p>
+              </>
+            ) : (
+              <p>Inga appar hittades.</p>
+            )}
+          </div>
         ) : (
           <div className="grid grid-cols-2 gap-4 sm:gap-6 lg:grid-cols-3 xl:grid-cols-4">
             {visibleApps.map((app) => (
