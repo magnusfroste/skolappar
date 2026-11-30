@@ -182,6 +182,16 @@ describe('search on the site (2026-11-29)', () => {
     assert.deepEqual(await titles('vulkaner'), []);
   });
 
+  test('a small child: one letter finds names that start with it, a word spelt as it sounds still finds the app', async () => {
+    assert.deepEqual(await titles('p'), ['Plusspelet'], 'one letter looks at the names only – not at "på" in a description');
+    assert.deepEqual(await titles('L'), ['Läsresan']);
+    assert.deepEqual(await titles('vi'), ['Visarna']);
+    assert.deepEqual(await titles('lesresan'), ['Läsresan'], 'one letter off');
+    assert.deepEqual(await titles('plusspelt'), ['Plusspelet']);
+    assert.deepEqual(await titles('visrna'), ['Visarna']);
+    assert.deepEqual(await titles('vulkaner'), [], 'nothing is invented');
+  });
+
   test('a search without a hit is counted as words only, once it found nothing', async () => {
     assert.equal((await pub('POST', '/api/search-miss', { q: 'Vulkaner' })).json.counted, true);
     assert.equal((await pub('POST', '/api/search-miss', { q: 'vulkaner ' })).json.counted, true);
