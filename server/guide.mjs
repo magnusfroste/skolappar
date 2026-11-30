@@ -94,6 +94,28 @@ export const GUIDE_SECTIONS = [
 - Knappar ska ha namn (\`aria-label\`) så att uppläsning fungerar.`,
   },
   {
+    id: 'utseende',
+    title: 'Utseende och Kotten',
+    body: `Apparna på skolappar.org ska kännas som en familj – utan att se likadana ut. Barnet ska känna igen sig när det går från en app till nästa.
+
+**Det gemensamma**
+- **Lugn, ljus bakgrund** (krämvit eller en mild pastell), **vita kort med rundade hörn** och mjuka skuggor. En egen accentfärg per app för huvudknappen.
+- **Stora, rundade knappar** (minst 48 px, gärna mer för de yngsta) och **systemets typsnitt** (\`system-ui\`) eller ett lättläst som Nunito eller Atkinson Hyperlegible. Fet rubrik, kort text.
+- **Uppe till höger:** stjärnor eller poäng och ljudknappen. **Uppe till vänster:** inget – där sitter Kotten (avsnittet \`touch\`).
+- **Återkoppling direkt:** grön ton och en kort förklaring vid rätt ("Rätt! 3/4 = 75 %"), en vänlig rad vid fel ("Nästan – prova igen"). Aldrig bara ett rött kryss.
+- **En omgång slutar med ett resultat:** stjärnor, "X av Y rätt" och knapparna Spela igen och Tillbaka.
+- **Lagom spel:** stjärnor, "🔥 3 i rad", en egen rekordtid att slå, en samling som växer. Ingen topplista mot andra barn, inga köp, inga belöningar som låses upp med pengar.
+- **Ett quiz eller en utmaning på slutet** passar nästan alla appar: först utforska, sedan visa vad man kan.
+
+**Kotten efter ålder** – Kotten är Skolappars figur, en glad brun kotte med stora gröna ögon:
+- **Förskola – åk 3:** Kotten får gärna vara med som figur – visar vägen, hejar och läser upp (rösten \`omni\`, avsnittet \`resurser\`). Flera appar heter "Kotten och …". Rita Kotten så att den känns igen: en brun kotte med fjäll, stora gröna ögon, rosa kinder och små armar.
+- **Åk 4–6:** Kotten tonas ned. En liten Kotten som jublar vid resultatet räcker – eller ingen alls.
+- **Åk 7–9:** ingen Kotten-figur. Vuxnare ton, lugnare färger, och mer text, siffror och formler går bra.
+- Oavsett ålder är Kotten alltid **hemknappen** uppe till vänster när appen spelas på skolappar.org.
+
+Exempel på hela upplägget (stationer, stjärnor, quiz): Vågjakten och pH-labbet (åk 7–9), Bråkpizzan och Färghjulet (åk 4–6), och apparna "Kotten och …" för de yngsta.`,
+  },
+  {
     id: 'teknik',
     title: 'Teknik',
     body: `- En **egen adress med https** som fungerar när man öppnar den direkt – inte en förhandsvisning som kräver inloggning hos byggverktyget.
@@ -232,6 +254,7 @@ export const GUIDE_SECTIONS = [
 - Allt som läses upp är inspelat (rösten omni eller nst) – ingen \`speechSynthesis\` i koden.
 - AI och uppläsning visar ett vänligt besked om de inte svarar.
 - Sidan har titel, ikon och rätt viewport.
+- Utseendet följer avsnittet \`utseende\`: ljust och lugnt, stora knappar, ett resultat med stjärnor på slutet – och Kotten som figur bara för de yngsta.
 - Namn, beskrivning, ämne, årskurs, typ och kortbild är klara.
 - Appen är kopplad till en till tre punkter i Lgr22, och beskrivningen säger hur den tränar dem.`,
   },
