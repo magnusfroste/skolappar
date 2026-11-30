@@ -225,7 +225,7 @@ Exempel på hela upplägget (stationer, stjärnor, quiz): Vågjakten och pH-labb
   {
     id: 'skicka-in',
     title: 'Skicka in appen',
-    body: `**Ingen adress än?** Appen kan läggas ut på Shipholm, gratis för små appar och i Europa: \`publish_on_shipholm\` ger stegen. Föräldern godkänner i webbläsaren, och ingen nyckel behöver kopieras. Appen får \`<namn>.shipholm.dev\` direkt och \`<namn>.skolappar.org\` när den har godkänts. Alla andra värdar går lika bra.
+    body: `**Var ska appen ligga?** Var som helst som ger en egen https-adress – men vårt förslag är **Shipholm**: en backend byggd för AI-agenter, gratis för små appar, drift i Europa och utvecklad i Stockholm. Där finns det en skolapp behöver – rösten omni, bilder i Skolappars stil, AI för appen och taligenkänning – och \`publish_on_shipholm\` ger stegen. Föräldern godkänner i webbläsaren, och ingen nyckel behöver kopieras. Appen får \`<namn>.shipholm.dev\` direkt och \`<namn>.skolappar.org\` när den har godkänts. Ligger appen redan någon annanstans går det lika bra: skicka in adressen.
 
 **Som förälder:** fyll i formuläret på skolappar.org/tipsa med appens adress och din e-postadress.
 

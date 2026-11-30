@@ -1,5 +1,6 @@
 import { Link } from "react-router-dom";
-import { ArrowUpRight, ChevronRight, Cpu, MessageSquareText, Share2, Sparkles, Star } from "lucide-react";
+import { useState } from "react";
+import { ArrowUpRight, Check, ChevronRight, Copy, Cpu, MessageSquareText, Share2, Sparkles, Star } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
 // "Bygg en egen": the way from a parent's idea to an app in the gallery. Shipholm Studio is the
@@ -29,6 +30,21 @@ const ASSISTANTS: { name: string; to?: string; href?: string }[] = [
 
 const chip =
   "inline-flex items-center gap-1 px-3 py-1.5 rounded-full bg-muted text-sm hover:bg-primary hover:text-primary-foreground transition-colors min-h-[36px]";
+
+/** Skolappar's MCP address for an agent, with a copy button. */
+export function McpAddress() {
+  const url = `${window.location.origin}/mcp`;
+  const [copied, setCopied] = useState(false);
+  return (
+    <div className="mx-auto flex max-w-md items-center gap-2 rounded-full bg-muted pl-4 pr-1 py-1">
+      <code className="flex-1 truncate text-left text-sm">{url}</code>
+      <button type="button" aria-label="Kopiera adressen" className="inline-flex h-9 items-center gap-1 rounded-full bg-primary px-3 text-sm font-medium text-primary-foreground"
+        onClick={() => { navigator.clipboard?.writeText(url).then(() => { setCopied(true); setTimeout(() => setCopied(false), 1800); }).catch(() => {}); }}>
+        {copied ? <Check className="h-4 w-4" aria-hidden /> : <Copy className="h-4 w-4" aria-hidden />} {copied ? "Kopierad" : "Kopiera"}
+      </button>
+    </div>
+  );
+}
 
 export function BuildYourOwn() {
   return (
@@ -81,14 +97,17 @@ export function BuildYourOwn() {
 
         {/* The assistant you already have */}
         <div className="rounded-3xl bg-card/80 shadow-playful p-6 text-center space-y-3">
-          <h3 className="font-heading font-bold">Har du redan en AI-assistent?</h3>
-          <p className="text-sm text-muted-foreground">
-            Bygg med den – och be den lägga ut appen på{" "}
+          <h3 className="font-heading font-bold">Har du redan en AI-agent?</h3>
+          <p className="text-sm text-muted-foreground max-w-2xl mx-auto">
+            Bygg med den – och <b className="text-foreground">anslut den till Skolappar</b>. Då får den läroplanen, byggguiden, Kotten och färdiga
+            startmallar, och kan lägga ut appen på{" "}
             <a href={SHIPHOLM_URL} target="_blank" rel="noopener" className="underline underline-offset-4 hover:text-foreground">
               Shipholm
             </a>
-            .
+            : en backend för AI-agenter med gratis nivå, drift i Europa och utvecklad i Stockholm.
           </p>
+          <McpAddress />
+          <p className="text-xs text-muted-foreground">Det går också bra att lägga ut appen var du vill och <Link to="/tipsa" className="underline underline-offset-4 hover:text-foreground">tipsa oss</Link> med en länk.</p>
           <div className="flex flex-wrap gap-2 justify-center">
             {ASSISTANTS.map((a) =>
               a.to ? (

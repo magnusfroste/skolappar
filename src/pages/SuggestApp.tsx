@@ -7,6 +7,7 @@ import { PublicFooter } from '@/components/PublicFooter';
 import { SEO } from '@/components/SEO';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
+import { McpAddress } from '@/components/BuildYourOwn';
 import { Input } from '@/components/ui/input';
 import { Label } from '@/components/ui/label';
 import { Textarea } from '@/components/ui/textarea';
@@ -106,6 +107,13 @@ export default function SuggestApp() {
                 Har du byggt en skolapp – eller hittat en riktigt bra? Skicka länken så granskar vi den innan
                 den visas på Skolappar.
               </CardDescription>
+              <div className="mt-3 rounded-xl bg-primary/5 border border-primary/20 p-3 text-sm space-y-2">
+                <p className="text-muted-foreground">
+                  <b className="text-foreground">Bygger du med en AI-agent?</b> Ge den adressen nedan i stället – då skickar den in appen själv, med
+                  läroplan, kategorier och kortbild, och kan lägga ut den på Shipholm (gratis, i Europa).
+                </p>
+                <McpAddress />
+              </div>
             </CardHeader>
             <CardContent>
               <form onSubmit={onSubmit} className="space-y-5" noValidate>
