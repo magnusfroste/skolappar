@@ -749,6 +749,27 @@ a.btn{display:inline-block;margin-top:16px;padding:12px 22px;border-radius:999px
       res.writeHead(301, { Location: '/starter/' });
       return res.end();
     }
+    if (path === '/starter/stationer') {
+      res.writeHead(301, { Location: '/starter/stationer/' });
+      return res.end();
+    }
+    const stationsFile = /^\/starter\/stationer\/([\w.-]*)$/.exec(path);
+    if (stationsFile) {
+      const f = content.starterStationsFile(stationsFile[1] || 'index.html');
+      if (f) {
+        return sendText(res, 200, f.content, f.type, {
+          'Cache-Control': 'public, max-age=3600', 'Access-Control-Allow-Origin': '*',
+          'Content-Security-Policy': "default-src 'self'; script-src 'self' https://www.skolappar.org; connect-src 'self' https://www.skolappar.org; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'",
+        });
+      }
+    }
+    // Kotten as SVG files, one per mood, for apps to download (scripts/kotten-svg.mjs makes them)
+    const kottenFile = /^\/kotten\/([a-z]+(?:-utan)?\.svg)$/.exec(path);
+    if (kottenFile && content.kottenFigure(kottenFile[1])) {
+      return sendText(res, 200, content.kottenFigure(kottenFile[1]).content, 'image/svg+xml', {
+        'Cache-Control': 'public, max-age=86400', 'Access-Control-Allow-Origin': '*', 'Cross-Origin-Resource-Policy': 'cross-origin',
+      });
+    }
     const starterFile = /^\/starter\/((?:ljud\/)?[\w.-]*)$/.exec(path);
     if (starterFile) {
       const f = content.starterFile(starterFile[1] || 'index.html');

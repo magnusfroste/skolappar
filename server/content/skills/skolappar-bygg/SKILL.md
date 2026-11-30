@@ -19,12 +19,15 @@ innehåll ligger på `https://www.skolappar.org/guide.md` och `https://www.skola
 3. **Välj punkt i läroplanen** med `get_curriculum`: sök på ämne och stadium eller på ett ord.
    Välj en till tre punkter i det centrala innehållet (Lgr22) och spara deras id – de följer med
    när appen skickas in. Avsnittet `laroplan` i guiden säger mer.
-4. **Utgå från startmallen**: `get_starter` ger filerna. Byt `tasks.js` (innehållet) och låt
-   `app.js` (motorn) vara: omgångar, återkoppling, svårighet, ljud, uppläsning och sparning finns redan.
+4. **Utgå från en startmall**: `get_starter` ger filerna. För förskola–åk 3 grundmallen: byt `tasks.js`
+   (innehållet) och låt `app.js` (motorn) vara – omgångar, återkoppling, svårighet, ljud, uppläsning och
+   sparning finns redan. För åk 4–9 `variant: "stationer"`: stationer, stjärnor och quiz – byt `app.js`,
+   låt `core.js` vara.
    Bygger du med ett eget ramverk gäller samma krav – gå igenom guidens avsnitt `touch` och `barnet`.
 5. **Följ Skolappars utseende** (guidens avsnitt `utseende`): ljust och lugnt, stora rundade knappar,
    stjärnor uppe till höger, direkt återkoppling och ett resultat – gärna ett quiz – på slutet.
-   Kotten som figur för förskola–åk 3, nedtonad för åk 4–6, ingen figur för åk 7–9.
+   Kotten som figur för förskola–åk 3 (bilderna med `get_kotten` – rita ingen egen), nedtonad för åk 4–6,
+   ingen figur för åk 7–9.
 6. **Lägg in kodsnutten** (startmallen har den): en rad `<script src="https://www.skolappar.org/kotten.js" defer>`
    och `skolappar.event('level', n)` när barnet når en nivå, `skolappar.event('round_start')` och `skolappar.event('round_done', procent)` runt en omgång.
    Då visar `app_stats` hur långt barnen kommer och var de slutar – anonymt. Guidens avsnitt `kodsnutten`.
