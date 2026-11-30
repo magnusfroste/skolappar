@@ -56,7 +56,9 @@ export default function BuildGuide() {
                 Bygger du med en AI-agent?
               </div>
               <p className="text-muted-foreground">
-                Ge agenten den här adressen, så läser den guiden, skickar in appen och följer hur den används. Ingen nyckel behövs.
+                Ge agenten den här adressen. Då får den läroplanen (Lgr22), guiden, Kotten och startmallarna, kontrollerar appen innan den
+                skickas in och kan lägga ut den på Shipholm – en backend för AI-agenter med gratis nivå, drift i Europa och utvecklad i
+                Stockholm. Ingen nyckel behövs. Ligger appen redan någon annanstans går det lika bra att skicka in länken.
               </p>
               <code className="mt-2 block rounded-md bg-muted p-2 break-all">{mcp}</code>
             </aside>
