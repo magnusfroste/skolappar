@@ -1135,7 +1135,7 @@ export function createStore(db, { mailer, curriculum, shipholm, siteUrl = 'https
   // ---------- submission mails ----------
 
   const MAIL_KINDS = {
-    confirm: (row) => confirmSubmissionMail({ siteUrl, token: row.confirm_token, appUrl: row.url }),
+    confirm: (row) => confirmSubmissionMail({ siteUrl, token: row.confirm_token }),
     published: (row) => render(mailing('godkand'), appVars(row)),
   };
 
