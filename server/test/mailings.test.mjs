@@ -59,6 +59,24 @@ describe('mails to makers', () => {
   });
   after(async () => { await s.stop(); await mail.stop(); });
 
+  test('the confirmation mail holds nothing the sender of a tip chose', async () => {
+    // It goes to an address typed in an open form, before any review: a link or a name of the
+    // sender's choice in it would be a way to mail strangers from our address.
+    const victim = 'somebody-else@example.com';
+    const form = await pub('POST', '/api/submissions', { url: 'https://vinn-en-mobil.example/klick', title: 'Vinn en mobil',
+      description: 'Klicka på länken och vinn.', first_name: 'Gratis Pengar', email: victim, accept_terms: true }, { 'X-Forwarded-For': '203.0.113.77' });
+    assert.equal(form.status, 201);
+    await wait();
+    const got = mail.sent.filter((m) => m.to[0] === victim).at(-1);
+    assert.ok(got, 'a confirmation mail was sent');
+    assert.match(got.text, /\/bekrafta\/[A-Za-z0-9_-]+/);
+    for (const theirs of ['vinn-en-mobil', 'Vinn en mobil', 'Klicka', 'Gratis Pengar']) {
+      assert.ok(!got.text.includes(theirs) && !got.subject.includes(theirs), `"${theirs}" is in the mail`);
+    }
+    const links = got.text.match(/https?:\/\/[^\s]+/g) || [];
+    assert.ok(links.length >= 1 && links.every((l) => l.startsWith(s.siteUrl || 'https://skolappar.test')), `only our own links: ${links}`);
+  });
+
   test('the terms: a page, an API and a tool; a submission without them is refused, with them the version is kept', async () => {
     const terms = (await pub('GET', '/api/terms')).json;
     assert.equal(terms.version, TERMS.version);
