@@ -22,10 +22,13 @@ innehåll ligger på `https://www.skolappar.org/guide.md` och `https://www.skola
 4. **Utgå från startmallen**: `get_starter` ger filerna. Byt `tasks.js` (innehållet) och låt
    `app.js` (motorn) vara: omgångar, återkoppling, svårighet, ljud, uppläsning och sparning finns redan.
    Bygger du med ett eget ramverk gäller samma krav – gå igenom guidens avsnitt `touch` och `barnet`.
-5. **Lägg in kodsnutten** (startmallen har den): en rad `<script src="https://www.skolappar.org/kotten.js" defer>`
+5. **Följ Skolappars utseende** (guidens avsnitt `utseende`): ljust och lugnt, stora rundade knappar,
+   stjärnor uppe till höger, direkt återkoppling och ett resultat – gärna ett quiz – på slutet.
+   Kotten som figur för förskola–åk 3, nedtonad för åk 4–6, ingen figur för åk 7–9.
+6. **Lägg in kodsnutten** (startmallen har den): en rad `<script src="https://www.skolappar.org/kotten.js" defer>`
    och `skolappar.event('level', n)` när barnet når en nivå, `skolappar.event('round_start')` och `skolappar.event('round_done', procent)` runt en omgång.
    Då visar `app_stats` hur långt barnen kommer och var de slutar – anonymt. Guidens avsnitt `kodsnutten`.
-6. **Ge appen en röst**: det appen säger varje gång (frågor, beröm) blir inspelade repliker – Shipholms
+7. **Ge appen en röst**: det appen säger varje gång (frågor, beröm) blir inspelade repliker – Shipholms
    verktyg speak med rösten **`omni`** (naturligast; visa raden `attribution` från svaret i en Om-ruta
    eller sidfot), gratis (skill shipholm-voice). Ladda ner filerna till appen. Text som inte går att veta
    i förväg (barnets egen saga) läses medan appen används med `POST https://api.shipholm.com/speak`
@@ -37,17 +40,17 @@ innehåll ligger på `https://www.skolappar.org/guide.md` och `https://www.skola
    **AI**: en app med egen server på Shipholm får AI utan egen nyckel med verktyget enable_ai (skill
    shipholm-ai). Skriv i appen att barnet pratar med en AI, fråga aldrig efter namn, och visa ett vänligt
    besked när dagens AI är slut (402). Guidens avsnitt `barnet`.
-7. **Det som går över nätet** (AI, uppläsning av egen text, taligenkänning) visar ett vänligt besked om
+8. **Det som går över nätet** (AI, uppläsning av egen text, taligenkänning) visar ett vänligt besked om
    det inte svarar. Du behöver inte ange det någonstans – `check_app` ser anropen i koden och katalogen
    märker kortet själv ("Använder internet för AI"). Guidens avsnitt `natet`.
-8. **Gör det till barnets app**: eget namn, egna färger, en figur eller ett tema barnet valt.
+9. **Gör det till barnets app**: eget namn, egna färger, en figur eller ett tema barnet valt.
    Material som får användas fritt står i guidens avsnitt `resurser`.
-9. **Prova som ett barn**: i webbläsarens enhetsläge 1024 × 768 och 768 × 1024, med bara klick.
+10. **Prova som ett barn**: i webbläsarens enhetsläge 1024 × 768 och 768 × 1024, med bara klick.
    Svara fel med flit – får man en ledtråd och ett nytt försök? Tar en omgång slut?
-10. **Kontrollera Kottens hörn** (se nedan) i 1024 × 768, 768 × 1024 och 390 × 844, på varje skärm i
+11. **Kontrollera Kottens hörn** (se nedan) i 1024 × 768, 768 × 1024 och 390 × 844, på varje skärm i
     appen (start, spel, slut). Hörnet ska vara helt tomt, inte bara fritt från knappar. Mät – ögat
     missar en rubrik som bara hamnar i hörnet på mobil.
-11. **Gå igenom checklistan** (`get_guide` med `section: "checklista"`).
+12. **Gå igenom checklistan** (`get_guide` med `section: "checklista"`).
 
 ## Kontrollera Kottens hörn
 
