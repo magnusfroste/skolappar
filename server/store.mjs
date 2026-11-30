@@ -948,21 +948,41 @@ export function createStore(db, { mailer, curriculum, shipholm, siteUrl = 'https
   // words tried (klockan → tid) – as whole words, since they are short and general.
   const fold = (v) => String(v || '').toLocaleLowerCase('sv').normalize('NFD').replace(/[\u0300-\u036f]/g, '');
   const tokens = (v) => fold(v).split(/[^\p{L}\p{N}]+/u).filter(Boolean);
+  // A small child types one letter, or spells as it sounds ("perlmasken"): the search must still find
+  // the app. One or two letters look only at the names – the start of the name first, then a word in
+  // it, never "på" or "och" – and a longer word may be one letter off (two in a long word).
+  const SMALL_WORDS = new Set(['och', 'pa', 'i', 'med', 'om', 'for', 'av', 'en', 'ett', 'till', 'som', 'det', 'den', 'att']);
+  function nearly(a, b) {                       // within one edit (two for long words): swap, add, drop or change a letter
+    const max = a.length >= 7 ? 2 : 1;
+    if (Math.abs(a.length - b.length) > max) return false;
+    let prev = Array.from({ length: b.length + 1 }, (_, j) => j); let prev2 = null;
+    for (let i = 1; i <= a.length; i++) {
+      const cur = [i]; let best = i;
+      for (let j = 1; j <= b.length; j++) {
+        cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+        if (prev2 && i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) cur[j] = Math.min(cur[j], prev2[j - 2] + 1);
+        best = Math.min(best, cur[j]);
+      }
+      if (best > max) return false;
+      prev2 = prev; prev = cur;
+    }
+    return prev[b.length] <= max;
+  }
   function searchApps(apps, q) {
     const words = tokens(q).slice(0, 8);
     if (!words.length) return [];   // only signs ("%"): nothing to look for
-    const docs = apps.map((a, i) => ({
-      a, i,
-      title: tokens(a.title),
-      text: tokens([a.description, a.long_description, ...a.categories.map((c) => c.name),
-        ...a.curriculum.map((p) => `${p.text} ${p.area || ''} ${p.subject_name || ''}`)].join(' ')),
-    }));
+    const docs = apps.map((a, i) => {
+      const title = tokens(a.title);
+      return { a, i, title, name: title.join(' '), named: title.filter((t) => !SMALL_WORDS.has(t)),
+        text: tokens([a.description, a.long_description, ...a.categories.map((c) => c.name),
+          ...a.curriculum.map((p) => `${p.text} ${p.area || ''} ${p.subject_name || ''}`)].join(' ')) };
+    });
     const rank = (match) => {
       const scored = [];
       for (const d of docs) {
         let score = 0;
-        for (const w of words) {
-          const s = match(w, d);
+        for (const [k, w] of words.entries()) {
+          const s = match(w, d, k);
           if (!s) { score = 0; break; }
           score += s;
         }
@@ -970,15 +990,26 @@ export function createStore(db, { mailer, curriculum, shipholm, siteUrl = 'https
       }
       return scored.sort((x, y) => y[1] - x[1] || x[0].i - y[0].i).map(([d]) => d.a);
     };
+    // one or two letters: only the names
+    if (words.length === 1 && words[0].length <= 2) {
+      const w = words[0];
+      return rank((_, d) => (d.name.startsWith(w) ? 3 : d.named.some((t) => t.startsWith(w)) ? 1 : 0));
+    }
     const own = (w) => [...new Set([w, fold(curriculum?.stem?.(w) ?? w)])];   // the word and its stem
-    const found = rank((w, d) => {
-      if (d.title.includes(w)) return 4;
+    const found = rank((w, d, k) => {
+      if (k === 0 && d.name.startsWith(w)) return 6;                            // the name starts with it
+      if (d.title.includes(w)) return 5;
       const alts = own(w);
-      if (d.title.some((t) => alts.some((x) => t.startsWith(x)))) return 3;
-      if (w.length >= 4 && d.title.some((t) => t.includes(w))) return 2;   // a compound: schack → luffarschack
+      if (d.named.some((t) => alts.some((x) => t.startsWith(x)))) return 4;
+      if (w.length >= 4 && d.title.some((t) => t.includes(w))) return 3;   // a compound: schack → luffarschack
       return d.text.some((t) => alts.some((x) => t.startsWith(x))) ? 1 : 0;
     });
     if (found.length) return found;
+    // spelt as it sounds: a word in the name one letter off (perlmasken → pärlmasken)
+    // anywhere in a word of the name, a letter more or less: shack → schack, luffarschack
+    const close = (w, t) => { if (nearly(w, t)) return true; for (let i = 0; i < t.length; i++) for (const n of [w.length - 1, w.length, w.length + 1]) if (i + n <= t.length && nearly(w, t.slice(i, i + n))) return true; return false; };
+    const near = rank((w, d) => (w.length >= 4 && d.title.some((t) => close(w, t)) ? 2 : 0));
+    if (near.length) return near;
     const theirs = (w) => (curriculum?.synonyms?.(w) || []).flatMap((x) => tokens(x));
     return rank((w, d) => {
       const alts = theirs(w);
