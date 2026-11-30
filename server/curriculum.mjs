@@ -85,6 +85,10 @@ export function loadCurriculum() {
     source,
     overview,
     search,
+    /** A word without its usual ending (klockan → klock). */
+    stem: (word) => stem(lower(word)),
+    /** The curriculum's own words for an everyday word (klockan → tid); empty when there are none. */
+    synonyms: (word) => { const w = lower(word); return SYNONYMS[w] || SYNONYMS[stem(w)] || []; },
     subjectCode,
     point: (id) => points.get(id) || null,
     area: (id) => areas.get(id) || null,

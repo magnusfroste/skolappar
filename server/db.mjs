@@ -269,6 +269,16 @@ const MIGRATIONS = [
      AND url NOT LIKE 'https://www.skolappar.com%'
      AND instr(substr(url, 9) || '/', '/') = instr(substr(url, 9), '.skolappar.com') + 14;
   `,
+  // 15: words searched for on the site that found no app, counted per day – what the catalogue lacks.
+  // Only the words and how often: nothing about who searched.
+  `
+  CREATE TABLE search_misses (
+    day TEXT NOT NULL,
+    term TEXT NOT NULL,
+    n INTEGER NOT NULL DEFAULT 0,
+    PRIMARY KEY (day, term)
+  );
+  `,
 ];
 
 export function openDatabase(dataDir) {

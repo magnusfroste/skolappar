@@ -103,6 +103,8 @@ export function useApps(filters: AppsFilters = {}) {
       if (filters.sort) q.set('sort', filters.sort);
       return api.get<App[]>(`/api/apps?${q}`);
     },
+    // while a new search or filter loads, the last list stays (no flashing placeholders while typing)
+    placeholderData: (previous) => previous,
   });
 }
 

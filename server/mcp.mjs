@@ -445,6 +445,15 @@ export function createTools({ store, images, checkApp, journey }) {
       handler: ({ days = 30, role }) => store.mcpUsage({ days, role }),
     },
     {
+      name: 'search_misses',
+      title: 'Sökningar utan träff',
+      description: 'Ord som besökare sökt efter på skolappar.org utan att hitta någon app, de senaste `days` dagarna, vanligast först – vad katalogen saknar. ' +
+        'Bara orden och hur ofta, inget om vem som sökte. Ett ord som återkommer är en idé (create_idea) eller ett ord en befintlig app borde nämna i sin beskrivning.',
+      inputSchema: obj({ days: { type: 'integer', minimum: 1, maximum: 90, default: 30 }, limit: { type: 'integer', minimum: 1, maximum: 200, default: 50 } }),
+      annotations: RO,
+      handler: ({ days = 30, limit = 50 }) => store.searchMisses({ days, limit }),
+    },
+    {
       name: 'journey',
       title: 'Provföräldern: hela vägen en förälders agent går',
       description: 'Varje morgon (från 05 UTC) går en provförälder hela vägen utifrån: Shipholms MCP med ett enda anrop, publicera en liten sida ' +

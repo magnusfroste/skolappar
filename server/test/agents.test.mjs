@@ -157,6 +157,43 @@ describe('what agents send instead of the field (agent_usage, 2026-11-27)', () =
   });
 });
 
+describe('search on the site (2026-11-29)', () => {
+  let s; let pub; let admin; let n = 0;
+  const call = async (who, name, args) => {
+    const r = await who('POST', '/mcp', { jsonrpc: '2.0', id: ++n, method: 'tools/call', params: { name, arguments: args } });
+    const result = r.json.result;
+    return { ok: !result.isError, text: result.content[0].text, data: result.structuredContent?.result };
+  };
+  const titles = async (q) => (await pub('GET', `/api/apps?sort=recommended&search=${encodeURIComponent(q)}`)).json.map((a) => a.title);
+  before(async () => {
+    s = await startServer({ adminKey: 'k-search' }); pub = api(s.base); admin = api(s.base, { key: 'k-search' });
+    await call(admin, 'create_app', { title: 'Läsresan', description: 'Korta texter med frågor om läsförståelse.', url: 'https://lasresan.skolappar.test/' });
+    await call(admin, 'create_app', { title: 'Visarna', description: 'Ställ timvisaren och minutvisaren.', long_description: 'Hela och halva timmar på en analog klocka.', url: 'https://visarna.skolappar.test/' });
+    await call(admin, 'create_app', { title: 'Plusspelet', description: 'Öva addition upp till tjugo.', url: 'https://plus.skolappar.test/' });
+  });
+  after(() => s.stop());
+
+  test('in the title, the descriptions and the curriculum\'s words; å, ä and ö may be typed as a and o', async () => {
+    assert.deepEqual(await titles('lasresan'), ['Läsresan']);
+    assert.deepEqual(await titles('LÄSRESAN'), ['Läsresan']);
+    assert.deepEqual(await titles('klockan'), ['Visarna'], 'the long description says klocka');
+    assert.deepEqual(await titles('addition'), ['Plusspelet']);
+    assert.deepEqual(await titles('halva timmar'), ['Visarna'], 'every word must match');
+    assert.deepEqual(await titles('vulkaner'), []);
+  });
+
+  test('a search without a hit is counted as words only, once it found nothing', async () => {
+    assert.equal((await pub('POST', '/api/search-miss', { q: 'Vulkaner' })).json.counted, true);
+    assert.equal((await pub('POST', '/api/search-miss', { q: 'vulkaner ' })).json.counted, true);
+    assert.equal((await pub('POST', '/api/search-miss', { q: 'klockan' })).json.counted, false, 'it finds an app');
+    assert.equal((await pub('POST', '/api/search-miss', { q: 'anna@example.com' })).json.counted, false, 'not an address');
+    const m = (await call(admin, 'search_misses', {})).data;
+    assert.deepEqual(m.terms.map((t) => [t.term, t.n]), [['vulkaner', 2]]);
+    const open = await pub('POST', '/mcp', { jsonrpc: '2.0', id: ++n, method: 'tools/call', params: { name: 'search_misses', arguments: {} } });
+    assert.match(open.json.error?.message || '', /Unknown tool/, 'admin only');
+  });
+});
+
 describe('Kotten as pictures, and the starter with stations (2026-11-30)', () => {
   let s; let pub; let n = 0;
   const call = async (name, args) => {

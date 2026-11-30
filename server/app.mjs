@@ -116,6 +116,7 @@ export function createApp(config, { fetchImpl = globalThis.fetch, fetchOutside, 
   const ideaLimiter = createRateLimiter({ limit: config.submitLimit, windowMs: HOUR });
   const reportLimiter = createRateLimiter({ limit: Number(config.env?.REPORT_RATE_LIMIT) || 10, windowMs: HOUR });
   const voteLimiter = createRateLimiter({ limit: config.voteLimit, windowMs: HOUR });
+  const searchMissLimiter = createRateLimiter({ limit: 30, windowMs: HOUR });
   // the snippet sends at most every 30 s and when the page is left; more than this from one address is not a child playing
   const eventLimiter = createRateLimiter({ limit: Number(config.env?.EVENT_RATE_LIMIT) || 60, windowMs: 60_000 });
 
@@ -304,6 +305,13 @@ export function createApp(config, { fetchImpl = globalThis.fetch, fetchOutside, 
   route('GET', '/api/apps/recent', () => store.recentApps(6));
   route('GET', '/api/apps/:id', ({ params }) => found(store.getApp(needId(params.id)), 'App not found'));
   route('GET', '/api/apps/:id/related', ({ params }) => store.relatedApps(needId(params.id)));
+  // a search on the site that found no app: the words are counted (what the catalogue lacks), nothing else
+  route('POST', '/api/search-miss', async ({ req }) => {
+    const body = check({ type: 'object', properties: { q: { type: 'string', maxLength: 80 } }, required: ['q'] }, await readJson(req));
+    limit(searchMissLimiter, req);
+    const found = store.listPublicApps({ search: body.q }).length;
+    return { counted: found === 0 && store.recordSearchMiss(body.q) };
+  });
   route('POST', '/api/apps/:id/click', ({ params }) => ({ counted: store.trackClick(needId(params.id)) }));
   route('POST', '/api/apps/:id/upvote', ({ req, params }) => {
     const voter = voterId(req);
@@ -892,6 +900,7 @@ a.btn{display:inline-block;margin-top:16px;padding:12px 22px;border-radius:999px
     partnerUploadLimiter.stop();
     ideaLimiter.stop();
     voteLimiter.stop();
+    searchMissLimiter.stop();
     return new Promise((resolve) => {
       server.close(() => {
         try { db.close(); } catch { /* already closed */ }
