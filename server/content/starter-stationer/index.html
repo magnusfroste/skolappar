@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Solsystemet</title>
+  <meta name="description" content="Öva på solsystemet: planeternas ordning, sant eller falskt mot klockan, och ett quiz.">
+  <meta name="theme-color" content="#26408b">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icon.svg">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="style.css">
+  <!-- Skolappar's snippet: anonymous counts of how the app is used, for its maker. Remove the line to opt out. -->
+  <script src="https://www.skolappar.org/kotten.js" defer></script>
+</head>
+<body>
+  <main id="app" class="app">
+    <!-- Top left is Kotten's (Skolappar's home button): the bar starts to the right of it (style.css, .bar) -->
+    <header class="bar">
+      <button class="back" id="back" type="button" hidden aria-label="Tillbaka till stationerna">‹ Stationer</button>
+      <span class="score" id="score" aria-live="polite">⭐ 0</span>
+      <button class="icon" id="sound" type="button" aria-label="Ljud på" aria-pressed="true">🔊</button>
+    </header>
+
+    <!-- Start: the stations. Each button's data-go is the id of a screen below; the stars land in star-<id>. -->
+    <section class="screen" id="home">
+      <h1>Solsystemet</h1>
+      <p class="lead">Åtta planeter, en sol – hur mycket kan du?</p>
+      <div class="stations">
+        <button class="station" data-go="order" type="button"><span class="emoji">🪐</span><b>I ordning</b><small>vilken planet kommer sen?</small><i id="star-order"></i></button>
+        <button class="station" data-go="fast" type="button"><span class="emoji">⏱️</span><b>Sant eller falskt?</b><small>så snabbt du kan</small><i id="star-fast"></i></button>
+        <button class="station" data-go="quiz" type="button"><span class="emoji">📝</span><b>Quiz</b><small>åtta frågor, med förklaring</small><i id="star-quiz"></i></button>
+      </div>
+      <p class="fine">Gratis, utan konto och utan reklam. Ingenting om dig lämnar enheten.</p>
+    </section>
+
+    <!-- Station 1: questions with choices and an explanation -->
+    <section class="screen" id="order" hidden>
+      <h2>I ordning <span class="count" id="order-count"></span></h2>
+      <p class="question" id="order-q"></p>
+      <div class="choices" id="order-choices"></div>
+      <p class="feedback" id="order-fb" aria-live="assertive"></p>
+    </section>
+
+    <!-- Station 2: against the clock -->
+    <section class="screen" id="fast" hidden>
+      <h2>Sant eller falskt? <span class="count" id="fast-count"></span></h2>
+      <p class="question" id="fast-q"></p>
+      <p class="timer" id="fast-time"></p>
+      <div class="row big"><button class="primary" id="fast-true" type="button">✔ Sant</button><button class="secondary" id="fast-false" type="button">✘ Falskt</button></div>
+      <p class="feedback" id="fast-fb" aria-live="assertive"></p>
+    </section>
+
+    <!-- The quiz: core.js fills it from BANK in app.js -->
+    <section class="screen" id="quiz" hidden>
+      <h2>Quiz <span class="count" id="q-count"></span></h2>
+      <p class="question" id="q-text"></p>
+      <div class="choices" id="q-choices"></div>
+      <p class="feedback" id="q-fb" aria-live="assertive"></p>
+      <button class="primary" id="q-next" type="button" hidden>Nästa fråga</button>
+    </section>
+  </main>
+  <script src="core.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -193,3 +193,51 @@ describe('search on the site (2026-11-29)', () => {
     assert.match(open.json.error?.message || '', /Unknown tool/, 'admin only');
   });
 });
+
+describe('Kotten as pictures, and the starter with stations (2026-11-30)', () => {
+  let s; let pub; let n = 0;
+  const call = async (name, args) => {
+    const r = await pub('POST', '/mcp', { jsonrpc: '2.0', id: ++n, method: 'tools/call', params: { name, arguments: args } });
+    const result = r.json.result;
+    return { ok: !result.isError, text: result.content[0].text, data: result.structuredContent?.result };
+  };
+  before(async () => { s = await startServer(); pub = api(s.base); });
+  after(() => s.stop());
+
+  test('the files are the site\'s own Kotten (scripts/kotten-svg.mjs) – regenerate them when the component changes', async () => {
+    const { kottenSvgs } = await import('../../scripts/kotten-svg.mjs');
+    const { readFileSync } = await import('node:fs');
+    const made = await kottenSvgs();
+    assert.equal(Object.keys(made).length, 16);
+    for (const [name, svg] of Object.entries(made)) {
+      assert.equal(readFileSync(new URL(`../content/kotten/${name}`, import.meta.url), 'utf8'), svg, `${name}: run node scripts/kotten-svg.mjs`);
+    }
+  });
+
+  test('get_kotten lists the moods and gives one as SVG; the files are served for any app', async () => {
+    const list = (await call('get_kotten', {})).data;
+    assert.equal(list.moods.length, 8);
+    assert.match(list.moods.find((m) => m.mood === 'jublar').url, /\/kotten\/jublar\.svg$/);
+    const one = (await call('get_kotten', { mood: 'forsok', utan_tecken: true })).data;
+    assert.match(one.svg, /^<svg xmlns="http:\/\/www\.w3\.org\/2000\/svg"/);
+    assert.equal(one.save_as, 'kotten/forsok-utan.svg');
+    const r = await pub('GET', '/kotten/jublar.svg');
+    assert.equal(r.status, 200);
+    assert.equal(r.headers.get('content-type'), 'image/svg+xml');
+    assert.equal(r.headers.get('cross-origin-resource-policy'), 'cross-origin');
+    assert.equal((await pub('GET', '/kotten/../app.mjs')).status === 200 && /createApp/.test((await pub('GET', '/kotten/../app.mjs')).text), false);
+  });
+
+  test('get_starter variant stationer: its files, served live, and every file it refers to is there', async () => {
+    const st = (await call('get_starter', { variant: 'stationer' })).data;
+    assert.equal(st.variant, 'stationer');
+    for (const f of ['index.html', 'core.js', 'app.js', 'style.css', 'README.md', 'manifest.webmanifest', 'icon.svg']) assert.ok(st.files_list.includes(f), f);
+    const index = await pub('GET', '/starter/stationer/');
+    assert.equal(index.status, 200);
+    assert.equal(index.text, st.files.find((f) => f.path === 'index.html').content);
+    for (const [, ref] of index.text.matchAll(/(?:href|src)="([^"]+)"/g)) assert.ok(st.files_list.includes(ref) || ref === 'https://www.skolappar.org/kotten.js', ref);
+    assert.doesNotMatch(st.files.map((f) => f.content).join('\n'), /speechSynthesis/);
+    for (const [, id] of index.text.matchAll(/data-go="([\w-]+)"/g)) assert.match(index.text, new RegExp(`<section class="screen" id="${id}"`), id);
+    assert.equal((await call('get_starter', {})).data.variant, 'grund');
+  });
+});

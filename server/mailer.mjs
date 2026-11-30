@@ -121,13 +121,16 @@ export function createMailer(env = process.env, { fetchImpl = globalThis.fetch, 
 
 // --- Messages (Swedish, the site's language) ---
 
-export function confirmSubmissionMail({ siteUrl, token, appUrl }) {
+// Sent to an address somebody typed in the open form, before anyone has reviewed anything: it
+// must hold nothing the sender chose. With the app's address in it, a stranger could be mailed a
+// link of the sender's choice from our address. The one who sent the tip knows which app it was;
+// the mail after the review (mailing `godkand`) names the app, and that one is ours.
+export function confirmSubmissionMail({ siteUrl, token }) {
   const link = `${siteUrl}/bekrafta/${token}`;
   return {
     subject: 'Bekräfta din e-postadress – Skolappar',
     text:
       `Tack för att du tipsade om en app till Skolappar!\n\n` +
-      `App: ${appUrl}\n\n` +
       `Bekräfta din e-postadress genom att öppna länken nedan, så hör vi av oss när appen har granskats:\n` +
       `${link}\n\n` +
       `Har du inte skickat något tips kan du bortse från det här mejlet.\n\n– Skolappar`,

@@ -38,6 +38,8 @@ function frontMatter(text) {
 
 export function loadContent() {
   const starter = readDir(join(root, 'starter'));
+  const starterStations = readDir(join(root, 'starter-stationer'));
+  const kottenFigures = readDir(join(root, 'kotten'));
   const skills = readdirSync(join(root, 'skills')).sort().map((dir) => {
     const text = readFileSync(join(root, 'skills', dir, 'SKILL.md'), 'utf8');
     return { ...frontMatter(text), dir, content: text };
@@ -46,6 +48,10 @@ export function loadContent() {
     starter,
     kotten: readFileSync(join(root, 'kotten.js'), 'utf8'),
     starterFile: (path) => starter.find((f) => f.path === path) || null,
+    starterStations,
+    starterStationsFile: (path) => starterStations.find((f) => f.path === path) || null,
+    kottenFigures,
+    kottenFigure: (name) => kottenFigures.find((f) => f.path === name) || null,
     skills,
     skill: (name) => skills.find((s) => s.name === name) || null,
   };
