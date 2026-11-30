@@ -112,6 +112,7 @@ export const GUIDE_SECTIONS = [
 - **Åk 4–6:** Kotten tonas ned. En liten Kotten som jublar vid resultatet räcker – eller ingen alls.
 - **Åk 7–9:** ingen Kotten-figur. Vuxnare ton, lugnare färger, och mer text, siffror och formler går bra.
 - Oavsett ålder är Kotten alltid **hemknappen** uppe till vänster när appen spelas på skolappar.org.
+- **Kotten som bild:** rita inte en egen. \`get_kotten\` ger samma Kotten som på skolappar.org som SVG i åtta humör – vinkar, väntar, tittar noga, nöjd, jublar, gillar, försök igen och sover – på skolappar.org/kotten/<humör>.svg. Ladda ner filen till appen och visa den med \`<img>\`.
 
 Exempel på hela upplägget (stationer, stjärnor, quiz): Vågjakten och pH-labbet (åk 7–9), Bråkpizzan och Färghjulet (åk 4–6), och apparna "Kotten och …" för de yngsta.`,
   },
@@ -140,9 +141,10 @@ Exempel på hela upplägget (stationer, stjärnor, quiz): Vågjakten och pH-labb
   {
     id: 'startmall',
     title: 'Startmallen',
-    body: `- Skolappars startmall är en liten färdig app där det svåra redan är löst: touch-inställningarna för iPad, omgångar med återkoppling och ledtråd, stigande svårighet, ljud av och på, uppläsning på svenska, belöning, sparning på enheten, ikon och webbmanifest.
-- Prova den på skolappar.org/starter/ och hämta filerna med \`get_starter\`. Den är ren HTML, CSS och JavaScript utan byggsteg.
-- Innehållet ligger i \`tasks.js\` och motorn i \`app.js\`. Byt innehållet och låt motorn vara.
+    body: `Två startmallar – små färdiga appar där det svåra redan är löst: touch för iPad, ljud av och på, sparning på enheten, ikon, webbmanifest, kodsnutten och Kottens hörn fritt. Ren HTML, CSS och JavaScript utan byggsteg.
+- **Grund (förskola – åk 3):** omgångar med återkoppling och ledtråd, stigande svårighet, uppläsning med inspelade repliker och belöning. Prova på skolappar.org/starter/, hämta med \`get_starter\`. Innehållet ligger i \`tasks.js\`, motorn i \`app.js\`.
+- **Stationer (åk 4 – 9):** stationer att utforska, stjärnor, en utmaning mot klockan och ett quiz med förklaringar på slutet – samma upplägg som Vågjakten, pH-labbet, Bråkpizzan och Färghjulet. Prova på skolappar.org/starter/stationer/, hämta med \`get_starter\` och \`variant: "stationer"\`. Innehållet ligger i \`app.js\`, motorn i \`core.js\`.
+- Byt innehållet och låt motorn vara.
 - Mallen är fri att använda och ändra. Du behöver den inte – men det den gör ska din app också göra.`,
   },
   {

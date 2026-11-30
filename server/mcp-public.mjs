@@ -14,11 +14,23 @@ const RO = { readOnlyHint: true, openWorldHint: false };
 const RW = { readOnlyHint: false, openWorldHint: false };
 
 // A first name only: nobody is identified by it. Letters (any alphabet), hyphen, apostrophe.
+// Kotten's moods (server/content/kotten/, made by scripts/kotten-svg.mjs) and when each fits in an app
+const KOTTEN_MOODS = [
+  { mood: 'hej', name: 'vinkar', when: 'startskärmen, välkommen' },
+  { mood: 'vantar', name: 'väntar', when: 'något laddas, eller det är barnets tur' },
+  { mood: 'granskar', name: 'tittar noga med förstoringsglas', when: 'en ny fråga, titta noga' },
+  { mood: 'godkand', name: 'nöjd, med en bock', when: 'rätt svar' },
+  { mood: 'jublar', name: 'jublar, med stjärnor', when: 'resultatet, en nivå klar' },
+  { mood: 'gillar', name: 'hjärtögon', when: 'bra jobbat, något barnet skapat' },
+  { mood: 'forsok', name: 'försök igen', when: 'fel svar – uppmuntran att prova igen' },
+  { mood: 'sover', name: 'sover', when: 'paus, eller slut för i dag' },
+];
+
 const FIRST_NAME = '^[\\p{L}][\\p{L}\'’-]{0,39}$';
 
 export const PUBLIC_INSTRUCTIONS =
   'Skolappar (skolappar.org) är en katalog med pedagogiska webbappar som föräldrar byggt tillsammans med sina barn och delar med alla barn. ' +
-  'Du behöver ingen nyckel. Arbetsgången finns som skills (list_skills, get_skill) och en färdig startmall med get_starter. Läs get_guide INNAN du bygger: den säger vad en skolapp ska klara (iPad och touch, inget konto, ' +
+  'Du behöver ingen nyckel. Arbetsgången finns som skills (list_skills, get_skill) och färdiga startmallar med get_starter (variant grund för förskola–åk 3, stationer för åk 4–9). Kotten som bild: get_kotten. Läs get_guide INNAN du bygger: den säger vad en skolapp ska klara (iPad och touch, inget konto, ' +
   'svenska, återkoppling) och slutar med en checklista. ' +
   'Två saker som oftast blir fel: 1) Rösten är inspelad – Shipholms speak med rösten omni (visa dess attribution), eller POST api.shipholm.com/speak för text som skapas medan appen körs. ' +
   'Ingen speechSynthesis, inte ens som reserv: saknas ljudet, visa texten och var tyst. 2) Kotten, Skolappars hemknapp, flyter uppe till vänster när appen spelas här: de 80 × 80 px närmast hörnet ska vara helt tomma på varje skärm – ingen rubrik, logga, text, bild eller knapp, bara bakgrund (skillen skolappar-bygg mäter det), ' +
@@ -83,23 +95,49 @@ export function createPublicTools({ store, images, checkApp, content, curriculum
     },
     {
       name: 'get_starter',
-      title: 'Hämta startmallen',
+      title: 'Hämta en startmall',
       description:
-        'Startmallen: en liten färdig skolapp i ren HTML, CSS och JavaScript (inget byggsteg) där touch för iPad, omgångar, återkoppling, ' +
-        'svårighet, ljud, uppläsning, belöning och sparning på enheten redan finns. Svarar med textfilerna; inspelade repliker (ljud/*.mp3) ' +
-        'kommer som url att ladda ner. Skriv dem till en mapp, byt tasks.js (innehållet) och låt app.js (motorn) vara. README.md säger hur.',
-      inputSchema: obj({}),
+        'En färdig skolapp i ren HTML, CSS och JavaScript (inget byggsteg) att utgå från. Två varianter: ' +
+        'variant "grund" (förvald, förskola–åk 3): omgångar med återkoppling och ledtråd, stigande svårighet, uppläsning med inspelade repliker, belöning – ' +
+        'byt tasks.js (innehållet) och låt app.js (motorn) vara. ' +
+        'variant "stationer" (åk 4–9): stationer att utforska, stjärnor, en utmaning mot klockan och ett quiz med förklaringar på slutet – ' +
+        'byt app.js (innehållet) och låt core.js (motorn) vara. Båda har touch för iPad, ljud av/på, sparning på enheten, kodsnutten och Kottens hörn fritt. ' +
+        'Svarar med textfilerna; inspelade repliker (ljud/*.mp3) kommer som url att ladda ner. README.md säger hur.',
+      inputSchema: obj({ variant: { type: 'string', enum: ['grund', 'stationer'], default: 'grund', description: 'grund: förskola–åk 3. stationer: åk 4–9, stationer + quiz.' } }),
       annotations: RO,
-      handler: () => ({
-        // first, so an agent that only reads the beginning of a long answer still knows what it got
-        summary: `${(content?.starter || []).length} filer. index.html laddar redan kodsnutten från ${siteUrl}/kotten.js – ` +
-          'den är en adress i en <script>-tagg, ingen fil att ladda ner. Textfilerna har content; ljud/*.mp3 har url att ladda ner.',
-        files_list: (content?.starter || []).map((f) => f.path),
-        demo: `${siteUrl}/starter/`,
-        license: 'Fri att använda och ändra.',
-        files: (content?.starter || []).map(({ path, content: text, binary }) =>
-          (binary ? { path, url: `${siteUrl}/starter/${path}` } : { path, content: text })),
-      }),
+      handler: ({ variant = 'grund' } = {}) => {
+        const stations = variant === 'stationer';
+        const files = (stations ? content?.starterStations : content?.starter) || [];
+        const base = `${siteUrl}/starter/${stations ? 'stationer/' : ''}`;
+        return {
+          // first, so an agent that only reads the beginning of a long answer still knows what it got
+          summary: `${files.length} filer (${stations ? 'stationer + quiz, åk 4–9: byt app.js, låt core.js vara' : 'grund, förskola–åk 3: byt tasks.js, låt app.js vara'}). ` +
+            `index.html laddar redan kodsnutten från ${siteUrl}/kotten.js – den är en adress i en <script>-tagg, ingen fil att ladda ner. ` +
+            'Textfilerna har content; ljud/*.mp3 har url att ladda ner.' + (stations ? '' : ' Bygger du för åk 4–9: variant "stationer".'),
+          variant,
+          files_list: files.map((f) => f.path),
+          demo: base,
+          license: 'Fri att använda och ändra.',
+          files: files.map(({ path, content: text, binary }) => (binary ? { path, url: base + path } : { path, content: text })),
+        };
+      },
+    },
+    {
+      name: 'get_kotten',
+      title: 'Hämta Kotten som bild',
+      description:
+        'Kotten, Skolappars figur, som SVG – samma Kotten som på skolappar.org, så att den ser likadan ut i alla appar. Åtta humör, med och utan det lilla ' +
+        'tecknet bredvid (stjärnor, bock, hjärta …). Ladda ner filen till appen (till exempel kotten/jublar.svg) och visa den med <img>. ' +
+        'Kotten som figur är för förskola–åk 3; för åk 4–6 räcker en liten Kotten vid resultatet, för åk 7–9 ingen (guidens avsnitt utseende). ' +
+        'Utan mood: listan med när varje humör passar. Med mood: också själva SVG-koden.',
+      inputSchema: obj({ mood: { type: 'string', enum: KOTTEN_MOODS.map((m) => m.mood) }, utan_tecken: { type: 'boolean', default: false, description: 'true: bara Kotten, utan tecknet bredvid.' } }),
+      annotations: RO,
+      handler: ({ mood, utan_tecken = false } = {}) => {
+        const list = KOTTEN_MOODS.map((m) => ({ ...m, url: `${siteUrl}/kotten/${m.mood}.svg`, url_utan_tecken: `${siteUrl}/kotten/${m.mood}-utan.svg` }));
+        if (!mood) return { moods: list, license: 'Fri att använda i skolappar.', how: 'Ladda ner filen till appen och visa den med <img src="kotten/jublar.svg" alt="">.' };
+        const file = content?.kottenFigure?.(`${mood}${utan_tecken ? '-utan' : ''}.svg`);
+        return { ...list.find((m) => m.mood === mood), svg: file?.content || null, save_as: `kotten/${mood}${utan_tecken ? '-utan' : ''}.svg` };
+      },
     },
     {
       name: 'list_skills',
