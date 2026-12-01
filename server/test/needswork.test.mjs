@@ -35,7 +35,7 @@ describe('needs work: the reviewer asks for improvements the agent can make (202
   let mail;
   before(async () => {
     mail = await fakeMail();
-    s = await startServer({ adminKey: 'k-nw', submitLimit: 20, fetchOutside: fakeWeb(['https://kulor.example/', 'https://stavning.example/']),
+    s = await startServer({ adminKey: 'k-nw', submitLimit: 20, fetchOutside: fakeWeb(['https://kulor.example/', 'https://stavning.example/', 'https://bild.example/']),
       env: { MAIL_PROVIDER: 'resend', MAIL_API_URL: mail.url, MAIL_API_KEY: 'k', MAIL_FROM: 'Skolappar <hej@skolappar.test>' } });
     pub = api(s.base); admin = api(s.base, { key: 'k-nw' });
   });
@@ -89,6 +89,21 @@ describe('needs work: the reviewer asks for improvements the agent can make (202
     // approved: the reason goes
     assert.equal((await call(admin, 'update_app', { id, status: 'approved' })).ok, true);
     assert.equal((await call(pub, 'app_status', { id })).data.reason, null);
+  });
+
+  test('sent back with a new card image: the reviewer still sees what they asked for', async () => {
+    const sub = await call(pub, 'submit_app', { url: 'https://bild.example/', title: 'Bildspelet', description: 'Räkna kulor med Kotten, för de yngsta.', first_name: 'Ada', email: 'ada@example.com', accept_terms: true });
+    assert.equal(sub.ok, true, sub.text);
+    const { id, app_key: key } = sub.data;
+    await call(admin, 'request_improvements', { id, reason: 'Kortbilden saknas.' });
+    const svg = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900"><rect width="1200" height="900" fill="#fc0"/></svg>';
+    const img = await call(pub, 'set_my_app_image', { id, app_key: key, svg });
+    assert.equal(img.ok, true, img.text);
+    assert.equal(img.data.status, 'pending');
+    assert.equal(img.data.reason, 'Förbättrad efter granskningen: Kortbilden saknas.');
+    // and update_my_app afterwards keeps it
+    await call(pub, 'update_my_app', { id, app_key: key, description: 'Räkna kulor med Kotten, för de allra yngsta.' });
+    assert.equal((await call(pub, 'app_status', { id })).data.reason, 'Förbättrad efter granskningen: Kortbilden saknas.');
   });
 
   test('an app in the catalogue that is sent back leaves it', async () => {

@@ -140,14 +140,24 @@ export function createStore(db, { mailer, curriculum, shipholm, siteUrl = 'https
    */
   function setOwnImage(id, key, imageUrl) {
     if (!appKeyMatches(id, key)) return { error: 'key' };
-    const r = db.prepare('SELECT status FROM apps WHERE id = ?').get(id);
+    const r = db.prepare('SELECT status, delist_reason FROM apps WHERE id = ?').get(id);
     if (!OPEN_STATUSES.includes(r.status)) {
       if (!PUBLIC_STATUSES.includes(r.status)) return { error: 'listed' };   // delisted: withdraw and submit again
       proposeChange(id, { patch: { image_url: imageUrl } });                // listed: waits for review
       return appStatus(id);
     }
-    updateApp(id, { image_url: imageUrl, ...(r.status === 'rejected' || r.status === 'needs_work' ? { status: 'pending' } : {}) });
+    updateApp(id, { image_url: imageUrl, ...(r.status === 'rejected' ? { status: 'pending' } : {}), ...backToReview(r) });
     return appStatus(id);
+  }
+
+  /**
+   * An app that needed work goes back to review: pending, and the reviewer still sees what they
+   * asked for. The same whichever tool the creator's agent sends it back with (update_my_app or
+   * set_my_app_image). Empty for any other status.
+   */
+  function backToReview(row) {
+    if (row.status !== 'needs_work') return {};
+    return { status: 'pending', delist_reason: `Förbättrad efter granskningen: ${row.delist_reason || '(ingen orsak angiven)'}`.slice(0, 500) };
   }
 
   // ---------- changes to a listed app, proposed by its creator ----------
@@ -1780,7 +1790,7 @@ export function createStore(db, { mailer, curriculum, shipholm, siteUrl = 'https
     listPublicApps, listAdminApps, getApp, recordSearchMiss, searchMisses, topApps, recentApps, relatedApps,
     createApp, updateApp, deleteApp, setAppCategories, trackClick,
     createSubmission, confirmEmail, sendConfirmation, resendMail,
-    appKeyMatches, saveCheck, emailConfirmed, appAtHost, findApp, recordEvents, inAppStats, stopDigest, digestApp, weeklyDigests, sendWeeklyDigest, maybeSendWeeklyDigest, sendBroadcast, confirmAddress, recordMcp, mcpUsage, attestedEmail, createReport, listReports, openReportCount, handleReport, notifyReport, dueFollowUps, maybeSendFollowUps, previewMailing, mailingsOverview, proposeChange, listChanges, reviewChange, startKeyRecovery, keyRecoveryValid, finishKeyRecovery, setOwnImage, setCurriculum, curriculumUsed, syncAddress, releaseAddress, listedAt, needsWorkAt, appStatus, appStats,
+    appKeyMatches, saveCheck, emailConfirmed, appAtHost, findApp, recordEvents, inAppStats, stopDigest, digestApp, weeklyDigests, sendWeeklyDigest, maybeSendWeeklyDigest, sendBroadcast, confirmAddress, recordMcp, mcpUsage, attestedEmail, createReport, listReports, openReportCount, handleReport, notifyReport, dueFollowUps, maybeSendFollowUps, previewMailing, mailingsOverview, proposeChange, listChanges, reviewChange, startKeyRecovery, keyRecoveryValid, finishKeyRecovery, setOwnImage, setCurriculum, curriculumUsed, syncAddress, releaseAddress, listedAt, needsWorkAt, backToReview, appStatus, appStats,
     toggleUpvote, myUpvotes,
     listResources, getResource, getResourceBySlug, createResource, updateResource, deleteResource,
     allSettings, listSettings, getSetting, setSetting,
