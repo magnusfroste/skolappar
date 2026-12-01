@@ -887,7 +887,11 @@ export function createStore(db, { mailer, curriculum, shipholm, siteUrl = 'https
   // played now (opens in 7 days), liked, children stay (finished rounds and minutes from the
   // snippet; neutral without it), new (fading over 14 days), lifted by us (featured), and a small
   // shake seeded by the date so near-equal apps change places from day to day.
-  const RANK = { opens: 1.0, likes: 0.4, stay: 0.8, fresh: 0.9, featured: 0.5, shake: 0.15, freshDays: 14, enough: 5 };
+  // Week one (2026-12-01): finished rounds are pulled toward neutral by `prior` imagined rounds, so
+  // five rounds no longer count as much as fifty, and an app that reports more finished rounds than
+  // started ones (`round_done` without `round_start`) is neutral rather than perfect. Opens weigh a
+  // little more, newness a little less – 30 new apps in a week otherwise pushed played ones down.
+  const RANK = { opens: 1.2, likes: 0.4, stay: 0.7, fresh: 0.7, featured: 0.5, shake: 0.15, freshDays: 14, enough: 5, prior: 5, overDone: 1.2 };
 
   function rankScores(rows) {
     const day = now().slice(0, 10);
@@ -905,7 +909,8 @@ export function createStore(db, { mailer, curriculum, shipholm, siteUrl = 'https
     for (const r of rows) {
       const e = ev.get(r.id) || {};
       const parts = [];
-      if ((e.round_start?.n || 0) >= RANK.enough) parts.push(Math.min(1, (e.round_done?.n || 0) / e.round_start.n));
+      const started = e.round_start?.n || 0, done = e.round_done?.n || 0;
+      if (started >= RANK.enough && done <= started * RANK.overDone) parts.push(Math.min(1, (done + RANK.prior * 0.5) / (started + RANK.prior)));
       if ((e.play_seconds?.n || 0) >= RANK.enough) parts.push(Math.min(1, e.play_seconds.total / e.play_seconds.n / 600));
       const stay = parts.length ? parts.reduce((a, b) => a + b, 0) / parts.length : 0.5;
       const ageDays = (Date.now() - Date.parse(r.created_at || 0)) / 86400000;
