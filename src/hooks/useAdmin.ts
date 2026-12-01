@@ -4,7 +4,7 @@ import type { App, Category } from './useApps';
 import type { Idea } from './useIdeas';
 import type { Resource } from './useResources';
 
-export type AppStatus = 'approved' | 'rejected' | 'featured' | 'pending' | 'delisted';
+export type AppStatus = 'approved' | 'rejected' | 'featured' | 'pending' | 'delisted' | 'needs_work';
 
 export type MailKind = 'confirm' | 'published';
 
@@ -139,8 +139,9 @@ export function useUpdateAppStatus() {
   return useMutation({
     mutationFn: ({ appId, status, delistReason }: { appId: string; status: AppStatus; delistReason?: string }) => {
       const patch: AppPatch = { status };
-      if (status === 'delisted' && delistReason) patch.delist_reason = delistReason;
-      else if (status !== 'delisted') patch.delist_reason = null;
+      // delisted and needs_work carry a reason (the creator's agent reads the latter in /mcp)
+      if ((status === 'delisted' || status === 'needs_work') && delistReason) patch.delist_reason = delistReason;
+      else if (status !== 'delisted' && status !== 'needs_work') patch.delist_reason = null;
       return adminApi.patch(`/api/admin/apps/${appId}`, { ...patch });
     },
     onSuccess: () => invalidateApps(queryClient),

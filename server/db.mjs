@@ -5,7 +5,8 @@ import { join } from 'node:path';
 import { randomBytes } from 'node:crypto';
 
 /**
- * Migrations run in order; each one moves the schema to version index + 1.
+ * Migrations run in order; each one moves the schema to version index + 1. A migration is SQL, or a
+ * function of the database for a step SQL alone cannot take.
  * Never edit a released migration – append a new one.
  */
 const MIGRATIONS = [
@@ -279,6 +280,27 @@ const MIGRATIONS = [
     PRIMARY KEY (day, term)
   );
   `,
+  // 16: a new status, needs_work – the reviewer asks for improvements the creator's agent can make
+  // (2026-12-01). Only the CHECK on apps.status widens. SQLite cannot alter a CHECK, and rebuilding
+  // apps would cascade into every table that references it, so the stored CREATE TABLE text is
+  // edited instead – the way SQLite's own documentation allows for a constraint that no existing
+  // row can break (https://sqlite.org/lang_altertable.html, "making other kinds of table schema
+  // changes"). Defensive mode forbids writable_schema, so it is turned off for this one step.
+  (db) => {
+    const old = `'featured','delisted'))`;
+    const row = db.prepare(`SELECT sql FROM sqlite_schema WHERE type = 'table' AND name = 'apps'`).get();
+    if (row.sql.includes(`'needs_work'`)) return;
+    if (!row.sql.includes(old)) throw new Error('migration 16: the CHECK on apps.status is not the one expected');
+    db.enableDefensive?.(false);
+    const version = db.prepare('PRAGMA schema_version').get().schema_version;
+    db.exec('PRAGMA writable_schema = ON');
+    try {
+      db.prepare(`UPDATE sqlite_schema SET sql = replace(sql, ?, ?) WHERE type = 'table' AND name = 'apps'`).run(old, `'featured','delisted','needs_work'))`);
+      db.exec(`PRAGMA schema_version = ${version + 1}`);
+    } finally {
+      db.exec('PRAGMA writable_schema = OFF');
+    }
+  },
 ];
 
 export function openDatabase(dataDir) {
@@ -301,7 +323,7 @@ export function migrate(db) {
   }
   for (let v = row.version; v < MIGRATIONS.length; v++) {
     transaction(db, () => {
-      db.exec(MIGRATIONS[v]);
+      if (typeof MIGRATIONS[v] === 'function') MIGRATIONS[v](db); else db.exec(MIGRATIONS[v]);
       db.prepare('UPDATE schema_version SET version = ?').run(v + 1);
     });
   }

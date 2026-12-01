@@ -44,7 +44,7 @@ const formSchema = z.object({
   image_url: z.string().optional(),
   creator_name: z.string().max(120).optional(),
   submitter_email: z.union([z.literal(''), z.string().email('Ange en giltig e-postadress')]).optional(),
-  status: z.enum(['pending', 'approved', 'rejected', 'featured', 'delisted']),
+  status: z.enum(['pending', 'approved', 'rejected', 'featured', 'delisted', 'needs_work']),
   is_featured: z.boolean(),
   categories: z.array(z.string()),
 });
@@ -55,6 +55,7 @@ const STATUS_LABELS: Record<AppStatus, string> = {
   featured: 'Utvald (publicerad)',
   rejected: 'Avvisad',
   delisted: 'Avlistad',
+  needs_work: 'Behöver förbättras',
 };
 
 type FormValues = z.infer<typeof formSchema>;

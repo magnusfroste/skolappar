@@ -1,4 +1,4 @@
-// The terms for makers and the five mails to them, as files under server/content/ (villkor.md,
+// The terms for makers and the six mails to them, as files under server/content/ (villkor.md,
 // mail/*.md) so they are read and changed as text. A template has a front matter (subject, when)
 // and a body; {{name}} is filled in when the mail is made. This module only reads and renders –
 // who gets what, and when, is in the store (sendBroadcast, maybeSendFollowUps).
@@ -24,6 +24,7 @@ export const TERMS = { version: termsFile.field('version'), markdown: termsFile.
  * admin sends it (preview and dry run first). `stoppable`: the stop link in the mail turns it off.
  */
 export const MAILINGS = [
+  { id: 'forbattras', auto: true, stoppable: false, schedule: 'När granskaren ber om förbättringar innan appen kommer in i katalogen' },
   { id: 'godkand', auto: true, stoppable: false, schedule: 'När appen godkänns och e-postadressen är bekräftad' },
   { id: 'en-vecka', auto: true, stoppable: true, schedule: '7 dagar efter publiceringen', days: 7 },
   { id: 'en-manad', auto: true, stoppable: true, schedule: '30 dagar efter publiceringen', days: 30 },
@@ -46,6 +47,7 @@ export const PLACEHOLDERS = {
   webbplats: 'https://www.skolappar.org',
   av: 'länken som stänger av veckobrev, uppföljningar och nyheter',
   shipholm: 'ett stycke om Shipholm för appar som ligger någon annanstans (tomt för appar på Shipholm)',
+  orsak: 'vad granskaren vill få förbättrat (forbattras)',
   andringar: 'vad som ändras i villkoren (skrivs vid utskicket)',
   galler_fran: 'datumet de nya villkoren gäller från (skrivs vid utskicket)',
 };

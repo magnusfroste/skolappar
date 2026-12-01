@@ -8,7 +8,7 @@ export interface App {
   long_description?: string;
   url: string;
   image_url?: string;
-  status: 'pending' | 'approved' | 'rejected' | 'featured' | 'delisted';
+  status: 'pending' | 'approved' | 'rejected' | 'featured' | 'delisted' | 'needs_work';
   is_featured: boolean;
   upvotes_count: number;
   comments_count: number;

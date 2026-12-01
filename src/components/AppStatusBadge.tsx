@@ -1,8 +1,8 @@
 import { Badge } from '@/components/ui/badge';
-import { Clock, Check, Star, X, EyeOff } from 'lucide-react';
+import { Clock, Check, Star, X, EyeOff, Wrench } from 'lucide-react';
 
 interface AppStatusBadgeProps {
-  status: 'pending' | 'approved' | 'rejected' | 'featured' | 'delisted';
+  status: 'pending' | 'approved' | 'rejected' | 'featured' | 'delisted' | 'needs_work';
 }
 
 const statusConfig = {
@@ -25,6 +25,11 @@ const statusConfig = {
     label: 'Ej godkänd',
     icon: X,
     className: 'bg-destructive/10 text-destructive border-destructive/20 hover:bg-destructive/20'
+  },
+  needs_work: {
+    label: 'Behöver förbättras',
+    icon: Wrench,
+    className: 'bg-orange-500/10 text-orange-700 border-orange-500/20 hover:bg-orange-500/20'
   },
   delisted: {
     label: 'Avlistad',

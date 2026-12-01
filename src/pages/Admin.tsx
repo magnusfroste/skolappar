@@ -6,7 +6,7 @@ import { MailingsPanel } from '@/components/admin/MailingsPanel';
 import { ReportsPanel } from '@/components/admin/ReportsPanel';
 import { AgentsPanel } from '@/components/admin/AgentsPanel';
 import { ChangesReview } from '@/components/admin/ChangesReview';
-import { Check, X, Star, Clock, ExternalLink, Trash2, Plus, Edit2, Shield, Settings, FileText, Eye, EyeOff, Lightbulb, MessageSquare, ThumbsUp, TrendingUp, Search } from 'lucide-react';
+import { Wrench, Check, X, Star, Clock, ExternalLink, Trash2, Plus, Edit2, Shield, Settings, FileText, Eye, EyeOff, Lightbulb, MessageSquare, ThumbsUp, TrendingUp, Search } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
@@ -196,6 +196,8 @@ function AdminContent() {
   const [delistDialogOpen, setDelistDialogOpen] = useState(false);
   const [delistingAppId, setDelistingAppId] = useState<string | null>(null);
   const [delistReason, setDelistReason] = useState('');
+  // the same dialog asks for the reason of delisted and needs_work
+  const [reasonFor, setReasonFor] = useState<'delisted' | 'needs_work'>('delisted');
 
   // Sorting + filtering for the "Alla appar" list
   const [appSort, setAppSort] = useState<AppSort>('newest');
@@ -226,9 +228,10 @@ function AdminContent() {
     : appSort === 'comments' ? app.comments_count ?? 0
     : null;
 
-  const handleStatusChange = async (appId: string, status: 'approved' | 'rejected' | 'featured' | 'pending' | 'delisted', reason?: string) => {
-    // If changing to delisted, open dialog first
-    if (status === 'delisted' && !reason) {
+  const handleStatusChange = async (appId: string, status: AppStatus, reason?: string) => {
+    // delisted and needs_work need a reason: open the dialog first
+    if ((status === 'delisted' || status === 'needs_work') && !reason) {
+      setReasonFor(status);
       setDelistingAppId(appId);
       setDelistReason('');
       setDelistDialogOpen(true);
@@ -242,7 +245,8 @@ function AdminContent() {
         rejected: 'avvisad', 
         featured: 'utvald',
         pending: 'väntande',
-        delisted: 'avlistad'
+        delisted: 'avlistad',
+        needs_work: 'behöver förbättras – skaparen får besked'
       };
       toast({
         title: 'Status uppdaterad',
@@ -258,7 +262,7 @@ function AdminContent() {
 
   const handleConfirmDelist = async () => {
     if (!delistingAppId) return;
-    await handleStatusChange(delistingAppId, 'delisted', delistReason);
+    await handleStatusChange(delistingAppId, reasonFor, delistReason);
     setDelistDialogOpen(false);
     setDelistingAppId(null);
     setDelistReason('');
@@ -461,6 +465,14 @@ function AdminContent() {
                           <Button
                             variant="outline"
                             size="sm"
+                            onClick={() => handleStatusChange(app.id, 'needs_work')}
+                          >
+                            <Wrench className="h-4 w-4 mr-1" />
+                            Behöver förbättras
+                          </Button>
+                          <Button
+                            variant="outline"
+                            size="sm"
                             onClick={() => handleStatusChange(app.id, 'rejected')}
                             className="text-destructive hover:text-destructive"
                           >
@@ -538,6 +550,7 @@ function AdminContent() {
                       <SelectContent>
                         <SelectItem value="all">Alla statusar</SelectItem>
                         <SelectItem value="pending">Väntande</SelectItem>
+                        <SelectItem value="needs_work">Behöver förbättras</SelectItem>
                         <SelectItem value="approved">Godkänd</SelectItem>
                         <SelectItem value="featured">Utvald</SelectItem>
                         <SelectItem value="rejected">Avvisad</SelectItem>
@@ -622,7 +635,7 @@ function AdminContent() {
                             {app.source && ` · via ${app.source}`}
                           </p>
                           <AppCategoryChips app={app} />
-                          {app.status === 'delisted' && app.delist_reason && (
+                          {app.status !== 'approved' && app.status !== 'featured' && app.delist_reason && (
                             <p className="text-xs text-slate-500 mt-1 italic">📝 {app.delist_reason}</p>
                           )}
                         </div>
@@ -641,6 +654,7 @@ function AdminContent() {
                             </SelectTrigger>
                             <SelectContent>
                               <SelectItem value="pending">Väntande</SelectItem>
+                              <SelectItem value="needs_work">Förbättras</SelectItem>
                               <SelectItem value="approved">Godkänd</SelectItem>
                               <SelectItem value="featured">Utvald</SelectItem>
                               <SelectItem value="rejected">Avvisad</SelectItem>
@@ -1480,9 +1494,11 @@ function AdminContent() {
         <Dialog open={delistDialogOpen} onOpenChange={setDelistDialogOpen}>
           <DialogContent>
             <DialogHeader>
-              <DialogTitle>Avlista app</DialogTitle>
+              <DialogTitle>{reasonFor === 'needs_work' ? 'Behöver förbättras' : 'Avlista app'}</DialogTitle>
               <DialogDescription>
-                Ange en anledning till varför appen avlistas. Detta syns för admin och kan användas för uppföljning.
+                {reasonFor === 'needs_work'
+                  ? 'Skriv konkret vad som ska bli bättre. Skaparens agent läser det i /mcp och skaparen får det i ett mejl; när agenten har rättat kommer appen tillbaka bland de väntande.'
+                  : 'Ange en anledning till varför appen avlistas. Detta syns för admin och kan användas för uppföljning.'}
               </DialogDescription>
             </DialogHeader>
             <div className="space-y-4 py-4">
@@ -1490,7 +1506,7 @@ function AdminContent() {
                 <Label htmlFor="delist-reason">Anledning</Label>
                 <Input
                   id="delist-reason"
-                  placeholder="T.ex. Appen fungerar inte längre..."
+                  placeholder={reasonFor === 'needs_work' ? 'T.ex. Rubriken ligger i Kottens hörn. Nivå 1 är för svår.' : 'T.ex. Appen fungerar inte längre...'}
                   value={delistReason}
                   onChange={(e) => setDelistReason(e.target.value)}
                 />
@@ -1500,8 +1516,8 @@ function AdminContent() {
               <Button variant="outline" onClick={() => setDelistDialogOpen(false)}>
                 Avbryt
               </Button>
-              <Button onClick={handleConfirmDelist}>
-                Avlista
+              <Button onClick={handleConfirmDelist} disabled={reasonFor === 'needs_work' && delistReason.trim().length < 10}>
+                {reasonFor === 'needs_work' ? 'Skicka tillbaka' : 'Avlista'}
               </Button>
             </DialogFooter>
           </DialogContent>
