@@ -573,7 +573,7 @@ export function createPublicTools({ store, images, checkApp, content, curriculum
         const improved = app.status === 'needs_work';
         if (app.status === 'rejected') patch.status = 'pending';
         // back to review; the reviewer still sees what they asked for
-        if (improved) Object.assign(patch, { status: 'pending', delist_reason: `Förbättrad efter granskningen: ${app.delist_reason || '(ingen orsak angiven)'}`.slice(0, 500) });
+        if (improved) Object.assign(patch, store.backToReview(app));
         if (!Object.keys(patch).length && !category_ids && !curriculum_ids) fail('Inget att ändra.');
         if (curriculum_ids) linkCurriculum(id, curriculum_ids);
         if (Object.keys(patch).length || category_ids) store.updateApp(id, patch, category_ids);
