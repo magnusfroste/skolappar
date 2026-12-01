@@ -38,7 +38,8 @@ föräldern, och se till att appen säger till vänligt om tjänsten inte svarar
    godkänner dem. Först när föräldern sagt ja skickar du `accept_terms: true`.
 4. Osäker på något? Kör `submit_app` först med `dry_run: true` – svaret säger vad som skulle hända
    (kategorier, läroplan, intyg, kontrollen) och inget sparas eller mejlas.
-5. `submit_app` med adress, namn (två till fyra ord), kort beskrivning, kategorier, förnamn och
+5. `submit_app` med adress, namn (ett eller två ord, högst 20 tecken, ingen undertitel efter tankstreck – det ska få
+   plats på kortet), kort beskrivning, kategorier, förnamn och
    e-post. Ange i `curriculum_ids` de punkter i Lgr22 som appen tränar (id från `get_curriculum`),
    och skriv i `long_description` hur appen fungerar.
    Står det `unknown_curriculum_ids` i svaret är appen inskickad ändå: välj bland

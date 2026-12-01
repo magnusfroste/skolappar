@@ -251,3 +251,26 @@ describe('Kotten as pictures, and the starter with stations (2026-11-30)', () =>
     assert.equal((await call('get_starter', {})).data.variant, 'grund');
   });
 });
+
+describe('an app\'s name fits on its card (2026-12-01)', () => {
+  let s; let pub; let n = 0;
+  const call = async (name, args) => {
+    const r = await pub('POST', '/mcp', { jsonrpc: '2.0', id: ++n, method: 'tools/call', params: { name, arguments: args } });
+    const result = r.json.result;
+    return { ok: !result.isError, text: result.content[0].text, data: result.structuredContent?.result };
+  };
+  before(async () => { s = await startServer(); pub = api(s.base); });
+  after(() => s.stop());
+  const base = { url: 'https://satsskogen.example/', description: 'Hitta predikat, subjekt och objekt i meningar.', first_name: 'Anna', email: 'anna@example.com', accept_terms: true, dry_run: true };
+
+  test('a subtitle after a dash or a long name is refused, with a short name to use instead', async () => {
+    const dash = await call('submit_app', { ...base, title: 'Satsskogen – hitta predikat, subjekt, objekt och adverbial' });
+    assert.equal(dash.ok, false);
+    assert.match(dash.text, /undertitel.*förslag: "Satsskogen"/s);
+    const long = await call('submit_app', { ...base, title: 'Superlånga matteäventyret' });
+    assert.equal(long.ok, false);
+    assert.match(long.text, /högst 20/);
+    assert.equal((await call('submit_app', { ...base, title: 'Satsskogen' })).ok, true);
+    assert.equal((await call('submit_app', { ...base, title: 'Kotten och tiostavarna' })).ok, true, 'a series may use 24');
+  });
+});

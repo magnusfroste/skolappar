@@ -26,6 +26,19 @@ const KOTTEN_MOODS = [
   { mood: 'sover', name: 'sover', when: 'paus, eller slut för i dag' },
 ];
 
+// An app's name has to fit on its card in the catalogue (2026-12-01: 31 of 112 names were cut off).
+// One or two words, at most 20 characters; a series ("Kotten och …", "… med Kotten") may use 24. What
+// explains the name belongs in the description, not after a dash.
+const NAME_MAX = 20; const SERIES_MAX = 24;
+function nameProblem(title) {
+  const t = String(title || '').trim();
+  const head = t.split(/\s+[–—-]\s+/)[0].trim();
+  const series = /^kotten och |\bmed kotten$/i.test(t);
+  if (head !== t) return `Namnet har en undertitel efter tankstreck. Kortet får bara plats med själva namnet – förslag: "${head}". Lägg resten i beskrivningen.`;
+  if (t.length > (series ? SERIES_MAX : NAME_MAX)) return `Namnet är ${t.length} tecken – kortet får plats med högst ${series ? SERIES_MAX : NAME_MAX}. Välj ett eller två ord, till exempel "${t.split(/\s+/).slice(0, 2).join(' ')}", och lägg resten i beskrivningen.`;
+  return null;
+}
+
 const FIRST_NAME = '^[\\p{L}][\\p{L}\'’-]{0,39}$';
 
 export const PUBLIC_INSTRUCTIONS =
@@ -317,7 +330,7 @@ export function createPublicTools({ store, images, checkApp, content, curriculum
         'Föräldern måste ha läst och godkänt villkoren (https://www.skolappar.org/villkor, läs dem med get_terms): visa länken, fråga, och skicka accept_terms: true först när föräldern har sagt ja.',
       inputSchema: obj({
         url: { type: 'string', format: 'uri', maxLength: 2048, description: 'Appens adress (https).' },
-        title: { type: 'string', minLength: 2, maxLength: 120, description: 'Appens namn, två till fyra ord.' },
+        title: { type: 'string', minLength: 2, maxLength: 120, description: 'Appens namn: ett eller två ord, högst 20 tecken (en serie som "Kotten och …" högst 24), utan undertitel – det ska få plats på kortet. Förklaringen hör hemma i description.' },
         description: { type: 'string', minLength: 10, maxLength: 500, description: 'Vad man övar på och hur, i en eller två meningar.' },
         long_description: { type: 'string', maxLength: 10000, description: 'Valfri längre text: hur appen fungerar och gärna vad i läroplanen (Lgr22) den tränar.' },
         first_name: { type: 'string', pattern: FIRST_NAME, description: 'Förälderns förnamn – bara förnamnet, inget efternamn och inte barnets namn.' },
@@ -344,6 +357,7 @@ export function createPublicTools({ store, images, checkApp, content, curriculum
         }
         if (input.accept_terms !== true) fail('Villkoren måste godkännas. Visa föräldern https://www.skolappar.org/villkor (eller läs dem med get_terms), fråga om det är okej, och skicka igen med accept_terms: true.');
         if (!/^https:\/\//i.test(input.url)) fail('Appens adress måste börja med https://.');
+        if (nameProblem(input.title)) fail(nameProblem(input.title));
         // categories by word as well as by id: one call less for an agent (no list_categories first)
         const plain = (v) => String(v || '').trim().toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[–—]/g, '-');
         const ALIASES = { matematik: 'matte', math: 'matte', svenska: 'sprak', engelska: 'sprak', language: 'sprak', samhallskunskap: 'samhalle',
@@ -502,7 +516,7 @@ export function createPublicTools({ store, images, checkApp, content, curriculum
       inputSchema: obj({
         id: uuid,
         app_key: { type: 'string', minLength: 10, maxLength: 100 },
-        title: { type: 'string', minLength: 2, maxLength: 120 },
+        title: { type: 'string', minLength: 2, maxLength: 120, description: 'Ett eller två ord, högst 20 tecken, utan undertitel.' },
         description: { type: 'string', minLength: 10, maxLength: 500 },
         long_description: { type: 'string', maxLength: 10000 },
         category_ids: { type: 'array', items: uuid, maxItems: 20, description: `Ersätter appens samtliga kategorier. ${categoryHint}` },
@@ -512,6 +526,7 @@ export function createPublicTools({ store, images, checkApp, content, curriculum
       annotations: { ...RW, openWorldHint: true },
       handler: async ({ id, app_key, category_ids, curriculum_ids, image_url, ...fields }) => {
         const app = own({ id, app_key });
+        if (fields.title !== undefined && nameProblem(fields.title)) fail(nameProblem(fields.title));
         const listed = ['approved', 'featured'].includes(app.status);
         if (!listed && !['pending', 'rejected'].includes(app.status)) {
           fail('Appen är avlistad och ändras inte här. Skicka in den på nytt med submit_app.');
