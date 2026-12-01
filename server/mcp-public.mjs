@@ -63,7 +63,8 @@ export const PUBLIC_INSTRUCTIONS =
   '5) app_status (flera: my_apps) – appar granskas en gång om dagen. needs_work betyder att granskaren vill ha något förbättrat: reason säger vad, rätta och anropa update_my_app. 6) app_stats – berätta för barnet hur många som har spelat; med kodsnutten visar in_app ' +
   'också omgångar, resultat och på vilken nivå barnen slutar. Samma siffror kommer som veckobrev till föräldern varje måndag. ' +
   'Ändringar av en publicerad app (update_my_app, set_my_app_image) granskas innan de syns. Själva appen ändrar du på sin adress: ligger den på Shipholm bygger en push den av sig själv – ' +
-  'samla ändringarna i en push och anropa inte rebuild_app. Tappad app_key: recover_app_keys. ' +
+  'samla ändringarna i en push och anropa inte rebuild_app. Fler kan arbeta i samma repo (en annan agent, föräldern): kör git pull --rebase före varje ändring och igen före push, ' +
+  'och använd aldrig git push --force. Tappad app_key: recover_app_keys. ' +
   'Saknas en idé? list_ideas visar vad lärare och föräldrar önskar sig.';
 
 /** Tools open to everyone. `fail` throws the caller's ToolFailure; ctx carries the request's rate limit. */
