@@ -5,7 +5,18 @@ import { transaction, serverSecret } from './db.mjs';
 import { appKeysMail, confirmSubmissionMail, weeklyDigestMail } from './mailer.mjs';
 import { MAILINGS, mailing, render, appsPhrase, TERMS, onShipholm, shipholmOffer } from './mailings.mjs';
 
-export const APP_STATUSES = ['pending', 'approved', 'rejected', 'featured', 'delisted'];
+export const APP_STATUSES = ['pending', 'approved', 'rejected', 'featured', 'delisted', 'needs_work'];
+/** What each status means, in the words an agent passes on to the family (app_status, my_apps). */
+export const STATUS_TEXT = {
+  pending: 'Väntar på granskning. Inget att göra – vi tittar oftast inom ett dygn.',
+  needs_work: 'Behöver förbättras innan den kommer in i katalogen. reason säger vad; rätta det och anropa update_my_app, så granskas appen igen.',
+  approved: 'Publicerad i katalogen.',
+  featured: 'Publicerad och utvald i katalogen.',
+  rejected: 'Inte godkänd. reason säger varför, om granskaren skrev det; update_my_app ställer appen i kö igen.',
+  delisted: 'Avlistad: inte längre i katalogen. reason säger varför. Ändras inte här – skicka in den på nytt med submit_app.',
+};
+/** Statuses whose creator's agent may still change the app and send it back to review. */
+export const OPEN_STATUSES = ['pending', 'rejected', 'needs_work'];
 export const PUBLIC_STATUSES = ['approved', 'featured'];
 export const IDEA_STATUSES = ['open', 'claimed', 'built'];
 export const TRACKING_SINCE = '2026-11-18T00:00:00Z';
@@ -123,19 +134,19 @@ export function createStore(db, { mailer, curriculum, shipholm, siteUrl = 'https
   }
 
   /**
-   * Set the card image of an app its creator's agent submitted. Only while the app waits or was
-   * rejected (it is then queued again): a listed app does not change without a review.
+   * Set the card image of an app its creator's agent submitted. Only while the app waits, was
+   * rejected or needs work (it is then queued again): a listed app does not change without a review.
    * Returns the app's status, or {error} with 'key' or 'listed'.
    */
   function setOwnImage(id, key, imageUrl) {
     if (!appKeyMatches(id, key)) return { error: 'key' };
     const r = db.prepare('SELECT status FROM apps WHERE id = ?').get(id);
-    if (!['pending', 'rejected'].includes(r.status)) {
+    if (!OPEN_STATUSES.includes(r.status)) {
       if (!PUBLIC_STATUSES.includes(r.status)) return { error: 'listed' };   // delisted: withdraw and submit again
       proposeChange(id, { patch: { image_url: imageUrl } });                // listed: waits for review
       return appStatus(id);
     }
-    updateApp(id, { image_url: imageUrl, ...(r.status === 'rejected' ? { status: 'pending' } : {}) });
+    updateApp(id, { image_url: imageUrl, ...(r.status === 'rejected' || r.status === 'needs_work' ? { status: 'pending' } : {}) });
     return appStatus(id);
   }
 
@@ -250,7 +261,7 @@ export function createStore(db, { mailer, curriculum, shipholm, siteUrl = 'https
   function appAtHost(host) {
     const h = String(host || '').toLowerCase();
     if (!h) return null;
-    for (const r of db.prepare(`SELECT id, url, origin_url FROM apps WHERE status IN ('pending','approved','featured')`).all()) {
+    for (const r of db.prepare(`SELECT id, url, origin_url FROM apps WHERE status IN ('pending','needs_work','approved','featured')`).all()) {
       for (const u of [r.url, r.origin_url]) {
         try { if (u && new URL(u).hostname.toLowerCase() === h) return r.id; } catch { /* skip */ }
       }
@@ -267,7 +278,7 @@ export function createStore(db, { mailer, curriculum, shipholm, siteUrl = 'https
   function findApp(ref, { publishedOnly = false } = {}) {
     const r = String(ref || '').trim();
     if (!r) return null;
-    const rows = db.prepare(`SELECT id, url, origin_url, title, status FROM apps WHERE status IN ('pending','approved','featured')`).all();
+    const rows = db.prepare(`SELECT id, url, origin_url, title, status FROM apps WHERE status IN ('pending','needs_work','approved','featured')`).all();
     const hostOf = (u) => { try { return new URL(u).hostname.toLowerCase(); } catch { return null; } };
     const one = (list) => (list.length === 1 ? list[0].id : null);
     if (/[./]/.test(r)) {                                         // an address
@@ -1138,7 +1149,8 @@ export function createStore(db, { mailer, curriculum, shipholm, siteUrl = 'https
     const before = db.prepare('SELECT * FROM apps WHERE id = ?').get(id);
     if (!before) return null;
     const fields = { ...patch };
-    if (fields.status && fields.status !== 'delisted' && fields.delist_reason === undefined) fields.delist_reason = null;
+    // the reason belongs to delisted and needs_work: it is what the creator's agent reads in app_status
+    if (fields.status && !['delisted', 'needs_work'].includes(fields.status) && fields.delist_reason === undefined) fields.delist_reason = null;
     if (fields.is_featured !== undefined) fields.is_featured = bool(fields.is_featured);
     const sets = APP_FIELDS.filter((f) => fields[f] !== undefined);
     let unknown = [];
@@ -1157,7 +1169,9 @@ export function createStore(db, { mailer, curriculum, shipholm, siteUrl = 'https
         if (!sets.length) db.prepare('UPDATE apps SET updated_at = ? WHERE id = ?').run(now(), id);
       }
     });
-    maybeNotifyPublished(db.prepare('SELECT * FROM apps WHERE id = ?').get(id), before.status);
+    const after = db.prepare('SELECT * FROM apps WHERE id = ?').get(id);
+    maybeNotifyPublished(after, before.status);
+    maybeNotifyNeedsWork(after, before);
     return { app: getApp(id, { admin: true }), unknown_category_ids: unknown };
   }
 
@@ -1212,6 +1226,21 @@ export function createStore(db, { mailer, curriculum, shipholm, siteUrl = 'https
     }
     db.prepare('UPDATE apps SET url = origin_url, origin_url = NULL, address_note = ?, updated_at = ? WHERE id = ?').run(failed, now(), id);
     return { url: r.origin_url, changed: true, note: failed };
+  }
+
+  /**
+   * A reviewer asked for improvements: tell the creator once per request (a new reason is a new
+   * request), with the reason and what their agent does next. Only to a confirmed address.
+   */
+  function maybeNotifyNeedsWork(row, before) {
+    if (row.status !== 'needs_work') return;
+    if (before.status === 'needs_work' && before.delist_reason === row.delist_reason) return;
+    if (!row.submitter_email || !row.email_confirmed || !mailer) return;
+    const ref = `${row.id}:${row.updated_at}`;
+    const mail = render(mailing('forbattras'), { ...appVars(row), orsak: row.delist_reason || 'Granskaren skrev ingen orsak – fråga oss gärna genom att svara på mejlet.' });
+    mailer.send({ to: row.submitter_email, ...mail })
+      .then((r) => logSend('forbattras', ref, row.submitter_email, row.id, mail.subject, r.sent ? 'sent' : `failed:${r.reason || 'error'}`))
+      .catch(() => logSend('forbattras', ref, row.submitter_email, row.id, mail.subject, 'failed:error'));
   }
 
   function maybeNotifyPublished(row, previousStatus) {
@@ -1342,16 +1371,33 @@ export function createStore(db, { mailer, curriculum, shipholm, siteUrl = 'https
     return db.prepare(`SELECT id FROM apps WHERE (url = ? OR origin_url = ?) AND status IN ('approved','featured') LIMIT 1`).get(url, url)?.id || null;
   }
 
+  const NEEDS_WORK_NEXT = 'Granskaren vill att appen blir bättre innan den kommer in i katalogen – reason säger vad. ' +
+    'Rätta det i appen på dess adress, kör check_app och anropa sedan update_my_app med id och app_key (med eller utan ändrade fält): ' +
+    'då går appen tillbaka till granskning. Tappad nyckel: recover_app_keys.';
+
+  /** An app at this address that a reviewer sent back for improvements: {id, title, reason}, or null. */
+  function needsWorkAt(url) {
+    const host = (() => { try { return new URL(url).hostname.toLowerCase(); } catch { return null; } })();
+    if (!host) return null;
+    for (const r of db.prepare(`SELECT id, title, url, origin_url, delist_reason FROM apps WHERE status = 'needs_work'`).all()) {
+      for (const u of [r.url, r.origin_url]) {
+        try { if (u && new URL(u).hostname.toLowerCase() === host) return { id: r.id, title: r.title, reason: r.delist_reason || null }; } catch { /* skip */ }
+      }
+    }
+    return null;
+  }
+
   /** Where a submitted app is in the review – open to anyone who has its id, nothing about the submitter. */
   function appStatus(id) {
     const r = db.prepare('SELECT id, title, url, status, email_confirmed, delist_reason, created_at, updated_at, check_result, check_passed, checked_at, proposed_change, change_note FROM apps WHERE id = ?').get(id);
     if (!r) return null;
     const live = PUBLIC_STATUSES.includes(r.status);
     return {
-      id: r.id, title: r.title, url: r.url, status: r.status, published: live,
+      id: r.id, title: r.title, url: r.url, status: r.status, status_text: STATUS_TEXT[r.status] || null, published: live,
       email_confirmed: Boolean(r.email_confirmed),
       page: live ? `${siteUrl}/app/${r.id}` : null,
       reason: live ? null : r.delist_reason || null,
+      ...(r.status === 'needs_work' ? { next: NEEDS_WORK_NEXT } : {}),
       check: checkSummary(r),
       // a change to a listed app waits for review; the listed version stays until then
       change: r.proposed_change ? { waiting: true, fields: Object.keys(parseChange(r.proposed_change)?.fields || {}), at: parseChange(r.proposed_change)?.at }
@@ -1729,7 +1775,7 @@ export function createStore(db, { mailer, curriculum, shipholm, siteUrl = 'https
     listPublicApps, listAdminApps, getApp, recordSearchMiss, searchMisses, topApps, recentApps, relatedApps,
     createApp, updateApp, deleteApp, setAppCategories, trackClick,
     createSubmission, confirmEmail, sendConfirmation, resendMail,
-    appKeyMatches, saveCheck, emailConfirmed, appAtHost, findApp, recordEvents, inAppStats, stopDigest, digestApp, weeklyDigests, sendWeeklyDigest, maybeSendWeeklyDigest, sendBroadcast, confirmAddress, recordMcp, mcpUsage, attestedEmail, createReport, listReports, openReportCount, handleReport, notifyReport, dueFollowUps, maybeSendFollowUps, previewMailing, mailingsOverview, proposeChange, listChanges, reviewChange, startKeyRecovery, keyRecoveryValid, finishKeyRecovery, setOwnImage, setCurriculum, curriculumUsed, syncAddress, releaseAddress, listedAt, appStatus, appStats,
+    appKeyMatches, saveCheck, emailConfirmed, appAtHost, findApp, recordEvents, inAppStats, stopDigest, digestApp, weeklyDigests, sendWeeklyDigest, maybeSendWeeklyDigest, sendBroadcast, confirmAddress, recordMcp, mcpUsage, attestedEmail, createReport, listReports, openReportCount, handleReport, notifyReport, dueFollowUps, maybeSendFollowUps, previewMailing, mailingsOverview, proposeChange, listChanges, reviewChange, startKeyRecovery, keyRecoveryValid, finishKeyRecovery, setOwnImage, setCurriculum, curriculumUsed, syncAddress, releaseAddress, listedAt, needsWorkAt, appStatus, appStats,
     toggleUpvote, myUpvotes,
     listResources, getResource, getResourceBySlug, createResource, updateResource, deleteResource,
     allSettings, listSettings, getSetting, setSetting,

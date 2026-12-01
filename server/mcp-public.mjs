@@ -5,6 +5,7 @@ import { createHash, randomBytes } from 'node:crypto';
 import { POINT_ID, AREA_ID } from './curriculum.mjs';
 import { GUIDE_SECTIONS, guideMarkdown, guideSectionIds } from './guide.mjs';
 import { TERMS, onShipholm } from './mailings.mjs';
+import { OPEN_STATUSES, STATUS_TEXT } from './store.mjs';
 
 const uuid = { type: 'string', format: 'uuid' };
 // where an app is asked for, its address or the name in it works too (mcp.mjs, agentArgs)
@@ -59,7 +60,7 @@ export const PUBLIC_INSTRUCTIONS =
   '1) list_categories – välj ämne, årskurs och typ. 2) list_apps – se att appen inte redan finns. ' +
   '3) submit_app – skicka in den med förälderns förnamn och e-postadress, när föräldern har godkänt villkoren (get_terms, accept_terms: true). Spara app_key ur svaret: den visas en gång. ' +
   '4) Be föräldern klicka på länken i mejlet från Skolappar; utan det publiceras appen inte. ' +
-  '5) app_status – appar granskas en gång om dagen. 6) app_stats – berätta för barnet hur många som har spelat; med kodsnutten visar in_app ' +
+  '5) app_status (flera: my_apps) – appar granskas en gång om dagen. needs_work betyder att granskaren vill ha något förbättrat: reason säger vad, rätta och anropa update_my_app. 6) app_stats – berätta för barnet hur många som har spelat; med kodsnutten visar in_app ' +
   'också omgångar, resultat och på vilken nivå barnen slutar. Samma siffror kommer som veckobrev till föräldern varje måndag. ' +
   'Ändringar av en publicerad app (update_my_app, set_my_app_image) granskas innan de syns. Själva appen ändrar du på sin adress: ligger den på Shipholm bygger en push den av sig själv – ' +
   'samla ändringarna i en push och anropa inte rebuild_app. Tappad app_key: recover_app_keys. ' +
@@ -316,7 +317,10 @@ export function createPublicTools({ store, images, checkApp, content, curriculum
         }
         const limit = ctx.checkAllowed?.();
         if (limit && !limit.ok) fail(`För många kontroller härifrån just nu. Försök igen om ${Math.ceil((limit.retryAfter || 3600) / 60)} minuter.`);
-        return checkApp(url);
+        const result = await checkApp(url);
+        // an app the reviewer sent back: what they asked for comes first, the check after
+        const sentBack = store.needsWorkAt(url);
+        return sentBack ? { needs_work: { id: sentBack.id, reason: sentBack.reason, next: 'Rätta det granskaren bad om, kör check_app igen och anropa update_my_app – då granskas appen igen.' }, ...result } : result;
       },
     },
     {
@@ -374,6 +378,11 @@ export function createPublicTools({ store, images, checkApp, content, curriculum
         }
         const listed = store.listedAt(input.url);
         if (listed) fail(`Appen finns redan i katalogen (id ${listed}).`);
+        const sentBack = store.needsWorkAt(input.url);
+        if (sentBack) {
+          fail(`Appen finns redan hos oss och behöver förbättras (id ${sentBack.id})${sentBack.reason ? `: ${sentBack.reason}` : '.'} ` +
+            'Rätta det i appen och anropa update_my_app med id och app_key, så granskas den igen. Tappad nyckel: recover_app_keys.');
+        }
         if (input.dry_run) {
           // everything a submission checks, nothing stored, mailed or counted as a submission
           const limit = ctx.checkAllowed?.();
@@ -455,10 +464,32 @@ export function createPublicTools({ store, images, checkApp, content, curriculum
     {
       name: 'app_status',
       title: 'Var är min app i granskningen?',
-      description: 'Läget för en inskickad app: pending (väntar), approved eller featured (publicerad), rejected eller delisted (med skäl), och om e-postadressen är bekräftad.',
+      description: 'Läget för en inskickad app: pending (väntar på granskning), needs_work (behöver förbättras – reason säger vad, next hur), ' +
+        'approved eller featured (publicerad), rejected eller delisted (med skäl), och om e-postadressen är bekräftad. status_text förklarar läget med ord. ' +
+        'Flera appar på en gång: my_apps.',
       inputSchema: obj({ id: appId }, ['id']),
       annotations: RO,
       handler: ({ id }) => store.appStatus(id) ?? fail('Ingen app med det id:t.'),
+    },
+    {
+      name: 'my_apps',
+      title: 'Läget för alla mina appar',
+      description: 'Läget för flera inskickade appar på en gång (de id du fick av submit_app, eller deras adresser), grupperat på status: needs_work först ' +
+        '(det som väntar på dig), sedan pending, publicerade och övriga. Varje app har status_text, reason och next som i app_status.',
+      inputSchema: obj({ ids: { type: 'array', items: { type: 'string', minLength: 1, maxLength: 2048 }, minItems: 1, maxItems: 100 } }, ['ids']),
+      annotations: RO,
+      handler: ({ ids }) => {
+        const found = [];
+        const unknown = [];
+        for (const ref of ids) {
+          const id = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(String(ref)) ? ref : store.findApp(ref);
+          const st = id && store.appStatus(id);
+          if (st && !found.some((a) => a.id === st.id)) found.push(st); else if (!st) unknown.push(ref);
+        }
+        const order = ['needs_work', 'pending', 'rejected', 'featured', 'approved', 'delisted'];
+        const groups = order.map((status) => ({ status, status_text: STATUS_TEXT[status], apps: found.filter((a) => a.status === status) })).filter((g) => g.apps.length);
+        return { needs_work: found.filter((a) => a.status === 'needs_work').length, groups, ...(unknown.length ? { unknown } : {}) };
+      },
     },
     {
       name: 'app_stats',
@@ -511,7 +542,7 @@ export function createPublicTools({ store, images, checkApp, content, curriculum
       title: 'Ändra min inskickade app',
       description:
         'Ändra text, kategorier, Lgr22-koppling eller kortbild på en app du skickat in, med dess app_key. Väntar appen på granskning ändras den direkt; ' +
-        'en avslagen app ställs i kö igen. På en publicerad app granskas ändringen först: den publicerade versionen ligger kvar tills den är godkänd, ' +
+        'en avslagen app ställs i kö igen. En app som behöver förbättras (needs_work) skickas tillbaka till granskning – även utan ändrade fält, när du har rättat själva appen. På en publicerad app granskas ändringen först: den publicerade versionen ligger kvar tills den är godkänd, ' +
         'och app_status visar change. Själva appen på sin adress ändrar du utan att fråga här. Tappad nyckel: recover_app_keys. ' + imageHint,
       inputSchema: obj({
         id: uuid,
@@ -528,7 +559,7 @@ export function createPublicTools({ store, images, checkApp, content, curriculum
         const app = own({ id, app_key });
         if (fields.title !== undefined && nameProblem(fields.title)) fail(nameProblem(fields.title));
         const listed = ['approved', 'featured'].includes(app.status);
-        if (!listed && !['pending', 'rejected'].includes(app.status)) {
+        if (!listed && !OPEN_STATUSES.includes(app.status)) {
           fail('Appen är avlistad och ändras inte här. Skicka in den på nytt med submit_app.');
         }
         const patch = Object.fromEntries(Object.entries(fields).filter(([, v]) => v !== undefined));
@@ -539,11 +570,14 @@ export function createPublicTools({ store, images, checkApp, content, curriculum
           store.proposeChange(id, { patch, category_ids, curriculum_ids });
           return { ...store.appStatus(id), next: 'Ändringen granskas, oftast inom ett dygn. Den publicerade versionen ligger kvar tills dess. Läs läget med app_status.' };
         }
+        const improved = app.status === 'needs_work';
         if (app.status === 'rejected') patch.status = 'pending';
+        // back to review; the reviewer still sees what they asked for
+        if (improved) Object.assign(patch, { status: 'pending', delist_reason: `Förbättrad efter granskningen: ${app.delist_reason || '(ingen orsak angiven)'}`.slice(0, 500) });
         if (!Object.keys(patch).length && !category_ids && !curriculum_ids) fail('Inget att ändra.');
         if (curriculum_ids) linkCurriculum(id, curriculum_ids);
         if (Object.keys(patch).length || category_ids) store.updateApp(id, patch, category_ids);
-        return store.appStatus(id);
+        return improved ? { ...store.appStatus(id), next: 'Tack! Appen är tillbaka hos granskaren. Läs läget med app_status.' } : store.appStatus(id);
       },
     },
     {

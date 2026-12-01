@@ -143,7 +143,8 @@ export function createTools({ store, images, checkApp, journey }) {
       name: 'update_app',
       title: 'Uppdatera app',
       description:
-        'Uppdatera en app: innehåll, status (approved = godkänn, rejected = avslå, featured = utvald, delisted = avlista), ' +
+        'Uppdatera en app: innehåll, status (approved = godkänn, rejected = avslå, featured = utvald, delisted = avlista, ' +
+        'needs_work = behöver förbättras – hellre request_improvements), ' +
         'utvald-flagga och kategorier. När ett tips godkänns för första gången får tipsaren (om e-posten är bekräftad) ett mejl. ' +
         'En app som ligger på Shipholm (<namn>.shipholm.dev) får adressen <namn>.skolappar.org när den godkänns och lämnar tillbaka den när den avlistas; ' +
         'svaret har då address: {url, changed, note}. note säger varför en adress inte kunde ges.',
@@ -190,6 +191,25 @@ export function createTools({ store, images, checkApp, journey }) {
         if (!store.getApp(id, { admin: true })) return fail('Appen hittades inte.');
         const { url } = await images.download(image_url);
         return store.updateApp(id, { image_url: url });
+      },
+    },
+    {
+      name: 'request_improvements',
+      title: 'Be om förbättringar',
+      description:
+        'Granskning: appen är nästan där men brister i något skaparens agent kan rätta (Kottens hörn, för svår nivå 1, text som inte går att läsa, ' +
+        'trasig knapp, inget ljud av, saknad kortbild …). Appen får status needs_work och syns inte i katalogen; en publicerad app tas ur katalogen. ' +
+        'reason är det skaparens agent läser i app_status, check_app och my_apps, och skaparen får det i ett mejl (bekräftad adress): ' +
+        'skriv konkret vad som ska bli bättre och var, i punkter, på svenska, vänligt. När agenten har rättat och anropat update_my_app ' +
+        'ligger appen bland de väntande igen, med "Förbättrad efter granskningen: …" som reason. Avslå (rejected) bara det som inte hör hemma i katalogen alls.',
+      inputSchema: obj({ id: uuid, reason: { type: 'string', minLength: 10, maxLength: 500 } }, ['id', 'reason']),
+      annotations: RW,
+      handler: async ({ id, reason }) => {
+        const app = store.getApp(id, { admin: true }) ?? fail('Appen hittades inte.');
+        const out = store.updateApp(id, { status: 'needs_work', delist_reason: reason.trim() });
+        // a listed app on Shipholm gives its skolappar address back, as when it is delisted
+        const address = app.status === 'approved' || app.status === 'featured' ? await store.syncAddress(id) : undefined;
+        return { ...store.appStatus(id), ...(address ? { address } : {}), mail: out.app.submitter_email && out.app.email_confirmed ? 'skickas' : 'ingen bekräftad adress – inget mejl' };
       },
     },
     {
@@ -689,7 +709,8 @@ export function createMcpHandler({ store, images, checkApp, journey, content, cu
             serverInfo: { name: 'skolappar', title: ctx.role === 'admin' ? 'Skolappar admin' : 'Skolappar', version: '1.1.0' },
             instructions: ctx.role === 'admin'
               ? 'Administrera skolappar.org: granska tips (list_submissions) och ändringar av publicerade appar (list_changes, review_change), prova appen, sätt kategorier och bild, ' +
-                'godkänn (update_app status approved, bara när e-postadressen är bekräftad) eller avslå (rejected). ' +
+                'godkänn (update_app status approved, bara när e-postadressen är bekräftad), be om förbättringar (request_improvements: brister skaparens agent kan rätta – ' +
+                'det vanliga när en app inte är tillräckligt bra än) eller avslå (rejected: hör inte hemma i katalogen). ' +
                 'Hantera även idéer, resurser, kategorier och inställningar. Veckans spelraket på startsidan väljs med set_setting weekly_app_id (en publicerad apps id; tom sträng döljer platsen) – ' +
                 'helst en app där barnen stannar enligt in_app i app_stats (andel klara omgångar, minuter per besök). ' +
                 'Artiklar (resurser, Markdown): läs med get_resource, ändra delar med edit_resource (exakt text eller ett helt avsnitt), skapa eller ändra titel och publicering med upsert_resource; ' +

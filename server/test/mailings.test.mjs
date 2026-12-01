@@ -20,8 +20,8 @@ function fakeMail() {
 /** Days from now at 10:00 UTC (11:00 or 12:00 in Stockholm, inside the sending hours). */
 const daysOn = (d) => { const t = new Date(Date.now() + d * 86400000); t.setUTCHours(10, 0, 0, 0); return t; };
 
-test('the templates: five, in order, each with a subject; placeholders filled, empty ones take their space along', () => {
-  assert.deepEqual(MAILINGS.map((m) => m.id), ['godkand', 'en-vecka', 'en-manad', 'villkor', 'nyheter']);
+test('the templates: six, in order, each with a subject; placeholders filled, empty ones take their space along', () => {
+  assert.deepEqual(MAILINGS.map((m) => m.id), ['forbattras', 'godkand', 'en-vecka', 'en-manad', 'villkor', 'nyheter']);
   for (const m of MAILINGS) assert.ok(m.subject && m.body && m.schedule, m.id);
   assert.deepEqual(render({ subject: 'Om {{app}}', body: 'Hej {{namn}}! {{okand}}' }, { app: 'Klockjakten', namn: '' }), { subject: 'Om Klockjakten', text: 'Hej! {{okand}}' });
   assert.equal(appsPhrase(['A']), 'appen A');
@@ -165,7 +165,7 @@ describe('mails to makers', () => {
     assert.match(dry.example.text, /appen Klockjakten/);
     const preview = (await call(admin, 'preview_mailing', { kind: 'en-vecka', app_id: other })).data;
     assert.equal(preview.subject, 'En vecka med Ordjakten');
-    assert.equal((await call(admin, 'list_mailings', {})).data.templates.length, 5);
+    assert.equal((await call(admin, 'list_mailings', {})).data.templates.length, 6);
     const open = await pub('POST', '/mcp', { jsonrpc: '2.0', id: ++n, method: 'tools/call', params: { name: 'list_mailings', arguments: {} } });
     assert.ok(open.json.error || open.json.result?.isError, 'admin only');
   });
