@@ -893,6 +893,13 @@ describe('the open MCP: an agent submits an app and follows it', () => {
     assert.equal((await order())[0], APP2);
     const listed = (await call(pub, 'list_apps', {})).data;
     assert.equal(listed[0].id, APP2, 'list_apps uses the same order');
+    // APP1 (lifted by us) reports far more finished rounds than started ones: that is a snippet that
+    // never says round_start, not children who finish everything – it counts as neutral, not perfect
+    const odd = [];
+    for (let i = 0; i < 6; i++) odd.push({ e: 'round_start' });
+    for (let i = 0; i < 30; i++) odd.push({ e: 'round_done', v: 100 });
+    await pub('POST', '/api/events', JSON.stringify({ events: odd }), { 'Content-Type': 'text/plain', Origin: 'https://plus.example' });
+    assert.equal((await order())[0], APP2);
   });
 
   test('a waiting app is withdrawn for good, and submissions share the form\'s rate limit', async () => {
