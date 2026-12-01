@@ -26,3 +26,8 @@
 - [ ] En väg för föräldern (2026-11-26): Studio → "Dela på Skolappar" som huvudvägen, agentvägen som avancerad. Utåt talar vi om Skolappar; Shipholm, Ship credits, app_key och intyg ligger under ytan.
 - [ ] Mät det som räknas för båda sidor (2026-11-26): nya skapare per vecka och spelade omgångar per app (kodsnutten har dem), i stället för bara antal appar och klick.
 - [ ] Ett tak för kostnaden (2026-11-26, Shipholm): AI för alla appar, uppläsning och bilder betalas från samma GarageAI-konto – ett tak och larm per dag för hela plattformen, inte bara per konto, innan målet 5000 appar.
+- [ ] Barnets tumme (2026-12-01): när barnet trycker på Kotten för att gå hem frågar Kotten en gång "Gillade du appen?" med 👍 / 👎 och "hoppa över". Inspelad replik, ingen text behövs. Bara efter minst en minuts spel och en gång per app och enhet. Anonymt: räknas per app och dag som kodsnutten, med ett tak per enhet. 👍 kopplas till de hjärtan som redan finns (syns på kortet). 👎 syns bara för skaparen, i veckobrevet och app_stats, och väger lite i startsidans ordning. Titta först i slutet av första veckan på vad besök och speltid säger.
+- [ ] "Dina appar" (2026-12-01): de senaste apparna barnet spelat på enheten, högst upp på startsidan, sparade lokalt, så att de minsta hittar tillbaka utan att söka.
+- [ ] Kotten firar milstolpar (2026-12-01): "Du har spelat 10 appar! 🌟", lokalt på enheten – gamification för hela katalogen.
+- [ ] Katalogen i delar (2026-12-01): startsidan hämtar alla appar i ett anrop och visar fler när man scrollar. Vid omkring 1000 appar: hämta i delar (sidor) från /api/apps.
+- [ ] Shipholms 502 vid publicering (2026-11-30): publish_site svarade en gång 502 när skolappar startade om; andra försöket gick. Se om det upprepas.
