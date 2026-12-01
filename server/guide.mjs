@@ -215,7 +215,7 @@ Exempel på hela upplägget (stationer, stjärnor, quiz): Vågjakten och pH-labb
   {
     id: 'presentation',
     title: 'Presentation i katalogen',
-    body: `- **Namn**: två till fyra ord som säger vad appen är, till exempel "Klockjakten" eller "Tiokamrater med roboten".
+    body: `- **Namn**: ett eller två ord som säger vad appen är, **högst 20 tecken** så att det får plats på kortet – till exempel "Klockjakten", "Bråkpizzan" eller "Satsskogen". En serie som "Kotten och …" eller "… med Kotten" får vara 24. **Ingen undertitel efter tankstreck**: "Satsskogen – hitta predikat, subjekt …" klipps av på kortet. Det som förklarar namnet hör hemma i den korta beskrivningen. \`submit_app\` säger till om namnet är för långt.
 - **Kort beskrivning**: en eller två meningar om vad man övar på och hur.
 - **Lång beskrivning** (valfri): hur appen fungerar, för vilken ålder, och vad i Lgr22 den tränar.
 - **Kategorier**: exakt ett ämne, en årskurs och en typ, gärna även enhet. Utan dem syns appen inte i filtren.
