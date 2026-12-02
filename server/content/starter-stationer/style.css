@@ -52,5 +52,14 @@ h2 { margin:0; font-size:1.7em; color:var(--brand); }
 .big button { flex:1; min-height:72px; font-size:1.3em; }
 .result-kotten { width:7em; height:auto; }
 
+/* The start screen's adult part (guide section startskarm): quiet, closed until someone opens it */
+.facts { margin-top: 0.75rem; font-size: 0.9rem; opacity: 0.75; text-align: center; }
+.adult { margin: 1.25rem auto 0; max-width: 40rem; text-align: left; background: #fff; border-radius: 14px; padding: 0.75rem 1rem; box-shadow: 0 1px 4px rgba(0,0,0,.08); font-size: 0.9rem; line-height: 1.45; }
+.adult summary { cursor: pointer; font-weight: 600; min-height: 44px; display: flex; align-items: center; gap: 0.5em; list-style: none; }
+.adult summary::-webkit-details-marker { display: none; }
+.adult summary::before { content: '▸'; transition: transform 0.2s; }
+.adult[open] summary::before { transform: rotate(90deg); }
+.adult p { margin: 0.5rem 0; }
+
 /* the revision on the start screen: there to be found, not to be read */
 .version { margin-top: 1.25rem; font-size: 0.8rem; opacity: 0.6; text-align: center; }

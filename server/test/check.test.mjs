@@ -26,7 +26,8 @@ const GOOD = `<!doctype html><html lang="sv"><head><meta charset="utf-8"><title>
 <link rel="icon" href="/icon.png"><link rel="manifest" href="/app.webmanifest">
 <meta name="skolappar:version" content="3"><meta name="skolappar:updated" content="2026-12-02">
 <link rel="stylesheet" href="/app.css"><script type="module" src="/app.js"></script>
-<script src="https://www.skolappar.com/kotten.js" defer></script></head><body><div id="root"></div></body></html>`;
+<script src="https://www.skolappar.com/kotten.js" defer></script></head><body><div id="root"></div>
+<details><summary>För dig som är vuxen</summary><p>Lgr22 …</p></details></body></html>`;
 
 const status = (result, id) => result.checks.find((c) => c.id === id)?.status;
 
@@ -63,6 +64,20 @@ describe('check_app', () => {
     assert.match(bad.checks.find((c) => c.id === 'version').message, /ÅÅÅÅ-MM-DD/);
     const ok = await run('<meta name="skolappar:version" content="2"><meta name="skolappar:updated" content="2026-12-02">');
     assert.equal(status(ok, 'version'), 'ok');
+  });
+
+  test('the start screen\'s part for the adult: found in the page or its code, a warning when missing', async () => {
+    const run = (body, js = '') => createChecker({ fetchPage: fakeWeb({
+      'https://a.example/': { body },
+      'https://a.example/app.css': { type: 'text/css', body: '.board{touch-action:manipulation}' },
+      'https://a.example/app.js': { type: 'text/javascript', body: js },
+    }) })('https://a.example/');
+    const none = await run(GOOD.replace(/<details>[\s\S]*<\/details>/, ''));
+    assert.equal(status(none, 'adult'), 'warn');
+    assert.equal(none.checks.find((c) => c.id === 'adult').guide_section, 'startskarm');
+    assert.equal(none.passed, true, 'a warning, not a failure');
+    const built = await run(GOOD.replace(/<details>[\s\S]*<\/details>/, ''), 'h("summary",null,"För dig som är vuxen")');
+    assert.equal(status(built, 'adult'), 'ok', 'an app that renders it from its script');
   });
 
   test('what the app uses the internet for is read from its code – for the card, nothing to declare', async () => {

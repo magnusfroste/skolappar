@@ -117,6 +117,29 @@ export const GUIDE_SECTIONS = [
 Exempel på hela upplägget (stationer, stjärnor, quiz): Vågjakten och pH-labbet (åk 7–9), Bråkpizzan och Färghjulet (åk 4–6), och apparna "Kotten och …" för de yngsta.`,
   },
   {
+    id: 'startskarm',
+    title: 'Startskärmen: för barnet och för den vuxna',
+    body: `Appen börjar alltid på en startskärm – aldrig direkt i spelet. Det extra trycket gör inget, och alla appar på skolappar.org börjar likadant. Skärmen har två läsare: barnet, som vill spela, och den vuxna, som vill veta vad appen tränar. Du som skapar appen skriver båda delarna – Skolappar granskar.
+
+**Uppifrån och ner**
+1. **Namnet** och **en mening** på barnets språk om vad man gör.
+2. **Spela** – eller stationerna för åk 4–9.
+3. **En rad** med årskurs, ämne och tid: "Åk 7–9, biologi. En runda tar ungefär fem minuter."
+4. **"För dig som är vuxen"** längst ner, **hopfälld** som standard (\`<details>\` med \`<summary>För dig som är vuxen</summary>\`) så att skärmen är lugn för barnet. För åk 7–9 får den gärna vara utfälld.
+5. **Versionen** under rutan, synlig även när den är hopfälld: "Version 2 · uppdaterad 2026-12-02" (avsnittet \`teknik\`).
+
+**I rutan, alltid i den här ordningen**
+- **Lgr22:** koden och citatet ur det centrala innehållet, till exempel BI.7-9.1.2 "Några gentekniska metoder samt möjligheter, risker och etiska frågor kopplade till genteknik." (\`get_curriculum\`).
+- **Vad appen tränar:** två till fyra meningar – nivåerna och vad varje nivå övar.
+- **Hur den fungerar:** fungerar med ljudet avstängt? Vad händer vid fel svar?
+- **Källor** för fakta som inte är allmänt kända.
+- **Credits:** röster, bilder och typsnitt med den licens som kräver att de nämns (till exempel rösten omni). De står här – inte på startskärmen, där de stör barnet.
+- **"Inga konton, ingen reklam, inga uppgifter om barn."**
+- **Versionen** igen som sista rad.
+
+Exempel: Gentekniken (gentekniken.skolappar.org). Båda startmallarna har upplägget färdigt – fyll i texten. \`check_app\` säger till om rutan eller versionen saknas.`,
+  },
+  {
     id: 'teknik',
     title: 'Teknik',
     body: `- En **egen adress med https** som fungerar när man öppnar den direkt – inte en förhandsvisning som kräver inloggning hos byggverktyget.
@@ -127,7 +150,7 @@ Exempel på hela upplägget (stationer, stjärnor, quiz): Vågjakten och pH-labb
 - Tål dålig uppkoppling: när appen väl är laddad ska den inte behöva nätet för att fungera.
 - Publicerar du appen på Shipholm (verktyget publish_site) blir den installerbar och fungerar utan nät av sig själv: Shipholm lägger till det som behövs. Ge den en \`<title>\` och en ikon (\`icon-512.png\`, \`apple-touch-icon.png\` eller \`favicon.svg\`).
 - Typsnitt, bilder och ljud ska vara dina egna eller fria att använda (se avsnittet om fria bilder, ljud och typsnitt). Lägg dem i appen i stället för att hämta dem från andra webbplatser.
-- **Version och datum på varje app.** Startskärmen visar diskret längst ner vilken version barnet har framför sig, till exempel "Version 2 · uppdaterad 2026-12-02", och sidans \`<head>\` säger samma sak: \`<meta name="skolappar:version" content="2">\` och \`<meta name="skolappar:updated" content="2026-12-02">\`. Höj numret och datumet vid varje ändring som går ut – då ser föräldern, läraren och granskaren direkt om det är den nya versionen, och \`check_app\` läser raderna. Ha dem på ett ställe i koden så att de ändras tillsammans.
+- **Version och datum på varje app.** Startskärmen (avsnittet \`startskarm\`) visar diskret längst ner vilken version barnet har framför sig, till exempel "Version 2 · uppdaterad 2026-12-02", och sidans \`<head>\` säger samma sak: \`<meta name="skolappar:version" content="2">\` och \`<meta name="skolappar:updated" content="2026-12-02">\`. Höj numret och datumet vid varje ändring som går ut – då ser föräldern, läraren och granskaren direkt om det är den nya versionen, och \`check_app\` läser raderna. Ha dem på ett ställe i koden så att de ändras tillsammans.
 - Prova på en riktig iPad eller i webbläsarens enhetsläge (1024 × 768 och 768 × 1024) innan du skickar in.`,
   },
   {
@@ -257,6 +280,7 @@ Exempel på hela upplägget (stationer, stjärnor, quiz): Vågjakten och pH-labb
 - Allt som läses upp är inspelat (rösten omni eller nst) – ingen \`speechSynthesis\` i koden.
 - AI och uppläsning visar ett vänligt besked om de inte svarar.
 - Sidan har titel, ikon och rätt viewport.
+- Startskärmen följer avsnittet \`startskarm\`: namn, en mening, Spela, raden med årskurs och tid, "För dig som är vuxen" (hopfälld) med Lgr22, vad appen tränar, hur den fungerar, källor, credits och versionen.
 - Startskärmen visar "Version N · uppdaterad ÅÅÅÅ-MM-DD", och \`skolappar:version\` och \`skolappar:updated\` står i \`<head>\` – höjda vid varje ändring.
 - Utseendet följer avsnittet \`utseende\`: ljust och lugnt, stora knappar, ett resultat med stjärnor på slutet – och Kotten som figur bara för de yngsta.
 - Namn, beskrivning, ämne, årskurs, typ och kortbild är klara.
