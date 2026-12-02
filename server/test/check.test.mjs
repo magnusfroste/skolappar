@@ -24,6 +24,7 @@ function fakeWeb(pages) {
 const GOOD = `<!doctype html><html lang="sv"><head><meta charset="utf-8"><title>Klockjakten</title>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <link rel="icon" href="/icon.png"><link rel="manifest" href="/app.webmanifest">
+<meta name="skolappar:version" content="3"><meta name="skolappar:updated" content="2026-12-02">
 <link rel="stylesheet" href="/app.css"><script type="module" src="/app.js"></script>
 <script src="https://www.skolappar.com/kotten.js" defer></script></head><body><div id="root"></div></body></html>`;
 
@@ -41,8 +42,27 @@ describe('check_app', () => {
     assert.equal(r.failed, 0);
     assert.equal(r.warnings, 0);
     assert.equal(r.title, 'Klockjakten');
+    assert.deepEqual([r.version, r.updated], ['3', '2026-12-02']);
     assert.ok(r.not_checked.length >= 3);
     assert.ok(r.checks.every((c) => c.guide_section));
+  });
+
+  test('the revision: read from skolappar:version and skolappar:updated, a warning when missing or malformed', async () => {
+    const run = (head) => createChecker({ fetchPage: fakeWeb({
+      'https://v.example/': { body: GOOD.replace(/<meta name="skolappar:version"[^>]*><meta name="skolappar:updated"[^>]*>/, head) },
+      'https://v.example/app.css': { type: 'text/css', body: '.board{touch-action:manipulation}' },
+      'https://v.example/app.js': { type: 'text/javascript', body: '' },
+    }) })('https://v.example/');
+    const none = await run('');
+    assert.equal(status(none, 'version'), 'warn');
+    assert.match(none.checks.find((c) => c.id === 'version').message, /skolappar:version/);
+    assert.equal(none.passed, true, 'a warning, not a failure');
+    assert.deepEqual([none.version, none.updated], [null, null]);
+    const bad = await run('<meta name="skolappar:version" content="2"><meta name="skolappar:updated" content="2 dec">');
+    assert.equal(status(bad, 'version'), 'warn');
+    assert.match(bad.checks.find((c) => c.id === 'version').message, /ÅÅÅÅ-MM-DD/);
+    const ok = await run('<meta name="skolappar:version" content="2"><meta name="skolappar:updated" content="2026-12-02">');
+    assert.equal(status(ok, 'version'), 'ok');
   });
 
   test('what the app uses the internet for is read from its code – for the card, nothing to declare', async () => {

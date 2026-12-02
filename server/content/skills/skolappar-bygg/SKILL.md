@@ -53,7 +53,11 @@ innehåll ligger på `https://www.skolappar.org/guide.md` och `https://www.skola
 11. **Kontrollera Kottens hörn** (se nedan) i 1024 × 768, 768 × 1024 och 390 × 844, på varje skärm i
     appen (start, spel, slut). Hörnet ska vara helt tomt, inte bara fritt från knappar. Mät – ögat
     missar en rubrik som bara hamnar i hörnet på mobil.
-12. **Gå igenom checklistan** (`get_guide` med `section: "checklista"`).
+12. **Visa versionen**: startskärmen visar diskret längst ner "Version 1 · uppdaterad 2026-12-02", och
+    `<head>` har `<meta name="skolappar:version" content="1">` och `<meta name="skolappar:updated" content="2026-12-02">`
+    (startmallarna har dem). **Höj numret och datumet vid varje ändring som går ut** – då ser alla att
+    det är den nya versionen, och `check_app` läser raderna. Guidens avsnitt `teknik`.
+13. **Gå igenom checklistan** (`get_guide` med `section: "checklista"`).
 
 ## Kontrollera Kottens hörn
 
@@ -136,6 +140,7 @@ ritar Kottens yta och listar allt som syns i den:
 - En knapp för AI eller uppläsning gör ingenting när tjänsten inte svarar. Säg det vänligt.
 - Webbläsarens talsyntes ligger kvar bredvid de inspelade filerna – då låter appen dubbelt eller byter
   röst. Ersätt den helt.
+- En ändring gick ut men versionen står kvar – höj `skolappar:version` och datumet varje gång.
 - Appen gör fem saker. Gör en, och gör den bra.
 
 När appen är klar: använd skillen `skolappar-publicera`.
