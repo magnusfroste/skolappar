@@ -42,6 +42,8 @@ body {
 
 .screen { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: calc(var(--unit) * 1.2); text-align: center; min-height: 0; }
 .screen[hidden] { display: none; }
+/* the start screen grows with "För dig som är vuxen" opened: it scrolls (never clipped under the bar), and stays centred while it fits */
+#start { overflow-y: auto; justify-content: safe center; padding-bottom: calc(var(--unit) * 1.5); }
 h1, h2 { margin: 0; font-size: 2.6em; line-height: 1.1; }
 .lead { margin: 0; font-size: 1.3em; max-width: 24em; }
 .stars { margin: 0; font-size: 1.5em; min-height: 1.4em; }
@@ -81,6 +83,15 @@ button:focus-visible { outline: 0.2em solid var(--brand-light); outline-offset: 
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
 
 .credit { font-size: 0.65em; opacity: 0.6; max-width: 40em; margin-top: auto; }
+
+/* The start screen's adult part (guide section startskarm): quiet, closed until someone opens it */
+.facts { margin-top: 0.75rem; font-size: 0.9rem; opacity: 0.75; text-align: center; }
+.adult { margin: 1.25rem auto 0; max-width: 40rem; text-align: left; background: #fff; border-radius: 14px; padding: 0.75rem 1rem; box-shadow: 0 1px 4px rgba(0,0,0,.08); font-size: 0.9rem; line-height: 1.45; }
+.adult summary { cursor: pointer; font-weight: 600; min-height: 44px; display: flex; align-items: center; gap: 0.5em; list-style: none; }
+.adult summary::-webkit-details-marker { display: none; }
+.adult summary::before { content: '▸'; transition: transform 0.2s; }
+.adult[open] summary::before { transform: rotate(90deg); }
+.adult p { margin: 0.5rem 0; }
 
 /* the revision on the start screen: there to be found, not to be read */
 .version { margin-top: 1.25rem; font-size: 0.8rem; opacity: 0.6; text-align: center; }

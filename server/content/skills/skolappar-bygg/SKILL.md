@@ -53,11 +53,15 @@ innehåll ligger på `https://www.skolappar.org/guide.md` och `https://www.skola
 11. **Kontrollera Kottens hörn** (se nedan) i 1024 × 768, 768 × 1024 och 390 × 844, på varje skärm i
     appen (start, spel, slut). Hörnet ska vara helt tomt, inte bara fritt från knappar. Mät – ögat
     missar en rubrik som bara hamnar i hörnet på mobil.
-12. **Visa versionen**: startskärmen visar diskret längst ner "Version 1 · uppdaterad 2026-12-02", och
+12. **Startskärmen** (guidens avsnitt `startskarm`, exemplet Gentekniken): namn, en mening för barnet,
+    Spela, en rad med årskurs, ämne och tid, och längst ner en hopfälld "För dig som är vuxen" med Lgr22
+    (kod och citat), vad appen tränar, hur den fungerar, källor, credits och versionen. Credits står där –
+    inte på startskärmen. Du skriver innehållet; Skolappar granskar.
+13. **Visa versionen**: startskärmen visar diskret längst ner "Version 1 · uppdaterad 2026-12-02", och
     `<head>` har `<meta name="skolappar:version" content="1">` och `<meta name="skolappar:updated" content="2026-12-02">`
     (startmallarna har dem). **Höj numret och datumet vid varje ändring som går ut** – då ser alla att
     det är den nya versionen, och `check_app` läser raderna. Guidens avsnitt `teknik`.
-13. **Gå igenom checklistan** (`get_guide` med `section: "checklista"`).
+14. **Gå igenom checklistan** (`get_guide` med `section: "checklista"`).
 
 ## Kontrollera Kottens hörn
 

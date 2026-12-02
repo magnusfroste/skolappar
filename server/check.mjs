@@ -184,6 +184,10 @@ export function createChecker({ fetchPage, now = () => Date.now() }) {
     else if (version || updatedRaw) add('version', 'warn', `${version ? '' : 'skolappar:version saknas. '}${updated ? '' : updatedRaw ? `skolappar:updated är "${updatedRaw}" – skriv datumet som ÅÅÅÅ-MM-DD. ` : 'skolappar:updated saknas. '}Startskärmen visar "Version 2 · uppdaterad 2026-12-02".`, 'teknik');
     else add('version', 'warn', 'Appen säger inte vilken version den är. Lägg <meta name="skolappar:version" content="1"> och <meta name="skolappar:updated" content="ÅÅÅÅ-MM-DD"> i <head> och visa "Version 1 · uppdaterad …" på startskärmen; höj båda vid varje ändring.', 'teknik');
 
+    // the start screen's part for the adult (guide section startskarm): Lgr22, what the app trains, sources, credits
+    if (/för dig som är vuxen/i.test(text)) add('adult', 'ok', 'Startskärmen har "För dig som är vuxen".', 'startskarm');
+    else add('adult', 'warn', 'Hittade ingen "För dig som är vuxen" på startskärmen. Lägg den längst ner, hopfälld (<details><summary>För dig som är vuxen</summary>…), med Lgr22, vad appen tränar, hur den fungerar, källor, credits och versionen.', 'startskarm');
+
     const needs = Object.keys(NEEDS_INTERNET).filter((k) => NEEDS_INTERNET[k].patterns.some((p) => text.includes(p)));
     if (needs.length) {
       add('needs_internet', 'ok', `Appen använder ${needsPhrase(needs)} över nätet. Katalogen visar det på kortet ("Använder internet för ${needsPhrase(needs)}") – inget att fylla i. ` +
