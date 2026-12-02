@@ -28,6 +28,8 @@ innehåll ligger på `https://www.skolappar.org/guide.md` och `https://www.skola
    stjärnor uppe till höger, direkt återkoppling och ett resultat – gärna ett quiz – på slutet.
    Kotten som figur för förskola–åk 3 (bilderna med `get_kotten` – rita ingen egen), nedtonad för åk 4–6,
    ingen figur för åk 7–9.
+   Enkel grafik i block går bra, men **varje sak som ritas ska kännas igen** och se ut som det den heter
+   i appen: formen, den typiska färgen och en eller två detaljer (borsten på tandborsten, hjulen på bussen).
 6. **Lägg in kodsnutten** (startmallen har den): en rad `<script src="https://www.skolappar.org/kotten.js" defer>`
    och `skolappar.event('level', n)` när barnet når en nivå, `skolappar.event('round_start')` och `skolappar.event('round_done', procent)` runt en omgång.
    Då visar `app_stats` hur långt barnen kommer och var de slutar – anonymt. Guidens avsnitt `kodsnutten`.
@@ -136,6 +138,8 @@ ritar Kottens yta och listar allt som syns i den:
 - Något där Kotten sitter – en rubrik, en logga, en stapel eller en knapp. På skolappar.org flyter
   Kotten, Skolappars hemknapp, uppe till vänster ovanpå appen. De 80 × 80 px där ska vara helt tomma –
   hörnet går inte att byta.
+- En ritad sak går inte att känna igen, eller ser ut som något annat än den heter – en "tandborste" som
+  är en tand, en "anka" som är ett träd. Titta på varje sak med barnets ögon.
 - Sidan zoomar vid dubbeltryck (`touch-action: manipulation` saknas).
 - Text på engelska, eller å, ä och ö som blivit fel.
 - Ett analysskript följde med från byggverktyget. Ta bort det: ingenting om barnet får lämna enheten.

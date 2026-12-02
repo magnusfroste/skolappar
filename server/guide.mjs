@@ -106,6 +106,7 @@ export const GUIDE_SECTIONS = [
 - **En omgång slutar med ett resultat:** stjärnor, "X av Y rätt" och knapparna Spela igen och Tillbaka.
 - **Lagom spel:** stjärnor, "🔥 3 i rad", en egen rekordtid att slå, en samling som växer. Ingen topplista mot andra barn, inga köp, inga belöningar som låses upp med pengar.
 - **Ett quiz eller en utmaning på slutet** passar nästan alla appar: först utforska, sedan visa vad man kan.
+- **Det som ritas ska kännas igen.** Enkel grafik i block och platta former är bra – men varje sak ska se ut som det den heter i appen. Ge den det som gör den igenkännlig: formen, den typiska färgen och en eller två detaljer (borsten på tandborsten, handtaget på hinken, hjulen på bussen). Stämmer inte bilden med ordet barnet hör eller läser – en "tandborste" som ser ut som en tand – lär sig barnet fel. Titta på varje sak med barnets ögon: ser en femåring direkt vad det är?
 
 **Kotten efter ålder** – Kotten är Skolappars figur, en glad brun kotte med stora gröna ögon:
 - **Förskola – åk 3:** Kotten får gärna vara med som figur – visar vägen, hejar och läser upp (rösten \`omni\`, avsnittet \`resurser\`). Flera appar heter "Kotten och …". Rita Kotten så att den känns igen: en brun kotte med fjäll, stora gröna ögon, rosa kinder och små armar.
@@ -282,6 +283,7 @@ Exempel: Gentekniken (gentekniken.skolappar.org). Båda startmallarna har upplä
 - Sidan har titel, ikon och rätt viewport.
 - Startskärmen följer avsnittet \`startskarm\`: namn, en mening, Spela, raden med årskurs och tid, "För dig som är vuxen" (hopfälld) med Lgr22, vad appen tränar, hur den fungerar, källor, credits och versionen.
 - Startskärmen visar "Version N · uppdaterad ÅÅÅÅ-MM-DD", och \`skolappar:version\` och \`skolappar:updated\` står i \`<head>\` – höjda vid varje ändring.
+- Varje sak som ritas känns igen av ett barn i den åldern och ser ut som det den heter i appen (avsnittet \`utseende\`).
 - Utseendet följer avsnittet \`utseende\`: ljust och lugnt, stora knappar, ett resultat med stjärnor på slutet – och Kotten som figur bara för de yngsta.
 - Namn, beskrivning, ämne, årskurs, typ och kortbild är klara.
 - Appen är kopplad till en till tre punkter i Lgr22, och beskrivningen säger hur den tränar dem.`,
