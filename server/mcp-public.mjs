@@ -47,8 +47,7 @@ export const PUBLIC_INSTRUCTIONS =
   'Du behöver ingen nyckel. Arbetsgången finns som skills (list_skills, get_skill) och färdiga startmallar med get_starter (variant grund för förskola–åk 3, stationer för åk 4–9). Kotten som bild: get_kotten. Läs get_guide INNAN du bygger: den säger vad en skolapp ska klara (iPad och touch, inget konto, ' +
   'svenska, återkoppling) och slutar med en checklista. ' +
   'Två saker som oftast blir fel: 1) Rösten är inspelad – Shipholms speak med rösten omni (visa dess attribution), eller POST api.shipholm.com/speak för text som skapas medan appen körs. ' +
-  'Ingen speechSynthesis, inte ens som reserv: saknas ljudet, visa texten och var tyst. 2) Kotten, Skolappars hemknapp, flyter uppe till vänster när appen spelas här: de 80 × 80 px närmast hörnet ska vara helt tomma på varje skärm – ingen rubrik, logga, text, bild eller knapp, bara bakgrund (skillen skolappar-bygg mäter det), ' +
-  'eller välj ett annat med <meta name="skolappar:kotten" content="top-right">. ' +
+  'Ingen speechSynthesis, inte ens som reserv: saknas ljudet, visa texten och var tyst. 2) Kotten, Skolappars hemknapp, flyter uppe till vänster när appen spelas här: de 80 × 80 px närmast hörnet ska vara helt tomma på varje skärm – ingen rubrik, logga, text, bild eller knapp, bara bakgrund (skillen skolappar-bygg mäter det). Hörnet går inte att byta: alla appar har hemknappen där. ' +
   'Utseendet (guidens avsnitt utseende): ljust och lugnt, stora rundade knappar, stjärnor och ett quiz eller en utmaning på slutet; Kotten som figur för förskola–åk 3, nedtonad för åk 4–6 och ingen figur för åk 7–9. ' +
   'Lägg in Skolappars kodsnutt (<script src="https://www.skolappar.org/kotten.js" defer></script>, guidens avsnitt kodsnutten) och rapportera ' +
   'omgångar och nivåer med skolappar.event – anonymt, så ser föräldern hur långt barnen kommer. ' +

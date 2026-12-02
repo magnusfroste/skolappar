@@ -12,8 +12,8 @@ interface AppPlayerProps {
 }
 
 // Where Kotten sits: a side and how far down (0 = top, 1 = bottom). Top left by default – out of the
-// thumbs' reach in games held with both hands; an app can ask for another corner, and where the child
-// drags Kotten is kept on the device for that app.
+// thumbs' reach in games held with both hands. Every app keeps that corner free (the guide); where the
+// child drags Kotten is kept on the device for that app. The `kotten` prop is no longer honoured.
 type Spot = { side: "left" | "right"; y: number };
 const MOVE = 8; // px: a press that moves further than this is a drag, never a "go home"
 const keyFor = (url: string) => { try { return `skolappar-kotten:${new URL(url).host}`; } catch { return "skolappar-kotten"; } };
@@ -34,13 +34,13 @@ function readSpot(url: string, corner?: KottenCorner | null): Spot {
 /**
  * Visar en extern app i helskärm inne på Skolappar. Appen får hela skärmen; hem kommer man med
  * Kotten, en flytande knapp (som iPhones gamla hemknapp) innanför skärmens säkra kanter (kamera,
- * notch, hemlinje). Uppe till vänster om appen inte bett om ett annat hörn. Tryck = hem. Dra =
+ * notch, hemlinje). Alltid uppe till vänster. Tryck = hem. Dra =
  * flytta Kotten längs kanten om den ligger i vägen (sparas för appen på enheten). Ingen "ny flik" –
  * ett barn på en iPad ska inte öppna fyrtio flikar.
  */
 export function AppPlayer({ url, title, onClose, kotten }: AppPlayerProps) {
   const stage = useRef<HTMLDivElement>(null);
-  const [spot, setSpot] = useState<Spot>(() => readSpot(url, kotten));
+  const [spot, setSpot] = useState<Spot>(() => readSpot(url, null));
   const [drag, setDrag] = useState<{ x: number; y: number } | null>(null);
   const press = useRef<{ x: number; y: number; moved: boolean } | null>(null);
 
