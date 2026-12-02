@@ -72,6 +72,24 @@ describe('an app on Shipholm gets <name>.skolappar.org while it is listed', () =
     assert.deepEqual([after.url, after.origin_url], ['https://klockjakten.shipholm.dev/', null]);
   });
 
+  test('an app the admin adds as listed gets its address at once; one added as pending waits', async () => {
+    const before = shipholm.calls.length;
+    const made = (await call(admin, 'create_app', { title: 'Magnetlabbet', description: 'Upptäck magnetism i åtta experiment.', url: 'https://magnetlabbet.shipholm.dev/' })).data;
+    assert.deepEqual(shipholm.calls.slice(before), [['grant_subdomain', { domain: 'magnetlabbet.skolappar.org', host: 'magnetlabbet.shipholm.dev' }]]);
+    assert.deepEqual(made.address, { url: 'https://magnetlabbet.skolappar.org/', changed: true, note: null });
+    assert.deepEqual([made.app.url, made.app.origin_url], ['https://magnetlabbet.skolappar.org/', 'https://magnetlabbet.shipholm.dev/']);
+
+    const waiting = (await call(admin, 'create_app', { title: 'Väntar', description: 'Granskas innan den listas.', url: 'https://vantar.shipholm.dev/', status: 'pending' })).data;
+    assert.equal(waiting.address, undefined);
+    assert.equal(waiting.app.url, 'https://vantar.shipholm.dev/');
+    assert.equal(shipholm.calls.length, before + 1, 'nothing given for an app that is not listed');
+
+    // the admin page's own route does the same
+    const rest = await admin('POST', '/api/admin/apps', { title: 'Kompassen', description: 'Hitta norr med kompassen.', url: 'https://kompassen.shipholm.dev/' });
+    assert.equal(rest.status, 201);
+    assert.equal(rest.json.app.url, 'https://kompassen.skolappar.org/');
+  });
+
   test('an app elsewhere keeps its own address, and a reserved name is not given', async () => {
     const before = shipholm.calls.length;
     const other = await submit('https://klockan.vercel.app/');
