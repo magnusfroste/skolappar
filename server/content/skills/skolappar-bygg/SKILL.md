@@ -65,9 +65,8 @@ innehåll ligger på `https://www.skolappar.org/guide.md` och `https://www.skola
 
 ## Kontrollera Kottens hörn
 
-Kotten är 56 px och sitter 12 px från kanten, innanför `env(safe-area-inset-*)`: uppe till vänster,
-eller i hörnet appen valt med `<meta name="skolappar:kotten" content="…">`. **De 80 × 80 px närmast
-hörnet ska vara helt tomma** – ingen rubrik, logga, text, bild, ikon, poäng, förloppsstapel eller knapp,
+Kotten är 56 px och sitter 12 px från kanten, innanför `env(safe-area-inset-*)`: alltid uppe till
+vänster – hörnet går inte att byta. **De 80 × 80 px närmast hörnet ska vara helt tomma** – ingen rubrik, logga, text, bild, ikon, poäng, förloppsstapel eller knapp,
 bara bakgrund. Det som ligger där hamnar under Kotten, också om det inte går att trycka på.
 
 Klistra in det här i webbläsarens konsol på varje skärm (start, spel, slut) och i varje storlek. Det
@@ -75,7 +74,7 @@ ritar Kottens yta och listar allt som syns i den:
 
 ```js
 (() => {
-  const corner = document.querySelector('meta[name="skolappar:kotten"]')?.content || 'top-left';
+  const corner = 'top-left';
   const W = innerWidth, H = innerHeight, Z = 80;
   const zx = corner.endsWith('right') ? W - Z : 0, zy = corner.startsWith('bottom') ? H - Z : 0;
   const inZone = (r) => r.width > 0 && r.height > 0 && r.right > zx && r.left < zx + Z && r.bottom > zy && r.top < zy + Z;
@@ -135,9 +134,8 @@ ritar Kottens yta och listar allt som syns i den:
 - Appen kräver inloggning eller ligger på en förhandsvisningsadress som bara byggaren kan öppna.
 - Knapparna är för små, eller något bygger på hover.
 - Något där Kotten sitter – en rubrik, en logga, en stapel eller en knapp. På skolappar.org flyter
-  Kotten, Skolappars hemknapp, uppe till vänster ovanpå appen. De 80 × 80 px där ska vara helt tomma,
-  eller välj ett annat hörn med
-  `<meta name="skolappar:kotten" content="top-right">` – aldrig där tummarna styr ett spel.
+  Kotten, Skolappars hemknapp, uppe till vänster ovanpå appen. De 80 × 80 px där ska vara helt tomma –
+  hörnet går inte att byta.
 - Sidan zoomar vid dubbeltryck (`touch-action: manipulation` saknas).
 - Text på engelska, eller å, ä och ö som blivit fel.
 - Ett analysskript följde med från byggverktyget. Ta bort det: ingenting om barnet får lämna enheten.

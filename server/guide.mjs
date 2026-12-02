@@ -42,7 +42,7 @@ export const GUIDE_SECTIONS = [
 - Håll innehållet innanför säkra kanter: \`viewport-fit=cover\` och \`env(safe-area-inset-*)\`.
 - Dra-och-släpp ska gå med fingret (pointer events), inte bara med mus. Markera inte text av misstag: \`user-select: none\` på spelytan.
 - Ljud startar först efter att barnet tryckt på något. Ha en tydlig knapp för ljud av och på.
-- **Kotten, Skolappars hemknapp:** när appen spelas på skolappar.org flyter Kotten ovanpå den – en halvgenomskinlig rund knapp som leder hem till katalogen, innanför skärmens säkra kanter (kamera, notch, hemlinje). Den sitter **uppe till vänster**, utanför tummarnas räckvidd. **De 80 × 80 px närmast hörnet (innanför de säkra kanterna) ska vara helt tomma** på varje skärm och i varje storlek – ingen rubrik, logga, text, bild, ikon, poäng, förloppsstapel eller knapp, bara bakgrund. Allt där hamnar under Kotten. Enklast är att ge överraden plats: \`padding-left: calc(88px + env(safe-area-inset-left))\` på raden högst upp, eller låt innehållet börja 80 px ner. Behöver appen det hörnet (en tillbaka-knapp, en meny, appens namn): välj ett annat med \`<meta name="skolappar:kotten" content="top-right">\` (\`top-left\`, \`top-right\`, \`bottom-left\`, \`bottom-right\`) – men inte ett hörn där tummarna styr ett spel. \`check_app\` läser raden, och barnet kan alltid dra Kotten till en annan plats.`,
+- **Kotten, Skolappars hemknapp:** när appen spelas på skolappar.org flyter Kotten ovanpå den – en halvgenomskinlig rund knapp som leder hem till katalogen, innanför skärmens säkra kanter (kamera, notch, hemlinje). Den sitter **uppe till vänster**, utanför tummarnas räckvidd. **De 80 × 80 px närmast hörnet (innanför de säkra kanterna) ska vara helt tomma** på varje skärm och i varje storlek – ingen rubrik, logga, text, bild, ikon, poäng, förloppsstapel eller knapp, bara bakgrund. Allt där hamnar under Kotten. Enklast är att ge överraden plats: \`padding-left: calc(88px + env(safe-area-inset-left))\` på raden högst upp, eller låt innehållet börja 80 px ner. Hörnet går inte att byta – alla appar har hemknappen uppe till vänster, så lägg appens egen tillbaka-knapp, meny och namn någon annanstans. Barnet kan dra Kotten till en annan plats.`,
   },
   {
     id: 'barnet',
@@ -269,7 +269,7 @@ Exempel: Gentekniken (gentekniken.skolappar.org). Båda startmallarna har upplä
     body: `- Appen öppnas på sin https-adress utan inloggning.
 - Den fungerar på iPad, liggande och stående, med bara fingret.
 - Alla knappar är minst 44 px och inget kräver hover eller dubbelklick.
-- Hörnet där Kotten sitter (uppe till vänster, eller det appen valt med \`skolappar:kotten\`) är helt tomt, 80 × 80 px: ingen text, bild eller knapp – mätt med kodsnutten i skillen skolappar-bygg på varje skärm.
+- Hörnet där Kotten sitter (alltid uppe till vänster) är helt tomt, 80 × 80 px: ingen text, bild eller knapp – mätt med kodsnutten i skillen skolappar-bygg på varje skärm.
 - Sidan zoomar inte vid dubbeltryck och rullar inte i sidled.
 - Ingen reklam, inga köp, inga länkar ut, ingen spårning.
 - Inget om barnet lämnar enheten (utom läsning som kontrolleras av Shipholms taligenkänning, och appen säger det).
