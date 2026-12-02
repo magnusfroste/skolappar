@@ -118,7 +118,7 @@ export function createTools({ store, images, checkApp, journey }) {
     {
       name: 'create_app',
       title: 'Skapa app',
-      description: 'Lägg till en ny app i galleriet (publiceras direkt som approved om inte status anges), valfritt med kategorier.',
+      description: 'Lägg till en ny app i galleriet (publiceras direkt som approved om inte status anges), valfritt med kategorier. En listad app som ligger på Shipholm (<namn>.shipholm.dev) får adressen <namn>.skolappar.org direkt; svaret har då address: {url, changed, note}.',
       inputSchema: obj({
         title: { type: 'string', minLength: 2, maxLength: 120 },
         description: { type: 'string', minLength: 5, maxLength: 500 },
@@ -136,7 +136,9 @@ export function createTools({ store, images, checkApp, journey }) {
           const { url } = await images.download(image_url);
           result.app = store.updateApp(result.app.id, { image_url: url }).app;
         }
-        return result;
+        // listed at once (the default): an app on Shipholm gets its skolappar address now, as at an approval
+        const address = await store.syncAddress(result.app.id);
+        return address?.changed || address?.note ? { ...result, app: store.getApp(result.app.id, { admin: true }), address } : result;
       },
     },
     {

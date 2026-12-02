@@ -445,7 +445,10 @@ export function createApp(config, { fetchImpl = globalThis.fetch, fetchOutside, 
     const body = check({ ...APP_PATCH, required: ['title', 'url'] }, await readJson(req));
     checkImageUrl(body.image_url);
     const { category_ids, ...fields } = body;
-    return { status: 201, body: store.createApp(fields, category_ids) };
+    const created = store.createApp(fields, category_ids);
+    // listed at once: an app on Shipholm gets its skolappar address now, as at an approval
+    const address = await store.syncAddress(created.app.id);
+    return { status: 201, body: address?.changed || address?.note ? { ...created, app: store.getApp(created.app.id, { admin: true }), address } : created };
   });
   admin('GET', '/api/admin/apps/:id', ({ params }) => found(store.getApp(needId(params.id), { admin: true }), 'App not found'));
   admin('PATCH', '/api/admin/apps/:id', async ({ req, params }) => {
