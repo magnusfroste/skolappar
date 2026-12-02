@@ -19,6 +19,13 @@ const store = {
 // ---- what the maker learns: anonymous counts through skolappar's snippet (kotten.js), if it is loaded ----
 const report = (name, value) => window.skolappar?.event(name, value);
 
+// ---- the revision: from skolappar:version and skolappar:updated in <head>, shown on the start screen ----
+(() => {
+  const meta = (name) => document.querySelector(`meta[name="skolappar:${name}"]`)?.content?.trim();
+  const at = document.getElementById('version');
+  if (at && meta('version')) at.textContent = `Version ${meta('version')}${meta('updated') ? ` · uppdaterad ${meta('updated')}` : ''}`;
+})();
+
 // ---- sound: made in the browser, so there are no files to load or license ----
 let soundOn = store.read().sound !== false;
 let audio;

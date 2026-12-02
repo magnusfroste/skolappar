@@ -127,6 +127,7 @@ Exempel på hela upplägget (stationer, stjärnor, quiz): Vågjakten och pH-labb
 - Tål dålig uppkoppling: när appen väl är laddad ska den inte behöva nätet för att fungera.
 - Publicerar du appen på Shipholm (verktyget publish_site) blir den installerbar och fungerar utan nät av sig själv: Shipholm lägger till det som behövs. Ge den en \`<title>\` och en ikon (\`icon-512.png\`, \`apple-touch-icon.png\` eller \`favicon.svg\`).
 - Typsnitt, bilder och ljud ska vara dina egna eller fria att använda (se avsnittet om fria bilder, ljud och typsnitt). Lägg dem i appen i stället för att hämta dem från andra webbplatser.
+- **Version och datum på varje app.** Startskärmen visar diskret längst ner vilken version barnet har framför sig, till exempel "Version 2 · uppdaterad 2026-12-02", och sidans \`<head>\` säger samma sak: \`<meta name="skolappar:version" content="2">\` och \`<meta name="skolappar:updated" content="2026-12-02">\`. Höj numret och datumet vid varje ändring som går ut – då ser föräldern, läraren och granskaren direkt om det är den nya versionen, och \`check_app\` läser raderna. Ha dem på ett ställe i koden så att de ändras tillsammans.
 - Prova på en riktig iPad eller i webbläsarens enhetsläge (1024 × 768 och 768 × 1024) innan du skickar in.`,
   },
   {
@@ -256,6 +257,7 @@ Exempel på hela upplägget (stationer, stjärnor, quiz): Vågjakten och pH-labb
 - Allt som läses upp är inspelat (rösten omni eller nst) – ingen \`speechSynthesis\` i koden.
 - AI och uppläsning visar ett vänligt besked om de inte svarar.
 - Sidan har titel, ikon och rätt viewport.
+- Startskärmen visar "Version N · uppdaterad ÅÅÅÅ-MM-DD", och \`skolappar:version\` och \`skolappar:updated\` står i \`<head>\` – höjda vid varje ändring.
 - Utseendet följer avsnittet \`utseende\`: ljust och lugnt, stora knappar, ett resultat med stjärnor på slutet – och Kotten som figur bara för de yngsta.
 - Namn, beskrivning, ämne, årskurs, typ och kortbild är klara.
 - Appen är kopplad till en till tre punkter i Lgr22, och beskrivningen säger hur den tränar dem.`,

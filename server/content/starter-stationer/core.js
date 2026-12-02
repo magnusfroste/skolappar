@@ -5,6 +5,13 @@ const $ = (id) => document.getElementById(id);
 const sk = (name, value) => { try { window.skolappar?.event(name, value); } catch { /* the snippet is optional */ } };
 const shuffle = (a) => { const b = [...a]; for (let i = b.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [b[i], b[j]] = [b[j], b[i]]; } return b; };
 const fmt = (n, d = 0) => n.toLocaleString('sv-SE', { minimumFractionDigits: d, maximumFractionDigits: d });
+
+// ---- the revision: from skolappar:version and skolappar:updated in <head>, shown on the start screen ----
+(() => {
+  const meta = (name) => document.querySelector(`meta[name="skolappar:${name}"]`)?.content?.trim();
+  const at = document.getElementById('version');
+  if (at && meta('version')) at.textContent = `Version ${meta('version')}${meta('updated') ? ` · uppdaterad ${meta('updated')}` : ''}`;
+})();
 function makeStore(prefix) { return { get(k, d) { try { return JSON.parse(localStorage.getItem(prefix + k)) ?? d; } catch { return d; } },
   set(k, v) { try { localStorage.setItem(prefix + k, JSON.stringify(v)); } catch { /* private mode */ } } }; }
 

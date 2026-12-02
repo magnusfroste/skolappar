@@ -175,6 +175,15 @@ export function createChecker({ fetchPage, now = () => Date.now() }) {
     else add('kotten', 'ok', kotten ? `Kotten, Skolappars hemknapp, sitter i hörnet ${kotten} när appen spelas på skolappar.org.`
       : 'Kotten, Skolappars hemknapp, sitter uppe till vänster när appen spelas på skolappar.org. Ligger något viktigt där: välj ett annat hörn med <meta name="skolappar:kotten" content="top-right">.', 'touch');
 
+    // the app's revision (guide section teknik): which version the child has in front of it
+    const metaOf = (name) => metas.map((m) => ((attr(m, 'name') || '').toLowerCase() === `skolappar:${name}` ? decode(attr(m, 'content') || '').trim() : null)).find((v) => v !== null);
+    const version = metaOf('version') || null;
+    const updatedRaw = metaOf('updated') || null;
+    const updated = updatedRaw && /^\d{4}-\d{2}-\d{2}$/.test(updatedRaw) ? updatedRaw : null;
+    if (version && updated) add('version', 'ok', `Version ${version}, uppdaterad ${updated}. Höj båda vid varje ändring som går ut.`, 'teknik');
+    else if (version || updatedRaw) add('version', 'warn', `${version ? '' : 'skolappar:version saknas. '}${updated ? '' : updatedRaw ? `skolappar:updated är "${updatedRaw}" – skriv datumet som ÅÅÅÅ-MM-DD. ` : 'skolappar:updated saknas. '}Startskärmen visar "Version 2 · uppdaterad 2026-12-02".`, 'teknik');
+    else add('version', 'warn', 'Appen säger inte vilken version den är. Lägg <meta name="skolappar:version" content="1"> och <meta name="skolappar:updated" content="ÅÅÅÅ-MM-DD"> i <head> och visa "Version 1 · uppdaterad …" på startskärmen; höj båda vid varje ändring.', 'teknik');
+
     const needs = Object.keys(NEEDS_INTERNET).filter((k) => NEEDS_INTERNET[k].patterns.some((p) => text.includes(p)));
     if (needs.length) {
       add('needs_internet', 'ok', `Appen använder ${needsPhrase(needs)} över nätet. Katalogen visar det på kortet ("Använder internet för ${needsPhrase(needs)}") – inget att fylla i. ` +
@@ -193,6 +202,6 @@ export function createChecker({ fetchPage, now = () => Date.now() }) {
     add('weight', weight > HEAVY ? 'warn' : 'ok',
       `Sidan, dess skript och stilmallar väger ${partial ? 'minst ' : ''}${mb} MB${weight > HEAVY ? '. Det är tungt för en platta på skolans nät; komprimera och ladda bara det som behövs' : ''}.`, 'teknik');
 
-    return done({ final_url: final.href, title: title || null, needs_internet: needs, kotten });
+    return done({ final_url: final.href, title: title || null, needs_internet: needs, kotten, version, updated });
   };
 }

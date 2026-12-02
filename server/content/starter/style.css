@@ -81,3 +81,6 @@ button:focus-visible { outline: 0.2em solid var(--brand-light); outline-offset: 
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
 
 .credit { font-size: 0.65em; opacity: 0.6; max-width: 40em; margin-top: auto; }
+
+/* the revision on the start screen: there to be found, not to be read */
+.version { margin-top: 1.25rem; font-size: 0.8rem; opacity: 0.6; text-align: center; }

@@ -51,3 +51,6 @@ h2 { margin:0; font-size:1.7em; color:var(--brand); }
 .timer { font-weight:700; font-variant-numeric:tabular-nums; }
 .big button { flex:1; min-height:72px; font-size:1.3em; }
 .result-kotten { width:7em; height:auto; }
+
+/* the revision on the start screen: there to be found, not to be read */
+.version { margin-top: 1.25rem; font-size: 0.8rem; opacity: 0.6; text-align: center; }

@@ -6,6 +6,9 @@
   <title>Solsystemet</title>
   <meta name="description" content="Öva på solsystemet: planeternas ordning, sant eller falskt mot klockan, och ett quiz.">
   <meta name="theme-color" content="#26408b">
+  <!-- The revision: raise both with every change that goes live; the start screen shows them (app.js) -->
+  <meta name="skolappar:version" content="1">
+  <meta name="skolappar:updated" content="2026-12-02">
   <link rel="icon" href="icon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="icon.svg">
   <link rel="manifest" href="manifest.webmanifest">
@@ -31,6 +34,7 @@
         <button class="station" data-go="fast" type="button"><span class="emoji">⏱️</span><b>Sant eller falskt?</b><small>så snabbt du kan</small><i id="star-fast"></i></button>
         <button class="station" data-go="quiz" type="button"><span class="emoji">📝</span><b>Quiz</b><small>åtta frågor, med förklaring</small><i id="star-quiz"></i></button>
       </div>
+      <p class="version" id="version"></p>
       <p class="fine">Gratis, utan konto och utan reklam. Ingenting om dig lämnar enheten.</p>
     </section>
 
