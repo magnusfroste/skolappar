@@ -32,8 +32,8 @@ innehåll ligger på `https://www.skolappar.org/guide.md` och `https://www.skola
    och `skolappar.event('level', n)` när barnet når en nivå, `skolappar.event('round_start')` och `skolappar.event('round_done', procent)` runt en omgång.
    Då visar `app_stats` hur långt barnen kommer och var de slutar – anonymt. Guidens avsnitt `kodsnutten`.
 7. **Ge appen en röst**: det appen säger varje gång (frågor, beröm) blir inspelade repliker – Shipholms
-   verktyg speak med rösten **`omni`** (naturligast; visa raden `attribution` från svaret i en Om-ruta
-   eller sidfot), gratis (skill shipholm-voice). Ladda ner filerna till appen. Text som inte går att veta
+   verktyg speak med rösten **`omni`** (naturligast; krediteras kort: en liten rad `Röst: OmniVoice · CC BY-NC` på startskärmen
+   och hela `attribution` från svaret ordagrant under ”För dig som är vuxen”), gratis (skill shipholm-voice). Ladda ner filerna till appen. Text som inte går att veta
    i förväg (barnets egen saga) läses medan appen används med `POST https://api.shipholm.com/speak`
    och `"voice": "omni"`. **Ingen `speechSynthesis` – inte ens som reserv**: saknas en fil, visa texten
    och var tyst. Sök efter `speechSynthesis` innan du är klar; det ska ge noll träffar. Guidens avsnitt `resurser`.
