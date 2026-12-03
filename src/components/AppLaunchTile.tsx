@@ -35,11 +35,11 @@ export function AppLaunchTile({ id, title, url, imageUrl, age, ageIcon, ageColor
         aria-label={`Läs mer om ${title}`}
         className="mt-2 flex items-center justify-between gap-2 px-1 py-1 rounded-lg group/title"
       >
-        <h3 className="truncate font-heading text-base font-bold transition-colors group-hover/title:text-primary">{title}</h3>
+        <h3 className="min-w-0 truncate font-heading text-base font-bold transition-colors group-hover/title:text-primary">{title}</h3>
         <span className="flex shrink-0 items-center gap-1">
           {subjectIcon && (
             <span
-              className="flex h-6 w-6 items-center justify-center rounded-full text-xs"
+              className="hidden h-6 w-6 items-center justify-center rounded-full text-xs sm:flex"
               style={subjectColor ? { backgroundColor: `${subjectColor}33` } : undefined}
               aria-hidden
             >
@@ -48,7 +48,7 @@ export function AppLaunchTile({ id, title, url, imageUrl, age, ageIcon, ageColor
           )}
           {typeIcon && (
             <span
-              className="flex h-6 w-6 items-center justify-center rounded-full text-xs"
+              className="hidden h-6 w-6 items-center justify-center rounded-full text-xs sm:flex"
               style={typeColor ? { backgroundColor: `${typeColor}33` } : undefined}
               aria-hidden
             >
