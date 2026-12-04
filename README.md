@@ -49,9 +49,10 @@ part, without a key, where a parent's agent submits the app it built and follows
 | `SITE_URL` | no | absolute URLs in llms.txt, sitemap and mails; default `https://www.skolappar.org` |
 | `SITE_ALIASES` | no | earlier domains (comma-separated): their pages 301 to `SITE_URL`, while `/mcp`, `/api/…`, `/kotten.js` and `/images/…` are still answered there; default `skolappar.com` (the site moved to skolappar.org on 2026-11-26) |
 | `ADDRESS_DOMAIN` | no | the domain an app on Shipholm gets its address under when listed (`<name>.<domain>`); default `skolappar.org`. Apps listed before keep the address they were given |
-| `MAIL_PROVIDER` | no | `cloudflare`, `brevo`, `resend` or `stub` (see [Mail](#mail)). Default: `resend` if `MAIL_API_URL` is set, else `stub` (mails are only logged). |
+| `MAIL_PROVIDER` | no | `shipholm`, `cloudflare`, `brevo`, `resend` or `stub` (see [Mail](#mail)). Default: `resend` if `MAIL_API_URL` is set, else `stub` (mails are only logged). |
 | `MAIL_FROM` | for mail | sender, e.g. `Skolappar <hej@skolappar.org>` |
-| `MAIL_API_KEY` | for mail (secret) | the provider's API token or key |
+| `MAIL_API_KEY` | for `cloudflare`, `brevo`, `resend` (secret) | the provider's API token or key – not needed with `shipholm` |
+| `SHIPHOLM_MAIL_URL`, `SHIPHOLM_MAIL_KEY` | for `shipholm` | set by Shipholm's `enable_mail` on the app; nothing to keep by hand |
 | `MAIL_CLOUDFLARE_ACCOUNT_ID` | for `cloudflare` | the Cloudflare account that owns the sending domain |
 | `MAIL_API_URL` | for `resend` | endpoint of a Resend-compatible API |
 | `SUBMIT_RATE_LIMIT` | no | submissions and ideas per IP and hour (default 5) |
@@ -74,7 +75,15 @@ The outcome of the last confirmation and published mail is stored per submission
 **Skicka igen** button; the API is `POST /api/admin/apps/:id/resend-mail` `{kind: "confirm"|"published"}`
 and the MCP tool `resend_mail`. Full delivery history lives in Cloudflare (Email Sending → Activity log).
 
-**Cloudflare (current).** [Email Sending](https://developers.cloudflare.com/email-service/) REST API, which
+**Shipholm (the one to use).** `MAIL_PROVIDER=shipholm` sends through Shipholm's "Mail for apps"
+(`POST $SHIPHOLM_MAIL_URL` with `SHIPHOLM_MAIL_KEY`, both set on the app by Shipholm's `enable_mail`). The
+app then holds no key of a mail provider: its key sends one mail at a time, only from this account's own
+domains (`MAIL_FROM` must be on one), within a number of mails a day (answer 429 when they are used). A
+Cloudflare token cannot be limited like that – whoever holds one sends from every domain on the account –
+so once this is live, unset `MAIL_API_KEY` and `MAIL_CLOUDFLARE_ACCOUNT_ID` and rotate the token.
+Delivery history is still in Cloudflare; Shipholm keeps only the count.
+
+**Cloudflare (before).** [Email Sending](https://developers.cloudflare.com/email-service/) REST API, which
 reaches any recipient. Needs the Workers Paid plan on the account (3,000 mails a month included) and
 `skolappar.org` onboarded under *Compute → Email Service → Email Sending* (that adds the `cf-bounce` SPF/DKIM
 records and DMARC). Settings: `MAIL_PROVIDER=cloudflare`, `MAIL_FROM`, `MAIL_CLOUDFLARE_ACCOUNT_ID`, and

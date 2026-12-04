@@ -35,6 +35,25 @@ describe('mailer', () => {
     assert.match(createMailer({ MAIL_PROVIDER: 'pigeon' }, { log }).problem, /unknown/);
   });
 
+  test('shipholm: sends through the platform with the key the platform gave the app', async () => {
+    const env = { MAIL_PROVIDER: 'shipholm', SHIPHOLM_MAIL_URL: 'https://api.shipholm.com/mail', SHIPHOLM_MAIL_KEY: 'shm_x_1', MAIL_FROM: 'Skolappar <hej@skolappar.org>' };
+    const f = fakeFetch(200, { sent: true, today: 1, per_day: 200 });
+    const log = quietLog();
+    const m = createMailer(env, { fetchImpl: f.impl, log });
+    assert.equal(m.provider, 'shipholm');
+    assert.deepEqual(await m.send({ ...MSG, html: '<p>Text</p>' }), { sent: true });
+    const [c] = f.calls;
+    assert.equal(c.url, 'https://api.shipholm.com/mail');
+    assert.equal(c.init.headers.Authorization, 'Bearer shm_x_1');
+    assert.deepEqual(c.body, { from: { address: 'hej@skolappar.org', name: 'Skolappar' }, to: 'tipsare@example.se', subject: 'Hej', text: 'Text', html: '<p>Text</p>' });
+    const full = fakeFetch(429, { error: "the day's mails are used" });
+    assert.deepEqual(await createMailer(env, { fetchImpl: full.impl, log }).send(MSG), { sent: false, reason: 'http_429' });
+    assert.ok(!log.lines.some((l) => l.includes('tipsare@') || l.includes('shm_x_1')), 'no recipient and no key in the log');
+    const half = createMailer({ MAIL_PROVIDER: 'shipholm', MAIL_FROM: 'hej@skolappar.org' }, { log });
+    assert.equal(half.configured, false);
+    assert.match(half.problem, /SHIPHOLM_MAIL_URL, SHIPHOLM_MAIL_KEY/);
+  });
+
   test('cloudflare: request shape and success', async () => {
     const f = fakeFetch(200, CF_OK);
     const log = quietLog();
