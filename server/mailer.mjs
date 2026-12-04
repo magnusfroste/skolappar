@@ -2,6 +2,9 @@
 //
 // MAIL_PROVIDER picks the provider (default: "resend" when MAIL_API_URL is set, else "stub"):
 //   stub        only logs what it would have sent
+//   shipholm    Shipholm's "Mail for apps": SHIPHOLM_MAIL_URL and SHIPHOLM_MAIL_KEY, which the
+//               platform gives the app (enable_mail). The app holds no key of a mail provider:
+//               the key only sends one mail at a time from this account's own domains.
 //   cloudflare  Cloudflare Email Sending REST API
 //               MAIL_API_KEY = API token with "Email Sending: Edit", MAIL_CLOUDFLARE_ACCOUNT_ID
 //   brevo       Brevo transactional API (MAIL_API_KEY = Brevo API key)
@@ -19,6 +22,26 @@ export function parseAddress(value) {
 
 // Each provider turns a message into one HTTP request and judges the response.
 const PROVIDERS = {
+  shipholm: {
+    needs: ['SHIPHOLM_MAIL_URL', 'SHIPHOLM_MAIL_KEY', 'MAIL_FROM'],
+    request(env, from, { to, subject, text, html }) {
+      return {
+        url: env.SHIPHOLM_MAIL_URL,
+        headers: { Authorization: `Bearer ${env.SHIPHOLM_MAIL_KEY}` },
+        body: {
+          from: from.name ? { address: from.address, name: from.name } : from.address,
+          to,
+          subject,
+          text,
+          ...(html ? { html } : {}),
+        },
+      };
+    },
+    // 429: the day's mails are used; 403: switched off or the sender is not ours; 502: the provider refused.
+    async check(res) {
+      return res.ok ? null : `http_${res.status}`;
+    },
+  },
   cloudflare: {
     needs: ['MAIL_API_KEY', 'MAIL_CLOUDFLARE_ACCOUNT_ID', 'MAIL_FROM'],
     request(env, from, { to, subject, text, html }) {
