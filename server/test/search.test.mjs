@@ -50,3 +50,12 @@ test("a pupil's words lead to the apps' words", () => {
   assert.deepEqual(titles('so åk 8'), ['Revolutionernas tid', 'Hushållskassan']);
   assert.deepEqual(titles('lu'), ['Luffarschack med Kotten']);
 });
+
+test('a subject by name puts the apps that train it first', () => {
+  const apps = [app('Bildverkstan', 'Måla bilder.', ['7-9'], 'kreativt'),
+    app('Kalla kriget', 'Öst och väst. Bilder från tiden.', ['7-9'], 'samhalle', [{ id: 'HI.7-9.3.2', subject: 'HI', text: 'Kalla kriget' }]),
+    app('Gamla bilder', 'Foton.', ['7-9'], 'samhalle', [{ id: 'BL.7-9.1.1', subject: 'BL', text: 'Bildframställning' }])];
+  assert.deepEqual(search(apps, 'historia').map((a) => a.title), ['Kalla kriget']);
+  assert.equal(search(apps, 'bild')[0].title, 'Bildverkstan', 'the name still first');
+  assert.equal(search(apps, 'bild')[1].title, 'Gamla bilder');
+});

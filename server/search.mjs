@@ -33,7 +33,7 @@ const WORDS = {
   elektricitet: ['elektri', 'ohm', 'spanning', 'stromkrets', 'resistans'], strom: ['elektri', 'ohm', 'stromkrets'], kretsar: ['stromkrets', 'elektri'],
   ekonomi: ['hushall', 'pengar', 'budget', 'ekonomi'], privatekonomi: ['hushall', 'budget', 'ekonomi'], budget: ['hushall', 'ekonomi', 'pengar'],
   pengar: ['pengar', 'ekonomi', 'hushall'],
-  algebra: ['ekvation', 'uttryck', 'algebra'], ekvationer: ['ekvation'],
+  algebra: ['ekvation', 'algebra', 'variabel', 'obekant'], ekvationer: ['ekvation'],
   linjar: ['linjar', 'rat linje', 'graf', 'funktion'], linjara: ['linjar', 'rat linje', 'graf', 'funktion'], funktioner: ['funktion', 'graf'],
   geometri: ['area', 'volym', 'geometri', 'omkrets', 'vinkel'],
   universum: ['rymd', 'solsystem', 'planet', 'universum', 'galax'], rymden: ['rymd', 'universum', 'planet', 'solsystem'], planeter: ['planet', 'solsystem'],
@@ -48,6 +48,10 @@ const WORDS = {
 };
 
 const SUBJECTS = { so: 'samhalle', no: 'stem' };   // Skolappar's subject slugs
+// A school subject by name: the apps that train its points of Lgr22 come first.
+const SUBJECT_CODES = { matematik: 'MA', matte: 'MA', historia: 'HI', samhallskunskap: 'SH', samhallskunskapen: 'SH', geografi: 'GE',
+  religion: 'RE', religionskunskap: 'RE', fysik: 'FY', kemi: 'KE', biologi: 'BI', svenska: 'SV', engelska: 'EN', teknik: 'TK',
+  musik: 'MU', bild: 'BL', idrott: 'IDH', hemkunskap: 'HKK', hemkonsumentkunskap: 'HKK', slojd: 'SL' };
 
 /** A query with its school year, stage or "8an" taken out: `{ words, ages }` (ages: category slugs or null). */
 export function readGrade(q) {
@@ -125,6 +129,8 @@ export function createSearch(curriculum) {
     const ofSubject = (d, slug) => (d.a.categories || []).some((c) => c.type === 'subject' && c.slug === slug);
     const found = rank((w, d, k) => {
       if (SUBJECTS[w]) return ofSubject(d, SUBJECTS[w]) ? 3 : 0;
+      const code = SUBJECT_CODES[w];
+      if (code && !d.title.includes(w) && (d.a.curriculum || []).some((p) => p.subject === code)) return 4.5;
       if (k === 0 && d.name.startsWith(w)) return 6;                            // the name starts with it
       if (d.title.includes(w)) return 5;
       const alts = own(w);
