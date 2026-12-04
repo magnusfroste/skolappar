@@ -12,6 +12,18 @@ function parse(raw) {
   return text ? JSON.parse(text) : null;
 }
 
+/**
+ * A tool's answer as an object: its structured content when the server sends one, otherwise the JSON
+ * of its text – Shipholm's API answers with text only since early December 2026, and an empty object
+ * here read every attestation as not valid.
+ */
+function answer(result, text) {
+  const structured = result.structuredContent?.result ?? result.structuredContent;
+  if (structured !== undefined) return structured;
+  if (!text) return {};
+  try { return JSON.parse(text); } catch { return { text }; }
+}
+
 export function createShipholm(env = process.env, { fetchImpl = globalThis.fetch, log = console } = {}) {
   const apiKey = env.SHIPHOLM_API_KEY || '';
   const apiUrl = env.SHIPHOLM_API_URL || 'https://api.shipholm.com/mcp';
@@ -41,7 +53,7 @@ export function createShipholm(env = process.env, { fetchImpl = globalThis.fetch
       const result = message.result || {};
       const text = (result.content || []).filter((c) => c.type === 'text').map((c) => c.text).join('\n');
       if (result.isError) throw new Error(text || 'Shipholm refused');
-      return result.structuredContent?.result ?? result.structuredContent ?? {};
+      return answer(result, text);
     } finally {
       // the API keeps a session in memory until it is told it is over
       if (init.session) fetchImpl(apiUrl, { method: 'DELETE', headers: { Authorization: `Bearer ${apiKey}`, ...sid } }).catch(() => {});
@@ -56,7 +68,7 @@ export function createShipholm(env = process.env, { fetchImpl = globalThis.fetch
     const result = message.result || {};
     const text = (result.content || []).filter((c) => c.type === 'text').map((c) => c.text).join('\n');
     if (result.isError) throw new Error(text || 'Shipholm refused');
-    return result.structuredContent?.result ?? result.structuredContent ?? (text ? JSON.parse(text) : {});
+    return answer(result, text);
   }
 
   return {

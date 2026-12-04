@@ -15,7 +15,8 @@ function fakeShipholm() {
     if (msg.method === 'notifications/initialized') { res.writeHead(202); return res.end(); }
     const valid = msg.params.arguments.attestation === 'good';
     const data = valid ? { valid: true, app: 'klockan', email: 'anna@example.com', urls: ['https://klockan.shipholm.dev', 'https://klockan.se'] } : { valid: false };
-    send({ content: [{ type: 'text', text: JSON.stringify(data) }], structuredContent: { result: data } });
+    // Shipholm's API answers with text only (no structuredContent) since December 2026
+    send({ content: [{ type: 'text', text: JSON.stringify(data) }], isError: false });
   });
   return new Promise((resolve) => server.listen(0, '127.0.0.1', () => resolve({ url: `http://127.0.0.1:${server.address().port}/mcp`, stop: () => new Promise((r) => server.close(r)) })));
 }
