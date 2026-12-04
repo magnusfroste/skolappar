@@ -42,6 +42,7 @@ export default function SuggestApp() {
   const [email, setEmail] = useState('');
   const [title, setTitle] = useState(() => from('title', 120));
   const [description, setDescription] = useState(() => from('description', 500));
+  const [sourceUrl, setSourceUrl] = useState('');
   const [note, setNote] = useState('');
   const [website, setWebsite] = useState(''); // honeypot
   const [terms, setTerms] = useState(false);
@@ -51,17 +52,20 @@ export default function SuggestApp() {
   const normalizedUrl = url.trim() && !/^https?:\/\//i.test(url.trim()) ? `https://${url.trim()}` : url.trim();
   const urlOk = isHttpUrl(normalizedUrl);
   const emailOk = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.trim());
+  // optional: empty, or an https link of at most 500 characters
+  const sourceOk = !sourceUrl.trim() || (/^https:\/\//.test(sourceUrl.trim()) && sourceUrl.trim().length <= 500 && isHttpUrl(sourceUrl.trim()));
 
   const onSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     setTouched(true);
-    if (!urlOk || !emailOk || !terms) return;
+    if (!urlOk || !emailOk || !sourceOk || !terms) return;
     try {
       await submit.mutateAsync({
         url: normalizedUrl,
         email: email.trim(),
         title: title.trim() || undefined,
         description: description.trim() || undefined,
+        source_url: sourceUrl.trim() || undefined,
         note: note.trim() || undefined,
         website: website || undefined,
         accept_terms: true,
@@ -88,7 +92,7 @@ export default function SuggestApp() {
               </p>
               <div className="flex gap-2 justify-center pt-2">
                 <Button asChild variant="outline"><Link to="/">Till startsidan</Link></Button>
-                <Button onClick={() => { setDone(false); setUrl(''); setTitle(''); setDescription(''); setNote(''); setTerms(false); setTouched(false); }}>
+                <Button onClick={() => { setDone(false); setUrl(''); setTitle(''); setDescription(''); setSourceUrl(''); setNote(''); setTerms(false); setTouched(false); }}>
                   Tipsa om en till
                 </Button>
               </div>
@@ -135,6 +139,12 @@ export default function SuggestApp() {
                 <div className="space-y-2">
                   <Label htmlFor="description">Kort beskrivning (valfritt)</Label>
                   <Textarea id="description" className="resize-none h-20" value={description} onChange={(e) => setDescription(e.target.value)} maxLength={500} placeholder="Vad övar man på, och för vilken ålder?" />
+                </div>
+                <div className="space-y-2">
+                  <Label htmlFor="source_url">Länk till källkoden (valfritt)</Label>
+                  <Input id="source_url" inputMode="url" placeholder="https://github.com/…" value={sourceUrl} onChange={(e) => setSourceUrl(e.target.value)} maxLength={500} aria-invalid={touched && !sourceOk} />
+                  <p className="text-xs text-muted-foreground">Till exempel ett publikt GitHub-repo. Rekommenderas: då kan föräldrar och lärare se vad appen gör.</p>
+                  {touched && !sourceOk && <p className="text-sm text-destructive">Länken måste börja med https://.</p>}
                 </div>
                 <div className="space-y-2">
                   <Label htmlFor="note">Meddelande till oss (valfritt)</Label>

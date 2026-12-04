@@ -6,7 +6,7 @@
 import { POINT_ID } from './curriculum.mjs';
 import { editMarkdown } from './markdown.mjs';
 import { IMAGE_HINT } from './guide.mjs';
-import { validate, ValidationError } from './validate.mjs';
+import { validate, ValidationError, SOURCE_URL } from './validate.mjs';
 import { APP_STATUSES, IDEA_STATUSES } from './store.mjs';
 import { createPublicTools, PUBLIC_INSTRUCTIONS, PAGING_HINT, APP_REF_HINT, pagingFields, pageOf, page } from './mcp-public.mjs';
 
@@ -130,6 +130,7 @@ export function createTools({ store, images, checkApp, journey, curriculum }) {
         url: { type: 'string', format: 'uri', maxLength: 2048 },
         long_description: { type: 'string', maxLength: 10000 },
         image_url: { type: 'string', format: 'uri', maxLength: 2048, description: `${IMAGE_HINT} Bilden laddas ner och sparas lokalt.` },
+        source_url: { ...SOURCE_URL, description: 'Valfri länk till appens källkod (https, t.ex. ett publikt GitHub-repo). Visas på appens sida.' },
         creator_name: { type: 'string', maxLength: 120, description: 'Namnet som visas som skapare.' },
         status: { type: 'string', enum: APP_STATUSES, default: 'approved' },
         category_ids: { type: 'array', items: uuid, maxItems: 20, description: CATEGORY_HINT },
@@ -170,6 +171,7 @@ export function createTools({ store, images, checkApp, journey, curriculum }) {
         long_description: { type: 'string', maxLength: 10000 },
         url: { type: 'string', format: 'uri', maxLength: 2048 },
         image_url: { type: 'string', maxLength: 2048, description: 'Lokal bild (/images/…) eller extern URL. Använd set_app_image för att ladda ner en bild.' },
+        source_url: { ...SOURCE_URL, type: ['string', 'null'], description: 'Länk till appens källkod (https, t.ex. ett publikt GitHub-repo). null tar bort länken.' },
         creator_name: { type: 'string', maxLength: 120 },
         submitter_email: { type: 'string', format: 'email', maxLength: 254, description: 'Skaparens e-postadress (för veckobrev, uppföljningar, rapporter). Satt av admin räknas den som bekräftad. Inget mejl skickas.' },
         status: { type: 'string', enum: APP_STATUSES },

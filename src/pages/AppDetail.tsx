@@ -1,6 +1,6 @@
 import { AppThumbnail } from '@/components/AppThumbnail';
 import { useParams, Link, useNavigate } from 'react-router-dom';
-import { BadgeCheck, ArrowLeft, ExternalLink, ChevronUp, Eye, Monitor, Tablet, Smartphone, Layers, Play, Flag } from 'lucide-react';
+import { BadgeCheck, ArrowLeft, ExternalLink, ChevronUp, Eye, Monitor, Tablet, Smartphone, Layers, Play, Flag, CodeXml } from 'lucide-react';
 import { AppPlayer } from '@/components/AppPlayer';
 import { useState } from 'react';
 import { format } from 'date-fns';
@@ -236,6 +236,16 @@ export default function AppDetail() {
         )}
 
         <NeedsInternet needs={app.needs_internet} variant="line" />
+
+        {app.source_url && (
+          <p className="flex items-center gap-1.5 text-sm text-muted-foreground">
+            <CodeXml className="h-4 w-4" aria-hidden="true" />
+            <span>Öppen källkod:</span>
+            <a href={app.source_url} target="_blank" rel="noopener noreferrer" className="font-medium text-primary hover:underline">
+              Se källkoden
+            </a>
+          </p>
+        )}
 
         {/* Description */}
         <Card className="p-5 bg-card/80 backdrop-blur-sm">

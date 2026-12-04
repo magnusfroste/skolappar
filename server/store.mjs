@@ -165,7 +165,7 @@ export function createStore(db, { mailer, curriculum, shipholm, siteUrl = 'https
   // A listed app is never changed without a review: what its creator sends waits here, and the
   // listed version stays until the reviewer (Hermes) approves the change.
 
-  const CHANGE_FIELDS = ['title', 'description', 'long_description', 'image_url'];
+  const CHANGE_FIELDS = ['title', 'description', 'long_description', 'image_url', 'source_url'];
 
   function parseChange(text) {
     try { return text ? JSON.parse(text) : null; } catch { return null; }
@@ -822,6 +822,8 @@ export function createStore(db, { mailer, curriculum, shipholm, siteUrl = 'https
       long_description: r.long_description,
       url: r.url,
       image_url: r.image_url,
+      // a link to the app's source code (https), when its creator gave one
+      source_url: r.source_url ?? null,
       status: r.status,
       is_featured: Boolean(r.is_featured),
       upvotes_count: r.upvotes_count,
@@ -1102,7 +1104,7 @@ export function createStore(db, { mailer, curriculum, shipholm, siteUrl = 'https
     return unknown;
   }
 
-  const APP_FIELDS = ['title', 'description', 'long_description', 'url', 'image_url', 'status', 'is_featured',
+  const APP_FIELDS = ['title', 'description', 'long_description', 'url', 'image_url', 'source_url', 'status', 'is_featured',
     'delist_reason', 'creator_name', 'user_id'];
 
   function createApp(fields, categoryIds) {
@@ -1110,11 +1112,11 @@ export function createStore(db, { mailer, curriculum, shipholm, siteUrl = 'https
     const t = now();
     return transaction(db, () => {
       db.prepare(
-        `INSERT INTO apps (id, user_id, creator_name, title, description, long_description, url, image_url,
+        `INSERT INTO apps (id, user_id, creator_name, title, description, long_description, url, image_url, source_url,
            status, is_featured, created_at, updated_at)
-         VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`
+         VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`
       ).run(id, nul(fields.user_id), nul(fields.creator_name), fields.title, fields.description ?? '',
-        nul(fields.long_description), fields.url, nul(fields.image_url), fields.status || 'approved',
+        nul(fields.long_description), fields.url, nul(fields.image_url), nul(fields.source_url), fields.status || 'approved',
         bool(fields.is_featured), t, t);
       const unknown = categoryIds?.length ? setAppCategories(id, categoryIds) : [];
       return { app: getApp(id, { admin: true }), unknown_category_ids: unknown };
@@ -1315,7 +1317,7 @@ export function createStore(db, { mailer, curriculum, shipholm, siteUrl = 'https
    * A new suggestion, waiting for review. From the form: url and email. From an agent (MCP
    * submit_app): also the creator's first name, categories and the hash of the app's own key.
    */
-  function createSubmission({ url, email, title, description, long_description, note, creator_name, categoryIds, keyHash, source = null, emailVerified = false, termsVersion = null }) {
+  function createSubmission({ url, email, title, description, long_description, source_url, note, creator_name, categoryIds, keyHash, source = null, emailVerified = false, termsVersion = null }) {
     const id = randomUUID();
     const token = randomBytes(24).toString('base64url');
     const t = now();
@@ -1329,10 +1331,10 @@ export function createStore(db, { mailer, curriculum, shipholm, siteUrl = 'https
     emailVerified = emailVerified || known;
     return transaction(db, () => {
       db.prepare(
-        `INSERT INTO apps (id, title, description, long_description, url, status, creator_name, submitter_email, submitter_note,
+        `INSERT INTO apps (id, title, description, long_description, url, source_url, status, creator_name, submitter_email, submitter_note,
            email_confirmed, confirm_token, app_key_hash, source, terms_version, terms_accepted_at, created_at, updated_at)
-         VALUES (?, ?, ?, ?, ?, 'pending', ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`
-      ).run(id, title || fallbackTitle, description || '', nul(long_description), url, nul(creator_name), email, nul(note),
+         VALUES (?, ?, ?, ?, ?, ?, 'pending', ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`
+      ).run(id, title || fallbackTitle, description || '', nul(long_description), url, nul(source_url), nul(creator_name), email, nul(note),
         emailVerified ? 1 : 0, token, nul(keyHash), nul(source), nul(termsVersion), termsVersion ? t : null, t, t);
       const unknown = categoryIds?.length ? setAppCategories(id, categoryIds) : [];
       return { id, token, unknown_category_ids: unknown, already_confirmed: Boolean(known) };

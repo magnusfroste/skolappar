@@ -42,6 +42,10 @@ const formSchema = z.object({
   description: z.string().min(5, 'Beskrivningen måste vara minst 5 tecken').max(500, 'Max 500 tecken'),
   long_description: z.string().optional(),
   image_url: z.string().optional(),
+  source_url: z.union([
+    z.literal(''),
+    z.string().max(500, 'Max 500 tecken').url('Ange en giltig länk').refine((v) => v.startsWith('https://'), 'Länken måste börja med https://'),
+  ]).optional(),
   creator_name: z.string().max(120).optional(),
   submitter_email: z.union([z.literal(''), z.string().email('Ange en giltig e-postadress')]).optional(),
   status: z.enum(['pending', 'approved', 'rejected', 'featured', 'delisted', 'needs_work']),
@@ -83,6 +87,7 @@ export function AppEditPanel({ appId }: AppEditPanelProps) {
       description: '',
       long_description: '',
       image_url: '',
+      source_url: '',
       creator_name: '',
       submitter_email: '',
       status: 'pending',
@@ -99,6 +104,7 @@ export function AppEditPanel({ appId }: AppEditPanelProps) {
         description: app.description,
         long_description: app.long_description || '',
         image_url: app.image_url || '',
+        source_url: app.source_url || '',
         creator_name: app.creator_name || '',
         submitter_email: app.submitter_email || '',
         status: app.status,
@@ -118,6 +124,7 @@ export function AppEditPanel({ appId }: AppEditPanelProps) {
           description: values.description,
           long_description: values.long_description || null,
           image_url: values.image_url || null,
+          source_url: values.source_url?.trim() || null,
           creator_name: values.creator_name || null,
           // only when changed: saving the form must not reset a confirmed address
           ...((values.submitter_email || '') !== (app?.submitter_email || '') ? { submitter_email: values.submitter_email?.trim() || null } : {}),
@@ -307,6 +314,21 @@ export function AppEditPanel({ appId }: AppEditPanelProps) {
                     {imageFromUrl.isPending ? <Loader2 className="h-4 w-4 animate-spin" /> : 'Hämta'}
                   </Button>
                 </div>
+                <FormMessage />
+              </FormItem>
+            )}
+          />
+
+          <FormField
+            control={form.control}
+            name="source_url"
+            render={({ field }) => (
+              <FormItem>
+                <FormLabel>Källkod (länk)</FormLabel>
+                <FormControl>
+                  <Input type="url" placeholder="https://github.com/…" {...field} />
+                </FormControl>
+                <p className="text-xs text-muted-foreground">Valfritt. En https-länk till appens källkod, t.ex. ett publikt GitHub-repo. Visas på appens sida.</p>
                 <FormMessage />
               </FormItem>
             )}

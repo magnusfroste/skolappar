@@ -16,6 +16,18 @@ export function isHttpUrl(value, maxLength = 2048) {
   }
 }
 
+/**
+ * The link to an app's source code (apps.source_url): https only, at most 500 characters, any host
+ * (GitHub, GitLab, Codeberg, a Forgejo of one's own …). SOURCE_URL is the schema the API and the MCP
+ * tools use for it (plain JSON Schema, so agents read it too); null removes the link where allowed.
+ */
+export const SOURCE_URL_MAX = 500;
+export function isSourceUrl(value) {
+  return isHttpUrl(value, SOURCE_URL_MAX) && /^https:\/\//.test(value);
+}
+const HTTPS_ONLY = '^https://';
+export const SOURCE_URL = { type: 'string', format: 'uri', pattern: HTTPS_ONLY, maxLength: SOURCE_URL_MAX };
+
 export const isUuid = (value) => typeof value === 'string' && UUID.test(value);
 export const isEmail = (value) => typeof value === 'string' && value.length <= 254 && EMAIL.test(value);
 
@@ -58,7 +70,7 @@ export function validate(schema, value, path = 'input') {
       throw new ValidationError(`${path}: at most ${schema.maxLength} characters`);
     }
     if (schema.pattern && !new RegExp(schema.pattern, 'u').test(value)) {
-      throw new ValidationError(`${path}: invalid format`);
+      throw new ValidationError(schema.pattern === HTTPS_ONLY ? `${path}: must be an https URL (https://…)` : `${path}: invalid format`);
     }
     if (schema.format === 'uuid' && !isUuid(value)) throw new ValidationError(`${path}: must be a uuid`);
     if (schema.format === 'uri' && !isHttpUrl(value)) throw new ValidationError(`${path}: must be an http(s) URL`);

@@ -17,6 +17,7 @@ export interface MailState {
 
 export interface AdminApp extends App {
   long_description?: string | null;
+  source_url?: string | null;
   delist_reason: string | null;
   updated_at: string;
   submitter_email: string | null;
@@ -97,6 +98,8 @@ export interface AppPatch {
   long_description?: string | null;
   url?: string;
   image_url?: string | null;
+  /** A link to the app's source code (https); null removes it. */
+  source_url?: string | null;
   creator_name?: string | null;
   /** Set by an admin it counts as confirmed; null removes the address. */
   submitter_email?: string | null;

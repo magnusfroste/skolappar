@@ -301,6 +301,11 @@ const MIGRATIONS = [
       db.exec('PRAGMA writable_schema = OFF');
     }
   },
+  // 17: an optional link to the app's source code (https, e.g. a public GitHub repository), shown on
+  // its page for transparency – encouraged, never required (2026-12-04).
+  `
+  ALTER TABLE apps ADD COLUMN source_url TEXT;
+  `,
 ];
 
 export function openDatabase(dataDir) {

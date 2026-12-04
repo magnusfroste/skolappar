@@ -76,6 +76,7 @@ export function pageFor(path, { store, siteUrl }) {
         ...(age ? { educationalLevel: age.name } : {}),
         ...(a.image_url ? { image: abs(siteUrl, a.image_url) } : {}),
         ...(a.creator_name ? { author: { '@type': 'Person', name: a.creator_name } } : {}),
+        ...(a.source_url ? { isBasedOn: a.source_url } : {}),
         ...(a.curriculum?.length ? { educationalAlignment: a.curriculum.map((c) => ({
           '@type': 'AlignmentObject', alignmentType: 'teaches', educationalFramework: 'Lgr22', targetName: `${c.subject_name} ${c.stage}: ${c.area}`, targetDescription: c.text,
         })) } : {}),
@@ -83,6 +84,7 @@ export function pageFor(path, { store, siteUrl }) {
       body: `<h1>${esc(a.title)}</h1><p>${esc(a.description || '')}</p>` +
         (a.long_description ? markdownToHtml(a.long_description, { headingOffset: 1 }) : '') +
         `<p>${[subject && `Ämne: ${esc(subject.name)}`, age && `Årskurs: ${esc(age.name)}`, a.creator_name && `Av ${esc(a.creator_name)}`].filter(Boolean).join(' · ')}</p>` +
+        (a.source_url ? `<p>Öppen källkod: <a href="${esc(a.source_url)}" rel="noopener" target="_blank">Se källkoden</a></p>` : '') +
         (lgr ? `<h2>Lgr22</h2><ul>${lgr}</ul>` : '') + `<p><a href="${esc(a.url)}" rel="noopener">Spela ${esc(a.title)}</a></p>`,
     };
   }

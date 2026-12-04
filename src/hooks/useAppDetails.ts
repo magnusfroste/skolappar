@@ -22,6 +22,8 @@ export interface AppDetails {
   long_description: string | null;
   url: string;
   image_url: string | null;
+  /** A link to the app's source code (https), when its creator gave one. */
+  source_url?: string | null;
   needs_internet?: string[];
   /** The corner the app asked for Kotten, Skolappar's home button (read from its HTML by the check). */
   kotten?: 'top-left' | 'top-right' | 'bottom-left' | 'bottom-right' | null;

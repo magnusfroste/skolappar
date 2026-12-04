@@ -12,6 +12,7 @@ const FIELD_NAMES: Record<string, string> = {
   description: 'Kort beskrivning',
   long_description: 'Lång beskrivning',
   image_url: 'Kortbild',
+  source_url: 'Källkod',
 };
 
 interface Category { id: string; name: string; type: string; icon?: string | null }

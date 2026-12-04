@@ -26,7 +26,7 @@ import { pageFor, applyPage } from './prerender.mjs';
 import { TERMS, MAILINGS, PLACEHOLDERS } from './mailings.mjs';
 import { markdownToHtml } from './markdown.mjs';
 import { landing } from './landing.mjs';
-import { validate, ValidationError, isUuid } from './validate.mjs';
+import { validate, ValidationError, isUuid, SOURCE_URL } from './validate.mjs';
 import { HttpError, MB, readBody, readJson, sendJson, sendText, sendError, clientIp, escapeHtml } from './http.mjs';
 
 const here = dirname(fileURLToPath(import.meta.url));
@@ -206,6 +206,7 @@ export function createApp(config, { fetchImpl = globalThis.fetch, fetchOutside, 
       email: { type: 'string', format: 'email', maxLength: 254 },
       title: { type: 'string', maxLength: 120 },
       description: { type: 'string', maxLength: 500 },
+      source_url: { ...SOURCE_URL, type: ['string', 'null'] },   // optional: a link to the app's source code
       note: { type: 'string', maxLength: 2000 },
       accept_terms: { type: 'boolean' },   // the box "I have read and accept the terms" (/villkor)
       website: { type: 'string', maxLength: 500 }, // honeypot: humans leave it empty
@@ -232,6 +233,7 @@ export function createApp(config, { fetchImpl = globalThis.fetch, fetchOutside, 
       long_description: { type: ['string', 'null'], maxLength: 10000 },
       url: { type: 'string', format: 'uri', maxLength: 2048 },
       image_url: { type: ['string', 'null'], maxLength: 2048 },
+      source_url: { ...SOURCE_URL, type: ['string', 'null'] },   // null removes the link
       creator_name: { type: ['string', 'null'], maxLength: 120 },
       submitter_email: { type: ['string', 'null'], maxLength: 254, pattern: '^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$' },
       status: { type: 'string', enum: APP_STATUSES },

@@ -6,6 +6,7 @@ import { POINT_ID, AREA_ID } from './curriculum.mjs';
 import { GUIDE_SECTIONS, guideMarkdown, guideSectionIds } from './guide.mjs';
 import { TERMS, onShipholm } from './mailings.mjs';
 import { OPEN_STATUSES, STATUS_TEXT } from './store.mjs';
+import { SOURCE_URL } from './validate.mjs';
 
 const uuid = { type: 'string', format: 'uuid' };
 const obj = (properties, required = []) => ({ type: 'object', properties, required, additionalProperties: false });
@@ -147,7 +148,7 @@ export function createPublicTools({ store, images, checkApp, content, curriculum
   const publicView = (a) => a && {
     id: a.id, title: a.title, description: a.description, long_description: a.long_description, url: a.url,
     curriculum: a.curriculum,
-    image_url: a.image_url, creator_name: a.creator_name, opens: a.clicks_count, likes: a.upvotes_count,
+    image_url: a.image_url, source_url: a.source_url, creator_name: a.creator_name, opens: a.clicks_count, likes: a.upvotes_count,
     categories: a.categories, created_at: a.created_at,
   };
 
@@ -412,6 +413,7 @@ export function createPublicTools({ store, images, checkApp, content, curriculum
         title: { type: 'string', minLength: 2, maxLength: 120, description: 'Appens namn: ett eller två ord, högst 20 tecken (en serie som "Kotten och …" högst 24), utan undertitel – det ska få plats på kortet. Förklaringen hör hemma i description.' },
         description: { type: 'string', minLength: 10, maxLength: 500, description: 'Vad man övar på och hur, i en eller två meningar.' },
         long_description: { type: 'string', maxLength: 10000, description: 'Valfri längre text: hur appen fungerar och gärna vad i läroplanen (Lgr22) den tränar.' },
+        source_url: { ...SOURCE_URL, description: 'Valfri länk till appens källkod (t.ex. ett publikt GitHub-repo). Rekommenderas: visar föräldrar och lärare vad appen gör. Börjar med https://.' },
         first_name: { type: 'string', pattern: FIRST_NAME, description: 'Förälderns förnamn – bara förnamnet, inget efternamn och inte barnets namn.' },
         email: { type: 'string', format: 'email', maxLength: 254, description: 'Förälderns e-postadress, för bekräftelse och besked.' },
         category_ids: { type: 'array', items: uuid, maxItems: 20, description: categoryHint },
@@ -482,7 +484,7 @@ export function createPublicTools({ store, images, checkApp, content, curriculum
         const appKey = `sapp_${randomBytes(24).toString('base64url')}`;
         const { id, unknown_category_ids, already_confirmed } = store.createSubmission({
           url: input.url, email: input.email, title: input.title, description: input.description,
-          long_description: input.long_description, note: input.note, creator_name: input.first_name,
+          long_description: input.long_description, source_url: input.source_url, note: input.note, creator_name: input.first_name,
           categoryIds: [...new Set([...(input.category_ids || []), ...worded])], keyHash: createHash('sha256').update(appKey).digest('hex'),
           // a partner (e.g. Shipholm Studio) labels the submission and may vouch for the address
           source: ctx.partner || null, emailVerified: Boolean(ctx.partner && input.email_verified) || Boolean(attested?.ok), termsVersion: TERMS.version,
@@ -616,7 +618,7 @@ export function createPublicTools({ store, images, checkApp, content, curriculum
       name: 'update_my_app',
       title: 'Ändra min inskickade app',
       description:
-        'Ändra text, kategorier, Lgr22-koppling eller kortbild på en app du skickat in, med dess app_key. Väntar appen på granskning ändras den direkt; ' +
+        'Ändra text, källkodslänk, kategorier, Lgr22-koppling eller kortbild på en app du skickat in, med dess app_key. Väntar appen på granskning ändras den direkt; ' +
         'en avslagen app ställs i kö igen. En app som behöver förbättras (needs_work) skickas tillbaka till granskning – även utan ändrade fält, när du har rättat själva appen. På en publicerad app granskas ändringen först: den publicerade versionen ligger kvar tills den är godkänd, ' +
         'och app_status visar change. Själva appen på sin adress ändrar du utan att fråga här. Tappad nyckel: recover_app_keys. ' + imageHint,
       inputSchema: obj({
@@ -625,6 +627,7 @@ export function createPublicTools({ store, images, checkApp, content, curriculum
         title: { type: 'string', minLength: 2, maxLength: 120, description: 'Ett eller två ord, högst 20 tecken, utan undertitel.' },
         description: { type: 'string', minLength: 10, maxLength: 500 },
         long_description: { type: 'string', maxLength: 10000 },
+        source_url: { ...SOURCE_URL, type: ['string', 'null'], description: 'Valfri länk till appens källkod (t.ex. ett publikt GitHub-repo). Rekommenderas: visar föräldrar och lärare vad appen gör. Börjar med https://; null tar bort länken.' },
         category_ids: { type: 'array', items: uuid, maxItems: 20, description: `Ersätter appens samtliga kategorier. ${categoryHint}` },
         curriculum_ids: { ...curriculumIds, description: `Ersätter appens koppling till Lgr22. ${curriculumIds.description}` },
         image_url: { type: 'string', format: 'uri', maxLength: 2048, description: 'En bild på en publik adress; den laddas ner och sparas hos Skolappar.' },

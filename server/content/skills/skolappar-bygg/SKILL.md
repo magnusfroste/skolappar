@@ -68,6 +68,8 @@ innehåll ligger på `https://www.skolappar.org/guide.md` och `https://www.skola
     (startmallarna har dem). **Höj numret och datumet vid varje ändring som går ut** – då ser alla att
     det är den nya versionen, och `check_app` läser raderna. Guidens avsnitt `teknik`.
 14. **Gå igenom checklistan** (`get_guide` med `section: "checklista"`).
+15. **Dela koden** (valfritt, rekommenderas): ett publikt repo med en öppen licens (MIT) – länken skickas
+    som `source_url` när appen skickas in, och appens sida visar "Öppen källkod". Guidens avsnitt `presentation`.
 
 ## Kontrollera Kottens hörn
 

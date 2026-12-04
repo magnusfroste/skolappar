@@ -6,6 +6,8 @@ export interface AppSuggestion {
   email: string;
   title?: string;
   description?: string;
+  /** Optional link to the app's source code (https). */
+  source_url?: string;
   note?: string;
   /** Honeypot – stays empty for people. */
   website?: string;

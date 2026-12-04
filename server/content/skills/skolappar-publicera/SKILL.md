@@ -42,6 +42,8 @@ föräldern, och se till att appen säger till vänligt om tjänsten inte svarar
    plats på kortet), kort beskrivning, kategorier, förnamn och
    e-post. Ange i `curriculum_ids` de punkter i Lgr22 som appen tränar (id från `get_curriculum`),
    och skriv i `long_description` hur appen fungerar.
+   Ligger koden i ett publikt repo (gärna med MIT-licens): skicka länken som `source_url` (https) –
+   valfritt men rekommenderat, så ser föräldrar och lärare vad appen gör.
    Står det `unknown_curriculum_ids` i svaret är appen inskickad ändå: välj bland
    `curriculum_suggestions` och rätta med `update_my_app` (`curriculum_ids`).
    Ligger appen på Shipholm och har kontot en verifierad e-postadress (inloggning med e-post eller
