@@ -30,6 +30,10 @@ innehåll ligger på `https://www.skolappar.org/guide.md` och `https://www.skola
    ingen figur för åk 7–9.
    Enkel grafik i block går bra, men **varje sak som ritas ska kännas igen** och se ut som det den heter
    i appen: formen, den typiska färgen och en eller två detaljer (borsten på tandborsten, hjulen på bussen).
+   **Pedagogiken** (guidens avsnitt `pedagogik`): ta metoderna från de ledande lärapparna – en levande
+   modell att utforska innan frågan och att gissa först, en idé i taget, exempel → ledtråd → själv,
+   en förklaring av just det misstaget, det missade kommer tillbaka, och "Det här kan du nu" efter
+   varje station. Gå igenom appen mot avsnittet en gång till när den är byggd och förbättra den.
 6. **Lägg in kodsnutten** (startmallen har den): en rad `<script src="https://www.skolappar.org/kotten.js" defer>`
    och `skolappar.event('level', n)` när barnet når en nivå, `skolappar.event('round_start')` och `skolappar.event('round_done', procent)` runt en omgång.
    Då visar `app_stats` hur långt barnen kommer och var de slutar – anonymt. Guidens avsnitt `kodsnutten`.

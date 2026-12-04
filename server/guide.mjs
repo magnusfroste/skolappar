@@ -64,7 +64,19 @@ export const GUIDE_SECTIONS = [
 - **Korta omgångar**, fem till tio uppgifter, med ett tydligt slut och en belöning (stjärnor, en animation, ett ljud).
 - Slumpa uppgifterna så att appen tål att spelas många gånger.
 - **Uppläst text** för dem som inte läser än (förskoleklass till årskurs 2): en högtalarknapp vid varje instruktion, med inspelade repliker (se avsnittet resurser) – inte webbläsarens talsyntes.
-- Visa framsteg på ett sätt barnet förstår: en stapel som fylls, en samling som växer.`,
+- Visa framsteg på ett sätt barnet förstår: en stapel som fylls, en samling som växer.
+
+**Lär av de ledande lärapparna.** Ta deras metoder – inte namn, utseende, figurer eller innehåll:
+
+- **Utforska en levande modell** (som PhET och GeoGebra): ett reglage eller en dragning ändrar något och resultatet syns direkt – en graf, en våg, en karta, en simulering. Modellen kommer *före* frågan: låt eleven prova fritt och fråga sedan "vad händer om …?" – och be eleven **gissa först**.
+- **En idé i taget** (som Brilliant): en uppgift som gör idén nödvändig, sedan regeln på en rad. Svårigheten stiger i små steg och de sista uppgifterna kombinerar det eleven lärt sig.
+- **Exempel, ledtråd, själv** (som Khan Academy): ett genomräknat exempel, sedan ett försök med ledtråd, sedan på egen hand. Ett fel svar får en förklaring av *just det misstaget* (den vanliga missuppfattningen), inte bara det rätta svaret. En station är klar när eleven klarar den flera gånger i rad, och det syns.
+- **Korta pass och repetition** (som Duolingo och Quizlet): tre till fem minuter per station, svar direkt, och **det eleven missade kommer tillbaka** senare i omgången. Framsteg syns – utan konto, utan straff och utan knep som håller kvar.
+- **Går att visa för klassen** (som Kahoot): stor, läsbar text och en layout som fungerar på en projektor (1024×768). Där ämnet har värderingar – historia, etik, rättigheter, klimat – en fråga att prata om: "Vad tycker du – och varför?"
+- **Historia och SO**: riktiga källor (korta citat, årtal, kartor), kedjor från orsak till följd, olika perspektiv (vem såg det hur?) och källkritik. Fakta ska stämma – utelämna det du är osäker på.
+- **"Det här kan du nu"**: varje station slutar med en mening om vad eleven har lärt sig, kopplad till punkten i läroplanen.
+
+Exempel på skolappar.org som är byggda så här: Evolutionen (gissa först, var själv fågeln i naturligt urval), Ekvationsvågen (en våg i balans), Klimatkollen (växthuseffekten med ett reglage) och Världskrigen (källkritik och tidslinjer).`,
   },
   {
     id: 'laroplan',
