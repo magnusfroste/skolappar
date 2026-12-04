@@ -35,7 +35,7 @@ function world({ breakStep } = {}) {
   const fetchImpl = async (url, opts = {}) => {
     const u = String(url);
     if (u === 'https://bucket.example/put') { site = opts.body.length ? 'stamped' : ''; return res(200); }
-    if (u.startsWith('https://provforaldern.shipholm.dev/')) return res(200, `<p>Version ${world.stamp}</p>`, { server: breakStep === 'served' ? 'nginx' : 'shipholm' });
+    if (u.startsWith('https://provforaldern-sajt.shipholm.dev/')) return res(200, `<p>Version ${world.stamp}</p>`, { server: breakStep === 'served' ? 'nginx' : 'shipholm' });
     if (u === 'https://api.shipholm.com/speak') return res(200, '', { 'content-type': 'audio/mpeg' });
     if (u.startsWith('https://api.shipholm.com/ai/')) return res(204);
     if (u === 'https://skolappar.test/mcp') {

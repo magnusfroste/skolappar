@@ -3,7 +3,7 @@
 // parent gets stuck. Each step is what a real agent does; nothing is left in the catalogue:
 //
 //   mcp      Shipholm's MCP with one plain POST (no initialize, no session) – the weakest agent
-//   publish  upload_site + publish_site of a tiny site, provforaldern.shipholm.dev, a new version a day
+//   publish  upload_site + publish_site of a tiny site, provforaldern-sajt.shipholm.dev, a new version a day
 //   served   the new version answers from Shipholm's shared server for sites
 //   voice    POST api.shipholm.com/speak from the site's own address (one short sentence)
 //   ai       the AI for apps without a server answers its pre-flight (no tokens spent)
@@ -17,7 +17,9 @@
 // report_email once a day, and a mail says when it works again.
 import { gzipSync } from 'node:zlib';
 
-export const JOURNEY_APP = 'provforaldern';
+// Not 'provforaldern': that Shipholm app was connected to a repository (2026-12-02), and publish_site
+// refuses an app that builds from one.
+export const JOURNEY_APP = 'provforaldern-sajt';
 const STUDIO_URL = 'https://studio.shipholm.com/';
 const SPEAK_URL = 'https://api.shipholm.com/speak';
 const AI_URL = (app) => `https://api.shipholm.com/ai/${app}`;

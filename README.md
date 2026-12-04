@@ -162,7 +162,7 @@ Every morning from 05 UTC the server walks the whole way a parent's agent goes, 
 (`server/journey.mjs`), so a broken seam between Shipholm, Studio and Skolappar is seen the same morning:
 
 1. `mcp` – Shipholm's MCP with one plain POST (no initialize, no session), as the simplest agent does.
-2. `publish` – `upload_site` + `publish_site` of a tiny site, `provforaldern.shipholm.dev` (account of
+2. `publish` – `upload_site` + `publish_site` of a tiny site, `provforaldern-sajt.shipholm.dev` (account of
    `SHIPHOLM_API_KEY`), a new version a day.
 3. `served` – the new version answers from Shipholm's shared server for sites.
 4. `voice` – `POST api.shipholm.com/speak` from the site's own address.

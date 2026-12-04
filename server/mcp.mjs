@@ -501,7 +501,7 @@ export function createTools({ store, images, checkApp, journey, curriculum }) {
       name: 'journey',
       title: 'Provföräldern: hela vägen en förälders agent går',
       description: 'Varje morgon (från 05 UTC) går en provförälder hela vägen utifrån: Shipholms MCP med ett enda anrop, publicera en liten sida ' +
-        '(provforaldern.shipholm.dev), att den visas från den delade servern, uppläsning, AI, Shipholms intyg, submit_app med dry_run hos Skolappar ' +
+        '(provforaldern-sajt.shipholm.dev), att den visas från den delade servern, uppläsning, AI, Shipholms intyg, submit_app med dry_run hos Skolappar ' +
         'och att Studio svarar. Svarar med senaste körningen, steg för steg. run: true kör nu (ett par minuter). Ett fel mejlas till report_email en gång om dagen.',
       inputSchema: obj({ run: { type: 'boolean', default: false } }),
       annotations: { readOnlyHint: false, destructiveHint: false, idempotentHint: true },
