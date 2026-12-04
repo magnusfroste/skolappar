@@ -200,7 +200,8 @@ describe('search on the site (2026-11-29)', () => {
     const m = (await call(admin, 'search_misses', {})).data;
     assert.deepEqual(m.terms.map((t) => [t.term, t.n]), [['vulkaner', 2]]);
     const open = await pub('POST', '/mcp', { jsonrpc: '2.0', id: ++n, method: 'tools/call', params: { name: 'search_misses', arguments: {} } });
-    assert.match(open.json.error?.message || '', /Unknown tool/, 'admin only');
+    assert.equal(open.json.result.isError, true, 'admin only');
+    assert.match(open.json.result.content[0].text, /bara för Skolappars administratörer/);
   });
 });
 
@@ -272,5 +273,140 @@ describe('an app\'s name fits on its card (2026-12-01)', () => {
     assert.match(long.text, /högst 20/);
     assert.equal((await call('submit_app', { ...base, title: 'Satsskogen' })).ok, true);
     assert.equal((await call('submit_app', { ...base, title: 'Kotten och tiostavarna' })).ok, true, 'a series may use 24');
+  });
+});
+
+describe('what agent_usage showed failing (2026-12-04)', () => {
+  let s; let pub; let admin; let n = 0;
+  const rpc = (who, name, args) => who('POST', '/mcp', { jsonrpc: '2.0', id: ++n, method: 'tools/call', params: { name, arguments: args } });
+  const call = async (who, name, args = {}) => {
+    const r = await rpc(who, name, args);
+    const result = r.json.result;
+    return result ? { ok: !result.isError, text: result.content[0].text, data: result.structuredContent?.result } : { ok: false, text: r.json.error.message, error: r.json.error };
+  };
+  const submission = (i) => ({ url: `https://app${i}.shipholm.dev/`, title: `Appen ${i}`, description: 'Öva något roligt med Kotten.', first_name: 'Anna', email: 'anna@example.com', accept_terms: true });
+  let ids = [];
+  before(async () => {
+    s = await startServer({ adminKey: 'k-usage', submitLimit: 100 }); pub = api(s.base); admin = api(s.base, { key: 'k-usage' });
+    for (let i = 0; i < 7; i++) {
+      ids.push((await call(admin, 'create_app', { title: `Sida ${i}`, description: 'En app att bläddra bland.', url: `https://sida${i}.skolappar.test/` })).data.app.id);
+    }
+  });
+  after(() => s.stop());
+
+  test('list_apps pages with offset or page, says total and next_offset, and serves a limit over 200 as 200', async () => {
+    for (const who of [pub, admin]) {
+      const first = (await call(who, 'list_apps', { limit: 3 })).data;
+      assert.equal(first.total, 7);
+      assert.equal(first.count, 3);
+      assert.equal(first.next_offset, 3);
+      const seen = [...first.apps];
+      let next = first.next_offset;
+      while (next !== null) {
+        const p = (await call(who, 'list_apps', { limit: 3, offset: next })).data;
+        seen.push(...p.apps);
+        next = p.next_offset;
+      }
+      assert.equal(new Set(seen.map((a) => a.id)).size, 7, 'every app once');
+      const third = (await call(who, 'list_apps', { limit: 3, page: 3 })).data;
+      assert.deepEqual(third.apps.map((a) => a.id), seen.slice(6).map((a) => a.id));
+      assert.equal(third.next_offset, null);
+      const big = await call(who, 'list_apps', { limit: 500 });
+      assert.equal(big.ok, true, big.text);
+      assert.equal(big.data.limit, 200);
+      assert.match(big.data.note, /högst|mer än 200/);
+      assert.equal((await call(who, 'list_apps', { limit: '2', offset: '1' })).data.count, 2, 'numbers sent as text');
+      assert.match((await call(who, 'list_apps', { offset: 1, page: 3, limit: 2 })).text, /offset eller page/);
+    }
+  });
+
+  test('an app by its address, name or shortened id for get_app and set_app_image; two that match are named', async () => {
+    assert.equal((await call(admin, 'get_app', { id: 'https://sida1.skolappar.test' })).data.id, ids[1]);
+    assert.equal((await call(admin, 'get_app', { id: ' <sida2> ' })).data.id, ids[2]);
+    assert.equal((await call(admin, 'get_app', { id: ids[3].slice(0, 8) })).data.id, ids[3], 'the start of the id');
+    assert.equal((await call(pub, 'get_app', { id: ids[3].toUpperCase() })).data.id, ids[3]);
+    await call(admin, 'update_app', { id: 'sida4', status: 'delisted' });
+    assert.equal((await call(admin, 'get_app', { id: 'sida4.skolappar.test' })).data.status, 'delisted', 'an admin finds a delisted app too');
+    const img = await call(admin, 'set_app_image', { id: 'sida5', image_url: 'http://127.0.0.1:1/x.png' });
+    assert.doesNotMatch(img.text, /must be a uuid|Hittar ingen/, 'the name got as far as the download');
+    const a = (await call(admin, 'create_app', { title: 'Tvilling', description: 'Den första av två.', url: 'https://tvilling-a.skolappar.test/' })).data.app.id;
+    const b = (await call(admin, 'create_app', { title: 'Tvilling', description: 'Den andra av två.', url: 'https://tvilling-b.skolappar.test/' })).data.app.id;
+    for (const who of [admin, pub]) {
+      const two = await call(who, 'get_app', { id: 'Tvilling' });
+      assert.equal(two.ok, false);
+      assert.match(two.text, /Flera appar passar "Tvilling" \(2\)/);
+      assert.ok(two.text.includes(a) && two.text.includes(b));
+    }
+    await call(admin, 'delete_app', { id: a }); await call(admin, 'delete_app', { id: b });
+  });
+
+  test('get_resource by slug, by slug given as id beside a slug, or by its address; edit_resource by slug', async () => {
+    const r = (await call(admin, 'upsert_resource', { title: 'Ljud i appen', slug: 'ljud-i-appen', content: '# Ljud\n\nText.', category: 'bygga' })).data;
+    for (const args of [{ id: 'ljud-i-appen' }, { slug: 'ljud-i-appen', id: 'ljud-i-appen' }, { id: 'https://www.skolappar.org/resurser/ljud-i-appen' },
+      { slug: 'https://www.skolappar.org/resurser/ljud-i-appen/' }, { id: r.id.toUpperCase() }]) {
+      const got = await call(admin, 'get_resource', args);
+      assert.equal(got.data?.id, r.id, JSON.stringify(args) + ' ' + got.text);
+    }
+    const edited = await call(admin, 'edit_resource', { id: 'ljud-i-appen', edits: [{ old_str: 'Text.', new_str: 'Mer text.' }] });
+    assert.equal(edited.ok, true, edited.text);
+    assert.match((await call(admin, 'get_resource', { slug: 'ljud-i-appen' })).data.content, /Mer text\./);
+    assert.match((await call(admin, 'edit_resource', { id: 'finns-inte', edits: [{ old_str: 'a', new_str: 'b' }] })).text, /Hittar ingen resurs som "finns-inte"/);
+  });
+
+  test('create_app takes curriculum_ids, and makes nothing when one is unknown', async () => {
+    const made = await call(admin, 'create_app', { title: 'Klockläge', description: 'Hela och halva timmar.', url: 'https://klocklage.skolappar.test/', curriculum_ids: ['MA.1-3.1.4'] });
+    assert.equal(made.ok, true, made.text);
+    assert.deepEqual(made.data.app.curriculum.map((p) => p.id), ['MA.1-3.1.4']);
+    const before = (await call(admin, 'list_apps', {})).data.total;
+    const bad = await call(admin, 'create_app', { title: 'Fel punkt', description: 'Ska inte skapas.', url: 'https://felpunkt.skolappar.test/', curriculum_ids: ['MA.1-3.9.9'] });
+    assert.match(bad.text, /Okända punkter i Lgr22: MA\.1-3\.9\.9.*Ingen app skapades/);
+    assert.equal((await call(admin, 'list_apps', {})).data.total, before);
+  });
+
+  test('get_curriculum takes grade as a number, "åk 7" or a range, and says when it fits no stage', async () => {
+    const stageOf = async (grade) => (await call(pub, 'get_curriculum', { subject: 'MA', grade })).data.points[0].id.split('.')[1];
+    assert.equal(await stageOf(7), '7-9');
+    assert.equal(await stageOf('åk 2'), '1-3');
+    assert.equal(await stageOf('Årskurs 5'), '4-6');
+    assert.equal(await stageOf('F'), '1-3');
+    assert.equal(await stageOf('3-6'), '4-6', "Skolappar's 3-6");
+    assert.match((await call(pub, 'get_curriculum', { subject: 'MA', grade: '1-9' })).text, /Okänd årskurs "1-9"/);
+    assert.match((await call(pub, 'get_curriculum', { subject: 'MA', grade: 7, stage: '1-3' })).text, /grade 7 hör till stadiet 7-9/);
+  });
+
+  test('update_my_app says which of id and key is wrong, and what to do', async () => {
+    const one = (await call(pub, 'submit_app', submission(1))).data;
+    const two = (await call(pub, 'submit_app', submission(2))).data;
+    const other = await call(pub, 'update_my_app', { id: one.id, app_key: two.app_key, description: 'Ny text om appen.' });
+    assert.match(other.text, new RegExp(`^Nyckeln hör till en annan app: "Appen 2" \\(id ${two.id}\\)`));
+    const gone = await call(pub, 'update_my_app', { id: '00000000-0000-4000-8000-000000000000', app_key: one.app_key, description: 'Ny text om appen.' });
+    assert.match(gone.text, /^Ingen app med det id:t.*app_status/);
+    assert.match((await call(pub, 'update_my_app', { id: one.id, app_key: 'nyckeln-ar-borta', description: 'Ny text om appen.' })).text, /^Nyckeln har fel form.*recover_app_keys/);
+    assert.match((await call(pub, 'update_my_app', { id: one.id, app_key: `sapp_${'x'.repeat(32)}`, description: 'Ny text om appen.' })).text, /^Nyckeln stämmer inte.*recover_app_keys/);
+    const legacy = ids[0];   // added by an administrator: no key at all
+    assert.match((await call(pub, 'update_my_app', { id: legacy, app_key: one.app_key, description: 'Ny text om appen.' })).text, /^Nyckeln hör till en annan app/);
+    assert.match((await call(pub, 'update_my_app', { id: legacy, app_key: `sapp_${'y'.repeat(32)}`, description: 'Ny text om appen.' })).text, /^Appen har ingen app_key än.*recover_app_keys/);
+    // the address as id, and a key copied with quotes or "Bearer"
+    const ok = await call(pub, 'update_my_app', { id: 'https://app1.shipholm.dev/', app_key: `"Bearer ${one.app_key}"`, description: 'Ny text om appen.' });
+    assert.equal(ok.ok, true, ok.text);
+    assert.equal((await call(pub, 'withdraw_my_app', { id: 'app2.shipholm.dev', app_key: two.app_key })).data.withdrawn, true);
+  });
+
+  test('a tool for administrators, called without a key, says so; a near miss names the tool; get_setting', async () => {
+    for (const name of ['journey', 'request_improvements', 'list_submissions', 'get_setting']) {
+      const r = await call(pub, name, {});
+      assert.equal(r.ok, false);
+      assert.match(r.text, new RegExp(`^${name} är bara för Skolappars administratörer`), name);
+    }
+    assert.match((await call(pub, 'request_improvements', {})).text, /app_status.*update_my_app/);
+    const near = await call(pub, 'apps_status', {});
+    assert.equal(near.error.code, -32602);
+    assert.match(near.text, /Unknown tool: apps_status\. Menade du app_status\?/);
+    assert.match((await call(admin, 'get_settings', {})).text, /Menade du (list_settings|get_setting)\?/);
+    await call(admin, 'set_setting', { key: 'weekly_app_id', value: ids[0] });
+    assert.deepEqual((await call(admin, 'get_setting', { key: 'weekly_app_id' })).data.value, ids[0]);
+    assert.match((await call(admin, 'get_setting', { key: 'finns_inte' })).text, /Ingen inställning med nyckeln "finns_inte"/);
+    const u = (await call(admin, 'agent_usage', { days: 1, role: 'public' })).data;
+    assert.ok(u.tools.find((t) => t.tool === 'journey').top_messages[0].message.startsWith('journey är bara för'), 'counted with its message');
   });
 });

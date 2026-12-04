@@ -119,6 +119,10 @@ npm test            # node --test: server tests in server/test/
 - MCP, administration: `POST /mcp` with `Authorization: Bearer $ADMIN_KEY` (or an agent key, see `AGENT_KEY_HASHES`). Tools: `list_submissions`, `resend_mail`, `list_apps`, `get_app`,
   `create_app`, `update_app`, `set_app_image`, `delete_app`, ideas, resources, categories, settings,
   `platform_stats` and `app_analytics` – plus the open tools below. A wrong key is 401, never the open part.
+  Called without a key, an administration tool answers that it is for administrators and names the open tool
+  to use instead; a misspelt tool name gets "Menade du …?". `list_apps` (both parts) pages: at most 200 apps a
+  call, `offset` or `page`, and the answer has `total` and `next_offset`. Where an app is asked for, its id,
+  address, the name in its address, its title or the first 8+ characters of its id work; two matches are named.
 - MCP, open: `POST /mcp` without a key (`server/mcp-public.mjs`). Read: `get_guide`, `publish_on_shipholm` (the steps to put an app on Shipholm: the parent allows it in the browser, no key to copy), `get_curriculum`, `get_starter`, `list_skills`, `get_skill`, `check_app`, `list_categories`, `list_apps`,
   `get_app`, `list_ideas`, `list_resources`, `app_status`, `app_stats` (openings and likes of any listed
   app; nothing about visitors). Write: `submit_app` (https address, title, description, the parent's first

@@ -280,25 +280,53 @@ export function createStore(db, { mailer, curriculum, shipholm, siteUrl = 'https
   }
 
   /**
-   * An app from what an agent has at hand instead of its id: its address (with or without https://),
-   * the name in its address ("klockan" for klockan.skolappar.org) or its title. Returns the id when
-   * exactly one app matches, else null. publishedOnly: a name or title is looked up among the
-   * published apps only (an address may also find the agent's own app that waits for review).
+   * The apps that match what an agent has at hand instead of an id: its address (with or without
+   * https://), the name in its address ("klockan" for klockan.skolappar.org), its title, or the start
+   * of its id (at least 8 characters, as agents shorten ids). [{id, title, url, status}].
+   * publishedOnly: a name, title or shortened id is looked up among the published apps only (an
+   * address may also find the agent's own app that waits for review). all: rejected and delisted apps too.
    */
-  function findApp(ref, { publishedOnly = false } = {}) {
-    const r = String(ref || '').trim();
-    if (!r) return null;
-    const rows = db.prepare(`SELECT id, url, origin_url, title, status FROM apps WHERE status IN ('pending','needs_work','approved','featured')`).all();
+  function matchApps(ref, { publishedOnly = false, all = false } = {}) {
+    const r = String(ref || '').trim().replace(/^[<"'{\[(]+|[>"'}\])]+$/g, '').trim();
+    if (!r) return [];
+    const rows = db.prepare(`SELECT id, url, origin_url, title, status FROM apps ${all ? '' : "WHERE status IN ('pending','needs_work','approved','featured')"}`).all();
     const hostOf = (u) => { try { return new URL(u).hostname.toLowerCase(); } catch { return null; } };
-    const one = (list) => (list.length === 1 ? list[0].id : null);
+    const shown = (list) => list.map(({ id, title, url, status }) => ({ id, title, url, status }));
+    if (/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(r)) return shown(rows.filter((a) => a.id === r.toLowerCase()));
     if (/[./]/.test(r)) {                                         // an address
       const host = hostOf(/^https?:\/\//i.test(r) ? r : `https://${r}`);
-      return host ? one(rows.filter((a) => [a.url, a.origin_url].some((u) => u && hostOf(u) === host))) : null;
+      return host ? shown(rows.filter((a) => [a.url, a.origin_url].some((u) => u && hostOf(u) === host))) : [];
     }
     const name = r.toLowerCase();
     const listed = rows.filter((a) => !publishedOnly || a.status !== 'pending');
-    return one(listed.filter((a) => (hostOf(a.url) || '').split('.')[0] === name))
-      || one(listed.filter((a) => String(a.title || '').trim().toLowerCase() === name));
+    if (/^[0-9a-f]{8}[0-9a-f-]*$/.test(name)) {                   // a shortened id
+      const hit = listed.filter((a) => a.id.startsWith(name));
+      if (hit.length) return shown(hit);
+    }
+    for (const match of [(a) => (hostOf(a.url) || '').split('.')[0] === name, (a) => String(a.title || '').trim().toLowerCase() === name]) {
+      const hit = listed.filter(match);
+      if (hit.length) return shown(hit);
+    }
+    return [];
+  }
+
+  /** findApp: the id when exactly one app matches (matchApps), else null. */
+  function findApp(ref, opts) {
+    const hit = matchApps(ref, opts);
+    return hit.length === 1 ? hit[0].id : null;
+  }
+
+  /** The app a submit_app key belongs to, {id, title} or null – only ever shown to the key's holder. */
+  function appByKey(key) {
+    if (typeof key !== 'string' || !key) return null;
+    const hash = createHash('sha256').update(key).digest('hex');
+    return db.prepare('SELECT id, title FROM apps WHERE app_key_hash = ?').get(hash) || null;
+  }
+
+  /** Does the app exist, and does it have a key at all (apps added by an administrator have none)? */
+  function appKeyState(id) {
+    const row = db.prepare('SELECT app_key_hash, status FROM apps WHERE id = ?').get(id);
+    return row ? { exists: true, has_key: Boolean(row.app_key_hash), status: row.status } : { exists: false, has_key: false };
   }
 
   /** Add one report: events [{e, v?}] and the seconds played. Unknown names are dropped. */
@@ -1059,7 +1087,7 @@ export function createStore(db, { mailer, curriculum, shipholm, siteUrl = 'https
     return { days, from, terms };
   }
 
-  function listAdminApps({ status, search, limit = 1000, order_by = 'created_at' } = {}) {
+  function adminAppsWhere({ status, search } = {}) {
     const where = [];
     const params = [];
     if (status) {
@@ -1070,11 +1098,23 @@ export function createStore(db, { mailer, curriculum, shipholm, siteUrl = 'https
       where.push(`(title LIKE ? ESCAPE '\\' OR description LIKE ? ESCAPE '\\' OR url LIKE ? ESCAPE '\\')`);
       params.push(likeEscape(search), likeEscape(search), likeEscape(search));
     }
+    return { sql: where.length ? `WHERE ${where.join(' AND ')}` : '', params };
+  }
+
+  /** How many apps listAdminApps would return without a limit. */
+  function countAdminApps(filter = {}) {
+    const { sql, params } = adminAppsWhere(filter);
+    return db.prepare(`SELECT COUNT(*) AS n FROM apps ${sql}`).get(...params).n;
+  }
+
+  function listAdminApps({ status, search, limit = 1000, offset = 0, order_by = 'created_at' } = {}) {
+    const { sql, params } = adminAppsWhere({ status, search });
     const order = ['created_at', 'upvotes_count', 'clicks_count', 'comments_count', 'title'].includes(order_by) ? order_by : 'created_at';
     const dir = order === 'title' ? 'ASC' : 'DESC';
+    // id breaks ties, so pages never repeat or skip an app
     const rows = db.prepare(
-      `SELECT * FROM apps ${where.length ? `WHERE ${where.join(' AND ')}` : ''} ORDER BY ${order} ${dir} LIMIT ?`
-    ).all(...params, limit);
+      `SELECT * FROM apps ${sql} ORDER BY ${order} ${dir}, id ASC LIMIT ? OFFSET ?`
+    ).all(...params, limit, offset);
     return withCategories(rows.map((r) => appRow(r, { admin: true })));
   }
 
@@ -1787,10 +1827,10 @@ export function createStore(db, { mailer, curriculum, shipholm, siteUrl = 'https
   return {
     db, voterHash,
     listCategories, getCategory, createCategory, updateCategory, deleteCategory,
-    listPublicApps, listAdminApps, getApp, recordSearchMiss, searchMisses, topApps, recentApps, relatedApps,
+    listPublicApps, listAdminApps, countAdminApps, getApp, recordSearchMiss, searchMisses, topApps, recentApps, relatedApps,
     createApp, updateApp, deleteApp, setAppCategories, trackClick,
     createSubmission, confirmEmail, sendConfirmation, resendMail,
-    appKeyMatches, saveCheck, emailConfirmed, appAtHost, findApp, recordEvents, inAppStats, stopDigest, digestApp, weeklyDigests, sendWeeklyDigest, maybeSendWeeklyDigest, sendBroadcast, confirmAddress, recordMcp, mcpUsage, attestedEmail, createReport, listReports, openReportCount, handleReport, notifyReport, dueFollowUps, maybeSendFollowUps, previewMailing, mailingsOverview, proposeChange, listChanges, reviewChange, startKeyRecovery, keyRecoveryValid, finishKeyRecovery, setOwnImage, setCurriculum, curriculumUsed, syncAddress, releaseAddress, listedAt, needsWorkAt, backToReview, appStatus, appStats,
+    appKeyMatches, appByKey, appKeyState, saveCheck, emailConfirmed, appAtHost, findApp, matchApps, recordEvents, inAppStats, stopDigest, digestApp, weeklyDigests, sendWeeklyDigest, maybeSendWeeklyDigest, sendBroadcast, confirmAddress, recordMcp, mcpUsage, attestedEmail, createReport, listReports, openReportCount, handleReport, notifyReport, dueFollowUps, maybeSendFollowUps, previewMailing, mailingsOverview, proposeChange, listChanges, reviewChange, startKeyRecovery, keyRecoveryValid, finishKeyRecovery, setOwnImage, setCurriculum, curriculumUsed, syncAddress, releaseAddress, listedAt, needsWorkAt, backToReview, appStatus, appStats,
     toggleUpvote, myUpvotes,
     listResources, getResource, getResourceBySlug, createResource, updateResource, deleteResource,
     allSettings, listSettings, getSetting, setSetting,

@@ -719,9 +719,14 @@ describe('the open MCP: an agent submits an app and follows it', () => {
     for (const name of ['update_app', 'list_submissions', 'submit_app', 'app_stats']) assert.ok(keyed.includes(name), name);
     assert.equal(keyed.length, new Set(keyed).size, 'no tool twice');
     // an admin tool is unknown without a key, and the open list never shows what is not public
-    assert.equal((await rpc(pub, 'tools/call', { name: 'update_app', arguments: { id: APP1, status: 'rejected' } })).json.error.code, -32602);
-    assert.equal((await rpc(pub, 'tools/call', { name: 'list_submissions', arguments: {} })).json.error.code, -32602);
-    const apps = (await call(pub, 'list_apps')).data;
+    // … and says so, with what to use instead (agent_usage 2026-12: journey, list_submissions without a key)
+    const upd = (await rpc(pub, 'tools/call', { name: 'update_app', arguments: { id: APP1, status: 'rejected' } })).json.result;
+    assert.equal(upd.isError, true);
+    assert.match(upd.content[0].text, /update_app är bara för Skolappars administratörer.*update_my_app/);
+    assert.equal((await call(admin, 'get_app', { id: APP1 })).data.status !== 'rejected', true, 'nothing changed');
+    assert.match((await call(pub, 'list_submissions', {})).text, /bara för.*my_apps/);
+    assert.equal((await rpc(pub, 'tools/call', { name: 'no_such_tool', arguments: {} })).json.error.code, -32602);
+    const apps = (await call(pub, 'list_apps')).data.apps;
     assert.deepEqual(apps.map((a) => a.id).sort(), [APP1, APP2]);
     assert.ok(apps.every((a) => !('submitter_email' in a) && !('user_id' in a)));
     assert.equal((await call(pub, 'get_app', { id: PENDING })).ok, false);
@@ -891,7 +896,7 @@ describe('the open MCP: an agent submits an app and follows it', () => {
     for (let i = 0; i < 6; i++) events.push({ e: 'round_start' }, { e: 'round_done', v: 90 });
     await pub('POST', '/api/events', JSON.stringify({ events }), { 'Content-Type': 'text/plain', Origin: 'https://minus.example' });
     assert.equal((await order())[0], APP2);
-    const listed = (await call(pub, 'list_apps', {})).data;
+    const listed = (await call(pub, 'list_apps', {})).data.apps;
     assert.equal(listed[0].id, APP2, 'list_apps uses the same order');
     // APP1 (lifted by us) reports far more finished rounds than started ones: that is a snippet that
     // never says round_start, not children who finish everything – it counts as neutral, not perfect

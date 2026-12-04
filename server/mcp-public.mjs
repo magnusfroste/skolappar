@@ -8,10 +8,39 @@ import { TERMS, onShipholm } from './mailings.mjs';
 import { OPEN_STATUSES, STATUS_TEXT } from './store.mjs';
 
 const uuid = { type: 'string', format: 'uuid' };
-// where an app is asked for, its address or the name in it works too (mcp.mjs, agentArgs)
-const appId = { ...uuid, description: 'Appens id – eller dess adress (https://namn.skolappar.org/) eller namnet i adressen (namn).' };
 const obj = (properties, required = []) => ({ type: 'object', properties, required, additionalProperties: false });
 const RO = { readOnlyHint: true, openWorldHint: false };
+
+// Paging for list_apps (agent_usage 2026-12: agents sent page and offset, and limit 500, to see more than
+// 200 apps). At most MAX_PAGE per call; a larger limit is served as MAX_PAGE with a note instead of refused.
+export const MAX_PAGE = 200;
+export const PAGING_HINT = `Högst ${MAX_PAGE} appar per anrop: svaret har total och next_offset – anropa igen med offset: next_offset tills next_offset är null. ` +
+  'page (1, 2, …) fungerar också, i sidor om limit appar.';
+export const pagingFields = (def) => ({
+  limit: { type: 'integer', minimum: 1, default: def, description: `Antal appar i svaret, högst ${MAX_PAGE} (ett större tal räknas som ${MAX_PAGE}).` },
+  offset: { type: 'integer', minimum: 0, description: 'Hoppa över så många appar först – next_offset från förra svaret.' },
+  page: { type: 'integer', minimum: 1, description: 'Sidnummer (1 = första) i sidor om limit appar, i stället för offset.' },
+});
+/** {offset, limit, note} from what the agent sent. */
+export function pageOf({ limit, offset, page }, def, fail) {
+  let size = limit ?? def;
+  let note;
+  if (size > MAX_PAGE) {
+    note = `limit ${size} är mer än ${MAX_PAGE} per anrop: svaret har ${MAX_PAGE}. Hämta resten med offset: next_offset.`;
+    size = MAX_PAGE;
+  }
+  if (offset != null && page != null && offset !== (page - 1) * size) fail('Ange offset eller page, inte båda.');
+  return { offset: offset ?? (page ? (page - 1) * size : 0), limit: size, note };
+}
+/** One page of apps, with what it takes to fetch the next. */
+export function page(apps, { total, offset, limit, note }) {
+  const next = offset + apps.length < total ? offset + apps.length : null;
+  return { total, offset, limit, count: apps.length, next_offset: next, ...(note ? { note } : {}), apps };
+}
+// where an app is asked for, its address, the name in it, its title or the start of its id work too
+export const APP_REF_HINT = 'Appens id – eller dess adress (https://namn.skolappar.org/ eller namn.shipholm.dev), namnet i adressen (namn) eller titeln.';
+// (mcp.mjs, agentArgs, turns those into the id before the check)
+const appId = { ...uuid, description: APP_REF_HINT };
 const RW = { readOnlyHint: false, openWorldHint: false };
 
 // A first name only: nobody is identified by it. Letters (any alphabet), hyphen, apostrophe.
@@ -38,6 +67,23 @@ function nameProblem(title) {
   if (head !== t) return `Namnet har en undertitel efter tankstreck. Kortet får bara plats med själva namnet – förslag: "${head}". Lägg resten i beskrivningen.`;
   if (t.length > (series ? SERIES_MAX : NAME_MAX)) return `Namnet är ${t.length} tecken – kortet får plats med högst ${series ? SERIES_MAX : NAME_MAX}. Välj ett eller två ord, till exempel "${t.split(/\s+/).slice(0, 2).join(' ')}", och lägg resten i beskrivningen.`;
   return null;
+}
+
+// A grade as agents write it (7, "åk 7", "årskurs 4-6", "F", "fk-2") -> the Lgr22 stage it belongs to, or null.
+// Förskoleklass and förskola have no syllabus of their own here: their nearest is 1-3. Skolappar's
+// "3-6" is 4-6, as get_curriculum's description says; any other range across two stages is unknown.
+const STAGE_OF = (g) => (g <= 3 ? '1-3' : g <= 6 ? '4-6' : '7-9');
+export function stageOfGrade(value) {
+  const v = String(value).trim().toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '')
+    .replace(/[–—]/g, '-').replace(/^(arskurs|ak|grade|klass)\s*\.?\s*/, '').replace(/\s+/g, '');
+  const num = (x) => (/^(0|f|fk|fsk|fs|forskoleklass|forskola)$/.test(x) ? 0 : /^\d$/.test(x) ? Number(x) : null);
+  if (num(v) !== null) return num(v) > 9 ? null : STAGE_OF(Math.max(num(v), 1));
+  const range = /^([a-z]+|\d)-(\d)$/.exec(v);
+  if (!range || num(range[1]) === null || num(range[2]) === null) return null;
+  const [lo, hi] = [Math.max(num(range[1]), 1), num(range[2])];
+  if (lo > hi) return null;
+  if (STAGE_OF(lo) === STAGE_OF(hi)) return STAGE_OF(lo);
+  return lo === 3 && hi === 6 ? '4-6' : null;
 }
 
 const FIRST_NAME = '^[\\p{L}][\\p{L}\'’-]{0,39}$';
@@ -73,9 +119,30 @@ export function createPublicTools({ store, images, checkApp, content, curriculum
     const unknown = store.setCurriculum(id, ids);
     if (unknown.length) fail(`Okända punkter i Lgr22: ${unknown.join(', ')}. Hämta id med get_curriculum.`);
   };
+  // agent_usage (2026-12): 63 of 81 update_my_app calls ended in "Fel app eller nyckel", which said
+  // nothing about which. Each case now has its own first sentence (what agent_usage counts) and says
+  // what to check. Nothing is told that app_status does not tell anyone already – except, to the
+  // holder of a key, which of their own apps it opens.
   const own = ({ id, app_key }) => {
-    if (!store.appKeyMatches(id, app_key)) fail('Fel app eller nyckel. Nyckeln är den som submit_app svarade med.');
-    return store.getApp(id, { admin: true });
+    const key = String(app_key || '');   // tidied in agentArgs (mcp.mjs)
+    if (store.appKeyMatches(id, key)) return store.getApp(id, { admin: true });
+    const state = store.appKeyState(id);
+    if (!state.exists) {
+      fail('Ingen app med det id:t – den kan ha dragits tillbaka. Kontrollera id:t (det som submit_app svarade med, appens adress eller namnet i den) och läs läget med app_status eller my_apps.');
+    }
+    const other = store.appByKey(key);
+    if (other) {
+      fail(`Nyckeln hör till en annan app: "${other.title}" (id ${other.id}). Varje app har sin egen app_key – ` +
+        'använd nyckeln som submit_app (eller mejlet från recover_app_keys) gav för just den här appen, eller ange id för den app nyckeln hör till.');
+    }
+    if (!state.has_key) {
+      fail('Appen har ingen app_key än – den lades in av Skolappar, inte med submit_app. Be om en nyckel med recover_app_keys och förälderns e-postadress; föräldern får en länk med nyckeln.');
+    }
+    if (!/^sapp_[A-Za-z0-9_-]{20,}$/.test(key)) {
+      fail('Nyckeln har fel form: en app_key ser ut som sapp_ följt av 32 tecken, precis som submit_app (eller sidan från recover_app_keys) gav den. Kontrollera att hela nyckeln kom med. Tappad nyckel: recover_app_keys.');
+    }
+    fail('Nyckeln stämmer inte för den här appen. Har föräldern hämtat nya nycklar med recover_app_keys slutar de gamla gälla – använd den senaste. ' +
+      'Tappad nyckel: recover_app_keys med förälderns e-postadress.');
   };
   const publicView = (a) => a && {
     id: a.id, title: a.title, description: a.description, long_description: a.long_description, url: a.url,
@@ -183,13 +250,19 @@ export function createPublicTools({ store, images, checkApp, content, curriculum
       inputSchema: obj({
         subject: { type: 'string', maxLength: 40, description: 'Ämnets kod eller namn, t.ex. MA, Matematik eller matte.' },
         stage: { type: 'string', enum: ['1-3', '4-6', '7-9', '1-6'], description: 'Stadium. Hem- och konsumentkunskap har 1-6.' },
+        grade: { type: ['string', 'integer'], maxLength: 20, description: 'I stället för stage: en årskurs (0–9, "åk 7", "F" för förskoleklass) eller Skolappars årskurs (fk-2, 3-6, 7-9). Blir stadiet den hör till.' },
         area: { type: 'string', pattern: AREA_ID, description: 'Ett områdes id, t.ex. MA.1-3.1.' },
         search: { type: 'string', minLength: 2, maxLength: 80, description: 'Ett eller flera ord, t.ex. bråk, klockan eller gånger. Vardagsord leds till läroplanens ord (klockan → tid); flest träffar först. Hittas inget kommer områdena att välja bland.' },
         limit: { type: 'integer', minimum: 1, maximum: 200, default: 60 },
       }),
       annotations: RO,
-      handler: ({ subject, stage, area, search, limit = 60 }) => {
+      handler: ({ subject, stage, grade, area, search, limit = 60 }) => {
         if (!curriculum) fail('Läroplanen är inte tillgänglig just nu.');
+        if (grade !== undefined && grade !== '') {
+          const fromGrade = stageOfGrade(grade) ?? fail(`Okänd årskurs "${grade}". Ange 0–9 (0 eller F = förskoleklass), "åk 7", ett spann inom ett stadium (4-6) eller stage: 1-3, 4-6 eller 7-9.`);
+          if (stage && stage !== fromGrade) fail(`grade ${grade} hör till stadiet ${fromGrade}, men stage är ${stage}. Ange en av dem.`);
+          stage = fromGrade;
+        }
         const source = `Skolverket, ${curriculum.source.name} (hämtad ${curriculum.source.fetched})`;
         if (!subject && !stage && !area && !search) return { source, subjects: curriculum.overview() };
         const points = curriculum.search({ subject, stage, area, q: search, limit });
@@ -245,18 +318,20 @@ export function createPublicTools({ store, images, checkApp, content, curriculum
     {
       name: 'list_apps',
       title: 'Lista publicerade appar',
-      description: 'Apparna i katalogen, för inspiration och för att se om en app redan finns. Sök i titel och beskrivning, filtrera på ämne och årskurs (slug).',
+      description: 'Apparna i katalogen, för inspiration och för att se om en app redan finns. Sök i titel och beskrivning, filtrera på ämne och årskurs (slug). ' + PAGING_HINT,
       inputSchema: obj({
         search: { type: 'string', minLength: 1, maxLength: 100 },
         subject: { type: 'string', maxLength: 60, description: 'Ämnets slug, t.ex. matte.' },
         age: { type: 'string', maxLength: 60, description: 'Årskursens slug, t.ex. fk-2.' },
         sort: { type: 'string', enum: ['recommended', 'newest', 'popular', 'clicks'], default: 'recommended', description: 'recommended: startsidans ordning (spelas nu, barnen stannar, nya, lyfta av oss).' },
-        limit: { type: 'integer', minimum: 1, maximum: 200, default: 50 },
+        ...pagingFields(50),
       }),
       annotations: RO,
-      handler: ({ search, subject, age, sort = 'recommended', limit = 50 }) =>
-        store.listPublicApps({ search, subjects: subject ? [subject] : undefined, ages: age ? [age] : undefined, sort })
-          .slice(0, limit).map(publicView),
+      handler: ({ search, subject, age, sort = 'recommended', ...rest }) => {
+        const { offset, limit, note } = pageOf(rest, 50, fail);
+        const all = store.listPublicApps({ search, subjects: subject ? [subject] : undefined, ages: age ? [age] : undefined, sort });
+        return page(all.slice(offset, offset + limit).map(publicView), { total: all.length, offset, limit, note });
+      },
     },
     {
       name: 'get_app',
@@ -511,7 +586,7 @@ export function createPublicTools({ store, images, checkApp, content, curriculum
         `curl -X PUT --data-binary @bild.png -H "X-App-Key: <app_key>" ${siteUrl}/api/apps/<id>/image (png, jpg, webp, gif, avif eller svg, högst 10 MB). ` +
         'På en publicerad app granskas den nya bilden först. Utan bild visar kortet Kotten på ämnets färg. ' + imageHint,
       inputSchema: obj({
-        id: uuid,
+        id: appId,
         app_key: { type: 'string', minLength: 10, maxLength: 100 },
         svg: { type: 'string', minLength: 20, maxLength: 400000, description: 'Hela SVG-dokumentet, från <svg …> till </svg>. viewBox i 4:3, t.ex. 0 0 1200 900. Inga skript och inga externa bilder eller typsnitt.' },
         image_url: { type: 'string', format: 'uri', maxLength: 2048 },
@@ -545,7 +620,7 @@ export function createPublicTools({ store, images, checkApp, content, curriculum
         'en avslagen app ställs i kö igen. En app som behöver förbättras (needs_work) skickas tillbaka till granskning – även utan ändrade fält, när du har rättat själva appen. På en publicerad app granskas ändringen först: den publicerade versionen ligger kvar tills den är godkänd, ' +
         'och app_status visar change. Själva appen på sin adress ändrar du utan att fråga här. Tappad nyckel: recover_app_keys. ' + imageHint,
       inputSchema: obj({
-        id: uuid,
+        id: appId,
         app_key: { type: 'string', minLength: 10, maxLength: 100 },
         title: { type: 'string', minLength: 2, maxLength: 120, description: 'Ett eller två ord, högst 20 tecken, utan undertitel.' },
         description: { type: 'string', minLength: 10, maxLength: 500 },
@@ -599,7 +674,7 @@ export function createPublicTools({ store, images, checkApp, content, curriculum
       name: 'withdraw_my_app',
       title: 'Dra tillbaka min app',
       description: 'Ta bort en app du skickat in, med dess app_key. En app som väntar raderas; en publicerad avlistas och försvinner ur katalogen.',
-      inputSchema: obj({ id: uuid, app_key: { type: 'string', minLength: 10, maxLength: 100 } }, ['id', 'app_key']),
+      inputSchema: obj({ id: appId, app_key: { type: 'string', minLength: 10, maxLength: 100 } }, ['id', 'app_key']),
       annotations: { readOnlyHint: false, destructiveHint: true, openWorldHint: false },
       handler: async ({ id, app_key }) => {
         const app = own({ id, app_key });

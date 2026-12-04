@@ -8,7 +8,7 @@ import { editMarkdown } from './markdown.mjs';
 import { IMAGE_HINT } from './guide.mjs';
 import { validate, ValidationError } from './validate.mjs';
 import { APP_STATUSES, IDEA_STATUSES } from './store.mjs';
-import { createPublicTools, PUBLIC_INSTRUCTIONS } from './mcp-public.mjs';
+import { createPublicTools, PUBLIC_INSTRUCTIONS, PAGING_HINT, APP_REF_HINT, pagingFields, pageOf, page } from './mcp-public.mjs';
 
 const PROTOCOL_VERSIONS = ['2025-06-18', '2025-03-26', '2024-11-05'];
 
@@ -24,7 +24,8 @@ const DESTRUCTIVE = { readOnlyHint: false, destructiveHint: true, openWorldHint:
 
 const defined = (o) => Object.fromEntries(Object.entries(o).filter(([, v]) => v !== undefined));
 
-export function createTools({ store, images, checkApp, journey }) {
+export function createTools({ store, images, checkApp, journey, curriculum }) {
+  const appRefId = { ...uuid, description: APP_REF_HINT };
   const tools = [
     {
       name: 'platform_stats',
@@ -97,21 +98,25 @@ export function createTools({ store, images, checkApp, journey }) {
     {
       name: 'list_apps',
       title: 'Lista appar',
-      description: 'Lista appar på skolappar, med filter på status, sökord och sortering.',
+      description: `Lista appar på skolappar, med filter på status, sökord och sortering. ${PAGING_HINT}`,
       inputSchema: obj({
         status: { type: 'string', enum: APP_STATUSES },
         search: { type: 'string', minLength: 1, description: 'Fritext i titel/beskrivning/url.' },
-        limit: { type: 'integer', minimum: 1, maximum: 200, default: 25 },
+        ...pagingFields(25),
         order_by: { type: 'string', enum: ['created_at', 'upvotes_count', 'clicks_count', 'title'], default: 'created_at' },
       }),
       annotations: RO,
-      handler: (input) => store.listAdminApps(input),
+      handler: ({ status, search, order_by, ...rest }) => {
+        const { offset, limit, note } = pageOf(rest, 25, fail);
+        const total = store.countAdminApps({ status, search });
+        return page(store.listAdminApps({ status, search, order_by, limit, offset }), { total, offset, limit, note });
+      },
     },
     {
       name: 'get_app',
       title: 'Hämta app',
       description: 'Hämta en app med kategorier (alla statusar, inklusive tipsarens uppgifter).',
-      inputSchema: obj({ id: uuid }, ['id']),
+      inputSchema: obj({ id: appRefId }, ['id']),
       annotations: RO,
       handler: ({ id }) => store.getApp(id, { admin: true }) ?? fail('Appen hittades inte.'),
     },
@@ -128,10 +133,18 @@ export function createTools({ store, images, checkApp, journey }) {
         creator_name: { type: 'string', maxLength: 120, description: 'Namnet som visas som skapare.' },
         status: { type: 'string', enum: APP_STATUSES, default: 'approved' },
         category_ids: { type: 'array', items: uuid, maxItems: 20, description: CATEGORY_HINT },
+        curriculum_ids: { type: 'array', items: { type: 'string', pattern: POINT_ID }, maxItems: 8, description: 'Appens koppling till Lgr22: id för de punkter i det centrala innehållet som appen tränar (get_curriculum).' },
       }, ['title', 'description', 'url']),
       annotations: RW,
-      handler: async ({ category_ids, image_url, ...fields }) => {
+      handler: async ({ category_ids, curriculum_ids, image_url, ...fields }) => {
+        // checked before anything is created, so a wrong point does not leave half an app behind
+        const unknown = curriculum_ids?.length ? (curriculum?.sort(curriculum_ids).unknown || []) : [];
+        if (unknown.length) return fail(`Okända punkter i Lgr22: ${unknown.join(', ')}. Hämta id med get_curriculum. Ingen app skapades.`);
         const result = store.createApp(fields, category_ids);
+        if (curriculum_ids?.length) {
+          store.setCurriculum(result.app.id, curriculum_ids);
+          result.app = store.getApp(result.app.id, { admin: true });
+        }
         if (image_url) {
           const { url } = await images.download(image_url);
           result.app = store.updateApp(result.app.id, { image_url: url }).app;
@@ -151,7 +164,7 @@ export function createTools({ store, images, checkApp, journey }) {
         'En app som ligger på Shipholm (<namn>.shipholm.dev) får adressen <namn>.skolappar.org när den godkänns och lämnar tillbaka den när den avlistas; ' +
         'svaret har då address: {url, changed, note}. note säger varför en adress inte kunde ges.',
       inputSchema: obj({
-        id: uuid,
+        id: appRefId,
         title: { type: 'string', minLength: 2, maxLength: 120 },
         description: { type: 'string', minLength: 5, maxLength: 500 },
         long_description: { type: 'string', maxLength: 10000 },
@@ -187,7 +200,7 @@ export function createTools({ store, images, checkApp, journey }) {
       name: 'set_app_image',
       title: 'Sätt appens bild från URL',
       description: `Laddar ner en bild (png, jpg, gif, webp, avif, svg; max 10 MB) och sätter den som appens bild. ${IMAGE_HINT}`,
-      inputSchema: obj({ id: uuid, image_url: { type: 'string', format: 'uri', maxLength: 2048 } }, ['id', 'image_url']),
+      inputSchema: obj({ id: appRefId, image_url: { type: 'string', format: 'uri', maxLength: 2048 } }, ['id', 'image_url']),
       annotations: { ...RW, openWorldHint: true },
       handler: async ({ id, image_url }) => {
         if (!store.getApp(id, { admin: true })) return fail('Appen hittades inte.');
@@ -204,7 +217,7 @@ export function createTools({ store, images, checkApp, journey }) {
         'reason är det skaparens agent läser i app_status, check_app och my_apps, och skaparen får det i ett mejl (bekräftad adress): ' +
         'skriv konkret vad som ska bli bättre och var, i punkter, på svenska, vänligt. När agenten har rättat och anropat update_my_app ' +
         'ligger appen bland de väntande igen, med "Förbättrad efter granskningen: …" som reason. Avslå (rejected) bara det som inte hör hemma i katalogen alls.',
-      inputSchema: obj({ id: uuid, reason: { type: 'string', minLength: 10, maxLength: 500 } }, ['id', 'reason']),
+      inputSchema: obj({ id: appRefId, reason: { type: 'string', minLength: 10, maxLength: 500 } }, ['id', 'reason']),
       annotations: RW,
       handler: async ({ id, reason }) => {
         const app = store.getApp(id, { admin: true }) ?? fail('Appen hittades inte.');
@@ -352,7 +365,7 @@ export function createTools({ store, images, checkApp, journey }) {
       name: 'get_resource',
       title: 'Läs resurs',
       description: 'En kunskapsartikel med hela innehållet (Markdown), även opublicerad. Ange id eller slug. Läs den innan du ändrar delar av den med edit_resource.',
-      inputSchema: obj({ id: uuid, slug: { type: 'string', pattern: '^[a-z0-9-]+$', maxLength: 160 } }),
+      inputSchema: obj({ id: { ...uuid, description: 'Resursens id – eller dess slug eller adress.' }, slug: { type: 'string', pattern: '^[a-z0-9-]+$', maxLength: 160 } }),
       annotations: RO,
       handler: ({ id, slug }) => {
         const r = id ? store.getResource(id) : slug ? store.listResources({ publishedOnly: false }).find((x) => x.slug === slug) : null;
@@ -447,6 +460,15 @@ export function createTools({ store, images, checkApp, journey }) {
       inputSchema: obj({ key_prefix: { type: 'string', minLength: 1 } }),
       annotations: RO,
       handler: ({ key_prefix }) => store.listSettings({ keyPrefix: key_prefix }),
+    },
+    {
+      name: 'get_setting',
+      title: 'Läs en inställning',
+      description: 'Läs en plattformsinställning med dess nyckel (t.ex. weekly_app_id). Alla nycklar: list_settings.',
+      inputSchema: obj({ key: { type: 'string', minLength: 1, maxLength: 120 } }, ['key']),
+      annotations: { ...RO, idempotentHint: true },
+      handler: ({ key }) => store.listSettings({ keyPrefix: key }).find((x) => x.key === key)
+        ?? fail(`Ingen inställning med nyckeln "${key}". Se list_settings (key_prefix filtrerar).`),
     },
     {
       name: 'send_weekly_letter',
@@ -609,7 +631,7 @@ function fail(message) {
 }
 
 export function createMcpHandler({ store, images, checkApp, journey, content, curriculum, siteUrl = 'https://www.skolappar.org', log = console }) {
-  const adminTools = createTools({ store, images, checkApp, journey });
+  const adminTools = createTools({ store, images, checkApp, journey, curriculum });
   const publicTools = createPublicTools({ store, images, checkApp, content, curriculum, siteUrl, fail, imageHint: IMAGE_HINT, categoryHint: CATEGORY_HINT });
   // With a key: the administration, plus the open tools it has no version of (submit_app, app_status …).
   const adminNames = new Set(adminTools.map((t) => t.name));
@@ -620,8 +642,38 @@ export function createMcpHandler({ store, images, checkApp, journey, content, cu
   const SYNONYMS = { grade: 'stage', app_id: 'id', image: 'image_url', sort: 'order_by', order_by: 'sort' };
   const IMAGE_TOOLS = new Set(['set_app_image', 'set_my_app_image']);
   const APP_REF_TOOLS = new Set(['get_app', 'app_status', 'app_stats', 'check_app', 'update_app', 'set_app_image',
-    'update_my_app', 'set_my_app_image', 'review_change', 'resend_mail']);
+    'update_my_app', 'set_my_app_image', 'withdraw_my_app', 'review_change', 'resend_mail', 'request_improvements']);
+  const RESOURCE_REF_TOOLS = new Set(['get_resource', 'edit_resource', 'upsert_resource', 'delete_resource']);
   const UUID_RE = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
+  const unwrap = (v) => String(v).trim().replace(/^[<"'`{[(]+|[>"'`}\])]+$/g, '').trim();
+
+  /** An app's id from its id, address, name, title or shortened id – or a ToolFailure that says why not. */
+  function appRef(ref, tool, ctx) {
+    const admin = ctx.role === 'admin';
+    const hits = store.matchApps(ref, { publishedOnly: !admin && tool !== 'app_status', all: admin });
+    if (hits.length === 1) return hits[0].id;
+    if (!hits.length) {
+      throw new ToolFailure(`Hittar ingen app som "${ref}". Ange appens id (från list_apps eller submit_app), hela adressen ` +
+        '(https://namn.skolappar.org/ eller namn.shipholm.dev) eller namnet i adressen (namn).');
+    }
+    // more than one: say which, as far as the caller may see them (an open caller: listed apps only)
+    const shown = hits.filter((a) => admin || ['approved', 'featured'].includes(a.status)).slice(0, 10);
+    throw new ToolFailure(`Flera appar passar "${ref}" (${hits.length}). Ange appens id` +
+      (shown.length ? `: ${shown.map((a) => `${a.id} (${a.title}, ${a.url}${admin ? `, ${a.status}` : ''})`).join('; ')}.` : ' eller hela adressen.'));
+  }
+
+  /** A resource's id from its id, slug, address (…/resurser/<slug>) or title. */
+  function resourceRef(ref) {
+    let r = unwrap(ref);
+    if (/[/.]/.test(r)) r = r.replace(/[?#].*$/, '').replace(/\/+$/, '').split('/').pop();
+    const all = store.listResources({ publishedOnly: false });
+    const hits = all.filter((x) => x.slug === r.toLowerCase());
+    const byTitle = hits.length ? hits : all.filter((x) => String(x.title || '').trim().toLowerCase() === r.toLowerCase());
+    if (byTitle.length === 1) return byTitle[0].id;
+    throw new ToolFailure(byTitle.length ? `Flera resurser heter "${ref}". Ange id: ${byTitle.map((x) => `${x.id} (${x.slug})`).join(', ')}.`
+      : `Hittar ingen resurs som "${ref}". Ange id eller slug från list_resources.`);
+  }
+
   function agentArgs(tool, args, ctx) {
     if (!args || typeof args !== 'object' || Array.isArray(args)) return args;
     const known = tool.inputSchema?.properties || {};
@@ -631,17 +683,69 @@ export function createMcpHandler({ store, images, checkApp, journey, content, cu
     if (IMAGE_TOOLS.has(tool.name)) move('url', 'image_url');        // the picture's address
     else if (APP_REF_TOOLS.has(tool.name)) move('url', 'id');         // the app's address, where its id is asked for
     if ('app' in out && !('app' in known)) move('app', APP_REF_TOOLS.has(tool.name) && 'id' in known && (tool.name !== 'check_app' || UUID_RE.test(String(out.app))) ? 'id' : 'url');
-    if (tool.name === 'get_resource' && typeof out.id === 'string' && !UUID_RE.test(out.id) && !out.slug) { out.slug = out.id; delete out.id; }
-    if (APP_REF_TOOLS.has(tool.name) && typeof out.id === 'string' && out.id && !UUID_RE.test(out.id)) {
-      const ref = out.id;
-      const id = store.findApp(ref, { publishedOnly: ctx.role !== 'admin' && tool.name !== 'app_status' });
-      if (!id) {
-        throw new ToolFailure(`Hittar ingen app som "${ref}". Ange appens id (från list_apps eller submit_app), hela adressen ` +
-          '(https://namn.skolappar.org/) eller namnet i adressen (namn).');
+    // a number sent as text ("limit": "50") where a whole number is asked for
+    for (const [k, v] of Object.entries(out)) if (known[k]?.type === 'integer' && typeof v === 'string' && /^\s*\d+\s*$/.test(v)) out[k] = Number(v);
+    // a key copied with what was around it ("Bearer sapp_…", quotes)
+    if (typeof out.app_key === 'string') out.app_key = unwrap(out.app_key).replace(/^(bearer\s+|app_key\s*[:=]\s*)/i, '').trim();
+    if (RESOURCE_REF_TOOLS.has(tool.name) && typeof out.id === 'string' && !UUID_RE.test(unwrap(out.id))) {
+      if (tool.name === 'get_resource') {
+        // a slug in id: read it as the slug (an address too), unless a slug is given as well
+        const slug = unwrap(out.id).replace(/[?#].*$/, '').replace(/\/+$/, '').split('/').pop().toLowerCase();
+        if (!out.slug || out.slug === slug) { out.slug = slug; delete out.id; } else out.id = resourceRef(out.id);
+      } else out.id = resourceRef(out.id);
+    } else if (RESOURCE_REF_TOOLS.has(tool.name) && typeof out.id === 'string') out.id = unwrap(out.id).toLowerCase();
+    if (tool.name === 'get_resource' && typeof out.slug === 'string' && /[/.]/.test(out.slug)) {
+      out.slug = unwrap(out.slug).replace(/[?#].*$/, '').replace(/\/+$/, '').split('/').pop().toLowerCase();
+    }
+    if (APP_REF_TOOLS.has(tool.name) && typeof out.id === 'string') {
+      const ref = unwrap(out.id);
+      if (!ref) throw new ToolFailure('Ange appens id – eller dess adress eller namnet i adressen.');
+      if (UUID_RE.test(ref)) out.id = ref.toLowerCase();
+      else {
+        const id = appRef(ref, tool.name, ctx);
+        if (tool.name === 'check_app' && ctx.role !== 'admin') { delete out.id; out.url ??= store.getApp(id, { admin: true }).url; } else out.id = id;
       }
-      if (tool.name === 'check_app' && ctx.role !== 'admin') { delete out.id; out.url ??= store.getApp(id, { admin: true }).url; } else out.id = id;
     }
     return out;
+  }
+
+  // A tool name that only exists with a key, or a near miss of one that exists (agent_usage 2026-12:
+  // journey, request_improvements and list_submissions were called without a key, apps_status for
+  // app_status). The open caller is told it is for administrators and what it can use instead.
+  const OPEN_INSTEAD = {
+    list_submissions: 'Dina egna inskickade appar: my_apps (med deras id) eller app_status.',
+    request_improvements: 'Vad granskaren bett om står som reason i app_status; rätta appen och anropa update_my_app.',
+    update_app: 'Din egen app: update_my_app med id och app_key.',
+    set_app_image: 'Din egen app: set_my_app_image med id och app_key.',
+    delete_app: 'Din egen app: withdraw_my_app med id och app_key.',
+    create_app: 'Skicka in en app: submit_app.',
+    list_changes: 'En ändring av din egen app syns som change i app_status.',
+    review_change: 'En ändring av din egen app syns som change i app_status.',
+    resend_mail: 'Tappad app_key: recover_app_keys.',
+    app_analytics: 'Statistik för en app: app_stats.',
+    platform_stats: 'Apparna i katalogen: list_apps (svaret har total).',
+  };
+  const ALIASES = { apps_status: 'app_status', app_state: 'app_status', status: 'app_status', my_app: 'my_apps', list_app: 'list_apps', get_apps: 'list_apps',
+    search_apps: 'list_apps', guide: 'get_guide', curriculum: 'get_curriculum', get_categories: 'list_categories', submit: 'submit_app',
+    update_my_apps: 'update_my_app', get_settings: 'list_settings', publish_app: 'publish_on_shipholm' };
+  const distance = (a, b) => {
+    const d = Array.from({ length: a.length + 1 }, (_, i) => [i, ...Array(b.length).fill(0)]);
+    for (let j = 1; j <= b.length; j++) d[0][j] = j;
+    for (let i = 1; i <= a.length; i++) for (let j = 1; j <= b.length; j++) {
+      d[i][j] = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+    }
+    return d[a.length][b.length];
+  };
+  function unknownTool(name, ctx) {
+    const n = String(name ?? '');
+    if (ctx.role !== 'admin' && adminNames.has(n)) {
+      const extra = n === 'journey' ? 'Provförälderns körningar läses av Skolappar.' : OPEN_INSTEAD[n] || 'Se tools/list för det du kan använda utan nyckel.';
+      return { result: { content: [{ type: 'text', text: `${n} är bara för Skolappars administratörer (kräver administrationsnyckel). ${extra}` }], isError: true } };
+    }
+    const names = [...byName[ctx.role].keys()];
+    const near = names.includes(ALIASES[n]) ? ALIASES[n]
+      : names.map((t) => [t, distance(n.toLowerCase(), t)]).filter(([, d]) => d <= 2).sort((a, b) => a[1] - b[1])[0]?.[0];
+    return { error: { code: -32602, message: `Unknown tool: ${n}.${near ? ` Menade du ${near}?` : ''} Se tools/list.` } };
   }
 
   const toolsFor = {
@@ -655,7 +759,7 @@ export function createMcpHandler({ store, images, checkApp, journey, content, cu
 
   async function callTool(params, ctx) {
     const tool = byName[ctx.role].get(params?.name);
-    if (!tool) return { error: { code: -32602, message: `Unknown tool: ${params?.name}` } };
+    if (!tool) return unknownTool(params?.name, ctx);
     let args = params.arguments ?? {};
     try {
       args = agentArgs(tool, args, ctx);
