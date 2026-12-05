@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import { PublicNav } from "@/components/PublicNav";
 import { PublicFooter } from "@/components/PublicFooter";
 import { SEO } from "@/components/SEO";
@@ -26,6 +27,12 @@ const Privacy = () => {
               Din integritet är viktig för oss. Denna policy beskriver hur skolappar.org 
               samlar in, använder och skyddar dina personuppgifter i enlighet med 
               EU:s dataskyddsförordning (GDPR).
+            </p>
+
+            <p className="text-muted-foreground leading-relaxed">
+              Är du rektor, IT-ansvarig eller dataskyddsombud? Sidan{" "}
+              <Link to="/for-skolor" className="text-primary hover:underline">För skolor</Link>{" "}
+              säger kort vad som sparas när elever använder apparna.
             </p>
 
             <section className="space-y-3">

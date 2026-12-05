@@ -127,6 +127,9 @@ export default function Index() {
                 <li key={t} className="rounded-full border border-border bg-card/70 px-3 py-1 text-muted-foreground">{t}</li>
               ))}
             </ul>
+            <p className="mt-3 text-center text-sm text-muted-foreground md:text-left">
+              Lärare eller rektor? <Link to="/for-skolor" className="font-medium text-primary underline-offset-4 hover:underline">För skolor</Link> – vad som sparas och hur apparna granskas.
+            </p>
           </div>
           <KottenHello className="h-40 w-40 flex-none md:h-64 md:w-64" />
         </div>

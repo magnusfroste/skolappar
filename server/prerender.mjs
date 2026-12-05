@@ -7,6 +7,17 @@ import { markdownToHtml, markdownText } from './markdown.mjs';
 import { guideMarkdown, GUIDE_TITLE } from './guide.mjs';
 import { landing } from './landing.mjs';
 import { TERMS } from './mailings.mjs';
+import { readFileSync } from 'node:fs';
+
+// "För skolor" (/for-skolor): one Markdown file that the React page imports too, so the page and its
+// prerendered text always say the same. Front matter: title, description, updated.
+const forSchoolsText = readFileSync(new URL('./content/for-skolor.md', import.meta.url), 'utf8').replace(/\r\n?/g, '\n');
+const forSchoolsHead = /^---\n([\s\S]*?)\n---\n/.exec(forSchoolsText);
+const forSchoolsField = (key) => new RegExp(`^${key}:\\s*(.+)$`, 'm').exec(forSchoolsHead?.[1] || '')?.[1].trim() || '';
+export const FOR_SCHOOLS = {
+  title: forSchoolsField('title'), description: forSchoolsField('description'), updated: forSchoolsField('updated'),
+  markdown: forSchoolsHead ? forSchoolsText.slice(forSchoolsHead[0].length).trim() : forSchoolsText,
+};
 
 const CATEGORY_SLUGS = { platforms: 'plattformar', tips: 'tips', learn: 'lara', inspiration: 'inspiration' };
 const CATEGORY_TITLES = {
@@ -167,6 +178,11 @@ export function pageFor(path, { store, siteUrl }) {
   if (p === '/villkor') {
     return { status: 200, canonical: canonical(p), title: fullTitle(STATIC[p].title), description: STATIC[p].description,
       body: `<article><p>Senast uppdaterade ${esc(TERMS.version)}</p>${markdownToHtml(TERMS.markdown)}</article>` };
+  }
+
+  if (p === '/for-skolor') {
+    return { status: 200, canonical: canonical(p), title: fullTitle(FOR_SCHOOLS.title), description: FOR_SCHOOLS.description,
+      body: `<article>${markdownToHtml(FOR_SCHOOLS.markdown)}</article>` };
   }
 
   if (STATIC[p]) {

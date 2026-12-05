@@ -63,6 +63,7 @@ const STATIC_PAGES = [
   ['/tipsa', 'monthly', '0.6'],
   ['/startmall', 'monthly', '0.6'],
   ['/testa-din-app', 'monthly', '0.5'],
+  ['/for-skolor', 'monthly', '0.6'],
   ['/villkor', 'yearly', '0.3'],
   ['/integritet', 'yearly', '0.3'],
 ];
