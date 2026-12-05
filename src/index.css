@@ -295,3 +295,15 @@ img {
   .kotten-hello.is-awake .kotten-figure, .kotten-hello.is-cheering .kotten-figure, .kotten-hello.is-awake .kotten-wave { animation: none; }
   .kotten-hello.is-awake .kotten-bubble { animation: none; opacity: 1; transform: translate(-50%, 0); }
 }
+
+/* "För skolor" on paper or as a PDF (ForSchools.tsx): black on white, every link written out. */
+@media print {
+  @page { margin: 18mm 16mm; }
+  html:has(.for-skolor), body:has(.for-skolor) { background: #fff !important; }
+  .for-skolor { background: #fff !important; color: #000; }
+  .for-skolor h1, .for-skolor h2 { color: #000; }
+  .for-skolor article a { color: #000; }
+  .for-skolor article a[href^="/"]::after { content: " (skolappar.org" attr(href) ")"; font-size: 0.85em; }
+  .for-skolor article a[href^="http"]::after { content: " (" attr(href) ")"; font-size: 0.85em; }
+  .for-skolor .for-skolor-kort { background: #fff !important; border-color: #000 !important; }
+}

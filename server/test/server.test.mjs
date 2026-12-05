@@ -382,6 +382,18 @@ describe('with ADMIN_KEY', () => {
     assert.doesNotMatch(sitemap.text, /utkast/);
   });
 
+  test('/for-skolor is prerendered from its Markdown file and in the sitemap', async () => {
+    const page = await pub('GET', '/for-skolor');
+    assert.equal(page.status, 200);
+    assert.match(page.text, /<title>För skolor \| Skolappar<\/title>/);
+    assert.match(page.text, /<link rel="canonical" href="https:\/\/skolappar\.test\/for-skolor"/);
+    assert.match(page.text, /<main class="ssr"><article><h1>Skolappar för skolor<\/h1>/);
+    assert.match(page.text, /<h2>Personuppgiftsbiträdesavtal<\/h2>/);
+    assert.match(page.text, /<blockquote>/, 'the short answer in a box at the top');
+    assert.doesNotMatch(page.text, /^---/m, 'no front matter in the text');
+    assert.match((await pub('GET', '/sitemap.xml')).text, /<loc>https:\/\/skolappar\.test\/for-skolor<\/loc>/);
+  });
+
   test('an agent edits parts of an article over MCP', async () => {
     let n = 0;
     const call = async (who, name, args = {}) => {

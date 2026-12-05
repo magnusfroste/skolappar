@@ -26,6 +26,7 @@ const NotFound = lazy(() => import("./pages/NotFound"));
 const StarterDemo = lazy(() => import("./pages/StarterDemo"));
 const Terms = lazy(() => import("./pages/Terms"));
 const Privacy = lazy(() => import("./pages/Privacy"));
+const ForSchools = lazy(() => import("./pages/ForSchools"));
 const TestYourApp = lazy(() => import("./pages/TestYourApp"));
 const BuildGuide = lazy(() => import("./pages/BuildGuide"));
 const SubjectApps = lazy(() => import("./pages/SubjectApps"));
@@ -66,6 +67,7 @@ const App = () => (
             <Route path="/startmall" element={<StarterDemo />} />
             <Route path="/villkor" element={<Terms />} />
             <Route path="/integritet" element={<Privacy />} />
+            <Route path="/for-skolor" element={<ForSchools />} />
             <Route path="/testa-din-app" element={<TestYourApp />} />
             <Route path="/bygg" element={<BuildGuide />} />
             <Route path="/appar/:subject" element={<SubjectApps />} />

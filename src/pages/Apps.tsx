@@ -37,7 +37,11 @@ export default function Apps() {
   
   const [search, setSearch] = useState('');
   const [selectedSubjects, setSelectedSubjects] = useState<string[]>([]);
-  const [selectedAges, setSelectedAges] = useState<string[]>([]);
+  // ?alder=larare opens the list with that grade chosen (the link from /for-skolor)
+  const [selectedAges, setSelectedAges] = useState<string[]>(() => {
+    const a = new URLSearchParams(window.location.search).get('alder');
+    return a ? [a] : [];
+  });
   const [selectedTypes, setSelectedTypes] = useState<string[]>([]);
   const [sort, setSort] = useState<'recommended' | 'newest' | 'popular' | 'comments'>('recommended');
   const [mobileFiltersOpen, setMobileFiltersOpen] = useState(false);

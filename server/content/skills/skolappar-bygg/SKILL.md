@@ -26,6 +26,8 @@ innehåll ligger på `https://www.skolappar.org/guide.md` och `https://www.skola
    Bygger du med ett eget ramverk gäller samma krav – gå igenom guidens avsnitt `touch` och `barnet`.
 5. **Följ Skolappars utseende** (guidens avsnitt `utseende`): ljust och lugnt, stora rundade knappar,
    stjärnor uppe till höger, direkt återkoppling och ett resultat – gärna ett quiz – på slutet.
+   När barnet har byggt eller ställt in något står resultatet kvar med "Rätt!" tills barnet trycker
+   "Nästa", och en inspelad replik klipps aldrig av av nästa (en kö) – guidens avsnitt `utseende`.
    Kotten som figur för förskola–åk 3 (bilderna med `get_kotten` – rita ingen egen), nedtonad för åk 4–6,
    ingen figur för åk 7–9.
    Enkel grafik i block går bra, men **varje sak som ritas ska kännas igen** och se ut som det den heter

@@ -29,6 +29,9 @@ export function PublicFooter() {
             <Link to="/resurser" className="text-muted-foreground hover:text-foreground transition-colors">
               Resurser
             </Link>
+            <Link to="/for-skolor" className="text-muted-foreground hover:text-foreground transition-colors">
+              För skolor
+            </Link>
             <Link to="/villkor" className="text-muted-foreground hover:text-foreground transition-colors">
               Villkor
             </Link>
