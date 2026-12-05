@@ -3,6 +3,7 @@
 import { randomUUID, randomBytes, createHash, timingSafeEqual } from 'node:crypto';
 import { transaction, serverSecret } from './db.mjs';
 import { createSearch, fold } from './search.mjs';
+import { lessonCode, newLessonCode, LESSON_HOURS, LESSON_KEEP_HOURS, LESSON_MAX_APPS, LESSON_EVENTS, LESSON_MIN_ROUNDS_FOR_AVERAGE } from './klass.mjs';
 import { appKeysMail, confirmSubmissionMail, weeklyDigestMail } from './mailer.mjs';
 import { MAILINGS, mailing, render, appsPhrase, TERMS, onShipholm, shipholmOffer } from './mailings.mjs';
 
@@ -392,6 +393,170 @@ export function createStore(db, { mailer, curriculum, shipholm, siteUrl = 'https
         return recorded + browser ? { recorded, browser, share_recorded: recorded + browser >= 5 ? Math.round((recorded / (recorded + browser)) * 100) / 100 : null } : null;
       })(),
       note: 'Från kodsnutten i appen (kotten.js). Antal per dag, inget om enskilda barn.',
+    };
+  }
+
+  // ---------- class mode: lessons ----------
+  // A teacher starts a lesson (a code and a secret key, no account); pupils open its apps with
+  // ?klass=<code>, and the snippet adds the code to what it already sends. Kept: sums per lesson,
+  // app and event – never a row per pupil, never an address. The activity of the last minute is in
+  // memory only. A lesson takes events for LESSON_HOURS and is deleted LESSON_KEEP_HOURS after it ends.
+
+  const keyHash = (key) => createHash('sha256').update(String(key)).digest('hex');
+  const lessonActivity = new Map();   // `${code} ${appId}` -> [[ms, events], …] of the last minute
+
+  function lessonRow(code) {
+    const c = lessonCode(code);
+    return c ? db.prepare('SELECT * FROM lessons WHERE code = ?').get(c) || null : null;
+  }
+  const lessonActive = (row) => Boolean(row) && row.ends_at > now();
+
+  function lessonApps(code) {
+    return db.prepare(
+      `SELECT a.id, a.title, a.url, a.image_url FROM lesson_apps la JOIN apps a ON a.id = la.app_id
+       WHERE la.code = ? AND a.status IN ('approved','featured') ORDER BY la.position`
+    ).all(code).map((a) => ({
+      id: a.id, title: a.title, url: a.url, image_url: a.image_url || null,
+      // the subject, for the card's colour and symbol
+      categories: db.prepare(`SELECT c.type, c.slug, c.icon, c.name FROM app_categories ac JOIN categories c ON c.id = ac.category_id WHERE ac.app_id = ? AND c.type = 'subject'`).all(a.id).map((c) => ({ ...c })),
+    }));
+  }
+
+  /** A new lesson with these listed apps: {code, key, ends_at, apps}. The key is shown once and kept only as a hash. */
+  function createLesson(appIds = []) {
+    cleanupLessons();
+    const ids = [...new Set((Array.isArray(appIds) ? appIds : []).filter((id) => typeof id === 'string'))];
+    if (!ids.length || ids.length > LESSON_MAX_APPS) return { error: `Välj 1–${LESSON_MAX_APPS} appar` };
+    const listed = new Set(db.prepare(`SELECT id FROM apps WHERE status IN ('approved','featured') AND id IN (${ids.map(() => '?').join(',')})`).all(...ids).map((r) => r.id));
+    const apps = ids.filter((id) => listed.has(id));
+    if (apps.length !== ids.length) return { error: 'En av apparna finns inte i katalogen' };
+    const key = randomBytes(24).toString('base64url');
+    const createdAt = now();
+    const endsAt = new Date(Date.now() + LESSON_HOURS * 3600_000).toISOString();
+    let code = null;
+    transaction(db, () => {
+      for (let i = 0; i < 20 && !code; i++) {
+        const c = newLessonCode();
+        if (!db.prepare('SELECT 1 FROM lessons WHERE code = ?').get(c)) code = c;
+      }
+      if (!code) throw new Error('no free lesson code');
+      db.prepare('INSERT INTO lessons (code, key_hash, created_at, ends_at) VALUES (?, ?, ?, ?)').run(code, keyHash(key), createdAt, endsAt);
+      const add = db.prepare('INSERT INTO lesson_apps (code, app_id, position) VALUES (?, ?, ?)');
+      apps.forEach((id, i) => add.run(code, id, i));
+      db.prepare(`INSERT INTO lessons_daily (day, started) VALUES (?, 1) ON CONFLICT(day) DO UPDATE SET started = started + 1`).run(createdAt.slice(0, 10));
+    });
+    return { code, key, created_at: createdAt, ends_at: endsAt, apps: lessonApps(code) };
+  }
+
+  /** What a pupil sees: the lesson's apps, and whether it is still on. No counts. Null when there is no such lesson. */
+  function getLesson(code) {
+    const row = lessonRow(code);
+    if (!row) return null;
+    return { code: row.code, ends_at: row.ends_at, active: lessonActive(row), apps: lessonApps(row.code) };
+  }
+
+  /** Does the key open this lesson? (compared as hashes, in constant time) */
+  function lessonKeyMatches(row, key) {
+    if (!row || typeof key !== 'string' || !key) return false;
+    return timingSafeEqual(Buffer.from(keyHash(key), 'hex'), Buffer.from(row.key_hash, 'hex'));
+  }
+
+  function recentActivity(code, appId, at = Date.now()) {
+    const k = `${code} ${appId}`;
+    const fresh = (lessonActivity.get(k) || []).filter(([t]) => at - t < 60_000);
+    if (fresh.length) lessonActivity.set(k, fresh); else lessonActivity.delete(k);
+    return fresh.reduce((s, [, n]) => s + n, 0);
+  }
+
+  /**
+   * The teacher's view: per app the class's sums. null: no such lesson; false: the key does not open it.
+   * The average result is shown from LESSON_MIN_ROUNDS_FOR_AVERAGE finished rounds, so it is never one pupil's.
+   */
+  function lessonView(code, key) {
+    const row = lessonRow(code);
+    if (!row) return null;
+    if (!lessonKeyMatches(row, key)) return false;
+    const sums = new Map();
+    for (const r of db.prepare('SELECT app_id, event, n, total FROM lesson_events WHERE code = ?').all(row.code)) sums.set(`${r.app_id} ${r.event}`, r);
+    const reports = new Set(db.prepare(`SELECT DISTINCT app_id FROM app_events_daily WHERE event IN ('round_start','round_done')`).all().map((r) => r.app_id));
+    const at = Date.now();
+    const apps = lessonApps(row.code).map((a) => {
+      const n = (e) => sums.get(`${a.id} ${e}`)?.n || 0;
+      const done = sums.get(`${a.id} round_done`);
+      return {
+        ...a,
+        opened: n('start'),
+        rounds_started: n('round_start'),
+        rounds_done: n('round_done'),
+        average_result: done && done.n >= LESSON_MIN_ROUNDS_FOR_AVERAGE ? Math.round(done.total / done.n) : null,
+        hints: n('hint'),
+        events_last_minute: recentActivity(row.code, a.id, at),
+        // the app has ever told skolappar about its rounds (else the teacher sees only "opened")
+        reports_rounds: reports.has(a.id),
+      };
+    });
+    return { code: row.code, created_at: row.created_at, ends_at: row.ends_at, active: lessonActive(row), apps };
+  }
+
+  /** The teacher ends the lesson now: no more events are taken; the counts go 24 hours later. */
+  function endLesson(code, key) {
+    const row = lessonRow(code);
+    if (!row) return null;
+    if (!lessonKeyMatches(row, key)) return false;
+    if (lessonActive(row)) db.prepare('UPDATE lessons SET ends_at = ? WHERE code = ?').run(now(), row.code);
+    return lessonView(row.code, key);
+  }
+
+  /** Is there a lesson on now with this code? (the code in its one form, or null) */
+  function activeLessonCode(code) {
+    const row = lessonRow(code);
+    return lessonActive(row) ? row.code : null;
+  }
+
+  /** Add the snippet's events to a lesson that is on and has this app. Only the sums; the number is also kept a minute in memory. */
+  function recordLessonEvents(code, appId, events = []) {
+    const row = lessonRow(code);
+    if (!lessonActive(row) || !db.prepare('SELECT 1 FROM lesson_apps WHERE code = ? AND app_id = ?').get(row.code, appId)) return 0;
+    const add = db.prepare(
+      `INSERT INTO lesson_events (code, app_id, event, n, total) VALUES (?, ?, ?, 1, ?)
+       ON CONFLICT(code, app_id, event) DO UPDATE SET n = n + 1, total = total + excluded.total`
+    );
+    let kept = 0;
+    transaction(db, () => {
+      for (const ev of (Array.isArray(events) ? events : []).slice(0, 50)) {
+        if (!ev || !LESSON_EVENTS.has(ev.e)) continue;
+        const v = ev.e === 'round_done' && Number.isFinite(ev.v) ? Math.max(0, Math.min(100, Math.round(ev.v))) : 0;
+        add.run(row.code, appId, ev.e, v);
+        kept++;
+      }
+    });
+    if (kept) {
+      const k = `${row.code} ${appId}`;
+      recentActivity(row.code, appId);
+      lessonActivity.set(k, [...(lessonActivity.get(k) || []), [Date.now(), kept]]);
+    }
+    return kept;
+  }
+
+  /** Delete the lessons that ended more than LESSON_KEEP_HOURS ago, with their counts. Returns how many. */
+  function cleanupLessons(at = Date.now()) {
+    const before = new Date(at - LESSON_KEEP_HOURS * 3600_000).toISOString();
+    const gone = db.prepare('SELECT code FROM lessons WHERE ends_at < ?').all(before).map((r) => r.code);
+    if (gone.length) db.prepare('DELETE FROM lessons WHERE ends_at < ?').run(before);
+    for (const k of lessonActivity.keys()) if (gone.includes(k.split(' ')[0])) lessonActivity.delete(k);
+    return gone.length;
+  }
+
+  /** For admin: how many lessons were started (counts only) and how many are on now. */
+  function lessonStats() {
+    const day = (d) => new Date(Date.now() - d * 86400000).toISOString().slice(0, 10);
+    const since = (d) => db.prepare('SELECT COALESCE(SUM(started), 0) AS n FROM lessons_daily WHERE day >= ?').get(day(d)).n;
+    return {
+      started_today: since(0),
+      started_last_7_days: since(6),
+      started_last_30_days: since(29),
+      started_total: db.prepare('SELECT COALESCE(SUM(started), 0) AS n FROM lessons_daily').get().n,
+      on_now: db.prepare('SELECT COUNT(*) AS n FROM lessons WHERE ends_at > ?').get(now()).n,
     };
   }
 
@@ -1709,6 +1874,7 @@ export function createStore(db, { mailer, curriculum, shipholm, siteUrl = 'https
       categories: count('SELECT COUNT(*) AS n FROM categories'),
       upvotes: count('SELECT COALESCE(SUM(upvotes_count), 0) AS n FROM apps') + count('SELECT COALESCE(SUM(upvotes_count), 0) AS n FROM ideas'),
       clicks: count('SELECT COALESCE(SUM(clicks_count), 0) AS n FROM apps'),
+      lessons: lessonStats(),
     };
   }
 
@@ -1763,6 +1929,7 @@ export function createStore(db, { mailer, curriculum, shipholm, siteUrl = 'https
     listResources, getResource, getResourceBySlug, createResource, updateResource, deleteResource,
     allSettings, listSettings, getSetting, setSetting,
     listIdeas, topIdeas, getIdea, createIdea, updateIdea, deleteIdea, ideaStats,
+    createLesson, getLesson, lessonView, endLesson, activeLessonCode, recordLessonEvents, cleanupLessons, lessonStats,
     publicStats, platformStats, appAnalytics,
     log,
   };

@@ -1,6 +1,6 @@
 import { AppThumbnail } from '@/components/AppThumbnail';
 import { useParams, Link, useNavigate } from 'react-router-dom';
-import { BadgeCheck, ArrowLeft, ExternalLink, ChevronUp, Eye, Monitor, Tablet, Smartphone, Layers, Play, Flag, CodeXml } from 'lucide-react';
+import { BadgeCheck, ArrowLeft, ExternalLink, ChevronUp, Eye, Monitor, Tablet, Smartphone, Layers, Play, Flag, CodeXml, Users } from 'lucide-react';
 import { AppPlayer } from '@/components/AppPlayer';
 import { useState } from 'react';
 import { format } from 'date-fns';
@@ -267,6 +267,11 @@ export default function AppDetail() {
             <span>Gilla</span>
           </Button>
           <ShareButton appId={app.id} appTitle={app.title} />
+          {(app.status === 'approved' || app.status === 'featured') && (
+            <Button variant="secondary" size="sm" className="gap-2" asChild>
+              <Link to={`/klass?app=${app.id}`}><Users className="w-4 h-4" /> Använd i klassen</Link>
+            </Button>
+          )}
           <span className="flex items-center gap-1.5 text-sm text-muted-foreground">
             <Eye className="w-4 h-4" />
             {app.clicks_count || 0}

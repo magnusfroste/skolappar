@@ -26,6 +26,14 @@
   it must never set a cookie, use storage, send an id or anything typed by the child. `POST /api/events` keeps
   only counts and sums per app, day and event (`app_events_daily`); the IP address is a rate-limit key in memory,
   never stored. A new event name goes in `EVENT_NAMES` in the store, the snippet and the guide section `kodsnutten`.
+- Class mode (`/klass`, `/k/<code>`, `server/klass.mjs`): a teacher starts a lesson without an account and gets a
+  code and a secret key (kept only as a hash; sent as `X-Lesson-Key`, in the page's `#fragment`, never in an address
+  the server logs). The snippet may read `klass` from its page's address once, keep it in memory and add it to its
+  events: the code is made by a teacher and names a lesson, never a child – it is the only thing the snippet sends
+  besides the counts. A lesson keeps only sums per lesson, app and event (`lesson_events`; the last minute's
+  activity in memory), never a row per pupil or an address; the average result is shown from 3 finished rounds.
+  It takes events for 12 hours and is deleted 24 hours after it ends (`cleanupLessons`, on the hourly round);
+  `lessons_daily` keeps only how many were started.
 - The recommended order is the same for every visitor; it uses nothing about the visitor. What a child played
   steers "Mer som det här" only inside the tab (`sessionStorage`), never on the server and never across visits.
 - Every public page is rendered by the server too (`server/prerender.mjs`): a new route in `src/App.tsx` needs a

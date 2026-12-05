@@ -6,6 +6,8 @@ export function GoogleAnalytics() {
 
   useEffect(() => {
     if (!gaId || typeof gaId !== 'string' || !gaId.startsWith('G-')) return;
+    // class mode: no analytics on a lesson's pages (the pupils' page promises that nothing is saved)
+    if (/^\/(k|klass)(\/|$)/.test(window.location.pathname)) return;
 
     // Don't add twice
     if (document.getElementById('ga-script')) return;

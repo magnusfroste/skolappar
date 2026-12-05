@@ -306,6 +306,36 @@ const MIGRATIONS = [
   `
   ALTER TABLE apps ADD COLUMN source_url TEXT;
   `,
+  // 18: class mode (2026-12-05). A lesson is a code and the hash of the teacher's key; its counts are
+  // sums per lesson, app and event – never a row per pupil, never an address. Deleted 24 hours after
+  // the lesson ends; lessons_daily keeps only how many were started per day.
+  `
+  CREATE TABLE lessons (
+    code TEXT PRIMARY KEY,
+    key_hash TEXT NOT NULL,
+    created_at TEXT NOT NULL,
+    ends_at TEXT NOT NULL
+  );
+  CREATE INDEX lessons_ends_idx ON lessons(ends_at);
+  CREATE TABLE lesson_apps (
+    code TEXT NOT NULL REFERENCES lessons(code) ON DELETE CASCADE,
+    app_id TEXT NOT NULL REFERENCES apps(id) ON DELETE CASCADE,
+    position INTEGER NOT NULL DEFAULT 0,
+    PRIMARY KEY (code, app_id)
+  );
+  CREATE TABLE lesson_events (
+    code TEXT NOT NULL REFERENCES lessons(code) ON DELETE CASCADE,
+    app_id TEXT NOT NULL REFERENCES apps(id) ON DELETE CASCADE,
+    event TEXT NOT NULL,
+    n INTEGER NOT NULL DEFAULT 0,
+    total INTEGER NOT NULL DEFAULT 0,
+    PRIMARY KEY (code, app_id, event)
+  );
+  CREATE TABLE lessons_daily (
+    day TEXT PRIMARY KEY,
+    started INTEGER NOT NULL DEFAULT 0
+  );
+  `,
 ];
 
 export function openDatabase(dataDir) {

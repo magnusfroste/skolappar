@@ -17,7 +17,7 @@ const Privacy = () => {
         <main className="flex-1 container max-w-3xl mx-auto px-4 py-12">
           <article className="space-y-8">
             <p className="text-sm text-muted-foreground">
-              Senast uppdaterad: 2026-11-25
+              Senast uppdaterad: 2026-12-05
             </p>
             
             <h1 className="text-3xl font-bold">Integritetspolicy</h1>
@@ -116,8 +116,32 @@ const Privacy = () => {
               </p>
             </section>
 
+            <section id="klasslaget" className="space-y-3 scroll-mt-24">
+              <h2 className="text-xl font-semibold">8. Klassläget</h2>
+              <p className="text-muted-foreground leading-relaxed">
+                En lärare kan starta en lektion på <a href="/klass" className="text-primary hover:underline">skolappar.org/klass</a> utan
+                konto och utan e-post. Eleverna loggar inte in och lämnar inga uppgifter. Det här sparas:
+              </p>
+              <ul className="list-disc list-inside text-muted-foreground space-y-1.5 ml-2">
+                <li><strong className="text-foreground">Lektionen</strong> – en kod på sex tecken, vilka appar den har och när den slutar. Lärarens nyckel sparas bara som ett hashvärde.</li>
+                <li><strong className="text-foreground">Klassens siffror</strong> – per app bara summor: hur många gånger appen öppnats, hur många omgångar som påbörjats och blivit klara, summan av resultaten och antalet ledtrådar. Aldrig en rad per elev, aldrig en IP-adress, aldrig något eleven skrivit.</li>
+                <li><strong className="text-foreground">Den senaste minuten</strong> – hur många händelser som kommit, bara i serverns minne.</li>
+              </ul>
+              <p className="text-muted-foreground leading-relaxed">
+                Lektionskoden följer med i appens adress (<code>?klass=…</code>). Kodsnutten i appen läser den en gång och
+                håller den bara i minnet – inga cookies, ingen lagring på enheten. Koden är lärarens och pekar ut en lektion, inte ett barn.
+                Medelresultatet visas först när minst tre omgångar är klara, så att det inte blir en enskild elevs resultat.
+              </p>
+              <p className="text-muted-foreground leading-relaxed">
+                En lektion tar emot siffror i högst 12 timmar, eller tills läraren avslutar den. Ett dygn efter att den slutat raderas
+                lektionen och alla dess siffror. Kvar finns bara hur många lektioner som startats per dag. Lärarens egna länkar till
+                pågående lektioner sparas i lärarens webbläsare, inte hos oss. Elevernas och lärarens sidor i klassläget laddar ingen
+                webbanalys.
+              </p>
+            </section>
+
             <section className="space-y-3">
-              <h2 className="text-xl font-semibold">8. Dina rättigheter</h2>
+              <h2 className="text-xl font-semibold">9. Dina rättigheter</h2>
               <p className="text-muted-foreground leading-relaxed">
                 Enligt GDPR har du rätt att:
               </p>
@@ -141,7 +165,7 @@ const Privacy = () => {
             </section>
 
             <section className="space-y-3">
-              <h2 className="text-xl font-semibold">9. Klagomål</h2>
+              <h2 className="text-xl font-semibold">10. Klagomål</h2>
               <p className="text-muted-foreground leading-relaxed">
                 Om du är missnöjd med hur vi hanterar dina personuppgifter har du rätt 
                 att lämna klagomål till{" "}
@@ -158,7 +182,7 @@ const Privacy = () => {
             </section>
 
             <section className="space-y-3">
-              <h2 className="text-xl font-semibold">10. Ändringar</h2>
+              <h2 className="text-xl font-semibold">11. Ändringar</h2>
               <p className="text-muted-foreground leading-relaxed">
                 Vi kan uppdatera denna policy vid behov. Väsentliga ändringar
                 publiceras på den här sidan.
@@ -166,7 +190,7 @@ const Privacy = () => {
             </section>
 
             <section className="space-y-3">
-              <h2 className="text-xl font-semibold">11. Kontakt</h2>
+              <h2 className="text-xl font-semibold">12. Kontakt</h2>
               <p className="text-muted-foreground leading-relaxed">
                 Har du frågor om denna integritetspolicy? Kontakta oss på{" "}
                 <a 
