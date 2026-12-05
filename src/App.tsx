@@ -30,6 +30,9 @@ const ForSchools = lazy(() => import("./pages/ForSchools"));
 const TestYourApp = lazy(() => import("./pages/TestYourApp"));
 const BuildGuide = lazy(() => import("./pages/BuildGuide"));
 const SubjectApps = lazy(() => import("./pages/SubjectApps"));
+const ClassStart = lazy(() => import("./pages/ClassStart"));
+const ClassTeacher = lazy(() => import("./pages/ClassTeacher"));
+const ClassJoin = lazy(() => import("./pages/ClassJoin"));
 
 
 const queryClient = new QueryClient({
@@ -69,6 +72,10 @@ const App = () => (
             <Route path="/bygg" element={<BuildGuide />} />
             <Route path="/appar/:subject" element={<SubjectApps />} />
             <Route path="/appar/:subject/:age" element={<SubjectApps />} />
+            <Route path="/klass" element={<ClassStart />} />
+            <Route path="/klass/:code" element={<ClassTeacher />} />
+            <Route path="/k" element={<ClassJoin />} />
+            <Route path="/k/:code" element={<ClassJoin />} />
 
             {/* Old account pages (there are no accounts any more) */}
             <Route path="/min-sida/ny" element={<Navigate to="/tipsa" replace />} />

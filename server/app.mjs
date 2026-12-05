@@ -119,6 +119,12 @@ export function createApp(config, { fetchImpl = globalThis.fetch, fetchOutside, 
   const searchMissLimiter = createRateLimiter({ limit: 30, windowMs: HOUR });
   // the snippet sends at most every 30 s and when the page is left; more than this from one address is not a child playing
   const eventLimiter = createRateLimiter({ limit: Number(config.env?.EVENT_RATE_LIMIT) || 60, windowMs: 60_000 });
+  // class mode: a whole class can sit behind one school address and the snippet sends every 5 s in a
+  // lesson, so events with a lesson code count per address and lesson, with room for a class
+  const lessonEventLimiter = createRateLimiter({ limit: Number(config.env?.LESSON_EVENT_RATE_LIMIT) || 600, windowMs: 60_000 });
+  const lessonLimiter = createRateLimiter({ limit: Number(config.env?.LESSON_RATE_LIMIT) || 20, windowMs: HOUR });
+  // codes and keys that open nothing: guessing them is slowed down (a whole class with the right code is never counted)
+  const lessonMissLimiter = createRateLimiter({ limit: Number(config.env?.LESSON_MISS_LIMIT) || 30, windowMs: 10 * 60_000 });
 
   // ---------- helpers ----------
 
@@ -367,11 +373,39 @@ export function createApp(config, { fetchImpl = globalThis.fetch, fetchOutside, 
     try { body = JSON.parse((await readBody(req, 8 * 1024)).toString('utf8')); } catch { /* ignored below */ }
     let host = '';
     try { host = new URL(String(req.headers.origin || req.headers.referer || '')).hostname; } catch { /* none */ }
-    const appId = body && Array.isArray(body.events) && eventLimiter.hit(clientIp(req)).ok ? store.appAtHost(host) : null;
-    if (appId) store.recordEvents(appId, body.events, body.seconds);
+    // in a lesson (class mode) the snippet adds the lesson's code, which a teacher made – it names a lesson, never a child
+    const ok = body && Array.isArray(body.events);
+    const lesson = ok ? store.activeLessonCode(body.klass) : null;
+    const allowed = ok && (lesson ? lessonEventLimiter.hit(`${clientIp(req)} ${lesson}`).ok : eventLimiter.hit(clientIp(req)).ok);
+    const appId = allowed ? store.appAtHost(host) : null;
+    if (appId) {
+      store.recordEvents(appId, body.events, body.seconds);
+      if (lesson) store.recordLessonEvents(lesson, appId, body.events);
+    }
     res.writeHead(204);
     res.end();
   });
+  // Class mode. A teacher starts a lesson without an account; the key is shown once and sent back in
+  // X-Lesson-Key (never in an address the server sees, so it is in no log).
+  const lessonKey = (req) => String(req.headers['x-lesson-key'] || '');
+  const lessonOr = (v, req) => {
+    if (v === null || v === false) {
+      limit(lessonMissLimiter, req);
+      throw new HttpError(v === null ? 404 : 403, v === null ? 'Lesson not found' : 'Wrong lesson key');
+    }
+    return v;
+  };
+  route('POST', '/api/lessons', async ({ req }) => {
+    const body = check({ type: 'object', properties: { app_ids: { type: 'array', items: { type: 'string', format: 'uuid' }, minItems: 1, maxItems: 12 } }, required: ['app_ids'] }, await readJson(req));
+    limit(lessonLimiter, req);
+    const out = store.createLesson(body.app_ids);
+    if (out.error) throw new HttpError(400, out.error);
+    log.info?.('lesson started');
+    return { status: 201, body: out };
+  });
+  route('GET', '/api/lessons/:code', ({ req, params }) => lessonOr(store.getLesson(params.code), req));
+  route('GET', '/api/lessons/:code/view', ({ req, params }) => lessonOr(store.lessonView(params.code, lessonKey(req)), req));
+  route('POST', '/api/lessons/:code/end', ({ req, params }) => lessonOr(store.endLesson(params.code, lessonKey(req)), req));
   // anyone can report a listed app; the owner gets a mail (setting report_email), admin and Hermes handle it
   route('POST', '/api/reports', async ({ req }) => {
     const body = check({
@@ -883,19 +917,27 @@ a.btn{display:inline-block;margin-top:16px;padding:12px 22px;border-radius:999px
   });
   // the weekly letter (Monday morning, once per week) and the follow-ups a week and a month after
   // publishing: looked at every hour (DIGEST=off stops both)
-  const digestTimer = config.env?.DIGEST === 'off' ? null : setInterval(() => {
+  // lessons (class mode) that ended more than a day ago are deleted on the same round, and once at start
+  const cleanLessons = () => { try { store.cleanupLessons(); } catch (err) { log.warn?.(`lesson cleanup failed: ${err?.message || err}`); } };
+  cleanLessons();
+  const digestTimer = setInterval(() => {
+    cleanLessons();
+    if (config.env?.DIGEST === 'off') return;
     store.maybeSendWeeklyDigest().catch((err) => log.warn?.(`weekly letter failed: ${err?.message || err}`));
     store.maybeSendFollowUps().catch((err) => log.warn?.(`follow-ups failed: ${err?.message || err}`));
     if (config.env?.JOURNEY !== 'off') journey.maybeRun().catch((err) => log.warn?.(`journey failed: ${err?.message || err}`));
   }, HOUR);
-  digestTimer?.unref?.();
+  digestTimer.unref?.();
 
   server.requestTimeout = 120_000;
   server.headersTimeout = 30_000;
 
   function close() {
-    if (digestTimer) clearInterval(digestTimer);
+    clearInterval(digestTimer);
     eventLimiter.stop();
+    lessonEventLimiter.stop();
+    lessonLimiter.stop();
+    lessonMissLimiter.stop();
     submitLimiter.stop();
     checkLimiter.stop();
     uploadLimiter.stop();
@@ -915,5 +957,5 @@ a.btn{display:inline-block;margin-top:16px;padding:12px 22px;border-radius:999px
     });
   }
 
-  return { server, store, db, images, mailer, close, limiters: { submitLimiter, ideaLimiter, voteLimiter } };
+  return { server, store, db, images, mailer, close, limiters: { submitLimiter, ideaLimiter, voteLimiter, lessonLimiter, lessonMissLimiter } };
 }

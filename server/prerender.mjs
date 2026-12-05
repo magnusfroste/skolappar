@@ -7,6 +7,8 @@ import { markdownToHtml, markdownText } from './markdown.mjs';
 import { guideMarkdown, GUIDE_TITLE } from './guide.mjs';
 import { landing } from './landing.mjs';
 import { TERMS } from './mailings.mjs';
+import { lessonCode } from './klass.mjs';
+
 import { readFileSync } from 'node:fs';
 
 // "För skolor" (/for-skolor): one Markdown file that the React page imports too, so the page and its
@@ -46,6 +48,7 @@ const STATIC = {
   '/testa-din-app': { title: 'Testa din app', description: 'Kontrollera din app mot Skolappars byggguide innan du skickar in den.' },
   '/villkor': { title: 'Villkor', description: 'Villkoren för dig som skickar in en app till Skolappar: vad du lovar om appen, granskningen, mejlen vi skickar och dina uppgifter.' },
   '/rapportera': { title: 'Rapportera en app', description: 'Har du hittat en app med olämpligt innehåll, fel ämne eller ålder, eller som inte fungerar? Berätta för oss.' },
+  '/klass': { title: 'Klassläget', description: 'Starta en lektion med Skolappars appar och se hur klassen gör – live, utan inloggning och utan att något om eleverna sparas.' },
   '/integritet': { title: 'Integritet', description: 'Hur Skolappar hanterar uppgifter: inga konton, inga cookies för spårning, ingen reklam.' },
 };
 const NOINDEX = /^\/(admin|min-sida|auth|reset-password|profil|ideer\/ny)(\/|$)/;
@@ -180,6 +183,19 @@ export function pageFor(path, { store, siteUrl }) {
       body: `<article><p>Senast uppdaterade ${esc(TERMS.version)}</p>${markdownToHtml(TERMS.markdown)}</article>` };
   }
 
+  // class mode: a lesson's pages are for one class only – never in a search engine
+  if (p === '/k') return { status: 200, noindex: true, title: fullTitle('Gå med i lektionen'), description: 'Skriv koden som läraren visar.' };
+  const lesson = /^\/(k|klass)\/([^/]+)$/.exec(p);
+  if (lesson) {
+    const l = lessonCode(lesson[2]) && store.getLesson(lesson[2]);
+    if (!l) return { status: 404, noindex: true };
+    return { status: 200, noindex: true, title: fullTitle(lesson[1] === 'k' ? 'Lektionens appar' : 'Klassläget'),
+      description: 'En lektion i Skolappars klassläge.' };
+  }
+  if (p === '/klass') {
+    return { status: 200, canonical: canonical(p), title: fullTitle(STATIC[p].title), description: STATIC[p].description,
+      body: `<h1>Klassläget</h1><p>${esc(STATIC[p].description)}</p><p>Eleverna loggar inte in och lämnar inga uppgifter. Du ser bara hur klassen gör tillsammans – inte vem som gjort vad.</p>` };
+  }
   if (p === '/for-skolor') {
     return { status: 200, canonical: canonical(p), title: fullTitle(FOR_SCHOOLS.title), description: FOR_SCHOOLS.description,
       body: `<article>${markdownToHtml(FOR_SCHOOLS.markdown)}</article>` };

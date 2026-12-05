@@ -204,6 +204,7 @@ Exempel: Gentekniken (gentekniken.skolappar.org). Båda startmallarna har upplä
   - \`skolappar.event('sound_off')\` – ljudet stängdes av
 - \`app_stats\` visar siffrorna under \`in_app\` för de senaste 30 dagarna: starter, minuter per besök, andel avslutade omgångar, medelresultat och, per nivå, hur många som nådde den och hur många som slutade där.
 - **Integritet:** inga cookies, ingen lagring på enheten, inga id:n. Skolappar sparar inte IP-adressen, bara antal och summor per app och dag. Appen känns igen på sin adress, så bara appar i katalogen räknas.
+- **Klassläget på köpet:** en lärare kan starta en lektion på skolappar.org/klass med din app. Eleverna öppnar den med \`?klass=KOD\` i adressen, och kodsnutten skickar då samma händelser med lektionens kod – läraren ser klassens omgångar, medelresultat och ledtrådar live, aldrig ett enskilt barn. Appen behöver inte göra något mer än att berätta om omgångar och ledtrådar som ovan; utan dem ser läraren bara att appen öppnats. Koden är lärarens, inte barnets, och sparas inte på enheten. Behåll \`?klass=\` i adressen om appen byter sida.
 - Appen fungerar som vanligt om skriptet inte laddas. Anropa \`skolappar.event\` med \`window.skolappar?.event(...)\`, så går ingenting sönder.
 - Startmallen har kodsnutten redan.`,
   },

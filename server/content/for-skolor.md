@@ -73,6 +73,7 @@ En automatisk kontroll läser varje app när den skickas in. Den letar bland ann
 - Appar per ämne: [matte](/appar/matte), [språk](/appar/sprak), [STEM](/appar/stem), [samhälle](/appar/samhalle) och [kreativt](/appar/kreativt).
 - [Appar för läraren](/apps?alder=larare) – årskursen LÄ, till exempel bildstöd.
 - Varje app har en egen sida med en QR-kod. Eleverna öppnar appen direkt, utan konto.
+- [Klassläget](/klass) – ge klassen en eller flera appar med en kod och följ live hur det går. Du ser bara klassens summor, aldrig vem som gjort vad, och allt raderas ett dygn efter lektionen.
 
 ## Kontakt
 
