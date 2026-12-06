@@ -267,22 +267,22 @@
             "En ideologi är en åsikt i en enskild fråga."
           ],
           "blad": [
-            { "id": "SH-8-02-01", "typ": "teori", "titel": "Vad är en ideologi?", "mal": ["SH-8-02.1"], "status": "planerad" },
-            { "id": "SH-8-02-02", "typ": "teori", "titel": "De tre klassiska: liberalism, konservatism, socialism", "mal": ["SH-8-02.1"], "status": "planerad" },
-            { "id": "SH-8-02-03", "typ": "teori", "titel": "Yngre idéer: ekologism, feminism och nationalism", "mal": ["SH-8-02.1"], "status": "planerad" },
-            { "id": "SH-8-02-04", "typ": "ovning", "titel": "Vilken ideologi talar?", "mal": ["SH-8-02.1"], "status": "planerad" },
-            { "id": "SH-8-02-05", "typ": "teori", "titel": "Höger och vänster – och andra skalor", "mal": ["SH-8-02.2"], "status": "planerad" },
-            { "id": "SH-8-02-06", "typ": "ovning", "titel": "Placera på skalan", "mal": ["SH-8-02.2"], "status": "planerad" },
-            { "id": "SH-8-02-07", "typ": "teori", "titel": "Riksdagens partier: en saklig översikt", "mal": ["SH-8-02.3"], "status": "planerad" },
-            { "id": "SH-8-02-08", "typ": "ovning", "titel": "Parti och ideologi", "mal": ["SH-8-02.3"], "status": "planerad" },
-            { "id": "SH-8-02-09", "typ": "teori", "titel": "Sakargument och värdeargument", "mal": ["SH-8-02.4"], "status": "planerad" },
-            { "id": "SH-8-02-10", "typ": "ovning", "titel": "Granska ett valbudskap", "mal": ["SH-8-02.4"], "status": "planerad" },
-            { "id": "SH-8-02-11", "typ": "laboration", "titel": "Bygg ett parti: från värdering till förslag", "mal": ["SH-8-02.1", "SH-8-02.2"], "status": "planerad" },
-            { "id": "SH-8-02-12", "typ": "skriv", "titel": "En fråga – flera ideologiska svar, på E-, C- och A-nivå", "mal": ["SH-8-02.1", "SH-8-02.2"], "status": "planerad" },
-            { "id": "SH-8-02-13", "typ": "sammanfattning", "titel": "Sammanfattning: ideologier och partier", "mal": ["SH-8-02.1", "SH-8-02.2", "SH-8-02.3", "SH-8-02.4"], "status": "planerad" },
-            { "id": "SH-8-02-14", "typ": "diagnos", "titel": "Diagnos: ideologier och partier", "mal": ["SH-8-02.1", "SH-8-02.2", "SH-8-02.3", "SH-8-02.4"], "status": "planerad" },
-            { "id": "SH-8-02-15", "typ": "repetition", "titel": "En gång till: ideologier och skalor", "mal": ["SH-8-02.1", "SH-8-02.2", "SH-8-02.3", "SH-8-02.4"], "status": "planerad" },
-            { "id": "SH-8-02-16", "typ": "utmaning", "titel": "Valdebatten: byt sida", "mal": ["SH-8-02.1", "SH-8-02.2", "SH-8-02.3", "SH-8-02.4"], "status": "planerad" }
+            { "id": "SH-8-02-01", "typ": "teori", "titel": "Vad är en ideologi?", "mal": ["SH-8-02.1"], "status": "utkast" },
+            { "id": "SH-8-02-02", "typ": "teori", "titel": "De tre klassiska: liberalism, konservatism, socialism", "mal": ["SH-8-02.1"], "status": "utkast" },
+            { "id": "SH-8-02-03", "typ": "teori", "titel": "Yngre idéer: ekologism, feminism och nationalism", "mal": ["SH-8-02.1"], "status": "utkast" },
+            { "id": "SH-8-02-04", "typ": "ovning", "titel": "Vilken ideologi talar?", "mal": ["SH-8-02.1"], "status": "utkast" },
+            { "id": "SH-8-02-05", "typ": "teori", "titel": "Höger och vänster – och andra skalor", "mal": ["SH-8-02.2"], "status": "utkast" },
+            { "id": "SH-8-02-06", "typ": "ovning", "titel": "Placera på skalan", "mal": ["SH-8-02.2"], "status": "utkast" },
+            { "id": "SH-8-02-07", "typ": "teori", "titel": "Riksdagens partier: en saklig översikt", "mal": ["SH-8-02.3"], "status": "utkast" },
+            { "id": "SH-8-02-08", "typ": "ovning", "titel": "Parti och ideologi", "mal": ["SH-8-02.3"], "status": "utkast" },
+            { "id": "SH-8-02-09", "typ": "teori", "titel": "Sakargument och värdeargument", "mal": ["SH-8-02.4"], "status": "utkast" },
+            { "id": "SH-8-02-10", "typ": "ovning", "titel": "Granska ett valbudskap", "mal": ["SH-8-02.4"], "status": "utkast" },
+            { "id": "SH-8-02-11", "typ": "laboration", "titel": "Bygg ett parti: från värdering till förslag", "mal": ["SH-8-02.1", "SH-8-02.2"], "status": "utkast" },
+            { "id": "SH-8-02-12", "typ": "skriv", "titel": "En fråga – flera ideologiska svar, på E-, C- och A-nivå", "mal": ["SH-8-02.1", "SH-8-02.2"], "status": "utkast" },
+            { "id": "SH-8-02-13", "typ": "sammanfattning", "titel": "Sammanfattning: ideologier och partier", "mal": ["SH-8-02.1", "SH-8-02.2", "SH-8-02.3", "SH-8-02.4"], "status": "utkast" },
+            { "id": "SH-8-02-14", "typ": "diagnos", "titel": "Diagnos: ideologier och partier", "mal": ["SH-8-02.1", "SH-8-02.2", "SH-8-02.3", "SH-8-02.4"], "status": "utkast" },
+            { "id": "SH-8-02-15", "typ": "repetition", "titel": "En gång till: ideologier och skalor", "mal": ["SH-8-02.1", "SH-8-02.2", "SH-8-02.3", "SH-8-02.4"], "status": "utkast" },
+            { "id": "SH-8-02-16", "typ": "utmaning", "titel": "Valdebatten: byt sida", "mal": ["SH-8-02.1", "SH-8-02.2", "SH-8-02.3", "SH-8-02.4"], "status": "utkast" }
           ]
         },
         {
