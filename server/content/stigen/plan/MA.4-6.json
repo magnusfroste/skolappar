@@ -1162,17 +1162,17 @@
           "En loop som räknar från 1 till 5 körs fyra gånger – eller sex."
         ],
         "blad": [
-          {"id":"MA-6-11-01","typ":"teori","titel":"Om … annars – program som väljer","mal":["MA-6-11.1"],"status":"planerad"},
-          {"id":"MA-6-11-02","typ":"ovning","titel":"Följ villkoren","mal":["MA-6-11.1"],"status":"planerad"},
-          {"id":"MA-6-11-03","typ":"teori","titel":"Variabler som ändras i en loop","mal":["MA-6-11.2"],"status":"planerad"},
-          {"id":"MA-6-11-04","typ":"ovning","titel":"Spåra programmet","mal":["MA-6-11.2"],"status":"planerad"},
-          {"id":"MA-6-11-05","typ":"teori","titel":"Från problem till algoritm","mal":["MA-6-11.3"],"status":"planerad"},
-          {"id":"MA-6-11-06","typ":"ovning","titel":"Skriv och felsök algoritmer","mal":["MA-6-11.3"],"status":"planerad"},
-          {"id":"MA-6-11-07","typ":"laboration","titel":"Gissa talet – halveringsmetoden","mal":["MA-6-11.3","MA-6-11.1"],"status":"planerad"},
-          {"id":"MA-6-11-08","typ":"sammanfattning","titel":"Programmering på en sida","mal":["MA-6-11.1","MA-6-11.2","MA-6-11.3"],"status":"planerad"},
-          {"id":"MA-6-11-09","typ":"diagnos","titel":"Diagnos: programmering","mal":["MA-6-11.1","MA-6-11.2","MA-6-11.3"],"status":"planerad"},
-          {"id":"MA-6-11-10","typ":"repetition","titel":"Repetition: programmering","mal":["MA-6-11.1","MA-6-11.2","MA-6-11.3"],"status":"planerad"},
-          {"id":"MA-6-11-11","typ":"utmaning","titel":"Utmaning: algoritmbyggaren","mal":["MA-6-11.1","MA-6-11.2","MA-6-11.3"],"status":"planerad"}
+          {"id":"MA-6-11-01","typ":"teori","titel":"Om … annars – program som väljer","mal":["MA-6-11.1"],"status":"utkast"},
+          {"id":"MA-6-11-02","typ":"ovning","titel":"Följ villkoren","mal":["MA-6-11.1"],"status":"utkast"},
+          {"id":"MA-6-11-03","typ":"teori","titel":"Variabler som ändras i en loop","mal":["MA-6-11.2"],"status":"utkast"},
+          {"id":"MA-6-11-04","typ":"ovning","titel":"Spåra programmet","mal":["MA-6-11.2"],"status":"utkast"},
+          {"id":"MA-6-11-05","typ":"teori","titel":"Från problem till algoritm","mal":["MA-6-11.3"],"status":"utkast"},
+          {"id":"MA-6-11-06","typ":"ovning","titel":"Skriv och felsök algoritmer","mal":["MA-6-11.3"],"status":"utkast"},
+          {"id":"MA-6-11-07","typ":"laboration","titel":"Gissa talet – halveringsmetoden","mal":["MA-6-11.3","MA-6-11.1"],"status":"utkast"},
+          {"id":"MA-6-11-08","typ":"sammanfattning","titel":"Programmering på en sida","mal":["MA-6-11.1","MA-6-11.2","MA-6-11.3"],"status":"utkast"},
+          {"id":"MA-6-11-09","typ":"diagnos","titel":"Diagnos: programmering","mal":["MA-6-11.1","MA-6-11.2","MA-6-11.3"],"status":"utkast"},
+          {"id":"MA-6-11-10","typ":"repetition","titel":"Repetition: programmering","mal":["MA-6-11.1","MA-6-11.2","MA-6-11.3"],"status":"utkast"},
+          {"id":"MA-6-11-11","typ":"utmaning","titel":"Utmaning: algoritmbyggaren","mal":["MA-6-11.1","MA-6-11.2","MA-6-11.3"],"status":"utkast"}
         ]
       },
       { "id": "MA-6-12", "titel": "Problemlösning, resonemang och stora repetitionen", "termin": "vt", "veckor": 3,
