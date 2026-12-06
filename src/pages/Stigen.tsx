@@ -8,6 +8,7 @@ import { SEO } from '@/components/SEO';
 import { PublicNav } from '@/components/PublicNav';
 import { PublicFooter } from '@/components/PublicFooter';
 import { Button } from '@/components/ui/button';
+import { Kotten } from '@/components/Kotten';
 import { Skeleton } from '@/components/ui/skeleton';
 import { typeIcon } from '@/components/stigen/icons';
 import { Bar, Crumbs, Ours, Quoted, SourceLine, STIGEN, StatusBadge } from '@/components/stigen/ui';
@@ -71,6 +72,10 @@ function Overview({ m }: { m: OverviewModel }) {
       <p className="inline-flex items-center gap-2 rounded-full bg-primary/10 px-3 py-1 text-sm font-bold text-primary"><RouteIcon className="h-4 w-4" aria-hidden="true" /> Studieplan och arbetsblad, F–9</p>
       <h1 className="mt-3 text-4xl font-heading font-black text-foreground md:text-6xl">{m.h1}</h1>
       <p className="mt-3 max-w-3xl text-lg leading-relaxed text-muted-foreground">{m.lead}</p>
+      <div className="mt-5 flex max-w-3xl items-center gap-3" data-kotten>
+        <Kotten mood="gillar" className="h-16 w-16 flex-none md:h-20 md:w-20" title="Kotten" />
+        <p className="relative rounded-2xl bg-primary/10 px-4 py-3 text-[1rem] font-semibold leading-relaxed text-foreground">{m.kotten}</p>
+      </div>
       <div className="mt-5 grid gap-3 md:grid-cols-2">
         <p data-draft className="flex gap-2.5 rounded-xl bg-amber-50 px-4 py-3 text-[0.95rem] leading-relaxed text-amber-950 ring-1 ring-amber-300">
           <TriangleAlert className="mt-0.5 h-5 w-5 flex-none text-amber-600" aria-hidden="true" /><span>{m.draft}</span>
@@ -80,7 +85,10 @@ function Overview({ m }: { m: OverviewModel }) {
         </p>
       </div>
       <p className="mt-4 text-[0.95rem] leading-relaxed text-muted-foreground">
-        {m.aim} Just nu: <b className="text-foreground">{m.totals.skrivna}</b> av {m.totals.totalt} planerade blad är skrivna, i {areas(m.totals.enheter)}.{' '}
+        {m.aim}{' '}
+        {m.totals.totalt > 0 && m.totals.skrivna === m.totals.totalt
+          ? <>Just nu: <b className="text-foreground">{m.totals.totalt}</b> blad i {areas(m.totals.enheter)}, varav {m.totals.granskade} granskade av en lärare.{' '}</>
+          : <>Just nu: <b className="text-foreground">{m.totals.skrivna}</b> av {m.totals.totalt} planerade blad är skrivna, i {areas(m.totals.enheter)}.{' '}</>}
         <Link to={m.coverage.path} className="font-semibold text-primary underline underline-offset-4">{m.coverage.label}</Link>
       </p>
 
