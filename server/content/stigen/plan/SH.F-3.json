@@ -265,18 +265,18 @@
       "Vid ett övergångsställe stannar bilarna alltid."
      ],
      "blad": [
-      { "id": "SH-1-02-01", "typ": "teori", "titel": "Trafiken runt skolan", "mal": ["SH-1-02.1"], "status": "planerad" },
-      { "id": "SH-1-02-02", "typ": "teori", "titel": "Stanna, titta, lyssna", "mal": ["SH-1-02.1"], "status": "planerad" },
-      { "id": "SH-1-02-03", "typ": "ovning", "titel": "Gå över gatan", "mal": ["SH-1-02.1"], "status": "planerad" },
-      { "id": "SH-1-02-04", "typ": "teori", "titel": "Vägmärken och trafikljus", "mal": ["SH-1-02.2"], "status": "planerad" },
-      { "id": "SH-1-02-05", "typ": "ovning", "titel": "Vad betyder märket?", "mal": ["SH-1-02.2"], "status": "planerad" },
-      { "id": "SH-1-02-06", "typ": "teori", "titel": "Syns du i mörkret?", "mal": ["SH-1-02.3"], "status": "planerad" },
-      { "id": "SH-1-02-07", "typ": "laboration", "titel": "Reflextestet", "mal": ["SH-1-02.3"], "status": "planerad" },
-      { "id": "SH-1-02-08", "typ": "ovning", "titel": "Hjälm, bälte och reflex", "mal": ["SH-1-02.3"], "status": "planerad" },
-      { "id": "SH-1-02-09", "typ": "sammanfattning", "titel": "Sammanfattning: I trafiken", "mal": ["SH-1-02.1", "SH-1-02.2", "SH-1-02.3"], "status": "planerad" },
-      { "id": "SH-1-02-10", "typ": "diagnos", "titel": "Diagnos: I trafiken", "mal": ["SH-1-02.1", "SH-1-02.2", "SH-1-02.3"], "status": "planerad" },
-      { "id": "SH-1-02-11", "typ": "repetition", "titel": "En gång till: säker i trafiken", "mal": ["SH-1-02.1", "SH-1-02.2", "SH-1-02.3"], "status": "planerad" },
-      { "id": "SH-1-02-12", "typ": "utmaning", "titel": "Utmaning: Trafikdetektiven", "mal": ["SH-1-02.1", "SH-1-02.2", "SH-1-02.3"], "status": "planerad" }
+      { "id": "SH-1-02-01", "typ": "teori", "titel": "Trafiken runt skolan", "mal": ["SH-1-02.1"], "status": "utkast" },
+      { "id": "SH-1-02-02", "typ": "teori", "titel": "Stanna, titta, lyssna", "mal": ["SH-1-02.1"], "status": "utkast" },
+      { "id": "SH-1-02-03", "typ": "ovning", "titel": "Gå över gatan", "mal": ["SH-1-02.1"], "status": "utkast" },
+      { "id": "SH-1-02-04", "typ": "teori", "titel": "Vägmärken och trafikljus", "mal": ["SH-1-02.2"], "status": "utkast" },
+      { "id": "SH-1-02-05", "typ": "ovning", "titel": "Vad betyder märket?", "mal": ["SH-1-02.2"], "status": "utkast" },
+      { "id": "SH-1-02-06", "typ": "teori", "titel": "Syns du i mörkret?", "mal": ["SH-1-02.3"], "status": "utkast" },
+      { "id": "SH-1-02-07", "typ": "laboration", "titel": "Reflextestet", "mal": ["SH-1-02.3"], "status": "utkast" },
+      { "id": "SH-1-02-08", "typ": "ovning", "titel": "Hjälm, bälte och reflex", "mal": ["SH-1-02.3"], "status": "utkast" },
+      { "id": "SH-1-02-09", "typ": "sammanfattning", "titel": "Sammanfattning: I trafiken", "mal": ["SH-1-02.1", "SH-1-02.2", "SH-1-02.3"], "status": "utkast" },
+      { "id": "SH-1-02-10", "typ": "diagnos", "titel": "Diagnos: I trafiken", "mal": ["SH-1-02.1", "SH-1-02.2", "SH-1-02.3"], "status": "utkast" },
+      { "id": "SH-1-02-11", "typ": "repetition", "titel": "En gång till: säker i trafiken", "mal": ["SH-1-02.1", "SH-1-02.2", "SH-1-02.3"], "status": "utkast" },
+      { "id": "SH-1-02-12", "typ": "utmaning", "titel": "Utmaning: Trafikdetektiven", "mal": ["SH-1-02.1", "SH-1-02.2", "SH-1-02.3"], "status": "utkast" }
      ]
     },
     {
