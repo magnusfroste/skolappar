@@ -119,15 +119,15 @@
           ],
           "missuppfattningar": ["Den som har simdyna eller armpuffar kan inte drunkna.","Den som håller på att drunkna ropar och viftar."],
           "blad": [
-            { "id": "IDH-1-03-01", "typ": "teori", "titel": "Regler i simhallen", "mal": ["IDH-1-03.1"], "status": "planerad" },
-            { "id": "IDH-1-03-02", "typ": "ovning", "titel": "Rätt eller fel vid bassängen", "mal": ["IDH-1-03.1"], "status": "planerad" },
-            { "id": "IDH-1-03-03", "typ": "teori", "titel": "Flyta som en sjöstjärna", "mal": ["IDH-1-03.2"], "status": "planerad" },
-            { "id": "IDH-1-03-04", "typ": "teori", "titel": "Bada aldrig ensam", "mal": ["IDH-1-03.3"], "status": "planerad" },
-            { "id": "IDH-1-03-05", "typ": "ovning", "titel": "Trygg vid vattnet", "mal": ["IDH-1-03.1","IDH-1-03.3"], "status": "planerad" },
-            { "id": "IDH-1-03-06", "typ": "sammanfattning", "titel": "Sammanfattning: Vatten: lek och säkerhet", "mal": ["IDH-1-03.1","IDH-1-03.2","IDH-1-03.3"], "status": "planerad" },
-            { "id": "IDH-1-03-07", "typ": "diagnos", "titel": "Diagnos: Vatten: lek och säkerhet", "mal": ["IDH-1-03.1","IDH-1-03.2","IDH-1-03.3"], "status": "planerad" },
-            { "id": "IDH-1-03-08", "typ": "repetition", "titel": "En gång till: Vatten: lek och säkerhet", "mal": ["IDH-1-03.1","IDH-1-03.2","IDH-1-03.3"], "status": "planerad" },
-            { "id": "IDH-1-03-09", "typ": "utmaning", "titel": "Utmaning: Vatten: lek och säkerhet", "mal": ["IDH-1-03.1","IDH-1-03.2","IDH-1-03.3"], "status": "planerad" }
+            { "id": "IDH-1-03-01", "typ": "teori", "titel": "Regler i simhallen", "mal": ["IDH-1-03.1"], "status": "utkast" },
+            { "id": "IDH-1-03-02", "typ": "ovning", "titel": "Rätt eller fel vid bassängen", "mal": ["IDH-1-03.1"], "status": "utkast" },
+            { "id": "IDH-1-03-03", "typ": "teori", "titel": "Flyta som en sjöstjärna", "mal": ["IDH-1-03.2"], "status": "utkast" },
+            { "id": "IDH-1-03-04", "typ": "teori", "titel": "Bada aldrig ensam", "mal": ["IDH-1-03.3"], "status": "utkast" },
+            { "id": "IDH-1-03-05", "typ": "ovning", "titel": "Trygg vid vattnet", "mal": ["IDH-1-03.1","IDH-1-03.3"], "status": "utkast" },
+            { "id": "IDH-1-03-06", "typ": "sammanfattning", "titel": "Sammanfattning: Vatten: lek och säkerhet", "mal": ["IDH-1-03.1","IDH-1-03.2","IDH-1-03.3"], "status": "utkast" },
+            { "id": "IDH-1-03-07", "typ": "diagnos", "titel": "Diagnos: Vatten: lek och säkerhet", "mal": ["IDH-1-03.1","IDH-1-03.2","IDH-1-03.3"], "status": "utkast" },
+            { "id": "IDH-1-03-08", "typ": "repetition", "titel": "En gång till: Vatten: lek och säkerhet", "mal": ["IDH-1-03.1","IDH-1-03.2","IDH-1-03.3"], "status": "utkast" },
+            { "id": "IDH-1-03-09", "typ": "utmaning", "titel": "Utmaning: Vatten: lek och säkerhet", "mal": ["IDH-1-03.1","IDH-1-03.2","IDH-1-03.3"], "status": "utkast" }
           ] }
       ] },
     { "ak": "2",
