@@ -431,17 +431,17 @@
       "En källa som är partisk är oanvändbar."
      ],
      "blad": [
-      { "id": "SH-6-04-01", "typ": "teori", "titel": "En fråga – flera sidor", "mal": ["SH-6-04.1"], "status": "planerad" },
-      { "id": "SH-6-04-02", "typ": "ovning", "titel": "Perspektivkorten", "mal": ["SH-6-04.1"], "status": "planerad" },
-      { "id": "SH-6-04-03", "typ": "teori", "titel": "Avsändare, budskap och syfte", "mal": ["SH-6-04.2"], "status": "planerad" },
-      { "id": "SH-6-04-04", "typ": "ovning", "titel": "Källuppgift: affischen, inlägget och artikeln", "mal": ["SH-6-04.2"], "status": "planerad" },
-      { "id": "SH-6-04-05", "typ": "teori", "titel": "Argumentera sakligt", "mal": ["SH-6-04.3"], "status": "planerad" },
-      { "id": "SH-6-04-06", "typ": "ovning", "titel": "Tes, argument, motargument", "mal": ["SH-6-04.3"], "status": "planerad" },
-      { "id": "SH-6-04-07", "typ": "skriv", "titel": "Min insändare", "mal": ["SH-6-04.3"], "status": "planerad" },
-      { "id": "SH-6-04-08", "typ": "sammanfattning", "titel": "Sammanfattning: Granska en samhällsfråga", "mal": ["SH-6-04.1", "SH-6-04.2", "SH-6-04.3"], "status": "planerad" },
-      { "id": "SH-6-04-09", "typ": "diagnos", "titel": "Diagnos: Granska en samhällsfråga", "mal": ["SH-6-04.1", "SH-6-04.2", "SH-6-04.3"], "status": "planerad" },
-      { "id": "SH-6-04-10", "typ": "repetition", "titel": "En gång till: granska och argumentera", "mal": ["SH-6-04.1", "SH-6-04.2", "SH-6-04.3"], "status": "planerad" },
-      { "id": "SH-6-04-11", "typ": "utmaning", "titel": "Utmaning: Debatten", "mal": ["SH-6-04.1", "SH-6-04.2", "SH-6-04.3"], "status": "planerad" }
+      { "id": "SH-6-04-01", "typ": "teori", "titel": "En fråga – flera sidor", "mal": ["SH-6-04.1"], "status": "utkast" },
+      { "id": "SH-6-04-02", "typ": "ovning", "titel": "Perspektivkorten", "mal": ["SH-6-04.1"], "status": "utkast" },
+      { "id": "SH-6-04-03", "typ": "teori", "titel": "Avsändare, budskap och syfte", "mal": ["SH-6-04.2"], "status": "utkast" },
+      { "id": "SH-6-04-04", "typ": "ovning", "titel": "Källuppgift: affischen, inlägget och artikeln", "mal": ["SH-6-04.2"], "status": "utkast" },
+      { "id": "SH-6-04-05", "typ": "teori", "titel": "Argumentera sakligt", "mal": ["SH-6-04.3"], "status": "utkast" },
+      { "id": "SH-6-04-06", "typ": "ovning", "titel": "Tes, argument, motargument", "mal": ["SH-6-04.3"], "status": "utkast" },
+      { "id": "SH-6-04-07", "typ": "skriv", "titel": "Min insändare", "mal": ["SH-6-04.3"], "status": "utkast" },
+      { "id": "SH-6-04-08", "typ": "sammanfattning", "titel": "Sammanfattning: Granska en samhällsfråga", "mal": ["SH-6-04.1", "SH-6-04.2", "SH-6-04.3"], "status": "utkast" },
+      { "id": "SH-6-04-09", "typ": "diagnos", "titel": "Diagnos: Granska en samhällsfråga", "mal": ["SH-6-04.1", "SH-6-04.2", "SH-6-04.3"], "status": "utkast" },
+      { "id": "SH-6-04-10", "typ": "repetition", "titel": "En gång till: granska och argumentera", "mal": ["SH-6-04.1", "SH-6-04.2", "SH-6-04.3"], "status": "utkast" },
+      { "id": "SH-6-04-11", "typ": "utmaning", "titel": "Utmaning: Debatten", "mal": ["SH-6-04.1", "SH-6-04.2", "SH-6-04.3"], "status": "utkast" }
      ]
     }
    ]
