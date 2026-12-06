@@ -358,17 +358,17 @@
           "Figur 10 har dubbelt så många delar som figur 5."
         ],
         "blad": [
-          {"id":"MA-4-11-01","typ":"teori","titel":"Vad är regeln?","mal":["MA-4-11.1"],"status":"planerad"},
-          {"id":"MA-4-11-02","typ":"ovning","titel":"Talföljder","mal":["MA-4-11.1"],"status":"planerad"},
-          {"id":"MA-4-11-03","typ":"teori","titel":"Mönster som växer","mal":["MA-4-11.2"],"status":"planerad"},
-          {"id":"MA-4-11-04","typ":"ovning","titel":"Rita nästa figur – och räkna ut figur 10","mal":["MA-4-11.2"],"status":"planerad"},
-          {"id":"MA-4-11-05","typ":"teori","titel":"Likhetstecknet är en våg","mal":["MA-4-11.3"],"status":"planerad"},
-          {"id":"MA-4-11-06","typ":"ovning","titel":"Lika mycket på båda sidor","mal":["MA-4-11.3"],"status":"planerad"},
-          {"id":"MA-4-11-07","typ":"ovning","titel":"Hitta det okända talet","mal":["MA-4-11.3"],"status":"planerad"},
-          {"id":"MA-4-11-08","typ":"sammanfattning","titel":"Mönster och likheter på en sida","mal":["MA-4-11.1","MA-4-11.2","MA-4-11.3"],"status":"planerad"},
-          {"id":"MA-4-11-09","typ":"diagnos","titel":"Diagnos: mönster och likheter","mal":["MA-4-11.1","MA-4-11.2","MA-4-11.3"],"status":"planerad"},
-          {"id":"MA-4-11-10","typ":"repetition","titel":"Repetition: mönster och likheter","mal":["MA-4-11.1","MA-4-11.2","MA-4-11.3"],"status":"planerad"},
-          {"id":"MA-4-11-11","typ":"utmaning","titel":"Utmaning: mönsterdetektiven","mal":["MA-4-11.1","MA-4-11.2","MA-4-11.3"],"status":"planerad"}
+          {"id":"MA-4-11-01","typ":"teori","titel":"Vad är regeln?","mal":["MA-4-11.1"],"status":"utkast"},
+          {"id":"MA-4-11-02","typ":"ovning","titel":"Talföljder","mal":["MA-4-11.1"],"status":"utkast"},
+          {"id":"MA-4-11-03","typ":"teori","titel":"Mönster som växer","mal":["MA-4-11.2"],"status":"utkast"},
+          {"id":"MA-4-11-04","typ":"ovning","titel":"Rita nästa figur – och räkna ut figur 10","mal":["MA-4-11.2"],"status":"utkast"},
+          {"id":"MA-4-11-05","typ":"teori","titel":"Likhetstecknet är en våg","mal":["MA-4-11.3"],"status":"utkast"},
+          {"id":"MA-4-11-06","typ":"ovning","titel":"Lika mycket på båda sidor","mal":["MA-4-11.3"],"status":"utkast"},
+          {"id":"MA-4-11-07","typ":"ovning","titel":"Hitta det okända talet","mal":["MA-4-11.3"],"status":"utkast"},
+          {"id":"MA-4-11-08","typ":"sammanfattning","titel":"Mönster och likheter på en sida","mal":["MA-4-11.1","MA-4-11.2","MA-4-11.3"],"status":"utkast"},
+          {"id":"MA-4-11-09","typ":"diagnos","titel":"Diagnos: mönster och likheter","mal":["MA-4-11.1","MA-4-11.2","MA-4-11.3"],"status":"utkast"},
+          {"id":"MA-4-11-10","typ":"repetition","titel":"Repetition: mönster och likheter","mal":["MA-4-11.1","MA-4-11.2","MA-4-11.3"],"status":"utkast"},
+          {"id":"MA-4-11-11","typ":"utmaning","titel":"Utmaning: mönsterdetektiven","mal":["MA-4-11.1","MA-4-11.2","MA-4-11.3"],"status":"utkast"}
         ]
       },
       { "id": "MA-4-12", "titel": "Problemlösning och programmering", "termin": "vt", "veckor": 2,
