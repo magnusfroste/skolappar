@@ -97,17 +97,17 @@
       "Om mitt förslag förlorar var omröstningen orättvis."
      ],
      "blad": [
-      { "id": "SH-F-03-01", "typ": "teori", "titel": "Vem ska bestämma?", "mal": ["SH-F-03.1"], "status": "planerad" },
-      { "id": "SH-F-03-02", "typ": "ovning", "titel": "Jag tycker – du tycker", "mal": ["SH-F-03.1"], "status": "planerad" },
-      { "id": "SH-F-03-03", "typ": "teori", "titel": "Vi röstar", "mal": ["SH-F-03.2"], "status": "planerad" },
-      { "id": "SH-F-03-04", "typ": "laboration", "titel": "Klassen röstar", "mal": ["SH-F-03.2"], "status": "planerad" },
-      { "id": "SH-F-03-05", "typ": "ovning", "titel": "Räkna rösterna", "mal": ["SH-F-03.2"], "status": "planerad" },
-      { "id": "SH-F-03-06", "typ": "teori", "titel": "När vi blir osams", "mal": ["SH-F-03.3"], "status": "planerad" },
-      { "id": "SH-F-03-07", "typ": "ovning", "titel": "Lös bråket", "mal": ["SH-F-03.3"], "status": "planerad" },
-      { "id": "SH-F-03-08", "typ": "sammanfattning", "titel": "Sammanfattning: Vi bestämmer tillsammans", "mal": ["SH-F-03.1", "SH-F-03.2", "SH-F-03.3"], "status": "planerad" },
-      { "id": "SH-F-03-09", "typ": "diagnos", "titel": "Diagnos: Vi bestämmer tillsammans", "mal": ["SH-F-03.1", "SH-F-03.2", "SH-F-03.3"], "status": "planerad" },
-      { "id": "SH-F-03-10", "typ": "repetition", "titel": "En gång till: rösta och bli sams", "mal": ["SH-F-03.1", "SH-F-03.2", "SH-F-03.3"], "status": "planerad" },
-      { "id": "SH-F-03-11", "typ": "utmaning", "titel": "Utmaning: Tre förslag och en klass", "mal": ["SH-F-03.1", "SH-F-03.2", "SH-F-03.3"], "status": "planerad" }
+      { "id": "SH-F-03-01", "typ": "teori", "titel": "Vem ska bestämma?", "mal": ["SH-F-03.1"], "status": "utkast" },
+      { "id": "SH-F-03-02", "typ": "ovning", "titel": "Jag tycker – du tycker", "mal": ["SH-F-03.1"], "status": "utkast" },
+      { "id": "SH-F-03-03", "typ": "teori", "titel": "Vi röstar", "mal": ["SH-F-03.2"], "status": "utkast" },
+      { "id": "SH-F-03-04", "typ": "laboration", "titel": "Klassen röstar", "mal": ["SH-F-03.2"], "status": "utkast" },
+      { "id": "SH-F-03-05", "typ": "ovning", "titel": "Räkna rösterna", "mal": ["SH-F-03.2"], "status": "utkast" },
+      { "id": "SH-F-03-06", "typ": "teori", "titel": "När vi blir osams", "mal": ["SH-F-03.3"], "status": "utkast" },
+      { "id": "SH-F-03-07", "typ": "ovning", "titel": "Lös bråket", "mal": ["SH-F-03.3"], "status": "utkast" },
+      { "id": "SH-F-03-08", "typ": "sammanfattning", "titel": "Sammanfattning: Vi bestämmer tillsammans", "mal": ["SH-F-03.1", "SH-F-03.2", "SH-F-03.3"], "status": "utkast" },
+      { "id": "SH-F-03-09", "typ": "diagnos", "titel": "Diagnos: Vi bestämmer tillsammans", "mal": ["SH-F-03.1", "SH-F-03.2", "SH-F-03.3"], "status": "utkast" },
+      { "id": "SH-F-03-10", "typ": "repetition", "titel": "En gång till: rösta och bli sams", "mal": ["SH-F-03.1", "SH-F-03.2", "SH-F-03.3"], "status": "utkast" },
+      { "id": "SH-F-03-11", "typ": "utmaning", "titel": "Utmaning: Tre förslag och en klass", "mal": ["SH-F-03.1", "SH-F-03.2", "SH-F-03.3"], "status": "utkast" }
      ]
     },
     {
@@ -233,17 +233,17 @@
       "Om ingen vuxen ser gäller inte regeln."
      ],
      "blad": [
-      { "id": "SH-1-01-01", "typ": "teori", "titel": "Regler som hjälper oss", "mal": ["SH-1-01.1"], "status": "planerad" },
-      { "id": "SH-1-01-02", "typ": "ovning", "titel": "Varför har vi den regeln?", "mal": ["SH-1-01.1"], "status": "planerad" },
-      { "id": "SH-1-01-03", "typ": "teori", "titel": "Regel eller vana?", "mal": ["SH-1-01.2"], "status": "planerad" },
-      { "id": "SH-1-01-04", "typ": "ovning", "titel": "Sortera regler och vanor", "mal": ["SH-1-01.2"], "status": "planerad" },
-      { "id": "SH-1-01-05", "typ": "teori", "titel": "Så gör vi en klassregel", "mal": ["SH-1-01.3"], "status": "planerad" },
-      { "id": "SH-1-01-06", "typ": "skriv", "titel": "Vår klassregel", "mal": ["SH-1-01.3"], "status": "planerad" },
-      { "id": "SH-1-01-07", "typ": "ovning", "titel": "Följa regeln – också när ingen ser", "mal": ["SH-1-01.3"], "status": "planerad" },
-      { "id": "SH-1-01-08", "typ": "sammanfattning", "titel": "Sammanfattning: Regler i skolan", "mal": ["SH-1-01.1", "SH-1-01.2", "SH-1-01.3"], "status": "planerad" },
-      { "id": "SH-1-01-09", "typ": "diagnos", "titel": "Diagnos: Regler i skolan", "mal": ["SH-1-01.1", "SH-1-01.2", "SH-1-01.3"], "status": "planerad" },
-      { "id": "SH-1-01-10", "typ": "repetition", "titel": "En gång till: regler i skolan", "mal": ["SH-1-01.1", "SH-1-01.2", "SH-1-01.3"], "status": "planerad" },
-      { "id": "SH-1-01-11", "typ": "utmaning", "titel": "Utmaning: Regler på en ny planet", "mal": ["SH-1-01.1", "SH-1-01.2", "SH-1-01.3"], "status": "planerad" }
+      { "id": "SH-1-01-01", "typ": "teori", "titel": "Regler som hjälper oss", "mal": ["SH-1-01.1"], "status": "utkast" },
+      { "id": "SH-1-01-02", "typ": "ovning", "titel": "Varför har vi den regeln?", "mal": ["SH-1-01.1"], "status": "utkast" },
+      { "id": "SH-1-01-03", "typ": "teori", "titel": "Regel eller vana?", "mal": ["SH-1-01.2"], "status": "utkast" },
+      { "id": "SH-1-01-04", "typ": "ovning", "titel": "Sortera regler och vanor", "mal": ["SH-1-01.2"], "status": "utkast" },
+      { "id": "SH-1-01-05", "typ": "teori", "titel": "Så gör vi en klassregel", "mal": ["SH-1-01.3"], "status": "utkast" },
+      { "id": "SH-1-01-06", "typ": "skriv", "titel": "Vår klassregel", "mal": ["SH-1-01.3"], "status": "utkast" },
+      { "id": "SH-1-01-07", "typ": "ovning", "titel": "Följa regeln – också när ingen ser", "mal": ["SH-1-01.3"], "status": "utkast" },
+      { "id": "SH-1-01-08", "typ": "sammanfattning", "titel": "Sammanfattning: Regler i skolan", "mal": ["SH-1-01.1", "SH-1-01.2", "SH-1-01.3"], "status": "utkast" },
+      { "id": "SH-1-01-09", "typ": "diagnos", "titel": "Diagnos: Regler i skolan", "mal": ["SH-1-01.1", "SH-1-01.2", "SH-1-01.3"], "status": "utkast" },
+      { "id": "SH-1-01-10", "typ": "repetition", "titel": "En gång till: regler i skolan", "mal": ["SH-1-01.1", "SH-1-01.2", "SH-1-01.3"], "status": "utkast" },
+      { "id": "SH-1-01-11", "typ": "utmaning", "titel": "Utmaning: Regler på en ny planet", "mal": ["SH-1-01.1", "SH-1-01.2", "SH-1-01.3"], "status": "utkast" }
      ]
     },
     {

@@ -318,20 +318,20 @@
             "I Sverige tror ingen på något."
           ],
           "blad": [
-            { "id": "RE-9-01-01", "typ": "teori", "titel": "Kan man leva gott utan gud?", "mal": ["RE-9-01.1"], "status": "planerad" },
-            { "id": "RE-9-01-02", "typ": "teori", "titel": "Ateism, agnosticism och humanism", "mal": ["RE-9-01.1"], "status": "planerad" },
-            { "id": "RE-9-01-03", "typ": "ovning", "titel": "Vem tänker hur?", "mal": ["RE-9-01.1"], "status": "planerad" },
-            { "id": "RE-9-01-04", "typ": "teori", "titel": "Existentialism, naturen och \"något finns det nog\"", "mal": ["RE-9-01.2"], "status": "planerad" },
-            { "id": "RE-9-01-05", "typ": "ovning", "titel": "Livshållningar i vardagen", "mal": ["RE-9-01.2"], "status": "planerad" },
-            { "id": "RE-9-01-06", "typ": "teori", "titel": "Sekularisering: vad hände med religionen?", "mal": ["RE-9-01.3"], "status": "planerad" },
-            { "id": "RE-9-01-07", "typ": "teori", "titel": "Sverige och världen: hur ovanliga är vi?", "mal": ["RE-9-01.3"], "status": "planerad" },
-            { "id": "RE-9-01-08", "typ": "ovning", "titel": "Läs kartan över tro", "mal": ["RE-9-01.3"], "status": "planerad" },
-            { "id": "RE-9-01-09", "typ": "ovning", "titel": "Debattkort: religion i det offentliga rummet", "mal": ["RE-9-01.3"], "status": "planerad" },
-            { "id": "RE-9-01-10", "typ": "skriv", "titel": "Jämför en religiös och en sekulär livsåskådning på E-, C- och A-nivå", "mal": ["RE-9-01.1", "RE-9-01.3"], "status": "planerad" },
-            { "id": "RE-9-01-11", "typ": "sammanfattning", "titel": "Sammanfattning: sekulära livsåskådningar", "mal": ["RE-9-01.1", "RE-9-01.2", "RE-9-01.3"], "status": "planerad" },
-            { "id": "RE-9-01-12", "typ": "diagnos", "titel": "Diagnos: sekulära livsåskådningar", "mal": ["RE-9-01.1", "RE-9-01.2", "RE-9-01.3"], "status": "planerad" },
-            { "id": "RE-9-01-13", "typ": "repetition", "titel": "En gång till: sekulära ord och begrepp", "mal": ["RE-9-01.1", "RE-9-01.2", "RE-9-01.3"], "status": "planerad" },
-            { "id": "RE-9-01-14", "typ": "utmaning", "titel": "Ceremonier utan gud: namngivning, konfirmation och begravning", "mal": ["RE-9-01.1", "RE-9-01.2", "RE-9-01.3"], "status": "planerad" }
+            { "id": "RE-9-01-01", "typ": "teori", "titel": "Kan man leva gott utan gud?", "mal": ["RE-9-01.1"], "status": "utkast" },
+            { "id": "RE-9-01-02", "typ": "teori", "titel": "Ateism, agnosticism och humanism", "mal": ["RE-9-01.1"], "status": "utkast" },
+            { "id": "RE-9-01-03", "typ": "ovning", "titel": "Vem tänker hur?", "mal": ["RE-9-01.1"], "status": "utkast" },
+            { "id": "RE-9-01-04", "typ": "teori", "titel": "Existentialism, naturen och \"något finns det nog\"", "mal": ["RE-9-01.2"], "status": "utkast" },
+            { "id": "RE-9-01-05", "typ": "ovning", "titel": "Livshållningar i vardagen", "mal": ["RE-9-01.2"], "status": "utkast" },
+            { "id": "RE-9-01-06", "typ": "teori", "titel": "Sekularisering: vad hände med religionen?", "mal": ["RE-9-01.3"], "status": "utkast" },
+            { "id": "RE-9-01-07", "typ": "teori", "titel": "Sverige och världen: hur ovanliga är vi?", "mal": ["RE-9-01.3"], "status": "utkast" },
+            { "id": "RE-9-01-08", "typ": "ovning", "titel": "Läs kartan över tro", "mal": ["RE-9-01.3"], "status": "utkast" },
+            { "id": "RE-9-01-09", "typ": "ovning", "titel": "Debattkort: religion i det offentliga rummet", "mal": ["RE-9-01.3"], "status": "utkast" },
+            { "id": "RE-9-01-10", "typ": "skriv", "titel": "Jämför en religiös och en sekulär livsåskådning på E-, C- och A-nivå", "mal": ["RE-9-01.1", "RE-9-01.3"], "status": "utkast" },
+            { "id": "RE-9-01-11", "typ": "sammanfattning", "titel": "Sammanfattning: sekulära livsåskådningar", "mal": ["RE-9-01.1", "RE-9-01.2", "RE-9-01.3"], "status": "utkast" },
+            { "id": "RE-9-01-12", "typ": "diagnos", "titel": "Diagnos: sekulära livsåskådningar", "mal": ["RE-9-01.1", "RE-9-01.2", "RE-9-01.3"], "status": "utkast" },
+            { "id": "RE-9-01-13", "typ": "repetition", "titel": "En gång till: sekulära ord och begrepp", "mal": ["RE-9-01.1", "RE-9-01.2", "RE-9-01.3"], "status": "utkast" },
+            { "id": "RE-9-01-14", "typ": "utmaning", "titel": "Ceremonier utan gud: namngivning, konfirmation och begravning", "mal": ["RE-9-01.1", "RE-9-01.2", "RE-9-01.3"], "status": "utkast" }
           ]
         },
         {
