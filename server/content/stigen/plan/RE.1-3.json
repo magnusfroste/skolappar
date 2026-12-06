@@ -188,18 +188,18 @@
       "Vissa saker är bara för flickor och andra bara för pojkar."
      ],
      "blad": [
-      { "id": "RE-2-03-01", "typ": "teori", "titel": "Frågor utan facit", "mal": ["RE-2-03.1"], "status": "planerad" },
-      { "id": "RE-2-03-02", "typ": "ovning", "titel": "Liten fråga eller stor fråga?", "mal": ["RE-2-03.1"], "status": "planerad" },
-      { "id": "RE-2-03-03", "typ": "teori", "titel": "Den gyllene regeln", "mal": ["RE-2-03.2"], "status": "planerad" },
-      { "id": "RE-2-03-04", "typ": "ovning", "titel": "Hur vill du själv bli bemött?", "mal": ["RE-2-03.2"], "status": "planerad" },
-      { "id": "RE-2-03-05", "typ": "teori", "titel": "Killsaker och tjejsaker – finns det?", "mal": ["RE-2-03.3"], "status": "planerad" },
-      { "id": "RE-2-03-06", "typ": "ovning", "titel": "Vem får göra vad?", "mal": ["RE-2-03.3"], "status": "planerad" },
-      { "id": "RE-2-03-07", "typ": "las", "titel": "När Morris dog", "mal": ["RE-2-03.4"], "status": "planerad" },
-      { "id": "RE-2-03-08", "typ": "ovning", "titel": "Att minnas", "mal": ["RE-2-03.4"], "status": "planerad" },
-      { "id": "RE-2-03-09", "typ": "sammanfattning", "titel": "Sammanfattning: Stora frågor", "mal": ["RE-2-03.1", "RE-2-03.2", "RE-2-03.3", "RE-2-03.4"], "status": "planerad" },
-      { "id": "RE-2-03-10", "typ": "diagnos", "titel": "Diagnos: Stora frågor", "mal": ["RE-2-03.1", "RE-2-03.2", "RE-2-03.3", "RE-2-03.4"], "status": "planerad" },
-      { "id": "RE-2-03-11", "typ": "repetition", "titel": "En gång till: stora frågor", "mal": ["RE-2-03.1", "RE-2-03.2", "RE-2-03.3", "RE-2-03.4"], "status": "planerad" },
-      { "id": "RE-2-03-12", "typ": "utmaning", "titel": "Utmaning: Filosofens hatt", "mal": ["RE-2-03.1", "RE-2-03.2", "RE-2-03.3", "RE-2-03.4"], "status": "planerad" }
+      { "id": "RE-2-03-01", "typ": "teori", "titel": "Frågor utan facit", "mal": ["RE-2-03.1"], "status": "utkast" },
+      { "id": "RE-2-03-02", "typ": "ovning", "titel": "Liten fråga eller stor fråga?", "mal": ["RE-2-03.1"], "status": "utkast" },
+      { "id": "RE-2-03-03", "typ": "teori", "titel": "Den gyllene regeln", "mal": ["RE-2-03.2"], "status": "utkast" },
+      { "id": "RE-2-03-04", "typ": "ovning", "titel": "Hur vill du själv bli bemött?", "mal": ["RE-2-03.2"], "status": "utkast" },
+      { "id": "RE-2-03-05", "typ": "teori", "titel": "Killsaker och tjejsaker – finns det?", "mal": ["RE-2-03.3"], "status": "utkast" },
+      { "id": "RE-2-03-06", "typ": "ovning", "titel": "Vem får göra vad?", "mal": ["RE-2-03.3"], "status": "utkast" },
+      { "id": "RE-2-03-07", "typ": "las", "titel": "När Morris dog", "mal": ["RE-2-03.4"], "status": "utkast" },
+      { "id": "RE-2-03-08", "typ": "ovning", "titel": "Att minnas", "mal": ["RE-2-03.4"], "status": "utkast" },
+      { "id": "RE-2-03-09", "typ": "sammanfattning", "titel": "Sammanfattning: Stora frågor", "mal": ["RE-2-03.1", "RE-2-03.2", "RE-2-03.3", "RE-2-03.4"], "status": "utkast" },
+      { "id": "RE-2-03-10", "typ": "diagnos", "titel": "Diagnos: Stora frågor", "mal": ["RE-2-03.1", "RE-2-03.2", "RE-2-03.3", "RE-2-03.4"], "status": "utkast" },
+      { "id": "RE-2-03-11", "typ": "repetition", "titel": "En gång till: stora frågor", "mal": ["RE-2-03.1", "RE-2-03.2", "RE-2-03.3", "RE-2-03.4"], "status": "utkast" },
+      { "id": "RE-2-03-12", "typ": "utmaning", "titel": "Utmaning: Filosofens hatt", "mal": ["RE-2-03.1", "RE-2-03.2", "RE-2-03.3", "RE-2-03.4"], "status": "utkast" }
      ]
     }
    ]
