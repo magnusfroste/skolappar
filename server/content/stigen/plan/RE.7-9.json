@@ -400,20 +400,20 @@
             "Den som argumenterar bäst har rätt."
           ],
           "blad": [
-            { "id": "RE-9-03-01", "typ": "teori", "titel": "Fyra modeller på en sida", "mal": ["RE-9-03.1"], "status": "planerad" },
-            { "id": "RE-9-03-02", "typ": "ovning", "titel": "Känn igen modellen", "mal": ["RE-9-03.1"], "status": "planerad" },
-            { "id": "RE-9-03-03", "typ": "teori", "titel": "Spårvagnen: när modellerna krockar", "mal": ["RE-9-03.2"], "status": "planerad" },
-            { "id": "RE-9-03-04", "typ": "ovning", "titel": "Styrkor och svagheter", "mal": ["RE-9-03.2"], "status": "planerad" },
-            { "id": "RE-9-03-05", "typ": "teori", "titel": "Rättvisa: lika, efter behov eller efter prestation?", "mal": ["RE-9-03.3"], "status": "planerad" },
-            { "id": "RE-9-03-06", "typ": "teori", "titel": "Frihet och ansvar", "mal": ["RE-9-03.3"], "status": "planerad" },
-            { "id": "RE-9-03-07", "typ": "teori", "titel": "Solidaritet: hur långt sträcker sig vårt ansvar?", "mal": ["RE-9-03.3"], "status": "planerad" },
-            { "id": "RE-9-03-08", "typ": "ovning", "titel": "Dilemmakort: de svåra frågorna", "mal": ["RE-9-03.3"], "status": "planerad" },
-            { "id": "RE-9-03-09", "typ": "teori", "titel": "Vad säger religionerna? Etik i fem traditioner", "mal": ["RE-9-03.3"], "status": "planerad" },
-            { "id": "RE-9-03-10", "typ": "skriv", "titel": "Etisk analys på E-, C- och A-nivå", "mal": ["RE-9-03.2", "RE-9-03.3"], "status": "planerad" },
-            { "id": "RE-9-03-11", "typ": "sammanfattning", "titel": "Sammanfattning: etiska modeller", "mal": ["RE-9-03.1", "RE-9-03.2", "RE-9-03.3"], "status": "planerad" },
-            { "id": "RE-9-03-12", "typ": "diagnos", "titel": "Diagnos: etiska modeller", "mal": ["RE-9-03.1", "RE-9-03.2", "RE-9-03.3"], "status": "planerad" },
-            { "id": "RE-9-03-13", "typ": "repetition", "titel": "En gång till: fyra modeller", "mal": ["RE-9-03.1", "RE-9-03.2", "RE-9-03.3"], "status": "planerad" },
-            { "id": "RE-9-03-14", "typ": "utmaning", "titel": "Den självkörande bilen", "mal": ["RE-9-03.1", "RE-9-03.2", "RE-9-03.3"], "status": "planerad" }
+            { "id": "RE-9-03-01", "typ": "teori", "titel": "Fyra modeller på en sida", "mal": ["RE-9-03.1"], "status": "utkast" },
+            { "id": "RE-9-03-02", "typ": "ovning", "titel": "Känn igen modellen", "mal": ["RE-9-03.1"], "status": "utkast" },
+            { "id": "RE-9-03-03", "typ": "teori", "titel": "Spårvagnen: när modellerna krockar", "mal": ["RE-9-03.2"], "status": "utkast" },
+            { "id": "RE-9-03-04", "typ": "ovning", "titel": "Styrkor och svagheter", "mal": ["RE-9-03.2"], "status": "utkast" },
+            { "id": "RE-9-03-05", "typ": "teori", "titel": "Rättvisa: lika, efter behov eller efter prestation?", "mal": ["RE-9-03.3"], "status": "utkast" },
+            { "id": "RE-9-03-06", "typ": "teori", "titel": "Frihet och ansvar", "mal": ["RE-9-03.3"], "status": "utkast" },
+            { "id": "RE-9-03-07", "typ": "teori", "titel": "Solidaritet: hur långt sträcker sig vårt ansvar?", "mal": ["RE-9-03.3"], "status": "utkast" },
+            { "id": "RE-9-03-08", "typ": "ovning", "titel": "Dilemmakort: de svåra frågorna", "mal": ["RE-9-03.3"], "status": "utkast" },
+            { "id": "RE-9-03-09", "typ": "teori", "titel": "Vad säger religionerna? Etik i fem traditioner", "mal": ["RE-9-03.3"], "status": "utkast" },
+            { "id": "RE-9-03-10", "typ": "skriv", "titel": "Etisk analys på E-, C- och A-nivå", "mal": ["RE-9-03.2", "RE-9-03.3"], "status": "utkast" },
+            { "id": "RE-9-03-11", "typ": "sammanfattning", "titel": "Sammanfattning: etiska modeller", "mal": ["RE-9-03.1", "RE-9-03.2", "RE-9-03.3"], "status": "utkast" },
+            { "id": "RE-9-03-12", "typ": "diagnos", "titel": "Diagnos: etiska modeller", "mal": ["RE-9-03.1", "RE-9-03.2", "RE-9-03.3"], "status": "utkast" },
+            { "id": "RE-9-03-13", "typ": "repetition", "titel": "En gång till: fyra modeller", "mal": ["RE-9-03.1", "RE-9-03.2", "RE-9-03.3"], "status": "utkast" },
+            { "id": "RE-9-03-14", "typ": "utmaning", "titel": "Den självkörande bilen", "mal": ["RE-9-03.1", "RE-9-03.2", "RE-9-03.3"], "status": "utkast" }
           ]
         },
         {
