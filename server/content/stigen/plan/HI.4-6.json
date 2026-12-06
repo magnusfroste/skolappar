@@ -417,22 +417,22 @@
       "Människor utvandrade bara för att de svalt."
      ],
      "blad": [
-      { "id": "HI-6-04-01", "typ": "teori", "titel": "Varför lämnade de Sverige?", "mal": ["HI-6-04.1"], "status": "planerad" },
-      { "id": "HI-6-04-02", "typ": "ovning", "titel": "Det som stötte bort och det som lockade", "mal": ["HI-6-04.1"], "status": "planerad" },
-      { "id": "HI-6-04-03", "typ": "teori", "titel": "Resan över Atlanten", "mal": ["HI-6-04.2"], "status": "planerad" },
-      { "id": "HI-6-04-04", "typ": "teori", "titel": "Ett nytt liv", "mal": ["HI-6-04.2"], "status": "planerad" },
-      { "id": "HI-6-04-05", "typ": "ovning", "titel": "Från Småland till Minnesota", "mal": ["HI-6-04.2"], "status": "planerad" },
-      { "id": "HI-6-04-06", "typ": "las", "titel": "Brev hem", "mal": ["HI-6-04.4"], "status": "planerad" },
-      { "id": "HI-6-04-07", "typ": "ovning", "titel": "Källuppgift: Amerikabrevet", "mal": ["HI-6-04.4"], "status": "planerad" },
-      { "id": "HI-6-04-08", "typ": "teori", "titel": "Vad hände med Sverige?", "mal": ["HI-6-04.3"], "status": "planerad" },
-      { "id": "HI-6-04-09", "typ": "ovning", "titel": "Följder av utvandringen", "mal": ["HI-6-04.3"], "status": "planerad" },
-      { "id": "HI-6-04-10", "typ": "teori", "titel": "Utvandringen i böcker och på museer", "mal": ["HI-6-04.5"], "status": "planerad" },
-      { "id": "HI-6-04-11", "typ": "ovning", "titel": "Samma historia – olika berättelser", "mal": ["HI-6-04.5"], "status": "planerad" },
-      { "id": "HI-6-04-12", "typ": "laboration", "titel": "Rollkort: stanna eller resa?", "mal": ["HI-6-04.1", "HI-6-04.3"], "status": "planerad" },
-      { "id": "HI-6-04-13", "typ": "sammanfattning", "titel": "Sammanfattning: Utvandringen till Amerika", "mal": ["HI-6-04.1", "HI-6-04.2", "HI-6-04.3", "HI-6-04.4", "HI-6-04.5"], "status": "planerad" },
-      { "id": "HI-6-04-14", "typ": "diagnos", "titel": "Diagnos: Utvandringen till Amerika", "mal": ["HI-6-04.1", "HI-6-04.2", "HI-6-04.3", "HI-6-04.4", "HI-6-04.5"], "status": "planerad" },
-      { "id": "HI-6-04-15", "typ": "repetition", "titel": "En gång till: utvandringen", "mal": ["HI-6-04.1", "HI-6-04.2", "HI-6-04.3", "HI-6-04.4", "HI-6-04.5"], "status": "planerad" },
-      { "id": "HI-6-04-16", "typ": "utmaning", "titel": "Utmaning: Då och nu – människor som flyttar", "mal": ["HI-6-04.1", "HI-6-04.2", "HI-6-04.3", "HI-6-04.4", "HI-6-04.5"], "status": "planerad" }
+      { "id": "HI-6-04-01", "typ": "teori", "titel": "Varför lämnade de Sverige?", "mal": ["HI-6-04.1"], "status": "utkast" },
+      { "id": "HI-6-04-02", "typ": "ovning", "titel": "Det som stötte bort och det som lockade", "mal": ["HI-6-04.1"], "status": "utkast" },
+      { "id": "HI-6-04-03", "typ": "teori", "titel": "Resan över Atlanten", "mal": ["HI-6-04.2"], "status": "utkast" },
+      { "id": "HI-6-04-04", "typ": "teori", "titel": "Ett nytt liv", "mal": ["HI-6-04.2"], "status": "utkast" },
+      { "id": "HI-6-04-05", "typ": "ovning", "titel": "Från Småland till Minnesota", "mal": ["HI-6-04.2"], "status": "utkast" },
+      { "id": "HI-6-04-06", "typ": "las", "titel": "Brev hem", "mal": ["HI-6-04.4"], "status": "utkast" },
+      { "id": "HI-6-04-07", "typ": "ovning", "titel": "Källuppgift: Amerikabrevet", "mal": ["HI-6-04.4"], "status": "utkast" },
+      { "id": "HI-6-04-08", "typ": "teori", "titel": "Vad hände med Sverige?", "mal": ["HI-6-04.3"], "status": "utkast" },
+      { "id": "HI-6-04-09", "typ": "ovning", "titel": "Följder av utvandringen", "mal": ["HI-6-04.3"], "status": "utkast" },
+      { "id": "HI-6-04-10", "typ": "teori", "titel": "Utvandringen i böcker och på museer", "mal": ["HI-6-04.5"], "status": "utkast" },
+      { "id": "HI-6-04-11", "typ": "ovning", "titel": "Samma historia – olika berättelser", "mal": ["HI-6-04.5"], "status": "utkast" },
+      { "id": "HI-6-04-12", "typ": "laboration", "titel": "Rollkort: stanna eller resa?", "mal": ["HI-6-04.1", "HI-6-04.3"], "status": "utkast" },
+      { "id": "HI-6-04-13", "typ": "sammanfattning", "titel": "Sammanfattning: Utvandringen till Amerika", "mal": ["HI-6-04.1", "HI-6-04.2", "HI-6-04.3", "HI-6-04.4", "HI-6-04.5"], "status": "utkast" },
+      { "id": "HI-6-04-14", "typ": "diagnos", "titel": "Diagnos: Utvandringen till Amerika", "mal": ["HI-6-04.1", "HI-6-04.2", "HI-6-04.3", "HI-6-04.4", "HI-6-04.5"], "status": "utkast" },
+      { "id": "HI-6-04-15", "typ": "repetition", "titel": "En gång till: utvandringen", "mal": ["HI-6-04.1", "HI-6-04.2", "HI-6-04.3", "HI-6-04.4", "HI-6-04.5"], "status": "utkast" },
+      { "id": "HI-6-04-16", "typ": "utmaning", "titel": "Utmaning: Då och nu – människor som flyttar", "mal": ["HI-6-04.1", "HI-6-04.2", "HI-6-04.3", "HI-6-04.4", "HI-6-04.5"], "status": "utkast" }
      ]
     }
    ]
