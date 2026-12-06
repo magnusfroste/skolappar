@@ -41,16 +41,16 @@
           ],
           "missuppfattningar": ["En bild visar bara saker – den berättar inget."],
           "blad": [
-            { "id": "BL-F-02-01", "typ": "teori", "titel": "Vad händer i bilden?", "mal": ["BL-F-02.1"], "status": "planerad" },
-            { "id": "BL-F-02-02", "typ": "ovning", "titel": "Titta noga och berätta", "mal": ["BL-F-02.1"], "status": "planerad" },
-            { "id": "BL-F-02-03", "typ": "las", "titel": "Sagan om räven och den röda bollen", "mal": ["BL-F-02.2"], "status": "planerad" },
-            { "id": "BL-F-02-04", "typ": "ovning", "titel": "Rita vad som händer sen", "mal": ["BL-F-02.2"], "status": "planerad" },
-            { "id": "BL-F-02-05", "typ": "teori", "titel": "Glad, ledsen, arg – ansikten berättar", "mal": ["BL-F-02.3"], "status": "planerad" },
-            { "id": "BL-F-02-06", "typ": "ovning", "titel": "Rita känslan", "mal": ["BL-F-02.3"], "status": "planerad" },
-            { "id": "BL-F-02-07", "typ": "sammanfattning", "titel": "Sammanfattning: Bilder berättar", "mal": ["BL-F-02.1","BL-F-02.2","BL-F-02.3"], "status": "planerad" },
-            { "id": "BL-F-02-08", "typ": "diagnos", "titel": "Diagnos: Bilder berättar", "mal": ["BL-F-02.1","BL-F-02.2","BL-F-02.3"], "status": "planerad" },
-            { "id": "BL-F-02-09", "typ": "repetition", "titel": "En gång till: Bilder berättar", "mal": ["BL-F-02.1","BL-F-02.2","BL-F-02.3"], "status": "planerad" },
-            { "id": "BL-F-02-10", "typ": "utmaning", "titel": "Utmaning: Bilder berättar", "mal": ["BL-F-02.1","BL-F-02.2","BL-F-02.3"], "status": "planerad" }
+            { "id": "BL-F-02-01", "typ": "teori", "titel": "Vad händer i bilden?", "mal": ["BL-F-02.1"], "status": "utkast" },
+            { "id": "BL-F-02-02", "typ": "ovning", "titel": "Titta noga och berätta", "mal": ["BL-F-02.1"], "status": "utkast" },
+            { "id": "BL-F-02-03", "typ": "las", "titel": "Sagan om räven och den röda bollen", "mal": ["BL-F-02.2"], "status": "utkast" },
+            { "id": "BL-F-02-04", "typ": "ovning", "titel": "Rita vad som händer sen", "mal": ["BL-F-02.2"], "status": "utkast" },
+            { "id": "BL-F-02-05", "typ": "teori", "titel": "Glad, ledsen, arg – ansikten berättar", "mal": ["BL-F-02.3"], "status": "utkast" },
+            { "id": "BL-F-02-06", "typ": "ovning", "titel": "Rita känslan", "mal": ["BL-F-02.3"], "status": "utkast" },
+            { "id": "BL-F-02-07", "typ": "sammanfattning", "titel": "Sammanfattning: Bilder berättar", "mal": ["BL-F-02.1","BL-F-02.2","BL-F-02.3"], "status": "utkast" },
+            { "id": "BL-F-02-08", "typ": "diagnos", "titel": "Diagnos: Bilder berättar", "mal": ["BL-F-02.1","BL-F-02.2","BL-F-02.3"], "status": "utkast" },
+            { "id": "BL-F-02-09", "typ": "repetition", "titel": "En gång till: Bilder berättar", "mal": ["BL-F-02.1","BL-F-02.2","BL-F-02.3"], "status": "utkast" },
+            { "id": "BL-F-02-10", "typ": "utmaning", "titel": "Utmaning: Bilder berättar", "mal": ["BL-F-02.1","BL-F-02.2","BL-F-02.3"], "status": "utkast" }
           ] }
       ] },
     { "ak": "1",
