@@ -1147,7 +1147,7 @@ function AdminContent() {
                             </SelectTrigger>
                             <SelectContent>
                               <SelectItem value="tips">Tips & tricks</SelectItem>
-                              <SelectItem value="learn">Lär dig vibe-coda</SelectItem>
+                              <SelectItem value="learn">Lär dig bygga med AI</SelectItem>
                               <SelectItem value="inspiration">Inspiration</SelectItem>
                             </SelectContent>
                           </Select>
@@ -1222,7 +1222,7 @@ function AdminContent() {
 
                     {/* Learn resources */}
                     <div>
-                      <h3 className="font-semibold mb-3 text-sm text-muted-foreground uppercase tracking-wide">Lär dig vibe-coda</h3>
+                      <h3 className="font-semibold mb-3 text-sm text-muted-foreground uppercase tracking-wide">Lär dig bygga med AI</h3>
                       <div className="grid gap-2">
                         {resources?.filter(r => r.category === 'learn').map((resource) => (
                           <ResourceRow
@@ -1303,7 +1303,7 @@ function AdminContent() {
                               </SelectTrigger>
                               <SelectContent>
                                 <SelectItem value="tips">Tips & tricks</SelectItem>
-                                <SelectItem value="learn">Lär dig vibe-coda</SelectItem>
+                                <SelectItem value="learn">Lär dig bygga med AI</SelectItem>
                                 <SelectItem value="inspiration">Inspiration</SelectItem>
                               </SelectContent>
                             </Select>

@@ -23,7 +23,7 @@ const DEFAULTS: SiteConfig = {
   site_locale: "sv_SE",
   site_currency: "SEK",
   site_keywords:
-    "skolappar, pedagogiska appar, barn, föräldrar, utbildning, lärande, vibe-coding",
+    "skolappar, pedagogiska appar, barn, föräldrar, utbildning, lärande, bygga appar med AI",
   site_image: "",
   site_logo: "",
   organization_name: "Skolappar",

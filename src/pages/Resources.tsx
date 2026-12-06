@@ -12,7 +12,7 @@ import { PublicFooter } from "@/components/PublicFooter";
 
 const categoryConfig: Record<ResourceCategory, { title: string; description: string; icon: React.ReactNode; path: string }> = {
   platforms: {
-    title: "Populära Vibe-plattformar",
+    title: "Verktyg för att bygga med AI",
     description: "Guider till de bästa AI-kodningsverktygen för att bygga pedagogiska appar",
     icon: <Cpu className="h-8 w-8" />,
     path: "/resurser/plattformar"
@@ -24,7 +24,7 @@ const categoryConfig: Record<ResourceCategory, { title: string; description: str
     path: "/resurser/tips"
   },
   learn: {
-    title: "Lär dig vibe-coda",
+    title: "Lär dig bygga med AI",
     description: "Steg-för-steg guider för att komma igång med AI-kodning",
     icon: <Rocket className="h-8 w-8" />,
     path: "/resurser/lara"
@@ -72,7 +72,7 @@ export default function Resources() {
   return (
     <div className="min-h-screen bg-background">
       <SEO 
-        title="Resurser för vibe-coders"
+        title="Resurser för dig som bygger appar"
         description="Allt du behöver för att skapa fantastiska pedagogiska appar. Tips, guider och inspiration för föräldrar som vill bygga skolappar."
         url="/resurser"
       />
