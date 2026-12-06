@@ -574,16 +574,16 @@
           "Minustecknet betyder alltid \"ta bort\" – aldrig att talet ligger under noll."
         ],
         "blad": [
-          {"id":"MA-5-05-01","typ":"teori","titel":"Tal på andra sidan nollan","mal":["MA-5-05.1"],"status":"planerad"},
-          {"id":"MA-5-05-02","typ":"ovning","titel":"Negativa tal på tallinjen","mal":["MA-5-05.1"],"status":"planerad"},
-          {"id":"MA-5-05-03","typ":"teori","titel":"Skillnader över noll","mal":["MA-5-05.2"],"status":"planerad"},
-          {"id":"MA-5-05-04","typ":"ovning","titel":"Temperatur, skuld och djup","mal":["MA-5-05.2"],"status":"planerad"},
-          {"id":"MA-5-05-05","typ":"teori","titel":"Hoppa på tallinjen: 3 − 5","mal":["MA-5-05.3"],"status":"planerad"},
-          {"id":"MA-5-05-06","typ":"ovning","titel":"Räkna med negativa tal","mal":["MA-5-05.3"],"status":"planerad"},
-          {"id":"MA-5-05-07","typ":"sammanfattning","titel":"Negativa tal på en sida","mal":["MA-5-05.1","MA-5-05.2","MA-5-05.3"],"status":"planerad"},
-          {"id":"MA-5-05-08","typ":"diagnos","titel":"Diagnos: negativa tal","mal":["MA-5-05.1","MA-5-05.2","MA-5-05.3"],"status":"planerad"},
-          {"id":"MA-5-05-09","typ":"repetition","titel":"Repetition: negativa tal","mal":["MA-5-05.1","MA-5-05.2","MA-5-05.3"],"status":"planerad"},
-          {"id":"MA-5-05-10","typ":"utmaning","titel":"Utmaning: hissen och ubåten","mal":["MA-5-05.1","MA-5-05.2","MA-5-05.3"],"status":"planerad"}
+          {"id":"MA-5-05-01","typ":"teori","titel":"Tal på andra sidan nollan","mal":["MA-5-05.1"],"status":"utkast"},
+          {"id":"MA-5-05-02","typ":"ovning","titel":"Negativa tal på tallinjen","mal":["MA-5-05.1"],"status":"utkast"},
+          {"id":"MA-5-05-03","typ":"teori","titel":"Skillnader över noll","mal":["MA-5-05.2"],"status":"utkast"},
+          {"id":"MA-5-05-04","typ":"ovning","titel":"Temperatur, skuld och djup","mal":["MA-5-05.2"],"status":"utkast"},
+          {"id":"MA-5-05-05","typ":"teori","titel":"Hoppa på tallinjen: 3 − 5","mal":["MA-5-05.3"],"status":"utkast"},
+          {"id":"MA-5-05-06","typ":"ovning","titel":"Räkna med negativa tal","mal":["MA-5-05.3"],"status":"utkast"},
+          {"id":"MA-5-05-07","typ":"sammanfattning","titel":"Negativa tal på en sida","mal":["MA-5-05.1","MA-5-05.2","MA-5-05.3"],"status":"utkast"},
+          {"id":"MA-5-05-08","typ":"diagnos","titel":"Diagnos: negativa tal","mal":["MA-5-05.1","MA-5-05.2","MA-5-05.3"],"status":"utkast"},
+          {"id":"MA-5-05-09","typ":"repetition","titel":"Repetition: negativa tal","mal":["MA-5-05.1","MA-5-05.2","MA-5-05.3"],"status":"utkast"},
+          {"id":"MA-5-05-10","typ":"utmaning","titel":"Utmaning: hissen och ubåten","mal":["MA-5-05.1","MA-5-05.2","MA-5-05.3"],"status":"utkast"}
         ]
       },
       { "id": "MA-5-06", "titel": "Procent", "termin": "vt", "veckor": 3,
