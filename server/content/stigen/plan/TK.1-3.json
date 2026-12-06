@@ -78,16 +78,16 @@
             "Alla på nätet är den de säger att de är."
           ],
           "blad": [
-            { "id": "TK-1-03-01", "typ": "teori", "titel": "El hemma – sladd eller batteri", "mal": ["TK-1-03.1"], "status": "planerad" },
-            { "id": "TK-1-03-02", "typ": "ovning", "titel": "Behöver den el?", "mal": ["TK-1-03.1"], "status": "planerad" },
-            { "id": "TK-1-03-03", "typ": "teori", "titel": "Tre elregler", "mal": ["TK-1-03.2"], "status": "planerad" },
-            { "id": "TK-1-03-04", "typ": "ovning", "titel": "Farligt eller säkert?", "mal": ["TK-1-03.2"], "status": "planerad" },
-            { "id": "TK-1-03-05", "typ": "teori", "titel": "Säker på nätet", "mal": ["TK-1-03.3"], "status": "planerad" },
-            { "id": "TK-1-03-06", "typ": "ovning", "titel": "Vad gör du?", "mal": ["TK-1-03.3"], "status": "planerad" },
-            { "id": "TK-1-03-07", "typ": "sammanfattning", "titel": "Sammanfattning: säker med el och nät", "mal": ["TK-1-03.1","TK-1-03.2","TK-1-03.3"], "status": "planerad" },
-            { "id": "TK-1-03-08", "typ": "diagnos", "titel": "Diagnos: säker med el och nät", "mal": ["TK-1-03.1","TK-1-03.2","TK-1-03.3"], "status": "planerad" },
-            { "id": "TK-1-03-09", "typ": "repetition", "titel": "En gång till: elregler och nätvett", "mal": ["TK-1-03.1","TK-1-03.2","TK-1-03.3"], "status": "planerad" },
-            { "id": "TK-1-03-10", "typ": "utmaning", "titel": "Utmaning: säkerhetsvakten", "mal": ["TK-1-03.1","TK-1-03.2","TK-1-03.3"], "status": "planerad" }
+            { "id": "TK-1-03-01", "typ": "teori", "titel": "El hemma – sladd eller batteri", "mal": ["TK-1-03.1"], "status": "utkast" },
+            { "id": "TK-1-03-02", "typ": "ovning", "titel": "Behöver den el?", "mal": ["TK-1-03.1"], "status": "utkast" },
+            { "id": "TK-1-03-03", "typ": "teori", "titel": "Tre elregler", "mal": ["TK-1-03.2"], "status": "utkast" },
+            { "id": "TK-1-03-04", "typ": "ovning", "titel": "Farligt eller säkert?", "mal": ["TK-1-03.2"], "status": "utkast" },
+            { "id": "TK-1-03-05", "typ": "teori", "titel": "Säker på nätet", "mal": ["TK-1-03.3"], "status": "utkast" },
+            { "id": "TK-1-03-06", "typ": "ovning", "titel": "Vad gör du?", "mal": ["TK-1-03.3"], "status": "utkast" },
+            { "id": "TK-1-03-07", "typ": "sammanfattning", "titel": "Sammanfattning: säker med el och nät", "mal": ["TK-1-03.1","TK-1-03.2","TK-1-03.3"], "status": "utkast" },
+            { "id": "TK-1-03-08", "typ": "diagnos", "titel": "Diagnos: säker med el och nät", "mal": ["TK-1-03.1","TK-1-03.2","TK-1-03.3"], "status": "utkast" },
+            { "id": "TK-1-03-09", "typ": "repetition", "titel": "En gång till: elregler och nätvett", "mal": ["TK-1-03.1","TK-1-03.2","TK-1-03.3"], "status": "utkast" },
+            { "id": "TK-1-03-10", "typ": "utmaning", "titel": "Utmaning: säkerhetsvakten", "mal": ["TK-1-03.1","TK-1-03.2","TK-1-03.3"], "status": "utkast" }
           ] }
       ] },
     { "ak": "2",
