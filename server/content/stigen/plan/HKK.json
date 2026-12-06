@@ -541,19 +541,19 @@
           ],
           "missuppfattningar": ["En värdering är att berätta vad man gjorde.","Det är fusk att ändra planen under arbetet."],
           "blad": [
-            { "id": "HKK-9-05-01", "typ": "teori", "titel": "Uppdraget: läs, tolka, välj", "mal": ["HKK-9-05.1"], "status": "planerad" },
-            { "id": "HKK-9-05-02", "typ": "ovning", "titel": "Från uppdrag till meny", "mal": ["HKK-9-05.1"], "status": "planerad" },
-            { "id": "HKK-9-05-03", "typ": "teori", "titel": "Tidsplan och mise en place", "mal": ["HKK-9-05.2"], "status": "planerad" },
-            { "id": "HKK-9-05-04", "typ": "ovning", "titel": "Gör tidsplanen", "mal": ["HKK-9-05.2"], "status": "planerad" },
-            { "id": "HKK-9-05-05", "typ": "teori", "titel": "Värdera: orsak och verkan i köket", "mal": ["HKK-9-05.4"], "status": "planerad" },
-            { "id": "HKK-9-05-06", "typ": "ovning", "titel": "Från beskrivning till resonemang", "mal": ["HKK-9-05.4","HKK-9-05.5"], "status": "planerad" },
-            { "id": "HKK-9-05-07", "typ": "projekt", "titel": "Slutuppgift: planering", "mal": ["HKK-9-05.1","HKK-9-05.2"], "status": "planerad" },
-            { "id": "HKK-9-05-08", "typ": "projekt", "titel": "Slutuppgift: genomförande och logg", "mal": ["HKK-9-05.3"], "status": "planerad" },
-            { "id": "HKK-9-05-09", "typ": "skriv", "titel": "Slutuppgift: skriftlig värdering", "mal": ["HKK-9-05.4","HKK-9-05.5"], "status": "planerad" },
-            { "id": "HKK-9-05-10", "typ": "sammanfattning", "titel": "Sammanfattning: Slutuppgift: planera, laga och värdera", "mal": ["HKK-9-05.1","HKK-9-05.2","HKK-9-05.3","HKK-9-05.4","HKK-9-05.5"], "status": "planerad" },
-            { "id": "HKK-9-05-11", "typ": "diagnos", "titel": "Diagnos: Slutuppgift: planera, laga och värdera", "mal": ["HKK-9-05.1","HKK-9-05.2","HKK-9-05.3","HKK-9-05.4","HKK-9-05.5"], "status": "planerad" },
-            { "id": "HKK-9-05-12", "typ": "repetition", "titel": "En gång till: Slutuppgift: planera, laga och värdera", "mal": ["HKK-9-05.1","HKK-9-05.2","HKK-9-05.3","HKK-9-05.4","HKK-9-05.5"], "status": "planerad" },
-            { "id": "HKK-9-05-13", "typ": "utmaning", "titel": "Utmaning: Slutuppgift: planera, laga och värdera", "mal": ["HKK-9-05.1","HKK-9-05.2","HKK-9-05.3","HKK-9-05.4","HKK-9-05.5"], "status": "planerad" }
+            { "id": "HKK-9-05-01", "typ": "teori", "titel": "Uppdraget: läs, tolka, välj", "mal": ["HKK-9-05.1"], "status": "utkast" },
+            { "id": "HKK-9-05-02", "typ": "ovning", "titel": "Från uppdrag till meny", "mal": ["HKK-9-05.1"], "status": "utkast" },
+            { "id": "HKK-9-05-03", "typ": "teori", "titel": "Tidsplan och mise en place", "mal": ["HKK-9-05.2"], "status": "utkast" },
+            { "id": "HKK-9-05-04", "typ": "ovning", "titel": "Gör tidsplanen", "mal": ["HKK-9-05.2"], "status": "utkast" },
+            { "id": "HKK-9-05-05", "typ": "teori", "titel": "Värdera: orsak och verkan i köket", "mal": ["HKK-9-05.4"], "status": "utkast" },
+            { "id": "HKK-9-05-06", "typ": "ovning", "titel": "Från beskrivning till resonemang", "mal": ["HKK-9-05.4","HKK-9-05.5"], "status": "utkast" },
+            { "id": "HKK-9-05-07", "typ": "projekt", "titel": "Slutuppgift: planering", "mal": ["HKK-9-05.1","HKK-9-05.2"], "status": "utkast" },
+            { "id": "HKK-9-05-08", "typ": "projekt", "titel": "Slutuppgift: genomförande och logg", "mal": ["HKK-9-05.3"], "status": "utkast" },
+            { "id": "HKK-9-05-09", "typ": "skriv", "titel": "Slutuppgift: skriftlig värdering", "mal": ["HKK-9-05.4","HKK-9-05.5"], "status": "utkast" },
+            { "id": "HKK-9-05-10", "typ": "sammanfattning", "titel": "Sammanfattning: Slutuppgift: planera, laga och värdera", "mal": ["HKK-9-05.1","HKK-9-05.2","HKK-9-05.3","HKK-9-05.4","HKK-9-05.5"], "status": "utkast" },
+            { "id": "HKK-9-05-11", "typ": "diagnos", "titel": "Diagnos: Slutuppgift: planera, laga och värdera", "mal": ["HKK-9-05.1","HKK-9-05.2","HKK-9-05.3","HKK-9-05.4","HKK-9-05.5"], "status": "utkast" },
+            { "id": "HKK-9-05-12", "typ": "repetition", "titel": "En gång till: Slutuppgift: planera, laga och värdera", "mal": ["HKK-9-05.1","HKK-9-05.2","HKK-9-05.3","HKK-9-05.4","HKK-9-05.5"], "status": "utkast" },
+            { "id": "HKK-9-05-13", "typ": "utmaning", "titel": "Utmaning: Slutuppgift: planera, laga och värdera", "mal": ["HKK-9-05.1","HKK-9-05.2","HKK-9-05.3","HKK-9-05.4","HKK-9-05.5"], "status": "utkast" }
           ] }
       ] }
   ]
