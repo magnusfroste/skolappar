@@ -260,22 +260,22 @@
             "I Sverige finns inga sårbara platser."
           ],
           "blad": [
-            { "id": "GE-8-03-01", "typ": "teori", "titel": "När blir en naturhändelse en katastrof?", "mal": ["GE-8-03.1"], "status": "planerad" },
-            { "id": "GE-8-03-02", "typ": "ovning", "titel": "Fara, sårbarhet och risk", "mal": ["GE-8-03.1"], "status": "planerad" },
-            { "id": "GE-8-03-03", "typ": "teori", "titel": "Översvämningar: floder, kuster och skyfall", "mal": ["GE-8-03.2"], "status": "planerad" },
-            { "id": "GE-8-03-04", "typ": "teori", "titel": "Torka och ökenspridning", "mal": ["GE-8-03.2"], "status": "planerad" },
-            { "id": "GE-8-03-05", "typ": "teori", "titel": "Tropiska cykloner", "mal": ["GE-8-03.2"], "status": "planerad" },
-            { "id": "GE-8-03-06", "typ": "ovning", "titel": "Sårbara platser på världskartan", "mal": ["GE-8-03.2"], "status": "planerad" },
-            { "id": "GE-8-03-07", "typ": "teori", "titel": "Samma skalv, olika följder", "mal": ["GE-8-03.3"], "status": "planerad" },
-            { "id": "GE-8-03-08", "typ": "ovning", "titel": "Jämför två katastrofer", "mal": ["GE-8-03.3"], "status": "planerad" },
-            { "id": "GE-8-03-09", "typ": "teori", "titel": "Bygga klokt: planering som räddar liv", "mal": ["GE-8-03.4"], "status": "planerad" },
-            { "id": "GE-8-03-10", "typ": "teori", "titel": "Sårbart i Sverige: skred, skyfall och stigande hav", "mal": ["GE-8-03.4"], "status": "planerad" },
-            { "id": "GE-8-03-11", "typ": "ovning", "titel": "Planera en säkrare stad", "mal": ["GE-8-03.4"], "status": "planerad" },
-            { "id": "GE-8-03-12", "typ": "skriv", "titel": "Analysera en sårbar plats", "mal": ["GE-8-03.1", "GE-8-03.3", "GE-8-03.4"], "status": "planerad" },
-            { "id": "GE-8-03-13", "typ": "sammanfattning", "titel": "Sammanfattning: sårbara platser", "mal": ["GE-8-03.1", "GE-8-03.2", "GE-8-03.3", "GE-8-03.4"], "status": "planerad" },
-            { "id": "GE-8-03-14", "typ": "diagnos", "titel": "Diagnos: sårbara platser", "mal": ["GE-8-03.1", "GE-8-03.2", "GE-8-03.3", "GE-8-03.4"], "status": "planerad" },
-            { "id": "GE-8-03-15", "typ": "repetition", "titel": "En gång till: risk och sårbarhet", "mal": ["GE-8-03.1", "GE-8-03.2", "GE-8-03.3", "GE-8-03.4"], "status": "planerad" },
-            { "id": "GE-8-03-16", "typ": "utmaning", "titel": "Du är kommunens riskutredare", "mal": ["GE-8-03.1", "GE-8-03.2", "GE-8-03.3", "GE-8-03.4"], "status": "planerad" }
+            { "id": "GE-8-03-01", "typ": "teori", "titel": "När blir en naturhändelse en katastrof?", "mal": ["GE-8-03.1"], "status": "utkast" },
+            { "id": "GE-8-03-02", "typ": "ovning", "titel": "Fara, sårbarhet och risk", "mal": ["GE-8-03.1"], "status": "utkast" },
+            { "id": "GE-8-03-03", "typ": "teori", "titel": "Översvämningar: floder, kuster och skyfall", "mal": ["GE-8-03.2"], "status": "utkast" },
+            { "id": "GE-8-03-04", "typ": "teori", "titel": "Torka och ökenspridning", "mal": ["GE-8-03.2"], "status": "utkast" },
+            { "id": "GE-8-03-05", "typ": "teori", "titel": "Tropiska cykloner", "mal": ["GE-8-03.2"], "status": "utkast" },
+            { "id": "GE-8-03-06", "typ": "ovning", "titel": "Sårbara platser på världskartan", "mal": ["GE-8-03.2"], "status": "utkast" },
+            { "id": "GE-8-03-07", "typ": "teori", "titel": "Samma skalv, olika följder", "mal": ["GE-8-03.3"], "status": "utkast" },
+            { "id": "GE-8-03-08", "typ": "ovning", "titel": "Jämför två katastrofer", "mal": ["GE-8-03.3"], "status": "utkast" },
+            { "id": "GE-8-03-09", "typ": "teori", "titel": "Bygga klokt: planering som räddar liv", "mal": ["GE-8-03.4"], "status": "utkast" },
+            { "id": "GE-8-03-10", "typ": "teori", "titel": "Sårbart i Sverige: skred, skyfall och stigande hav", "mal": ["GE-8-03.4"], "status": "utkast" },
+            { "id": "GE-8-03-11", "typ": "ovning", "titel": "Planera en säkrare stad", "mal": ["GE-8-03.4"], "status": "utkast" },
+            { "id": "GE-8-03-12", "typ": "skriv", "titel": "Analysera en sårbar plats", "mal": ["GE-8-03.1", "GE-8-03.3", "GE-8-03.4"], "status": "utkast" },
+            { "id": "GE-8-03-13", "typ": "sammanfattning", "titel": "Sammanfattning: sårbara platser", "mal": ["GE-8-03.1", "GE-8-03.2", "GE-8-03.3", "GE-8-03.4"], "status": "utkast" },
+            { "id": "GE-8-03-14", "typ": "diagnos", "titel": "Diagnos: sårbara platser", "mal": ["GE-8-03.1", "GE-8-03.2", "GE-8-03.3", "GE-8-03.4"], "status": "utkast" },
+            { "id": "GE-8-03-15", "typ": "repetition", "titel": "En gång till: risk och sårbarhet", "mal": ["GE-8-03.1", "GE-8-03.2", "GE-8-03.3", "GE-8-03.4"], "status": "utkast" },
+            { "id": "GE-8-03-16", "typ": "utmaning", "titel": "Du är kommunens riskutredare", "mal": ["GE-8-03.1", "GE-8-03.2", "GE-8-03.3", "GE-8-03.4"], "status": "utkast" }
           ]
         }
       ]
