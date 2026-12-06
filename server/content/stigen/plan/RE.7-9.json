@@ -124,18 +124,18 @@
             "En etisk modell ger ett färdigt svar."
           ],
           "blad": [
-            { "id": "RE-7-03-01", "typ": "teori", "titel": "Etik och moral – vad är skillnaden?", "mal": ["RE-7-03.1"], "status": "planerad" },
-            { "id": "RE-7-03-02", "typ": "ovning", "titel": "Värdering, norm eller lag?", "mal": ["RE-7-03.1"], "status": "planerad" },
-            { "id": "RE-7-03-03", "typ": "teori", "titel": "Tre sätt att tänka: plikten, följderna och avsikten", "mal": ["RE-7-03.2"], "status": "planerad" },
-            { "id": "RE-7-03-04", "typ": "ovning", "titel": "Vilken modell använder de?", "mal": ["RE-7-03.2"], "status": "planerad" },
-            { "id": "RE-7-03-05", "typ": "teori", "titel": "Den gyllene regeln i religioner och livsåskådningar", "mal": ["RE-7-03.2", "RE-7-03.3"], "status": "planerad" },
-            { "id": "RE-7-03-06", "typ": "teori", "titel": "Så analyserar du ett dilemma", "mal": ["RE-7-03.3"], "status": "planerad" },
-            { "id": "RE-7-03-07", "typ": "ovning", "titel": "Dilemmakort: vardagen", "mal": ["RE-7-03.3"], "status": "planerad" },
-            { "id": "RE-7-03-08", "typ": "skriv", "titel": "Ta ställning och motivera på E-, C- och A-nivå", "mal": ["RE-7-03.3"], "status": "planerad" },
-            { "id": "RE-7-03-09", "typ": "sammanfattning", "titel": "Sammanfattning: etikens grunder", "mal": ["RE-7-03.1", "RE-7-03.2", "RE-7-03.3"], "status": "planerad" },
-            { "id": "RE-7-03-10", "typ": "diagnos", "titel": "Diagnos: etikens grunder", "mal": ["RE-7-03.1", "RE-7-03.2", "RE-7-03.3"], "status": "planerad" },
-            { "id": "RE-7-03-11", "typ": "repetition", "titel": "En gång till: tre etiska modeller", "mal": ["RE-7-03.1", "RE-7-03.2", "RE-7-03.3"], "status": "planerad" },
-            { "id": "RE-7-03-12", "typ": "utmaning", "titel": "Plånboken på bussen: fyra slut", "mal": ["RE-7-03.1", "RE-7-03.2", "RE-7-03.3"], "status": "planerad" }
+            { "id": "RE-7-03-01", "typ": "teori", "titel": "Etik och moral – vad är skillnaden?", "mal": ["RE-7-03.1"], "status": "utkast" },
+            { "id": "RE-7-03-02", "typ": "ovning", "titel": "Värdering, norm eller lag?", "mal": ["RE-7-03.1"], "status": "utkast" },
+            { "id": "RE-7-03-03", "typ": "teori", "titel": "Tre sätt att tänka: plikten, följderna och avsikten", "mal": ["RE-7-03.2"], "status": "utkast" },
+            { "id": "RE-7-03-04", "typ": "ovning", "titel": "Vilken modell använder de?", "mal": ["RE-7-03.2"], "status": "utkast" },
+            { "id": "RE-7-03-05", "typ": "teori", "titel": "Den gyllene regeln i religioner och livsåskådningar", "mal": ["RE-7-03.2", "RE-7-03.3"], "status": "utkast" },
+            { "id": "RE-7-03-06", "typ": "teori", "titel": "Så analyserar du ett dilemma", "mal": ["RE-7-03.3"], "status": "utkast" },
+            { "id": "RE-7-03-07", "typ": "ovning", "titel": "Dilemmakort: vardagen", "mal": ["RE-7-03.3"], "status": "utkast" },
+            { "id": "RE-7-03-08", "typ": "skriv", "titel": "Ta ställning och motivera på E-, C- och A-nivå", "mal": ["RE-7-03.3"], "status": "utkast" },
+            { "id": "RE-7-03-09", "typ": "sammanfattning", "titel": "Sammanfattning: etikens grunder", "mal": ["RE-7-03.1", "RE-7-03.2", "RE-7-03.3"], "status": "utkast" },
+            { "id": "RE-7-03-10", "typ": "diagnos", "titel": "Diagnos: etikens grunder", "mal": ["RE-7-03.1", "RE-7-03.2", "RE-7-03.3"], "status": "utkast" },
+            { "id": "RE-7-03-11", "typ": "repetition", "titel": "En gång till: tre etiska modeller", "mal": ["RE-7-03.1", "RE-7-03.2", "RE-7-03.3"], "status": "utkast" },
+            { "id": "RE-7-03-12", "typ": "utmaning", "titel": "Plånboken på bussen: fyra slut", "mal": ["RE-7-03.1", "RE-7-03.2", "RE-7-03.3"], "status": "utkast" }
           ]
         }
       ]
