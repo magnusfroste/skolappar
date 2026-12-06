@@ -33,17 +33,17 @@
       "Att säga nej till en kompis är att vara elak."
      ],
      "blad": [
-      { "id": "RE-1-01-01", "typ": "teori", "titel": "Känslor känns i kroppen", "mal": ["RE-1-01.1"], "status": "planerad" },
-      { "id": "RE-1-01-02", "typ": "ovning", "titel": "Var känns det?", "mal": ["RE-1-01.1"], "status": "planerad" },
-      { "id": "RE-1-01-03", "typ": "las", "titel": "Den tomma gungan", "mal": ["RE-1-01.2"], "status": "planerad" },
-      { "id": "RE-1-01-04", "typ": "teori", "titel": "En bra kompis", "mal": ["RE-1-01.2"], "status": "planerad" },
-      { "id": "RE-1-01-05", "typ": "ovning", "titel": "Vad gör en bra kompis?", "mal": ["RE-1-01.2"], "status": "planerad" },
-      { "id": "RE-1-01-06", "typ": "teori", "titel": "Bli sams igen", "mal": ["RE-1-01.3"], "status": "planerad" },
-      { "id": "RE-1-01-07", "typ": "ovning", "titel": "Förlåt – och sen då?", "mal": ["RE-1-01.3"], "status": "planerad" },
-      { "id": "RE-1-01-08", "typ": "sammanfattning", "titel": "Sammanfattning: Jag och mina kompisar", "mal": ["RE-1-01.1", "RE-1-01.2", "RE-1-01.3"], "status": "planerad" },
-      { "id": "RE-1-01-09", "typ": "diagnos", "titel": "Diagnos: Jag och mina kompisar", "mal": ["RE-1-01.1", "RE-1-01.2", "RE-1-01.3"], "status": "planerad" },
-      { "id": "RE-1-01-10", "typ": "repetition", "titel": "En gång till: känslor och kompisar", "mal": ["RE-1-01.1", "RE-1-01.2", "RE-1-01.3"], "status": "planerad" },
-      { "id": "RE-1-01-11", "typ": "utmaning", "titel": "Utmaning: Kompisproblemet", "mal": ["RE-1-01.1", "RE-1-01.2", "RE-1-01.3"], "status": "planerad" }
+      { "id": "RE-1-01-01", "typ": "teori", "titel": "Känslor känns i kroppen", "mal": ["RE-1-01.1"], "status": "utkast" },
+      { "id": "RE-1-01-02", "typ": "ovning", "titel": "Var känns det?", "mal": ["RE-1-01.1"], "status": "utkast" },
+      { "id": "RE-1-01-03", "typ": "las", "titel": "Den tomma gungan", "mal": ["RE-1-01.2"], "status": "utkast" },
+      { "id": "RE-1-01-04", "typ": "teori", "titel": "En bra kompis", "mal": ["RE-1-01.2"], "status": "utkast" },
+      { "id": "RE-1-01-05", "typ": "ovning", "titel": "Vad gör en bra kompis?", "mal": ["RE-1-01.2"], "status": "utkast" },
+      { "id": "RE-1-01-06", "typ": "teori", "titel": "Bli sams igen", "mal": ["RE-1-01.3"], "status": "utkast" },
+      { "id": "RE-1-01-07", "typ": "ovning", "titel": "Förlåt – och sen då?", "mal": ["RE-1-01.3"], "status": "utkast" },
+      { "id": "RE-1-01-08", "typ": "sammanfattning", "titel": "Sammanfattning: Jag och mina kompisar", "mal": ["RE-1-01.1", "RE-1-01.2", "RE-1-01.3"], "status": "utkast" },
+      { "id": "RE-1-01-09", "typ": "diagnos", "titel": "Diagnos: Jag och mina kompisar", "mal": ["RE-1-01.1", "RE-1-01.2", "RE-1-01.3"], "status": "utkast" },
+      { "id": "RE-1-01-10", "typ": "repetition", "titel": "En gång till: känslor och kompisar", "mal": ["RE-1-01.1", "RE-1-01.2", "RE-1-01.3"], "status": "utkast" },
+      { "id": "RE-1-01-11", "typ": "utmaning", "titel": "Utmaning: Kompisproblemet", "mal": ["RE-1-01.1", "RE-1-01.2", "RE-1-01.3"], "status": "utkast" }
      ]
     },
     {
