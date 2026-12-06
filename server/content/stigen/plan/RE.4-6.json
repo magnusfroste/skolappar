@@ -372,17 +372,17 @@
       "En livsfråga kan besvaras med fakta."
      ],
      "blad": [
-      { "id": "RE-6-03-01", "typ": "teori", "titel": "Vad är ett gott liv?", "mal": ["RE-6-03.1"], "status": "planerad" },
-      { "id": "RE-6-03-02", "typ": "ovning", "titel": "Viktigast för mig – viktigast för andra", "mal": ["RE-6-03.1"], "status": "planerad" },
-      { "id": "RE-6-03-03", "typ": "teori", "titel": "Vad händer efter döden?", "mal": ["RE-6-03.2"], "status": "planerad" },
-      { "id": "RE-6-03-04", "typ": "ovning", "titel": "Fyra föreställningar", "mal": ["RE-6-03.2"], "status": "planerad" },
-      { "id": "RE-6-03-05", "typ": "teori", "titel": "Ansvar – vems är det?", "mal": ["RE-6-03.3"], "status": "planerad" },
-      { "id": "RE-6-03-06", "typ": "ovning", "titel": "Dilemma: gruppchatten", "mal": ["RE-6-03.3"], "status": "planerad" },
-      { "id": "RE-6-03-07", "typ": "skriv", "titel": "Mitt svar på en stor fråga", "mal": ["RE-6-03.1"], "status": "planerad" },
-      { "id": "RE-6-03-08", "typ": "sammanfattning", "titel": "Sammanfattning: Livets stora frågor", "mal": ["RE-6-03.1", "RE-6-03.2", "RE-6-03.3"], "status": "planerad" },
-      { "id": "RE-6-03-09", "typ": "diagnos", "titel": "Diagnos: Livets stora frågor", "mal": ["RE-6-03.1", "RE-6-03.2", "RE-6-03.3"], "status": "planerad" },
-      { "id": "RE-6-03-10", "typ": "repetition", "titel": "En gång till: livsfrågor och etik", "mal": ["RE-6-03.1", "RE-6-03.2", "RE-6-03.3"], "status": "planerad" },
-      { "id": "RE-6-03-11", "typ": "utmaning", "titel": "Utmaning: Filosofiska rummet", "mal": ["RE-6-03.1", "RE-6-03.2", "RE-6-03.3"], "status": "planerad" }
+      { "id": "RE-6-03-01", "typ": "teori", "titel": "Vad är ett gott liv?", "mal": ["RE-6-03.1"], "status": "utkast" },
+      { "id": "RE-6-03-02", "typ": "ovning", "titel": "Viktigast för mig – viktigast för andra", "mal": ["RE-6-03.1"], "status": "utkast" },
+      { "id": "RE-6-03-03", "typ": "teori", "titel": "Vad händer efter döden?", "mal": ["RE-6-03.2"], "status": "utkast" },
+      { "id": "RE-6-03-04", "typ": "ovning", "titel": "Fyra föreställningar", "mal": ["RE-6-03.2"], "status": "utkast" },
+      { "id": "RE-6-03-05", "typ": "teori", "titel": "Ansvar – vems är det?", "mal": ["RE-6-03.3"], "status": "utkast" },
+      { "id": "RE-6-03-06", "typ": "ovning", "titel": "Dilemma: gruppchatten", "mal": ["RE-6-03.3"], "status": "utkast" },
+      { "id": "RE-6-03-07", "typ": "skriv", "titel": "Mitt svar på en stor fråga", "mal": ["RE-6-03.1"], "status": "utkast" },
+      { "id": "RE-6-03-08", "typ": "sammanfattning", "titel": "Sammanfattning: Livets stora frågor", "mal": ["RE-6-03.1", "RE-6-03.2", "RE-6-03.3"], "status": "utkast" },
+      { "id": "RE-6-03-09", "typ": "diagnos", "titel": "Diagnos: Livets stora frågor", "mal": ["RE-6-03.1", "RE-6-03.2", "RE-6-03.3"], "status": "utkast" },
+      { "id": "RE-6-03-10", "typ": "repetition", "titel": "En gång till: livsfrågor och etik", "mal": ["RE-6-03.1", "RE-6-03.2", "RE-6-03.3"], "status": "utkast" },
+      { "id": "RE-6-03-11", "typ": "utmaning", "titel": "Utmaning: Filosofiska rummet", "mal": ["RE-6-03.1", "RE-6-03.2", "RE-6-03.3"], "status": "utkast" }
      ]
     }
    ]
