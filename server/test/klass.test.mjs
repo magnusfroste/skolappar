@@ -159,6 +159,18 @@ describe('class mode', () => {
     }
   });
 
+  test('before it is opened in /admin, /klass works but nothing links to it and it is not indexed', async () => {
+    const page = await pub('GET', '/klass');
+    assert.equal(page.status, 200);
+    assert.match(page.text, /noindex/);
+    assert.doesNotMatch(page.text, /rel="canonical"/);
+    assert.doesNotMatch((await pub('GET', '/sitemap.xml')).text, /\/klass</);
+    assert.doesNotMatch((await pub('GET', '/')).text, /href="\/klass"/);
+    assert.equal((await pub('GET', '/k')).status, 200);
+    assert.equal((await admin('PUT', '/api/admin/settings/class_mode_public', { value: true })).status, 200);
+    assert.match((await pub('GET', '/')).text, /href="\/klass"/);
+  });
+
   test('pages: /klass is a page, a lesson\'s pages are never indexed, an unknown lesson is 404', async () => {
     const { code } = (await start([APP2])).json;
     const klass = await pub('GET', '/klass');

@@ -28,3 +28,8 @@ export const LESSON_MAX_APPS = 12;
 export const LESSON_EVENTS = new Set(['start', 'round_start', 'round_done', 'hint']);
 // an average result is shown from this many finished rounds, so it is never one pupil's result
 export const LESSON_MIN_ROUNDS_FOR_AVERAGE = 3;
+
+// Class mode works for anyone with the address, but the site links to it (start page, app pages,
+// sitemap, search engines) only once an admin turns this setting on in /admin – a quiet start.
+export const CLASS_MODE_SETTING = 'class_mode_public';
+export const classModeOpen = (store) => store.getSetting?.(CLASS_MODE_SETTING) === true;
