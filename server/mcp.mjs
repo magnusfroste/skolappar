@@ -25,6 +25,14 @@ const DESTRUCTIVE = { readOnlyHint: false, destructiveHint: true, openWorldHint:
 const defined = (o) => Object.fromEntries(Object.entries(o).filter(([, v]) => v !== undefined));
 
 export function createTools({ store, images, checkApp, journey, curriculum, checkCurriculumNow }) {
+  // setting submitter_by_owner: { "<github account>": "<e-mail>" } – the maker of apps whose source lives there
+  const ownerEmail = (sourceUrl) => {
+    const owner = /^https:\/\/github\.com\/([^/]+)\//i.exec(sourceUrl || '')?.[1]?.toLowerCase();
+    const map = store.getSetting('submitter_by_owner');
+    if (!owner || !map || typeof map !== 'object') return null;
+    const hit = Object.entries(map).find(([k]) => k.toLowerCase() === owner)?.[1];
+    return typeof hit === 'string' && /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(hit) ? hit : null;
+  };
   const appRefId = { ...uuid, description: APP_REF_HINT };
   const tools = [
     {
@@ -123,7 +131,9 @@ export function createTools({ store, images, checkApp, journey, curriculum, chec
     {
       name: 'create_app',
       title: 'Skapa app',
-      description: 'Lägg till en ny app i galleriet (publiceras direkt som approved om inte status anges), valfritt med kategorier. En listad app som ligger på Shipholm (<namn>.shipholm.dev) får adressen <namn>.skolappar.org direkt; svaret har då address: {url, changed, note}.',
+      description: 'Lägg till en ny app i galleriet (publiceras direkt som approved om inte status anges), valfritt med kategorier. En listad app som ligger på Shipholm (<namn>.shipholm.dev) får adressen <namn>.skolappar.org direkt; svaret har då address: {url, changed, note}. ' +
+        'Ange skaparens e-post (submitter_email) – utan den får skaparen varken veckobrev, rapporter eller besked. Saknas den tas den från inställningen submitter_by_owner ' +
+        '(GitHub-konto i source_url → e-post); finns ingen säger svaret det i email_note.',
       inputSchema: obj({
         title: { type: 'string', minLength: 2, maxLength: 120 },
         description: { type: 'string', minLength: 5, maxLength: 500 },
@@ -132,12 +142,13 @@ export function createTools({ store, images, checkApp, journey, curriculum, chec
         image_url: { type: 'string', format: 'uri', maxLength: 2048, description: `${IMAGE_HINT} Bilden laddas ner och sparas lokalt.` },
         source_url: { ...SOURCE_URL, description: 'Valfri länk till appens källkod (https, t.ex. ett publikt GitHub-repo). Visas på appens sida.' },
         creator_name: { type: 'string', maxLength: 120, description: 'Namnet som visas som skapare.' },
+        submitter_email: { type: 'string', format: 'email', maxLength: 254, description: 'Skaparens e-postadress (för veckobrev, uppföljningar, rapporter). Räknas som bekräftad. Inget mejl skickas.' },
         status: { type: 'string', enum: APP_STATUSES, default: 'approved' },
         category_ids: { type: 'array', items: uuid, maxItems: 20, description: CATEGORY_HINT },
         curriculum_ids: { type: 'array', items: { type: 'string', pattern: POINT_ID }, maxItems: 8, description: 'Appens koppling till Lgr22: id för de punkter i det centrala innehållet som appen tränar (get_curriculum).' },
       }, ['title', 'description', 'url']),
       annotations: RW,
-      handler: async ({ category_ids, curriculum_ids, image_url, ...fields }) => {
+      handler: async ({ category_ids, curriculum_ids, image_url, submitter_email, ...fields }) => {
         // checked before anything is created, so a wrong point does not leave half an app behind
         const unknown = curriculum_ids?.length ? (curriculum?.sort(curriculum_ids).unknown || []) : [];
         if (unknown.length) return fail(`Okända punkter i Lgr22: ${unknown.join(', ')}. Hämta id med get_curriculum. Ingen app skapades.`);
@@ -150,6 +161,10 @@ export function createTools({ store, images, checkApp, journey, curriculum, chec
           const { url } = await images.download(image_url);
           result.app = store.updateApp(result.app.id, { image_url: url }).app;
         }
+        // the maker's address: given, or the one set for the GitHub account the source lives in
+        const email = submitter_email || ownerEmail(fields.source_url);
+        if (email) result.app = store.updateApp(result.app.id, { submitter_email: email }).app;
+        else result.email_note = 'Appen har ingen skapar-e-post: ange submitter_email med update_app, annars får skaparen inga veckobrev, rapporter eller besked.';
         // listed at once (the default): an app on Shipholm gets its skolappar address now, as at an approval
         const address = await store.syncAddress(result.app.id);
         return address?.changed || address?.note ? { ...result, app: store.getApp(result.app.id, { admin: true }), address } : result;
