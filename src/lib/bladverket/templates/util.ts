@@ -28,10 +28,32 @@ export function distinct<T>(rng: Rng, k: number, make: () => T, key: (t: T) => s
     const t = make();
     const id = key(t);
     if (!id || taken.has(id)) continue;   // an empty key: the maker gave up on this one
+    if (avoided && avoided.has(itemKey(t as object))) continue; // a booklet has this task on an earlier sheet
     taken.add(id);
     out.push(t);
   }
   return out;
+}
+
+// A booklet makes its sheets one after the other, and no sheet repeats a task of an earlier one: while a
+// sheet is made, the tasks to stay away from are here (set by `avoiding`, never left set).
+let avoided: ReadonlySet<string> | null = null;
+export function avoiding<T>(tasks: ReadonlySet<string> | null | undefined, fn: () => T): T {
+  const before = avoided;
+  avoided = tasks && tasks.size ? tasks : null;
+  try { return fn(); } finally { avoided = before; }
+}
+
+/** What a task is, whatever its number and its answer ("47 + 8 = □", a clock at 3:30 to read, {3/4} of a circle to shade). */
+export function itemKey(it: object): string {
+  const x = it as Record<string, unknown>;
+  if (typeof x.prompt === 'string') return `grid:${x.prompt}`;
+  if (typeof x.h === 'number' && typeof x.m === 'number') return `clock:${x.mode}:${x.h}:${x.m}`;
+  if (typeof x.parts === 'number') return `fraction:${x.mode}:${x.shape}:${x.shaded}/${x.parts}:${x.from || 0}:${x.as || ''}`;
+  if (typeof x.shaded === 'number') return `hundred:${x.mode}:${x.shaded}`;
+  if (typeof x.a === 'string' && typeof x.b === 'string') return `compare:${x.a}|${x.b}`;
+  if (typeof x.text === 'string') return `words:${x.text}`;
+  return `other:${JSON.stringify({ ...x, n: undefined, answer: undefined, note: undefined, codable: undefined })}`;
 }
 
 /** Different names for a story. */
@@ -57,3 +79,9 @@ export function duel(rng: Rng, wrong: string, right: string) {
 }
 
 export const ASK = 'Vem har rätt? Förklara hur du tänker.';
+
+/** A whole "Vem har rätt?": the mistake, the right answer, the key's line and what the mistake shows. */
+export function mistake(rng: Rng, wrong: string, right: string, answer: string, why: string, visual?: import('../types.ts').Visual, ask = ASK): import('../types.ts').Misconception {
+  const du = duel(rng, wrong, right);
+  return { claims: du.claims, ask, answer: `${du.rightWho}: ${answer}`, wrong: why, visual };
+}

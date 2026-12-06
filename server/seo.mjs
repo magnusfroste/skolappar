@@ -48,7 +48,7 @@ export function buildLlmsTxt(store, siteUrl) {
     `(for people: ${siteUrl}/bygg). It says what an app must do to work for the children and to be listed.\n\n` +
     `A starter template with the hard parts solved: ${siteUrl}/starter/ (files: get_starter over MCP). ` +
     `Agent skills (SKILL.md): ${siteUrl}/skills\n\n` +
-    `Teachers: printable maths worksheets for grades 1–6 with answer keys, made by code from the curriculum: ${siteUrl}/bladverket\n\n` +
+    `Teachers: printable maths worksheets for grades 1–6 with answer keys, made by code from the curriculum: ${siteUrl}/bladverket – and whole work areas as planned booklets with a diagnosis: ${siteUrl}/bladverket/haften\n\n` +
     `Submit the finished app over MCP at ${siteUrl}/mcp (streamable HTTP, no key): ` +
     'get_guide, list_categories, submit_app (needs the parent\'s first name and e-mail address), then app_status and app_stats.\n\n';
   if (extra) out += `${extra}\n\n`;
@@ -67,6 +67,7 @@ const STATIC_PAGES = [
   ['/testa-din-app', 'monthly', '0.5'],
   ['/klass', 'monthly', '0.7'],
   ['/bladverket', 'monthly', '0.8'],
+  ['/bladverket/haften', 'monthly', '0.7'],
   ...SHEET_TEMPLATES.map((t) => [`/bladverket/${t.id}`, 'monthly', '0.6']),
   ['/for-skolor', 'monthly', '0.6'],
   ['/villkor', 'yearly', '0.3'],

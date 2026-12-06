@@ -5,8 +5,9 @@ import assert from 'node:assert/strict';
 import { readFileSync, readdirSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { makeSheet, parseQuery, SHEET_TEMPLATES, THEMES, CURRICULUM, variantOf } from '../../src/lib/bladverket/index.ts';
-import { curriculumPoint, stageOf } from '../content/bladverket.mjs';
+import { makeSheet, parseQuery, taskKey, SHEET_TEMPLATES, THEMES, CURRICULUM, variantOf } from '../../src/lib/bladverket/index.ts';
+import { BOOKLETS, LENGTHS, bookletAreas, makeBooklet, teacherPages } from '../../src/lib/bladverket/booklets.ts';
+import { curriculumPoint, stageOf, HAFTEN_AREAS } from '../content/bladverket.mjs';
 import { mathRuns } from '../../src/lib/bladverket/text.ts';
 import { loadCurriculum } from '../curriculum.mjs';
 import { startServer } from './helpers.mjs';
@@ -460,10 +461,190 @@ describe('Bladverket sheets', () => {
     }
     // the curriculum's name is shown from the data, never written into the sheet's code
     for (const dir of ['src/components/bladverket', 'src/pages']) {
-      for (const f of readdirSync(join(root, dir)).filter((f) => /^(Bladverket|Sheet|pieces|shared|settings|ThemeArt)/.test(f))) {
+      for (const f of readdirSync(join(root, dir)).filter((f) => /^(Bladverket|Booklet|Sheet|pieces|shared|settings|ThemeArt)/.test(f))) {
         assert.doesNotMatch(readFileSync(join(root, dir, f), 'utf8'), /Lgr\s?22/i, `${dir}/${f}`);
       }
     }
+  });
+});
+
+// ---------- booklets ----------
+
+const BOOKLET_SEEDS = ['h1', 'h2', 'h3', 'h4', 'h5', 'h6'];
+/** Every booklet the tests look at: each area and grade × each length × some seeds (themes taking turns). */
+function* booklets(seeds = BOOKLET_SEEDS) {
+  let k = 0;
+  for (const b of BOOKLETS) for (const length of LENGTHS) for (const seed of seeds) {
+    yield makeBooklet({ area: b.area, grade: b.grade, length, theme: THEMES[k++ % THEMES.length].id, seed });
+  }
+}
+const sheetsOf = (bk) => [...bk.sheets, bk.repetition, bk.challenge];
+
+/**
+ * What a pupil in "Vem har rätt?" says, worked out again: true, false, or null for a claim in words that this
+ * test cannot read. `ask` is the question above the two (a clock's time that both answer).
+ */
+function claimHolds(text, ask) {
+  let m;
+  if ((m = /^(.*□.*?)\. I rutan ska det stå (.+)\.$/.exec(text))) { try { checkGrid(m[1], m[2]); return true; } catch { return false; } }
+  if ((m = /^(\{\d+\/\d+\}) av (\d+) är (\d+)\.$/.exec(text))) return near(calc(`${m[1]} av ${m[2]}`), num(m[3]));
+  if ((m = /^(\d+)\s% av (\d+) är (\d+)[.,]/.exec(text))) return near((num(m[1]) / 100) * num(m[2]), num(m[3]));
+  if ((m = /^(\d+) kr med (\d+)\s% rabatt blir (\d+) kr\.$/.exec(text))) return near(num(m[1]) * (1 - num(m[2]) / 100), num(m[3]));
+  if ((m = /^(\d+) av (\d+) elever är (\d+)\s%\.$/.exec(text))) return near((num(m[1]) / num(m[2])) * 100, num(m[3]));
+  if ((m = /^(Halv \d+) skrivs (\d+:\d\d)\.$/.exec(text))) return clockWords(m[1]) === digital(m[2]);
+  if ((m = /^Klockan är (.+)\. Vad är den en halvtimme senare\?$/.exec(ask))) return clockWords(text.replace(/\.$/, '')) === (clockWords(m[1]) + 30) % 720;
+  if ((m = /^(\{\d+\/\d+\}) och (\{\d+\/\d+\}) är lika stora\.$/.exec(text))) return near(calc(m[1]), calc(m[2]));
+  if ((m = /^(\{\d+\/\d+\}) är större än (\{\d+\/\d+\})[,.]/.exec(text))) return calc(m[1]) > calc(m[2]) + 1e-9;
+  if ((m = /^(\{\d+\/\d+\}) är färgat: (\d+) (?:av (\d+) delar|färgade och (\d+) vita)\.$/.exec(text))) return m[3] ? near(calc(m[1]), num(m[2]) / num(m[3])) : near(calc(m[1]), num(m[2]) / (num(m[2]) + num(m[4])));
+  if ((m = /^([^=□]+) = ([^=□]+)$/.exec(text))) {
+    try { const pct = (x) => (/\s%$/.test(x) ? num(x.replace(/\s%$/, '')) / 100 : calc(x)); return near(pct(m[1]), pct(m[2])); } catch { return null; }
+  }
+  return null;
+}
+
+describe('Bladverket booklets', () => {
+  test('the six areas are there, each for two grades or more, in three lengths', () => {
+    const areas = bookletAreas();
+    for (const [area, grades] of [['plus-minus', [1, 2]], ['gangertabellen', [2, 3]], ['klockan', [1, 2, 3]], ['brak', [3, 4]], ['decimaltal', [4, 5]], ['procent', [5, 6]]]) {
+      assert.deepEqual(areas.find((a) => a.area === area)?.grades, grades, area);
+    }
+    assert.deepEqual(LENGTHS, [4, 6, 8]);
+    // what the server says there is (the prerendered page, the sitemap) is what the planner has
+    assert.deepEqual(HAFTEN_AREAS, areas.map(({ area, grades }) => ({ area, grades })));
+  });
+
+  test('every answer in every booklet agrees with the second calculation: the sheets and the diagnosis', () => {
+    let checked = 0;
+    for (const bk of booklets()) {
+      for (const { sheet } of sheetsOf(bk)) {
+        for (const b of sheet.blocks) for (const it of b.items) { checkItem(b, it, sheet); checked++; }
+        for (const it of [...sheet.recall.items, ...sheet.exit]) {
+          let m;
+          if (it.q.includes('□')) { checkGrid(it.q, it.answer); checked++; }
+          else if ((m = /^En timme (efter|före) (.+)\?$/.exec(it.q))) { assert.equal(clockWords(it.answer), (clockWords(m[2]) + (m[1] === 'efter' ? 60 : 660)) % 720, it.q); checked++; }
+        }
+      }
+      for (const g of bk.diagnosis.groups) for (const it of g.block.items) { checkItem(g.block, it, g.source); checked++; }
+    }
+    assert.ok(checked > 20000, `checked ${checked} answers`);
+  });
+
+  test('the diagnosis covers every goal, in the order of the sheets, and says where to go next', () => {
+    for (const bk of booklets()) {
+      const id = `${bk.area} åk ${bk.grade}, ${bk.length} blad, ${bk.seed}`;
+      const { groups, total, pass } = bk.diagnosis;
+      assert.deepEqual(groups.map((g) => g.goal), bk.goals.map((g) => g.text), id);
+      assert.deepEqual(groups.map((g) => g.sheetNo), bk.sheets.map((s) => s.no), id);
+      for (const g of groups) {
+        assert.ok(g.block.items.length >= 1, `${id}: a task for "${g.goal}"`);
+        // the tasks are of the kind the goal's sheet practised
+        const own = bk.sheets[g.sheetNo - 1];
+        assert.ok(own.sheet.blocks.some((b) => b.kind === g.block.kind), `${id}: ${g.block.kind} is on sheet ${g.sheetNo}`);
+      }
+      // numbered 1…n through the page; one page holds them
+      assert.deepEqual(groups.flatMap((g) => g.block.items.map((it) => it.n)), Array.from({ length: total }, (_, i) => i + 1), id);
+      assert.ok(total >= bk.length && total <= 24, `${id}: ${total} tasks`);
+      assert.ok(pass > total / 2 && pass < total, `${id}: ${pass} of ${total} leads on`);
+      assert.deepEqual([bk.repetition.no, bk.challenge.no], [bk.length + 1, bk.length + 2], id);
+    }
+  });
+
+  test('a booklet is the same for the same seed, and another for another seed', () => {
+    for (const b of BOOKLETS) for (const length of LENGTHS) {
+      const req = { area: b.area, grade: b.grade, length, theme: 'hav', seed: 'abc123' };
+      assert.deepEqual(makeBooklet(req), makeBooklet({ ...req }));
+      const tasks = (bk) => JSON.stringify([sheetsOf(bk).map((s) => s.sheet.blocks), bk.diagnosis.groups.map((g) => g.block)]);
+      assert.notEqual(tasks(makeBooklet(req)), tasks(makeBooklet({ ...req, seed: 'abc124' })), `${b.area} åk ${b.grade}`);
+      // the plan itself – which steps, in which order – is the data's, whatever the seed
+      assert.deepEqual(makeBooklet({ ...req, seed: 'x' }).goals, makeBooklet(req).goals);
+    }
+  });
+
+  test('no task twice in a booklet: not on two sheets, not on a sheet and in the diagnosis', () => {
+    for (const bk of booklets()) {
+      const seen = new Map();
+      const add = (block, it, where) => {
+        const key = taskKey(block, it);
+        assert.ok(!seen.has(key), `${bk.area} åk ${bk.grade}, ${bk.length} blad, ${bk.seed}: ${key} is on ${seen.get(key)} and on ${where}`);
+        seen.set(key, where);
+      };
+      for (const s of sheetsOf(bk)) for (const b of s.sheet.blocks) for (const it of b.items) add(b, it, `blad ${s.no}`);
+      for (const g of bk.diagnosis.groups) for (const it of g.block.items) add(g.block, it, 'the diagnosis');
+      // a secret word the pupil has already found would give the next code away
+      const words = sheetsOf(bk).map((s) => s.sheet.mystery?.word).filter(Boolean);
+      assert.equal(new Set(words).size, words.length, `${bk.area} åk ${bk.grade}, ${bk.length} blad, ${bk.seed}: ${words.join(' ')}`);
+    }
+  });
+
+  test('the progression is deliberate: an introduction, steps of the area, and "Minns du?" looks back', () => {
+    for (const bk of booklets(BOOKLET_SEEDS.slice(0, 2))) {
+      const id = `${bk.area} åk ${bk.grade}, ${bk.length} blad`;
+      assert.equal(bk.sheets.length, bk.length, id);
+      assert.equal(bk.sheets[0].role, 'intro');
+      assert.equal(bk.pages, bk.length + 5, 'cover, sheets, diagnosis, repetition, challenge, summary');
+      assert.equal(teacherPages(bk), bk.length === 8 ? 4 : 3, id);
+      assert.equal(new Set(bk.goals.map((g) => g.text)).size, bk.length, `${id}: every sheet has a goal of its own`);
+      // the level never falls by more than one step on the way, and the booklet ends at least as high as it starts
+      const levels = bk.sheets.map((s) => s.sheet.level);
+      levels.forEach((lv, i) => assert.ok(i === 0 || lv >= levels[i - 1] - 1 || bk.sheets[i].sheet.template !== bk.sheets[i - 1].sheet.template, `${id}: levels ${levels.join(' ')}`)); // (a step into the next area starts at its first level)
+      assert.ok(levels[levels.length - 1] >= levels[0], `${id}: levels ${levels.join(' ')}`);
+      assert.ok(bk.repetition.sheet.level <= Math.max(...levels) && bk.challenge.sheet.level >= levels[0], id);
+      bk.sheets.forEach((s, i) => {
+        assert.match(s.sheet.goal, /^Jag (kan|vet) /, id);
+        assert.equal(s.sheet.goal, s.step.goal);
+        // the first sheet remembers what the area builds on; every later one an earlier sheet of the booklet
+        const back = /^Från blad (\d+)$/.exec(s.sheet.recall.from);
+        if (i === 0) assert.ok(!back && s.sheet.recall.from, `${id}: ${s.sheet.recall.from}`);
+        else assert.ok(back && Number(back[1]) < s.no && Number(back[1]) >= Math.max(1, s.no - 3), `${id} sheet ${s.no}: ${s.sheet.recall.from}`);
+        assert.equal(s.sheet.recall.items.length, 2, id);
+        assert.equal(s.sheet.exit.length, 2, id);
+        // "Utmaningen": the template's problem on every third sheet, between them a task of the pupil's own
+        assert.equal(!!s.sheet.challenge.open, i % 3 !== 0, `${id} sheet ${s.no}`);
+        assert.ok(s.sheet.challenge.text && s.sheet.challenge.answer);
+      });
+      for (const s of [bk.repetition, bk.challenge]) assert.match(s.sheet.recall.from, /^Från blad \d+$/, id);
+      // the teacher's page: the curriculum from data, and what to watch for
+      assert.ok(bk.lgr.length >= 1 && bk.watch.length >= 3, id);
+      for (const p of bk.lgr) { assert.deepEqual(curriculumPoint(p.id), p); assert.equal(p.version, CURRICULUM.version); }
+      assert.equal(bk.curriculum, CURRICULUM.name);
+    }
+  });
+
+  test('"Vem har rätt?" in a booklet: the right pupil is right, the other one wrong – worked out again', () => {
+    let read = 0, kinds = 0, sheetsSeen = 0;
+    for (const bk of booklets()) {
+      const texts = new Set();
+      for (const { sheet } of sheetsOf(bk)) {
+        const { misconception: mc } = sheet;
+        assert.equal(mc.claims.length, 2);
+        assert.match(mc.wrong, /^Svarar eleven .+ har hen troligen /, sheet.template);
+        const right = mc.claims.find((c) => mc.answer.startsWith(c.who));
+        assert.ok(right, mc.answer);
+        const wrong = mc.claims.find((c) => c !== right);
+        const r = claimHolds(right.says, mc.ask), w = claimHolds(wrong.says, mc.ask);
+        if (r !== null) { assert.equal(r, true, `${sheet.template}: "${right.says}" is the right one`); read++; }
+        if (w !== null) { assert.equal(w, false, `${sheet.template}: "${wrong.says}" is the mistake`); read++; }
+        assert.ok(sheet.talk.length > 20 && sheet.talk.includes('?'), sheet.talk);
+        texts.add(mc.wrong.replace(/[\d{}/,]+/g, '#'));
+        sheetsSeen++;
+      }
+      // a booklet meets several mistakes of its area, not the same one on every sheet
+      assert.ok(texts.size >= 2, `${bk.area} åk ${bk.grade}, ${bk.length} blad: ${texts.size} different mistakes`);
+      kinds += texts.size;
+    }
+    assert.ok(read > sheetsSeen, `${read} claims worked out again on ${sheetsSeen} sheets`);
+    assert.ok(kinds / (BOOKLETS.length * LENGTHS.length * BOOKLET_SEEDS.length) >= 3, 'three different mistakes in a booklet on average');
+  });
+
+  test('a sheet outside a booklet is what it was: a focus changes nothing unless it is given', () => {
+    for (const t of SHEET_TEMPLATES) {
+      const req = { template: t.id, grade: t.grades[0], level: 2, theme: 'enkel', seed: 'same' };
+      assert.deepEqual(makeSheet({ ...req, focus: undefined, recall: null, avoid: undefined }), makeSheet(req));
+    }
+    // unknown values fall back instead of failing: the nearest grade with a booklet, six sheets
+    assert.equal(makeBooklet({ area: 'brak', grade: 6, length: 5, theme: 'finns-inte', seed: '' }).grade, 4);
+    assert.equal(makeBooklet({ area: 'brak', grade: 6, length: 5, theme: 'finns-inte', seed: '' }).length, 6);
+    assert.equal(makeBooklet({ area: 'omkrets', grade: 4, length: 6, theme: 'enkel', seed: 'a' }), null);
   });
 });
 
@@ -481,6 +662,12 @@ describe('Bladverket search line', () => {
     ['mäta längd linjal', { template: 'mata' }],
     ['stapeldiagram godisbutiken', { template: 'diagram', theme: 'godis' }],
     ['decimaltal 2 stjärnor', { template: 'decimaltal', level: 2 }],
+    // a booklet: the word, or a length in sheets or weeks
+    ['häfte bråk åk 4', { booklet: true, template: 'brak', grade: 4, length: null }],
+    ['Bråk åk 4, tre veckor', { booklet: true, template: 'brak', grade: 4, length: 6 }],
+    ['häfte klockan åk 2 8 blad i färg', { booklet: true, template: 'klockan', grade: 2, length: 8, color: true }],
+    ['arbetsområde procent åk 6 fyra veckor', { booklet: true, template: 'procent', grade: 6, length: 8 }],
+    ['åk 3 gånger nivå 2', { booklet: false, length: null }],
   ];
   for (const [text, want] of cases) {
     test(text, () => {
@@ -493,7 +680,7 @@ describe('Bladverket search line', () => {
     assert.equal(q.grade, 3);
     assert.equal(q.template, null);
     assert.deepEqual(q.unknown, ['dinosaurier']);
-    assert.deepEqual(parseQuery(''), { grade: null, level: null, template: null, theme: null, color: null, unknown: [] });
+    assert.deepEqual(parseQuery(''), { grade: null, level: null, template: null, theme: null, color: null, booklet: false, length: null, unknown: [] });
   });
 });
 
@@ -529,6 +716,20 @@ describe('Bladverket pages', () => {
     const sub = await get('/stenciler/klockan');
     assert.equal(sub.status, 301);
     assert.equal(sub.headers.get('location'), '/bladverket/klockan');
+  });
+
+  test('/bladverket/haften is a page of its own: prerendered, its own canonical, linked from /bladverket', async () => {
+    const res = await get('/bladverket/haften');
+    assert.equal(res.status, 200);
+    const html = await res.text();
+    assert.match(html, /<title>[^<]*Häften/);
+    assert.match(html, /<link rel="canonical" href="https:\/\/skolappar\.test\/bladverket\/haften"/);
+    for (const b of BOOKLETS) assert.ok(html.includes(`omrade=${b.area}&amp;ak=${b.grade}`) || html.includes(`omrade=${b.area}&ak=${b.grade}`), `${b.area} åk ${b.grade}`);
+    assert.match(await (await get('/bladverket')).text(), /href="\/bladverket\/haften"/);
+    // a booklet's address with its settings is the same page (the settings are read in the browser)
+    assert.equal((await get('/bladverket/haften?omrade=brak&ak=4&blad=6&s=abc')).status, 200);
+    assert.match(await (await get('/sitemap.xml')).text(), /<loc>https:\/\/skolappar\.test\/bladverket\/haften<\/loc>/);
+    assert.match(await (await get('/llms.txt')).text(), /bladverket\/haften/);
   });
 
   test('the sitemap and llms.txt know Bladverket', async () => {

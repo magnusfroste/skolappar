@@ -21,7 +21,7 @@ export interface GridItem extends Item {
   pic?: { kind: 'tens'; a: number; b: number; op: '+' | '-' } | { kind: 'groups'; groups: number; per: number } | { kind: 'dots'; n: number };
 }
 export interface ClockItem extends Item { h: number; m: number; mode: 'read' | 'draw'; label?: string }
-export interface FractionItem extends Item { shape: 'circle' | 'rect' | 'bar'; parts: number; shaded: number; mode: 'read' | 'shade'; label?: string; /** answered as a decimal (0,3) instead of a fraction */ as?: 'decimal' }
+export interface FractionItem extends Item { shape: 'circle' | 'rect' | 'bar'; parts: number; shaded: number; mode: 'read' | 'shade'; label?: string; /** where the shaded parts start (a booklet turns the figure, so the same fraction is a new picture) */ from?: number; /** answered as a decimal (0,3) instead of a fraction */ as?: 'decimal' }
 export interface HundredItem extends Item { shaded: number; mode: 'read' | 'shade'; label?: string; ask?: string }
 export interface RulerItem extends Item { mm: number; /** where it starts on the ruler, in mm (0 = at the zero) */ start?: number }
 export interface ShapeItem extends Item {
@@ -119,7 +119,7 @@ export interface Sheet {
   howto: Howto;
   hint: string;
   blocks: Block[];
-  challenge: { text: string; answer: string; unit?: string };
+  challenge: { text: string; answer: string; unit?: string; /** a task without one answer (a booklet's "write a task of your own"): a line to write on, no "Svar:" */ open?: boolean };
   misconception: Misconception;
   /** "Minns du?": two tasks from an earlier topic */
   recall: { from: string; items: { q: string; answer: string }[] };
@@ -130,6 +130,38 @@ export interface Sheet {
   lgr: CurriculumPoint[];
 }
 
+/**
+ * What narrows a template to one step of a planned sequence (a booklet): which tables, which denominators,
+ * which minutes on the clock. A sheet made without a focus is the template's ordinary sheet for its level.
+ */
+export interface Focus {
+  /** the layout (otherwise the seed picks one) */
+  variant?: number;
+  /** the goal and the hint in the pupil's words, when the focus makes them narrower than the level's */
+  goal?: string;
+  hint?: string;
+  /** plus-minus: 0 friends of ten, 1 within 20, 2 two digits and one, 3 two and two, 4 three digits. bråk: 1–3 */
+  difficulty?: number;
+  /** plus-minus: only plus or only minus */
+  ops?: ('+' | '-')[];
+  /** gångertabellen: these tables */
+  tables?: number[];
+  /** gångertabellen: 'add' writes every task as the addition it stands for (5 + 5 + 5 = □) – for the repetition */
+  form?: 'add';
+  /** klockan: these minutes past the hour (the last one is the new one, shown in the worked example) */
+  minutes?: number[];
+  /** bråk: these denominators */
+  parts?: number[];
+  /** decimaltal: 'add' | 'sub' | 'mul' | 'div'; procent: 'of' | 'convert' */
+  kinds?: string[];
+  /** procent: these percentages in "… % av …" */
+  percents?: number[];
+  /** false: practise with numbers only where the level would lead with pictures (decimaltal, procent) */
+  pictures?: boolean;
+  /** bråk: the step is about fractions that are equally large ({1/2} = {2/4}) */
+  equal?: boolean;
+}
+
 /** What a template gets to make its sheet. */
 export interface TemplateInput {
   grade: number;
@@ -137,6 +169,7 @@ export interface TemplateInput {
   variant: number;
   theme: import('./themes.ts').Theme;
   rng: import('./rng.ts').Rng;
+  focus?: Focus;
 }
 
 /** What a template gives back (the rest is filled in by the assembler). */
@@ -151,6 +184,8 @@ export interface TemplateOutput {
   blocks: Block[];
   challenge: { text: string; answer: string; unit?: string };
   exit: { q: string; answer: string }[];
+  /** two short tasks for a later sheet's "Minns du?" when the exit questions are too long for that box */
+  recall?: { q: string; answer: string }[];
 }
 
 export interface TemplateDef {

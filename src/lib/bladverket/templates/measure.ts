@@ -1,6 +1,6 @@
 // The clock, money, measuring length, perimeter and bar charts.
 import type { Block, Chart, ChartQuestion, ClockItem, CoinItem, DrawItem, GridItem, RulerItem, ShapeItem, TemplateDef, WordItem } from '../types.ts';
-import { ASK, byLevel, cap, distinct, duel, names, sv } from './util.ts';
+import { ASK, byLevel, cap, distinct, duel, mistake, names, sv } from './util.ts';
 
 // ---------- the clock ----------
 
@@ -25,9 +25,11 @@ const minutesFor = (level: number) => byLevel(level, [[0, 30], [0, 15, 30, 45], 
 export const klockan: TemplateDef = {
   id: 'klockan',
   variants: 3,
-  make({ grade, level, variant, theme, rng }) {
+  make({ level, variant, theme, rng, focus }) {
     const taken = new Set<string>();
-    const time = () => ({ h: rng.int(1, 12), m: rng.pick(minutesFor(level)) });
+    const minutes = focus?.minutes?.length ? focus.minutes : minutesFor(level);
+    const wholeOnly = minutes.every((m) => m === 0);
+    const time = () => ({ h: rng.int(1, 12), m: rng.pick(minutes) });
     const read = (k: number): ClockItem[] => distinct(rng, k, () => {
       const { h, m } = time();
       return { h, m, mode: 'read' as const, answer: clockAnswer(h, m), note: digital(h, m) };
@@ -38,11 +40,12 @@ export const klockan: TemplateDef = {
     }, (c) => 'draw ' + c.answer, taken);
     const later = (k: number): WordItem[] => distinct(rng, k, () => {
       const { h, m } = time();
-      const add = byLevel(level, [rng.pick([60, 120, 30]), rng.pick([60, 30, 15, 45]), rng.pick([30, 45, 20, 90, 25])]);
+      // a sheet about whole hours only moves in whole hours ("halv" has not come yet)
+      const add = wholeOnly ? rng.pick([60, 120, 180]) : byLevel(level, [rng.pick([60, 120, 30]), rng.pick([60, 30, 15, 45]), rng.pick([30, 45, 20, 90, 25])]);
       const t = h * 60 + m + add;
       const [who] = names(rng, 1);
       const place = rng.pick(theme.places);
-      const dur = add === 60 ? 'en timme' : add === 120 ? 'två timmar' : add === 30 ? 'en halvtimme' : add === 90 ? 'en och en halv timme' : `${add} minuter`;
+      const dur = add === 60 ? 'en timme' : add === 120 ? 'två timmar' : add === 180 ? 'tre timmar' : add === 30 ? 'en halvtimme' : add === 90 ? 'en och en halv timme' : `${add} minuter`;
       const at = m === 0 ? clockAnswer(h, m) : `klockan ${clockAnswer(h, m)}`;
       return { text: `${who} är ${place} från ${at} och stannar i ${dur}. Vad är klockan då?`, answer: clockAnswer(Math.floor(t / 60), t % 60) };
     }, (w) => w.answer, taken);
@@ -57,7 +60,8 @@ export const klockan: TemplateDef = {
         ? [{ stage: 'ova', kind: 'clocks', title: 'Vad är klockan?', items: read(3) }, { stage: 'prova', kind: 'words', title: 'Läs och räkna', items: later(2) }]
         : [{ stage: 'ova', kind: 'clocks', title: 'Vad är klockan?', items: read(3) }, { stage: 'prova', kind: 'grid', title: 'Skriv tiden som på en digital klocka', cols: 2, items: toDigital(4) }];
 
-    const ex = { h: rng.int(2, 10), m: byLevel(level, [30, 15, 25]) };
+    // the worked example shows the sheet's new thing: the last of a focus's minutes
+    const ex = { h: rng.int(2, 10), m: focus?.minutes?.length ? minutes[minutes.length - 1] : byLevel(level, [30, 15, 25]) };
     const exWords = clockWords(ex.h, ex.m);
     const longHand = ex.m / 5;
     const cStart = { h: rng.int(2, 7), m: rng.pick([0, 15, 30]) };
@@ -66,23 +70,75 @@ export const klockan: TemplateDef = {
     const durText = cLen === 90 ? '1 timme och 30 minuter' : cLen === 105 ? '1 timme och 45 minuter' : '2 timmar och 15 minuter';
     const exitT = [time(), time()];
     // "Vem har rätt?": "halv tre" is half an hour before three – the classic mix-up with the hour just passed
-    const mh = rng.int(2, 10), mm = level === 3 ? 25 : 30;
-    const du = duel(rng, `Klockan är ${MINUTE_WORDS[mm]} ${hour12(mh)}.`, `Klockan är ${MINUTE_WORDS[mm]} ${hour12(mh + 1)}.`);
+    const mh = rng.int(2, 10);
+    // with a focus: a mix-up the sheet's own minutes can show
+    const towards = [30, 45, 25, 35, 40, 50, 55].find((x) => minutes.includes(x));
+    const mm = !focus?.minutes?.length ? (level === 3 ? 25 : 30) : towards ?? (wholeOnly ? 0 : minutes.find((x) => x > 0)!);
+    const kind = mm === 0 ? 'hands' : mm < 25 ? 'past' : 'next';
+    const pastAs: Record<number, string> = { 5: 'fem i', 10: 'tio i', 15: 'kvart i', 20: 'tjugo i' };
+    const du = kind === 'hands' ? duel(rng, 'Klockan är 12.', `Klockan är ${hour12(mh)}.`)
+      : kind === 'past' ? duel(rng, `Klockan är ${pastAs[mm]} ${hour12(mh)}.`, `Klockan är ${MINUTE_WORDS[mm]} ${hour12(mh)}.`)
+        : duel(rng, `Klockan är ${MINUTE_WORDS[mm]} ${hour12(mh)}.`, `Klockan är ${MINUTE_WORDS[mm]} ${hour12(mh + 1)}.`);
+    const one = time(), two = time();
+    // a booklet's steps about time that passes and about digital time have their own mix-up and their own example
+    const own = (() => {
+      if (!focus) return null;
+      const h = rng.int(2, 9);
+      if (variant === 2 && minutes.includes(30)) {
+        return mistake(rng, `Halv ${h + 1} skrivs ${h + 1}:30.`, `Halv ${h + 1} skrivs ${h}:30.`, `${h}:30`,
+          `Svarar eleven ${h + 1}:30 har hen troligen skrivit timmen som sägs. Den digitala klockan visar timmen som har börjat – halv ${h + 1} är ${h}:30.`, { kind: 'clock', h, m: 30 });
+      }
+      if (variant === 1 && minutes.includes(45)) {
+        return mistake(rng, `Kvart över ${h}.`, `Kvart över ${h + 1}.`, `kvart över ${h + 1}`,
+          `Svarar eleven ”kvart över ${h}” har hen troligen flyttat den långa visaren men glömt att en ny timme börjar när den passerar 12.`, { kind: 'clock', h, m: 45 }, `Klockan är kvart i ${h + 1}. Vad är den en halvtimme senare?`);
+      }
+      if (variant === 1 && minutes.includes(30)) {
+        return mistake(rng, `Halv ${h + 2}.`, `Klockan ${h + 1}.`, `klockan ${h + 1}`,
+          `Svarar eleven ”halv ${h + 2}” har hen troligen lagt på en hel timme. En halvtimme är ett halvt varv för den långa visaren – från 6 upp till 12.`, { kind: 'clock', h, m: 30 }, `Klockan är halv ${h + 1}. Vad är den en halvtimme senare?`);
+      }
+      return null;
+    })();
+    const exAdd = wholeOnly ? 60 : 30;
+    const exEnd = ex.h * 60 + ex.m + exAdd;
+    const ownHowto = !focus ? null : variant === 1 ? {
+      example: `${exAdd === 60 ? 'En timme' : 'En halvtimme'} efter ${ex.m === 0 ? `klockan ${hour12(ex.h)}` : exWords}?`,
+      steps: [
+        exAdd === 60 ? 'Långa visaren går ett helt varv.' : 'Långa visaren går ett halvt varv.',
+        exAdd === 60 ? 'Den korta visaren går till nästa siffra.' : `Den hamnar på ${((ex.m + 30) % 60) / 5 || 12}.${ex.m >= 30 ? ' En ny timme börjar.' : ''}`,
+        `Klockan blir ${clockAnswer(Math.floor(exEnd / 60), exEnd % 60).replace(/^klockan /, '')}.`,
+      ],
+      visual: { kind: 'clock' as const, h: ex.h, m: ex.m },
+    } : variant === 2 ? {
+      example: `Skriv ${ex.m === 0 ? `klockan ${hour12(ex.h)}` : exWords} som på en digital klocka.`,
+      steps: [
+        `Vilken timme har börjat? Den korta visaren har ${ex.m === 0 ? 'kommit till' : 'passerat'} ${hour12(ex.h)}.`,
+        `Hur många minuter har gått? ${ex.m === 0 ? 'Inga: 00.' : `Den långa visaren pekar på ${longHand}: ${ex.m} minuter.`}`,
+        `${cap(ex.m === 0 ? `klockan ${hour12(ex.h)}` : exWords)} = ${digital(ex.h, ex.m)}`,
+      ],
+      visual: { kind: 'clock' as const, h: ex.h, m: ex.m },
+    } : null;
     return {
       goal: byLevel(level, ['Jag kan läsa klockan: hel och halv.', 'Jag kan läsa kvart över och kvart i.', 'Jag kan läsa klockan på fem minuter när.']),
-      misconception: {
-        claims: du.claims, ask: ASK, answer: `${du.rightWho}: ${MINUTE_WORDS[mm]} ${hour12(mh + 1)} (${digital(mh, mm)})`,
-        wrong: `Svarar eleven ”${MINUTE_WORDS[mm]} ${hour12(mh)}” har hen troligen läst timmen som den korta visaren just passerat. På svenska räknar ”halv” mot nästa hel timme.`,
+      misconception: own || {
+        claims: du.claims, ask: ASK, answer: `${du.rightWho}: ${clockAnswer(mh, mm)} (${digital(mh, mm)})`,
+        wrong: kind === 'hands' ? 'Svarar eleven 12 har hen troligen läst den långa visaren som timvisare. Den korta visaren visar timmen.'
+          : kind === 'past' ? `Svarar eleven ”${pastAs[mm]} ${hour12(mh)}” har hen troligen blandat ihop över och i. Den långa visaren är på väg bort från 12 – då är det över.`
+            : `Svarar eleven ”${MINUTE_WORDS[mm]} ${hour12(mh)}” har hen troligen läst timmen som den korta visaren just passerat. På svenska räknar ”halv” mot nästa hel timme.`,
         visual: { kind: 'clock', h: mh, m: mm },
       },
-      talk: 'Varför säger vi ”halv tre” när klockan är 2:30? Hur säger man det på andra språk som finns i klassen?',
-      howto: {
+      talk: focus && variant === 1 ? 'Hur lång är en halvtimme? Vad hinner man göra på en kvart – och vad tar en hel timme?'
+        : focus && variant === 2 ? 'Var ser ni digitala klockor? Varför står det 14:30 ibland, när klockan är halv tre?'
+        : focus && !minutes.includes(30) && (minutes.includes(15) || minutes.includes(45)) ? 'En kvart är en fjärdedel av en timme. Vad mer kan man dela i fjärdedelar? Hur många minuter är tre kvart?'
+        : 'Varför säger vi ”halv tre” när klockan är 2:30? Hur säger man det på andra språk som finns i klassen?',
+      howto: ownHowto || {
         example: 'Vad är klockan?',
-        steps: [
-          `Den långa visaren pekar på ${longHand}${ex.m === 30 ? ' – halv.' : ex.m === 15 ? ' – kvart över.' : ' – fem i halv.'}`,
-          `Den korta visaren är mellan ${hour12(ex.h)} och ${hour12(ex.h + 1)}.`,
-          `Klockan är ${exWords}.`,
-        ],
+        steps: ex.m === 0
+          ? ['Den långa visaren pekar på 12 – hel timme.', `Den korta visaren pekar på ${hour12(ex.h)}.`, `Klockan är ${hour12(ex.h)}.`]
+          : [
+            `Den långa visaren pekar på ${longHand} – ${MINUTE_WORDS[ex.m]}.`,
+            `Den korta visaren är mellan ${hour12(ex.h)} och ${hour12(ex.h + 1)}.`,
+            `Klockan är ${exWords}.`,
+          ],
         visual: { kind: 'clock', h: ex.h, m: ex.m },
       },
       hint: byLevel(level, [
@@ -100,6 +156,11 @@ export const klockan: TemplateDef = {
           : `Långa visaren pekar på ${m / 5}, korta mellan ${hour12(h)} och ${hour12(h + 1)}. Vad är klockan?`,
         answer: clockAnswer(h, m),
       })),
+      // short enough for a later sheet's "Minns du?"
+      recall: [
+        { q: `En timme efter ${clockAnswer(one.h, one.m)}?`, answer: clockAnswer(one.h + 1, one.m) },
+        { q: `En timme före ${clockAnswer(two.h, two.m)}?`, answer: clockAnswer(two.h - 1, two.m) },
+      ],
     };
   },
 };

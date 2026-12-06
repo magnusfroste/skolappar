@@ -6,7 +6,7 @@
 //   BASE=http://127.0.0.1:8080 node scripts/bladverket-sweep.mjs
 //
 // It needs Playwright (not a dependency of the site): `npm i --no-save playwright`, or point
-// PLAYWRIGHT at a node_modules folder that has it. SEEDS=6 (how many seeds), ONLY=mata,omkrets,
+// PLAYWRIGHT at a node_modules folder that has it. SEEDS=6 (how many seeds), ONLY=mata,omkrets (or haften: the booklets),
 // EXTRAS=kod,lapp, QR=0 (without the "Fortsätt i appen" corner, which makes "Minns du?" narrower),
 // NEED=1 (a table of how many millimetres each template, level and layout lacks before shrinking).
 //
@@ -14,6 +14,8 @@
 //  - its tasks need more than one step of shrinking (data-fit > 1) or still do not fit,
 //  - anything is drawn outside the page or outside its own box,
 //  - a calculation or a number sequence (.st-nw, .st-expr) is broken over two lines or sticks out.
+// The booklets (/bladverket/haften) are drawn too: their sheets, the cover, the diagnosis (every goal's tasks
+// inside its cell), the last page, the teacher's page and the key.
 import { createRequire } from 'node:module';
 import { SHEET_TEMPLATES } from '../server/content/bladverket.mjs';
 import { BOOKLETS } from '../src/lib/bladverket/booklets.ts';
@@ -71,6 +73,11 @@ const measure = (opts) => [...document.querySelectorAll('.st-sheet')].map((s) =>
   for (const e of s.querySelectorAll('.st-grid > *, .st-row2 > *, .st-row3 > *, .st-row4 > *, .st-claim-says, .st-key, .st-recall p, .st-exit-qs p, .st-code-body, .st-howto-body, .bk-box')) {
     if (e.scrollWidth > e.clientWidth + 2) problems.push(`too wide: ${e.className.split(' ')[0]}`);
   }
+  // a booklet's diagnosis: every goal's tasks inside its cell
+  for (const e of s.querySelectorAll('.bk-diag-item')) {
+    const cell = e.getBoundingClientRect();
+    if ([...e.querySelectorAll('*')].some((c) => c.getBoundingClientRect().bottom > cell.bottom + 1)) problems.push('diagnosis: tasks below their cell');
+  }
   // how much the tasks lack at full size (the shrink is put back afterwards)
   let lacks = 0;
   if (opts.need && tasks) { s.dataset.fit = '0'; lacks = mm((tasks.scrollHeight - tasks.clientHeight) * k); s.dataset.fit = String(fit); }
@@ -113,10 +120,10 @@ for (const t of SHEET_TEMPLATES) {
   }
 }
 
-// the booklets: every area and grade, each length, two seeds
+// the booklets: every area and grade, each length, two seeds (ONLY=haften: nothing else, and every seed)
 let booklets = 0;
-if (!only && !baseline && process.env.BOOKLETS !== '0') {
-  for (const b of BOOKLETS) for (const len of [4, 6, 8]) for (const s of seeds.slice(0, 2)) {
+if ((!only || only.includes('haften')) && !baseline && process.env.BOOKLETS !== '0') {
+  for (const b of BOOKLETS) for (const len of [4, 6, 8]) for (const s of only ? seeds : seeds.slice(0, 2)) {
     const url = `/bladverket/haften?omrade=${b.area}&ak=${b.grade}&blad=${len}&tema=${THEME_IDS[booklets % THEME_IDS.length]}&s=${s}`;
     await go(url);
     report(url, await page.evaluate(measure, { baseline }));

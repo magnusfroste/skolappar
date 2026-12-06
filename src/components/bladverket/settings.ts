@@ -57,3 +57,11 @@ export function useAppFor(template: string | null, grade: number | null): App | 
 }
 
 export const appLink = (app: App | null) => (app ? { title: app.title.split(' – ')[0], url: `${window.location.origin}/app/${app.id}` } : null);
+
+/** The query for one booklet: /bladverket/haften?omrade=brak&ak=4&blad=6&tema=rymd&s=… */
+export function bookletQuery(b: { area: string; grade: number; length: number; theme: string; color: boolean; seed: string }): string {
+  const q = new URLSearchParams({ omrade: b.area, ak: String(b.grade), blad: String(b.length), tema: b.theme });
+  if (b.color) q.set('farg', '1');
+  q.set('s', cleanSeed(b.seed));
+  return q.toString();
+}

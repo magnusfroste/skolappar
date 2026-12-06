@@ -20,20 +20,20 @@ export interface SheetOptions { color: boolean; extra: Extra; app?: { title: str
 const STAGE_NAME = { ova: 'Öva', prova: 'Pröva' } as const;
 
 /** The CSS variables of a theme (black and white overrides them in sheet.css). */
-function themeStyle(themeId: string): React.CSSProperties {
+export function themeStyle(themeId: string): React.CSSProperties {
   const t = themeById(themeId);
   return { '--main': t.colors.main, '--soft': t.colors.soft, '--mid': t.colors.mid, '--accent': t.colors.accent } as React.CSSProperties;
 }
 
-const Num = ({ n }: { n?: number }) => <span className="st-num">{n}</span>;
+export const Num = ({ n }: { n?: number }) => <span className="st-num">{n}</span>;
 /** A figure's number, with its label above the figure; a bare number sits in the figure's corner. */
 const FigTop = ({ n, label, small }: { n?: number; label?: ReactNode; small?: boolean }) => (
   <div className={label ? 'st-fig-top' : 'st-fig-top st-fig-top-bare'}><Num n={n} />{label && <span className={small ? 'st-fig-label st-fig-small' : 'st-fig-label'}>{label}</span>}</div>
 );
-const Stars = ({ level }: { level: number }) => (
+export const Stars = ({ level }: { level: number }) => (
   <span className="st-stars" aria-label={`${level} av 3 stjärnor`}>{[1, 2, 3].map((i) => <StarIcon key={i} filled={i <= level} size={4.2} />)}</span>
 );
-const AnswerLine = ({ unit, w = 26 }: { unit?: string; w?: number }) => (
+export const AnswerLine = ({ unit, w = 26 }: { unit?: string; w?: number }) => (
   <span className="st-answer"><span className="st-line" style={{ width: `${w}mm` }} />{unit && <span className="st-unit">{unit}</span>}</span>
 );
 
@@ -111,7 +111,8 @@ const Pic = ({ pic }: { pic: NonNullable<GridItem['pic']> }) =>
 
 // ---------- the blocks ----------
 
-function BlockView({ block, young, answers = false }: { block: Block; young: boolean; answers?: boolean }) {
+/** The tasks of one block. `small` draws the figures a size down (the diagnosis of a booklet has two columns). */
+export function BlockView({ block, young, answers = false, small = false }: { block: Block; young: boolean; answers?: boolean; small?: boolean }) {
   const items = block.items as Item[];
   const box = boxWidth(items, young);
   switch (block.kind) {
@@ -146,8 +147,8 @@ function BlockView({ block, young, answers = false }: { block: Block; young: boo
           {block.items.map((it) => (
             <figure key={it.n} className="st-fig">
               <FigTop n={it.n} label={it.mode === 'draw' ? it.label : undefined} />
-              <ClockFace h={it.h} m={it.m} hands={it.mode === 'read' || answers} size={25} />
-              {it.mode === 'read' && <figcaption>{answers ? <b>{it.answer}</b> : <AnswerLine w={30} />}</figcaption>}
+              <ClockFace h={it.h} m={it.m} hands={it.mode === 'read' || answers} size={small ? 21 : 25} />
+              {it.mode === 'read' && <figcaption>{answers ? <b>{it.answer}</b> : <AnswerLine w={small ? 26 : 30} />}</figcaption>}
             </figure>
           ))}
         </div>
@@ -159,7 +160,7 @@ function BlockView({ block, young, answers = false }: { block: Block; young: boo
           {block.items.map((it) => (
             <figure key={it.n} className={it.mode === 'read' ? 'st-fig st-fig-side' : 'st-fig'}>
               <FigTop n={it.n} label={it.label ? <Rich text={it.label} /> : undefined} />
-              <FractionShape shape={it.shape} parts={it.parts} shaded={it.mode === 'read' || answers ? it.shaded : 0} size={young ? 21 : 20} />
+              <FractionShape shape={it.shape} parts={it.parts} shaded={it.mode === 'read' || answers ? it.shaded : 0} from={it.mode === 'read' ? it.from : 0} size={small ? 17 : young ? 21 : 20} />
               {it.mode === 'read' && <figcaption>{answers ? <b><Rich text={it.answer} /></b> : it.as === 'decimal' ? <AnswerLine w={12} /> : <FracBoxes />}</figcaption>}
             </figure>
           ))}
@@ -171,7 +172,7 @@ function BlockView({ block, young, answers = false }: { block: Block; young: boo
           {block.items.map((it) => (
             <figure key={it.n} className="st-fig">
               <FigTop n={it.n} label={it.label || undefined} />
-              <HundredGrid shaded={it.mode === 'read' || answers ? it.shaded : 0} size={young ? 34 : 32} />
+              <HundredGrid shaded={it.mode === 'read' || answers ? it.shaded : 0} size={small ? 27 : young ? 34 : 32} />
               {it.mode === 'read' && <figcaption>{answers ? <b>{it.answer}</b> : <AnswerLine w={16} unit="%" />}</figcaption>}
             </figure>
           ))}
@@ -339,7 +340,8 @@ function useFitToPage() {
   return ref;
 }
 
-export function WorkSheet({ sheet, options }: { sheet: Sheet; options: SheetOptions }) {
+/** `mark`: the sheet's place in a booklet – "Blad 3" in the header and the page number at the foot. */
+export function WorkSheet({ sheet, options, mark }: { sheet: Sheet; options: SheetOptions; mark?: { label: string; page: number } }) {
   const young = sheet.grade <= 3;
   const extra: Extra = options.extra === 'kod' && !sheet.mystery ? 'lapp' : options.extra;
   const stages = (['ova', 'prova'] as const).map((st) => ({ st, blocks: sheet.blocks.filter((b) => b.stage === st) })).filter((x) => x.blocks.length);
@@ -348,7 +350,7 @@ export function WorkSheet({ sheet, options }: { sheet: Sheet; options: SheetOpti
     <article ref={ref} className={`st-sheet ${young ? 'st-young' : 'st-older'}`} data-ink={options.color ? 'color' : 'bw'} style={themeStyle(sheet.theme)} lang="sv">
       <header className="st-head">
         <div className="st-head-text">
-          <div className="st-kicker"><span>Matematik</span><span>Åk {sheet.grade}</span><Stars level={sheet.level} /></div>
+          <div className="st-kicker">{mark && <span className="st-kicker-mark">{mark.label}</span>}<span>Matematik</span><span>Åk {sheet.grade}</span><Stars level={sheet.level} /></div>
           <h1 className="st-title">{sheet.title}</h1>
           <div className="st-goal"><span className="st-goal-box" aria-hidden="true" />{sheet.goal}</div>
         </div>
@@ -411,7 +413,7 @@ export function WorkSheet({ sheet, options }: { sheet: Sheet; options: SheetOpti
         <div className="st-challenge">
           <h3><StarIcon filled size={5} /> Utmaningen <span className="st-from">för dig som vill</span></h3>
           <p><Rich text={sheet.challenge.text} /></p>
-          <div className="st-word-answer">Svar: <AnswerLine w={34} /></div>
+          <div className="st-word-answer">{sheet.challenge.open ? <AnswerLine w={options.app ? 40 : 62} /> : <>Svar: <AnswerLine w={34} /></>}</div>
         </div>
         {options.app && (
           <div className="st-qr">
@@ -436,6 +438,7 @@ export function WorkSheet({ sheet, options }: { sheet: Sheet; options: SheetOpti
       )}
 
       <p className="st-brand">skolappar.org/bladverket</p>
+      {mark && <p className="st-pageno">{mark.page}</p>}
 
       {extra === 'lapp' && (
         <section className="st-exit">
@@ -521,7 +524,7 @@ export function AnswerKey({ sheet, options, gradeLabel }: { sheet: Sheet; option
           )}
           <div className="st-facit-block st-teacher">
             <h3>Till läraren</h3>
-            <p>{sheet.talk}</p>
+            <p><Rich text={sheet.talk} /></p>
           </div>
         </section>
       </div>

@@ -1,6 +1,6 @@
 // Plus and minus, the multiplication table, division and number patterns.
 import type { Block, GridItem, SequenceItem, TemplateDef, TemplateInput, WordItem } from '../types.ts';
-import { ASK, byLevel, distinct, duel, names, sv } from './util.ts';
+import { ASK, avoiding, byLevel, distinct, duel, mistake, names, sv } from './util.ts';
 
 // ---------- plus and minus with tens crossing ----------
 
@@ -8,6 +8,12 @@ import { ASK, byLevel, distinct, duel, names, sv } from './util.ts';
 function crossing(rng: TemplateInput['rng'], difficulty: number, op: '+' | '-'): { a: number; b: number; c: number } {
   for (;;) {
     let a: number, b: number;
+    if (difficulty === 0) {
+      // the friends of ten, the step before crossing: 7 + 3, 10 − 4, and ten and some more: 10 + 6
+      if (op === '+') { if (rng.chance(0.5)) { a = rng.int(1, 9); b = 10 - a; } else { a = 10; b = rng.int(1, 9); } }
+      else { a = 10; b = rng.int(1, 9); }
+      return { a, b, c: op === '+' ? a + b : a - b };
+    }
     if (difficulty === 1) {
       // within 20: 8 + 5, 14 - 6
       if (op === '+') { a = rng.int(3, 9); b = rng.int(11 - a, 9); }
@@ -51,15 +57,19 @@ const pmDifficulty = (grade: number, level: number) => Math.min(4, level + (grad
 export const plusMinus: TemplateDef = {
   id: 'plus-minus',
   variants: 3,
-  make({ grade, level, variant, theme, rng }) {
-    const d = pmDifficulty(grade, level);
+  make({ grade, level, variant, theme, rng, focus }) {
+    const d = focus?.difficulty ?? pmDifficulty(grade, level);
+    const ops = focus?.ops?.length ? focus.ops : (['+', '-'] as const);
+    const pickOp = (): '+' | '-' => (ops.length === 1 ? ops[0] : rng.chance(0.5) ? '+' : '-');
     const taken = new Set<string>();
     const task = (missing = false): GridItem => {
-      const op: '+' | '-' = rng.chance(0.5) ? '+' : '-';
+      const op = pickOp();
       const { a, b, c } = crossing(rng, d, op);
       const sign = op === '+' ? '+' : '−';
       // level 1 leans on pictures: dots in ten-frames
-      const pic = d === 1 && !missing ? { kind: 'tens' as const, a, b, op } : undefined;
+      const pic = d <= 1 && !missing && a + b <= 20 ? { kind: 'tens' as const, a, b, op } : undefined;
+      // the friends of ten are asked as the number that fills the ten: 7 + □ = 10
+      if (d === 0 && op === '+' && c === 10) return { prompt: `${sv(a)} + □ = 10`, answer: sv(b), pic: missing ? undefined : { kind: 'tens' as const, a, b: 0, op: '+' as const } };
       if (missing) return { prompt: `${sv(a)} ${sign} □ = ${sv(c)}`, answer: sv(b) };
       return { prompt: `${sv(a)} ${sign} ${sv(b)} = □`, answer: sv(c), pic };
     };
@@ -67,7 +77,7 @@ export const plusMinus: TemplateDef = {
       const [who] = names(rng, 1);
       const thing = rng.pick(theme.things);
       const place = rng.pick(theme.places);
-      const op = rng.chance(0.5) ? '+' : '-';
+      const op = pickOp();
       const { a, b, c } = crossing(rng, Math.min(d, 3), op);
       const text = op === '+'
         ? `${who} har ${sv(a)} ${thing.pl} ${place}. ${who} får ${sv(b)} till. Hur många ${thing.pl} har ${who} nu?`
@@ -84,9 +94,20 @@ export const plusMinus: TemplateDef = {
         ? [{ stage: 'ova', kind: 'grid', title: 'Räkna', cols: 3, items: grid(6 + more) }, { stage: 'prova', kind: 'grid', title: 'Vilket tal fattas?', cols: 3, items: grid(3, true) }, { stage: 'prova', kind: 'words', title: 'Läs och räkna', items: words(1 + more / 3) }]
         : [{ stage: 'ova', kind: 'grid', title: 'Räkna', cols: 3, items: grid(d === 1 ? 6 : 9 + more) }, { stage: 'prova', kind: 'words', title: 'Läs och räkna', items: words(1 + more / 3) }];
 
-    // the worked example: always a plus, shown in steps
-    const ex = crossing(rng, d, '+');
-    const steps = d === 1 || d === 2
+    // the worked example: a plus shown in steps (a minus when the sheet is only minus)
+    const minusOnly = ops.length === 1 && ops[0] === '-';
+    const ex = d === 0 ? { a: 7, b: 3, c: 10 } : crossing(rng, d, minusOnly ? '-' : '+');
+    const down = ex.a % 10; // minus: first down to the whole ten
+    const steps = d === 0
+      ? ['Rita 7 prickar i en tioruta.', 'Hur många rutor är tomma? 3.', '7 + 3 = 10. Talen 7 och 3 är tiokamrater.']
+      : minusOnly && d <= 2
+      ? [`Gå först ner till hela tian: ${sv(ex.a)} − ${down} = ${sv(ex.a - down)}`,
+        `Sen resten: ${sv(ex.a - down)} − ${ex.b - down} = ${sv(ex.c)}`]
+      : minusOnly
+      ? [`Ta bort tiotalen först: ${sv(ex.a)} − ${sv(ex.b - (ex.b % 10))} = ${sv(ex.a - (ex.b - (ex.b % 10)))}`,
+        `Sen entalen: ${sv(ex.a - (ex.b - (ex.b % 10)))} − ${ex.b % 10} = ${sv(ex.c)}`,
+        `${sv(ex.a)} − ${sv(ex.b)} = ${sv(ex.c)}`]
+      : d === 1 || d === 2
       ? [`Gör först en hel tia: ${sv(ex.a)} + ${sv(10 - (ex.a % 10))} = ${sv(ex.a + 10 - (ex.a % 10))}`,
         `Sen resten: ${sv(ex.a + 10 - (ex.a % 10))} + ${sv(ex.b - (10 - (ex.a % 10)))} = ${sv(ex.c)}`]
       : d === 3
@@ -102,7 +123,7 @@ export const plusMinus: TemplateDef = {
     const small = rng.int(2, big - 2);
     const exitTasks = [task(), task()];
     // "Vem har rätt?": taking the smaller digit from the bigger instead of exchanging a ten
-    const m = crossing(rng, Math.min(d, 3), '-');
+    const m = crossing(rng, Math.max(1, Math.min(d, 3)), '-');
     const digitsWrong = (x: number, y: number) => {
       let out = 0, place = 1;
       while (x > 0 || y > 0) { out += Math.abs((x % 10) - (y % 10)) * place; x = Math.floor(x / 10); y = Math.floor(y / 10); place *= 10; }
@@ -110,16 +131,40 @@ export const plusMinus: TemplateDef = {
     };
     const wrongValue = digitsWrong(m.a, m.b);
     const du = duel(rng, `${sv(m.a)} − ${sv(m.b)} = ${sv(wrongValue)}`, `${sv(m.a)} − ${sv(m.b)} = ${sv(m.c)}`);
+    // a booklet meets the area's mistakes one at a time: each step has the one that belongs to it
+    const own = (() => {
+      if (!focus) return null;
+      if (d === 0) {
+        const a = rng.int(6, 8);
+        return mistake(rng, `${a} + □ = 10. I rutan ska det stå ${a + 10}.`, `${a} + □ = 10. I rutan ska det stå ${10 - a}.`, String(10 - a),
+          `Svarar eleven ${a + 10} har hen troligen lagt ihop talen hen ser i stället för att fråga vad som fattas till 10.`);
+      }
+      const x = crossing(rng, Math.min(d, 3), '+');
+      if (variant === 1) {
+        return mistake(rng, `${sv(x.a)} + □ = ${sv(x.c)}. I rutan ska det stå ${sv(x.a + x.c)}.`, `${sv(x.a)} + □ = ${sv(x.c)}. I rutan ska det stå ${sv(x.b)}.`, sv(x.b),
+          `Svarar eleven ${sv(x.a + x.c)} har hen troligen läst likhetstecknet som ”nu kommer svaret” och lagt ihop talen. Likhetstecknet betyder lika mycket på båda sidor.`);
+      }
+      if (ops.length === 1 && ops[0] === '+') {
+        if (d === 1) return mistake(rng, `${x.a} + ${x.b} = ${x.c - 1}`, `${x.a} + ${x.b} = ${x.c}`, String(x.c),
+          `Svarar eleven ${x.c - 1} har hen troligen räknat vidare från ${x.a} och räknat med ${x.a} själv – ett steg för lite.`);
+        const glued = `${Math.floor(x.a / 10) + Math.floor(x.b / 10)}${(x.a % 10) + (x.b % 10)}`;
+        return mistake(rng, `${x.a} + ${x.b} = ${glued}`, `${x.a} + ${x.b} = ${x.c}`, String(x.c),
+          `Svarar eleven ${glued} har hen troligen skrivit tiotalen och entalen var för sig, utan att växla tio ental till ett tiotal.`);
+      }
+      return null;
+    })();
     return {
-      goal: d === 1 ? 'Jag kan räkna plus och minus över tian.' : d === 2 ? 'Jag kan räkna över ett helt tiotal.' : d === 3 ? 'Jag kan räkna plus och minus med två tvåsiffriga tal.' : 'Jag kan räkna plus och minus med tresiffriga tal.',
-      misconception: {
+      goal: d === 0 ? 'Jag kan tiokamraterna.' : d === 1 ? 'Jag kan räkna plus och minus över tian.' : d === 2 ? 'Jag kan räkna över ett helt tiotal.' : d === 3 ? 'Jag kan räkna plus och minus med två tvåsiffriga tal.' : 'Jag kan räkna plus och minus med tresiffriga tal.',
+      misconception: own || {
         claims: du.claims, ask: ASK, answer: `${du.rightWho}: ${sv(m.c)}`,
         wrong: `Svarar eleven ${sv(wrongValue)} har hen troligen tagit den mindre siffran från den större (${m.b % 10} − ${m.a % 10}) i stället för att växla ett tiotal.`,
       },
-      talk: `Hur många olika sätt kan klassen hitta att räkna ${sv(ex.a)} + ${sv(ex.b)}? Låt tre elever visa var sitt på tavlan.`,
+      talk: `Hur många olika sätt kan klassen hitta att räkna ${sv(ex.a)} ${minusOnly ? '−' : '+'} ${sv(ex.b)}? Låt tre elever visa var sitt på tavlan.`,
       howto: {
-        example: `${sv(ex.a)} + ${sv(ex.b)} = ?`, steps,
-        visual: d <= 2 ? { kind: 'numberline', from: ex.a, hops: [10 - (ex.a % 10), ex.b - (10 - (ex.a % 10))] } : undefined,
+        example: d === 0 ? '7 + □ = 10' : `${sv(ex.a)} ${minusOnly ? '−' : '+'} ${sv(ex.b)} = ?`, steps,
+        visual: d === 0 ? undefined
+          : minusOnly ? (d <= 2 ? { kind: 'numberline', from: ex.a, hops: [-down, -(ex.b - down)] } : undefined)
+          : d <= 2 ? { kind: 'numberline', from: ex.a, hops: [10 - (ex.a % 10), ex.b - (10 - (ex.a % 10))] } : undefined,
       },
       hint: byLevel(level, [
         'Vilket tal blir 10 tillsammans med det första? Ta det först!',
@@ -141,21 +186,28 @@ export const plusMinus: TemplateDef = {
 export const gangertabellen: TemplateDef = {
   id: 'gangertabellen',
   variants: 3,
-  make({ grade, level, variant, theme, rng }) {
-    const tables = grade >= 4
+  make({ grade, level, variant, theme, rng, focus }) {
+    const tables = focus?.tables?.length ? focus.tables : grade >= 4
       ? byLevel(level, [[2, 3, 4, 5], [6, 7, 8, 9], [3, 4, 6, 7, 8, 9]])
       : byLevel(level, [[2, 5, 10], [3, 4, 6], [7, 8, 9]]);
     const taken = new Set<string>();
     const pair = () => {
       const a = rng.pick(tables);
-      const b = rng.int(level === 1 && grade <= 3 ? 1 : 2, 10);
+      // one table alone has ten facts: 1 · 7 is one of them, or the sheet runs out of different answers
+      const b = rng.int((level === 1 && grade <= 3) || tables.length === 1 ? 1 : 2, 10);
       return rng.chance(0.5) ? { a, b } : { a: b, b: a };
     };
     const pics = level === 1 && grade <= 3;
-    const plain = (k: number): GridItem[] => distinct(rng, k, () => {
+    // the repetition goes back to what multiplication means: the same number added several times
+    const asAdd = focus?.form === 'add';
+    const plain = (k: number, used = taken): GridItem[] => distinct(rng, k, () => {
+      if (asAdd) {
+        const per = rng.pick(tables), groups = rng.int(2, per >= 10 ? 4 : 5);
+        return { prompt: `${Array(groups).fill(per).join(' + ')} = □`, answer: String(groups * per), pic: per <= 6 ? { kind: 'groups' as const, groups, per } : undefined };
+      }
       const { a, b } = pair();
-      return { prompt: `${a} · ${b} = □`, answer: String(a * b), pic: pics && a <= 5 && b <= 6 ? { kind: 'groups' as const, groups: a, per: b } : undefined };
-    }, (t) => t.answer, taken);
+      return { prompt: `${a} · ${b} = □`, answer: String(a * b), pic: pics && a <= 5 && b <= 6 && a * Math.min(b, 3) <= 12 ? { kind: 'groups' as const, groups: a, per: b } : undefined }; // (five groups of three or more are wider than a third of the page)
+    }, (t) => t.answer, used);
     const missing = (k: number): GridItem[] => distinct(rng, k, () => {
       const { a, b } = pair();
       return rng.chance(0.5)
@@ -179,14 +231,14 @@ export const gangertabellen: TemplateDef = {
       ? [{ stage: 'ova', kind: 'grid', title: 'Räkna', cols: 3, items: plain(6 + more) }, { stage: 'prova', kind: 'words', title: 'Läs och räkna', items: words(2) }]
       : variant === 1
         ? [{ stage: 'ova', kind: 'grid', title: 'Räkna', cols: 3, items: plain(6 + more) }, { stage: 'prova', kind: 'grid', title: 'Vilket tal fattas?', cols: 3, items: missing(3) }, { stage: 'prova', kind: 'words', title: 'Läs och räkna', items: words(1 + more / 3) }]
-        : [{ stage: 'ova', kind: 'grid', title: 'Räkna', cols: 3, items: plain(pics ? 6 : 9 + more) }, { stage: 'prova', kind: 'words', title: 'Läs och räkna', items: words(1 + more / 3) }];
+        : [{ stage: 'ova', kind: 'grid', title: asAdd ? 'Plus flera gånger – det är gånger' : 'Räkna', cols: asAdd ? 2 : 3, items: plain(pics || asAdd ? 6 : 9 + more) }, { stage: 'prova', kind: 'words', title: 'Läs och räkna', items: words(1 + more / 3) }];
 
-    const ea = rng.pick(tables.filter((t) => t !== 10)) || 4;
+    const ea = rng.pick(tables.length > 1 ? tables.filter((t) => t !== 10) : tables) || 4;
     const eb = rng.int(3, 4);
     const N = byLevel(level, [rng.pick([12, 16, 20, 18]), rng.pick([24, 36, 30]), rng.pick([48, 72, 60, 36])]);
     const pairs: string[] = [];
     for (let x = 1; x * x <= N; x++) if (N % x === 0 && N / x <= 12 && x > 1) pairs.push(`${x} · ${N / x}`);
-    const ma = rng.pick(tables.filter((t) => t > 2 && t < 10)) || 3;
+    const ma = rng.pick(tables.filter((t) => t > 2 && t < 10)) || (focus?.tables ? tables[0] : 3);
     let mb = rng.int(3, 9);
     if (mb === ma) mb = ma === 9 ? 7 : ma + 1; // two different factors, or there is nothing to turn round
     const du = level === 1
@@ -194,7 +246,9 @@ export const gangertabellen: TemplateDef = {
       : duel(rng, `${Math.max(ma, mb)} · ${Math.min(ma, mb)} är mer än ${Math.min(ma, mb)} · ${Math.max(ma, mb)}.`, `De är lika mycket, ${ma * mb}.`);
     return {
       goal: `Jag kan ${`${tables.join('-, ')}-tabellen`.replace(/, (\d+)-tabellen$/, ' och $1-tabellen')}.`,
-      misconception: {
+      // in a booklet the sheet about the missing number has that sheet's own mistake
+      misconception: focus && variant === 1 ? mistake(rng, `${ma} · □ = ${ma * mb}. I rutan ska det stå ${ma * mb - ma}.`, `${ma} · □ = ${ma * mb}. I rutan ska det stå ${mb}.`, String(mb),
+        `Svarar eleven ${ma * mb - ma} har hen troligen räknat minus i stället för att fråga: ${ma} gånger vad blir ${ma * mb}?`) : {
         claims: du.claims, ask: ASK, answer: level === 1 ? `${du.rightWho}: ${ma * mb}` : `${du.rightWho}: båda är ${ma * mb}`,
         wrong: level === 1
           ? `Svarar eleven ${ma + mb} har hen troligen blandat ihop gånger med plus: ${ma} · ${mb} är ${ma} grupper med ${mb} i varje.`
@@ -206,17 +260,42 @@ export const gangertabellen: TemplateDef = {
         steps: [`${eb} · ${ea} betyder ${eb} grupper med ${ea} i varje.`, `${Array(eb).fill(ea).join(' + ')} = ${eb * ea}`, `${eb} · ${ea} = ${eb * ea}`],
         visual: { kind: 'numberline', from: 0, hops: Array(eb).fill(ea) },
       },
-      hint: byLevel(level, [
+      hint: focus?.tables ? tableHint(tables) : byLevel(level, [
         '5-tabellen slutar alltid på 0 eller 5. Och 10-tabellen alltid på 0!',
         'Dubbla 3-tabellen, så får du 6-tabellen: 3 · 4 = 12, så 6 · 4 = 24.',
         '9-tabellen: siffrorna i svaret blir 9 tillsammans. 7 · 9 = 63 och 6 + 3 = 9.',
       ]),
       blocks,
       challenge: { text: `Hitta så många sätt du kan: □ · □ = ${N}`, answer: pairs.join(', ') },
-      exit: plain(2).map((t) => ({ q: t.prompt, answer: t.answer })),
+      // a sheet about one table may have used all its facts: the exit slip asks two of them again
+      exit: avoiding(null, () => plain(2, tables.length === 1 ? new Set() : taken)).map((t) => ({ q: t.prompt, answer: t.answer })),
     };
   },
 };
+
+/** The trick that fits the tables a sheet is about. */
+function tableHint(tables: number[]): string {
+  const has = (...t: number[]) => t.every((x) => tables.includes(x));
+  if (tables.length === 1) {
+    const one: Record<number, string> = {
+      2: '2-tabellen är dubbelt: 2 · 7 är 7 + 7.',
+      3: '3-tabellen: dubbelt och en till. 3 · 6 är 12 + 6.',
+      4: '4-tabellen är dubbelt och dubbelt igen: 4 · 6 är 12 + 12.',
+      5: '5-tabellen slutar alltid på 0 eller 5.',
+      6: '6-tabellen är dubbla 3-tabellen: 3 · 4 = 12, så 6 · 4 = 24.',
+      7: '7 · 8 = 56 – tänk 5, 6, 7, 8. Resten kan du vända på: 7 · 3 är 3 · 7.',
+      8: '8-tabellen är dubbla 4-tabellen: 4 · 6 = 24, så 8 · 6 = 48.',
+      9: '9-tabellen: siffrorna i svaret blir 9 tillsammans. 7 · 9 = 63 och 6 + 3 = 9.',
+      10: '10-tabellen: skriv talet och sätt en nolla efter.',
+    };
+    return one[tables[0]] || 'Byt plats på talen om det är lättare: 7 · 3 är lika mycket som 3 · 7.';
+  }
+  if (has(3, 6)) return 'Dubbla 3-tabellen, så får du 6-tabellen: 3 · 4 = 12, så 6 · 4 = 24.';
+  if (has(4, 8)) return 'Dubbla 4-tabellen, så får du 8-tabellen: 4 · 6 = 24, så 8 · 6 = 48.';
+  if (has(5) || has(10)) return '5-tabellen slutar alltid på 0 eller 5. Och 10-tabellen alltid på 0!';
+  if (has(9)) return '9-tabellen: siffrorna i svaret blir 9 tillsammans. 7 · 9 = 63 och 6 + 3 = 9.';
+  return 'Byt plats på talen om det är lättare: 7 · 3 är lika mycket som 3 · 7.';
+}
 
 // ---------- division ----------
 

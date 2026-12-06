@@ -88,8 +88,8 @@ export function ClockFace({ h, m, hands = true, size = 34, numbers = true }: { h
 
 // ---------- fractions ----------
 
-export function FractionShape({ shape, parts, shaded, size = 26 }: { shape: 'circle' | 'rect' | 'bar'; parts: number; shaded: number; size?: number }) {
-  const cls = (i: number) => (i < shaded ? 'st-shade' : 'st-paper');
+export function FractionShape({ shape, parts, shaded, size = 26, from = 0 }: { shape: 'circle' | 'rect' | 'bar'; parts: number; shaded: number; size?: number; /** the first shaded part (the shaded ones follow it, round the figure) */ from?: number }) {
+  const cls = (i: number) => ((i - from + parts * 2) % parts < shaded ? 'st-shade' : 'st-paper');
   if (shape === 'circle') {
     const r = 45;
     if (parts === 1) return <svg viewBox="-50 -50 100 100" style={{ width: mm(size), height: mm(size) }} className="st-svg"><circle r={r} className={cls(0)} /></svg>;
@@ -275,13 +275,13 @@ export function Symbol({ s, size = 8 }: { s: string; size?: number }) {
 // ---------- a number line with hops (worked examples) ----------
 
 export function NumberLine({ from, hops, width = 70 }: { from: number; hops: number[]; width?: number }) {
-  const total = hops.reduce((a, b) => a + b, 0);
-  const lo = from, hi = from + total;
-  const W = width * 2, pad = 10;
-  const x = (v: number) => pad + ((v - lo) / (hi - lo || 1)) * (W - pad * 2);
+  // hops may go backwards (minus): the line always runs from the smallest number to the biggest
   let at = from;
   const marks = [from];
   hops.forEach((h) => { at += h; marks.push(at); });
+  const lo = Math.min(...marks), hi = Math.max(...marks);
+  const W = width * 2, pad = 10;
+  const x = (v: number) => pad + ((v - lo) / (hi - lo || 1)) * (W - pad * 2);
   return (
     <svg viewBox={`0 0 ${W} 40`} style={{ width: mm(width), height: mm(20) }} className="st-svg" aria-hidden="true">
       <line x1="2" y1="28" x2={W - 2} y2="28" className="st-ink" strokeWidth="1" />
@@ -293,7 +293,7 @@ export function NumberLine({ from, hops, width = 70 }: { from: number; hops: num
           return (
             <g key={i}>
               <path d={`M${a} 27 Q${(a + b) / 2} ${6} ${b} 27`} className="st-hop" />
-              <text x={(a + b) / 2} y="12" textAnchor="middle" className="st-hop-label">+{h}</text>
+              <text x={(a + b) / 2} y="12" textAnchor="middle" className="st-hop-label">{h < 0 ? `−${-h}` : `+${h}`}</text>
             </g>
           );
         });

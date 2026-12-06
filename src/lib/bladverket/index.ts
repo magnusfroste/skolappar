@@ -3,19 +3,32 @@
 import { SHEET_TEMPLATES, CURRICULUM, curriculumPoint, stageOf, sheetTemplate } from '../../../server/content/bladverket.mjs';
 import { rngFrom } from './rng.ts';
 import { themeById, THEMES } from './themes.ts';
-import type { Block, Item, Level, MysteryCode, Sheet, TemplateDef } from './types.ts';
+import type { Block, Focus, Item, Level, MysteryCode, Sheet, TemplateDef } from './types.ts';
 import { brak, decimaltal, procent } from './templates/parts.ts';
 import { diagram, klockan, mata, omkrets, pengar } from './templates/measure.ts';
 import { division, gangertabellen, monster, plusMinus } from './templates/arithmetic.ts';
+import { avoiding, itemKey } from './templates/util.ts';
 
 export { SHEET_TEMPLATES, CURRICULUM, sheetTemplate, THEMES, themeById };
-export type { Sheet, Block, Item, Level };
+export type { Sheet, Block, Item, Level, Focus };
 
 const DEFS: Record<string, TemplateDef> = Object.fromEntries(
   [plusMinus, gangertabellen, division, klockan, pengar, brak, decimaltal, procent, mata, omkrets, monster, diagram].map((d) => [d.id, d]),
 );
 
-export interface SheetRequest { template: string; grade: number; level: Level; theme: string; seed: string }
+/** Where a sheet's "Minns du?" comes from when a booklet plans it: an earlier step of the same sequence. */
+export interface RecallFrom { template: string; grade: number; level: Level; focus?: Focus; from: string }
+export interface SheetRequest {
+  template: string; grade: number; level: Level; theme: string; seed: string;
+  focus?: Focus; recall?: RecallFrom | null;
+  /** tasks (taskKey) the sheet must not use: the ones on the earlier sheets of a booklet */
+  avoid?: ReadonlySet<string>;
+  /** secret words the earlier sheets of a booklet used: a word the pupil has seen would give the code away */
+  avoidWords?: ReadonlySet<string>;
+}
+
+/** Short words for a booklet's secret code when the theme's own words of that length are used up. */
+const MORE_WORDS = ['KUL', 'HEJ', 'SOL', 'MYS', 'BUS', 'BÅT', 'TÅG', 'HUS', 'BÄR', 'KEX', 'SKO', 'TOPP', 'GLAD', 'SKOJ', 'BÄST', 'KATT', 'HURRA', 'JIPPI', 'BRAVO'];
 
 /** Which of the template's layouts a seed gives (so three seeds can give three different sheets). */
 export function variantOf(template: string, seed: string): number {
@@ -29,12 +42,19 @@ export function blockItems(b: Block): Item[] {
 }
 
 /** The answers' letters spell a word: the first tasks with a written answer, one letter each. */
-function mysteryCode(blocks: Block[], words: string[], rng: ReturnType<typeof rngFrom>): MysteryCode | null {
+function mysteryCode(blocks: Block[], words: string[], rng: ReturnType<typeof rngFrom>, avoidWords?: ReadonlySet<string>): MysteryCode | null {
   const codable = blocks.flatMap(blockItems).filter((i) => i.codable !== false);
-  const fits = words.filter((w) => [...w].length <= codable.length && [...w].length >= 3);
-  if (!fits.length) return null;
-  const longest = Math.max(...fits.map((w) => [...w].length));
-  const word = rng.pick(fits.filter((w) => [...w].length >= Math.min(longest, Math.max(3, codable.length - 4))));
+  const fitting = (list: string[]) => {
+    const fits = list.filter((w) => [...w].length <= codable.length && [...w].length >= 3);
+    const longest = Math.max(...fits.map((w) => [...w].length));
+    return fits.filter((w) => [...w].length >= Math.min(longest, Math.max(3, codable.length - 4)));
+  };
+  // in a booklet a word comes once: the theme's unused words first, then a few short ones of any theme
+  const fresh = (list: string[]) => list.filter((w) => !avoidWords?.has(w));
+  const choice = !avoidWords?.size ? fitting(words)
+    : [fitting(fresh(words)), fitting(fresh(MORE_WORDS)), fitting(words)].find((list) => list.length) || [];
+  if (!choice.length) return null;
+  const word = rng.pick(choice);
   const letters = [...word];
   const used = codable.slice(0, letters.length);
   const answers = used.map((i) => i.answer);
@@ -83,31 +103,45 @@ function mysteryCode(blocks: Block[], words: string[], rng: ReturnType<typeof rn
   return { word, numbers: used.map((i) => i.n as number), key: sorted.map(([answer, letter]) => ({ answer, letter })) };
 }
 
-/** Make the sheet. Unknown values fall back to the template's first grade, level 1 and the plain theme. */
-export function makeSheet(req: SheetRequest): Sheet {
+/** The template's part of a sheet: its tasks and texts, before the numbering, the code and "Minns du?". */
+function draft(req: SheetRequest) {
   const meta = sheetTemplate(req.template) || SHEET_TEMPLATES[0];
   const def = DEFS[meta.id];
   const grade = meta.grades.includes(req.grade) ? req.grade : nearestGrade(meta.grades, req.grade);
   const level = ([1, 2, 3].includes(req.level) ? req.level : 1) as Level;
   const theme = themeById(req.theme);
   const seed = req.seed || 'a';
-  const variant = variantOf(meta.id, seed);
-  const rng = rngFrom(`${meta.id}:${grade}:${level}:${theme.id}:${seed}`);
-  const out = def.make({ grade, level, variant, theme, rng });
-
+  const focus = req.focus;
+  const variant = focus?.variant != null ? focus.variant % def.variants : variantOf(meta.id, seed);
+  const rng = rngFrom(`${meta.id}:${grade}:${level}:${theme.id}:${seed}${focus ? `:${JSON.stringify(focus)}` : ''}`);
+  const out = avoiding(req.avoid, () => def.make({ grade, level, variant, theme, rng, focus }));
   // Öva first, then Pröva (a template may leave the stage out: the first block practises)
   out.blocks.forEach((b, i) => { b.stage = b.stage || (i === 0 ? 'ova' : 'prova'); });
   out.blocks.sort((a, b) => (a.stage === b.stage ? 0 : a.stage === 'ova' ? -1 : 1));
+  return { meta, grade, level, theme, seed, focus, variant, out };
+}
+
+/** Only the tasks of the sheet a request gives (a booklet looks at many seeds to find one that repeats nothing). */
+export function draftBlocks(req: SheetRequest): Block[] {
+  return draft(req).out.blocks;
+}
+
+/** What a task is, whatever its number and its answer: two sheets of a booklet never share one. */
+export const taskKey = (_block: Block, it: Item): string => itemKey(it);
+
+/** Make the sheet. Unknown values fall back to the template's first grade, level 1 and the plain theme. */
+export function makeSheet(req: SheetRequest): Sheet {
+  const { meta, grade, level, theme, seed, focus, variant, out } = draft(req);
   let n = 0;
   for (const b of out.blocks) for (const item of blockItems(b)) item.n = ++n;
 
-  const mystery = mysteryCode(out.blocks, theme.words, rngFrom(`${seed}:code:${theme.id}`));
+  const mystery = mysteryCode(out.blocks, theme.words, rngFrom(`${seed}:code:${theme.id}`), req.avoidWords);
   return {
     template: meta.id, title: meta.title, subtitle: out.subtitle || meta.subtitle,
     grade, level, theme: theme.id, seed, variant,
-    goal: out.goal, howto: out.howto, hint: out.hint, blocks: out.blocks,
+    goal: focus?.goal || out.goal, howto: out.howto, hint: focus?.hint || out.hint, blocks: out.blocks,
     challenge: out.challenge, misconception: out.misconception, talk: out.talk,
-    recall: recallFor(meta.id, grade, level, theme, seed),
+    recall: (req.recall && recallFrom(req.recall, theme, seed)) || recallFor(meta.id, grade, level, theme, seed),
     exit: out.exit.slice(0, 2), mystery,
     lgr: (meta.lgr[stageOf(grade)] || Object.values(meta.lgr)[0] || []).map(curriculumPoint),
   };
@@ -132,6 +166,15 @@ function recallFor(current: string, grade: number, level: Level, theme: ReturnTy
     first ??= recall;
   }
   return first!;
+}
+
+/** "Minns du?" from an earlier step of a booklet: that step's own short tasks (null when they are too long for the box). */
+function recallFrom(src: RecallFrom, theme: ReturnType<typeof themeById>, seed: string): Sheet['recall'] | null {
+  const def = DEFS[src.template];
+  if (!def) return null;
+  const out = def.make({ grade: src.grade, level: src.level, variant: 0, theme, rng: rngFrom(`${seed}:recall-from:${src.template}:${JSON.stringify(src.focus || {})}`), focus: src.focus });
+  const items = (out.recall || out.exit).slice(0, 2);
+  return items.length === 2 && items.every((it) => it.q.length <= RECALL_MAX) ? { from: src.from, items } : null;
 }
 
 export function nearestGrade(grades: number[], grade: number): number {
