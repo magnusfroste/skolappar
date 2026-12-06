@@ -365,19 +365,19 @@
             "En upptäckt görs av en enda person."
           ],
           "blad": [
-            { "id": "KE-6-04-01", "typ": "teori", "titel": "Planera en kemiundersökning", "mal": ["KE-6-04.1"], "status": "planerad" },
-            { "id": "KE-6-04-02", "typ": "laboration", "titel": "Vilket hushållspapper suger mest?", "mal": ["KE-6-04.1"], "status": "planerad" },
-            { "id": "KE-6-04-03", "typ": "ovning", "titel": "Värdera och förbättra", "mal": ["KE-6-04.1"], "status": "planerad" },
-            { "id": "KE-6-04-04", "typ": "las", "titel": "Scheele och eldsluften", "mal": ["KE-6-04.2"], "status": "planerad" },
-            { "id": "KE-6-04-05", "typ": "las", "titel": "Berzelius och bokstäverna", "mal": ["KE-6-04.2"], "status": "planerad" },
-            { "id": "KE-6-04-06", "typ": "las", "titel": "Plasten som förändrade vardagen", "mal": ["KE-6-04.2"], "status": "planerad" },
-            { "id": "KE-6-04-07", "typ": "ovning", "titel": "Upptäckter på tidslinjen", "mal": ["KE-6-04.2"], "status": "planerad" },
-            { "id": "KE-6-04-08", "typ": "teori", "titel": "Kemikaliefri finns inte – granska reklamen", "mal": ["KE-6-04.3"], "status": "planerad" },
-            { "id": "KE-6-04-09", "typ": "ovning", "titel": "Källkoll: kemi", "mal": ["KE-6-04.3"], "status": "planerad" },
-            { "id": "KE-6-04-10", "typ": "sammanfattning", "titel": "Sammanfattning: undersöka och granska", "mal": ["KE-6-04.1","KE-6-04.2","KE-6-04.3"], "status": "planerad" },
-            { "id": "KE-6-04-11", "typ": "diagnos", "titel": "Diagnos: undersöka och granska", "mal": ["KE-6-04.1","KE-6-04.2","KE-6-04.3"], "status": "planerad" },
-            { "id": "KE-6-04-12", "typ": "repetition", "titel": "En gång till: variabler och källor", "mal": ["KE-6-04.1","KE-6-04.2","KE-6-04.3"], "status": "planerad" },
-            { "id": "KE-6-04-13", "typ": "utmaning", "titel": "Utmaning: granska testet", "mal": ["KE-6-04.1","KE-6-04.2","KE-6-04.3"], "status": "planerad" }
+            { "id": "KE-6-04-01", "typ": "teori", "titel": "Planera en kemiundersökning", "mal": ["KE-6-04.1"], "status": "utkast" },
+            { "id": "KE-6-04-02", "typ": "laboration", "titel": "Vilket hushållspapper suger mest?", "mal": ["KE-6-04.1"], "status": "utkast" },
+            { "id": "KE-6-04-03", "typ": "ovning", "titel": "Värdera och förbättra", "mal": ["KE-6-04.1"], "status": "utkast" },
+            { "id": "KE-6-04-04", "typ": "las", "titel": "Scheele och eldsluften", "mal": ["KE-6-04.2"], "status": "utkast" },
+            { "id": "KE-6-04-05", "typ": "las", "titel": "Berzelius och bokstäverna", "mal": ["KE-6-04.2"], "status": "utkast" },
+            { "id": "KE-6-04-06", "typ": "las", "titel": "Plasten som förändrade vardagen", "mal": ["KE-6-04.2"], "status": "utkast" },
+            { "id": "KE-6-04-07", "typ": "ovning", "titel": "Upptäckter på tidslinjen", "mal": ["KE-6-04.2"], "status": "utkast" },
+            { "id": "KE-6-04-08", "typ": "teori", "titel": "Kemikaliefri finns inte – granska reklamen", "mal": ["KE-6-04.3"], "status": "utkast" },
+            { "id": "KE-6-04-09", "typ": "ovning", "titel": "Källkoll: kemi", "mal": ["KE-6-04.3"], "status": "utkast" },
+            { "id": "KE-6-04-10", "typ": "sammanfattning", "titel": "Sammanfattning: undersöka och granska", "mal": ["KE-6-04.1","KE-6-04.2","KE-6-04.3"], "status": "utkast" },
+            { "id": "KE-6-04-11", "typ": "diagnos", "titel": "Diagnos: undersöka och granska", "mal": ["KE-6-04.1","KE-6-04.2","KE-6-04.3"], "status": "utkast" },
+            { "id": "KE-6-04-12", "typ": "repetition", "titel": "En gång till: variabler och källor", "mal": ["KE-6-04.1","KE-6-04.2","KE-6-04.3"], "status": "utkast" },
+            { "id": "KE-6-04-13", "typ": "utmaning", "titel": "Utmaning: granska testet", "mal": ["KE-6-04.1","KE-6-04.2","KE-6-04.3"], "status": "utkast" }
           ] }
       ] }
   ]
