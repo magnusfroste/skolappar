@@ -196,16 +196,16 @@
           ],
           "missuppfattningar": ["Bara idrott räknas som rörelse.","Dans är något man antingen kan eller inte kan."],
           "blad": [
-            { "id": "IDH-2-03-01", "typ": "teori", "titel": "Hitta takten i musiken", "mal": ["IDH-2-03.1"], "status": "planerad" },
-            { "id": "IDH-2-03-02", "typ": "teori", "titel": "Danssteg: gå, hoppa, vända, klappa", "mal": ["IDH-2-03.2"], "status": "planerad" },
-            { "id": "IDH-2-03-03", "typ": "ovning", "titel": "Läs dansen", "mal": ["IDH-2-03.2"], "status": "planerad" },
-            { "id": "IDH-2-03-04", "typ": "laboration", "titel": "Gör en egen dans på åtta takter", "mal": ["IDH-2-03.1","IDH-2-03.2"], "status": "planerad" },
-            { "id": "IDH-2-03-05", "typ": "teori", "titel": "Rörelse hela dagen", "mal": ["IDH-2-03.3"], "status": "planerad" },
-            { "id": "IDH-2-03-06", "typ": "ovning", "titel": "Rörelsejakten", "mal": ["IDH-2-03.3"], "status": "planerad" },
-            { "id": "IDH-2-03-07", "typ": "sammanfattning", "titel": "Sammanfattning: Dans, takt och rörelse varje dag", "mal": ["IDH-2-03.1","IDH-2-03.2","IDH-2-03.3"], "status": "planerad" },
-            { "id": "IDH-2-03-08", "typ": "diagnos", "titel": "Diagnos: Dans, takt och rörelse varje dag", "mal": ["IDH-2-03.1","IDH-2-03.2","IDH-2-03.3"], "status": "planerad" },
-            { "id": "IDH-2-03-09", "typ": "repetition", "titel": "En gång till: Dans, takt och rörelse varje dag", "mal": ["IDH-2-03.1","IDH-2-03.2","IDH-2-03.3"], "status": "planerad" },
-            { "id": "IDH-2-03-10", "typ": "utmaning", "titel": "Utmaning: Dans, takt och rörelse varje dag", "mal": ["IDH-2-03.1","IDH-2-03.2","IDH-2-03.3"], "status": "planerad" }
+            { "id": "IDH-2-03-01", "typ": "teori", "titel": "Hitta takten i musiken", "mal": ["IDH-2-03.1"], "status": "utkast" },
+            { "id": "IDH-2-03-02", "typ": "teori", "titel": "Danssteg: gå, hoppa, vända, klappa", "mal": ["IDH-2-03.2"], "status": "utkast" },
+            { "id": "IDH-2-03-03", "typ": "ovning", "titel": "Läs dansen", "mal": ["IDH-2-03.2"], "status": "utkast" },
+            { "id": "IDH-2-03-04", "typ": "laboration", "titel": "Gör en egen dans på åtta takter", "mal": ["IDH-2-03.1","IDH-2-03.2"], "status": "utkast" },
+            { "id": "IDH-2-03-05", "typ": "teori", "titel": "Rörelse hela dagen", "mal": ["IDH-2-03.3"], "status": "utkast" },
+            { "id": "IDH-2-03-06", "typ": "ovning", "titel": "Rörelsejakten", "mal": ["IDH-2-03.3"], "status": "utkast" },
+            { "id": "IDH-2-03-07", "typ": "sammanfattning", "titel": "Sammanfattning: Dans, takt och rörelse varje dag", "mal": ["IDH-2-03.1","IDH-2-03.2","IDH-2-03.3"], "status": "utkast" },
+            { "id": "IDH-2-03-08", "typ": "diagnos", "titel": "Diagnos: Dans, takt och rörelse varje dag", "mal": ["IDH-2-03.1","IDH-2-03.2","IDH-2-03.3"], "status": "utkast" },
+            { "id": "IDH-2-03-09", "typ": "repetition", "titel": "En gång till: Dans, takt och rörelse varje dag", "mal": ["IDH-2-03.1","IDH-2-03.2","IDH-2-03.3"], "status": "utkast" },
+            { "id": "IDH-2-03-10", "typ": "utmaning", "titel": "Utmaning: Dans, takt och rörelse varje dag", "mal": ["IDH-2-03.1","IDH-2-03.2","IDH-2-03.3"], "status": "utkast" }
           ] }
       ] },
     { "ak": "3",
