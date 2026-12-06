@@ -126,22 +126,22 @@
             "Public service styrs av regeringen."
           ],
           "blad": [
-            { "id": "SH-7-03-01", "typ": "teori", "titel": "Mediernas tre uppgifter", "mal": ["SH-7-03.1"], "status": "planerad" },
-            { "id": "SH-7-03-02", "typ": "ovning", "titel": "Informera, granska, debattera", "mal": ["SH-7-03.1"], "status": "planerad" },
-            { "id": "SH-7-03-03", "typ": "teori", "titel": "Varför blev det en nyhet?", "mal": ["SH-7-03.2"], "status": "planerad" },
-            { "id": "SH-7-03-04", "typ": "ovning", "titel": "Du är nyhetschef", "mal": ["SH-7-03.2"], "status": "planerad" },
-            { "id": "SH-7-03-05", "typ": "teori", "titel": "Från tryckpress till flöde: vem betalar?", "mal": ["SH-7-03.1", "SH-7-03.3"], "status": "planerad" },
-            { "id": "SH-7-03-06", "typ": "teori", "titel": "Algoritmer, filterbubblor och desinformation", "mal": ["SH-7-03.3"], "status": "planerad" },
-            { "id": "SH-7-03-07", "typ": "ovning", "titel": "Vad styr flödet?", "mal": ["SH-7-03.3"], "status": "planerad" },
-            { "id": "SH-7-03-08", "typ": "teori", "titel": "Källkritik på nätet: vem, vad, varför, när?", "mal": ["SH-7-03.4"], "status": "planerad" },
-            { "id": "SH-7-03-09", "typ": "ovning", "titel": "Nyhet, åsikt eller reklam?", "mal": ["SH-7-03.4"], "status": "planerad" },
-            { "id": "SH-7-03-10", "typ": "teori", "titel": "Vem syns och hur? Kön och etnicitet i medierna", "mal": ["SH-7-03.5"], "status": "planerad" },
-            { "id": "SH-7-03-11", "typ": "ovning", "titel": "Räkna och granska", "mal": ["SH-7-03.5"], "status": "planerad" },
-            { "id": "SH-7-03-12", "typ": "skriv", "titel": "Granska en nyhet på E-, C- och A-nivå", "mal": ["SH-7-03.2", "SH-7-03.4"], "status": "planerad" },
-            { "id": "SH-7-03-13", "typ": "sammanfattning", "titel": "Sammanfattning: medier", "mal": ["SH-7-03.1", "SH-7-03.2", "SH-7-03.3", "SH-7-03.4", "SH-7-03.5"], "status": "planerad" },
-            { "id": "SH-7-03-14", "typ": "diagnos", "titel": "Diagnos: medier", "mal": ["SH-7-03.1", "SH-7-03.2", "SH-7-03.3", "SH-7-03.4", "SH-7-03.5"], "status": "planerad" },
-            { "id": "SH-7-03-15", "typ": "repetition", "titel": "En gång till: nyhetsvärdering och källkritik", "mal": ["SH-7-03.1", "SH-7-03.2", "SH-7-03.3", "SH-7-03.4", "SH-7-03.5"], "status": "planerad" },
-            { "id": "SH-7-03-16", "typ": "utmaning", "titel": "Ryktet som sprang fortare än sanningen", "mal": ["SH-7-03.1", "SH-7-03.2", "SH-7-03.3", "SH-7-03.4", "SH-7-03.5"], "status": "planerad" }
+            { "id": "SH-7-03-01", "typ": "teori", "titel": "Mediernas tre uppgifter", "mal": ["SH-7-03.1"], "status": "utkast" },
+            { "id": "SH-7-03-02", "typ": "ovning", "titel": "Informera, granska, debattera", "mal": ["SH-7-03.1"], "status": "utkast" },
+            { "id": "SH-7-03-03", "typ": "teori", "titel": "Varför blev det en nyhet?", "mal": ["SH-7-03.2"], "status": "utkast" },
+            { "id": "SH-7-03-04", "typ": "ovning", "titel": "Du är nyhetschef", "mal": ["SH-7-03.2"], "status": "utkast" },
+            { "id": "SH-7-03-05", "typ": "teori", "titel": "Från tryckpress till flöde: vem betalar?", "mal": ["SH-7-03.1", "SH-7-03.3"], "status": "utkast" },
+            { "id": "SH-7-03-06", "typ": "teori", "titel": "Algoritmer, filterbubblor och desinformation", "mal": ["SH-7-03.3"], "status": "utkast" },
+            { "id": "SH-7-03-07", "typ": "ovning", "titel": "Vad styr flödet?", "mal": ["SH-7-03.3"], "status": "utkast" },
+            { "id": "SH-7-03-08", "typ": "teori", "titel": "Källkritik på nätet: vem, vad, varför, när?", "mal": ["SH-7-03.4"], "status": "utkast" },
+            { "id": "SH-7-03-09", "typ": "ovning", "titel": "Nyhet, åsikt eller reklam?", "mal": ["SH-7-03.4"], "status": "utkast" },
+            { "id": "SH-7-03-10", "typ": "teori", "titel": "Vem syns och hur? Kön och etnicitet i medierna", "mal": ["SH-7-03.5"], "status": "utkast" },
+            { "id": "SH-7-03-11", "typ": "ovning", "titel": "Räkna och granska", "mal": ["SH-7-03.5"], "status": "utkast" },
+            { "id": "SH-7-03-12", "typ": "skriv", "titel": "Granska en nyhet på E-, C- och A-nivå", "mal": ["SH-7-03.2", "SH-7-03.4"], "status": "utkast" },
+            { "id": "SH-7-03-13", "typ": "sammanfattning", "titel": "Sammanfattning: medier", "mal": ["SH-7-03.1", "SH-7-03.2", "SH-7-03.3", "SH-7-03.4", "SH-7-03.5"], "status": "utkast" },
+            { "id": "SH-7-03-14", "typ": "diagnos", "titel": "Diagnos: medier", "mal": ["SH-7-03.1", "SH-7-03.2", "SH-7-03.3", "SH-7-03.4", "SH-7-03.5"], "status": "utkast" },
+            { "id": "SH-7-03-15", "typ": "repetition", "titel": "En gång till: nyhetsvärdering och källkritik", "mal": ["SH-7-03.1", "SH-7-03.2", "SH-7-03.3", "SH-7-03.4", "SH-7-03.5"], "status": "utkast" },
+            { "id": "SH-7-03-16", "typ": "utmaning", "titel": "Ryktet som sprang fortare än sanningen", "mal": ["SH-7-03.1", "SH-7-03.2", "SH-7-03.3", "SH-7-03.4", "SH-7-03.5"], "status": "utkast" }
           ]
         },
         {
