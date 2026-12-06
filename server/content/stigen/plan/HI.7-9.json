@@ -225,22 +225,22 @@
             "Sverige industrialiserades samtidigt som Storbritannien."
           ],
           "blad": [
-            { "id": "HI-8-01-01", "typ": "teori", "titel": "Varför just Storbritannien?", "mal": ["HI-8-01.1"], "status": "planerad" },
-            { "id": "HI-8-01-02", "typ": "ovning", "titel": "Orsakskedjan", "mal": ["HI-8-01.1"], "status": "planerad" },
-            { "id": "HI-8-01-03", "typ": "teori", "titel": "Ångan, spinnmaskinen och fabriken", "mal": ["HI-8-01.1", "HI-8-01.2"], "status": "planerad" },
-            { "id": "HI-8-01-04", "typ": "teori", "titel": "Livet i fabriksstaden", "mal": ["HI-8-01.2"], "status": "planerad" },
-            { "id": "HI-8-01-05", "typ": "las", "titel": "Källövning: barnarbetare inför parlamentets utredning 1832", "mal": ["HI-8-01.2"], "status": "planerad" },
-            { "id": "HI-8-01-06", "typ": "ovning", "titel": "Vinnare och förlorare", "mal": ["HI-8-01.2"], "status": "planerad" },
-            { "id": "HI-8-01-07", "typ": "teori", "titel": "Nya klasser: arbetare och borgare", "mal": ["HI-8-01.2"], "status": "planerad" },
-            { "id": "HI-8-01-08", "typ": "teori", "titel": "Sverige: skiften, sågverk och järnvägar", "mal": ["HI-8-01.3"], "status": "planerad" },
-            { "id": "HI-8-01-09", "typ": "teori", "titel": "Utvandringen till Amerika", "mal": ["HI-8-01.3"], "status": "planerad" },
-            { "id": "HI-8-01-10", "typ": "ovning", "titel": "Sverige förändras", "mal": ["HI-8-01.3"], "status": "planerad" },
-            { "id": "HI-8-01-11", "typ": "teori", "titel": "Rök, kol och klimat: följderna för miljön", "mal": ["HI-8-01.4"], "status": "planerad" },
-            { "id": "HI-8-01-12", "typ": "skriv", "titel": "Blev livet bättre? Resonera om konsekvenser på E-, C- och A-nivå", "mal": ["HI-8-01.2", "HI-8-01.4"], "status": "planerad" },
-            { "id": "HI-8-01-13", "typ": "sammanfattning", "titel": "Sammanfattning: industrialiseringen", "mal": ["HI-8-01.1", "HI-8-01.2", "HI-8-01.3", "HI-8-01.4"], "status": "planerad" },
-            { "id": "HI-8-01-14", "typ": "diagnos", "titel": "Diagnos: industrialiseringen", "mal": ["HI-8-01.1", "HI-8-01.2", "HI-8-01.3", "HI-8-01.4"], "status": "planerad" },
-            { "id": "HI-8-01-15", "typ": "repetition", "titel": "En gång till: industrialiseringens orsaker och följder", "mal": ["HI-8-01.1", "HI-8-01.2", "HI-8-01.3", "HI-8-01.4"], "status": "planerad" },
-            { "id": "HI-8-01-16", "typ": "utmaning", "titel": "Brev från två världar: torpet och fabriken", "mal": ["HI-8-01.1", "HI-8-01.2", "HI-8-01.3", "HI-8-01.4"], "status": "planerad" }
+            { "id": "HI-8-01-01", "typ": "teori", "titel": "Varför just Storbritannien?", "mal": ["HI-8-01.1"], "status": "utkast" },
+            { "id": "HI-8-01-02", "typ": "ovning", "titel": "Orsakskedjan", "mal": ["HI-8-01.1"], "status": "utkast" },
+            { "id": "HI-8-01-03", "typ": "teori", "titel": "Ångan, spinnmaskinen och fabriken", "mal": ["HI-8-01.1", "HI-8-01.2"], "status": "utkast" },
+            { "id": "HI-8-01-04", "typ": "teori", "titel": "Livet i fabriksstaden", "mal": ["HI-8-01.2"], "status": "utkast" },
+            { "id": "HI-8-01-05", "typ": "las", "titel": "Källövning: barnarbetare inför parlamentets utredning 1832", "mal": ["HI-8-01.2"], "status": "utkast" },
+            { "id": "HI-8-01-06", "typ": "ovning", "titel": "Vinnare och förlorare", "mal": ["HI-8-01.2"], "status": "utkast" },
+            { "id": "HI-8-01-07", "typ": "teori", "titel": "Nya klasser: arbetare och borgare", "mal": ["HI-8-01.2"], "status": "utkast" },
+            { "id": "HI-8-01-08", "typ": "teori", "titel": "Sverige: skiften, sågverk och järnvägar", "mal": ["HI-8-01.3"], "status": "utkast" },
+            { "id": "HI-8-01-09", "typ": "teori", "titel": "Utvandringen till Amerika", "mal": ["HI-8-01.3"], "status": "utkast" },
+            { "id": "HI-8-01-10", "typ": "ovning", "titel": "Sverige förändras", "mal": ["HI-8-01.3"], "status": "utkast" },
+            { "id": "HI-8-01-11", "typ": "teori", "titel": "Rök, kol och klimat: följderna för miljön", "mal": ["HI-8-01.4"], "status": "utkast" },
+            { "id": "HI-8-01-12", "typ": "skriv", "titel": "Blev livet bättre? Resonera om konsekvenser på E-, C- och A-nivå", "mal": ["HI-8-01.2", "HI-8-01.4"], "status": "utkast" },
+            { "id": "HI-8-01-13", "typ": "sammanfattning", "titel": "Sammanfattning: industrialiseringen", "mal": ["HI-8-01.1", "HI-8-01.2", "HI-8-01.3", "HI-8-01.4"], "status": "utkast" },
+            { "id": "HI-8-01-14", "typ": "diagnos", "titel": "Diagnos: industrialiseringen", "mal": ["HI-8-01.1", "HI-8-01.2", "HI-8-01.3", "HI-8-01.4"], "status": "utkast" },
+            { "id": "HI-8-01-15", "typ": "repetition", "titel": "En gång till: industrialiseringens orsaker och följder", "mal": ["HI-8-01.1", "HI-8-01.2", "HI-8-01.3", "HI-8-01.4"], "status": "utkast" },
+            { "id": "HI-8-01-16", "typ": "utmaning", "titel": "Brev från två världar: torpet och fabriken", "mal": ["HI-8-01.1", "HI-8-01.2", "HI-8-01.3", "HI-8-01.4"], "status": "utkast" }
           ]
         },
         {
