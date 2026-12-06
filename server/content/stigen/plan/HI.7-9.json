@@ -168,22 +168,22 @@
             "Upplysningen var en händelse ett visst år."
           ],
           "blad": [
-            { "id": "HI-7-04-01", "typ": "teori", "titel": "Upplysningen: våga tänka själv", "mal": ["HI-7-04.1"], "status": "planerad" },
-            { "id": "HI-7-04-02", "typ": "ovning", "titel": "Idéer som hotade makten", "mal": ["HI-7-04.1"], "status": "planerad" },
-            { "id": "HI-7-04-03", "typ": "teori", "titel": "Tretton kolonier gör uppror", "mal": ["HI-7-04.2"], "status": "planerad" },
-            { "id": "HI-7-04-04", "typ": "las", "titel": "Källövning: självständighetsförklaringen 1776", "mal": ["HI-7-04.2", "HI-7-04.4"], "status": "planerad" },
-            { "id": "HI-7-04-05", "typ": "teori", "titel": "Frankrike 1789: tre stånd och en tom statskassa", "mal": ["HI-7-04.3"], "status": "planerad" },
-            { "id": "HI-7-04-06", "typ": "teori", "titel": "Från Bastiljen till skräckväldet", "mal": ["HI-7-04.3"], "status": "planerad" },
-            { "id": "HI-7-04-07", "typ": "teori", "titel": "Napoleon och arvet efter revolutionen", "mal": ["HI-7-04.3"], "status": "planerad" },
-            { "id": "HI-7-04-08", "typ": "ovning", "titel": "Orsaker på lång och kort sikt", "mal": ["HI-7-04.3"], "status": "planerad" },
-            { "id": "HI-7-04-09", "typ": "las", "titel": "Källövning: rättighetsförklaringen 1789 och Olympe de Gouges 1791", "mal": ["HI-7-04.4"], "status": "planerad" },
-            { "id": "HI-7-04-10", "typ": "ovning", "titel": "Frihet – för vem?", "mal": ["HI-7-04.4"], "status": "planerad" },
-            { "id": "HI-7-04-11", "typ": "teori", "titel": "Ringar på vattnet: Haiti 1791 och Sverige 1809", "mal": ["HI-7-04.2", "HI-7-04.3", "HI-7-04.4"], "status": "planerad" },
-            { "id": "HI-7-04-12", "typ": "skriv", "titel": "Varför blev det revolution? En orsaksanalys på E-, C- och A-nivå", "mal": ["HI-7-04.3"], "status": "planerad" },
-            { "id": "HI-7-04-13", "typ": "sammanfattning", "titel": "Sammanfattning: revolutionerna", "mal": ["HI-7-04.1", "HI-7-04.2", "HI-7-04.3", "HI-7-04.4"], "status": "planerad" },
-            { "id": "HI-7-04-14", "typ": "diagnos", "titel": "Diagnos: revolutionerna", "mal": ["HI-7-04.1", "HI-7-04.2", "HI-7-04.3", "HI-7-04.4"], "status": "planerad" },
-            { "id": "HI-7-04-15", "typ": "repetition", "titel": "En gång till: upplysning och revolution", "mal": ["HI-7-04.1", "HI-7-04.2", "HI-7-04.3", "HI-7-04.4"], "status": "planerad" },
-            { "id": "HI-7-04-16", "typ": "utmaning", "titel": "Rättegången mot Ludvig XVI", "mal": ["HI-7-04.1", "HI-7-04.2", "HI-7-04.3", "HI-7-04.4"], "status": "planerad" }
+            { "id": "HI-7-04-01", "typ": "teori", "titel": "Upplysningen: våga tänka själv", "mal": ["HI-7-04.1"], "status": "utkast" },
+            { "id": "HI-7-04-02", "typ": "ovning", "titel": "Idéer som hotade makten", "mal": ["HI-7-04.1"], "status": "utkast" },
+            { "id": "HI-7-04-03", "typ": "teori", "titel": "Tretton kolonier gör uppror", "mal": ["HI-7-04.2"], "status": "utkast" },
+            { "id": "HI-7-04-04", "typ": "las", "titel": "Källövning: självständighetsförklaringen 1776", "mal": ["HI-7-04.2", "HI-7-04.4"], "status": "utkast" },
+            { "id": "HI-7-04-05", "typ": "teori", "titel": "Frankrike 1789: tre stånd och en tom statskassa", "mal": ["HI-7-04.3"], "status": "utkast" },
+            { "id": "HI-7-04-06", "typ": "teori", "titel": "Från Bastiljen till skräckväldet", "mal": ["HI-7-04.3"], "status": "utkast" },
+            { "id": "HI-7-04-07", "typ": "teori", "titel": "Napoleon och arvet efter revolutionen", "mal": ["HI-7-04.3"], "status": "utkast" },
+            { "id": "HI-7-04-08", "typ": "ovning", "titel": "Orsaker på lång och kort sikt", "mal": ["HI-7-04.3"], "status": "utkast" },
+            { "id": "HI-7-04-09", "typ": "las", "titel": "Källövning: rättighetsförklaringen 1789 och Olympe de Gouges 1791", "mal": ["HI-7-04.4"], "status": "utkast" },
+            { "id": "HI-7-04-10", "typ": "ovning", "titel": "Frihet – för vem?", "mal": ["HI-7-04.4"], "status": "utkast" },
+            { "id": "HI-7-04-11", "typ": "teori", "titel": "Ringar på vattnet: Haiti 1791 och Sverige 1809", "mal": ["HI-7-04.2", "HI-7-04.3", "HI-7-04.4"], "status": "utkast" },
+            { "id": "HI-7-04-12", "typ": "skriv", "titel": "Varför blev det revolution? En orsaksanalys på E-, C- och A-nivå", "mal": ["HI-7-04.3"], "status": "utkast" },
+            { "id": "HI-7-04-13", "typ": "sammanfattning", "titel": "Sammanfattning: revolutionerna", "mal": ["HI-7-04.1", "HI-7-04.2", "HI-7-04.3", "HI-7-04.4"], "status": "utkast" },
+            { "id": "HI-7-04-14", "typ": "diagnos", "titel": "Diagnos: revolutionerna", "mal": ["HI-7-04.1", "HI-7-04.2", "HI-7-04.3", "HI-7-04.4"], "status": "utkast" },
+            { "id": "HI-7-04-15", "typ": "repetition", "titel": "En gång till: upplysning och revolution", "mal": ["HI-7-04.1", "HI-7-04.2", "HI-7-04.3", "HI-7-04.4"], "status": "utkast" },
+            { "id": "HI-7-04-16", "typ": "utmaning", "titel": "Rättegången mot Ludvig XVI", "mal": ["HI-7-04.1", "HI-7-04.2", "HI-7-04.3", "HI-7-04.4"], "status": "utkast" }
           ]
         }
       ]
