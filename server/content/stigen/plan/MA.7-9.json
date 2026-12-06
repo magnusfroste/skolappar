@@ -602,16 +602,16 @@
             "Ju fler som svarar, desto bättre – oavsett vilka de är."
           ],
           "blad": [
-            {"id":"MA-8-09-01","typ":"teori","titel":"Diagram som luras","mal":["MA-8-09.1"],"status":"planerad"},
-            {"id":"MA-8-09-02","typ":"ovning","titel":"Avslöja diagrammet","mal":["MA-8-09.1"],"status":"planerad"},
-            {"id":"MA-8-09-03","typ":"teori","titel":"Spridning: mer än medelvärdet","mal":["MA-8-09.2"],"status":"planerad"},
-            {"id":"MA-8-09-04","typ":"ovning","titel":"Jämför två grupper","mal":["MA-8-09.2"],"status":"planerad"},
-            {"id":"MA-8-09-05","typ":"teori","titel":"Vem frågade man? Urval och ledande frågor","mal":["MA-8-09.3"],"status":"planerad"},
-            {"id":"MA-8-09-06","typ":"ovning","titel":"Granska undersökningen","mal":["MA-8-09.3"],"status":"planerad"},
-            {"id":"MA-8-09-07","typ":"sammanfattning","titel":"Sammanfattning: statistik som kan luras","mal":["MA-8-09.1","MA-8-09.2","MA-8-09.3"],"status":"planerad"},
-            {"id":"MA-8-09-08","typ":"diagnos","titel":"Diagnos: statistik som kan luras","mal":["MA-8-09.1","MA-8-09.2","MA-8-09.3"],"status":"planerad"},
-            {"id":"MA-8-09-09","typ":"repetition","titel":"Repetition: statistik som kan luras","mal":["MA-8-09.1","MA-8-09.2","MA-8-09.3"],"status":"planerad"},
-            {"id":"MA-8-09-10","typ":"utmaning","titel":"Utmaning: statistik som kan luras","mal":["MA-8-09.1","MA-8-09.2","MA-8-09.3"],"status":"planerad"}
+            {"id":"MA-8-09-01","typ":"teori","titel":"Diagram som luras","mal":["MA-8-09.1"],"status":"utkast"},
+            {"id":"MA-8-09-02","typ":"ovning","titel":"Avslöja diagrammet","mal":["MA-8-09.1"],"status":"utkast"},
+            {"id":"MA-8-09-03","typ":"teori","titel":"Spridning: mer än medelvärdet","mal":["MA-8-09.2"],"status":"utkast"},
+            {"id":"MA-8-09-04","typ":"ovning","titel":"Jämför två grupper","mal":["MA-8-09.2"],"status":"utkast"},
+            {"id":"MA-8-09-05","typ":"teori","titel":"Vem frågade man? Urval och ledande frågor","mal":["MA-8-09.3"],"status":"utkast"},
+            {"id":"MA-8-09-06","typ":"ovning","titel":"Granska undersökningen","mal":["MA-8-09.3"],"status":"utkast"},
+            {"id":"MA-8-09-07","typ":"sammanfattning","titel":"Sammanfattning: statistik som kan luras","mal":["MA-8-09.1","MA-8-09.2","MA-8-09.3"],"status":"utkast"},
+            {"id":"MA-8-09-08","typ":"diagnos","titel":"Diagnos: statistik som kan luras","mal":["MA-8-09.1","MA-8-09.2","MA-8-09.3"],"status":"utkast"},
+            {"id":"MA-8-09-09","typ":"repetition","titel":"Repetition: statistik som kan luras","mal":["MA-8-09.1","MA-8-09.2","MA-8-09.3"],"status":"utkast"},
+            {"id":"MA-8-09-10","typ":"utmaning","titel":"Utmaning: statistik som kan luras","mal":["MA-8-09.1","MA-8-09.2","MA-8-09.3"],"status":"utkast"}
           ] },
         { "id": "MA-8-10", "titel": "Programmering: algoritmer som räknar", "termin": "vt", "veckor": 2,
           "laroplan": ["MA.7-9.2.5","MA.7-9.2.4"], "forkunskaper": ["MA-7-10"],
