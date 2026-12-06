@@ -17,7 +17,7 @@ export function PublicFooter() {
             <span>© {currentYear} {branding.brand_domain}</span>
             <span className="hidden sm:inline">·</span>
             <span className="hidden sm:inline-flex items-center gap-1">
-              Skapad med <Heart className="w-3 h-3 text-primary fill-primary" /> av vibe-codande föräldrar
+              Skapad med <Heart className="w-3 h-3 text-primary fill-primary" /> av engagerade föräldrar
             </span>
           </div>
 
