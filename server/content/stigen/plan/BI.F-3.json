@@ -140,14 +140,14 @@
             "Allt skräp ska i samma påse."
           ],
           "blad": [
-            { "id": "BI-F-06-01", "typ": "teori", "titel": "Skräpet som inte försvinner", "mal": ["BI-F-06.1"], "status": "planerad" },
-            { "id": "BI-F-06-02", "typ": "laboration", "titel": "Skräpplockardag", "mal": ["BI-F-06.1","BI-F-06.2"], "status": "planerad" },
-            { "id": "BI-F-06-03", "typ": "teori", "titel": "Sortera rätt", "mal": ["BI-F-06.2"], "status": "planerad" },
-            { "id": "BI-F-06-04", "typ": "ovning", "titel": "Var ska det ligga?", "mal": ["BI-F-06.2"], "status": "planerad" },
-            { "id": "BI-F-06-05", "typ": "sammanfattning", "titel": "Det här har jag lärt mig om skräp och sortering", "mal": ["BI-F-06.1","BI-F-06.2"], "status": "planerad" },
-            { "id": "BI-F-06-06", "typ": "diagnos", "titel": "Visa vad du kan: rädda om naturen", "mal": ["BI-F-06.1","BI-F-06.2"], "status": "planerad" },
-            { "id": "BI-F-06-07", "typ": "repetition", "titel": "En gång till: sortera", "mal": ["BI-F-06.1","BI-F-06.2"], "status": "planerad" },
-            { "id": "BI-F-06-08", "typ": "utmaning", "titel": "Kluring: bananskalet och burken", "mal": ["BI-F-06.1","BI-F-06.2"], "status": "planerad" }
+            { "id": "BI-F-06-01", "typ": "teori", "titel": "Skräpet som inte försvinner", "mal": ["BI-F-06.1"], "status": "utkast" },
+            { "id": "BI-F-06-02", "typ": "laboration", "titel": "Skräpplockardag", "mal": ["BI-F-06.1","BI-F-06.2"], "status": "utkast" },
+            { "id": "BI-F-06-03", "typ": "teori", "titel": "Sortera rätt", "mal": ["BI-F-06.2"], "status": "utkast" },
+            { "id": "BI-F-06-04", "typ": "ovning", "titel": "Var ska det ligga?", "mal": ["BI-F-06.2"], "status": "utkast" },
+            { "id": "BI-F-06-05", "typ": "sammanfattning", "titel": "Det här har jag lärt mig om skräp och sortering", "mal": ["BI-F-06.1","BI-F-06.2"], "status": "utkast" },
+            { "id": "BI-F-06-06", "typ": "diagnos", "titel": "Visa vad du kan: rädda om naturen", "mal": ["BI-F-06.1","BI-F-06.2"], "status": "utkast" },
+            { "id": "BI-F-06-07", "typ": "repetition", "titel": "En gång till: sortera", "mal": ["BI-F-06.1","BI-F-06.2"], "status": "utkast" },
+            { "id": "BI-F-06-08", "typ": "utmaning", "titel": "Kluring: bananskalet och burken", "mal": ["BI-F-06.1","BI-F-06.2"], "status": "utkast" }
           ] }
       ] },
     { "ak": "1",
