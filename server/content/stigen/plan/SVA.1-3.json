@@ -524,17 +524,17 @@
             "Talesätt finns bara på svenska."
           ],
           "blad": [
-            { "id": "SVA-3-05-01", "typ": "teori", "titel": "Ingen ko på isen: vad är ett talesätt?", "mal": ["SVA-3-05.1"], "status": "planerad" },
-            { "id": "SVA-3-05-02", "typ": "ovning", "titel": "Vad betyder talesättet?", "mal": ["SVA-3-05.1"], "status": "planerad" },
-            { "id": "SVA-3-05-03", "typ": "ovning", "titel": "Rita talesättet: på riktigt och på låtsas", "mal": ["SVA-3-05.1"], "status": "planerad" },
-            { "id": "SVA-3-05-04", "typ": "teori", "titel": "Ett ord, flera betydelser: får, tår, bok", "mal": ["SVA-3-05.2"], "status": "planerad" },
-            { "id": "SVA-3-05-05", "typ": "ovning", "titel": "Vilken betydelse?", "mal": ["SVA-3-05.2"], "status": "planerad" },
-            { "id": "SVA-3-05-06", "typ": "teori", "titel": "Samma tanke på olika språk", "mal": ["SVA-3-05.3"], "status": "planerad" },
-            { "id": "SVA-3-05-07", "typ": "ovning", "titel": "Så säger vi på mitt språk", "mal": ["SVA-3-05.3"], "status": "planerad" },
-            { "id": "SVA-3-05-08", "typ": "sammanfattning", "titel": "Det här kan jag: talesätt och ord med flera betydelser", "mal": ["SVA-3-05.1","SVA-3-05.2","SVA-3-05.3"], "status": "planerad" },
-            { "id": "SVA-3-05-09", "typ": "diagnos", "titel": "Diagnos: talesätt och ord med flera betydelser", "mal": ["SVA-3-05.1","SVA-3-05.2","SVA-3-05.3"], "status": "planerad" },
-            { "id": "SVA-3-05-10", "typ": "repetition", "titel": "Träna mer: talesätt och ord med flera betydelser", "mal": ["SVA-3-05.1","SVA-3-05.2","SVA-3-05.3"], "status": "planerad" },
-            { "id": "SVA-3-05-11", "typ": "utmaning", "titel": "Utmaning: talesättens detektiv", "mal": ["SVA-3-05.1","SVA-3-05.2","SVA-3-05.3"], "status": "planerad" }
+            { "id": "SVA-3-05-01", "typ": "teori", "titel": "Ingen ko på isen: vad är ett talesätt?", "mal": ["SVA-3-05.1"], "status": "utkast" },
+            { "id": "SVA-3-05-02", "typ": "ovning", "titel": "Vad betyder talesättet?", "mal": ["SVA-3-05.1"], "status": "utkast" },
+            { "id": "SVA-3-05-03", "typ": "ovning", "titel": "Rita talesättet: på riktigt och på låtsas", "mal": ["SVA-3-05.1"], "status": "utkast" },
+            { "id": "SVA-3-05-04", "typ": "teori", "titel": "Ett ord, flera betydelser: får, tår, bok", "mal": ["SVA-3-05.2"], "status": "utkast" },
+            { "id": "SVA-3-05-05", "typ": "ovning", "titel": "Vilken betydelse?", "mal": ["SVA-3-05.2"], "status": "utkast" },
+            { "id": "SVA-3-05-06", "typ": "teori", "titel": "Samma tanke på olika språk", "mal": ["SVA-3-05.3"], "status": "utkast" },
+            { "id": "SVA-3-05-07", "typ": "ovning", "titel": "Så säger vi på mitt språk", "mal": ["SVA-3-05.3"], "status": "utkast" },
+            { "id": "SVA-3-05-08", "typ": "sammanfattning", "titel": "Det här kan jag: talesätt och ord med flera betydelser", "mal": ["SVA-3-05.1","SVA-3-05.2","SVA-3-05.3"], "status": "utkast" },
+            { "id": "SVA-3-05-09", "typ": "diagnos", "titel": "Diagnos: talesätt och ord med flera betydelser", "mal": ["SVA-3-05.1","SVA-3-05.2","SVA-3-05.3"], "status": "utkast" },
+            { "id": "SVA-3-05-10", "typ": "repetition", "titel": "Träna mer: talesätt och ord med flera betydelser", "mal": ["SVA-3-05.1","SVA-3-05.2","SVA-3-05.3"], "status": "utkast" },
+            { "id": "SVA-3-05-11", "typ": "utmaning", "titel": "Utmaning: talesättens detektiv", "mal": ["SVA-3-05.1","SVA-3-05.2","SVA-3-05.3"], "status": "utkast" }
           ] },
         { "id": "SVA-3-06", "titel": "Faktatext, källor och ämnesord", "termin": "vt", "veckor": 4,
           "laroplan": ["SVA.1-3.1.4","SVA.1-3.3.4","SVA.1-3.4.1","SVA.1-3.5.1","SVA.1-3.5.2"], "forkunskaper": ["SVA-2-05"],
