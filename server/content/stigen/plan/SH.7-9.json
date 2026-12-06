@@ -561,23 +561,23 @@
             "Ett samband bevisar en orsak."
           ],
           "blad": [
-            { "id": "SH-9-04-01", "typ": "teori", "titel": "Vad är en samhällsfråga?", "mal": ["SH-9-04.1"], "status": "planerad" },
-            { "id": "SH-9-04-02", "typ": "ovning", "titel": "Från problem till fråga", "mal": ["SH-9-04.1"], "status": "planerad" },
-            { "id": "SH-9-04-03", "typ": "teori", "titel": "Analysmodellen: orsaker, konsekvenser, åtgärder", "mal": ["SH-9-04.2"], "status": "planerad" },
-            { "id": "SH-9-04-04", "typ": "teori", "titel": "Tre nivåer: individ, grupp och samhälle", "mal": ["SH-9-04.2"], "status": "planerad" },
-            { "id": "SH-9-04-05", "typ": "ovning", "titel": "Fyll modellen", "mal": ["SH-9-04.2"], "status": "planerad" },
-            { "id": "SH-9-04-06", "typ": "teori", "titel": "Statistik som lurar ögat", "mal": ["SH-9-04.3"], "status": "planerad" },
-            { "id": "SH-9-04-07", "typ": "ovning", "titel": "Granska diagrammen", "mal": ["SH-9-04.3"], "status": "planerad" },
-            { "id": "SH-9-04-08", "typ": "teori", "titel": "Tankefel och fula knep i debatten", "mal": ["SH-9-04.3"], "status": "planerad" },
-            { "id": "SH-9-04-09", "typ": "ovning", "titel": "Hitta argumentationsfelet", "mal": ["SH-9-04.3"], "status": "planerad" },
-            { "id": "SH-9-04-10", "typ": "teori", "titel": "Perspektiv: vem berörs och vad vill de?", "mal": ["SH-9-04.4"], "status": "planerad" },
-            { "id": "SH-9-04-11", "typ": "ovning", "titel": "Samma fråga, fyra perspektiv", "mal": ["SH-9-04.4"], "status": "planerad" },
-            { "id": "SH-9-04-12", "typ": "projekt", "titel": "Slutuppgift åk 9: min samhällsfråga", "mal": ["SH-9-04.1", "SH-9-04.2", "SH-9-04.3", "SH-9-04.4"], "status": "planerad" },
-            { "id": "SH-9-04-13", "typ": "skriv", "titel": "Skriv analysen: disposition och checklista för E, C och A", "mal": ["SH-9-04.4"], "status": "planerad" },
-            { "id": "SH-9-04-14", "typ": "sammanfattning", "titel": "Sammanfattning: granska samhällsfrågor", "mal": ["SH-9-04.1", "SH-9-04.2", "SH-9-04.3", "SH-9-04.4"], "status": "planerad" },
-            { "id": "SH-9-04-15", "typ": "diagnos", "titel": "Diagnos: granska samhällsfrågor", "mal": ["SH-9-04.1", "SH-9-04.2", "SH-9-04.3", "SH-9-04.4"], "status": "planerad" },
-            { "id": "SH-9-04-16", "typ": "repetition", "titel": "En gång till: analysmodellen", "mal": ["SH-9-04.1", "SH-9-04.2", "SH-9-04.3", "SH-9-04.4"], "status": "planerad" },
-            { "id": "SH-9-04-17", "typ": "utmaning", "titel": "Granskaren: tre källor om samma fråga", "mal": ["SH-9-04.1", "SH-9-04.2", "SH-9-04.3", "SH-9-04.4"], "status": "planerad" }
+            { "id": "SH-9-04-01", "typ": "teori", "titel": "Vad är en samhällsfråga?", "mal": ["SH-9-04.1"], "status": "utkast" },
+            { "id": "SH-9-04-02", "typ": "ovning", "titel": "Från problem till fråga", "mal": ["SH-9-04.1"], "status": "utkast" },
+            { "id": "SH-9-04-03", "typ": "teori", "titel": "Analysmodellen: orsaker, konsekvenser, åtgärder", "mal": ["SH-9-04.2"], "status": "utkast" },
+            { "id": "SH-9-04-04", "typ": "teori", "titel": "Tre nivåer: individ, grupp och samhälle", "mal": ["SH-9-04.2"], "status": "utkast" },
+            { "id": "SH-9-04-05", "typ": "ovning", "titel": "Fyll modellen", "mal": ["SH-9-04.2"], "status": "utkast" },
+            { "id": "SH-9-04-06", "typ": "teori", "titel": "Statistik som lurar ögat", "mal": ["SH-9-04.3"], "status": "utkast" },
+            { "id": "SH-9-04-07", "typ": "ovning", "titel": "Granska diagrammen", "mal": ["SH-9-04.3"], "status": "utkast" },
+            { "id": "SH-9-04-08", "typ": "teori", "titel": "Tankefel och fula knep i debatten", "mal": ["SH-9-04.3"], "status": "utkast" },
+            { "id": "SH-9-04-09", "typ": "ovning", "titel": "Hitta argumentationsfelet", "mal": ["SH-9-04.3"], "status": "utkast" },
+            { "id": "SH-9-04-10", "typ": "teori", "titel": "Perspektiv: vem berörs och vad vill de?", "mal": ["SH-9-04.4"], "status": "utkast" },
+            { "id": "SH-9-04-11", "typ": "ovning", "titel": "Samma fråga, fyra perspektiv", "mal": ["SH-9-04.4"], "status": "utkast" },
+            { "id": "SH-9-04-12", "typ": "projekt", "titel": "Slutuppgift åk 9: min samhällsfråga", "mal": ["SH-9-04.1", "SH-9-04.2", "SH-9-04.3", "SH-9-04.4"], "status": "utkast" },
+            { "id": "SH-9-04-13", "typ": "skriv", "titel": "Skriv analysen: disposition och checklista för E, C och A", "mal": ["SH-9-04.4"], "status": "utkast" },
+            { "id": "SH-9-04-14", "typ": "sammanfattning", "titel": "Sammanfattning: granska samhällsfrågor", "mal": ["SH-9-04.1", "SH-9-04.2", "SH-9-04.3", "SH-9-04.4"], "status": "utkast" },
+            { "id": "SH-9-04-15", "typ": "diagnos", "titel": "Diagnos: granska samhällsfrågor", "mal": ["SH-9-04.1", "SH-9-04.2", "SH-9-04.3", "SH-9-04.4"], "status": "utkast" },
+            { "id": "SH-9-04-16", "typ": "repetition", "titel": "En gång till: analysmodellen", "mal": ["SH-9-04.1", "SH-9-04.2", "SH-9-04.3", "SH-9-04.4"], "status": "utkast" },
+            { "id": "SH-9-04-17", "typ": "utmaning", "titel": "Granskaren: tre källor om samma fråga", "mal": ["SH-9-04.1", "SH-9-04.2", "SH-9-04.3", "SH-9-04.4"], "status": "utkast" }
           ]
         }
       ]
