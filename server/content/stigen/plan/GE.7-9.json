@@ -443,16 +443,16 @@
             "Globala mål angår bara regeringar."
           ],
           "blad": [
-            { "id": "GE-9-04-01", "typ": "teori", "titel": "Tre perspektiv på hållbar utveckling", "mal": ["GE-9-04.1"], "status": "planerad" },
-            { "id": "GE-9-04-02", "typ": "ovning", "titel": "Sortera i tre perspektiv", "mal": ["GE-9-04.1"], "status": "planerad" },
-            { "id": "GE-9-04-03", "typ": "teori", "titel": "Från kommunen till FN: vem gör vad?", "mal": ["GE-9-04.2"], "status": "planerad" },
-            { "id": "GE-9-04-04", "typ": "ovning", "titel": "Globala mål i vardagen", "mal": ["GE-9-04.2"], "status": "planerad" },
-            { "id": "GE-9-04-05", "typ": "laboration", "titel": "Fältstudie: hur hållbar är din närmiljö?", "mal": ["GE-9-04.3"], "status": "planerad" },
-            { "id": "GE-9-04-06", "typ": "skriv", "titel": "Slutuppgift åk 9: en geografisk analys av en plats", "mal": ["GE-9-04.1", "GE-9-04.2", "GE-9-04.3"], "status": "planerad" },
-            { "id": "GE-9-04-07", "typ": "sammanfattning", "titel": "Sammanfattning: hållbar utveckling", "mal": ["GE-9-04.1", "GE-9-04.2", "GE-9-04.3"], "status": "planerad" },
-            { "id": "GE-9-04-08", "typ": "diagnos", "titel": "Diagnos: hållbar utveckling", "mal": ["GE-9-04.1", "GE-9-04.2", "GE-9-04.3"], "status": "planerad" },
-            { "id": "GE-9-04-09", "typ": "repetition", "titel": "En gång till: tre perspektiv, tre nivåer", "mal": ["GE-9-04.1", "GE-9-04.2", "GE-9-04.3"], "status": "planerad" },
-            { "id": "GE-9-04-10", "typ": "utmaning", "titel": "Framtidsstaden 2050", "mal": ["GE-9-04.1", "GE-9-04.2", "GE-9-04.3"], "status": "planerad" }
+            { "id": "GE-9-04-01", "typ": "teori", "titel": "Tre perspektiv på hållbar utveckling", "mal": ["GE-9-04.1"], "status": "utkast" },
+            { "id": "GE-9-04-02", "typ": "ovning", "titel": "Sortera i tre perspektiv", "mal": ["GE-9-04.1"], "status": "utkast" },
+            { "id": "GE-9-04-03", "typ": "teori", "titel": "Från kommunen till FN: vem gör vad?", "mal": ["GE-9-04.2"], "status": "utkast" },
+            { "id": "GE-9-04-04", "typ": "ovning", "titel": "Globala mål i vardagen", "mal": ["GE-9-04.2"], "status": "utkast" },
+            { "id": "GE-9-04-05", "typ": "laboration", "titel": "Fältstudie: hur hållbar är din närmiljö?", "mal": ["GE-9-04.3"], "status": "utkast" },
+            { "id": "GE-9-04-06", "typ": "skriv", "titel": "Slutuppgift åk 9: en geografisk analys av en plats", "mal": ["GE-9-04.1", "GE-9-04.2", "GE-9-04.3"], "status": "utkast" },
+            { "id": "GE-9-04-07", "typ": "sammanfattning", "titel": "Sammanfattning: hållbar utveckling", "mal": ["GE-9-04.1", "GE-9-04.2", "GE-9-04.3"], "status": "utkast" },
+            { "id": "GE-9-04-08", "typ": "diagnos", "titel": "Diagnos: hållbar utveckling", "mal": ["GE-9-04.1", "GE-9-04.2", "GE-9-04.3"], "status": "utkast" },
+            { "id": "GE-9-04-09", "typ": "repetition", "titel": "En gång till: tre perspektiv, tre nivåer", "mal": ["GE-9-04.1", "GE-9-04.2", "GE-9-04.3"], "status": "utkast" },
+            { "id": "GE-9-04-10", "typ": "utmaning", "titel": "Framtidsstaden 2050", "mal": ["GE-9-04.1", "GE-9-04.2", "GE-9-04.3"], "status": "utkast" }
           ]
         }
       ]
