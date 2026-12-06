@@ -369,17 +369,17 @@
           ],
           "missuppfattningar": ["Det finns ett enda rätt svar på vad en bild betyder.","Att beskriva och att tycka är samma sak."],
           "blad": [
-            { "id": "BL-4-04-01", "typ": "teori", "titel": "Beskriv först: vad ser du?", "mal": ["BL-4-04.1"], "status": "planerad" },
-            { "id": "BL-4-04-02", "typ": "ovning", "titel": "Bildbeskrivning steg för steg", "mal": ["BL-4-04.1"], "status": "planerad" },
-            { "id": "BL-4-04-03", "typ": "teori", "titel": "Tolka sen: vad tänker du?", "mal": ["BL-4-04.2"], "status": "planerad" },
-            { "id": "BL-4-04-04", "typ": "ovning", "titel": "Ser eller tolkar?", "mal": ["BL-4-04.2"], "status": "planerad" },
-            { "id": "BL-4-04-05", "typ": "teori", "titel": "Vad är bilden till för?", "mal": ["BL-4-04.3"], "status": "planerad" },
-            { "id": "BL-4-04-06", "typ": "ovning", "titel": "Bildens uppgift", "mal": ["BL-4-04.3"], "status": "planerad" },
-            { "id": "BL-4-04-07", "typ": "skriv", "titel": "Skriv en bildbeskrivning", "mal": ["BL-4-04.1","BL-4-04.2"], "status": "planerad" },
-            { "id": "BL-4-04-08", "typ": "sammanfattning", "titel": "Sammanfattning: Läsa en bild", "mal": ["BL-4-04.1","BL-4-04.2","BL-4-04.3"], "status": "planerad" },
-            { "id": "BL-4-04-09", "typ": "diagnos", "titel": "Diagnos: Läsa en bild", "mal": ["BL-4-04.1","BL-4-04.2","BL-4-04.3"], "status": "planerad" },
-            { "id": "BL-4-04-10", "typ": "repetition", "titel": "En gång till: Läsa en bild", "mal": ["BL-4-04.1","BL-4-04.2","BL-4-04.3"], "status": "planerad" },
-            { "id": "BL-4-04-11", "typ": "utmaning", "titel": "Utmaning: Läsa en bild", "mal": ["BL-4-04.1","BL-4-04.2","BL-4-04.3"], "status": "planerad" }
+            { "id": "BL-4-04-01", "typ": "teori", "titel": "Beskriv först: vad ser du?", "mal": ["BL-4-04.1"], "status": "utkast" },
+            { "id": "BL-4-04-02", "typ": "ovning", "titel": "Bildbeskrivning steg för steg", "mal": ["BL-4-04.1"], "status": "utkast" },
+            { "id": "BL-4-04-03", "typ": "teori", "titel": "Tolka sen: vad tänker du?", "mal": ["BL-4-04.2"], "status": "utkast" },
+            { "id": "BL-4-04-04", "typ": "ovning", "titel": "Ser eller tolkar?", "mal": ["BL-4-04.2"], "status": "utkast" },
+            { "id": "BL-4-04-05", "typ": "teori", "titel": "Vad är bilden till för?", "mal": ["BL-4-04.3"], "status": "utkast" },
+            { "id": "BL-4-04-06", "typ": "ovning", "titel": "Bildens uppgift", "mal": ["BL-4-04.3"], "status": "utkast" },
+            { "id": "BL-4-04-07", "typ": "skriv", "titel": "Skriv en bildbeskrivning", "mal": ["BL-4-04.1","BL-4-04.2"], "status": "utkast" },
+            { "id": "BL-4-04-08", "typ": "sammanfattning", "titel": "Sammanfattning: Läsa en bild", "mal": ["BL-4-04.1","BL-4-04.2","BL-4-04.3"], "status": "utkast" },
+            { "id": "BL-4-04-09", "typ": "diagnos", "titel": "Diagnos: Läsa en bild", "mal": ["BL-4-04.1","BL-4-04.2","BL-4-04.3"], "status": "utkast" },
+            { "id": "BL-4-04-10", "typ": "repetition", "titel": "En gång till: Läsa en bild", "mal": ["BL-4-04.1","BL-4-04.2","BL-4-04.3"], "status": "utkast" },
+            { "id": "BL-4-04-11", "typ": "utmaning", "titel": "Utmaning: Läsa en bild", "mal": ["BL-4-04.1","BL-4-04.2","BL-4-04.3"], "status": "utkast" }
           ] }
       ] },
     { "ak": "5",
