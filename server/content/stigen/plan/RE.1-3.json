@@ -310,20 +310,20 @@
       "Under ramadan äter muslimer ingenting på en hel månad."
      ],
      "blad": [
-      { "id": "RE-3-03-01", "typ": "teori", "titel": "Pesach – ut ur Egypten", "mal": ["RE-3-03.1"], "status": "planerad" },
-      { "id": "RE-3-03-02", "typ": "teori", "titel": "Påsk – från död till liv", "mal": ["RE-3-03.1"], "status": "planerad" },
-      { "id": "RE-3-03-03", "typ": "ovning", "titel": "Påsk och pesach", "mal": ["RE-3-03.1"], "status": "planerad" },
-      { "id": "RE-3-03-04", "typ": "teori", "titel": "Ramadan och eid al-fitr", "mal": ["RE-3-03.2"], "status": "planerad" },
-      { "id": "RE-3-03-05", "typ": "ovning", "titel": "En dag under ramadan", "mal": ["RE-3-03.2"], "status": "planerad" },
-      { "id": "RE-3-03-06", "typ": "las", "titel": "Abraham och stjärnorna", "mal": ["RE-3-03.3"], "status": "planerad" },
-      { "id": "RE-3-03-07", "typ": "ovning", "titel": "En person – tre religioner", "mal": ["RE-3-03.3"], "status": "planerad" },
-      { "id": "RE-3-03-08", "typ": "teori", "titel": "Fest, mat och gemenskap", "mal": ["RE-3-03.4"], "status": "planerad" },
-      { "id": "RE-3-03-09", "typ": "ovning", "titel": "Jämför högtiderna", "mal": ["RE-3-03.4"], "status": "planerad" },
-      { "id": "RE-3-03-10", "typ": "laboration", "titel": "Bygg ett högtidshjul", "mal": ["RE-3-03.4"], "status": "planerad" },
-      { "id": "RE-3-03-11", "typ": "sammanfattning", "titel": "Sammanfattning: Året runt i tre religioner", "mal": ["RE-3-03.1", "RE-3-03.2", "RE-3-03.3", "RE-3-03.4"], "status": "planerad" },
-      { "id": "RE-3-03-12", "typ": "diagnos", "titel": "Diagnos: Året runt i tre religioner", "mal": ["RE-3-03.1", "RE-3-03.2", "RE-3-03.3", "RE-3-03.4"], "status": "planerad" },
-      { "id": "RE-3-03-13", "typ": "repetition", "titel": "En gång till: högtider i tre religioner", "mal": ["RE-3-03.1", "RE-3-03.2", "RE-3-03.3", "RE-3-03.4"], "status": "planerad" },
-      { "id": "RE-3-03-14", "typ": "utmaning", "titel": "Utmaning: Kalendergåtan", "mal": ["RE-3-03.1", "RE-3-03.2", "RE-3-03.3", "RE-3-03.4"], "status": "planerad" }
+      { "id": "RE-3-03-01", "typ": "teori", "titel": "Pesach – ut ur Egypten", "mal": ["RE-3-03.1"], "status": "utkast" },
+      { "id": "RE-3-03-02", "typ": "teori", "titel": "Påsk – från död till liv", "mal": ["RE-3-03.1"], "status": "utkast" },
+      { "id": "RE-3-03-03", "typ": "ovning", "titel": "Påsk och pesach", "mal": ["RE-3-03.1"], "status": "utkast" },
+      { "id": "RE-3-03-04", "typ": "teori", "titel": "Ramadan och eid al-fitr", "mal": ["RE-3-03.2"], "status": "utkast" },
+      { "id": "RE-3-03-05", "typ": "ovning", "titel": "En dag under ramadan", "mal": ["RE-3-03.2"], "status": "utkast" },
+      { "id": "RE-3-03-06", "typ": "las", "titel": "Abraham och stjärnorna", "mal": ["RE-3-03.3"], "status": "utkast" },
+      { "id": "RE-3-03-07", "typ": "ovning", "titel": "En person – tre religioner", "mal": ["RE-3-03.3"], "status": "utkast" },
+      { "id": "RE-3-03-08", "typ": "teori", "titel": "Fest, mat och gemenskap", "mal": ["RE-3-03.4"], "status": "utkast" },
+      { "id": "RE-3-03-09", "typ": "ovning", "titel": "Jämför högtiderna", "mal": ["RE-3-03.4"], "status": "utkast" },
+      { "id": "RE-3-03-10", "typ": "laboration", "titel": "Bygg ett högtidshjul", "mal": ["RE-3-03.4"], "status": "utkast" },
+      { "id": "RE-3-03-11", "typ": "sammanfattning", "titel": "Sammanfattning: Året runt i tre religioner", "mal": ["RE-3-03.1", "RE-3-03.2", "RE-3-03.3", "RE-3-03.4"], "status": "utkast" },
+      { "id": "RE-3-03-12", "typ": "diagnos", "titel": "Diagnos: Året runt i tre religioner", "mal": ["RE-3-03.1", "RE-3-03.2", "RE-3-03.3", "RE-3-03.4"], "status": "utkast" },
+      { "id": "RE-3-03-13", "typ": "repetition", "titel": "En gång till: högtider i tre religioner", "mal": ["RE-3-03.1", "RE-3-03.2", "RE-3-03.3", "RE-3-03.4"], "status": "utkast" },
+      { "id": "RE-3-03-14", "typ": "utmaning", "titel": "Utmaning: Kalendergåtan", "mal": ["RE-3-03.1", "RE-3-03.2", "RE-3-03.3", "RE-3-03.4"], "status": "utkast" }
      ]
     }
    ]
