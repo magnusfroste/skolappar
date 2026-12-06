@@ -1,9 +1,11 @@
 import { Link } from "react-router-dom";
 import { PublicNav } from "@/components/PublicNav";
 import { PublicFooter } from "@/components/PublicFooter";
+import { useClassModeOpen } from "@/hooks/useSettings";
 import { SEO } from "@/components/SEO";
 
 const Privacy = () => {
+  const classOpen = useClassModeOpen();
   return (
     <>
       <SEO
@@ -126,7 +128,7 @@ const Privacy = () => {
             <section id="klasslaget" className="space-y-3 scroll-mt-24">
               <h2 className="text-xl font-semibold">8. Klassläget</h2>
               <p className="text-muted-foreground leading-relaxed">
-                En lärare kan starta en lektion på <a href="/klass" className="text-primary hover:underline">skolappar.org/klass</a> utan
+                En lärare kan starta en lektion på {classOpen ? <a href="/klass" className="text-primary hover:underline">skolappar.org/klass</a> : 'skolappar.org/klass'} utan
                 konto och utan e-post. Eleverna loggar inte in och lämnar inga uppgifter. Det här sparas:
               </p>
               <ul className="list-disc list-inside text-muted-foreground space-y-1.5 ml-2">

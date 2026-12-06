@@ -13,6 +13,7 @@ import { TopIdeasSection } from "@/components/TopIdeasSection";
 import { BuildYourOwn } from "@/components/BuildYourOwn";
 import { SEO, buildWebsiteSchema, buildOrganizationSchema, buildFaqSchema } from "@/components/SEO";
 import { useSiteConfig } from "@/hooks/useSiteConfig";
+import { useClassModeOpen } from "@/hooks/useSettings";
 import { useApps, useCategories } from "@/hooks/useApps";
 import { api } from "@/lib/api";
 import { KottenHello } from "@/components/KottenHello";
@@ -26,6 +27,7 @@ const HOME_PAGE = 8;
 
 export default function Index() {
   const config = useSiteConfig();
+  const classOpen = useClassModeOpen();
   const [playing, setPlaying] = useState<{ url: string; title: string; kotten?: KottenCorner | null } | null>(null);
   const trackClick = useTrackClick();
   const [subject, setSubject] = useState<string | null>(null);
@@ -129,8 +131,12 @@ export default function Index() {
             </ul>
             <p className="mt-3 text-center text-sm text-muted-foreground md:text-left">
               Lärare?{" "}
-              <Link to="/klass" className="font-medium text-primary underline-offset-4 hover:underline">Ge klassen en app och följ hur det går – klassläget</Link>
-              {" · "}
+              {classOpen && (
+                <>
+                  <Link to="/klass" className="font-medium text-primary underline-offset-4 hover:underline">Ge klassen en app och följ hur det går – klassläget</Link>
+                  {" · "}
+                </>
+              )}
               <Link to="/bladverket" className="font-medium text-primary underline-offset-4 hover:underline">Arbetsblad med facit – Bladverket</Link>
               {" · "}
               <Link to="/stigen" className="font-medium text-primary underline-offset-4 hover:underline">Studieplan F–9 med blad att skriva ut – Stigen</Link>

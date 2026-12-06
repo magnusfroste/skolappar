@@ -159,7 +159,7 @@ export function createChecker({ fetchPage, now = () => Date.now() }) {
     // class mode: a teacher can pick the app only when it loads the snippet and tells it about rounds
     const classMode = snippet && /\bround_done\b/.test(text);
     if (classMode) add('class_mode', 'ok', 'Appen berättar om sina omgångar (round_done): lärare kan välja den i klassläget.', 'kodsnutten');
-    else add('class_mode', 'warn', `Appen ${snippet ? 'berättar inte om sina omgångar' : 'saknar kodsnutten'}, så den går inte att välja i klassläget (skolappar.org/klass). Skicka skolappar.event('round_start') och skolappar.event('round_done', procent) runt varje omgång.`, 'kodsnutten');
+    else add('class_mode', 'warn', `Appen ${snippet ? 'berättar inte om sina omgångar' : 'saknar kodsnutten'}, så den går inte att välja i klassläget. Skicka skolappar.event('round_start') och skolappar.event('round_done', procent) runt varje omgång.`, 'kodsnutten');
 
     if (snippet) add('snippet', 'ok', 'Kodsnutten kotten.js är med: skaparen får se hur appen används.', 'kodsnutten');
     else add('snippet', 'warn', 'Kodsnutten kotten.js saknas. Med den ser skaparen hur långt barnen kommer och var de slutar – anonymt.', 'kodsnutten');

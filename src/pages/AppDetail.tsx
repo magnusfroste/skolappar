@@ -17,6 +17,7 @@ import { PublicNav } from '@/components/PublicNav';
 import { PublicFooter } from '@/components/PublicFooter';
 import { SEO, createAppSchema } from '@/components/SEO';
 import { useSiteConfig } from '@/hooks/useSiteConfig';
+import { useClassModeOpen } from '@/hooks/useSettings';
 import { useAppDetails } from '@/hooks/useAppDetails';
 import { useToggleUpvote, useUserUpvotes } from '@/hooks/useApps';
 import { useTrackClick } from '@/hooks/useTrackClick';
@@ -30,6 +31,7 @@ const deviceConfig: Record<string, { icon: React.ReactNode; label: string }> = {
 
 export default function AppDetail() {
   const { id } = useParams<{ id: string }>();
+  const classOpen = useClassModeOpen();
   const navigate = useNavigate();
   const [playing, setPlaying] = useState(false);
   const config = useSiteConfig();
@@ -267,7 +269,7 @@ export default function AppDetail() {
             <span>Gilla</span>
           </Button>
           <ShareButton appId={app.id} appTitle={app.title} />
-          {(app.status === 'approved' || app.status === 'featured') && (
+          {classOpen && (app.status === 'approved' || app.status === 'featured') && (
             <Button variant="secondary" size="sm" className="gap-2" asChild>
               <Link to={`/klass?app=${app.id}`}><Users className="w-4 h-4" /> Använd i klassen</Link>
             </Button>

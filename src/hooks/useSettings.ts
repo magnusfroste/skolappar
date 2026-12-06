@@ -28,3 +28,7 @@ export const useUpdateSetting = () => {
     },
   });
 };
+
+/** Class mode works for anyone with the address; the site links to it only once an admin turns it on. */
+export const CLASS_MODE_SETTING = "class_mode_public";
+export const useClassModeOpen = () => useSetting(CLASS_MODE_SETTING).data === true;

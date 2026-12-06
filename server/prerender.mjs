@@ -7,7 +7,7 @@ import { markdownToHtml, markdownText } from './markdown.mjs';
 import { guideMarkdown, GUIDE_TITLE } from './guide.mjs';
 import { landing } from './landing.mjs';
 import { TERMS } from './mailings.mjs';
-import { lessonCode } from './klass.mjs';
+import { lessonCode, classModeOpen } from './klass.mjs';
 import { SHEET_TEMPLATES, BLADVERKET_TITLE, BLADVERKET_SUBTITLE, BLADVERKET_DESCRIPTION, HAFTEN_TITLE, HAFTEN_SUBTITLE, HAFTEN_DESCRIPTION, HAFTEN_AREAS, CURRICULUM, curriculumPoint, gradeSpan, sheetTemplate } from './content/bladverket.mjs';
 
 import { laroplanHtml, LAROPLAN_BASE } from './laroplan.mjs';
@@ -72,7 +72,7 @@ export function pageFor(path, { store, siteUrl, laroplan, stigen }) {
       description: 'Bygg appar med barnen – dela och inspireras. Med en AI-agent som hjälpreda. Gratis pedagogiska appar efter svensk läroplan, utan inloggning och utan reklam.',
       body: `<h1>Bygg appar med barnen – dela och inspireras</h1><p>Barnet har idén, ni bygger den med en AI-agent som hjälpreda. Sen hamnar den här, gratis för alla barn att spela. Efter svensk läroplan.</p>` +
         `<h2>Appar</h2>${appList(apps, siteUrl, 30)}<p><a href="/apps">Alla appar</a> · <a href="/bygg">Så bygger du</a> · <a href="/resurser">Resurser</a></p>` +
-        `<p>För lärare: <a href="/klass">Klassläget</a> · <a href="/bladverket">Bladverket – arbetsblad med facit</a> · <a href="${STIGEN_BASE}">Stigen – studieplan F–9 med blad att skriva ut</a></p>`,
+        `<p>För lärare: ${classModeOpen(store) ? '<a href="/klass">Klassläget</a> · ' : ''}<a href="/bladverket">Bladverket – arbetsblad med facit</a> · <a href="${STIGEN_BASE}">Stigen – studieplan F–9 med blad att skriva ut</a></p>`,
     };
   }
 
@@ -198,7 +198,9 @@ export function pageFor(path, { store, siteUrl, laroplan, stigen }) {
       description: 'En lektion i Skolappars klassläge.' };
   }
   if (p === '/klass') {
-    return { status: 200, canonical: canonical(p), title: fullTitle(STATIC[p].title), description: STATIC[p].description,
+    // before class mode is opened in /admin the page works but is kept out of search engines
+    const open = classModeOpen(store);
+    return { status: 200, ...(open ? { canonical: canonical(p) } : { noindex: true }), title: fullTitle(STATIC[p].title), description: STATIC[p].description,
       body: `<h1>Klassläget</h1><p>${esc(STATIC[p].description)}</p><p>Eleverna loggar inte in och lämnar inga uppgifter. Du ser bara hur klassen gör tillsammans – inte vem som gjort vad.</p>` };
   }
   // Bladverket: worksheets made in the browser from templates (src/lib/bladverket); the server gives each

@@ -61,7 +61,7 @@ import {
   useDeleteIdeaAdmin
 } from '@/hooks/useAdmin';
 import { IdeaStatusBadge } from '@/components/IdeaStatusBadge';
-import { useSetting, useUpdateSetting } from '@/hooks/useSettings';
+import { useSetting, useUpdateSetting, CLASS_MODE_SETTING } from '@/hooks/useSettings';
 import { SeoSettingsPanel } from '@/components/SeoSettingsPanel';
 import { BrandingSettingsPanel } from '@/components/BrandingSettingsPanel';
 import { ThemeSettingsPanel } from '@/components/ThemeSettingsPanel';
@@ -164,6 +164,7 @@ function AdminContent() {
   const { data: showTopApps } = useSetting('show_top_apps');
   const { data: showRecentApps } = useSetting('show_recent_apps');
   const { data: showTopIdeas } = useSetting('show_top_ideas');
+  const { data: classModeOpen } = useSetting(CLASS_MODE_SETTING);
   const { data: gaId } = useSetting('google_analytics_id');
   const updateSetting = useUpdateSetting();
   const [gaInput, setGaInput] = useState('');
@@ -1442,6 +1443,24 @@ function AdminContent() {
                     onCheckedChange={(checked) => {
                       updateSetting.mutate({ key: 'show_top_ideas', value: checked });
                       toast({ title: checked ? 'Top-idéer aktiverade' : 'Top-idéer avaktiverade' });
+                    }}
+                  />
+                </div>
+
+                <div className="flex items-center justify-between p-4 rounded-lg border">
+                  <div className="space-y-1">
+                    <Label htmlFor="class-mode-open" className="text-base font-medium">Visa klassläget</Label>
+                    <p className="text-sm text-muted-foreground">
+                      Klassläget fungerar alltid på <a href="/klass" className="underline underline-offset-4">/klass</a> för den som har adressen.
+                      Påslaget länkar sajten dit (startsidan, appsidorna, sitemap) och sökmotorer får hitta det.
+                    </p>
+                  </div>
+                  <Switch
+                    id="class-mode-open"
+                    checked={classModeOpen === true}
+                    onCheckedChange={(checked) => {
+                      updateSetting.mutate({ key: CLASS_MODE_SETTING, value: checked });
+                      toast({ title: checked ? 'Klassläget visas på sajten' : 'Klassläget är dolt (fungerar via /klass)' });
                     }}
                   />
                 </div>
