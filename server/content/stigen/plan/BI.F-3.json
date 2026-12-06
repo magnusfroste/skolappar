@@ -93,15 +93,15 @@
             "Saker stannar av sig själva – inget bromsar dem."
           ],
           "blad": [
-            { "id": "BI-F-04-01", "typ": "teori", "titel": "Allt faller nedåt", "mal": ["BI-F-04.1"], "status": "planerad" },
-            { "id": "BI-F-04-02", "typ": "laboration", "titel": "Släpp och titta", "mal": ["BI-F-04.1"], "status": "planerad" },
-            { "id": "BI-F-04-03", "typ": "teori", "titel": "Halt eller strävt?", "mal": ["BI-F-04.2"], "status": "planerad" },
-            { "id": "BI-F-04-04", "typ": "laboration", "titel": "Bilbanan i backen", "mal": ["BI-F-04.2"], "status": "planerad" },
-            { "id": "BI-F-04-05", "typ": "ovning", "titel": "Rullar, glider eller står still?", "mal": ["BI-F-04.1","BI-F-04.2"], "status": "planerad" },
-            { "id": "BI-F-04-06", "typ": "sammanfattning", "titel": "Det här har jag lärt mig om att rulla, glida och falla", "mal": ["BI-F-04.1","BI-F-04.2"], "status": "planerad" },
-            { "id": "BI-F-04-07", "typ": "diagnos", "titel": "Visa vad du kan: rulla, glida, falla", "mal": ["BI-F-04.1","BI-F-04.2"], "status": "planerad" },
-            { "id": "BI-F-04-08", "typ": "repetition", "titel": "En gång till: nedåt och trögt", "mal": ["BI-F-04.1","BI-F-04.2"], "status": "planerad" },
-            { "id": "BI-F-04-09", "typ": "utmaning", "titel": "Kluring: kulbanan", "mal": ["BI-F-04.1","BI-F-04.2"], "status": "planerad" }
+            { "id": "BI-F-04-01", "typ": "teori", "titel": "Allt faller nedåt", "mal": ["BI-F-04.1"], "status": "utkast" },
+            { "id": "BI-F-04-02", "typ": "laboration", "titel": "Släpp och titta", "mal": ["BI-F-04.1"], "status": "utkast" },
+            { "id": "BI-F-04-03", "typ": "teori", "titel": "Halt eller strävt?", "mal": ["BI-F-04.2"], "status": "utkast" },
+            { "id": "BI-F-04-04", "typ": "laboration", "titel": "Bilbanan i backen", "mal": ["BI-F-04.2"], "status": "utkast" },
+            { "id": "BI-F-04-05", "typ": "ovning", "titel": "Rullar, glider eller står still?", "mal": ["BI-F-04.1","BI-F-04.2"], "status": "utkast" },
+            { "id": "BI-F-04-06", "typ": "sammanfattning", "titel": "Det här har jag lärt mig om att rulla, glida och falla", "mal": ["BI-F-04.1","BI-F-04.2"], "status": "utkast" },
+            { "id": "BI-F-04-07", "typ": "diagnos", "titel": "Visa vad du kan: rulla, glida, falla", "mal": ["BI-F-04.1","BI-F-04.2"], "status": "utkast" },
+            { "id": "BI-F-04-08", "typ": "repetition", "titel": "En gång till: nedåt och trögt", "mal": ["BI-F-04.1","BI-F-04.2"], "status": "utkast" },
+            { "id": "BI-F-04-09", "typ": "utmaning", "titel": "Kluring: kulbanan", "mal": ["BI-F-04.1","BI-F-04.2"], "status": "utkast" }
           ] },
         { "id": "BI-F-05", "titel": "Vår: frön som gror", "termin": "vt", "veckor": 4, "del": "forskoleklassen",
           "laroplan": [],
