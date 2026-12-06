@@ -2773,7 +2773,7 @@
               "mal": [
                 "MA-1-07.1"
               ],
-              "status": "planerad"
+              "status": "utkast"
             },
             {
               "id": "MA-1-07-02",
@@ -2782,7 +2782,7 @@
               "mal": [
                 "MA-1-07.1"
               ],
-              "status": "planerad"
+              "status": "utkast"
             },
             {
               "id": "MA-1-07-03",
@@ -2791,7 +2791,7 @@
               "mal": [
                 "MA-1-07.2"
               ],
-              "status": "planerad"
+              "status": "utkast"
             },
             {
               "id": "MA-1-07-04",
@@ -2800,7 +2800,7 @@
               "mal": [
                 "MA-1-07.2"
               ],
-              "status": "planerad"
+              "status": "utkast"
             },
             {
               "id": "MA-1-07-05",
@@ -2809,7 +2809,7 @@
               "mal": [
                 "MA-1-07.3"
               ],
-              "status": "planerad"
+              "status": "utkast"
             },
             {
               "id": "MA-1-07-06",
@@ -2818,7 +2818,7 @@
               "mal": [
                 "MA-1-07.3"
               ],
-              "status": "planerad"
+              "status": "utkast"
             },
             {
               "id": "MA-1-07-07",
@@ -2827,7 +2827,7 @@
               "mal": [
                 "MA-1-07.3"
               ],
-              "status": "planerad"
+              "status": "utkast"
             },
             {
               "id": "MA-1-07-08",
@@ -2836,7 +2836,7 @@
               "mal": [
                 "MA-1-07.5"
               ],
-              "status": "planerad"
+              "status": "utkast"
             },
             {
               "id": "MA-1-07-09",
@@ -2845,7 +2845,7 @@
               "mal": [
                 "MA-1-07.5"
               ],
-              "status": "planerad"
+              "status": "utkast"
             },
             {
               "id": "MA-1-07-10",
@@ -2854,7 +2854,7 @@
               "mal": [
                 "MA-1-07.4"
               ],
-              "status": "planerad"
+              "status": "utkast"
             },
             {
               "id": "MA-1-07-11",
@@ -2863,7 +2863,7 @@
               "mal": [
                 "MA-1-07.4"
               ],
-              "status": "planerad"
+              "status": "utkast"
             },
             {
               "id": "MA-1-07-12",
@@ -2873,7 +2873,7 @@
                 "MA-1-07.3",
                 "MA-1-07.4"
               ],
-              "status": "planerad"
+              "status": "utkast"
             },
             {
               "id": "MA-1-07-13",
@@ -2883,7 +2883,7 @@
                 "MA-1-07.2",
                 "MA-1-07.3"
               ],
-              "status": "planerad"
+              "status": "utkast"
             },
             {
               "id": "MA-1-07-14",
@@ -2893,7 +2893,7 @@
                 "MA-1-07.3",
                 "MA-1-07.4"
               ],
-              "status": "planerad"
+              "status": "utkast"
             },
             {
               "id": "MA-1-07-15",
@@ -2906,7 +2906,7 @@
                 "MA-1-07.4",
                 "MA-1-07.5"
               ],
-              "status": "planerad"
+              "status": "utkast"
             },
             {
               "id": "MA-1-07-16",
@@ -2919,7 +2919,7 @@
                 "MA-1-07.4",
                 "MA-1-07.5"
               ],
-              "status": "planerad"
+              "status": "utkast"
             },
             {
               "id": "MA-1-07-17",
@@ -2932,7 +2932,7 @@
                 "MA-1-07.4",
                 "MA-1-07.5"
               ],
-              "status": "planerad"
+              "status": "utkast"
             },
             {
               "id": "MA-1-07-18",
@@ -2945,7 +2945,7 @@
                 "MA-1-07.4",
                 "MA-1-07.5"
               ],
-              "status": "planerad"
+              "status": "utkast"
             }
           ]
         },
