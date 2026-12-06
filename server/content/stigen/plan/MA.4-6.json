@@ -727,17 +727,17 @@
           "Medelvärdet beskriver alltid en grupp bäst, även när ett värde sticker ut."
         ],
         "blad": [
-          {"id":"MA-5-10-01","typ":"teori","titel":"Medelvärde – om alla fick lika","mal":["MA-5-10.1"],"status":"planerad"},
-          {"id":"MA-5-10-02","typ":"ovning","titel":"Räkna ut medelvärdet","mal":["MA-5-10.1"],"status":"planerad"},
-          {"id":"MA-5-10-03","typ":"teori","titel":"Typvärde och median","mal":["MA-5-10.2"],"status":"planerad"},
-          {"id":"MA-5-10-04","typ":"ovning","titel":"Vanligast och i mitten","mal":["MA-5-10.2"],"status":"planerad"},
-          {"id":"MA-5-10-05","typ":"teori","titel":"Vilket mått passar bäst?","mal":["MA-5-10.3"],"status":"planerad"},
-          {"id":"MA-5-10-06","typ":"ovning","titel":"Tre mått – en undersökning","mal":["MA-5-10.3"],"status":"planerad"},
-          {"id":"MA-5-10-07","typ":"laboration","titel":"Hur långt hoppar klassen?","mal":["MA-5-10.1","MA-5-10.2","MA-5-10.3"],"status":"planerad"},
-          {"id":"MA-5-10-08","typ":"sammanfattning","titel":"Lägesmått på en sida","mal":["MA-5-10.1","MA-5-10.2","MA-5-10.3"],"status":"planerad"},
-          {"id":"MA-5-10-09","typ":"diagnos","titel":"Diagnos: lägesmått","mal":["MA-5-10.1","MA-5-10.2","MA-5-10.3"],"status":"planerad"},
-          {"id":"MA-5-10-10","typ":"repetition","titel":"Repetition: lägesmått","mal":["MA-5-10.1","MA-5-10.2","MA-5-10.3"],"status":"planerad"},
-          {"id":"MA-5-10-11","typ":"utmaning","titel":"Utmaning: det hemliga talet","mal":["MA-5-10.1","MA-5-10.2","MA-5-10.3"],"status":"planerad"}
+          {"id":"MA-5-10-01","typ":"teori","titel":"Medelvärde – om alla fick lika","mal":["MA-5-10.1"],"status":"utkast"},
+          {"id":"MA-5-10-02","typ":"ovning","titel":"Räkna ut medelvärdet","mal":["MA-5-10.1"],"status":"utkast"},
+          {"id":"MA-5-10-03","typ":"teori","titel":"Typvärde och median","mal":["MA-5-10.2"],"status":"utkast"},
+          {"id":"MA-5-10-04","typ":"ovning","titel":"Vanligast och i mitten","mal":["MA-5-10.2"],"status":"utkast"},
+          {"id":"MA-5-10-05","typ":"teori","titel":"Vilket mått passar bäst?","mal":["MA-5-10.3"],"status":"utkast"},
+          {"id":"MA-5-10-06","typ":"ovning","titel":"Tre mått – en undersökning","mal":["MA-5-10.3"],"status":"utkast"},
+          {"id":"MA-5-10-07","typ":"laboration","titel":"Hur långt hoppar klassen?","mal":["MA-5-10.1","MA-5-10.2","MA-5-10.3"],"status":"utkast"},
+          {"id":"MA-5-10-08","typ":"sammanfattning","titel":"Lägesmått på en sida","mal":["MA-5-10.1","MA-5-10.2","MA-5-10.3"],"status":"utkast"},
+          {"id":"MA-5-10-09","typ":"diagnos","titel":"Diagnos: lägesmått","mal":["MA-5-10.1","MA-5-10.2","MA-5-10.3"],"status":"utkast"},
+          {"id":"MA-5-10-10","typ":"repetition","titel":"Repetition: lägesmått","mal":["MA-5-10.1","MA-5-10.2","MA-5-10.3"],"status":"utkast"},
+          {"id":"MA-5-10-11","typ":"utmaning","titel":"Utmaning: det hemliga talet","mal":["MA-5-10.1","MA-5-10.2","MA-5-10.3"],"status":"utkast"}
         ]
       },
       { "id": "MA-5-11", "titel": "Sannolikhet och kombinatorik", "termin": "vt", "veckor": 2,
