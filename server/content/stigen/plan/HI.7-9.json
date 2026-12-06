@@ -360,23 +360,23 @@
             "Demokratin kom utan konflikter i Sverige."
           ],
           "blad": [
-            { "id": "HI-8-04-01", "typ": "teori", "titel": "Fattigsverige vid sekelskiftet 1900", "mal": ["HI-8-04.1"], "status": "planerad" },
-            { "id": "HI-8-04-02", "typ": "teori", "titel": "Folkrörelserna: nykterhet, frikyrka och arbetarrörelse", "mal": ["HI-8-04.1"], "status": "planerad" },
-            { "id": "HI-8-04-03", "typ": "ovning", "titel": "Folkrörelserna som skola i demokrati", "mal": ["HI-8-04.1"], "status": "planerad" },
-            { "id": "HI-8-04-04", "typ": "teori", "titel": "Rösträttsstriden: från pengar till person", "mal": ["HI-8-04.2"], "status": "planerad" },
-            { "id": "HI-8-04-05", "typ": "teori", "titel": "Kvinnornas kamp för rösträtt", "mal": ["HI-8-04.2"], "status": "planerad" },
-            { "id": "HI-8-04-06", "typ": "las", "titel": "Källövning: namninsamlingen 1913–1914 och en rösträttsaffisch", "mal": ["HI-8-04.2"], "status": "planerad" },
-            { "id": "HI-8-04-07", "typ": "ovning", "titel": "Stegen mot allmän rösträtt", "mal": ["HI-8-04.2"], "status": "planerad" },
-            { "id": "HI-8-04-08", "typ": "teori", "titel": "Partierna föds", "mal": ["HI-8-04.3"], "status": "planerad" },
-            { "id": "HI-8-04-09", "typ": "teori", "titel": "Från Ådalen 1931 till Saltsjöbaden 1938", "mal": ["HI-8-04.3"], "status": "planerad" },
-            { "id": "HI-8-04-10", "typ": "ovning", "titel": "Vem talade för vem?", "mal": ["HI-8-04.3"], "status": "planerad" },
-            { "id": "HI-8-04-11", "typ": "teori", "titel": "Vilka stod utanför?", "mal": ["HI-8-04.4"], "status": "planerad" },
-            { "id": "HI-8-04-12", "typ": "ovning", "titel": "Kontinuitet och förändring: kön och makt", "mal": ["HI-8-04.4"], "status": "planerad" },
-            { "id": "HI-8-04-13", "typ": "skriv", "titel": "Varför blev Sverige en demokrati utan revolution? Resonera på E-, C- och A-nivå", "mal": ["HI-8-04.1", "HI-8-04.2"], "status": "planerad" },
-            { "id": "HI-8-04-14", "typ": "sammanfattning", "titel": "Sammanfattning: Sveriges demokratisering", "mal": ["HI-8-04.1", "HI-8-04.2", "HI-8-04.3", "HI-8-04.4"], "status": "planerad" },
-            { "id": "HI-8-04-15", "typ": "diagnos", "titel": "Diagnos: Sveriges demokratisering", "mal": ["HI-8-04.1", "HI-8-04.2", "HI-8-04.3", "HI-8-04.4"], "status": "planerad" },
-            { "id": "HI-8-04-16", "typ": "repetition", "titel": "En gång till: folkrörelser och rösträtt", "mal": ["HI-8-04.1", "HI-8-04.2", "HI-8-04.3", "HI-8-04.4"], "status": "planerad" },
-            { "id": "HI-8-04-17", "typ": "utmaning", "titel": "Valdagen 1921: sex röster, sex berättelser", "mal": ["HI-8-04.1", "HI-8-04.2", "HI-8-04.3", "HI-8-04.4"], "status": "planerad" }
+            { "id": "HI-8-04-01", "typ": "teori", "titel": "Fattigsverige vid sekelskiftet 1900", "mal": ["HI-8-04.1"], "status": "utkast" },
+            { "id": "HI-8-04-02", "typ": "teori", "titel": "Folkrörelserna: nykterhet, frikyrka och arbetarrörelse", "mal": ["HI-8-04.1"], "status": "utkast" },
+            { "id": "HI-8-04-03", "typ": "ovning", "titel": "Folkrörelserna som skola i demokrati", "mal": ["HI-8-04.1"], "status": "utkast" },
+            { "id": "HI-8-04-04", "typ": "teori", "titel": "Rösträttsstriden: från pengar till person", "mal": ["HI-8-04.2"], "status": "utkast" },
+            { "id": "HI-8-04-05", "typ": "teori", "titel": "Kvinnornas kamp för rösträtt", "mal": ["HI-8-04.2"], "status": "utkast" },
+            { "id": "HI-8-04-06", "typ": "las", "titel": "Källövning: namninsamlingen 1913–1914 och en rösträttsaffisch", "mal": ["HI-8-04.2"], "status": "utkast" },
+            { "id": "HI-8-04-07", "typ": "ovning", "titel": "Stegen mot allmän rösträtt", "mal": ["HI-8-04.2"], "status": "utkast" },
+            { "id": "HI-8-04-08", "typ": "teori", "titel": "Partierna föds", "mal": ["HI-8-04.3"], "status": "utkast" },
+            { "id": "HI-8-04-09", "typ": "teori", "titel": "Från Ådalen 1931 till Saltsjöbaden 1938", "mal": ["HI-8-04.3"], "status": "utkast" },
+            { "id": "HI-8-04-10", "typ": "ovning", "titel": "Vem talade för vem?", "mal": ["HI-8-04.3"], "status": "utkast" },
+            { "id": "HI-8-04-11", "typ": "teori", "titel": "Vilka stod utanför?", "mal": ["HI-8-04.4"], "status": "utkast" },
+            { "id": "HI-8-04-12", "typ": "ovning", "titel": "Kontinuitet och förändring: kön och makt", "mal": ["HI-8-04.4"], "status": "utkast" },
+            { "id": "HI-8-04-13", "typ": "skriv", "titel": "Varför blev Sverige en demokrati utan revolution? Resonera på E-, C- och A-nivå", "mal": ["HI-8-04.1", "HI-8-04.2"], "status": "utkast" },
+            { "id": "HI-8-04-14", "typ": "sammanfattning", "titel": "Sammanfattning: Sveriges demokratisering", "mal": ["HI-8-04.1", "HI-8-04.2", "HI-8-04.3", "HI-8-04.4"], "status": "utkast" },
+            { "id": "HI-8-04-15", "typ": "diagnos", "titel": "Diagnos: Sveriges demokratisering", "mal": ["HI-8-04.1", "HI-8-04.2", "HI-8-04.3", "HI-8-04.4"], "status": "utkast" },
+            { "id": "HI-8-04-16", "typ": "repetition", "titel": "En gång till: folkrörelser och rösträtt", "mal": ["HI-8-04.1", "HI-8-04.2", "HI-8-04.3", "HI-8-04.4"], "status": "utkast" },
+            { "id": "HI-8-04-17", "typ": "utmaning", "titel": "Valdagen 1921: sex röster, sex berättelser", "mal": ["HI-8-04.1", "HI-8-04.2", "HI-8-04.3", "HI-8-04.4"], "status": "utkast" }
           ]
         }
       ]
