@@ -26,6 +26,8 @@ import { pageFor, applyPage } from './prerender.mjs';
 import { TERMS, MAILINGS, PLACEHOLDERS } from './mailings.mjs';
 import { markdownToHtml } from './markdown.mjs';
 import { landing } from './landing.mjs';
+import { createLaroplan } from './laroplan.mjs';
+import { maybeCheckCurriculum } from './curriculum-check.mjs';
 import { validate, ValidationError, isUuid, SOURCE_URL } from './validate.mjs';
 import { HttpError, MB, readBody, readJson, sendJson, sendText, sendError, clientIp, escapeHtml } from './http.mjs';
 
@@ -103,7 +105,9 @@ export function createApp(config, { fetchImpl = globalThis.fetch, fetchOutside, 
   const images = createImageStore(config.dataDir, db);
   const importer = createImporter({ store, images, fetchImpl: fetchOutside, log });
   const journey = createJourney({ shipholm, store, mailer, siteUrl: config.siteUrl, fetchImpl, log });
-  const mcp = createMcpHandler({ store, images: { ...images, download: (u) => images.download(u, { fetchImpl: fetchOutside }) }, checkApp, journey, content, curriculum, siteUrl: config.siteUrl, log });
+  const laroplan = createLaroplan({ curriculum, store });
+  const checkCurriculumNow = () => maybeCheckCurriculum({ store, log, force: true });
+  const mcp = createMcpHandler({ checkCurriculumNow, store, images: { ...images, download: (u) => images.download(u, { fetchImpl: fetchOutside }) }, checkApp, journey, content, curriculum, siteUrl: config.siteUrl, log });
   const statics = createStatic(config.distDir);
   const submitLimiter = createRateLimiter({ limit: config.submitLimit, windowMs: HOUR });
   const checkLimiter = createRateLimiter({ limit: config.checkLimit || 30, windowMs: HOUR });
@@ -337,6 +341,22 @@ export function createApp(config, { fetchImpl = globalThis.fetch, fetchOutside, 
     return Object.values(filter).some(Boolean) ? { source: curriculum.source, points: curriculum.search(filter) } : { source: curriculum.source, subjects: curriculum.overview() };
   });
   route('GET', '/api/curriculum/used', () => store.curriculumUsed());
+  // "Vad ska man kunna?": the model of a page (server/laroplan.mjs) – the same one the server renders as text
+  const laroplanPage = (path) => {
+    const page = laroplan.page(path);
+    if (page?.status === 301) return { redirect: page.location };
+    return found(page, 'Page not found');
+  };
+  route('GET', '/api/laroplan', () => laroplanPage('/vad-ska-man-kunna'));
+  route('GET', '/api/laroplan/:subject', ({ params }) => laroplanPage(`/vad-ska-man-kunna/${params.subject}`));
+  route('GET', '/api/laroplan/:subject/:grade', ({ params }) => laroplanPage(`/vad-ska-man-kunna/${params.subject}/${params.grade}`));
+  // exact quotes from the curriculum with where they stand (what a chat or an agent may cite)
+  route('GET', '/api/curriculum/quotes', ({ query }) => {
+    const quotes = curriculum.quotes({ q: query.get('q') || '', subject: query.get('subject') || undefined, stage: query.get('stage') || undefined,
+      grade: query.get('grade') || undefined, limit: Math.min(Math.max(Number(query.get('limit')) || 20, 1), 50) });
+    if (quotes.unknownSubject) throw new HttpError(400, 'Unknown subject');
+    return { curriculum: curriculum.meta, quotes };
+  });
   route('GET', '/api/resources', ({ query }) => store.listResources({ category: query.get('category') || undefined }));
   route('GET', '/api/resources/:slug', ({ params }) => found(store.getResourceBySlug(params.slug), 'Resource not found'));
   // the address pages name as theirs (canonical, og:url) is where the site runs – never a setting that
@@ -853,7 +873,7 @@ a.btn{display:inline-block;margin-top:16px;padding:12px 22px;border-radius:999px
       });
     }
     if (path === '/sitemap.xml') {
-      return sendText(res, 200, buildSitemap(store, config.siteUrl), 'application/xml; charset=utf-8', { 'Cache-Control': 'public, max-age=3600' });
+      return sendText(res, 200, buildSitemap(store, config.siteUrl, laroplan), 'application/xml; charset=utf-8', { 'Cache-Control': 'public, max-age=3600' });
     }
     // new app keys: the mailed link shows a button first (a mail scanner opening it changes nothing)
     const keys = /^\/nyckel\/([^/]+)\/?$/.exec(path);
@@ -895,7 +915,7 @@ a.btn{display:inline-block;margin-top:16px;padding:12px 22px;border-radius:999px
     if (path.startsWith('/assets/')) throw new HttpError(404, 'Not found');
     // Every page gets its own title, description, canonical address and text in the HTML itself
     // (server/prerender.mjs); an address that is no page answers 404 with the app's "finns inte".
-    const page = pageFor(path, { store, siteUrl: config.siteUrl });
+    const page = pageFor(path, { store, siteUrl: config.siteUrl, laroplan });
     if (page.location) {
       res.writeHead(page.status, { Location: page.location, 'Cache-Control': 'public, max-age=3600' });
       return res.end();
@@ -922,6 +942,8 @@ a.btn{display:inline-block;margin-top:16px;padding:12px 22px;border-radius:999px
   cleanLessons();
   const digestTimer = setInterval(() => {
     cleanLessons();
+    // once a day: did Skolverket change the curriculum we store? (reads only; the answer is the setting curriculum_check)
+    if (config.env?.CURRICULUM_CHECK !== 'off') maybeCheckCurriculum({ store, log }).catch((err) => log.warn?.(`curriculum check failed: ${err?.message || err}`));
     if (config.env?.DIGEST === 'off') return;
     store.maybeSendWeeklyDigest().catch((err) => log.warn?.(`weekly letter failed: ${err?.message || err}`));
     store.maybeSendFollowUps().catch((err) => log.warn?.(`follow-ups failed: ${err?.message || err}`));

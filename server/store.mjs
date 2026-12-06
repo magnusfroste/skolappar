@@ -1875,6 +1875,8 @@ export function createStore(db, { mailer, curriculum, shipholm, siteUrl = 'https
       upvotes: count('SELECT COALESCE(SUM(upvotes_count), 0) AS n FROM apps') + count('SELECT COALESCE(SUM(upvotes_count), 0) AS n FROM ideas'),
       clicks: count('SELECT COALESCE(SUM(clicks_count), 0) AS n FROM apps'),
       lessons: lessonStats(),
+      // the daily look at Skolverket (server/curriculum-check.mjs): changed = the stored curriculum is out of date
+      curriculum_check: getSetting('curriculum_check'),
     };
   }
 

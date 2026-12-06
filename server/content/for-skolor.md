@@ -73,6 +73,7 @@ En automatisk kontroll läser varje app när den skickas in. Den letar bland ann
 - Appar per ämne: [matte](/appar/matte), [språk](/appar/sprak), [STEM](/appar/stem), [samhälle](/appar/samhalle) och [kreativt](/appar/kreativt).
 - [Appar för läraren](/apps?alder=larare) – årskursen LÄ, till exempel bildstöd.
 - Varje app har en egen sida med en QR-kod. Eleverna öppnar appen direkt, utan konto.
+- [Vad ska man kunna?](/vad-ska-man-kunna) – läroplanen per ämne och årskurs, citerad ordagrant med källa: centralt innehåll, vad som bedöms och frågor inför utvecklingssamtalet. Går att dela med föräldrar.
 - [Bladverket](/bladverket) – arbetsblad i matte för åk 1–6, rakt ur läroplanen: skriv vad klassen ska träna och välj bland tre blad, med facit på egen sida. Svartvitt eller färg. Inget sparas.
 - [Klassläget](/klass) – ge klassen en eller flera appar med en kod och följ live hur det går. Du ser bara klassens summor, aldrig vem som gjort vad, och allt raderas ett dygn efter lektionen.
 
