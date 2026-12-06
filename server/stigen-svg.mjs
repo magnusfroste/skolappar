@@ -150,6 +150,9 @@ export function sanitizeSvg(source, { prefix = 'fig', label = '' } = {}) {
       if (attr === 'id') { const id = decode(rawValue).trim(); if (/^[A-Za-z_][\w:.-]*$/.test(id)) attrs.push(['id', ref(id)]); continue; }
       const v = value(rawValue, ref);
       if (v === null) { removed.add(`${attr} (value)`); continue; }
+      // path data that is not path data ("undefined") would only make the browser complain: the part draws nothing
+      if (attr === 'd' && !/^\s*[Mm][\d\s,.eE+\-MmLlHhVvCcSsQqTtAaZz]*$/.test(v)) { removed.add('d (not path data)'); continue; }
+      if (attr === 'points' && !/^[\d\s,.eE+-]*$/.test(v)) { removed.add('points (not numbers)'); continue; }
       attrs.push([attr, v]);
     }
     if (name === 'svg') {

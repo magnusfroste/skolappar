@@ -566,6 +566,22 @@ export function loadStigen({ curriculum, dir = defaultDir, siteUrl = 'https://ww
 
   if (problems.length) log.warn?.(`stigen: ${problems.length} problem(s) in the files – run node scripts/stigen-check.mjs`);
 
+  /**
+   * Render every written sheet and count the coverage in the background, a slice at a time, so the first visitor of
+   * /stigen/tackning does not wait for thousands of sheets (and the server never stops answering while it works).
+   * The timers do not keep the process alive.
+   */
+  function warm({ slice = 15 } = {}) {
+    const todo = [...sheets.values()].filter((b) => b.written && !rendered.has(b.id));
+    let at = 0;
+    const step = () => {
+      for (const end = Math.min(at + slice, todo.length); at < end; at++) render(todo[at]);
+      if (at < todo.length) setTimeout(step, 0).unref?.();
+      else coveragePage();
+    };
+    setTimeout(step, 0).unref?.();
+  }
+
   return {
     subjects: () => subjects.map((s) => ({ ...subjectView(s), ak: s.ak, planned: s.planned })),
     timeline: (subject) => { const s = byCode.get(String(subject).toUpperCase()) || bySlug.get(subject); return s ? [...s.years.values()].map((y) => yearSummary(s, y)) : null; },
@@ -574,7 +590,7 @@ export function loadStigen({ curriculum, dir = defaultDir, siteUrl = 'https://ww
     sheetIds: ({ written = true } = {}) => [...sheets.values()].filter((b) => !written || b.written).map((b) => b.id),
     unitIds: () => [...units.keys()],
     neighbours, unitsForPoint, unitsForArea, coverageRows, problems: () => problems,
-    plan, blad, paths, page,
+    plan, blad, paths, page, warm,
   };
 }
 

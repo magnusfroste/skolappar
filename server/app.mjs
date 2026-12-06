@@ -108,6 +108,7 @@ export function createApp(config, { fetchImpl = globalThis.fetch, fetchOutside, 
   const journey = createJourney({ shipholm, store, mailer, siteUrl: config.siteUrl, fetchImpl, log });
   // Stigen: the study plan and its sheets, read from the files under server/content/stigen/ (nothing is stored)
   const stigen = loadStigen({ curriculum, siteUrl: config.siteUrl, log });
+  stigen.warm();
   const laroplan = createLaroplan({ curriculum, store, stigen });
   const checkCurriculumNow = () => maybeCheckCurriculum({ store, log, force: true });
   const mcp = createMcpHandler({ checkCurriculumNow, store, images: { ...images, download: (u) => images.download(u, { fetchImpl: fetchOutside }) }, checkApp, journey, content, curriculum, stigen, siteUrl: config.siteUrl, log });

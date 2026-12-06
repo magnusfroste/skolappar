@@ -16,7 +16,8 @@ export function parseSheet(text) {
     const kv = /^([a-z_]+):\s*(.*)$/.exec(line);
     if (!kv) continue;
     let v = kv[2].trim();
-    try { v = JSON.parse(v); } catch { /* plain text */ }
+    // only what can be JSON is tried as JSON (a thrown error per plain title costs more than all the rest of a sheet)
+    if (/^[[{"\d-]|^(true|false|null)$/.test(v)) { try { v = JSON.parse(v); } catch { /* plain text */ } }
     meta[kv[1]] = v;
   }
   const blocks = []; const prose = []; const parts = [];

@@ -340,6 +340,12 @@ describe('Stigen: figures', () => {
       '<text x="1" y="9" font-size="12" text-anchor="middle">a &lt; b &amp; c<tspan dy="2">2</tspan></text></g><use href="#p-c"></use></svg>');
   });
 
+  test('path data that is not path data is dropped, so the browser has nothing to complain about', () => {
+    const r = sanitizeSvg('<svg viewBox="0 0 10 10"><path d="undefined"/><path d="M0 0l5 5z"/><polygon points="1,2 x"/></svg>', { prefix: 't' });
+    assert.match(r.svg, /<path><\/path><path d="M0 0l5 5z"><\/path><polygon><\/polygon>/);
+    assert.deepEqual(r.removed.sort(), ['d (not path data)', 'points (not numbers)']);
+  });
+
   test('scripts, handlers, animation, foreign content and every outside address are taken out', () => {
     const hostile = [
       '<svg viewBox="0 0 1 1" onload="alert(1)"><circle r="1"/></svg>',
