@@ -109,7 +109,8 @@ export default function SuggestApp() {
               </div>
               <CardDescription>
                 Har du byggt en skolapp – eller hittat en riktigt bra? Skicka länken så granskar vi den innan
-                den visas på Skolappar.
+                den visas på Skolappar. Vill du först se hur den fungerar på mobil och platta?{' '}
+                <Link to="/testa-din-app" className="text-primary underline-offset-4 hover:underline">Testa din app</Link>.
               </CardDescription>
               <div className="mt-3 rounded-xl bg-primary/5 border border-primary/20 p-3 text-sm space-y-2">
                 <p className="text-muted-foreground">
