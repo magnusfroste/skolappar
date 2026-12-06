@@ -1,16 +1,1214 @@
 {
-  "amne": "MA", "namn": "Matematik", "laroplan": "LGR22",
-  "ide": "EXEMPEL – ersätts av ämnets författare. Bladet MA-4-03-02 visar kontroll och generator och ska ligga kvar.",
-  "arskurser": [
-    { "ak": "4", "oversikt": "Exempel.", "milstolpar": ["Efter åk 4 kan eleven jämföra och storleksordna enkla bråk."],
-      "enheter": [
-        { "id": "MA-4-03", "titel": "Bråk", "termin": "ht", "veckor": 4, "laroplan": ["MA.4-6.1.2"], "forkunskaper": [],
-          "mal": [ { "id": "MA-4-03.1", "text": "Jag kan jämföra bråk med samma nämnare och bråk med täljaren 1." } ],
-          "missuppfattningar": ["1/4 är större än 1/3 eftersom 4 är större än 3."],
-          "blad": [
-            { "id": "MA-4-03-01", "typ": "teori", "titel": "Vad är ett bråk?", "mal": ["MA-4-03.1"], "status": "planerad" },
-            { "id": "MA-4-03-02", "typ": "ovning", "titel": "Jämför bråk", "mal": ["MA-4-03.1"], "status": "utkast" },
-            { "id": "MA-4-03-03", "typ": "sammanfattning", "titel": "Det här har jag lärt mig", "mal": ["MA-4-03.1"], "status": "planerad" },
-            { "id": "MA-4-03-04", "typ": "diagnos", "titel": "Diagnos: bråk", "mal": ["MA-4-03.1"], "status": "planerad" }
-          ] } ] } ]
+ "amne": "MA", "namn": "Matematik", "laroplan": "LGR22",
+ "ide": "Mellanstadiets matematik bygger på tre trådar som återkommer varje år, djupare för varje varv: talen (från hundratusen till miljoner, bråk, decimaltal, negativa tal och procent som till slut blir tre sätt att skriva samma tal), räknandet (huvudräkning, skriftliga metoder och överslag – alltid med frågan \"är svaret rimligt?\") och sambanden (mönster och likheter i åk 4, uttryck och variabler i åk 5, ekvationer, formler och grafer i åk 6). Geometri, statistik, sannolikhet, programmering och problemlösning finns med i varje årskurs. Varje arbetsområde går samma väg: korta teoriblad med en bild, övningsblad som riktar in sig på de vanliga missuppfattningarna, en sammanfattning, en diagnos och sedan repetition eller utmaning. Åk 6 slutar med en stor repetition som vilar på betygskriterierna.",
+ "arskurser": [
+  { "ak": "4",
+    "oversikt": "Talen växer till hundratusen och krymper till hundradelar. Eleven får säkra skriftliga metoder för addition, subtraktion, multiplikation och division med ensiffrigt tal, möter bråk och decimaltal på tallinjen och börjar mäta, rita och räkna på figurer med omkrets och area.",
+    "milstolpar": [
+      "Efter åk 4 kan eleven läsa, skriva, jämföra och avrunda tal upp till 100 000 och förklara vad varje siffra är värd.",
+      "Efter åk 4 kan eleven alla multiplikationstabeller och använder dem i division, även med rest.",
+      "Efter åk 4 kan eleven räkna addition och subtraktion med uppställning och multiplicera och dividera flersiffriga tal med ensiffriga tal skriftligt.",
+      "Efter åk 4 kan eleven göra ett överslag först och säga om ett svar är rimligt.",
+      "Efter åk 4 kan eleven jämföra enkla bråk, räkna ut en del av ett antal och addera bråk med samma nämnare.",
+      "Efter åk 4 kan eleven läsa, jämföra, addera och subtrahera decimaltal med tiondelar och hundradelar, till exempel i kronor och meter.",
+      "Efter åk 4 kan eleven mäta och växla mellan vanliga enheter för längd, massa, volym och tid.",
+      "Efter åk 4 kan eleven beskriva månghörningar, känna igen räta, spetsiga och trubbiga vinklar, spegla en figur och räkna ut omkrets och area av rektanglar.",
+      "Efter åk 4 kan eleven läsa av och rita stapeldiagram, läsa av tal under noll på en termometer, fortsätta mönster och använda likhetstecknet rätt.",
+      "Efter åk 4 kan eleven lösa ett problem i steg, välja en strategi och följa och skriva en instruktion steg för steg."
+    ],
+    "enheter": [
+      { "id": "MA-4-01", "titel": "Stora tal och positionssystemet", "termin": "ht", "veckor": 3,
+        "laroplan": ["MA.4-6.1.2","MA.4-6.1.3","MA.4-6.1.8"],
+        "forkunskaper": [],
+        "mal": [
+          {"id":"MA-4-01.1","text":"Jag kan läsa, skriva och dela upp tal upp till 100 000 i tiotusental, tusental, hundratal, tiotal och ental."},
+          {"id":"MA-4-01.2","text":"Jag kan jämföra och storleksordna stora tal och placera dem på en tallinje."},
+          {"id":"MA-4-01.3","text":"Jag kan avrunda tal till närmaste tiotal, hundratal och tusental."},
+          {"id":"MA-4-01.4","text":"Jag kan läsa och skriva romerska siffror och förklara hur de skiljer sig från vårt positionssystem."}
+        ],
+        "missuppfattningar": [
+          "Nollan betyder ingenting, så 4 052 och 452 är samma tal.",
+          "Talet \"tretusen fem\" skrivs 30005 – man skriver det man hör, del för del.",
+          "Det tal som börjar med störst siffra är störst (9 800 är större än 12 300).",
+          "När man avrundar till hundratal tittar man på sista siffran, entalet."
+        ],
+        "blad": [
+          {"id":"MA-4-01-01","typ":"teori","titel":"Vad är en siffra värd?","mal":["MA-4-01.1"],"status":"utkast"},
+          {"id":"MA-4-01-02","typ":"ovning","titel":"Tiotusental, tusental, hundratal, tiotal och ental","mal":["MA-4-01.1"],"status":"utkast"},
+          {"id":"MA-4-01-03","typ":"ovning","titel":"Skriv talet med siffror och med ord","mal":["MA-4-01.1"],"status":"utkast"},
+          {"id":"MA-4-01-04","typ":"teori","titel":"Vilket tal är störst?","mal":["MA-4-01.2"],"status":"utkast"},
+          {"id":"MA-4-01-05","typ":"ovning","titel":"Jämför och ordna stora tal","mal":["MA-4-01.2"],"status":"utkast"},
+          {"id":"MA-4-01-06","typ":"ovning","titel":"Stora tal på tallinjen","mal":["MA-4-01.2"],"status":"utkast"},
+          {"id":"MA-4-01-07","typ":"teori","titel":"Avrunda – ungefär hur många?","mal":["MA-4-01.3"],"status":"utkast"},
+          {"id":"MA-4-01-08","typ":"ovning","titel":"Avrunda till tiotal, hundratal och tusental","mal":["MA-4-01.3"],"status":"utkast"},
+          {"id":"MA-4-01-09","typ":"teori","titel":"Romarnas siffror","mal":["MA-4-01.4"],"status":"utkast"},
+          {"id":"MA-4-01-10","typ":"ovning","titel":"Romerska siffror","mal":["MA-4-01.4"],"status":"utkast"},
+          {"id":"MA-4-01-11","typ":"laboration","titel":"Bygg tal med sifferkort","mal":["MA-4-01.1","MA-4-01.2"],"status":"utkast"},
+          {"id":"MA-4-01-12","typ":"sammanfattning","titel":"Stora tal på en sida","mal":["MA-4-01.1","MA-4-01.2","MA-4-01.3","MA-4-01.4"],"status":"utkast"},
+          {"id":"MA-4-01-13","typ":"diagnos","titel":"Diagnos: stora tal","mal":["MA-4-01.1","MA-4-01.2","MA-4-01.3","MA-4-01.4"],"status":"utkast"},
+          {"id":"MA-4-01-14","typ":"repetition","titel":"Repetition: stora tal","mal":["MA-4-01.1","MA-4-01.2","MA-4-01.3"],"status":"utkast"},
+          {"id":"MA-4-01-15","typ":"utmaning","titel":"Utmaning: talgåtor med stora tal","mal":["MA-4-01.1","MA-4-01.2","MA-4-01.3","MA-4-01.4"],"status":"utkast"}
+        ]
+      },
+      { "id": "MA-4-02", "titel": "Addition och subtraktion", "termin": "ht", "veckor": 3,
+        "laroplan": ["MA.4-6.1.6","MA.4-6.1.7","MA.4-6.1.8","MA.4-6.6.1"],
+        "forkunskaper": ["MA-4-01"],
+        "mal": [
+          {"id":"MA-4-02.1","text":"Jag kan räkna addition och subtraktion i huvudet med smarta strategier."},
+          {"id":"MA-4-02.2","text":"Jag kan räkna addition med uppställning, även med minnessiffror."},
+          {"id":"MA-4-02.3","text":"Jag kan räkna subtraktion med uppställning, även när jag måste växla."},
+          {"id":"MA-4-02.4","text":"Jag kan göra ett överslag och avgöra om ett svar är rimligt."}
+        ],
+        "missuppfattningar": [
+          "I subtraktion tar man alltid den minsta siffran från den största i varje kolumn (52 − 38 = 26).",
+          "Minnessiffran glöms bort eller skrivs i fel kolumn.",
+          "Det går inte att växla när det står en nolla bredvid (400 − 157).",
+          "Ett överslag är fel om det inte blir exakt samma som det noggranna svaret."
+        ],
+        "blad": [
+          {"id":"MA-4-02-01","typ":"teori","titel":"Räkna smart i huvudet","mal":["MA-4-02.1"],"status":"utkast"},
+          {"id":"MA-4-02-02","typ":"ovning","titel":"Huvudräkning med plus och minus","mal":["MA-4-02.1"],"status":"utkast"},
+          {"id":"MA-4-02-03","typ":"teori","titel":"Addition med uppställning","mal":["MA-4-02.2"],"status":"utkast"},
+          {"id":"MA-4-02-04","typ":"ovning","titel":"Uppställning: addition","mal":["MA-4-02.2"],"status":"utkast"},
+          {"id":"MA-4-02-05","typ":"teori","titel":"Subtraktion med uppställning och växling","mal":["MA-4-02.3"],"status":"utkast"},
+          {"id":"MA-4-02-06","typ":"ovning","titel":"Uppställning: subtraktion","mal":["MA-4-02.3"],"status":"utkast"},
+          {"id":"MA-4-02-07","typ":"ovning","titel":"Växla över noll","mal":["MA-4-02.3"],"status":"utkast"},
+          {"id":"MA-4-02-08","typ":"teori","titel":"Överslag – är svaret rimligt?","mal":["MA-4-02.4"],"status":"utkast"},
+          {"id":"MA-4-02-09","typ":"ovning","titel":"Överslag och rimlighet","mal":["MA-4-02.4"],"status":"utkast"},
+          {"id":"MA-4-02-10","typ":"ovning","titel":"Problemlösning: kiosken på idrottsdagen","mal":["MA-4-02.1","MA-4-02.2","MA-4-02.3","MA-4-02.4"],"status":"utkast"},
+          {"id":"MA-4-02-11","typ":"sammanfattning","titel":"Addition och subtraktion på en sida","mal":["MA-4-02.1","MA-4-02.2","MA-4-02.3","MA-4-02.4"],"status":"utkast"},
+          {"id":"MA-4-02-12","typ":"diagnos","titel":"Diagnos: addition och subtraktion","mal":["MA-4-02.1","MA-4-02.2","MA-4-02.3","MA-4-02.4"],"status":"utkast"},
+          {"id":"MA-4-02-13","typ":"repetition","titel":"Repetition: addition och subtraktion","mal":["MA-4-02.1","MA-4-02.2","MA-4-02.3","MA-4-02.4"],"status":"utkast"},
+          {"id":"MA-4-02-14","typ":"utmaning","titel":"Utmaning: sifferpussel","mal":["MA-4-02.1","MA-4-02.2","MA-4-02.3","MA-4-02.4"],"status":"utkast"}
+        ]
+      },
+      { "id": "MA-4-03", "titel": "Bråk", "termin": "ht", "veckor": 4,
+        "laroplan": ["MA.4-6.1.1","MA.4-6.1.5","MA.4-6.1.7"],
+        "forkunskaper": ["MA-4-01"],
+        "mal": [
+          {"id":"MA-4-03.1","text":"Jag kan jämföra bråk med samma nämnare och bråk med täljaren 1."},
+          {"id":"MA-4-03.2","text":"Jag kan läsa, skriva och rita bråk som del av en hel och förklara vad täljare och nämnare betyder."},
+          {"id":"MA-4-03.3","text":"Jag kan räkna ut en del av ett antal, till exempel 1/4 av 12."},
+          {"id":"MA-4-03.4","text":"Jag kan placera bråk på en tallinje och vet när ett bråk är lika med en hel."},
+          {"id":"MA-4-03.5","text":"Jag kan addera och subtrahera bråk med samma nämnare."}
+        ],
+        "missuppfattningar": [
+          "1/4 är större än 1/3 eftersom 4 är större än 3.",
+          "Delarna behöver inte vara lika stora för att det ska vara fjärdedelar.",
+          "När man adderar bråk lägger man ihop både täljarna och nämnarna (1/4 + 2/4 = 3/8).",
+          "Ett bråk är två olika tal, inte ett tal med en egen plats på tallinjen."
+        ],
+        "blad": [
+          {"id":"MA-4-03-01","typ":"teori","titel":"Vad är ett bråk?","mal":["MA-4-03.2"],"status":"utkast"},
+          {"id":"MA-4-03-05","typ":"ovning","titel":"Täljare och nämnare","mal":["MA-4-03.2"],"status":"utkast"},
+          {"id":"MA-4-03-06","typ":"teori","titel":"Större eller mindre bit?","mal":["MA-4-03.1"],"status":"utkast"},
+          {"id":"MA-4-03-02","typ":"ovning","titel":"Jämför bråk","mal":["MA-4-03.1"],"status":"utkast"},
+          {"id":"MA-4-03-07","typ":"teori","titel":"Bråk på tallinjen","mal":["MA-4-03.4"],"status":"utkast"},
+          {"id":"MA-4-03-08","typ":"ovning","titel":"Bråk på tallinjen och en hel","mal":["MA-4-03.4"],"status":"utkast"},
+          {"id":"MA-4-03-09","typ":"teori","titel":"En del av ett antal","mal":["MA-4-03.3"],"status":"utkast"},
+          {"id":"MA-4-03-10","typ":"ovning","titel":"Del av antal","mal":["MA-4-03.3"],"status":"utkast"},
+          {"id":"MA-4-03-11","typ":"teori","titel":"Plus och minus med samma nämnare","mal":["MA-4-03.5"],"status":"utkast"},
+          {"id":"MA-4-03-12","typ":"ovning","titel":"Räkna med bråk","mal":["MA-4-03.5"],"status":"utkast"},
+          {"id":"MA-4-03-13","typ":"laboration","titel":"Vik en bråkremsa","mal":["MA-4-03.1","MA-4-03.2","MA-4-03.4"],"status":"utkast"},
+          {"id":"MA-4-03-03","typ":"sammanfattning","titel":"Det här har jag lärt mig","mal":["MA-4-03.1","MA-4-03.2","MA-4-03.3","MA-4-03.4","MA-4-03.5"],"status":"utkast"},
+          {"id":"MA-4-03-04","typ":"diagnos","titel":"Diagnos: bråk","mal":["MA-4-03.1","MA-4-03.2","MA-4-03.3","MA-4-03.4","MA-4-03.5"],"status":"utkast"},
+          {"id":"MA-4-03-14","typ":"repetition","titel":"Repetition: bråk","mal":["MA-4-03.1","MA-4-03.2","MA-4-03.3","MA-4-03.5"],"status":"utkast"},
+          {"id":"MA-4-03-15","typ":"utmaning","titel":"Utmaning: bråkgåtor","mal":["MA-4-03.1","MA-4-03.3","MA-4-03.4","MA-4-03.5"],"status":"utkast"}
+        ]
+      },
+      { "id": "MA-4-04", "titel": "Multiplikation", "termin": "ht", "veckor": 4,
+        "laroplan": ["MA.4-6.1.6","MA.4-6.1.7","MA.4-6.1.8"],
+        "forkunskaper": ["MA-4-02"],
+        "mal": [
+          {"id":"MA-4-04.1","text":"Jag kan alla multiplikationstabeller upp till 10 · 10."},
+          {"id":"MA-4-04.2","text":"Jag kan multiplicera med 10, 100 och 1 000 och med hela tiotal och hundratal, till exempel 30 · 4 och 200 · 6."},
+          {"id":"MA-4-04.3","text":"Jag kan dela upp ett tal för att multiplicera, till exempel 4 · 23 = 4 · 20 + 4 · 3."},
+          {"id":"MA-4-04.4","text":"Jag kan multiplicera ett flersiffrigt tal med ett ensiffrigt tal med uppställning."}
+        ],
+        "missuppfattningar": [
+          "Att multiplicera med 10 är att \"lägga till en nolla\" – en regel som slutar gälla för decimaltal.",
+          "4 · 23 räknas som 4 · 20 + 3: bara tiotalen multipliceras.",
+          "Minnessiffran multipliceras i stället för att adderas efteråt.",
+          "Multiplikation gör alltid talet större (men 1 · 7 = 7 och 0 · 7 = 0)."
+        ],
+        "blad": [
+          {"id":"MA-4-04-01","typ":"teori","titel":"Tabellerna hänger ihop","mal":["MA-4-04.1"],"status":"planerad"},
+          {"id":"MA-4-04-02","typ":"ovning","titel":"Tabellerna 2, 3, 4 och 5","mal":["MA-4-04.1"],"status":"planerad"},
+          {"id":"MA-4-04-03","typ":"ovning","titel":"Tabellerna 6, 7, 8 och 9","mal":["MA-4-04.1"],"status":"planerad"},
+          {"id":"MA-4-04-04","typ":"ovning","titel":"Blandade tabeller med hemlig kod","mal":["MA-4-04.1"],"status":"planerad"},
+          {"id":"MA-4-04-05","typ":"teori","titel":"Gånger 10, 100 och 1 000","mal":["MA-4-04.2"],"status":"planerad"},
+          {"id":"MA-4-04-06","typ":"ovning","titel":"Tiotal och hundratal gånger ett tal","mal":["MA-4-04.2"],"status":"planerad"},
+          {"id":"MA-4-04-07","typ":"teori","titel":"Dela upp och multiplicera","mal":["MA-4-04.3"],"status":"planerad"},
+          {"id":"MA-4-04-08","typ":"ovning","titel":"Dela upp talet","mal":["MA-4-04.3"],"status":"planerad"},
+          {"id":"MA-4-04-09","typ":"teori","titel":"Multiplikation med uppställning","mal":["MA-4-04.4"],"status":"planerad"},
+          {"id":"MA-4-04-10","typ":"ovning","titel":"Uppställning: multiplikation","mal":["MA-4-04.4"],"status":"planerad"},
+          {"id":"MA-4-04-11","typ":"ovning","titel":"Problemlösning: bageriet","mal":["MA-4-04.2","MA-4-04.3","MA-4-04.4"],"status":"planerad"},
+          {"id":"MA-4-04-12","typ":"sammanfattning","titel":"Multiplikation på en sida","mal":["MA-4-04.1","MA-4-04.2","MA-4-04.3","MA-4-04.4"],"status":"planerad"},
+          {"id":"MA-4-04-13","typ":"diagnos","titel":"Diagnos: multiplikation","mal":["MA-4-04.1","MA-4-04.2","MA-4-04.3","MA-4-04.4"],"status":"planerad"},
+          {"id":"MA-4-04-14","typ":"repetition","titel":"Repetition: multiplikation","mal":["MA-4-04.1","MA-4-04.2","MA-4-04.3","MA-4-04.4"],"status":"planerad"},
+          {"id":"MA-4-04-15","typ":"utmaning","titel":"Utmaning: multiplikationsmysterier","mal":["MA-4-04.1","MA-4-04.2","MA-4-04.3","MA-4-04.4"],"status":"planerad"}
+        ]
+      },
+      { "id": "MA-4-05", "titel": "Division", "termin": "ht", "veckor": 3,
+        "laroplan": ["MA.4-6.1.6","MA.4-6.1.7","MA.4-6.1.8"],
+        "forkunskaper": ["MA-4-04"],
+        "mal": [
+          {"id":"MA-4-05.1","text":"Jag kan förklara division både som att dela lika och som \"hur många gånger får det plats\", och se sambandet med multiplikation."},
+          {"id":"MA-4-05.2","text":"Jag kan dividera med hjälp av tabellerna och räkna division med rest."},
+          {"id":"MA-4-05.3","text":"Jag kan dividera med 10 och 100 och dela hela tiotal och hundratal, till exempel 120 / 4."},
+          {"id":"MA-4-05.4","text":"Jag kan räkna kort division med ensiffrig nämnare."}
+        ],
+        "missuppfattningar": [
+          "Resten får vara större än talet man delar med.",
+          "12 / 3 och 3 / 12 är samma sak – ordningen spelar ingen roll, som i multiplikation.",
+          "Nollan i kvoten försvinner i kort division (612 / 6 = 12).",
+          "Resten ska alltid bara skrivas upp – i ett problem behöver man inte fundera på vad den betyder."
+        ],
+        "blad": [
+          {"id":"MA-4-05-01","typ":"teori","titel":"Dela lika eller mäta upp?","mal":["MA-4-05.1"],"status":"planerad"},
+          {"id":"MA-4-05-02","typ":"ovning","titel":"Division och multiplikation hör ihop","mal":["MA-4-05.1"],"status":"planerad"},
+          {"id":"MA-4-05-03","typ":"teori","titel":"När det blir något över – rest","mal":["MA-4-05.2"],"status":"planerad"},
+          {"id":"MA-4-05-04","typ":"ovning","titel":"Division med rest","mal":["MA-4-05.2"],"status":"planerad"},
+          {"id":"MA-4-05-05","typ":"teori","titel":"Dela med 10 och 100","mal":["MA-4-05.3"],"status":"planerad"},
+          {"id":"MA-4-05-06","typ":"ovning","titel":"Dela tiotal och hundratal","mal":["MA-4-05.3"],"status":"planerad"},
+          {"id":"MA-4-05-07","typ":"teori","titel":"Kort division","mal":["MA-4-05.4"],"status":"planerad"},
+          {"id":"MA-4-05-08","typ":"ovning","titel":"Kort division steg för steg","mal":["MA-4-05.4"],"status":"planerad"},
+          {"id":"MA-4-05-09","typ":"ovning","titel":"Vad gör vi med resten?","mal":["MA-4-05.2","MA-4-05.4"],"status":"planerad"},
+          {"id":"MA-4-05-10","typ":"sammanfattning","titel":"Division på en sida","mal":["MA-4-05.1","MA-4-05.2","MA-4-05.3","MA-4-05.4"],"status":"planerad"},
+          {"id":"MA-4-05-11","typ":"diagnos","titel":"Diagnos: division","mal":["MA-4-05.1","MA-4-05.2","MA-4-05.3","MA-4-05.4"],"status":"planerad"},
+          {"id":"MA-4-05-12","typ":"repetition","titel":"Repetition: division","mal":["MA-4-05.1","MA-4-05.2","MA-4-05.3","MA-4-05.4"],"status":"planerad"},
+          {"id":"MA-4-05-13","typ":"utmaning","titel":"Utmaning: divisionsdetektiven","mal":["MA-4-05.1","MA-4-05.2","MA-4-05.3","MA-4-05.4"],"status":"planerad"}
+        ]
+      },
+      { "id": "MA-4-06", "titel": "Decimaltal: tiondelar och hundradelar", "termin": "vt", "veckor": 4,
+        "laroplan": ["MA.4-6.1.2","MA.4-6.1.5","MA.4-6.1.7"],
+        "forkunskaper": ["MA-4-01","MA-4-03"],
+        "mal": [
+          {"id":"MA-4-06.1","text":"Jag kan läsa och skriva tal med tiondelar och hundradelar och säga vad varje siffra är värd."},
+          {"id":"MA-4-06.2","text":"Jag kan placera decimaltal på tallinjen och jämföra dem."},
+          {"id":"MA-4-06.3","text":"Jag kan skriva tiondelar och hundradelar både som bråk och som decimaltal."},
+          {"id":"MA-4-06.4","text":"Jag kan addera och subtrahera decimaltal, i huvudet och med uppställning."},
+          {"id":"MA-4-06.5","text":"Jag kan använda decimaltal när jag räknar med pengar och mäter längd."}
+        ],
+        "missuppfattningar": [
+          "0,25 är större än 0,3 eftersom 25 är större än 3.",
+          "0,5 och 0,50 är olika tal.",
+          "0,9 + 0,1 = 0,10: tiondelarna räknas som hela tal för sig.",
+          "I en uppställning ställer man talen kant i kant till höger, inte med kommat under kommat.",
+          "1/4 skrivs 1,4 eller 0,4 i decimalform."
+        ],
+        "blad": [
+          {"id":"MA-4-06-01","typ":"teori","titel":"Mindre än ett – tiondelar","mal":["MA-4-06.1","MA-4-06.3"],"status":"planerad"},
+          {"id":"MA-4-06-02","typ":"ovning","titel":"Tiondelar","mal":["MA-4-06.1","MA-4-06.3"],"status":"planerad"},
+          {"id":"MA-4-06-03","typ":"teori","titel":"Hundradelar","mal":["MA-4-06.1","MA-4-06.3"],"status":"planerad"},
+          {"id":"MA-4-06-04","typ":"ovning","titel":"Tiondelar och hundradelar","mal":["MA-4-06.1","MA-4-06.3"],"status":"planerad"},
+          {"id":"MA-4-06-05","typ":"teori","titel":"Decimaltal på tallinjen","mal":["MA-4-06.2"],"status":"planerad"},
+          {"id":"MA-4-06-06","typ":"ovning","titel":"Jämför och ordna decimaltal","mal":["MA-4-06.2"],"status":"planerad"},
+          {"id":"MA-4-06-07","typ":"teori","titel":"Plus och minus med decimaltal","mal":["MA-4-06.4"],"status":"planerad"},
+          {"id":"MA-4-06-08","typ":"ovning","titel":"Räkna med decimaltal i huvudet","mal":["MA-4-06.4"],"status":"planerad"},
+          {"id":"MA-4-06-09","typ":"ovning","titel":"Uppställning med decimaltal","mal":["MA-4-06.4"],"status":"planerad"},
+          {"id":"MA-4-06-10","typ":"teori","titel":"Decimaltal i vardagen: kronor och meter","mal":["MA-4-06.5"],"status":"planerad"},
+          {"id":"MA-4-06-11","typ":"ovning","titel":"Handla och mäta med decimaltal","mal":["MA-4-06.5"],"status":"planerad"},
+          {"id":"MA-4-06-12","typ":"laboration","titel":"Mät och skriv med decimaler","mal":["MA-4-06.5","MA-4-06.1"],"status":"planerad"},
+          {"id":"MA-4-06-13","typ":"sammanfattning","titel":"Decimaltal på en sida","mal":["MA-4-06.1","MA-4-06.2","MA-4-06.3","MA-4-06.4","MA-4-06.5"],"status":"planerad"},
+          {"id":"MA-4-06-14","typ":"diagnos","titel":"Diagnos: decimaltal","mal":["MA-4-06.1","MA-4-06.2","MA-4-06.3","MA-4-06.4","MA-4-06.5"],"status":"planerad"},
+          {"id":"MA-4-06-15","typ":"repetition","titel":"Repetition: decimaltal","mal":["MA-4-06.1","MA-4-06.2","MA-4-06.3","MA-4-06.4"],"status":"planerad"},
+          {"id":"MA-4-06-16","typ":"utmaning","titel":"Utmaning: decimaljakten","mal":["MA-4-06.1","MA-4-06.2","MA-4-06.4","MA-4-06.5"],"status":"planerad"}
+        ]
+      },
+      { "id": "MA-4-07", "titel": "Geometri: former, vinklar och symmetri", "termin": "vt", "veckor": 3,
+        "laroplan": ["MA.4-6.3.1","MA.4-6.3.2","MA.4-6.3.5"],
+        "forkunskaper": [],
+        "mal": [
+          {"id":"MA-4-07.1","text":"Jag kan namnge och beskriva månghörningar med orden sida, hörn, parallell och vinkelrät."},
+          {"id":"MA-4-07.2","text":"Jag kan känna igen räta, spetsiga och trubbiga vinklar."},
+          {"id":"MA-4-07.3","text":"Jag kan hitta symmetrilinjer och spegla en figur i en linje."},
+          {"id":"MA-4-07.4","text":"Jag kan rita rektanglar, kvadrater och trianglar med linjal efter en beskrivning."}
+        ],
+        "missuppfattningar": [
+          "En kvadrat är inte en rektangel.",
+          "En kvadrat som står på ett hörn är en annan figur.",
+          "En vinkel blir större när dess ben ritas längre.",
+          "Diagonalen i en rektangel är en symmetrilinje."
+        ],
+        "blad": [
+          {"id":"MA-4-07-01","typ":"teori","titel":"Månghörningar har namn","mal":["MA-4-07.1"],"status":"planerad"},
+          {"id":"MA-4-07-02","typ":"ovning","titel":"Sidor, hörn och namn","mal":["MA-4-07.1"],"status":"planerad"},
+          {"id":"MA-4-07-03","typ":"teori","titel":"Parallella och vinkelräta linjer","mal":["MA-4-07.1"],"status":"planerad"},
+          {"id":"MA-4-07-04","typ":"ovning","titel":"Fyrhörningarnas familj","mal":["MA-4-07.1"],"status":"planerad"},
+          {"id":"MA-4-07-05","typ":"teori","titel":"Vinklar: räta, spetsiga och trubbiga","mal":["MA-4-07.2"],"status":"planerad"},
+          {"id":"MA-4-07-06","typ":"ovning","titel":"Vinkeljakten","mal":["MA-4-07.2"],"status":"planerad"},
+          {"id":"MA-4-07-07","typ":"teori","titel":"Symmetri – som i en spegel","mal":["MA-4-07.3"],"status":"planerad"},
+          {"id":"MA-4-07-08","typ":"ovning","titel":"Spegla och hitta symmetrilinjer","mal":["MA-4-07.3"],"status":"planerad"},
+          {"id":"MA-4-07-09","typ":"laboration","titel":"Vik och klipp symmetri","mal":["MA-4-07.3"],"status":"planerad"},
+          {"id":"MA-4-07-10","typ":"teori","titel":"Rita exakt med linjal","mal":["MA-4-07.4"],"status":"planerad"},
+          {"id":"MA-4-07-11","typ":"ovning","titel":"Rita figurer efter beskrivning","mal":["MA-4-07.4"],"status":"planerad"},
+          {"id":"MA-4-07-12","typ":"sammanfattning","titel":"Former, vinklar och symmetri på en sida","mal":["MA-4-07.1","MA-4-07.2","MA-4-07.3","MA-4-07.4"],"status":"planerad"},
+          {"id":"MA-4-07-13","typ":"diagnos","titel":"Diagnos: former, vinklar och symmetri","mal":["MA-4-07.1","MA-4-07.2","MA-4-07.3","MA-4-07.4"],"status":"planerad"},
+          {"id":"MA-4-07-14","typ":"repetition","titel":"Repetition: former, vinklar och symmetri","mal":["MA-4-07.1","MA-4-07.2","MA-4-07.3"],"status":"planerad"},
+          {"id":"MA-4-07-15","typ":"utmaning","titel":"Utmaning: figurgåtor","mal":["MA-4-07.1","MA-4-07.2","MA-4-07.3","MA-4-07.4"],"status":"planerad"}
+        ]
+      },
+      { "id": "MA-4-08", "titel": "Mäta: längd, massa, volym och tid", "termin": "vt", "veckor": 3,
+        "laroplan": ["MA.4-6.3.2","MA.4-6.1.5","MA.4-6.1.8"],
+        "forkunskaper": ["MA-4-06"],
+        "mal": [
+          {"id":"MA-4-08.1","text":"Jag kan mäta och uppskatta längder och växla mellan mm, cm, dm, m och km."},
+          {"id":"MA-4-08.2","text":"Jag kan välja rätt enhet och växla mellan g, hg och kg och mellan ml, cl, dl och l."},
+          {"id":"MA-4-08.3","text":"Jag kan läsa digital tid och räkna ut hur lång tid något tar."},
+          {"id":"MA-4-08.4","text":"Jag kan uppskatta ett mått och bedöma om det är rimligt."}
+        ],
+        "missuppfattningar": [
+          "När man växlar till en mindre enhet blir talet mindre (2 m = 0,02 cm).",
+          "En timme har 100 minuter, så 1,5 timmar är 1 timme och 50 minuter.",
+          "1 kg är 100 g – hektot glöms bort eller blandas ihop med grammet.",
+          "Man mäter från linjalens kant i stället för från nollan."
+        ],
+        "blad": [
+          {"id":"MA-4-08-01","typ":"teori","titel":"Från millimeter till kilometer","mal":["MA-4-08.1"],"status":"planerad"},
+          {"id":"MA-4-08-02","typ":"ovning","titel":"Mät och rita längder","mal":["MA-4-08.1"],"status":"planerad"},
+          {"id":"MA-4-08-03","typ":"ovning","titel":"Växla längdenheter","mal":["MA-4-08.1"],"status":"planerad"},
+          {"id":"MA-4-08-04","typ":"teori","titel":"Gram, hekto och kilo","mal":["MA-4-08.2"],"status":"planerad"},
+          {"id":"MA-4-08-05","typ":"ovning","titel":"Väga och växla","mal":["MA-4-08.2"],"status":"planerad"},
+          {"id":"MA-4-08-06","typ":"teori","titel":"Liter, deciliter, centiliter och milliliter","mal":["MA-4-08.2"],"status":"planerad"},
+          {"id":"MA-4-08-07","typ":"ovning","titel":"Volym i köket","mal":["MA-4-08.2"],"status":"planerad"},
+          {"id":"MA-4-08-08","typ":"teori","titel":"Digital tid och tidsskillnad","mal":["MA-4-08.3"],"status":"planerad"},
+          {"id":"MA-4-08-09","typ":"ovning","titel":"Hur lång tid tar det?","mal":["MA-4-08.3"],"status":"planerad"},
+          {"id":"MA-4-08-10","typ":"teori","titel":"Rimligt eller orimligt?","mal":["MA-4-08.4"],"status":"planerad"},
+          {"id":"MA-4-08-11","typ":"ovning","titel":"Vilken enhet och hur mycket?","mal":["MA-4-08.4","MA-4-08.2"],"status":"planerad"},
+          {"id":"MA-4-08-12","typ":"laboration","titel":"Mätjakten","mal":["MA-4-08.1","MA-4-08.2","MA-4-08.4"],"status":"planerad"},
+          {"id":"MA-4-08-13","typ":"sammanfattning","titel":"Mäta på en sida","mal":["MA-4-08.1","MA-4-08.2","MA-4-08.3","MA-4-08.4"],"status":"planerad"},
+          {"id":"MA-4-08-14","typ":"diagnos","titel":"Diagnos: mäta","mal":["MA-4-08.1","MA-4-08.2","MA-4-08.3","MA-4-08.4"],"status":"planerad"},
+          {"id":"MA-4-08-15","typ":"repetition","titel":"Repetition: mäta","mal":["MA-4-08.1","MA-4-08.2","MA-4-08.3"],"status":"planerad"},
+          {"id":"MA-4-08-16","typ":"utmaning","titel":"Utmaning: mätmysterier","mal":["MA-4-08.1","MA-4-08.2","MA-4-08.3","MA-4-08.4"],"status":"planerad"}
+        ]
+      },
+      { "id": "MA-4-09", "titel": "Omkrets och area", "termin": "vt", "veckor": 3,
+        "laroplan": ["MA.4-6.3.3","MA.4-6.3.2","MA.4-6.3.1"],
+        "forkunskaper": ["MA-4-07","MA-4-04"],
+        "mal": [
+          {"id":"MA-4-09.1","text":"Jag kan räkna ut omkretsen av månghörningar, även när en sida inte är utskriven."},
+          {"id":"MA-4-09.2","text":"Jag kan förklara vad area är och bestämma arean genom att räkna rutor."},
+          {"id":"MA-4-09.3","text":"Jag kan räkna ut arean av en rektangel som längden gånger bredden och svara i cm² eller m²."},
+          {"id":"MA-4-09.4","text":"Jag kan skilja på omkrets och area och välja rätt i ett problem."}
+        ],
+        "missuppfattningar": [
+          "Omkrets och area är samma sak – båda säger hur stor figuren är.",
+          "Figurer med samma omkrets har alltid samma area.",
+          "Area anges i cm, precis som längd.",
+          "I en L-formad figur räknar man bara de sidor som har ett mått utskrivet."
+        ],
+        "blad": [
+          {"id":"MA-4-09-01","typ":"teori","titel":"Omkrets – hela vägen runt","mal":["MA-4-09.1"],"status":"planerad"},
+          {"id":"MA-4-09-02","typ":"ovning","titel":"Omkrets av månghörningar","mal":["MA-4-09.1"],"status":"planerad"},
+          {"id":"MA-4-09-03","typ":"ovning","titel":"Hitta den saknade sidan","mal":["MA-4-09.1"],"status":"planerad"},
+          {"id":"MA-4-09-04","typ":"teori","titel":"Area – hur stor yta?","mal":["MA-4-09.2"],"status":"planerad"},
+          {"id":"MA-4-09-05","typ":"ovning","titel":"Räkna rutor","mal":["MA-4-09.2"],"status":"planerad"},
+          {"id":"MA-4-09-06","typ":"teori","titel":"Rektangelns area: längden gånger bredden","mal":["MA-4-09.3"],"status":"planerad"},
+          {"id":"MA-4-09-07","typ":"ovning","titel":"Area av rektanglar","mal":["MA-4-09.3"],"status":"planerad"},
+          {"id":"MA-4-09-08","typ":"teori","titel":"Omkrets eller area?","mal":["MA-4-09.4"],"status":"planerad"},
+          {"id":"MA-4-09-09","typ":"ovning","titel":"Staket eller gräsmatta?","mal":["MA-4-09.4"],"status":"planerad"},
+          {"id":"MA-4-09-10","typ":"laboration","titel":"Samma omkrets – olika area","mal":["MA-4-09.4","MA-4-09.2"],"status":"planerad"},
+          {"id":"MA-4-09-11","typ":"sammanfattning","titel":"Omkrets och area på en sida","mal":["MA-4-09.1","MA-4-09.2","MA-4-09.3","MA-4-09.4"],"status":"planerad"},
+          {"id":"MA-4-09-12","typ":"diagnos","titel":"Diagnos: omkrets och area","mal":["MA-4-09.1","MA-4-09.2","MA-4-09.3","MA-4-09.4"],"status":"planerad"},
+          {"id":"MA-4-09-13","typ":"repetition","titel":"Repetition: omkrets och area","mal":["MA-4-09.1","MA-4-09.2","MA-4-09.3","MA-4-09.4"],"status":"planerad"},
+          {"id":"MA-4-09-14","typ":"utmaning","titel":"Utmaning: trädgårdsarkitekten","mal":["MA-4-09.1","MA-4-09.3","MA-4-09.4"],"status":"planerad"}
+        ]
+      },
+      { "id": "MA-4-10", "titel": "Tabeller, diagram och temperatur", "termin": "vt", "veckor": 2,
+        "laroplan": ["MA.4-6.4.3","MA.4-6.1.1"],
+        "forkunskaper": ["MA-4-01"],
+        "mal": [
+          {"id":"MA-4-10.1","text":"Jag kan läsa av tabeller och stapeldiagram, även när axeln har steg om 2, 5 eller 10."},
+          {"id":"MA-4-10.2","text":"Jag kan göra en egen undersökning och visa resultatet i en tabell och ett stapeldiagram."},
+          {"id":"MA-4-10.3","text":"Jag kan läsa av en termometer och förklara vad tal under noll betyder."}
+        ],
+        "missuppfattningar": [
+          "Varje streck på axeln är alltid värt 1.",
+          "−8 °C är varmare än −3 °C eftersom 8 är större än 3.",
+          "Från −2 °C till 3 °C är skillnaden 1 grad.",
+          "Staplarna kan vara olika breda och axeln behöver inte börja på noll."
+        ],
+        "blad": [
+          {"id":"MA-4-10-01","typ":"teori","titel":"Läs diagrammet rätt","mal":["MA-4-10.1"],"status":"planerad"},
+          {"id":"MA-4-10-02","typ":"ovning","titel":"Stapeldiagram","mal":["MA-4-10.1"],"status":"planerad"},
+          {"id":"MA-4-10-03","typ":"ovning","titel":"Tabeller: läs och jämför","mal":["MA-4-10.1"],"status":"planerad"},
+          {"id":"MA-4-10-04","typ":"teori","titel":"Från fråga till diagram","mal":["MA-4-10.2"],"status":"planerad"},
+          {"id":"MA-4-10-05","typ":"laboration","titel":"Klassens undersökning","mal":["MA-4-10.2"],"status":"planerad"},
+          {"id":"MA-4-10-06","typ":"ovning","titel":"Rita ett stapeldiagram","mal":["MA-4-10.2"],"status":"planerad"},
+          {"id":"MA-4-10-07","typ":"teori","titel":"Under noll – termometern","mal":["MA-4-10.3"],"status":"planerad"},
+          {"id":"MA-4-10-08","typ":"ovning","titel":"Plusgrader och minusgrader","mal":["MA-4-10.3"],"status":"planerad"},
+          {"id":"MA-4-10-09","typ":"sammanfattning","titel":"Tabeller, diagram och temperatur på en sida","mal":["MA-4-10.1","MA-4-10.2","MA-4-10.3"],"status":"planerad"},
+          {"id":"MA-4-10-10","typ":"diagnos","titel":"Diagnos: tabeller, diagram och temperatur","mal":["MA-4-10.1","MA-4-10.2","MA-4-10.3"],"status":"planerad"},
+          {"id":"MA-4-10-11","typ":"repetition","titel":"Repetition: diagram och temperatur","mal":["MA-4-10.1","MA-4-10.3"],"status":"planerad"},
+          {"id":"MA-4-10-12","typ":"utmaning","titel":"Utmaning: väderstationen","mal":["MA-4-10.1","MA-4-10.2","MA-4-10.3"],"status":"planerad"}
+        ]
+      },
+      { "id": "MA-4-11", "titel": "Mönster och likheter", "termin": "vt", "veckor": 2,
+        "laroplan": ["MA.4-6.2.4","MA.4-6.2.1","MA.4-6.2.2"],
+        "forkunskaper": ["MA-4-04"],
+        "mal": [
+          {"id":"MA-4-11.1","text":"Jag kan hitta regeln i en talföljd och fortsätta den."},
+          {"id":"MA-4-11.2","text":"Jag kan beskriva och fortsätta ett geometriskt mönster och räkna ut hur många det blir i en senare figur."},
+          {"id":"MA-4-11.3","text":"Jag kan förklara vad likhetstecknet betyder och hitta det tal som saknas i en likhet."}
+        ],
+        "missuppfattningar": [
+          "Likhetstecknet betyder \"nu kommer svaret\", så 8 + 4 = □ + 5 ger 12 i rutan.",
+          "En talföljd ökar alltid med lika mycket varje gång.",
+          "Figur 10 har dubbelt så många delar som figur 5."
+        ],
+        "blad": [
+          {"id":"MA-4-11-01","typ":"teori","titel":"Vad är regeln?","mal":["MA-4-11.1"],"status":"planerad"},
+          {"id":"MA-4-11-02","typ":"ovning","titel":"Talföljder","mal":["MA-4-11.1"],"status":"planerad"},
+          {"id":"MA-4-11-03","typ":"teori","titel":"Mönster som växer","mal":["MA-4-11.2"],"status":"planerad"},
+          {"id":"MA-4-11-04","typ":"ovning","titel":"Rita nästa figur – och räkna ut figur 10","mal":["MA-4-11.2"],"status":"planerad"},
+          {"id":"MA-4-11-05","typ":"teori","titel":"Likhetstecknet är en våg","mal":["MA-4-11.3"],"status":"planerad"},
+          {"id":"MA-4-11-06","typ":"ovning","titel":"Lika mycket på båda sidor","mal":["MA-4-11.3"],"status":"planerad"},
+          {"id":"MA-4-11-07","typ":"ovning","titel":"Hitta det okända talet","mal":["MA-4-11.3"],"status":"planerad"},
+          {"id":"MA-4-11-08","typ":"sammanfattning","titel":"Mönster och likheter på en sida","mal":["MA-4-11.1","MA-4-11.2","MA-4-11.3"],"status":"planerad"},
+          {"id":"MA-4-11-09","typ":"diagnos","titel":"Diagnos: mönster och likheter","mal":["MA-4-11.1","MA-4-11.2","MA-4-11.3"],"status":"planerad"},
+          {"id":"MA-4-11-10","typ":"repetition","titel":"Repetition: mönster och likheter","mal":["MA-4-11.1","MA-4-11.2","MA-4-11.3"],"status":"planerad"},
+          {"id":"MA-4-11-11","typ":"utmaning","titel":"Utmaning: mönsterdetektiven","mal":["MA-4-11.1","MA-4-11.2","MA-4-11.3"],"status":"planerad"}
+        ]
+      },
+      { "id": "MA-4-12", "titel": "Problemlösning och programmering", "termin": "vt", "veckor": 2,
+        "laroplan": ["MA.4-6.6.1","MA.4-6.6.2","MA.4-6.2.5","MA.4-6.1.8"],
+        "forkunskaper": ["MA-4-02","MA-4-04","MA-4-05"],
+        "mal": [
+          {"id":"MA-4-12.1","text":"Jag kan lösa ett problem i fyra steg: förstå, planera, räkna och kontrollera."},
+          {"id":"MA-4-12.2","text":"Jag kan använda strategierna rita en bild, pröva mig fram och göra en tabell."},
+          {"id":"MA-4-12.3","text":"Jag kan skriva en egen räknehändelse till en uträkning eller en bild."},
+          {"id":"MA-4-12.4","text":"Jag kan följa och skriva en instruktion steg för steg (en algoritm) och hitta felet i den."}
+        ],
+        "missuppfattningar": [
+          "Alla tal som står i texten ska användas i uträkningen.",
+          "Ett ord bestämmer räknesättet: \"mer\" betyder alltid plus.",
+          "Datorn förstår vad jag menar, även om instruktionen är otydlig.",
+          "Ordningen på stegen i en instruktion spelar ingen roll."
+        ],
+        "blad": [
+          {"id":"MA-4-12-01","typ":"teori","titel":"Fyra steg till lösningen","mal":["MA-4-12.1"],"status":"planerad"},
+          {"id":"MA-4-12-02","typ":"ovning","titel":"Lös i fyra steg","mal":["MA-4-12.1"],"status":"planerad"},
+          {"id":"MA-4-12-03","typ":"teori","titel":"Rita, pröva eller gör en tabell","mal":["MA-4-12.2"],"status":"planerad"},
+          {"id":"MA-4-12-04","typ":"ovning","titel":"Välj din strategi","mal":["MA-4-12.2"],"status":"planerad"},
+          {"id":"MA-4-12-05","typ":"teori","titel":"Vad är en bra mattefråga?","mal":["MA-4-12.3"],"status":"planerad"},
+          {"id":"MA-4-12-06","typ":"ovning","titel":"Skriv egna räknehändelser","mal":["MA-4-12.3"],"status":"planerad"},
+          {"id":"MA-4-12-07","typ":"teori","titel":"Algoritmer – instruktioner steg för steg","mal":["MA-4-12.4"],"status":"planerad"},
+          {"id":"MA-4-12-08","typ":"ovning","titel":"Styr roboten på rutnätet","mal":["MA-4-12.4"],"status":"planerad"},
+          {"id":"MA-4-12-09","typ":"ovning","titel":"Hitta buggen","mal":["MA-4-12.4"],"status":"planerad"},
+          {"id":"MA-4-12-10","typ":"laboration","titel":"Programmera en kompis","mal":["MA-4-12.4"],"status":"planerad"},
+          {"id":"MA-4-12-11","typ":"sammanfattning","titel":"Problemlösning och programmering på en sida","mal":["MA-4-12.1","MA-4-12.2","MA-4-12.3","MA-4-12.4"],"status":"planerad"},
+          {"id":"MA-4-12-12","typ":"diagnos","titel":"Diagnos: problemlösning och programmering","mal":["MA-4-12.1","MA-4-12.2","MA-4-12.3","MA-4-12.4"],"status":"planerad"},
+          {"id":"MA-4-12-13","typ":"repetition","titel":"Repetition: problemlösning och programmering","mal":["MA-4-12.1","MA-4-12.2","MA-4-12.4"],"status":"planerad"},
+          {"id":"MA-4-12-14","typ":"utmaning","titel":"Utmaning: kluringar och robotbanor","mal":["MA-4-12.1","MA-4-12.2","MA-4-12.4"],"status":"planerad"}
+        ]
+      }
+    ]
+  },
+  { "ak": "5",
+    "oversikt": "Eleven räknar säkert med större tal och med decimaltal, lär sig räkneordningen och bygger ut bråken med förlängning, blandad form och jämförelser. Nytt är negativa tal, procent, vinklar i grader, skala, koordinatsystem, lägesmått, sannolikhet och de första uttrycken med variabler.",
+    "milstolpar": [
+      "Efter åk 5 kan eleven läsa, jämföra och avrunda tal upp till en miljon och decimaltal med tre decimaler.",
+      "Efter åk 5 kan eleven räkna i rätt ordning med flera räknesätt och parenteser och kontrollera svar med överslag.",
+      "Efter åk 5 kan eleven multiplicera tvåsiffriga tal skriftligt, räkna kort division med flersiffriga tal och avgöra delbarhet med 2, 3, 5 och 10.",
+      "Efter åk 5 kan eleven addera, subtrahera och multiplicera decimaltal och flytta siffrorna rätt vid gånger och delat med 10, 100 och 1 000.",
+      "Efter åk 5 kan eleven förlänga och förkorta bråk, skriva bråk i blandad form och jämföra bråk med olika nämnare.",
+      "Efter åk 5 kan eleven placera negativa tal på tallinjen och räkna ut skillnader över noll.",
+      "Efter åk 5 kan eleven förklara procent som hundradelar, växla mellan enkla procent, bråk och decimaltal och räkna ut 50 %, 25 %, 10 % och 1 % av ett tal.",
+      "Efter åk 5 kan eleven mäta och rita vinklar med gradskiva, räkna ut arean av sammansatta figurer och använda skala.",
+      "Efter åk 5 kan eleven pricka in punkter i ett koordinatsystem, läsa och rita linjediagram och räkna ut medelvärde, median och typvärde.",
+      "Efter åk 5 kan eleven ange en chans som bråk, räkna antalet kombinationer i enkla fall, skriva uttryck med en variabel och använda upprepning i ett program."
+    ],
+    "enheter": [
+      { "id": "MA-5-01", "titel": "Räkna smart: stora tal, räkneregler och överslag", "termin": "ht", "veckor": 3,
+        "laroplan": ["MA.4-6.1.2","MA.4-6.1.6","MA.4-6.1.7","MA.4-6.1.8"],
+        "forkunskaper": ["MA-4-01","MA-4-02","MA-4-04"],
+        "mal": [
+          {"id":"MA-5-01.1","text":"Jag kan läsa, skriva, jämföra och avrunda tal upp till en miljon."},
+          {"id":"MA-5-01.2","text":"Jag kan räkna i rätt ordning när en uträkning har flera räknesätt och parenteser."},
+          {"id":"MA-5-01.3","text":"Jag kan använda räknelagarna för att räkna smart i huvudet: byta ordning, gruppera och dela upp."},
+          {"id":"MA-5-01.4","text":"Jag kan göra överslag med alla fyra räknesätten och bedöma om ett svar är rimligt – även miniräknarens."}
+        ],
+        "missuppfattningar": [
+          "Man räknar alltid från vänster till höger, så 2 + 3 · 4 = 20.",
+          "Miniräknaren har alltid rätt – även när jag har tryckt fel.",
+          "En miljon är tusen hundra, eller skrivs med fem nollor.",
+          "2 449 avrundat till tusental blir 3 000, eftersom man först avrundar till 2 450 och sedan till 2 500."
+        ],
+        "blad": [
+          {"id":"MA-5-01-01","typ":"teori","titel":"En miljon – hur mycket är det?","mal":["MA-5-01.1"],"status":"utkast"},
+          {"id":"MA-5-01-02","typ":"ovning","titel":"Tal upp till en miljon","mal":["MA-5-01.1"],"status":"utkast"},
+          {"id":"MA-5-01-03","typ":"teori","titel":"Vad räknar man först?","mal":["MA-5-01.2"],"status":"utkast"},
+          {"id":"MA-5-01-04","typ":"ovning","titel":"Räkneordning","mal":["MA-5-01.2"],"status":"utkast"},
+          {"id":"MA-5-01-05","typ":"ovning","titel":"Parenteser gör skillnad","mal":["MA-5-01.2"],"status":"utkast"},
+          {"id":"MA-5-01-06","typ":"teori","titel":"Räknelagar: byt ordning, gruppera, dela upp","mal":["MA-5-01.3"],"status":"utkast"},
+          {"id":"MA-5-01-07","typ":"ovning","titel":"Smart huvudräkning","mal":["MA-5-01.3"],"status":"utkast"},
+          {"id":"MA-5-01-08","typ":"teori","titel":"Överslag och miniräknare","mal":["MA-5-01.4"],"status":"utkast"},
+          {"id":"MA-5-01-09","typ":"ovning","titel":"Rimligt svar?","mal":["MA-5-01.4"],"status":"utkast"},
+          {"id":"MA-5-01-10","typ":"laboration","titel":"Miniräknarens fällor","mal":["MA-5-01.4","MA-5-01.2"],"status":"utkast"},
+          {"id":"MA-5-01-11","typ":"sammanfattning","titel":"Räkna smart på en sida","mal":["MA-5-01.1","MA-5-01.2","MA-5-01.3","MA-5-01.4"],"status":"utkast"},
+          {"id":"MA-5-01-12","typ":"diagnos","titel":"Diagnos: räkna smart","mal":["MA-5-01.1","MA-5-01.2","MA-5-01.3","MA-5-01.4"],"status":"utkast"},
+          {"id":"MA-5-01-13","typ":"repetition","titel":"Repetition: räkna smart","mal":["MA-5-01.1","MA-5-01.2","MA-5-01.3","MA-5-01.4"],"status":"utkast"},
+          {"id":"MA-5-01-14","typ":"utmaning","titel":"Utmaning: fyra fyror","mal":["MA-5-01.2","MA-5-01.3"],"status":"utkast"}
+        ]
+      },
+      { "id": "MA-5-02", "titel": "Multiplikation och division med större tal", "termin": "ht", "veckor": 4,
+        "laroplan": ["MA.4-6.1.6","MA.4-6.1.7","MA.4-6.1.8","MA.4-6.6.1"],
+        "forkunskaper": ["MA-4-04","MA-4-05","MA-5-01"],
+        "mal": [
+          {"id":"MA-5-02.1","text":"Jag kan multiplicera och dividera med 10, 100 och 1 000 och med hela tiotal och hundratal, till exempel 40 · 300 och 2 400 / 60."},
+          {"id":"MA-5-02.2","text":"Jag kan multiplicera två tvåsiffriga tal skriftligt."},
+          {"id":"MA-5-02.3","text":"Jag kan räkna kort division med flersiffriga tal, även när kvoten innehåller nollor."},
+          {"id":"MA-5-02.4","text":"Jag kan avgöra om ett tal är delbart med 2, 3, 5 och 10 och hitta faktorerna i ett tal."},
+          {"id":"MA-5-02.5","text":"Jag kan välja räknesätt och lösa problem i flera steg."}
+        ],
+        "missuppfattningar": [
+          "23 · 14 räknas som 20 · 10 + 3 · 4: bara tiotal gånger tiotal och ental gånger ental.",
+          "När man multiplicerar med tiotalssiffran i en uppställning glöms nollan på andra raden.",
+          "Nollan i kvoten försvinner (816 / 8 = 12).",
+          "Talet 1 är ett primtal."
+        ],
+        "blad": [
+          {"id":"MA-5-02-01","typ":"teori","titel":"Tiotal gånger hundratal","mal":["MA-5-02.1"],"status":"utkast"},
+          {"id":"MA-5-02-02","typ":"ovning","titel":"Multiplicera och dividera med 10, 100 och 1 000","mal":["MA-5-02.1"],"status":"utkast"},
+          {"id":"MA-5-02-03","typ":"teori","titel":"Tvåsiffrigt gånger tvåsiffrigt: rutmetoden","mal":["MA-5-02.2"],"status":"utkast"},
+          {"id":"MA-5-02-04","typ":"ovning","titel":"Rutmetoden","mal":["MA-5-02.2"],"status":"utkast"},
+          {"id":"MA-5-02-05","typ":"teori","titel":"Uppställning med två rader","mal":["MA-5-02.2"],"status":"utkast"},
+          {"id":"MA-5-02-06","typ":"ovning","titel":"Multiplikation med uppställning","mal":["MA-5-02.2"],"status":"utkast"},
+          {"id":"MA-5-02-07","typ":"teori","titel":"Kort division med större tal","mal":["MA-5-02.3"],"status":"utkast"},
+          {"id":"MA-5-02-08","typ":"ovning","titel":"Kort division","mal":["MA-5-02.3"],"status":"utkast"},
+          {"id":"MA-5-02-09","typ":"ovning","titel":"Nollor i kvoten","mal":["MA-5-02.3"],"status":"utkast"},
+          {"id":"MA-5-02-10","typ":"teori","titel":"Delbarhet, faktorer och primtal","mal":["MA-5-02.4"],"status":"utkast"},
+          {"id":"MA-5-02-11","typ":"ovning","titel":"Delbart eller inte?","mal":["MA-5-02.4"],"status":"utkast"},
+          {"id":"MA-5-02-12","typ":"laboration","titel":"Primtalsjakten","mal":["MA-5-02.4"],"status":"utkast"},
+          {"id":"MA-5-02-13","typ":"teori","titel":"Vilket räknesätt? Problem i flera steg","mal":["MA-5-02.5"],"status":"utkast"},
+          {"id":"MA-5-02-14","typ":"ovning","titel":"Klassresan – problem i flera steg","mal":["MA-5-02.5"],"status":"utkast"},
+          {"id":"MA-5-02-15","typ":"sammanfattning","titel":"Multiplikation och division på en sida","mal":["MA-5-02.1","MA-5-02.2","MA-5-02.3","MA-5-02.4","MA-5-02.5"],"status":"utkast"},
+          {"id":"MA-5-02-16","typ":"diagnos","titel":"Diagnos: multiplikation och division","mal":["MA-5-02.1","MA-5-02.2","MA-5-02.3","MA-5-02.4","MA-5-02.5"],"status":"utkast"},
+          {"id":"MA-5-02-17","typ":"repetition","titel":"Repetition: multiplikation och division","mal":["MA-5-02.1","MA-5-02.2","MA-5-02.3","MA-5-02.4"],"status":"utkast"},
+          {"id":"MA-5-02-18","typ":"utmaning","titel":"Utmaning: sifferjakten","mal":["MA-5-02.2","MA-5-02.3","MA-5-02.4","MA-5-02.5"],"status":"utkast"}
+        ]
+      },
+      { "id": "MA-5-03", "titel": "Decimaltal", "termin": "ht", "veckor": 4,
+        "laroplan": ["MA.4-6.1.2","MA.4-6.1.5","MA.4-6.1.7","MA.4-6.1.8"],
+        "forkunskaper": ["MA-4-06","MA-5-02"],
+        "mal": [
+          {"id":"MA-5-03.1","text":"Jag kan läsa, skriva, jämföra och avrunda decimaltal med upp till tre decimaler."},
+          {"id":"MA-5-03.2","text":"Jag kan addera och subtrahera decimaltal med olika antal decimaler."},
+          {"id":"MA-5-03.3","text":"Jag kan multiplicera och dividera decimaltal med 10, 100 och 1 000."},
+          {"id":"MA-5-03.4","text":"Jag kan multiplicera och dividera ett decimaltal med ett heltal."}
+        ],
+        "missuppfattningar": [
+          "Ett decimaltal med fler siffror är större (0,125 är större än 0,5).",
+          "Gånger 10 är att lägga till en nolla, så 2,5 · 10 = 2,50.",
+          "3 · 0,4 = 0,12: decimalerna räknas som ett eget heltal.",
+          "3,7 + 2 = 3,9: heltalet läggs till tiondelarna."
+        ],
+        "blad": [
+          {"id":"MA-5-03-01","typ":"teori","titel":"Tusendelar","mal":["MA-5-03.1"],"status":"planerad"},
+          {"id":"MA-5-03-02","typ":"ovning","titel":"Tiondelar, hundradelar och tusendelar","mal":["MA-5-03.1"],"status":"planerad"},
+          {"id":"MA-5-03-03","typ":"teori","titel":"Avrunda decimaltal","mal":["MA-5-03.1"],"status":"planerad"},
+          {"id":"MA-5-03-04","typ":"ovning","titel":"Jämför och avrunda decimaltal","mal":["MA-5-03.1"],"status":"planerad"},
+          {"id":"MA-5-03-05","typ":"teori","titel":"Plus och minus: kommat under kommat","mal":["MA-5-03.2"],"status":"planerad"},
+          {"id":"MA-5-03-06","typ":"ovning","titel":"Addera och subtrahera decimaltal","mal":["MA-5-03.2"],"status":"planerad"},
+          {"id":"MA-5-03-07","typ":"teori","titel":"Gånger och delat med 10, 100 och 1 000","mal":["MA-5-03.3"],"status":"planerad"},
+          {"id":"MA-5-03-08","typ":"ovning","titel":"Siffrorna flyttar","mal":["MA-5-03.3"],"status":"planerad"},
+          {"id":"MA-5-03-09","typ":"teori","titel":"Decimaltal gånger heltal","mal":["MA-5-03.4"],"status":"planerad"},
+          {"id":"MA-5-03-10","typ":"ovning","titel":"Multiplicera decimaltal med heltal","mal":["MA-5-03.4"],"status":"planerad"},
+          {"id":"MA-5-03-11","typ":"teori","titel":"Dela ett decimaltal","mal":["MA-5-03.4"],"status":"planerad"},
+          {"id":"MA-5-03-12","typ":"ovning","titel":"Dividera decimaltal med heltal","mal":["MA-5-03.4"],"status":"planerad"},
+          {"id":"MA-5-03-13","typ":"ovning","titel":"Problemlösning: friidrottsdagen","mal":["MA-5-03.1","MA-5-03.2","MA-5-03.4"],"status":"planerad"},
+          {"id":"MA-5-03-14","typ":"sammanfattning","titel":"Decimaltal på en sida","mal":["MA-5-03.1","MA-5-03.2","MA-5-03.3","MA-5-03.4"],"status":"planerad"},
+          {"id":"MA-5-03-15","typ":"diagnos","titel":"Diagnos: decimaltal","mal":["MA-5-03.1","MA-5-03.2","MA-5-03.3","MA-5-03.4"],"status":"planerad"},
+          {"id":"MA-5-03-16","typ":"repetition","titel":"Repetition: decimaltal","mal":["MA-5-03.1","MA-5-03.2","MA-5-03.3","MA-5-03.4"],"status":"planerad"},
+          {"id":"MA-5-03-17","typ":"utmaning","titel":"Utmaning: decimalpussel","mal":["MA-5-03.1","MA-5-03.2","MA-5-03.3","MA-5-03.4"],"status":"planerad"}
+        ]
+      },
+      { "id": "MA-5-04", "titel": "Bråk: lika värda bråk och blandad form", "termin": "ht", "veckor": 4,
+        "laroplan": ["MA.4-6.1.1","MA.4-6.1.5","MA.4-6.1.7"],
+        "forkunskaper": ["MA-4-03"],
+        "mal": [
+          {"id":"MA-5-04.1","text":"Jag kan förlänga och förkorta bråk och se när två bråk är lika mycket värda."},
+          {"id":"MA-5-04.2","text":"Jag kan skriva bråk som är större än 1 i blandad form och i bråkform."},
+          {"id":"MA-5-04.3","text":"Jag kan jämföra och storleksordna bråk med olika nämnare."},
+          {"id":"MA-5-04.4","text":"Jag kan addera och subtrahera bråk med samma nämnare, även i blandad form."},
+          {"id":"MA-5-04.5","text":"Jag kan räkna ut en del av ett antal och hela antalet när jag vet hur stor en del är."}
+        ],
+        "missuppfattningar": [
+          "När man förlänger ett bråk blir det större.",
+          "1/2 + 1/3 = 2/5: man adderar täljare för sig och nämnare för sig.",
+          "3/2 finns inte – man kan inte ta tre av två delar.",
+          "Bråket med störst nämnare är alltid störst – eller alltid minst."
+        ],
+        "blad": [
+          {"id":"MA-5-04-01","typ":"teori","titel":"Samma del – olika namn","mal":["MA-5-04.1"],"status":"planerad"},
+          {"id":"MA-5-04-02","typ":"ovning","titel":"Förläng bråk","mal":["MA-5-04.1"],"status":"planerad"},
+          {"id":"MA-5-04-03","typ":"ovning","titel":"Förkorta bråk","mal":["MA-5-04.1"],"status":"planerad"},
+          {"id":"MA-5-04-04","typ":"teori","titel":"Mer än en hel: blandad form","mal":["MA-5-04.2"],"status":"planerad"},
+          {"id":"MA-5-04-05","typ":"ovning","titel":"Blandad form och bråkform","mal":["MA-5-04.2"],"status":"planerad"},
+          {"id":"MA-5-04-06","typ":"teori","titel":"Jämför bråk med olika nämnare","mal":["MA-5-04.3"],"status":"planerad"},
+          {"id":"MA-5-04-07","typ":"ovning","titel":"Störst, minst och mittemellan","mal":["MA-5-04.3"],"status":"planerad"},
+          {"id":"MA-5-04-08","typ":"teori","titel":"Addera och subtrahera bråk","mal":["MA-5-04.4"],"status":"planerad"},
+          {"id":"MA-5-04-09","typ":"ovning","titel":"Plus och minus med bråk","mal":["MA-5-04.4"],"status":"planerad"},
+          {"id":"MA-5-04-10","typ":"teori","titel":"Del av antal – framlänges och baklänges","mal":["MA-5-04.5"],"status":"planerad"},
+          {"id":"MA-5-04-11","typ":"ovning","titel":"Hur många är det?","mal":["MA-5-04.5"],"status":"planerad"},
+          {"id":"MA-5-04-12","typ":"laboration","titel":"Bygg en bråkmur","mal":["MA-5-04.1","MA-5-04.3"],"status":"planerad"},
+          {"id":"MA-5-04-13","typ":"sammanfattning","titel":"Bråk på en sida","mal":["MA-5-04.1","MA-5-04.2","MA-5-04.3","MA-5-04.4","MA-5-04.5"],"status":"planerad"},
+          {"id":"MA-5-04-14","typ":"diagnos","titel":"Diagnos: bråk","mal":["MA-5-04.1","MA-5-04.2","MA-5-04.3","MA-5-04.4","MA-5-04.5"],"status":"planerad"},
+          {"id":"MA-5-04-15","typ":"repetition","titel":"Repetition: bråk","mal":["MA-5-04.1","MA-5-04.2","MA-5-04.3","MA-5-04.4","MA-5-04.5"],"status":"planerad"},
+          {"id":"MA-5-04-16","typ":"utmaning","titel":"Utmaning: bråkmästaren","mal":["MA-5-04.1","MA-5-04.2","MA-5-04.3","MA-5-04.4","MA-5-04.5"],"status":"planerad"}
+        ]
+      },
+      { "id": "MA-5-05", "titel": "Negativa tal", "termin": "ht", "veckor": 2,
+        "laroplan": ["MA.4-6.1.1"],
+        "forkunskaper": ["MA-4-10"],
+        "mal": [
+          {"id":"MA-5-05.1","text":"Jag kan placera negativa tal på tallinjen och jämföra dem."},
+          {"id":"MA-5-05.2","text":"Jag kan räkna ut skillnader och förändringar som går över noll, till exempel i temperatur, skuld och höjd över havet."},
+          {"id":"MA-5-05.3","text":"Jag kan addera och subtrahera ett positivt tal när starttalet eller svaret är negativt, till exempel 3 − 5 och −2 + 6."}
+        ],
+        "missuppfattningar": [
+          "−7 är större än −3 eftersom 7 är större än 3.",
+          "3 − 5 går inte att räkna, eller blir 2.",
+          "Skillnaden mellan −4 och 3 är 1.",
+          "Minustecknet betyder alltid \"ta bort\" – aldrig att talet ligger under noll."
+        ],
+        "blad": [
+          {"id":"MA-5-05-01","typ":"teori","titel":"Tal på andra sidan nollan","mal":["MA-5-05.1"],"status":"planerad"},
+          {"id":"MA-5-05-02","typ":"ovning","titel":"Negativa tal på tallinjen","mal":["MA-5-05.1"],"status":"planerad"},
+          {"id":"MA-5-05-03","typ":"teori","titel":"Skillnader över noll","mal":["MA-5-05.2"],"status":"planerad"},
+          {"id":"MA-5-05-04","typ":"ovning","titel":"Temperatur, skuld och djup","mal":["MA-5-05.2"],"status":"planerad"},
+          {"id":"MA-5-05-05","typ":"teori","titel":"Hoppa på tallinjen: 3 − 5","mal":["MA-5-05.3"],"status":"planerad"},
+          {"id":"MA-5-05-06","typ":"ovning","titel":"Räkna med negativa tal","mal":["MA-5-05.3"],"status":"planerad"},
+          {"id":"MA-5-05-07","typ":"sammanfattning","titel":"Negativa tal på en sida","mal":["MA-5-05.1","MA-5-05.2","MA-5-05.3"],"status":"planerad"},
+          {"id":"MA-5-05-08","typ":"diagnos","titel":"Diagnos: negativa tal","mal":["MA-5-05.1","MA-5-05.2","MA-5-05.3"],"status":"planerad"},
+          {"id":"MA-5-05-09","typ":"repetition","titel":"Repetition: negativa tal","mal":["MA-5-05.1","MA-5-05.2","MA-5-05.3"],"status":"planerad"},
+          {"id":"MA-5-05-10","typ":"utmaning","titel":"Utmaning: hissen och ubåten","mal":["MA-5-05.1","MA-5-05.2","MA-5-05.3"],"status":"planerad"}
+        ]
+      },
+      { "id": "MA-5-06", "titel": "Procent", "termin": "vt", "veckor": 3,
+        "laroplan": ["MA.4-6.1.4","MA.4-6.5.1","MA.4-6.1.5"],
+        "forkunskaper": ["MA-5-03","MA-5-04"],
+        "mal": [
+          {"id":"MA-5-06.1","text":"Jag kan förklara att procent betyder hundradel och visa en procentsats i en hundraruta."},
+          {"id":"MA-5-06.2","text":"Jag kan växla mellan procent, bråk och decimaltal för enkla tal som 50 %, 25 %, 10 %, 1 %, 20 % och 75 %."},
+          {"id":"MA-5-06.3","text":"Jag kan räkna ut 50 %, 25 %, 10 % och 1 % av ett tal."},
+          {"id":"MA-5-06.4","text":"Jag kan lösa enkla problem med rea och andelar."}
+        ],
+        "missuppfattningar": [
+          "10 % av något är alltid 10.",
+          "25 % är samma som 1/25.",
+          "Två rabatter på 50 % efter varandra gör varan gratis.",
+          "20 % är alltid mer än 10 % – oavsett vad man räknar procenten av."
+        ],
+        "blad": [
+          {"id":"MA-5-06-01","typ":"teori","titel":"Procent betyder hundradel","mal":["MA-5-06.1"],"status":"planerad"},
+          {"id":"MA-5-06-02","typ":"ovning","titel":"Procent i hundrarutan","mal":["MA-5-06.1"],"status":"planerad"},
+          {"id":"MA-5-06-03","typ":"teori","titel":"Tre sätt att skriva samma del","mal":["MA-5-06.2"],"status":"planerad"},
+          {"id":"MA-5-06-04","typ":"ovning","titel":"Procent, bråk och decimaltal","mal":["MA-5-06.2"],"status":"planerad"},
+          {"id":"MA-5-06-05","typ":"teori","titel":"Hälften, en fjärdedel, en tiondel","mal":["MA-5-06.3"],"status":"planerad"},
+          {"id":"MA-5-06-06","typ":"ovning","titel":"Räkna ut procent av ett tal","mal":["MA-5-06.3"],"status":"planerad"},
+          {"id":"MA-5-06-07","typ":"ovning","titel":"10 % och 1 % som byggstenar","mal":["MA-5-06.3"],"status":"planerad"},
+          {"id":"MA-5-06-08","typ":"teori","titel":"Rea! Hur mycket billigare?","mal":["MA-5-06.4"],"status":"planerad"},
+          {"id":"MA-5-06-09","typ":"ovning","titel":"Rea och andelar","mal":["MA-5-06.4"],"status":"planerad"},
+          {"id":"MA-5-06-10","typ":"sammanfattning","titel":"Procent på en sida","mal":["MA-5-06.1","MA-5-06.2","MA-5-06.3","MA-5-06.4"],"status":"planerad"},
+          {"id":"MA-5-06-11","typ":"diagnos","titel":"Diagnos: procent","mal":["MA-5-06.1","MA-5-06.2","MA-5-06.3","MA-5-06.4"],"status":"planerad"},
+          {"id":"MA-5-06-12","typ":"repetition","titel":"Repetition: procent","mal":["MA-5-06.1","MA-5-06.2","MA-5-06.3","MA-5-06.4"],"status":"planerad"},
+          {"id":"MA-5-06-13","typ":"utmaning","titel":"Utmaning: procentklurigheter","mal":["MA-5-06.2","MA-5-06.3","MA-5-06.4"],"status":"planerad"}
+        ]
+      },
+      { "id": "MA-5-07", "titel": "Vinklar och area", "termin": "vt", "veckor": 4,
+        "laroplan": ["MA.4-6.3.1","MA.4-6.3.2","MA.4-6.3.3"],
+        "forkunskaper": ["MA-4-07","MA-4-09"],
+        "mal": [
+          {"id":"MA-5-07.1","text":"Jag kan mäta och rita vinklar med gradskiva och uppskatta hur stor en vinkel är."},
+          {"id":"MA-5-07.2","text":"Jag kan beskriva och sortera trianglar och fyrhörningar efter sidor och vinklar."},
+          {"id":"MA-5-07.3","text":"Jag kan räkna ut arean av rektanglar och av figurer som är sammansatta av rektanglar."},
+          {"id":"MA-5-07.4","text":"Jag kan välja och växla mellan areaenheterna mm², cm², dm² och m²."},
+          {"id":"MA-5-07.5","text":"Jag kan uppskatta arean av en oregelbunden figur med hjälp av ett rutnät."}
+        ],
+        "missuppfattningar": [
+          "Man läser av fel skala på gradskivan (70° i stället för 110°).",
+          "1 m² är 100 cm², eftersom 1 m är 100 cm.",
+          "Arean av en sammansatt figur får man genom att multiplicera alla mått som står utskrivna.",
+          "En triangel kan ha två räta vinklar."
+        ],
+        "blad": [
+          {"id":"MA-5-07-01","typ":"teori","titel":"Grader och gradskiva","mal":["MA-5-07.1"],"status":"planerad"},
+          {"id":"MA-5-07-02","typ":"ovning","titel":"Mät vinklar","mal":["MA-5-07.1"],"status":"planerad"},
+          {"id":"MA-5-07-03","typ":"ovning","titel":"Rita och uppskatta vinklar","mal":["MA-5-07.1"],"status":"planerad"},
+          {"id":"MA-5-07-04","typ":"teori","titel":"Trianglarnas och fyrhörningarnas namn","mal":["MA-5-07.2"],"status":"planerad"},
+          {"id":"MA-5-07-05","typ":"ovning","titel":"Sortera trianglar och fyrhörningar","mal":["MA-5-07.2"],"status":"planerad"},
+          {"id":"MA-5-07-06","typ":"teori","titel":"Area av sammansatta figurer","mal":["MA-5-07.3"],"status":"planerad"},
+          {"id":"MA-5-07-07","typ":"ovning","titel":"Dela upp eller ta bort","mal":["MA-5-07.3"],"status":"planerad"},
+          {"id":"MA-5-07-08","typ":"ovning","titel":"Planritningen","mal":["MA-5-07.3"],"status":"planerad"},
+          {"id":"MA-5-07-09","typ":"teori","titel":"Kvadratmeter, kvadratdecimeter och kvadratcentimeter","mal":["MA-5-07.4"],"status":"planerad"},
+          {"id":"MA-5-07-10","typ":"ovning","titel":"Växla areaenheter","mal":["MA-5-07.4"],"status":"planerad"},
+          {"id":"MA-5-07-11","typ":"teori","titel":"Uppskatta area med rutnät","mal":["MA-5-07.5"],"status":"planerad"},
+          {"id":"MA-5-07-12","typ":"ovning","titel":"Hur stor är sjön?","mal":["MA-5-07.5"],"status":"planerad"},
+          {"id":"MA-5-07-13","typ":"laboration","titel":"Mät klassrummets area","mal":["MA-5-07.3","MA-5-07.4"],"status":"planerad"},
+          {"id":"MA-5-07-14","typ":"sammanfattning","titel":"Vinklar och area på en sida","mal":["MA-5-07.1","MA-5-07.2","MA-5-07.3","MA-5-07.4","MA-5-07.5"],"status":"planerad"},
+          {"id":"MA-5-07-15","typ":"diagnos","titel":"Diagnos: vinklar och area","mal":["MA-5-07.1","MA-5-07.2","MA-5-07.3","MA-5-07.4","MA-5-07.5"],"status":"planerad"},
+          {"id":"MA-5-07-16","typ":"repetition","titel":"Repetition: vinklar och area","mal":["MA-5-07.1","MA-5-07.2","MA-5-07.3","MA-5-07.4"],"status":"planerad"},
+          {"id":"MA-5-07-17","typ":"utmaning","titel":"Utmaning: arkitektens uppdrag","mal":["MA-5-07.1","MA-5-07.3","MA-5-07.4","MA-5-07.5"],"status":"planerad"}
+        ]
+      },
+      { "id": "MA-5-08", "titel": "Skala", "termin": "vt", "veckor": 2,
+        "laroplan": ["MA.4-6.3.4","MA.4-6.3.2"],
+        "forkunskaper": ["MA-4-08","MA-5-02"],
+        "mal": [
+          {"id":"MA-5-08.1","text":"Jag kan förklara vad skalor som 1:100 och 2:1 betyder – förminskning och förstoring."},
+          {"id":"MA-5-08.2","text":"Jag kan räkna ut en verklig längd från en bild eller karta med hjälp av skalan."},
+          {"id":"MA-5-08.3","text":"Jag kan rita en förminskning eller förstoring i en given skala."}
+        ],
+        "missuppfattningar": [
+          "Skala 1:100 är en förstoring eftersom 100 är ett stort tal.",
+          "I skala 1:2 blir också arean hälften så stor.",
+          "1 cm på kartan i skala 1:10 000 är 10 000 m i verkligheten – enheterna blandas ihop."
+        ],
+        "blad": [
+          {"id":"MA-5-08-01","typ":"teori","titel":"Skala – större eller mindre än verkligheten","mal":["MA-5-08.1"],"status":"planerad"},
+          {"id":"MA-5-08-02","typ":"ovning","titel":"Förminskning eller förstoring?","mal":["MA-5-08.1"],"status":"planerad"},
+          {"id":"MA-5-08-03","typ":"teori","titel":"Från karta till verklighet","mal":["MA-5-08.2"],"status":"planerad"},
+          {"id":"MA-5-08-04","typ":"ovning","titel":"Hur långt är det i verkligheten?","mal":["MA-5-08.2"],"status":"planerad"},
+          {"id":"MA-5-08-05","typ":"teori","titel":"Rita i skala","mal":["MA-5-08.3"],"status":"planerad"},
+          {"id":"MA-5-08-06","typ":"ovning","titel":"Rita i skala 1:2 och 2:1","mal":["MA-5-08.3"],"status":"planerad"},
+          {"id":"MA-5-08-07","typ":"laboration","titel":"Rita ditt drömrum i skala 1:50","mal":["MA-5-08.3","MA-5-08.2"],"status":"planerad"},
+          {"id":"MA-5-08-08","typ":"sammanfattning","titel":"Skala på en sida","mal":["MA-5-08.1","MA-5-08.2","MA-5-08.3"],"status":"planerad"},
+          {"id":"MA-5-08-09","typ":"diagnos","titel":"Diagnos: skala","mal":["MA-5-08.1","MA-5-08.2","MA-5-08.3"],"status":"planerad"},
+          {"id":"MA-5-08-10","typ":"repetition","titel":"Repetition: skala","mal":["MA-5-08.1","MA-5-08.2","MA-5-08.3"],"status":"planerad"},
+          {"id":"MA-5-08-11","typ":"utmaning","titel":"Utmaning: kartläsarens uppdrag","mal":["MA-5-08.1","MA-5-08.2","MA-5-08.3"],"status":"planerad"}
+        ]
+      },
+      { "id": "MA-5-09", "titel": "Koordinatsystem och diagram", "termin": "vt", "veckor": 3,
+        "laroplan": ["MA.4-6.5.2","MA.4-6.4.3"],
+        "forkunskaper": ["MA-4-10"],
+        "mal": [
+          {"id":"MA-5-09.1","text":"Jag kan läsa av och pricka in punkter i ett koordinatsystem."},
+          {"id":"MA-5-09.2","text":"Jag kan läsa av och rita linjediagram och förklara vad linjens lutning berättar."},
+          {"id":"MA-5-09.3","text":"Jag kan välja en gradering på axlarna som passar mina värden."},
+          {"id":"MA-5-09.4","text":"Jag kan granska ett diagram och upptäcka när det ger en missvisande bild."}
+        ],
+        "missuppfattningar": [
+          "(3, 2) och (2, 3) är samma punkt.",
+          "Man räknar rutorna i stället för linjerna, eller börjar räkna på 1 i stället för 0.",
+          "Ett linjediagram passar till allt – även till favoritfrukter.",
+          "En stapel som ser dubbelt så hög ut visar alltid ett dubbelt så stort värde, även när axeln inte börjar på noll."
+        ],
+        "blad": [
+          {"id":"MA-5-09-01","typ":"teori","titel":"Koordinater – en adress för varje punkt","mal":["MA-5-09.1"],"status":"planerad"},
+          {"id":"MA-5-09-02","typ":"ovning","titel":"Pricka in och läs av punkter","mal":["MA-5-09.1"],"status":"planerad"},
+          {"id":"MA-5-09-03","typ":"ovning","titel":"Koordinatbilden","mal":["MA-5-09.1"],"status":"planerad"},
+          {"id":"MA-5-09-04","typ":"laboration","titel":"Sänka skepp i koordinatsystemet","mal":["MA-5-09.1"],"status":"planerad"},
+          {"id":"MA-5-09-05","typ":"teori","titel":"Linjediagram visar förändring","mal":["MA-5-09.2"],"status":"planerad"},
+          {"id":"MA-5-09-06","typ":"ovning","titel":"Läs av linjediagram","mal":["MA-5-09.2"],"status":"planerad"},
+          {"id":"MA-5-09-07","typ":"teori","titel":"Gradera axlarna","mal":["MA-5-09.3"],"status":"planerad"},
+          {"id":"MA-5-09-08","typ":"ovning","titel":"Rita linjediagram","mal":["MA-5-09.2","MA-5-09.3"],"status":"planerad"},
+          {"id":"MA-5-09-09","typ":"teori","titel":"Diagram som luras","mal":["MA-5-09.4"],"status":"planerad"},
+          {"id":"MA-5-09-10","typ":"ovning","titel":"Granska diagrammet","mal":["MA-5-09.4"],"status":"planerad"},
+          {"id":"MA-5-09-11","typ":"sammanfattning","titel":"Koordinatsystem och diagram på en sida","mal":["MA-5-09.1","MA-5-09.2","MA-5-09.3","MA-5-09.4"],"status":"planerad"},
+          {"id":"MA-5-09-12","typ":"diagnos","titel":"Diagnos: koordinatsystem och diagram","mal":["MA-5-09.1","MA-5-09.2","MA-5-09.3","MA-5-09.4"],"status":"planerad"},
+          {"id":"MA-5-09-13","typ":"repetition","titel":"Repetition: koordinatsystem och diagram","mal":["MA-5-09.1","MA-5-09.2","MA-5-09.3"],"status":"planerad"},
+          {"id":"MA-5-09-14","typ":"utmaning","titel":"Utmaning: skattkartan","mal":["MA-5-09.1","MA-5-09.2","MA-5-09.3","MA-5-09.4"],"status":"planerad"}
+        ]
+      },
+      { "id": "MA-5-10", "titel": "Lägesmått: medelvärde, median och typvärde", "termin": "vt", "veckor": 2,
+        "laroplan": ["MA.4-6.4.4","MA.4-6.4.3"],
+        "forkunskaper": ["MA-5-02","MA-5-03"],
+        "mal": [
+          {"id":"MA-5-10.1","text":"Jag kan räkna ut medelvärdet av några tal."},
+          {"id":"MA-5-10.2","text":"Jag kan hitta typvärdet och medianen i en undersökning."},
+          {"id":"MA-5-10.3","text":"Jag kan välja det lägesmått som beskriver en undersökning bäst och förklara varför."}
+        ],
+        "missuppfattningar": [
+          "Medianen är talet som står i mitten – utan att man först ordnar talen.",
+          "Medelvärdet måste vara ett av talen i undersökningen.",
+          "Typvärdet är det största talet, eller hur många gånger det vanligaste talet finns.",
+          "Medelvärdet beskriver alltid en grupp bäst, även när ett värde sticker ut."
+        ],
+        "blad": [
+          {"id":"MA-5-10-01","typ":"teori","titel":"Medelvärde – om alla fick lika","mal":["MA-5-10.1"],"status":"planerad"},
+          {"id":"MA-5-10-02","typ":"ovning","titel":"Räkna ut medelvärdet","mal":["MA-5-10.1"],"status":"planerad"},
+          {"id":"MA-5-10-03","typ":"teori","titel":"Typvärde och median","mal":["MA-5-10.2"],"status":"planerad"},
+          {"id":"MA-5-10-04","typ":"ovning","titel":"Vanligast och i mitten","mal":["MA-5-10.2"],"status":"planerad"},
+          {"id":"MA-5-10-05","typ":"teori","titel":"Vilket mått passar bäst?","mal":["MA-5-10.3"],"status":"planerad"},
+          {"id":"MA-5-10-06","typ":"ovning","titel":"Tre mått – en undersökning","mal":["MA-5-10.3"],"status":"planerad"},
+          {"id":"MA-5-10-07","typ":"laboration","titel":"Hur långt hoppar klassen?","mal":["MA-5-10.1","MA-5-10.2","MA-5-10.3"],"status":"planerad"},
+          {"id":"MA-5-10-08","typ":"sammanfattning","titel":"Lägesmått på en sida","mal":["MA-5-10.1","MA-5-10.2","MA-5-10.3"],"status":"planerad"},
+          {"id":"MA-5-10-09","typ":"diagnos","titel":"Diagnos: lägesmått","mal":["MA-5-10.1","MA-5-10.2","MA-5-10.3"],"status":"planerad"},
+          {"id":"MA-5-10-10","typ":"repetition","titel":"Repetition: lägesmått","mal":["MA-5-10.1","MA-5-10.2","MA-5-10.3"],"status":"planerad"},
+          {"id":"MA-5-10-11","typ":"utmaning","titel":"Utmaning: det hemliga talet","mal":["MA-5-10.1","MA-5-10.2","MA-5-10.3"],"status":"planerad"}
+        ]
+      },
+      { "id": "MA-5-11", "titel": "Sannolikhet och kombinatorik", "termin": "vt", "veckor": 2,
+        "laroplan": ["MA.4-6.4.1","MA.4-6.4.2"],
+        "forkunskaper": ["MA-5-04"],
+        "mal": [
+          {"id":"MA-5-11.1","text":"Jag kan beskriva en chans med ord och som bråk, till exempel 1 av 6."},
+          {"id":"MA-5-11.2","text":"Jag kan jämföra chanser i olika slumpförsök, till exempel med tärning, mynt och lyckohjul."},
+          {"id":"MA-5-11.3","text":"Jag kan ta reda på hur många kombinationer det finns med en lista, en tabell eller ett träddiagram."}
+        ],
+        "missuppfattningar": [
+          "Efter tre krona i rad är det klave som står på tur.",
+          "Sexan är svårast att slå med en tärning.",
+          "När det finns två utfall är chansen alltid 50/50.",
+          "3 tröjor och 4 byxor ger 3 + 4 = 7 kombinationer."
+        ],
+        "blad": [
+          {"id":"MA-5-11-01","typ":"teori","titel":"Slump och chans","mal":["MA-5-11.1"],"status":"planerad"},
+          {"id":"MA-5-11-02","typ":"ovning","titel":"Hur stor är chansen?","mal":["MA-5-11.1"],"status":"planerad"},
+          {"id":"MA-5-11-03","typ":"laboration","titel":"Kasta tärning 60 gånger","mal":["MA-5-11.1","MA-5-11.2"],"status":"planerad"},
+          {"id":"MA-5-11-04","typ":"teori","titel":"Jämför chanser","mal":["MA-5-11.2"],"status":"planerad"},
+          {"id":"MA-5-11-05","typ":"ovning","titel":"Vilket lyckohjul väljer du?","mal":["MA-5-11.2"],"status":"planerad"},
+          {"id":"MA-5-11-06","typ":"teori","titel":"Hur många sätt finns det?","mal":["MA-5-11.3"],"status":"planerad"},
+          {"id":"MA-5-11-07","typ":"ovning","titel":"Glassar, tröjor och koder","mal":["MA-5-11.3"],"status":"planerad"},
+          {"id":"MA-5-11-08","typ":"sammanfattning","titel":"Sannolikhet och kombinatorik på en sida","mal":["MA-5-11.1","MA-5-11.2","MA-5-11.3"],"status":"planerad"},
+          {"id":"MA-5-11-09","typ":"diagnos","titel":"Diagnos: sannolikhet och kombinatorik","mal":["MA-5-11.1","MA-5-11.2","MA-5-11.3"],"status":"planerad"},
+          {"id":"MA-5-11-10","typ":"repetition","titel":"Repetition: sannolikhet och kombinatorik","mal":["MA-5-11.1","MA-5-11.2","MA-5-11.3"],"status":"planerad"},
+          {"id":"MA-5-11-11","typ":"utmaning","titel":"Utmaning: rättvist spel?","mal":["MA-5-11.1","MA-5-11.2","MA-5-11.3"],"status":"planerad"}
+        ]
+      },
+      { "id": "MA-5-12", "titel": "Mönster, uttryck och programmering", "termin": "vt", "veckor": 3,
+        "laroplan": ["MA.4-6.2.4","MA.4-6.2.2","MA.4-6.2.1","MA.4-6.2.3","MA.4-6.2.5"],
+        "forkunskaper": ["MA-4-11","MA-4-12"],
+        "mal": [
+          {"id":"MA-5-12.1","text":"Jag kan beskriva ett mönster med en regel som fungerar för vilken figur som helst."},
+          {"id":"MA-5-12.2","text":"Jag kan skriva och räkna ut enkla uttryck med en variabel, till exempel 3 · x + 2."},
+          {"id":"MA-5-12.3","text":"Jag kan lösa enkla ekvationer genom att pröva och genom att tänka baklänges."},
+          {"id":"MA-5-12.4","text":"Jag kan använda upprepning (en loop) i ett program och förutsäga vad programmet gör."}
+        ],
+        "missuppfattningar": [
+          "Bokstaven är en förkortning: 3a betyder tre äpplen.",
+          "3x betyder 3 + x, eller ett tal som börjar på 3.",
+          "x är alltid samma tal i alla uppgifter.",
+          "I \"upprepa 4 gånger: gå fram, sväng\" upprepas bara det första steget."
+        ],
+        "blad": [
+          {"id":"MA-5-12-01","typ":"teori","titel":"Från figur till regel","mal":["MA-5-12.1"],"status":"planerad"},
+          {"id":"MA-5-12-02","typ":"ovning","titel":"Mönster med regel","mal":["MA-5-12.1"],"status":"planerad"},
+          {"id":"MA-5-12-03","typ":"teori","titel":"Variabel – ett tal som kan variera","mal":["MA-5-12.2"],"status":"planerad"},
+          {"id":"MA-5-12-04","typ":"ovning","titel":"Skriv uttryck","mal":["MA-5-12.2"],"status":"planerad"},
+          {"id":"MA-5-12-05","typ":"ovning","titel":"Räkna ut uttryckets värde","mal":["MA-5-12.2"],"status":"planerad"},
+          {"id":"MA-5-12-06","typ":"teori","titel":"Ekvationer: vilket tal gömmer sig?","mal":["MA-5-12.3"],"status":"planerad"},
+          {"id":"MA-5-12-07","typ":"ovning","titel":"Lös ekvationer","mal":["MA-5-12.3"],"status":"planerad"},
+          {"id":"MA-5-12-08","typ":"teori","titel":"Upprepa – loopar i program","mal":["MA-5-12.4"],"status":"planerad"},
+          {"id":"MA-5-12-09","typ":"ovning","titel":"Vad ritar programmet?","mal":["MA-5-12.4"],"status":"planerad"},
+          {"id":"MA-5-12-10","typ":"laboration","titel":"Programmera mönster på rutpapper","mal":["MA-5-12.4","MA-5-12.1"],"status":"planerad"},
+          {"id":"MA-5-12-11","typ":"sammanfattning","titel":"Mönster, uttryck och programmering på en sida","mal":["MA-5-12.1","MA-5-12.2","MA-5-12.3","MA-5-12.4"],"status":"planerad"},
+          {"id":"MA-5-12-12","typ":"diagnos","titel":"Diagnos: mönster, uttryck och programmering","mal":["MA-5-12.1","MA-5-12.2","MA-5-12.3","MA-5-12.4"],"status":"planerad"},
+          {"id":"MA-5-12-13","typ":"repetition","titel":"Repetition: mönster, uttryck och programmering","mal":["MA-5-12.1","MA-5-12.2","MA-5-12.3","MA-5-12.4"],"status":"planerad"},
+          {"id":"MA-5-12-14","typ":"utmaning","titel":"Utmaning: kodknäckaren","mal":["MA-5-12.1","MA-5-12.2","MA-5-12.3","MA-5-12.4"],"status":"planerad"}
+        ]
+      }
+    ]
+  },
+  { "ak": "6",
+    "oversikt": "Året knyter ihop mellanstadiets matematik inför betyget i åk 6: bråk, decimaltal och procent blir tre sätt att skriva samma tal, algebra får uttryck, ekvationer och formler, geometrin växer till trianglar, parallellogrammer och volym, och proportionella samband ritas som grafer. Året slutar med problemlösning, resonemang och en stor repetition av åk 4–6.",
+    "milstolpar": [
+      "Begrepp (bedöms i slutet av åk 6): Eleven använder och beskriver begrepp och samband mellan begrepp inom taluppfattning, algebra, geometri, sannolikhet och statistik samt samband och förändring – till exempel hur bråk, decimaltal och procent hör ihop, vad en variabel är och hur area och volym skiljer sig från omkrets – med tillfredsställande säkerhet.",
+      "Metoder, tal (bedöms i slutet av åk 6): Eleven väljer och använder i huvudsak fungerande metoder för att räkna med naturliga tal, negativa tal och enkla tal i bråk-, decimal- och procentform, i huvudet, skriftligt och med överslag.",
+      "Metoder, algebra och samband (bedöms i slutet av åk 6): Eleven tecknar och löser enkla ekvationer, beskriver mönster med en formel, räknar med proportionella samband och ritar och läser av deras grafer i ett koordinatsystem.",
+      "Metoder, geometri (bedöms i slutet av åk 6): Eleven bestämmer omkrets och area av rektanglar, parallellogrammer, trianglar och sammansatta figurer, räknar ut volymen av rätblock, mäter och beräknar vinklar, byter enheter och räknar med skala.",
+      "Metoder, sannolikhet och statistik (bedöms i slutet av åk 6): Eleven tolkar och ritar tabeller och diagram, räknar ut medelvärde, median och typvärde, anger sannolikheter och bestämmer antalet kombinationer i konkreta situationer.",
+      "Problemlösning (bedöms i slutet av åk 6): Eleven löser enkla problem i elevnära situationer, bidrar till förslag på ett annat sätt att lösa dem och värderar om resultatet är rimligt.",
+      "Resonemang (bedöms i slutet av åk 6): Eleven för och följer matematiska resonemang genom att framföra och bemöta påståenden med enkla matematiska argument.",
+      "Kommunikation (bedöms i slutet av åk 6): Eleven redogör för och samtalar om tillvägagångssätt på ett i huvudsak fungerande sätt och använder då symboler, bilder, tabeller, diagram och andra matematiska uttrycksformer.",
+      "Programmering och talsystem (centralt innehåll som ska ha behandlats i slutet av åk 6): Eleven följer, skriver och felsöker algoritmer med upprepning och villkor och kan jämföra vårt positionssystem med historiska talsystem och det binära."
+    ],
+    "enheter": [
+      { "id": "MA-6-01", "titel": "Tal och talsystem", "termin": "ht", "veckor": 3,
+        "laroplan": ["MA.4-6.1.1","MA.4-6.1.2","MA.4-6.1.3","MA.4-6.1.6"],
+        "forkunskaper": ["MA-5-01","MA-5-03","MA-5-05"],
+        "mal": [
+          {"id":"MA-6-01.1","text":"Jag kan förklara hur positionssystemet fungerar för stora tal och decimaltal och skriva tal i utvecklad form."},
+          {"id":"MA-6-01.2","text":"Jag kan jämföra, addera och subtrahera med negativa tal med hjälp av tallinjen."},
+          {"id":"MA-6-01.3","text":"Jag kan beskriva några talsystem från historien och jämföra dem med vårt."},
+          {"id":"MA-6-01.4","text":"Jag kan skriva tal i det binära talsystemet och förklara varför datorer använder det."}
+        ],
+        "missuppfattningar": [
+          "Det binära talet 10 betyder tio.",
+          "Romerska siffror har platsvärde precis som våra siffror.",
+          "−5 + 3 = −8: man lägger ihop siffrorna och behåller minustecknet.",
+          "Nollan är bara \"ingenting\" och behövs egentligen inte för att skriva tal."
+        ],
+        "blad": [
+          {"id":"MA-6-01-01","typ":"teori","titel":"Tio siffror räcker till alla tal","mal":["MA-6-01.1"],"status":"utkast"},
+          {"id":"MA-6-01-02","typ":"ovning","titel":"Utvecklad form: från miljoner till tusendelar","mal":["MA-6-01.1"],"status":"utkast"},
+          {"id":"MA-6-01-03","typ":"teori","titel":"Räkna över nollan","mal":["MA-6-01.2"],"status":"utkast"},
+          {"id":"MA-6-01-04","typ":"ovning","titel":"Negativa tal i addition och subtraktion","mal":["MA-6-01.2"],"status":"utkast"},
+          {"id":"MA-6-01-05","typ":"teori","titel":"Tal utan nolla: Egypten och Rom","mal":["MA-6-01.3"],"status":"utkast"},
+          {"id":"MA-6-01-06","typ":"teori","titel":"Andra baser: Babylon och mayafolket","mal":["MA-6-01.3"],"status":"utkast"},
+          {"id":"MA-6-01-07","typ":"ovning","titel":"Talsystem från fyra kulturer","mal":["MA-6-01.3"],"status":"utkast"},
+          {"id":"MA-6-01-08","typ":"teori","titel":"Ettor och nollor – det binära talsystemet","mal":["MA-6-01.4"],"status":"utkast"},
+          {"id":"MA-6-01-09","typ":"ovning","titel":"Binära tal","mal":["MA-6-01.4"],"status":"utkast"},
+          {"id":"MA-6-01-10","typ":"laboration","titel":"Trolla med binära kort","mal":["MA-6-01.4"],"status":"utkast"},
+          {"id":"MA-6-01-11","typ":"sammanfattning","titel":"Tal och talsystem på en sida","mal":["MA-6-01.1","MA-6-01.2","MA-6-01.3","MA-6-01.4"],"status":"utkast"},
+          {"id":"MA-6-01-12","typ":"diagnos","titel":"Diagnos: tal och talsystem","mal":["MA-6-01.1","MA-6-01.2","MA-6-01.3","MA-6-01.4"],"status":"utkast"},
+          {"id":"MA-6-01-13","typ":"repetition","titel":"Repetition: tal och talsystem","mal":["MA-6-01.1","MA-6-01.2","MA-6-01.4"],"status":"utkast"},
+          {"id":"MA-6-01-14","typ":"utmaning","titel":"Utmaning: hemliga talsystem","mal":["MA-6-01.1","MA-6-01.3","MA-6-01.4"],"status":"utkast"}
+        ]
+      },
+      { "id": "MA-6-02", "titel": "Räkna med bråk och decimaltal", "termin": "ht", "veckor": 4,
+        "laroplan": ["MA.4-6.1.1","MA.4-6.1.5","MA.4-6.1.7","MA.4-6.1.8"],
+        "forkunskaper": ["MA-5-03","MA-5-04"],
+        "mal": [
+          {"id":"MA-6-02.1","text":"Jag kan addera och subtrahera bråk med olika nämnare genom att göra dem liknämniga."},
+          {"id":"MA-6-02.2","text":"Jag kan multiplicera ett bråk med ett heltal och räkna ut en bråkdel av ett tal."},
+          {"id":"MA-6-02.3","text":"Jag kan växla mellan bråkform och decimalform."},
+          {"id":"MA-6-02.4","text":"Jag kan multiplicera två decimaltal och förutsäga hur stort svaret blir."},
+          {"id":"MA-6-02.5","text":"Jag kan dividera så att svaret får decimaler och dividera med enkla decimaltal som 0,1 och 0,5."}
+        ],
+        "missuppfattningar": [
+          "Multiplikation gör alltid talet större och division gör det alltid mindre.",
+          "1/2 + 1/3 = 2/5.",
+          "0,3 · 0,2 = 0,6.",
+          "1/3 är exakt 0,3."
+        ],
+        "blad": [
+          {"id":"MA-6-02-01","typ":"teori","titel":"Olika nämnare – gör bitarna lika stora","mal":["MA-6-02.1"],"status":"utkast"},
+          {"id":"MA-6-02-02","typ":"ovning","titel":"Gör bråken liknämniga","mal":["MA-6-02.1"],"status":"utkast"},
+          {"id":"MA-6-02-03","typ":"ovning","titel":"Addera och subtrahera bråk med olika nämnare","mal":["MA-6-02.1"],"status":"utkast"},
+          {"id":"MA-6-02-04","typ":"teori","titel":"Bråk gånger heltal","mal":["MA-6-02.2"],"status":"utkast"},
+          {"id":"MA-6-02-05","typ":"ovning","titel":"Bråkdel av ett tal","mal":["MA-6-02.2"],"status":"utkast"},
+          {"id":"MA-6-02-06","typ":"teori","titel":"Från bråk till decimaltal och tillbaka","mal":["MA-6-02.3"],"status":"utkast"},
+          {"id":"MA-6-02-07","typ":"ovning","titel":"Bråk och decimaltal – samma tal","mal":["MA-6-02.3"],"status":"utkast"},
+          {"id":"MA-6-02-08","typ":"teori","titel":"Decimaltal gånger decimaltal","mal":["MA-6-02.4"],"status":"utkast"},
+          {"id":"MA-6-02-09","typ":"ovning","titel":"Multiplicera decimaltal","mal":["MA-6-02.4"],"status":"utkast"},
+          {"id":"MA-6-02-10","typ":"teori","titel":"Dela så att det blir decimaler","mal":["MA-6-02.5"],"status":"utkast"},
+          {"id":"MA-6-02-11","typ":"ovning","titel":"Division med decimaler i svaret","mal":["MA-6-02.5"],"status":"utkast"},
+          {"id":"MA-6-02-12","typ":"teori","titel":"Dela med 0,1 och 0,5 – varför blir det större?","mal":["MA-6-02.5"],"status":"utkast"},
+          {"id":"MA-6-02-13","typ":"ovning","titel":"Större eller mindre än starttalet?","mal":["MA-6-02.4","MA-6-02.5"],"status":"utkast"},
+          {"id":"MA-6-02-14","typ":"ovning","titel":"Problemlösning: receptet","mal":["MA-6-02.2","MA-6-02.3","MA-6-02.4"],"status":"utkast"},
+          {"id":"MA-6-02-15","typ":"sammanfattning","titel":"Bråk och decimaltal på en sida","mal":["MA-6-02.1","MA-6-02.2","MA-6-02.3","MA-6-02.4","MA-6-02.5"],"status":"utkast"},
+          {"id":"MA-6-02-16","typ":"diagnos","titel":"Diagnos: räkna med bråk och decimaltal","mal":["MA-6-02.1","MA-6-02.2","MA-6-02.3","MA-6-02.4","MA-6-02.5"],"status":"utkast"},
+          {"id":"MA-6-02-17","typ":"repetition","titel":"Repetition: räkna med bråk och decimaltal","mal":["MA-6-02.1","MA-6-02.2","MA-6-02.3","MA-6-02.4","MA-6-02.5"],"status":"utkast"},
+          {"id":"MA-6-02-18","typ":"utmaning","titel":"Utmaning: bråk- och decimalgåtor","mal":["MA-6-02.1","MA-6-02.2","MA-6-02.3","MA-6-02.4","MA-6-02.5"],"status":"utkast"}
+        ]
+      },
+      { "id": "MA-6-03", "titel": "Procent", "termin": "ht", "veckor": 3,
+        "laroplan": ["MA.4-6.1.4","MA.4-6.5.1","MA.4-6.1.5"],
+        "forkunskaper": ["MA-5-06","MA-6-02"],
+        "mal": [
+          {"id":"MA-6-03.1","text":"Jag kan växla säkert mellan procentform, bråkform och decimalform."},
+          {"id":"MA-6-03.2","text":"Jag kan räkna ut hur mycket en viss procent av något är, via 1 %, via 10 % eller med decimalform."},
+          {"id":"MA-6-03.3","text":"Jag kan räkna ut hur många procent en del är av det hela."},
+          {"id":"MA-6-03.4","text":"Jag kan räkna ut det nya priset efter en rabatt eller en höjning."}
+        ],
+        "missuppfattningar": [
+          "Först 10 % upp och sedan 10 % ner ger samma pris som från början.",
+          "5 % skrivs 0,5 i decimalform.",
+          "3 av 12 är 3 %.",
+          "Den som har störst procent har alltid flest – även när helheterna är olika."
+        ],
+        "blad": [
+          {"id":"MA-6-03-01","typ":"teori","titel":"Procent, bråk och decimaltal – tre språk","mal":["MA-6-03.1"],"status":"planerad"},
+          {"id":"MA-6-03-02","typ":"ovning","titel":"Växla mellan de tre formerna","mal":["MA-6-03.1"],"status":"planerad"},
+          {"id":"MA-6-03-03","typ":"teori","titel":"Hur mycket är 30 % av 250?","mal":["MA-6-03.2"],"status":"planerad"},
+          {"id":"MA-6-03-04","typ":"ovning","titel":"Räkna ut delen","mal":["MA-6-03.2"],"status":"planerad"},
+          {"id":"MA-6-03-05","typ":"teori","titel":"Hur många procent är det?","mal":["MA-6-03.3"],"status":"planerad"},
+          {"id":"MA-6-03-06","typ":"ovning","titel":"Räkna ut andelen","mal":["MA-6-03.3"],"status":"planerad"},
+          {"id":"MA-6-03-07","typ":"laboration","titel":"Hur många procent av klassen?","mal":["MA-6-03.3","MA-6-03.1"],"status":"planerad"},
+          {"id":"MA-6-03-08","typ":"teori","titel":"Rabatt och höjning","mal":["MA-6-03.4"],"status":"planerad"},
+          {"id":"MA-6-03-09","typ":"ovning","titel":"Nytt pris","mal":["MA-6-03.4"],"status":"planerad"},
+          {"id":"MA-6-03-10","typ":"ovning","titel":"Problemlösning: klassens loppis","mal":["MA-6-03.2","MA-6-03.3","MA-6-03.4"],"status":"planerad"},
+          {"id":"MA-6-03-11","typ":"sammanfattning","titel":"Procent på en sida","mal":["MA-6-03.1","MA-6-03.2","MA-6-03.3","MA-6-03.4"],"status":"planerad"},
+          {"id":"MA-6-03-12","typ":"diagnos","titel":"Diagnos: procent","mal":["MA-6-03.1","MA-6-03.2","MA-6-03.3","MA-6-03.4"],"status":"planerad"},
+          {"id":"MA-6-03-13","typ":"repetition","titel":"Repetition: procent","mal":["MA-6-03.1","MA-6-03.2","MA-6-03.3","MA-6-03.4"],"status":"planerad"},
+          {"id":"MA-6-03-14","typ":"utmaning","titel":"Utmaning: procentfällor","mal":["MA-6-03.2","MA-6-03.3","MA-6-03.4"],"status":"planerad"}
+        ]
+      },
+      { "id": "MA-6-04", "titel": "Algebra: uttryck och ekvationer", "termin": "ht", "veckor": 4,
+        "laroplan": ["MA.4-6.2.1","MA.4-6.2.2","MA.4-6.2.3","MA.4-6.2.4"],
+        "forkunskaper": ["MA-5-12"],
+        "mal": [
+          {"id":"MA-6-04.1","text":"Jag kan skriva ett uttryck med variabler till en situation och förenkla enkla uttryck."},
+          {"id":"MA-6-04.2","text":"Jag kan räkna ut värdet av ett uttryck när jag vet variabelns värde."},
+          {"id":"MA-6-04.3","text":"Jag kan lösa ekvationer med balansmetoden och pröva min lösning."},
+          {"id":"MA-6-04.4","text":"Jag kan teckna en ekvation till ett problem och lösa den."},
+          {"id":"MA-6-04.5","text":"Jag kan beskriva ett mönster med en formel och använda formeln."}
+        ],
+        "missuppfattningar": [
+          "Likhetstecknet betyder \"blir\", så man kan skriva 3 + 4 = 7 · 2 = 14.",
+          "2x betyder 2 + x, eller tjugo-någonting.",
+          "x + 3 = 7 ger x = 10: man gör samma räknesätt i stället för det motsatta.",
+          "Olika bokstäver måste alltid stå för olika tal."
+        ],
+        "blad": [
+          {"id":"MA-6-04-01","typ":"teori","titel":"Uttryck – matematik med bokstäver","mal":["MA-6-04.1","MA-6-04.2"],"status":"planerad"},
+          {"id":"MA-6-04-02","typ":"ovning","titel":"Skriv uttryck","mal":["MA-6-04.1"],"status":"planerad"},
+          {"id":"MA-6-04-03","typ":"ovning","titel":"Uttryckets värde","mal":["MA-6-04.2"],"status":"planerad"},
+          {"id":"MA-6-04-04","typ":"teori","titel":"Förenkla uttryck","mal":["MA-6-04.1"],"status":"planerad"},
+          {"id":"MA-6-04-05","typ":"ovning","titel":"Samla ihop termerna","mal":["MA-6-04.1"],"status":"planerad"},
+          {"id":"MA-6-04-06","typ":"teori","titel":"Ekvationen är en våg","mal":["MA-6-04.3"],"status":"planerad"},
+          {"id":"MA-6-04-07","typ":"ovning","titel":"Lös ekvationer med ett steg","mal":["MA-6-04.3"],"status":"planerad"},
+          {"id":"MA-6-04-08","typ":"teori","titel":"Ekvationer med två steg","mal":["MA-6-04.3"],"status":"planerad"},
+          {"id":"MA-6-04-09","typ":"ovning","titel":"Lös ekvationer med två steg","mal":["MA-6-04.3"],"status":"planerad"},
+          {"id":"MA-6-04-10","typ":"teori","titel":"Från text till ekvation","mal":["MA-6-04.4"],"status":"planerad"},
+          {"id":"MA-6-04-11","typ":"ovning","titel":"Teckna och lös","mal":["MA-6-04.4"],"status":"planerad"},
+          {"id":"MA-6-04-12","typ":"teori","titel":"Formel för ett mönster","mal":["MA-6-04.5"],"status":"planerad"},
+          {"id":"MA-6-04-13","typ":"ovning","titel":"Mönster och formler","mal":["MA-6-04.5"],"status":"planerad"},
+          {"id":"MA-6-04-14","typ":"ovning","titel":"Tanketricket: tänk på ett tal","mal":["MA-6-04.1","MA-6-04.3"],"status":"planerad"},
+          {"id":"MA-6-04-15","typ":"sammanfattning","titel":"Algebra på en sida","mal":["MA-6-04.1","MA-6-04.2","MA-6-04.3","MA-6-04.4","MA-6-04.5"],"status":"planerad"},
+          {"id":"MA-6-04-16","typ":"diagnos","titel":"Diagnos: algebra","mal":["MA-6-04.1","MA-6-04.2","MA-6-04.3","MA-6-04.4","MA-6-04.5"],"status":"planerad"},
+          {"id":"MA-6-04-17","typ":"repetition","titel":"Repetition: algebra","mal":["MA-6-04.1","MA-6-04.2","MA-6-04.3","MA-6-04.4"],"status":"planerad"},
+          {"id":"MA-6-04-18","typ":"utmaning","titel":"Utmaning: algebragåtor","mal":["MA-6-04.1","MA-6-04.3","MA-6-04.4","MA-6-04.5"],"status":"planerad"}
+        ]
+      },
+      { "id": "MA-6-05", "titel": "Area och omkrets: trianglar, parallellogrammer och cirklar", "termin": "ht", "veckor": 4,
+        "laroplan": ["MA.4-6.3.1","MA.4-6.3.2","MA.4-6.3.3"],
+        "forkunskaper": ["MA-5-07"],
+        "mal": [
+          {"id":"MA-6-05.1","text":"Jag kan räkna ut arean av en parallellogram och förklara formeln."},
+          {"id":"MA-6-05.2","text":"Jag kan räkna ut arean av en triangel och förklara varför man delar med två."},
+          {"id":"MA-6-05.3","text":"Jag kan bestämma omkrets och area av sammansatta figurer."},
+          {"id":"MA-6-05.4","text":"Jag kan växla mellan enheter för längd och area och bedöma om ett svar är rimligt."},
+          {"id":"MA-6-05.5","text":"Jag kan namnge cirkelns delar – medelpunkt, radie och diameter – och rita cirklar med passare."}
+        ],
+        "missuppfattningar": [
+          "Höjden i en triangel är alltid en av sidorna.",
+          "I en parallellogram multiplicerar man basen med den sneda sidan.",
+          "Större omkrets betyder alltid större area.",
+          "Radien är hela vägen tvärs över cirkeln."
+        ],
+        "blad": [
+          {"id":"MA-6-05-01","typ":"teori","titel":"Parallellogrammen – en rektangel på sned","mal":["MA-6-05.1"],"status":"planerad"},
+          {"id":"MA-6-05-02","typ":"ovning","titel":"Area av parallellogrammer","mal":["MA-6-05.1"],"status":"planerad"},
+          {"id":"MA-6-05-03","typ":"teori","titel":"Triangeln är en halv parallellogram","mal":["MA-6-05.2"],"status":"planerad"},
+          {"id":"MA-6-05-04","typ":"ovning","titel":"Area av trianglar","mal":["MA-6-05.2"],"status":"planerad"},
+          {"id":"MA-6-05-05","typ":"ovning","titel":"Var är höjden?","mal":["MA-6-05.1","MA-6-05.2"],"status":"planerad"},
+          {"id":"MA-6-05-06","typ":"laboration","titel":"Klipp och visa: triangelns area","mal":["MA-6-05.2","MA-6-05.1"],"status":"planerad"},
+          {"id":"MA-6-05-07","typ":"teori","titel":"Sammansatta figurer","mal":["MA-6-05.3"],"status":"planerad"},
+          {"id":"MA-6-05-08","typ":"ovning","titel":"Area och omkrets av sammansatta figurer","mal":["MA-6-05.3"],"status":"planerad"},
+          {"id":"MA-6-05-09","typ":"teori","titel":"Enheter för längd och area","mal":["MA-6-05.4"],"status":"planerad"},
+          {"id":"MA-6-05-10","typ":"ovning","titel":"Växla enheter och bedöm svaret","mal":["MA-6-05.4"],"status":"planerad"},
+          {"id":"MA-6-05-11","typ":"teori","titel":"Cirkeln: medelpunkt, radie och diameter","mal":["MA-6-05.5"],"status":"planerad"},
+          {"id":"MA-6-05-12","typ":"ovning","titel":"Cirkelns delar","mal":["MA-6-05.5"],"status":"planerad"},
+          {"id":"MA-6-05-13","typ":"laboration","titel":"Passarmönster","mal":["MA-6-05.5"],"status":"planerad"},
+          {"id":"MA-6-05-14","typ":"sammanfattning","titel":"Area och omkrets på en sida","mal":["MA-6-05.1","MA-6-05.2","MA-6-05.3","MA-6-05.4","MA-6-05.5"],"status":"planerad"},
+          {"id":"MA-6-05-15","typ":"diagnos","titel":"Diagnos: area och omkrets","mal":["MA-6-05.1","MA-6-05.2","MA-6-05.3","MA-6-05.4","MA-6-05.5"],"status":"planerad"},
+          {"id":"MA-6-05-16","typ":"repetition","titel":"Repetition: area och omkrets","mal":["MA-6-05.1","MA-6-05.2","MA-6-05.3","MA-6-05.4"],"status":"planerad"},
+          {"id":"MA-6-05-17","typ":"utmaning","titel":"Utmaning: figurer i figurer","mal":["MA-6-05.1","MA-6-05.2","MA-6-05.3","MA-6-05.5"],"status":"planerad"}
+        ]
+      },
+      { "id": "MA-6-06", "titel": "Volym och tredimensionella objekt", "termin": "vt", "veckor": 3,
+        "laroplan": ["MA.4-6.3.1","MA.4-6.3.2"],
+        "forkunskaper": ["MA-6-05","MA-4-08"],
+        "mal": [
+          {"id":"MA-6-06.1","text":"Jag kan namnge och beskriva tredimensionella objekt med orden sidoyta, kant och hörn."},
+          {"id":"MA-6-06.2","text":"Jag kan räkna ut volymen av ett rätblock."},
+          {"id":"MA-6-06.3","text":"Jag kan växla mellan volymenheter: cm³, dm³ och m³ och liter, deciliter och milliliter."},
+          {"id":"MA-6-06.4","text":"Jag kan känna igen och rita utvikningar av kuber och rätblock."}
+        ],
+        "missuppfattningar": [
+          "Volymen får man genom att lägga ihop längden, bredden och höjden.",
+          "1 dm³ är 10 cm³, eftersom 1 dm är 10 cm.",
+          "En hög och smal burk rymmer alltid mer än en låg och bred.",
+          "Alla sätt att sätta ihop sex kvadrater blir en kub när man viker."
+        ],
+        "blad": [
+          {"id":"MA-6-06-01","typ":"teori","titel":"Kroppar i tre dimensioner","mal":["MA-6-06.1"],"status":"planerad"},
+          {"id":"MA-6-06-02","typ":"ovning","titel":"Sidoytor, kanter och hörn","mal":["MA-6-06.1"],"status":"planerad"},
+          {"id":"MA-6-06-03","typ":"teori","titel":"Volym – hur mycket ryms?","mal":["MA-6-06.2"],"status":"planerad"},
+          {"id":"MA-6-06-04","typ":"ovning","titel":"Räkna kuber","mal":["MA-6-06.2"],"status":"planerad"},
+          {"id":"MA-6-06-05","typ":"ovning","titel":"Volym av rätblock","mal":["MA-6-06.2"],"status":"planerad"},
+          {"id":"MA-6-06-06","typ":"teori","titel":"En liter är en kubikdecimeter","mal":["MA-6-06.3"],"status":"planerad"},
+          {"id":"MA-6-06-07","typ":"ovning","titel":"Växla volymenheter","mal":["MA-6-06.3"],"status":"planerad"},
+          {"id":"MA-6-06-08","typ":"teori","titel":"Utvikning – en kropp som platt mönster","mal":["MA-6-06.4"],"status":"planerad"},
+          {"id":"MA-6-06-09","typ":"ovning","titel":"Vilken utvikning blir en kub?","mal":["MA-6-06.4"],"status":"planerad"},
+          {"id":"MA-6-06-10","typ":"laboration","titel":"Bygg en liter","mal":["MA-6-06.2","MA-6-06.3","MA-6-06.4"],"status":"planerad"},
+          {"id":"MA-6-06-11","typ":"sammanfattning","titel":"Volym och kroppar på en sida","mal":["MA-6-06.1","MA-6-06.2","MA-6-06.3","MA-6-06.4"],"status":"planerad"},
+          {"id":"MA-6-06-12","typ":"diagnos","titel":"Diagnos: volym och kroppar","mal":["MA-6-06.1","MA-6-06.2","MA-6-06.3","MA-6-06.4"],"status":"planerad"},
+          {"id":"MA-6-06-13","typ":"repetition","titel":"Repetition: volym och kroppar","mal":["MA-6-06.1","MA-6-06.2","MA-6-06.3"],"status":"planerad"},
+          {"id":"MA-6-06-14","typ":"utmaning","titel":"Utmaning: akvariet och flyttlådorna","mal":["MA-6-06.2","MA-6-06.3","MA-6-06.4"],"status":"planerad"}
+        ]
+      },
+      { "id": "MA-6-07", "titel": "Vinklar, symmetri och konstruktion", "termin": "vt", "veckor": 2,
+        "laroplan": ["MA.4-6.3.1","MA.4-6.3.2","MA.4-6.3.5"],
+        "forkunskaper": ["MA-5-07","MA-4-07"],
+        "mal": [
+          {"id":"MA-6-07.1","text":"Jag kan använda vinkelsumman i en triangel och i en fyrhörning för att räkna ut en okänd vinkel."},
+          {"id":"MA-6-07.2","text":"Jag kan beskriva och konstruera spegelsymmetri och rotationssymmetri."},
+          {"id":"MA-6-07.3","text":"Jag kan konstruera trianglar och andra figurer med linjal, gradskiva och passare."}
+        ],
+        "missuppfattningar": [
+          "En större triangel har större vinkelsumma.",
+          "En parallellogram har symmetrilinjer genom hörnen.",
+          "En figur som har rotationssymmetri har alltid spegelsymmetri också."
+        ],
+        "blad": [
+          {"id":"MA-6-07-01","typ":"laboration","titel":"Riv av hörnen","mal":["MA-6-07.1"],"status":"planerad"},
+          {"id":"MA-6-07-02","typ":"teori","titel":"Triangelns vinkelsumma","mal":["MA-6-07.1"],"status":"planerad"},
+          {"id":"MA-6-07-03","typ":"ovning","titel":"Räkna ut den okända vinkeln","mal":["MA-6-07.1"],"status":"planerad"},
+          {"id":"MA-6-07-04","typ":"teori","titel":"Spegla och vrida – två sorters symmetri","mal":["MA-6-07.2"],"status":"planerad"},
+          {"id":"MA-6-07-05","typ":"ovning","titel":"Symmetri i figurer och mönster","mal":["MA-6-07.2"],"status":"planerad"},
+          {"id":"MA-6-07-06","typ":"teori","titel":"Konstruera en triangel","mal":["MA-6-07.3"],"status":"planerad"},
+          {"id":"MA-6-07-07","typ":"ovning","titel":"Konstruktion efter mått","mal":["MA-6-07.3"],"status":"planerad"},
+          {"id":"MA-6-07-08","typ":"sammanfattning","titel":"Vinklar, symmetri och konstruktion på en sida","mal":["MA-6-07.1","MA-6-07.2","MA-6-07.3"],"status":"planerad"},
+          {"id":"MA-6-07-09","typ":"diagnos","titel":"Diagnos: vinklar, symmetri och konstruktion","mal":["MA-6-07.1","MA-6-07.2","MA-6-07.3"],"status":"planerad"},
+          {"id":"MA-6-07-10","typ":"repetition","titel":"Repetition: vinklar och symmetri","mal":["MA-6-07.1","MA-6-07.2"],"status":"planerad"},
+          {"id":"MA-6-07-11","typ":"utmaning","titel":"Utmaning: vinkeljägaren","mal":["MA-6-07.1","MA-6-07.2","MA-6-07.3"],"status":"planerad"}
+        ]
+      },
+      { "id": "MA-6-08", "titel": "Proportionalitet, grafer och skala", "termin": "vt", "veckor": 3,
+        "laroplan": ["MA.4-6.5.1","MA.4-6.5.2","MA.4-6.5.3","MA.4-6.3.4"],
+        "forkunskaper": ["MA-5-08","MA-5-09","MA-6-03"],
+        "mal": [
+          {"id":"MA-6-08.1","text":"Jag kan avgöra om ett samband är proportionellt och förklara varför."},
+          {"id":"MA-6-08.2","text":"Jag kan räkna med proportionella samband, till exempel pris per kilo och ett recept för fler personer."},
+          {"id":"MA-6-08.3","text":"Jag kan rita och läsa av grafen till ett proportionellt samband."},
+          {"id":"MA-6-08.4","text":"Jag kan läsa av och pricka in punkter i alla fyra delarna av ett koordinatsystem, även med negativa tal."},
+          {"id":"MA-6-08.5","text":"Jag kan räkna med skala på kartor, ritningar och modeller."}
+        ],
+        "missuppfattningar": [
+          "Alla samband där båda sakerna ökar är proportionella.",
+          "Grafen till ett proportionellt samband behöver inte gå genom origo.",
+          "I skala 1:50 000 är 1 cm på kartan 50 000 km i verkligheten.",
+          "Punkten (−2, 3) och punkten (3, −2) ligger på samma ställe."
+        ],
+        "blad": [
+          {"id":"MA-6-08-01","typ":"teori","titel":"Dubbelt så mycket – dubbelt så dyrt","mal":["MA-6-08.1"],"status":"planerad"},
+          {"id":"MA-6-08-02","typ":"ovning","titel":"Proportionellt eller inte?","mal":["MA-6-08.1"],"status":"planerad"},
+          {"id":"MA-6-08-03","typ":"teori","titel":"Räkna via ett: pris per styck","mal":["MA-6-08.2"],"status":"planerad"},
+          {"id":"MA-6-08-04","typ":"ovning","titel":"Recept, pris och fart","mal":["MA-6-08.2"],"status":"planerad"},
+          {"id":"MA-6-08-05","typ":"teori","titel":"Koordinatsystemets fyra delar","mal":["MA-6-08.4"],"status":"planerad"},
+          {"id":"MA-6-08-06","typ":"ovning","titel":"Punkter i fyra kvadranter","mal":["MA-6-08.4"],"status":"planerad"},
+          {"id":"MA-6-08-07","typ":"teori","titel":"Grafen till ett proportionellt samband","mal":["MA-6-08.3"],"status":"planerad"},
+          {"id":"MA-6-08-08","typ":"ovning","titel":"Rita och läs av grafer","mal":["MA-6-08.3"],"status":"planerad"},
+          {"id":"MA-6-08-09","typ":"laboration","titel":"Hur långt går du på en minut?","mal":["MA-6-08.1","MA-6-08.3"],"status":"planerad"},
+          {"id":"MA-6-08-10","typ":"teori","titel":"Skala på kartan och ritningen","mal":["MA-6-08.5"],"status":"planerad"},
+          {"id":"MA-6-08-11","typ":"ovning","titel":"Skala: karta, ritning och modell","mal":["MA-6-08.5"],"status":"planerad"},
+          {"id":"MA-6-08-12","typ":"sammanfattning","titel":"Proportionalitet, grafer och skala på en sida","mal":["MA-6-08.1","MA-6-08.2","MA-6-08.3","MA-6-08.4","MA-6-08.5"],"status":"planerad"},
+          {"id":"MA-6-08-13","typ":"diagnos","titel":"Diagnos: proportionalitet, grafer och skala","mal":["MA-6-08.1","MA-6-08.2","MA-6-08.3","MA-6-08.4","MA-6-08.5"],"status":"planerad"},
+          {"id":"MA-6-08-14","typ":"repetition","titel":"Repetition: proportionalitet, grafer och skala","mal":["MA-6-08.1","MA-6-08.2","MA-6-08.3","MA-6-08.5"],"status":"planerad"},
+          {"id":"MA-6-08-15","typ":"utmaning","titel":"Utmaning: cykelturen","mal":["MA-6-08.1","MA-6-08.2","MA-6-08.3","MA-6-08.5"],"status":"planerad"}
+        ]
+      },
+      { "id": "MA-6-09", "titel": "Statistik", "termin": "vt", "veckor": 2,
+        "laroplan": ["MA.4-6.4.3","MA.4-6.4.4"],
+        "forkunskaper": ["MA-5-09","MA-5-10","MA-6-03"],
+        "mal": [
+          {"id":"MA-6-09.1","text":"Jag kan läsa av och tolka cirkeldiagram, linjediagram och stapeldiagram."},
+          {"id":"MA-6-09.2","text":"Jag kan räkna ut och välja mellan medelvärde, median och typvärde."},
+          {"id":"MA-6-09.3","text":"Jag kan planera och genomföra en undersökning och redovisa den i en tabell och ett diagram, på papper eller i ett kalkylblad."},
+          {"id":"MA-6-09.4","text":"Jag kan granska statistik och säga vad den visar och inte visar."}
+        ],
+        "missuppfattningar": [
+          "Ett cirkeldiagram visar antal – inte andelar av en helhet.",
+          "Medelvärdet beskriver alltid \"den vanliga\" i en grupp.",
+          "Det som fem kompisar svarar gäller för hela skolan.",
+          "En stor skillnad i ett diagram är alltid en stor skillnad i verkligheten."
+        ],
+        "blad": [
+          {"id":"MA-6-09-01","typ":"teori","titel":"Cirkeldiagram – delar av en helhet","mal":["MA-6-09.1"],"status":"planerad"},
+          {"id":"MA-6-09-02","typ":"ovning","titel":"Tolka tre sorters diagram","mal":["MA-6-09.1"],"status":"planerad"},
+          {"id":"MA-6-09-03","typ":"teori","titel":"Tre lägesmått – tre olika svar","mal":["MA-6-09.2"],"status":"planerad"},
+          {"id":"MA-6-09-04","typ":"ovning","titel":"Lägesmått i riktiga undersökningar","mal":["MA-6-09.2"],"status":"planerad"},
+          {"id":"MA-6-09-05","typ":"teori","titel":"Från fråga till redovisning","mal":["MA-6-09.3"],"status":"planerad"},
+          {"id":"MA-6-09-06","typ":"ovning","titel":"Tabellen blir diagram","mal":["MA-6-09.3"],"status":"planerad"},
+          {"id":"MA-6-09-07","typ":"laboration","titel":"Vår undersökning – på papper eller i kalkylblad","mal":["MA-6-09.3"],"status":"planerad"},
+          {"id":"MA-6-09-08","typ":"teori","titel":"Statistik som vilseleder","mal":["MA-6-09.4"],"status":"planerad"},
+          {"id":"MA-6-09-09","typ":"ovning","titel":"Granska påståendet","mal":["MA-6-09.4","MA-6-09.1"],"status":"planerad"},
+          {"id":"MA-6-09-10","typ":"sammanfattning","titel":"Statistik på en sida","mal":["MA-6-09.1","MA-6-09.2","MA-6-09.3","MA-6-09.4"],"status":"planerad"},
+          {"id":"MA-6-09-11","typ":"diagnos","titel":"Diagnos: statistik","mal":["MA-6-09.1","MA-6-09.2","MA-6-09.3","MA-6-09.4"],"status":"planerad"},
+          {"id":"MA-6-09-12","typ":"repetition","titel":"Repetition: statistik","mal":["MA-6-09.1","MA-6-09.2","MA-6-09.4"],"status":"planerad"},
+          {"id":"MA-6-09-13","typ":"utmaning","titel":"Utmaning: statistikdetektiven","mal":["MA-6-09.1","MA-6-09.2","MA-6-09.4"],"status":"planerad"}
+        ]
+      },
+      { "id": "MA-6-10", "titel": "Sannolikhet och kombinatorik", "termin": "vt", "veckor": 2,
+        "laroplan": ["MA.4-6.4.1","MA.4-6.4.2"],
+        "forkunskaper": ["MA-5-11","MA-6-03"],
+        "mal": [
+          {"id":"MA-6-10.1","text":"Jag kan ange en sannolikhet som bråk, decimaltal och procent."},
+          {"id":"MA-6-10.2","text":"Jag kan jämföra en beräknad sannolikhet med resultatet av ett försök och förklara skillnaden."},
+          {"id":"MA-6-10.3","text":"Jag kan räkna ut antalet kombinationer med träddiagram och multiplikation."},
+          {"id":"MA-6-10.4","text":"Jag kan resonera om chans och risk i vardagen, till exempel i lotterier och spel."}
+        ],
+        "missuppfattningar": [
+          "Med två tärningar är alla summor lika troliga.",
+          "Har det inte blivit en sexa på länge är chansen större nästa gång.",
+          "En sannolikhet kan vara större än 100 %.",
+          "Om chansen är 1 på 10 vinner man säkert på tio försök."
+        ],
+        "blad": [
+          {"id":"MA-6-10-01","typ":"teori","titel":"Sannolikhet från 0 till 1","mal":["MA-6-10.1"],"status":"planerad"},
+          {"id":"MA-6-10-02","typ":"ovning","titel":"Räkna ut sannolikheten","mal":["MA-6-10.1"],"status":"planerad"},
+          {"id":"MA-6-10-03","typ":"laboration","titel":"Två tärningar – vilken summa vinner?","mal":["MA-6-10.2","MA-6-10.1"],"status":"planerad"},
+          {"id":"MA-6-10-04","typ":"teori","titel":"Teori möter verklighet","mal":["MA-6-10.2"],"status":"planerad"},
+          {"id":"MA-6-10-05","typ":"ovning","titel":"Försök och förväntan","mal":["MA-6-10.2"],"status":"planerad"},
+          {"id":"MA-6-10-06","typ":"teori","titel":"Träddiagram och multiplikation","mal":["MA-6-10.3"],"status":"planerad"},
+          {"id":"MA-6-10-07","typ":"ovning","titel":"Hur många kombinationer?","mal":["MA-6-10.3"],"status":"planerad"},
+          {"id":"MA-6-10-08","typ":"teori","titel":"Chans, risk och lotterier","mal":["MA-6-10.4"],"status":"planerad"},
+          {"id":"MA-6-10-09","typ":"ovning","titel":"Lönar det sig?","mal":["MA-6-10.4"],"status":"planerad"},
+          {"id":"MA-6-10-10","typ":"sammanfattning","titel":"Sannolikhet och kombinatorik på en sida","mal":["MA-6-10.1","MA-6-10.2","MA-6-10.3","MA-6-10.4"],"status":"planerad"},
+          {"id":"MA-6-10-11","typ":"diagnos","titel":"Diagnos: sannolikhet och kombinatorik","mal":["MA-6-10.1","MA-6-10.2","MA-6-10.3","MA-6-10.4"],"status":"planerad"},
+          {"id":"MA-6-10-12","typ":"repetition","titel":"Repetition: sannolikhet och kombinatorik","mal":["MA-6-10.1","MA-6-10.2","MA-6-10.3"],"status":"planerad"},
+          {"id":"MA-6-10-13","typ":"utmaning","titel":"Utmaning: spelkonstruktören","mal":["MA-6-10.1","MA-6-10.2","MA-6-10.3","MA-6-10.4"],"status":"planerad"}
+        ]
+      },
+      { "id": "MA-6-11", "titel": "Programmering: villkor, variabler och algoritmer", "termin": "vt", "veckor": 2,
+        "laroplan": ["MA.4-6.2.5","MA.4-6.2.4","MA.4-6.6.1"],
+        "forkunskaper": ["MA-5-12","MA-6-04"],
+        "mal": [
+          {"id":"MA-6-11.1","text":"Jag kan använda villkor (om … annars) i en algoritm."},
+          {"id":"MA-6-11.2","text":"Jag kan använda variabler och loopar i ett program och följa programmet steg för steg."},
+          {"id":"MA-6-11.3","text":"Jag kan skriva en algoritm som löser ett matematiskt problem och felsöka den."}
+        ],
+        "missuppfattningar": [
+          "\"x = x + 1\" är en omöjlig ekvation – inte en instruktion som ändrar variabeln.",
+          "Både \"om\" och \"annars\" körs varje gång.",
+          "En loop som räknar från 1 till 5 körs fyra gånger – eller sex."
+        ],
+        "blad": [
+          {"id":"MA-6-11-01","typ":"teori","titel":"Om … annars – program som väljer","mal":["MA-6-11.1"],"status":"planerad"},
+          {"id":"MA-6-11-02","typ":"ovning","titel":"Följ villkoren","mal":["MA-6-11.1"],"status":"planerad"},
+          {"id":"MA-6-11-03","typ":"teori","titel":"Variabler som ändras i en loop","mal":["MA-6-11.2"],"status":"planerad"},
+          {"id":"MA-6-11-04","typ":"ovning","titel":"Spåra programmet","mal":["MA-6-11.2"],"status":"planerad"},
+          {"id":"MA-6-11-05","typ":"teori","titel":"Från problem till algoritm","mal":["MA-6-11.3"],"status":"planerad"},
+          {"id":"MA-6-11-06","typ":"ovning","titel":"Skriv och felsök algoritmer","mal":["MA-6-11.3"],"status":"planerad"},
+          {"id":"MA-6-11-07","typ":"laboration","titel":"Gissa talet – halveringsmetoden","mal":["MA-6-11.3","MA-6-11.1"],"status":"planerad"},
+          {"id":"MA-6-11-08","typ":"sammanfattning","titel":"Programmering på en sida","mal":["MA-6-11.1","MA-6-11.2","MA-6-11.3"],"status":"planerad"},
+          {"id":"MA-6-11-09","typ":"diagnos","titel":"Diagnos: programmering","mal":["MA-6-11.1","MA-6-11.2","MA-6-11.3"],"status":"planerad"},
+          {"id":"MA-6-11-10","typ":"repetition","titel":"Repetition: programmering","mal":["MA-6-11.1","MA-6-11.2","MA-6-11.3"],"status":"planerad"},
+          {"id":"MA-6-11-11","typ":"utmaning","titel":"Utmaning: algoritmbyggaren","mal":["MA-6-11.1","MA-6-11.2","MA-6-11.3"],"status":"planerad"}
+        ]
+      },
+      { "id": "MA-6-12", "titel": "Problemlösning, resonemang och stora repetitionen", "termin": "vt", "veckor": 3,
+        "laroplan": ["MA.4-6.6.1","MA.4-6.6.2","MA.4-6.1.8","MA.4-6.1.7"],
+        "forkunskaper": ["MA-6-02","MA-6-03","MA-6-04","MA-6-05","MA-6-08"],
+        "mal": [
+          {"id":"MA-6-12.1","text":"Jag kan välja och jämföra strategier för att lösa ett problem och säga vilken som passar bäst."},
+          {"id":"MA-6-12.2","text":"Jag kan redovisa en lösning så att någon annan kan följa den och bedöma om svaret är rimligt."},
+          {"id":"MA-6-12.3","text":"Jag kan formulera egna matematiska frågor till en vardaglig situation."},
+          {"id":"MA-6-12.4","text":"Jag kan framföra och bemöta påståenden med matematiska argument."},
+          {"id":"MA-6-12.5","text":"Jag kan lösa uppgifter från alla fem områdena i matematiken för åk 4–6."}
+        ],
+        "missuppfattningar": [
+          "Det finns bara ett rätt sätt att lösa ett problem.",
+          "Ett svar utan uträkning är lika mycket värt som ett med.",
+          "Ett exempel som stämmer bevisar att något alltid är sant.",
+          "Ett svar som räknats fram måste vara rimligt."
+        ],
+        "blad": [
+          {"id":"MA-6-12-01","typ":"teori","titel":"Problemlösarens verktygslåda","mal":["MA-6-12.1"],"status":"planerad"},
+          {"id":"MA-6-12-02","typ":"ovning","titel":"Ett problem – tre lösningar","mal":["MA-6-12.1"],"status":"planerad"},
+          {"id":"MA-6-12-03","typ":"teori","titel":"Redovisa så att andra förstår","mal":["MA-6-12.2"],"status":"planerad"},
+          {"id":"MA-6-12-04","typ":"ovning","titel":"Rätta lösningen","mal":["MA-6-12.2"],"status":"planerad"},
+          {"id":"MA-6-12-05","typ":"teori","titel":"Gör matematik av vardagen","mal":["MA-6-12.3"],"status":"planerad"},
+          {"id":"MA-6-12-06","typ":"ovning","titel":"Tidtabellen, kvittot och receptet","mal":["MA-6-12.3"],"status":"planerad"},
+          {"id":"MA-6-12-07","typ":"teori","titel":"Alltid, ibland eller aldrig sant?","mal":["MA-6-12.4"],"status":"planerad"},
+          {"id":"MA-6-12-08","typ":"ovning","titel":"Visa eller motbevisa","mal":["MA-6-12.4"],"status":"planerad"},
+          {"id":"MA-6-12-09","typ":"ovning","titel":"Stora repetitionen: tal och räkning","mal":["MA-6-12.5"],"status":"planerad"},
+          {"id":"MA-6-12-10","typ":"ovning","titel":"Stora repetitionen: algebra och samband","mal":["MA-6-12.5"],"status":"planerad"},
+          {"id":"MA-6-12-11","typ":"ovning","titel":"Stora repetitionen: geometri","mal":["MA-6-12.5"],"status":"planerad"},
+          {"id":"MA-6-12-12","typ":"ovning","titel":"Stora repetitionen: statistik och sannolikhet","mal":["MA-6-12.5"],"status":"planerad"},
+          {"id":"MA-6-12-13","typ":"projekt","titel":"Planera klassresan","mal":["MA-6-12.1","MA-6-12.2","MA-6-12.3"],"status":"planerad"},
+          {"id":"MA-6-12-14","typ":"sammanfattning","titel":"Matematiken i åk 4–6 på en sida","mal":["MA-6-12.1","MA-6-12.2","MA-6-12.3","MA-6-12.4","MA-6-12.5"],"status":"planerad"},
+          {"id":"MA-6-12-15","typ":"diagnos","titel":"Slutdiagnos för åk 6","mal":["MA-6-12.1","MA-6-12.2","MA-6-12.3","MA-6-12.4","MA-6-12.5"],"status":"planerad"},
+          {"id":"MA-6-12-16","typ":"repetition","titel":"Repetition: problemlösning och resonemang","mal":["MA-6-12.1","MA-6-12.2","MA-6-12.4"],"status":"planerad"},
+          {"id":"MA-6-12-17","typ":"utmaning","titel":"Utmaning: de stora problemen","mal":["MA-6-12.1","MA-6-12.2","MA-6-12.4"],"status":"planerad"}
+        ]
+      }
+    ]
+  }
+ ]
 }
