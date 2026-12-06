@@ -103,17 +103,17 @@
       "De som bor på jordens undersida ramlar av."
      ],
      "blad": [
-      { "id": "GE-1-03-01", "typ": "teori", "titel": "Jorden är ett klot", "mal": ["GE-1-03.1"], "status": "planerad" },
-      { "id": "GE-1-03-02", "typ": "ovning", "titel": "Klot eller platta?", "mal": ["GE-1-03.1"], "status": "planerad" },
-      { "id": "GE-1-03-03", "typ": "teori", "titel": "Land och hav", "mal": ["GE-1-03.2"], "status": "planerad" },
-      { "id": "GE-1-03-04", "typ": "ovning", "titel": "Blått och grönt på globen", "mal": ["GE-1-03.2"], "status": "planerad" },
-      { "id": "GE-1-03-05", "typ": "teori", "titel": "Här bor jag", "mal": ["GE-1-03.3"], "status": "planerad" },
-      { "id": "GE-1-03-06", "typ": "ovning", "titel": "Min adress i världen", "mal": ["GE-1-03.3"], "status": "planerad" },
-      { "id": "GE-1-03-07", "typ": "laboration", "titel": "Apelsinjorden", "mal": ["GE-1-03.1", "GE-1-03.2"], "status": "planerad" },
-      { "id": "GE-1-03-08", "typ": "sammanfattning", "titel": "Sammanfattning: Jorden – vårt klot", "mal": ["GE-1-03.1", "GE-1-03.2", "GE-1-03.3"], "status": "planerad" },
-      { "id": "GE-1-03-09", "typ": "diagnos", "titel": "Diagnos: Jorden – vårt klot", "mal": ["GE-1-03.1", "GE-1-03.2", "GE-1-03.3"], "status": "planerad" },
-      { "id": "GE-1-03-10", "typ": "repetition", "titel": "En gång till: jordgloben", "mal": ["GE-1-03.1", "GE-1-03.2", "GE-1-03.3"], "status": "planerad" },
-      { "id": "GE-1-03-11", "typ": "utmaning", "titel": "Utmaning: Resan runt klotet", "mal": ["GE-1-03.1", "GE-1-03.2", "GE-1-03.3"], "status": "planerad" }
+      { "id": "GE-1-03-01", "typ": "teori", "titel": "Jorden är ett klot", "mal": ["GE-1-03.1"], "status": "utkast" },
+      { "id": "GE-1-03-02", "typ": "ovning", "titel": "Klot eller platta?", "mal": ["GE-1-03.1"], "status": "utkast" },
+      { "id": "GE-1-03-03", "typ": "teori", "titel": "Land och hav", "mal": ["GE-1-03.2"], "status": "utkast" },
+      { "id": "GE-1-03-04", "typ": "ovning", "titel": "Blått och grönt på globen", "mal": ["GE-1-03.2"], "status": "utkast" },
+      { "id": "GE-1-03-05", "typ": "teori", "titel": "Här bor jag", "mal": ["GE-1-03.3"], "status": "utkast" },
+      { "id": "GE-1-03-06", "typ": "ovning", "titel": "Min adress i världen", "mal": ["GE-1-03.3"], "status": "utkast" },
+      { "id": "GE-1-03-07", "typ": "laboration", "titel": "Apelsinjorden", "mal": ["GE-1-03.1", "GE-1-03.2"], "status": "utkast" },
+      { "id": "GE-1-03-08", "typ": "sammanfattning", "titel": "Sammanfattning: Jorden – vårt klot", "mal": ["GE-1-03.1", "GE-1-03.2", "GE-1-03.3"], "status": "utkast" },
+      { "id": "GE-1-03-09", "typ": "diagnos", "titel": "Diagnos: Jorden – vårt klot", "mal": ["GE-1-03.1", "GE-1-03.2", "GE-1-03.3"], "status": "utkast" },
+      { "id": "GE-1-03-10", "typ": "repetition", "titel": "En gång till: jordgloben", "mal": ["GE-1-03.1", "GE-1-03.2", "GE-1-03.3"], "status": "utkast" },
+      { "id": "GE-1-03-11", "typ": "utmaning", "titel": "Utmaning: Resan runt klotet", "mal": ["GE-1-03.1", "GE-1-03.2", "GE-1-03.3"], "status": "utkast" }
      ]
     }
    ]
