@@ -257,17 +257,17 @@
             "Småkryp är inga djur."
           ],
           "blad": [
-            { "id": "BI-1-04-01", "typ": "teori", "titel": "Våren vaknar", "mal": ["BI-1-04.1"], "status": "planerad" },
-            { "id": "BI-1-04-02", "typ": "ovning", "titel": "Tre vårblommor", "mal": ["BI-1-04.1"], "status": "planerad" },
-            { "id": "BI-1-04-03", "typ": "teori", "titel": "Sex ben eller åtta?", "mal": ["BI-1-04.2"], "status": "planerad" },
-            { "id": "BI-1-04-04", "typ": "ovning", "titel": "Insekt eller spindel?", "mal": ["BI-1-04.2"], "status": "planerad" },
-            { "id": "BI-1-04-05", "typ": "laboration", "titel": "Småkrypssafari", "mal": ["BI-1-04.2","BI-1-04.4"], "status": "planerad" },
-            { "id": "BI-1-04-06", "typ": "teori", "titel": "Från ägg till fjäril", "mal": ["BI-1-04.3"], "status": "planerad" },
-            { "id": "BI-1-04-07", "typ": "ovning", "titel": "Fjärilens liv i ordning", "mal": ["BI-1-04.3"], "status": "planerad" },
-            { "id": "BI-1-04-08", "typ": "sammanfattning", "titel": "Sammanfattning: vår och småkryp", "mal": ["BI-1-04.1","BI-1-04.2","BI-1-04.3","BI-1-04.4"], "status": "planerad" },
-            { "id": "BI-1-04-09", "typ": "diagnos", "titel": "Diagnos: vår och småkryp", "mal": ["BI-1-04.1","BI-1-04.2","BI-1-04.3","BI-1-04.4"], "status": "planerad" },
-            { "id": "BI-1-04-10", "typ": "repetition", "titel": "En gång till: vårblommor och småkryp", "mal": ["BI-1-04.1","BI-1-04.2","BI-1-04.3","BI-1-04.4"], "status": "planerad" },
-            { "id": "BI-1-04-11", "typ": "utmaning", "titel": "Utmaning: vem har ätit på bladet?", "mal": ["BI-1-04.1","BI-1-04.2","BI-1-04.3","BI-1-04.4"], "status": "planerad" }
+            { "id": "BI-1-04-01", "typ": "teori", "titel": "Våren vaknar", "mal": ["BI-1-04.1"], "status": "utkast" },
+            { "id": "BI-1-04-02", "typ": "ovning", "titel": "Tre vårblommor", "mal": ["BI-1-04.1"], "status": "utkast" },
+            { "id": "BI-1-04-03", "typ": "teori", "titel": "Sex ben eller åtta?", "mal": ["BI-1-04.2"], "status": "utkast" },
+            { "id": "BI-1-04-04", "typ": "ovning", "titel": "Insekt eller spindel?", "mal": ["BI-1-04.2"], "status": "utkast" },
+            { "id": "BI-1-04-05", "typ": "laboration", "titel": "Småkrypssafari", "mal": ["BI-1-04.2","BI-1-04.4"], "status": "utkast" },
+            { "id": "BI-1-04-06", "typ": "teori", "titel": "Från ägg till fjäril", "mal": ["BI-1-04.3"], "status": "utkast" },
+            { "id": "BI-1-04-07", "typ": "ovning", "titel": "Fjärilens liv i ordning", "mal": ["BI-1-04.3"], "status": "utkast" },
+            { "id": "BI-1-04-08", "typ": "sammanfattning", "titel": "Sammanfattning: vår och småkryp", "mal": ["BI-1-04.1","BI-1-04.2","BI-1-04.3","BI-1-04.4"], "status": "utkast" },
+            { "id": "BI-1-04-09", "typ": "diagnos", "titel": "Diagnos: vår och småkryp", "mal": ["BI-1-04.1","BI-1-04.2","BI-1-04.3","BI-1-04.4"], "status": "utkast" },
+            { "id": "BI-1-04-10", "typ": "repetition", "titel": "En gång till: vårblommor och småkryp", "mal": ["BI-1-04.1","BI-1-04.2","BI-1-04.3","BI-1-04.4"], "status": "utkast" },
+            { "id": "BI-1-04-11", "typ": "utmaning", "titel": "Utmaning: vem har ätit på bladet?", "mal": ["BI-1-04.1","BI-1-04.2","BI-1-04.3","BI-1-04.4"], "status": "utkast" }
           ] },
         { "id": "BI-1-05", "titel": "Må bra varje dag", "termin": "vt", "veckor": 2,
           "laroplan": ["BI.1-3.2.3","FY.1-3.2.3","KE.1-3.2.3"],
