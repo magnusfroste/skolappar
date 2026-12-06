@@ -380,16 +380,16 @@
           ],
           "missuppfattningar": ["Ett bra svar är ett långt svar.","Ett argument blir starkare av att man tycker starkt.","En undersökning som inte gick som jag trodde är misslyckad."],
           "blad": [
-            { "id": "BI-9-05-01", "typ": "teori", "titel": "De tre förmågorna: så bedöms du", "mal": ["BI-9-05.1","BI-9-05.2","BI-9-05.3"], "status": "planerad" },
-            { "id": "BI-9-05-02", "typ": "ovning", "titel": "Begreppskartan: från cell till ekosystem", "mal": ["BI-9-05.1"], "status": "planerad" },
-            { "id": "BI-9-05-03", "typ": "ovning", "titel": "Förklara med modeller", "mal": ["BI-9-05.1"], "status": "planerad" },
-            { "id": "BI-9-05-04", "typ": "ovning", "titel": "Granska och argumentera", "mal": ["BI-9-05.2"], "status": "planerad" },
-            { "id": "BI-9-05-05", "typ": "laboration", "titel": "Planera en egen undersökning", "mal": ["BI-9-05.3"], "status": "planerad" },
-            { "id": "BI-9-05-06", "typ": "ovning", "titel": "Värdera en undersökning", "mal": ["BI-9-05.3"], "status": "planerad" },
-            { "id": "BI-9-05-07", "typ": "sammanfattning", "titel": "Sammanfattning: biologin åk 7–9", "mal": ["BI-9-05.1","BI-9-05.2","BI-9-05.3"], "status": "planerad" },
-            { "id": "BI-9-05-08", "typ": "diagnos", "titel": "Diagnos: biologins tre förmågor", "mal": ["BI-9-05.1","BI-9-05.2","BI-9-05.3"], "status": "planerad" },
-            { "id": "BI-9-05-09", "typ": "repetition", "titel": "En gång till: de stora modellerna", "mal": ["BI-9-05.1","BI-9-05.2","BI-9-05.3"], "status": "planerad" },
-            { "id": "BI-9-05-10", "typ": "utmaning", "titel": "Utmaning: ett svar på A-nivå", "mal": ["BI-9-05.1","BI-9-05.2","BI-9-05.3"], "status": "planerad" }
+            { "id": "BI-9-05-01", "typ": "teori", "titel": "De tre förmågorna: så bedöms du", "mal": ["BI-9-05.1","BI-9-05.2","BI-9-05.3"], "status": "utkast" },
+            { "id": "BI-9-05-02", "typ": "ovning", "titel": "Begreppskartan: från cell till ekosystem", "mal": ["BI-9-05.1"], "status": "utkast" },
+            { "id": "BI-9-05-03", "typ": "ovning", "titel": "Förklara med modeller", "mal": ["BI-9-05.1"], "status": "utkast" },
+            { "id": "BI-9-05-04", "typ": "ovning", "titel": "Granska och argumentera", "mal": ["BI-9-05.2"], "status": "utkast" },
+            { "id": "BI-9-05-05", "typ": "laboration", "titel": "Planera en egen undersökning", "mal": ["BI-9-05.3"], "status": "utkast" },
+            { "id": "BI-9-05-06", "typ": "ovning", "titel": "Värdera en undersökning", "mal": ["BI-9-05.3"], "status": "utkast" },
+            { "id": "BI-9-05-07", "typ": "sammanfattning", "titel": "Sammanfattning: biologin åk 7–9", "mal": ["BI-9-05.1","BI-9-05.2","BI-9-05.3"], "status": "utkast" },
+            { "id": "BI-9-05-08", "typ": "diagnos", "titel": "Diagnos: biologins tre förmågor", "mal": ["BI-9-05.1","BI-9-05.2","BI-9-05.3"], "status": "utkast" },
+            { "id": "BI-9-05-09", "typ": "repetition", "titel": "En gång till: de stora modellerna", "mal": ["BI-9-05.1","BI-9-05.2","BI-9-05.3"], "status": "utkast" },
+            { "id": "BI-9-05-10", "typ": "utmaning", "titel": "Utmaning: ett svar på A-nivå", "mal": ["BI-9-05.1","BI-9-05.2","BI-9-05.3"], "status": "utkast" }
           ] }
       ] }
   ]
