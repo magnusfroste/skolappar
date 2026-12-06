@@ -230,17 +230,17 @@
             "Träden är döda på vintern."
           ],
           "blad": [
-            { "id": "BI-1-03-01", "typ": "teori", "titel": "Tre sätt att klara vintern", "mal": ["BI-1-03.1"], "status": "planerad" },
-            { "id": "BI-1-03-02", "typ": "ovning", "titel": "Flytta, sova eller stanna?", "mal": ["BI-1-03.1","BI-1-03.2"], "status": "planerad" },
-            { "id": "BI-1-03-03", "typ": "teori", "titel": "Vem sover i vinter?", "mal": ["BI-1-03.2"], "status": "planerad" },
-            { "id": "BI-1-03-04", "typ": "teori", "titel": "Fåglarna som stannar", "mal": ["BI-1-03.2"], "status": "planerad" },
-            { "id": "BI-1-03-05", "typ": "laboration", "titel": "Fågelbordet – räkna och rita", "mal": ["BI-1-03.2"], "status": "planerad" },
-            { "id": "BI-1-03-06", "typ": "teori", "titel": "Spår i snön", "mal": ["BI-1-03.3"], "status": "planerad" },
-            { "id": "BI-1-03-07", "typ": "ovning", "titel": "Vems spår?", "mal": ["BI-1-03.3"], "status": "planerad" },
-            { "id": "BI-1-03-08", "typ": "sammanfattning", "titel": "Sammanfattning: vintern", "mal": ["BI-1-03.1","BI-1-03.2","BI-1-03.3"], "status": "planerad" },
-            { "id": "BI-1-03-09", "typ": "diagnos", "titel": "Diagnos: vintern", "mal": ["BI-1-03.1","BI-1-03.2","BI-1-03.3"], "status": "planerad" },
-            { "id": "BI-1-03-10", "typ": "repetition", "titel": "En gång till: djurens vinter", "mal": ["BI-1-03.1","BI-1-03.2","BI-1-03.3"], "status": "planerad" },
-            { "id": "BI-1-03-11", "typ": "utmaning", "titel": "Utmaning: spårmysteriet", "mal": ["BI-1-03.1","BI-1-03.2","BI-1-03.3"], "status": "planerad" }
+            { "id": "BI-1-03-01", "typ": "teori", "titel": "Tre sätt att klara vintern", "mal": ["BI-1-03.1"], "status": "utkast" },
+            { "id": "BI-1-03-02", "typ": "ovning", "titel": "Flytta, sova eller stanna?", "mal": ["BI-1-03.1","BI-1-03.2"], "status": "utkast" },
+            { "id": "BI-1-03-03", "typ": "teori", "titel": "Vem sover i vinter?", "mal": ["BI-1-03.2"], "status": "utkast" },
+            { "id": "BI-1-03-04", "typ": "teori", "titel": "Fåglarna som stannar", "mal": ["BI-1-03.2"], "status": "utkast" },
+            { "id": "BI-1-03-05", "typ": "laboration", "titel": "Fågelbordet – räkna och rita", "mal": ["BI-1-03.2"], "status": "utkast" },
+            { "id": "BI-1-03-06", "typ": "teori", "titel": "Spår i snön", "mal": ["BI-1-03.3"], "status": "utkast" },
+            { "id": "BI-1-03-07", "typ": "ovning", "titel": "Vems spår?", "mal": ["BI-1-03.3"], "status": "utkast" },
+            { "id": "BI-1-03-08", "typ": "sammanfattning", "titel": "Sammanfattning: vintern", "mal": ["BI-1-03.1","BI-1-03.2","BI-1-03.3"], "status": "utkast" },
+            { "id": "BI-1-03-09", "typ": "diagnos", "titel": "Diagnos: vintern", "mal": ["BI-1-03.1","BI-1-03.2","BI-1-03.3"], "status": "utkast" },
+            { "id": "BI-1-03-10", "typ": "repetition", "titel": "En gång till: djurens vinter", "mal": ["BI-1-03.1","BI-1-03.2","BI-1-03.3"], "status": "utkast" },
+            { "id": "BI-1-03-11", "typ": "utmaning", "titel": "Utmaning: spårmysteriet", "mal": ["BI-1-03.1","BI-1-03.2","BI-1-03.3"], "status": "utkast" }
           ] },
         { "id": "BI-1-04", "titel": "Våren och småkrypen", "termin": "vt", "veckor": 4,
           "laroplan": ["BI.1-3.1.1","BI.1-3.1.2","BI.1-3.5.1","FY.1-3.1.1","KE.1-3.1.1","FY.1-3.1.2","KE.1-3.1.2","FY.1-3.5.1","KE.1-3.5.1"],
