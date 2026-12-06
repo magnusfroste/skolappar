@@ -1,0 +1,916 @@
+{
+  "amne": "MU", "namn": "Musik", "laroplan": "LGR22",
+  "ide": "Musik lär man sig genom att sjunga, spela och lyssna – bladen ger det som behöver stå stilla på papper: musikens byggstenar (puls, rytm, tonhöjd, dynamik, takt, form, ackord), noter och ackorddiagram, instrumentkunskap, musikens historia och genrer, röst- och hörselvård, och ramar för eget skapande. Byggstenarna kommer först som kroppslig erfarenhet i F–3, får namn och notbild i 4–6 och används i 7–9 för att förstå genrer, skriva egna låtar och lyssna analytiskt.",
+  "arskurser": [
+    { "ak": "F",
+      "oversikt": "Vi känner pulsen i kroppen, härmar rytmer och lyssnar efter starkt och svagt, ljust och mörkt. Bladen är bildstöd till sånglekar och lyssnande.",
+      "milstolpar": [
+        "Efter förskoleklassen kan eleven hålla en jämn puls med klapp eller steg och härma en kort rytm.",
+        "Efter förskoleklassen kan eleven höra och visa skillnad på starkt och svagt, snabbt och långsamt, ljust och mörkt."
+      ],
+      "enheter": [
+        { "id": "MU-F-01", "titel": "Puls och rytm i kroppen", "termin": "ht", "veckor": 4, "del": "forskoleklassen",
+          "laroplan": [],
+          "forkunskaper": [],
+          "mal": [
+            {"id":"MU-F-01.1","text":"Jag kan klappa en jämn puls till en ramsa."},
+            {"id":"MU-F-01.2","text":"Jag kan härma en kort rytm."},
+            {"id":"MU-F-01.3","text":"Jag kan klappa stavelserna i ett ord."}
+          ],
+          "missuppfattningar": ["Puls och rytm är samma sak."],
+          "blad": [
+            { "id": "MU-F-01-01", "typ": "teori", "titel": "Pulsen – musikens hjärta", "mal": ["MU-F-01.1"], "status": "utkast" },
+            { "id": "MU-F-01-02", "typ": "ovning", "titel": "Klappa på prickarna", "mal": ["MU-F-01.1"], "status": "utkast" },
+            { "id": "MU-F-01-03", "typ": "teori", "titel": "Härma rytmen", "mal": ["MU-F-01.2"], "status": "utkast" },
+            { "id": "MU-F-01-04", "typ": "ovning", "titel": "Rytmbilder: långa och korta", "mal": ["MU-F-01.2"], "status": "utkast" },
+            { "id": "MU-F-01-05", "typ": "teori", "titel": "Ord har rytm", "mal": ["MU-F-01.3"], "status": "utkast" },
+            { "id": "MU-F-01-06", "typ": "ovning", "titel": "Klappa namnen", "mal": ["MU-F-01.3"], "status": "utkast" },
+            { "id": "MU-F-01-07", "typ": "sammanfattning", "titel": "Sammanfattning: Puls och rytm i kroppen", "mal": ["MU-F-01.1","MU-F-01.2","MU-F-01.3"], "status": "utkast" },
+            { "id": "MU-F-01-08", "typ": "diagnos", "titel": "Diagnos: Puls och rytm i kroppen", "mal": ["MU-F-01.1","MU-F-01.2","MU-F-01.3"], "status": "utkast" },
+            { "id": "MU-F-01-09", "typ": "repetition", "titel": "En gång till: Puls och rytm i kroppen", "mal": ["MU-F-01.1","MU-F-01.2","MU-F-01.3"], "status": "utkast" },
+            { "id": "MU-F-01-10", "typ": "utmaning", "titel": "Utmaning: Puls och rytm i kroppen", "mal": ["MU-F-01.1","MU-F-01.2","MU-F-01.3"], "status": "utkast" }
+          ] },
+        { "id": "MU-F-02", "titel": "Lyssna: starkt, svagt, ljust och mörkt", "termin": "vt", "veckor": 4, "del": "forskoleklassen",
+          "laroplan": [],
+          "forkunskaper": ["MU-F-01"],
+          "mal": [
+            {"id":"MU-F-02.1","text":"Jag kan höra om musiken är stark eller svag."},
+            {"id":"MU-F-02.2","text":"Jag kan höra om en ton är ljus eller mörk."},
+            {"id":"MU-F-02.3","text":"Jag kan höra om musiken går snabbt eller långsamt."}
+          ],
+          "missuppfattningar": ["Ljus ton betyder stark ton, mörk ton betyder svag."],
+          "blad": [
+            { "id": "MU-F-02-01", "typ": "teori", "titel": "Starkt som lejon, svagt som mus", "mal": ["MU-F-02.1"], "status": "planerad" },
+            { "id": "MU-F-02-02", "typ": "ovning", "titel": "Rita stort för starkt", "mal": ["MU-F-02.1"], "status": "planerad" },
+            { "id": "MU-F-02-03", "typ": "teori", "titel": "Ljusa och mörka toner", "mal": ["MU-F-02.2"], "status": "planerad" },
+            { "id": "MU-F-02-04", "typ": "ovning", "titel": "Fågel eller björn?", "mal": ["MU-F-02.2"], "status": "planerad" },
+            { "id": "MU-F-02-05", "typ": "teori", "titel": "Snabbt och långsamt", "mal": ["MU-F-02.3"], "status": "planerad" },
+            { "id": "MU-F-02-06", "typ": "ovning", "titel": "Snigel eller hare?", "mal": ["MU-F-02.3"], "status": "planerad" },
+            { "id": "MU-F-02-07", "typ": "laboration", "titel": "Ljudpromenad: lyssna runt dig", "mal": ["MU-F-02.1","MU-F-02.2"], "status": "planerad" },
+            { "id": "MU-F-02-08", "typ": "sammanfattning", "titel": "Sammanfattning: Lyssna: starkt, svagt, ljust och mörkt", "mal": ["MU-F-02.1","MU-F-02.2","MU-F-02.3"], "status": "planerad" },
+            { "id": "MU-F-02-09", "typ": "diagnos", "titel": "Diagnos: Lyssna: starkt, svagt, ljust och mörkt", "mal": ["MU-F-02.1","MU-F-02.2","MU-F-02.3"], "status": "planerad" },
+            { "id": "MU-F-02-10", "typ": "repetition", "titel": "En gång till: Lyssna: starkt, svagt, ljust och mörkt", "mal": ["MU-F-02.1","MU-F-02.2","MU-F-02.3"], "status": "planerad" },
+            { "id": "MU-F-02-11", "typ": "utmaning", "titel": "Utmaning: Lyssna: starkt, svagt, ljust och mörkt", "mal": ["MU-F-02.1","MU-F-02.2","MU-F-02.3"], "status": "planerad" }
+          ] }
+      ] },
+    { "ak": "1",
+      "oversikt": "Puls och rytm får bilder, rösten utforskas och sköts om, och vi lär känna instrument man slår på, knäpper på och trycker på.",
+      "milstolpar": [
+        "Efter åk 1 kan eleven skilja på puls och rytm och läsa enkla rytmbilder med ta och ti-ti.",
+        "Efter åk 1 kan eleven använda rösten på flera sätt och berätta hur man är rädd om den.",
+        "Efter åk 1 kan eleven sortera vanliga instrument i slagverk, stränginstrument och tangentinstrument."
+      ],
+      "enheter": [
+        { "id": "MU-1-01", "titel": "Puls och rytm", "termin": "ht", "veckor": 5,
+          "laroplan": ["MU.1-3.2.4","MU.1-3.1.2","MU.1-3.2.5"],
+          "forkunskaper": ["MU-F-01"],
+          "mal": [
+            {"id":"MU-1-01.1","text":"Jag kan förklara skillnaden mellan puls och rytm."},
+            {"id":"MU-1-01.2","text":"Jag kan läsa och klappa rytmer med ta, ti-ti och paus."},
+            {"id":"MU-1-01.3","text":"Jag kan hitta på en egen rytm på fyra pulsslag."}
+          ],
+          "missuppfattningar": ["Rytmen är samma sak som pulsen – man klappar alltid lika.","Vid paus ska man klappa tyst."],
+          "blad": [
+            { "id": "MU-1-01-01", "typ": "teori", "titel": "Puls är jämn – rytm är mönster", "mal": ["MU-1-01.1"], "status": "utkast" },
+            { "id": "MU-1-01-02", "typ": "ovning", "titel": "Puls eller rytm?", "mal": ["MU-1-01.1"], "status": "utkast" },
+            { "id": "MU-1-01-03", "typ": "teori", "titel": "Ta och ti-ti", "mal": ["MU-1-01.2"], "status": "utkast" },
+            { "id": "MU-1-01-04", "typ": "ovning", "titel": "Läs och klappa", "mal": ["MU-1-01.2"], "status": "utkast" },
+            { "id": "MU-1-01-05", "typ": "teori", "titel": "Paus – tyst men viktig", "mal": ["MU-1-01.2"], "status": "utkast" },
+            { "id": "MU-1-01-06", "typ": "ovning", "titel": "Rytmer med paus", "mal": ["MU-1-01.2"], "status": "utkast" },
+            { "id": "MU-1-01-07", "typ": "laboration", "titel": "Min egen rytm", "mal": ["MU-1-01.3"], "status": "utkast" },
+            { "id": "MU-1-01-08", "typ": "sammanfattning", "titel": "Sammanfattning: Puls och rytm", "mal": ["MU-1-01.1","MU-1-01.2","MU-1-01.3"], "status": "utkast" },
+            { "id": "MU-1-01-09", "typ": "diagnos", "titel": "Diagnos: Puls och rytm", "mal": ["MU-1-01.1","MU-1-01.2","MU-1-01.3"], "status": "utkast" },
+            { "id": "MU-1-01-10", "typ": "repetition", "titel": "En gång till: Puls och rytm", "mal": ["MU-1-01.1","MU-1-01.2","MU-1-01.3"], "status": "utkast" },
+            { "id": "MU-1-01-11", "typ": "utmaning", "titel": "Utmaning: Puls och rytm", "mal": ["MU-1-01.1","MU-1-01.2","MU-1-01.3"], "status": "utkast" }
+          ] },
+        { "id": "MU-1-02", "titel": "Rösten", "termin": "vt", "veckor": 4,
+          "laroplan": ["MU.1-3.2.1","MU.1-3.2.3","MU.1-3.1.1","MU.1-3.1.2"],
+          "forkunskaper": ["MU-F-02"],
+          "mal": [
+            {"id":"MU-1-02.1","text":"Jag kan använda rösten på olika sätt: viska, tala, ropa, sjunga."},
+            {"id":"MU-1-02.2","text":"Jag kan sjunga ljust och mörkt, starkt och svagt."},
+            {"id":"MU-1-02.3","text":"Jag kan berätta hur jag tar hand om min röst."}
+          ],
+          "missuppfattningar": ["Man sjunger bättre ju starkare man tar i."],
+          "blad": [
+            { "id": "MU-1-02-01", "typ": "teori", "titel": "Fyra röster i en", "mal": ["MU-1-02.1"], "status": "planerad" },
+            { "id": "MU-1-02-02", "typ": "ovning", "titel": "Vilken röst passar?", "mal": ["MU-1-02.1"], "status": "planerad" },
+            { "id": "MU-1-02-03", "typ": "teori", "titel": "Röstens berg-och-dalbana", "mal": ["MU-1-02.2"], "status": "planerad" },
+            { "id": "MU-1-02-04", "typ": "ovning", "titel": "Följ linjen med rösten", "mal": ["MU-1-02.2"], "status": "planerad" },
+            { "id": "MU-1-02-05", "typ": "teori", "titel": "Var rädd om rösten", "mal": ["MU-1-02.3"], "status": "planerad" },
+            { "id": "MU-1-02-06", "typ": "ovning", "titel": "Bra eller dåligt för rösten?", "mal": ["MU-1-02.3"], "status": "planerad" },
+            { "id": "MU-1-02-07", "typ": "sammanfattning", "titel": "Sammanfattning: Rösten", "mal": ["MU-1-02.1","MU-1-02.2","MU-1-02.3"], "status": "planerad" },
+            { "id": "MU-1-02-08", "typ": "diagnos", "titel": "Diagnos: Rösten", "mal": ["MU-1-02.1","MU-1-02.2","MU-1-02.3"], "status": "planerad" },
+            { "id": "MU-1-02-09", "typ": "repetition", "titel": "En gång till: Rösten", "mal": ["MU-1-02.1","MU-1-02.2","MU-1-02.3"], "status": "planerad" },
+            { "id": "MU-1-02-10", "typ": "utmaning", "titel": "Utmaning: Rösten", "mal": ["MU-1-02.1","MU-1-02.2","MU-1-02.3"], "status": "planerad" }
+          ] },
+        { "id": "MU-1-03", "titel": "Instrument: slå, knäppa, trycka", "termin": "vt", "veckor": 5,
+          "laroplan": ["MU.1-3.2.2","MU.1-3.3.2","MU.1-3.2.3"],
+          "forkunskaper": ["MU-F-02"],
+          "mal": [
+            {"id":"MU-1-03.1","text":"Jag kan namnge några slagverk, stränginstrument och tangentinstrument."},
+            {"id":"MU-1-03.2","text":"Jag kan berätta hur ljudet blir till på ett instrument."},
+            {"id":"MU-1-03.3","text":"Jag vet hur jag skyddar min hörsel när det är starkt ljud."}
+          ],
+          "missuppfattningar": ["Stora instrument låter alltid starkare än små.","Öronen vänjer sig vid starkt ljud, så det är inte farligt."],
+          "blad": [
+            { "id": "MU-1-03-01", "typ": "teori", "titel": "Slagverk – man slår, skakar eller skrapar", "mal": ["MU-1-03.1","MU-1-03.2"], "status": "planerad" },
+            { "id": "MU-1-03-02", "typ": "teori", "titel": "Strängar som svänger", "mal": ["MU-1-03.1","MU-1-03.2"], "status": "planerad" },
+            { "id": "MU-1-03-03", "typ": "teori", "titel": "Tangenter", "mal": ["MU-1-03.1","MU-1-03.2"], "status": "planerad" },
+            { "id": "MU-1-03-04", "typ": "ovning", "titel": "Sortera instrumenten", "mal": ["MU-1-03.1"], "status": "planerad" },
+            { "id": "MU-1-03-05", "typ": "laboration", "titel": "Bygg ett gummibandsinstrument", "mal": ["MU-1-03.2"], "status": "planerad" },
+            { "id": "MU-1-03-06", "typ": "teori", "titel": "Var rädd om öronen", "mal": ["MU-1-03.3"], "status": "planerad" },
+            { "id": "MU-1-03-07", "typ": "ovning", "titel": "Starkt eller lagom?", "mal": ["MU-1-03.3"], "status": "planerad" },
+            { "id": "MU-1-03-08", "typ": "sammanfattning", "titel": "Sammanfattning: Instrument: slå, knäppa, trycka", "mal": ["MU-1-03.1","MU-1-03.2","MU-1-03.3"], "status": "planerad" },
+            { "id": "MU-1-03-09", "typ": "diagnos", "titel": "Diagnos: Instrument: slå, knäppa, trycka", "mal": ["MU-1-03.1","MU-1-03.2","MU-1-03.3"], "status": "planerad" },
+            { "id": "MU-1-03-10", "typ": "repetition", "titel": "En gång till: Instrument: slå, knäppa, trycka", "mal": ["MU-1-03.1","MU-1-03.2","MU-1-03.3"], "status": "planerad" },
+            { "id": "MU-1-03-11", "typ": "utmaning", "titel": "Utmaning: Instrument: slå, knäppa, trycka", "mal": ["MU-1-03.1","MU-1-03.2","MU-1-03.3"], "status": "planerad" }
+          ] }
+      ] },
+    { "ak": "2",
+      "oversikt": "Musikens byggstenar får namn, vi sjunger i kanon och växelsång och berättar en saga med ljud.",
+      "milstolpar": [
+        "Efter åk 2 kan eleven beskriva musik med orden tempo, dynamik, tonhöjd och klang.",
+        "Efter åk 2 kan eleven sjunga med i en kanon och en växelsång och berätta hur de är uppbyggda.",
+        "Efter åk 2 kan eleven tillsammans med andra göra en ljudsaga med röst, kropp och instrument."
+      ],
+      "enheter": [
+        { "id": "MU-2-01", "titel": "Musikens byggstenar", "termin": "ht", "veckor": 5,
+          "laroplan": ["MU.1-3.2.4","MU.1-3.3.3","MU.1-3.2.5"],
+          "forkunskaper": ["MU-1-01"],
+          "mal": [
+            {"id":"MU-2-01.1","text":"Jag kan beskriva musik med orden tempo och dynamik."},
+            {"id":"MU-2-01.2","text":"Jag kan visa tonhöjd med handen och med en linje."},
+            {"id":"MU-2-01.3","text":"Jag kan berätta vad klang är med ett exempel."},
+            {"id":"MU-2-01.4","text":"Jag kan berätta vilka tankar och bilder musik ger mig."}
+          ],
+          "missuppfattningar": ["Tempo och dynamik är samma sak: snabb musik är stark.","Alla får samma bilder i huvudet av samma musik."],
+          "blad": [
+            { "id": "MU-2-01-01", "typ": "teori", "titel": "Tempo: musikens fart", "mal": ["MU-2-01.1"], "status": "planerad" },
+            { "id": "MU-2-01-02", "typ": "teori", "titel": "Dynamik: från pianissimo till fortissimo", "mal": ["MU-2-01.1"], "status": "planerad" },
+            { "id": "MU-2-01-03", "typ": "ovning", "titel": "Tecknen p och f", "mal": ["MU-2-01.1"], "status": "planerad" },
+            { "id": "MU-2-01-04", "typ": "teori", "titel": "Tonhöjd: uppåt och nedåt", "mal": ["MU-2-01.2"], "status": "planerad" },
+            { "id": "MU-2-01-05", "typ": "ovning", "titel": "Rita melodins väg", "mal": ["MU-2-01.2"], "status": "planerad" },
+            { "id": "MU-2-01-06", "typ": "teori", "titel": "Klang: samma ton, olika röst", "mal": ["MU-2-01.3"], "status": "planerad" },
+            { "id": "MU-2-01-07", "typ": "ovning", "titel": "Vems klang?", "mal": ["MU-2-01.3"], "status": "planerad" },
+            { "id": "MU-2-01-08", "typ": "laboration", "titel": "Lyssna och rita", "mal": ["MU-2-01.4"], "status": "planerad" },
+            { "id": "MU-2-01-09", "typ": "sammanfattning", "titel": "Sammanfattning: Musikens byggstenar", "mal": ["MU-2-01.1","MU-2-01.2","MU-2-01.3","MU-2-01.4"], "status": "planerad" },
+            { "id": "MU-2-01-10", "typ": "diagnos", "titel": "Diagnos: Musikens byggstenar", "mal": ["MU-2-01.1","MU-2-01.2","MU-2-01.3","MU-2-01.4"], "status": "planerad" },
+            { "id": "MU-2-01-11", "typ": "repetition", "titel": "En gång till: Musikens byggstenar", "mal": ["MU-2-01.1","MU-2-01.2","MU-2-01.3","MU-2-01.4"], "status": "planerad" },
+            { "id": "MU-2-01-12", "typ": "utmaning", "titel": "Utmaning: Musikens byggstenar", "mal": ["MU-2-01.1","MU-2-01.2","MU-2-01.3","MU-2-01.4"], "status": "planerad" }
+          ] },
+        { "id": "MU-2-02", "titel": "Sjunga tillsammans", "termin": "vt", "veckor": 5,
+          "laroplan": ["MU.1-3.1.1","MU.1-3.3.1","MU.1-3.2.1"],
+          "forkunskaper": ["MU-1-02"],
+          "mal": [
+            {"id":"MU-2-02.1","text":"Jag kan förklara vad unison sång, växelsång och kanon är."},
+            {"id":"MU-2-02.2","text":"Jag kan hålla min stämma i en enkel kanon."},
+            {"id":"MU-2-02.3","text":"Jag kan berätta om några svenska och nordiska barnvisor."}
+          ],
+          "missuppfattningar": ["I en kanon sjunger grupperna olika sånger."],
+          "blad": [
+            { "id": "MU-2-02-01", "typ": "teori", "titel": "Unisont – alla sjunger samma", "mal": ["MU-2-02.1"], "status": "planerad" },
+            { "id": "MU-2-02-02", "typ": "teori", "titel": "Växelsång – fråga och svar", "mal": ["MU-2-02.1"], "status": "planerad" },
+            { "id": "MU-2-02-03", "typ": "teori", "titel": "Kanon – samma sång, olika start", "mal": ["MU-2-02.1","MU-2-02.2"], "status": "planerad" },
+            { "id": "MU-2-02-04", "typ": "ovning", "titel": "Vem sjunger när?", "mal": ["MU-2-02.1","MU-2-02.2"], "status": "planerad" },
+            { "id": "MU-2-02-05", "typ": "las", "titel": "Visor som barn har sjungit länge", "mal": ["MU-2-02.3"], "status": "planerad" },
+            { "id": "MU-2-02-06", "typ": "ovning", "titel": "Vilken visa?", "mal": ["MU-2-02.3"], "status": "planerad" },
+            { "id": "MU-2-02-07", "typ": "projekt", "titel": "Vår kanon", "mal": ["MU-2-02.2"], "status": "planerad" },
+            { "id": "MU-2-02-08", "typ": "sammanfattning", "titel": "Sammanfattning: Sjunga tillsammans", "mal": ["MU-2-02.1","MU-2-02.2","MU-2-02.3"], "status": "planerad" },
+            { "id": "MU-2-02-09", "typ": "diagnos", "titel": "Diagnos: Sjunga tillsammans", "mal": ["MU-2-02.1","MU-2-02.2","MU-2-02.3"], "status": "planerad" },
+            { "id": "MU-2-02-10", "typ": "repetition", "titel": "En gång till: Sjunga tillsammans", "mal": ["MU-2-02.1","MU-2-02.2","MU-2-02.3"], "status": "planerad" },
+            { "id": "MU-2-02-11", "typ": "utmaning", "titel": "Utmaning: Sjunga tillsammans", "mal": ["MU-2-02.1","MU-2-02.2","MU-2-02.3"], "status": "planerad" }
+          ] },
+        { "id": "MU-2-03", "titel": "Ljudsaga – berätta med ljud", "termin": "vt", "veckor": 4,
+          "laroplan": ["MU.1-3.1.4","MU.1-3.1.3","MU.1-3.1.2","MU.1-3.2.2"],
+          "forkunskaper": ["MU-2-01"],
+          "mal": [
+            {"id":"MU-2-03.1","text":"Jag kan välja ljud som passar till en händelse i en saga."},
+            {"id":"MU-2-03.2","text":"Jag kan skriva en ljudplan med bilder och tecken."},
+            {"id":"MU-2-03.3","text":"Jag kan spela min del i en ljudsaga på rätt ställe."}
+          ],
+          "missuppfattningar": ["En ljudsaga blir bäst om alla ljud hörs hela tiden."],
+          "blad": [
+            { "id": "MU-2-03-01", "typ": "teori", "titel": "Ljud kan berätta", "mal": ["MU-2-03.1"], "status": "planerad" },
+            { "id": "MU-2-03-02", "typ": "ovning", "titel": "Vilket ljud passar?", "mal": ["MU-2-03.1"], "status": "planerad" },
+            { "id": "MU-2-03-03", "typ": "teori", "titel": "Ljudplan – noter med bilder", "mal": ["MU-2-03.2"], "status": "planerad" },
+            { "id": "MU-2-03-04", "typ": "ovning", "titel": "Läs ljudplanen", "mal": ["MU-2-03.2"], "status": "planerad" },
+            { "id": "MU-2-03-05", "typ": "las", "titel": "Sagan: Natten i skogen", "mal": ["MU-2-03.1"], "status": "planerad" },
+            { "id": "MU-2-03-06", "typ": "projekt", "titel": "Vår ljudsaga", "mal": ["MU-2-03.1","MU-2-03.2","MU-2-03.3"], "status": "planerad" },
+            { "id": "MU-2-03-07", "typ": "sammanfattning", "titel": "Sammanfattning: Ljudsaga – berätta med ljud", "mal": ["MU-2-03.1","MU-2-03.2","MU-2-03.3"], "status": "planerad" },
+            { "id": "MU-2-03-08", "typ": "diagnos", "titel": "Diagnos: Ljudsaga – berätta med ljud", "mal": ["MU-2-03.1","MU-2-03.2","MU-2-03.3"], "status": "planerad" },
+            { "id": "MU-2-03-09", "typ": "repetition", "titel": "En gång till: Ljudsaga – berätta med ljud", "mal": ["MU-2-03.1","MU-2-03.2","MU-2-03.3"], "status": "planerad" },
+            { "id": "MU-2-03-10", "typ": "utmaning", "titel": "Utmaning: Ljudsaga – berätta med ljud", "mal": ["MU-2-03.1","MU-2-03.2","MU-2-03.3"], "status": "planerad" }
+          ] }
+      ] },
+    { "ak": "3",
+      "oversikt": "Noterna blir musikens skrift, vi sjunger sånger som hör till högtider och vardag och ordnar instrumenten i familjer.",
+      "milstolpar": [
+        "Efter åk 3 kan eleven läsa och skriva enkla rytmer med helnot, halvnot, fjärdedelsnot och åttondelar och visa var tonerna sitter på notraden.",
+        "Efter åk 3 kan eleven sjunga med i nationalsången och några vanliga sånger och psalmer vid högtider och berätta när de sjungs.",
+        "Efter åk 3 kan eleven beskriva instrumentfamiljerna och göra en kort egen komposition utifrån en bild."
+      ],
+      "enheter": [
+        { "id": "MU-3-01", "titel": "Noterna – musikens skrift", "termin": "ht", "veckor": 6,
+          "laroplan": ["MU.1-3.2.5","MU.1-3.2.4"],
+          "forkunskaper": ["MU-1-01","MU-2-01"],
+          "mal": [
+            {"id":"MU-3-01.1","text":"Jag kan namnge och räkna helnot, halvnot, fjärdedelsnot och åttondelsnoter."},
+            {"id":"MU-3-01.2","text":"Jag kan förklara notrader, g-klav och taktstreck."},
+            {"id":"MU-3-01.3","text":"Jag kan se om en melodi går uppåt, nedåt eller ligger still i noterna."},
+            {"id":"MU-3-01.4","text":"Jag kan skriva en egen rytm i fyra takter."}
+          ],
+          "missuppfattningar": ["En halvnot är kortare än en fjärdedelsnot, för \"halv\" är mindre än \"fjärdedel\".","Noter högt upp på raderna låter starkare."],
+          "blad": [
+            { "id": "MU-3-01-01", "typ": "teori", "titel": "Notvärden: hur länge varar tonen?", "mal": ["MU-3-01.1"], "status": "planerad" },
+            { "id": "MU-3-01-02", "typ": "ovning", "titel": "Räkna pulsslagen", "mal": ["MU-3-01.1"], "status": "planerad" },
+            { "id": "MU-3-01-03", "typ": "teori", "titel": "Notraderna och g-klaven", "mal": ["MU-3-01.2"], "status": "planerad" },
+            { "id": "MU-3-01-04", "typ": "ovning", "titel": "Linje eller mellanrum?", "mal": ["MU-3-01.2"], "status": "planerad" },
+            { "id": "MU-3-01-05", "typ": "teori", "titel": "Melodin går upp och ner", "mal": ["MU-3-01.3"], "status": "planerad" },
+            { "id": "MU-3-01-06", "typ": "ovning", "titel": "Följ melodin", "mal": ["MU-3-01.3"], "status": "planerad" },
+            { "id": "MU-3-01-07", "typ": "teori", "titel": "Takten delar in musiken", "mal": ["MU-3-01.2"], "status": "planerad" },
+            { "id": "MU-3-01-08", "typ": "ovning", "titel": "Fyll takterna", "mal": ["MU-3-01.1","MU-3-01.4"], "status": "planerad" },
+            { "id": "MU-3-01-09", "typ": "laboration", "titel": "Tärningsrytmen", "mal": ["MU-3-01.4"], "status": "planerad" },
+            { "id": "MU-3-01-10", "typ": "sammanfattning", "titel": "Sammanfattning: Noterna – musikens skrift", "mal": ["MU-3-01.1","MU-3-01.2","MU-3-01.3","MU-3-01.4"], "status": "planerad" },
+            { "id": "MU-3-01-11", "typ": "diagnos", "titel": "Diagnos: Noterna – musikens skrift", "mal": ["MU-3-01.1","MU-3-01.2","MU-3-01.3","MU-3-01.4"], "status": "planerad" },
+            { "id": "MU-3-01-12", "typ": "repetition", "titel": "En gång till: Noterna – musikens skrift", "mal": ["MU-3-01.1","MU-3-01.2","MU-3-01.3","MU-3-01.4"], "status": "planerad" },
+            { "id": "MU-3-01-13", "typ": "utmaning", "titel": "Utmaning: Noterna – musikens skrift", "mal": ["MU-3-01.1","MU-3-01.2","MU-3-01.3","MU-3-01.4"], "status": "planerad" }
+          ] },
+        { "id": "MU-3-02", "titel": "Sånger vi sjunger tillsammans", "termin": "vt", "veckor": 5,
+          "laroplan": ["MU.1-3.3.1","MU.1-3.1.1"],
+          "forkunskaper": ["MU-2-02"],
+          "mal": [
+            {"id":"MU-3-02.1","text":"Jag kan berätta när och varför nationalsången sjungs."},
+            {"id":"MU-3-02.2","text":"Jag kan ge exempel på sånger som hör till årets högtider."},
+            {"id":"MU-3-02.3","text":"Jag kan berätta vad en psalm är och nämna en som ofta sjungs vid skolavslutningar."}
+          ],
+          "missuppfattningar": ["Nationalsången är bestämd i lag."],
+          "blad": [
+            { "id": "MU-3-02-01", "typ": "teori", "titel": "Du gamla, du fria", "mal": ["MU-3-02.1"], "status": "planerad" },
+            { "id": "MU-3-02-02", "typ": "ovning", "titel": "Ord i nationalsången", "mal": ["MU-3-02.1"], "status": "planerad" },
+            { "id": "MU-3-02-03", "typ": "teori", "titel": "Sånger året runt", "mal": ["MU-3-02.2"], "status": "planerad" },
+            { "id": "MU-3-02-04", "typ": "ovning", "titel": "Vilken högtid?", "mal": ["MU-3-02.2"], "status": "planerad" },
+            { "id": "MU-3-02-05", "typ": "teori", "titel": "Psalmer – sånger i kyrkan och på avslutningen", "mal": ["MU-3-02.3"], "status": "planerad" },
+            { "id": "MU-3-02-06", "typ": "ovning", "titel": "Min sångkalender", "mal": ["MU-3-02.2","MU-3-02.3"], "status": "planerad" },
+            { "id": "MU-3-02-07", "typ": "sammanfattning", "titel": "Sammanfattning: Sånger vi sjunger tillsammans", "mal": ["MU-3-02.1","MU-3-02.2","MU-3-02.3"], "status": "planerad" },
+            { "id": "MU-3-02-08", "typ": "diagnos", "titel": "Diagnos: Sånger vi sjunger tillsammans", "mal": ["MU-3-02.1","MU-3-02.2","MU-3-02.3"], "status": "planerad" },
+            { "id": "MU-3-02-09", "typ": "repetition", "titel": "En gång till: Sånger vi sjunger tillsammans", "mal": ["MU-3-02.1","MU-3-02.2","MU-3-02.3"], "status": "planerad" },
+            { "id": "MU-3-02-10", "typ": "utmaning", "titel": "Utmaning: Sånger vi sjunger tillsammans", "mal": ["MU-3-02.1","MU-3-02.2","MU-3-02.3"], "status": "planerad" }
+          ] },
+        { "id": "MU-3-03", "titel": "Instrumentfamiljer och egen musik", "termin": "vt", "veckor": 5,
+          "laroplan": ["MU.1-3.3.2","MU.1-3.2.2","MU.1-3.1.3","MU.1-3.2.3","MU.1-3.1.2"],
+          "forkunskaper": ["MU-1-03"],
+          "mal": [
+            {"id":"MU-3-03.1","text":"Jag kan sortera instrument i stråk-, blås-, slagverks-, tangent- och stränginstrument."},
+            {"id":"MU-3-03.2","text":"Jag kan beskriva hur några instrument ser ut och låter."},
+            {"id":"MU-3-03.3","text":"Jag kan göra en kort komposition utifrån en bild."},
+            {"id":"MU-3-03.4","text":"Jag kan förklara varför starkt ljud kan skada hörseln."}
+          ],
+          "missuppfattningar": ["En flöjt är ett träblåsinstrument för att den är gjord av trä.","Alla instrument med strängar spelas med stråke."],
+          "blad": [
+            { "id": "MU-3-03-01", "typ": "teori", "titel": "Stråkinstrument", "mal": ["MU-3-03.1","MU-3-03.2"], "status": "planerad" },
+            { "id": "MU-3-03-02", "typ": "teori", "titel": "Blåsinstrument: trä och bleck", "mal": ["MU-3-03.1","MU-3-03.2"], "status": "planerad" },
+            { "id": "MU-3-03-03", "typ": "ovning", "titel": "Vilken familj?", "mal": ["MU-3-03.1"], "status": "planerad" },
+            { "id": "MU-3-03-04", "typ": "ovning", "titel": "Gissa instrumentet", "mal": ["MU-3-03.2"], "status": "planerad" },
+            { "id": "MU-3-03-05", "typ": "teori", "titel": "Från bild till musik", "mal": ["MU-3-03.3"], "status": "planerad" },
+            { "id": "MU-3-03-06", "typ": "projekt", "titel": "Min bildkomposition", "mal": ["MU-3-03.3"], "status": "planerad" },
+            { "id": "MU-3-03-07", "typ": "teori", "titel": "Öronen är känsliga", "mal": ["MU-3-03.4"], "status": "planerad" },
+            { "id": "MU-3-03-08", "typ": "ovning", "titel": "Hur starkt är det?", "mal": ["MU-3-03.4"], "status": "planerad" },
+            { "id": "MU-3-03-09", "typ": "sammanfattning", "titel": "Sammanfattning: Instrumentfamiljer och egen musik", "mal": ["MU-3-03.1","MU-3-03.2","MU-3-03.3","MU-3-03.4"], "status": "planerad" },
+            { "id": "MU-3-03-10", "typ": "diagnos", "titel": "Diagnos: Instrumentfamiljer och egen musik", "mal": ["MU-3-03.1","MU-3-03.2","MU-3-03.3","MU-3-03.4"], "status": "planerad" },
+            { "id": "MU-3-03-11", "typ": "repetition", "titel": "En gång till: Instrumentfamiljer och egen musik", "mal": ["MU-3-03.1","MU-3-03.2","MU-3-03.3","MU-3-03.4"], "status": "planerad" },
+            { "id": "MU-3-03-12", "typ": "utmaning", "titel": "Utmaning: Instrumentfamiljer och egen musik", "mal": ["MU-3-03.1","MU-3-03.2","MU-3-03.3","MU-3-03.4"], "status": "planerad" }
+          ] }
+      ] },
+    { "ak": "4",
+      "oversikt": "Notläsningen byggs ut med takt och tonnamn, rösten får fler uttryck och vi lär känna orkestern och bandet.",
+      "milstolpar": [
+        "Efter åk 4 kan eleven läsa rytmer i 4/4 och 3/4 och namnge tonerna i g-klav från c1 till g2.",
+        "Efter åk 4 kan eleven hitta tonerna på en klaviatur och spela en enkel melodi efter noter eller tonnamn.",
+        "Efter åk 4 kan eleven beskriva sång, rap och jojk och hur man vårdar röst och hörsel.",
+        "Efter åk 4 kan eleven beskriva instrumentens uppgifter i en orkester och i ett band."
+      ],
+      "enheter": [
+        { "id": "MU-4-01", "titel": "Takt och notvärden", "termin": "ht", "veckor": 5,
+          "laroplan": ["MU.4-6.2.4","MU.4-6.2.5"],
+          "forkunskaper": ["MU-3-01"],
+          "mal": [
+            {"id":"MU-4-01.1","text":"Jag kan förklara vad taktarten 4/4 och 3/4 betyder."},
+            {"id":"MU-4-01.2","text":"Jag kan räkna notvärden och pauser så att takten blir full."},
+            {"id":"MU-4-01.3","text":"Jag kan förklara vad en punkt efter en not gör."},
+            {"id":"MU-4-01.4","text":"Jag kan känna betonade och obetonade slag."}
+          ],
+          "missuppfattningar": ["Siffrorna i taktarten är ett bråk som ska räknas ut.","Alla slag i takten är lika starka."],
+          "blad": [
+            { "id": "MU-4-01-01", "typ": "teori", "titel": "Taktarten: två siffror som bestämmer", "mal": ["MU-4-01.1"], "status": "utkast" },
+            { "id": "MU-4-01-02", "typ": "ovning", "titel": "Vilken taktart?", "mal": ["MU-4-01.1"], "status": "utkast" },
+            { "id": "MU-4-01-03", "typ": "teori", "titel": "Pauser har också värden", "mal": ["MU-4-01.2"], "status": "utkast" },
+            { "id": "MU-4-01-04", "typ": "ovning", "titel": "Fyll takten", "mal": ["MU-4-01.2"], "status": "utkast" },
+            { "id": "MU-4-01-05", "typ": "teori", "titel": "Punkten förlänger", "mal": ["MU-4-01.3"], "status": "utkast" },
+            { "id": "MU-4-01-06", "typ": "ovning", "titel": "Räkna med punkterade noter", "mal": ["MU-4-01.3"], "status": "utkast" },
+            { "id": "MU-4-01-07", "typ": "teori", "titel": "Ettan är tyngst", "mal": ["MU-4-01.4"], "status": "utkast" },
+            { "id": "MU-4-01-08", "typ": "laboration", "titel": "Vals eller marsch?", "mal": ["MU-4-01.1","MU-4-01.4"], "status": "utkast" },
+            { "id": "MU-4-01-09", "typ": "sammanfattning", "titel": "Sammanfattning: Takt och notvärden", "mal": ["MU-4-01.1","MU-4-01.2","MU-4-01.3","MU-4-01.4"], "status": "utkast" },
+            { "id": "MU-4-01-10", "typ": "diagnos", "titel": "Diagnos: Takt och notvärden", "mal": ["MU-4-01.1","MU-4-01.2","MU-4-01.3","MU-4-01.4"], "status": "utkast" },
+            { "id": "MU-4-01-11", "typ": "repetition", "titel": "En gång till: Takt och notvärden", "mal": ["MU-4-01.1","MU-4-01.2","MU-4-01.3","MU-4-01.4"], "status": "utkast" },
+            { "id": "MU-4-01-12", "typ": "utmaning", "titel": "Utmaning: Takt och notvärden", "mal": ["MU-4-01.1","MU-4-01.2","MU-4-01.3","MU-4-01.4"], "status": "utkast" }
+          ] },
+        { "id": "MU-4-02", "titel": "Tonerna på notraden och klaviaturen", "termin": "ht", "veckor": 5,
+          "laroplan": ["MU.4-6.2.5","MU.4-6.2.2","MU.4-6.1.1"],
+          "forkunskaper": ["MU-3-01"],
+          "mal": [
+            {"id":"MU-4-02.1","text":"Jag kan namnge tonerna på linjer och i mellanrum i g-klav."},
+            {"id":"MU-4-02.2","text":"Jag kan hitta c, d, e, f, g, a och h på klaviaturen."},
+            {"id":"MU-4-02.3","text":"Jag kan spela eller sjunga en kort melodi efter noter."},
+            {"id":"MU-4-02.4","text":"Jag kan förklara vad en oktav är."}
+          ],
+          "missuppfattningar": ["Tonerna heter a, b, c … i alfabetisk ordning från första linjen.","Efter g kommer h, i, j."],
+          "blad": [
+            { "id": "MU-4-02-01", "typ": "teori", "titel": "Tonernas namn: c d e f g a h", "mal": ["MU-4-02.1"], "status": "planerad" },
+            { "id": "MU-4-02-02", "typ": "ovning", "titel": "Skriv tonnamnen", "mal": ["MU-4-02.1"], "status": "planerad" },
+            { "id": "MU-4-02-03", "typ": "teori", "titel": "Klaviaturen: två och tre svarta", "mal": ["MU-4-02.2"], "status": "planerad" },
+            { "id": "MU-4-02-04", "typ": "ovning", "titel": "Hitta tonen på klaviaturen", "mal": ["MU-4-02.2"], "status": "planerad" },
+            { "id": "MU-4-02-05", "typ": "teori", "titel": "Oktaven – samma ton igen", "mal": ["MU-4-02.4"], "status": "planerad" },
+            { "id": "MU-4-02-06", "typ": "ovning", "titel": "Hemligt ord i noter", "mal": ["MU-4-02.1"], "status": "planerad" },
+            { "id": "MU-4-02-07", "typ": "laboration", "titel": "Spela efter noter: tre melodier", "mal": ["MU-4-02.3"], "status": "planerad" },
+            { "id": "MU-4-02-08", "typ": "sammanfattning", "titel": "Sammanfattning: Tonerna på notraden och klaviaturen", "mal": ["MU-4-02.1","MU-4-02.2","MU-4-02.3","MU-4-02.4"], "status": "planerad" },
+            { "id": "MU-4-02-09", "typ": "diagnos", "titel": "Diagnos: Tonerna på notraden och klaviaturen", "mal": ["MU-4-02.1","MU-4-02.2","MU-4-02.3","MU-4-02.4"], "status": "planerad" },
+            { "id": "MU-4-02-10", "typ": "repetition", "titel": "En gång till: Tonerna på notraden och klaviaturen", "mal": ["MU-4-02.1","MU-4-02.2","MU-4-02.3","MU-4-02.4"], "status": "planerad" },
+            { "id": "MU-4-02-11", "typ": "utmaning", "titel": "Utmaning: Tonerna på notraden och klaviaturen", "mal": ["MU-4-02.1","MU-4-02.2","MU-4-02.3","MU-4-02.4"], "status": "planerad" }
+          ] },
+        { "id": "MU-4-03", "titel": "Rösten: sång, rap och jojk", "termin": "vt", "veckor": 4,
+          "laroplan": ["MU.4-6.2.1","MU.4-6.2.3","MU.4-6.1.2"],
+          "forkunskaper": ["MU-1-02"],
+          "mal": [
+            {"id":"MU-4-03.1","text":"Jag kan beskriva hur ljudet blir till i stämbanden och formas i munnen."},
+            {"id":"MU-4-03.2","text":"Jag kan beskriva vad som kännetecknar sång, rap och jojk."},
+            {"id":"MU-4-03.3","text":"Jag kan värma upp rösten och skydda röst och hörsel."}
+          ],
+          "missuppfattningar": ["Rap är inte musik eftersom man inte sjunger toner.","En jojk handlar \"om\" något – men man jojkar någon eller något."],
+          "blad": [
+            { "id": "MU-4-03-01", "typ": "teori", "titel": "Så fungerar rösten", "mal": ["MU-4-03.1"], "status": "planerad" },
+            { "id": "MU-4-03-02", "typ": "ovning", "titel": "Röstens väg", "mal": ["MU-4-03.1"], "status": "planerad" },
+            { "id": "MU-4-03-03", "typ": "teori", "titel": "Rap – rytm och rim", "mal": ["MU-4-03.2"], "status": "planerad" },
+            { "id": "MU-4-03-04", "typ": "teori", "titel": "Jojk – samernas sångsätt", "mal": ["MU-4-03.2"], "status": "planerad" },
+            { "id": "MU-4-03-05", "typ": "ovning", "titel": "Sång, rap eller jojk?", "mal": ["MU-4-03.2"], "status": "planerad" },
+            { "id": "MU-4-03-06", "typ": "teori", "titel": "Röstvård och hörselvård", "mal": ["MU-4-03.3"], "status": "planerad" },
+            { "id": "MU-4-03-07", "typ": "laboration", "titel": "Skriv fyra rader rap", "mal": ["MU-4-03.2"], "status": "planerad" },
+            { "id": "MU-4-03-08", "typ": "sammanfattning", "titel": "Sammanfattning: Rösten: sång, rap och jojk", "mal": ["MU-4-03.1","MU-4-03.2","MU-4-03.3"], "status": "planerad" },
+            { "id": "MU-4-03-09", "typ": "diagnos", "titel": "Diagnos: Rösten: sång, rap och jojk", "mal": ["MU-4-03.1","MU-4-03.2","MU-4-03.3"], "status": "planerad" },
+            { "id": "MU-4-03-10", "typ": "repetition", "titel": "En gång till: Rösten: sång, rap och jojk", "mal": ["MU-4-03.1","MU-4-03.2","MU-4-03.3"], "status": "planerad" },
+            { "id": "MU-4-03-11", "typ": "utmaning", "titel": "Utmaning: Rösten: sång, rap och jojk", "mal": ["MU-4-03.1","MU-4-03.2","MU-4-03.3"], "status": "planerad" }
+          ] },
+        { "id": "MU-4-04", "titel": "Orkestern och bandet", "termin": "vt", "veckor": 5,
+          "laroplan": ["MU.4-6.3.3","MU.4-6.2.2"],
+          "forkunskaper": ["MU-3-03"],
+          "mal": [
+            {"id":"MU-4-04.1","text":"Jag kan beskriva symfoniorkesterns fyra instrumentgrupper och var de sitter."},
+            {"id":"MU-4-04.2","text":"Jag kan förklara vad ackord-, melodi-, bas- och slagverksinstrument gör i ett band."},
+            {"id":"MU-4-04.3","text":"Jag kan beskriva dirigentens uppgift."},
+            {"id":"MU-4-04.4","text":"Jag kan ge exempel på olika ensembler: kör, stråkkvartett, blåsorkester, band."}
+          ],
+          "missuppfattningar": ["Dirigenten bara viftar – orkestern klarar sig lika bra utan.","Basen hörs knappt, så den är inte viktig."],
+          "blad": [
+            { "id": "MU-4-04-01", "typ": "teori", "titel": "Symfoniorkestern", "mal": ["MU-4-04.1"], "status": "planerad" },
+            { "id": "MU-4-04-02", "typ": "ovning", "titel": "Sätt orkestern på plats", "mal": ["MU-4-04.1"], "status": "planerad" },
+            { "id": "MU-4-04-03", "typ": "teori", "titel": "Dirigenten", "mal": ["MU-4-04.3"], "status": "planerad" },
+            { "id": "MU-4-04-04", "typ": "teori", "titel": "Bandet: vem gör vad?", "mal": ["MU-4-04.2"], "status": "planerad" },
+            { "id": "MU-4-04-05", "typ": "ovning", "titel": "Rollerna i bandet", "mal": ["MU-4-04.2"], "status": "planerad" },
+            { "id": "MU-4-04-06", "typ": "teori", "titel": "Från duo till kör: ensembler", "mal": ["MU-4-04.4"], "status": "planerad" },
+            { "id": "MU-4-04-07", "typ": "ovning", "titel": "Vilken ensemble?", "mal": ["MU-4-04.4"], "status": "planerad" },
+            { "id": "MU-4-04-08", "typ": "sammanfattning", "titel": "Sammanfattning: Orkestern och bandet", "mal": ["MU-4-04.1","MU-4-04.2","MU-4-04.3","MU-4-04.4"], "status": "planerad" },
+            { "id": "MU-4-04-09", "typ": "diagnos", "titel": "Diagnos: Orkestern och bandet", "mal": ["MU-4-04.1","MU-4-04.2","MU-4-04.3","MU-4-04.4"], "status": "planerad" },
+            { "id": "MU-4-04-10", "typ": "repetition", "titel": "En gång till: Orkestern och bandet", "mal": ["MU-4-04.1","MU-4-04.2","MU-4-04.3","MU-4-04.4"], "status": "planerad" },
+            { "id": "MU-4-04-11", "typ": "utmaning", "titel": "Utmaning: Orkestern och bandet", "mal": ["MU-4-04.1","MU-4-04.2","MU-4-04.3","MU-4-04.4"], "status": "planerad" }
+          ] }
+      ] },
+    { "ak": "5",
+      "oversikt": "Ackorden gör entré, musikens form blir synlig, vi jämför folkmusik, konstmusik och populärmusik och skapar egna rytmkomp.",
+      "milstolpar": [
+        "Efter åk 5 kan eleven förklara hur ett ackord är byggt och läsa ackordbeteckningar och enkla ackorddiagram.",
+        "Efter åk 5 kan eleven beskriva en låts form med vers, refräng och stick och höra fraser.",
+        "Efter åk 5 kan eleven ge exempel på kännetecken för folkmusik, konstmusik och populärmusik.",
+        "Efter åk 5 kan eleven komponera och notera ett kort stycke med rytm och grafisk notation."
+      ],
+      "enheter": [
+        { "id": "MU-5-01", "titel": "Ackord – toner som klingar ihop", "termin": "ht", "veckor": 6,
+          "laroplan": ["MU.4-6.2.4","MU.4-6.2.5","MU.4-6.2.2","MU.4-6.1.1"],
+          "forkunskaper": ["MU-4-02"],
+          "mal": [
+            {"id":"MU-5-01.1","text":"Jag kan förklara vad ett ackord är och bygga en treklang."},
+            {"id":"MU-5-01.2","text":"Jag kan höra och förklara skillnaden mellan dur och moll."},
+            {"id":"MU-5-01.3","text":"Jag kan läsa ackordbeteckningar som C, F, G och Am."},
+            {"id":"MU-5-01.4","text":"Jag kan läsa ett ackorddiagram för gitarr eller ukulele och ett för piano."}
+          ],
+          "missuppfattningar": ["Ett ackord är vilka tre toner som helst.","Moll betyder \"ledsen musik\" och dur \"glad\" – alltid."],
+          "blad": [
+            { "id": "MU-5-01-01", "typ": "teori", "titel": "Treklangen: varannan ton", "mal": ["MU-5-01.1"], "status": "planerad" },
+            { "id": "MU-5-01-02", "typ": "ovning", "titel": "Bygg treklanger", "mal": ["MU-5-01.1"], "status": "planerad" },
+            { "id": "MU-5-01-03", "typ": "teori", "titel": "Dur och moll", "mal": ["MU-5-01.2"], "status": "planerad" },
+            { "id": "MU-5-01-04", "typ": "ovning", "titel": "Dur eller moll?", "mal": ["MU-5-01.2"], "status": "planerad" },
+            { "id": "MU-5-01-05", "typ": "teori", "titel": "Ackordbeteckningar", "mal": ["MU-5-01.3"], "status": "planerad" },
+            { "id": "MU-5-01-06", "typ": "teori", "titel": "Läs ett ackorddiagram", "mal": ["MU-5-01.4"], "status": "planerad" },
+            { "id": "MU-5-01-07", "typ": "ovning", "titel": "Från diagram till grepp", "mal": ["MU-5-01.4"], "status": "planerad" },
+            { "id": "MU-5-01-08", "typ": "laboration", "titel": "Kompa en sång med tre ackord", "mal": ["MU-5-01.3","MU-5-01.4"], "status": "planerad" },
+            { "id": "MU-5-01-09", "typ": "sammanfattning", "titel": "Sammanfattning: Ackord – toner som klingar ihop", "mal": ["MU-5-01.1","MU-5-01.2","MU-5-01.3","MU-5-01.4"], "status": "planerad" },
+            { "id": "MU-5-01-10", "typ": "diagnos", "titel": "Diagnos: Ackord – toner som klingar ihop", "mal": ["MU-5-01.1","MU-5-01.2","MU-5-01.3","MU-5-01.4"], "status": "planerad" },
+            { "id": "MU-5-01-11", "typ": "repetition", "titel": "En gång till: Ackord – toner som klingar ihop", "mal": ["MU-5-01.1","MU-5-01.2","MU-5-01.3","MU-5-01.4"], "status": "planerad" },
+            { "id": "MU-5-01-12", "typ": "utmaning", "titel": "Utmaning: Ackord – toner som klingar ihop", "mal": ["MU-5-01.1","MU-5-01.2","MU-5-01.3","MU-5-01.4"], "status": "planerad" }
+          ] },
+        { "id": "MU-5-02", "titel": "Musikens form", "termin": "ht", "veckor": 4,
+          "laroplan": ["MU.4-6.2.4","MU.4-6.1.3"],
+          "forkunskaper": ["MU-4-01"],
+          "mal": [
+            {"id":"MU-5-02.1","text":"Jag kan höra och markera fraser i en melodi."},
+            {"id":"MU-5-02.2","text":"Jag kan beskriva formen i en låt: intro, vers, refräng, stick, outro."},
+            {"id":"MU-5-02.3","text":"Jag kan beskriva former med bokstäver: AB, ABA, rondo."},
+            {"id":"MU-5-02.4","text":"Jag kan förklara vad en period är."}
+          ],
+          "missuppfattningar": ["Refrängen är den del som kommer först.","Form är detsamma som taktart."],
+          "blad": [
+            { "id": "MU-5-02-01", "typ": "teori", "titel": "Frasen – musikens mening", "mal": ["MU-5-02.1"], "status": "planerad" },
+            { "id": "MU-5-02-02", "typ": "ovning", "titel": "Var andas melodin?", "mal": ["MU-5-02.1"], "status": "planerad" },
+            { "id": "MU-5-02-03", "typ": "teori", "titel": "Fras + fras = period", "mal": ["MU-5-02.4"], "status": "planerad" },
+            { "id": "MU-5-02-04", "typ": "teori", "titel": "Vers, refräng och stick", "mal": ["MU-5-02.2"], "status": "planerad" },
+            { "id": "MU-5-02-05", "typ": "ovning", "titel": "Rita låtens karta", "mal": ["MU-5-02.2"], "status": "planerad" },
+            { "id": "MU-5-02-06", "typ": "teori", "titel": "AB, ABA och rondo", "mal": ["MU-5-02.3"], "status": "planerad" },
+            { "id": "MU-5-02-07", "typ": "ovning", "titel": "Vilken form?", "mal": ["MU-5-02.3"], "status": "planerad" },
+            { "id": "MU-5-02-08", "typ": "laboration", "titel": "Lägg ett rondo av rytmkort", "mal": ["MU-5-02.3"], "status": "planerad" },
+            { "id": "MU-5-02-09", "typ": "sammanfattning", "titel": "Sammanfattning: Musikens form", "mal": ["MU-5-02.1","MU-5-02.2","MU-5-02.3","MU-5-02.4"], "status": "planerad" },
+            { "id": "MU-5-02-10", "typ": "diagnos", "titel": "Diagnos: Musikens form", "mal": ["MU-5-02.1","MU-5-02.2","MU-5-02.3","MU-5-02.4"], "status": "planerad" },
+            { "id": "MU-5-02-11", "typ": "repetition", "titel": "En gång till: Musikens form", "mal": ["MU-5-02.1","MU-5-02.2","MU-5-02.3","MU-5-02.4"], "status": "planerad" },
+            { "id": "MU-5-02-12", "typ": "utmaning", "titel": "Utmaning: Musikens form", "mal": ["MU-5-02.1","MU-5-02.2","MU-5-02.3","MU-5-02.4"], "status": "planerad" }
+          ] },
+        { "id": "MU-5-03", "titel": "Folkmusik, konstmusik, populärmusik", "termin": "vt", "veckor": 5,
+          "laroplan": ["MU.4-6.3.4","MU.4-6.3.1"],
+          "forkunskaper": ["MU-4-04"],
+          "mal": [
+            {"id":"MU-5-03.1","text":"Jag kan beskriva vad som kännetecknar folkmusik, konstmusik och populärmusik."},
+            {"id":"MU-5-03.2","text":"Jag kan ge exempel på instrument som är typiska för varje sort."},
+            {"id":"MU-5-03.3","text":"Jag kan berätta hur musiken har förts vidare: på gehör, i noter, i inspelningar."},
+            {"id":"MU-5-03.4","text":"Jag kan berätta om svensk folkmusik: polska, fiol och nyckelharpa."}
+          ],
+          "missuppfattningar": ["Konstmusik är samma sak som \"klassisk musik från 1700-talet\".","Folkmusik har alltid en känd kompositör."],
+          "blad": [
+            { "id": "MU-5-03-01", "typ": "teori", "titel": "Tre stora musikfamiljer", "mal": ["MU-5-03.1"], "status": "planerad" },
+            { "id": "MU-5-03-02", "typ": "ovning", "titel": "Sortera musiken", "mal": ["MU-5-03.1"], "status": "planerad" },
+            { "id": "MU-5-03-03", "typ": "teori", "titel": "Svensk folkmusik: polska, fiol, nyckelharpa", "mal": ["MU-5-03.2","MU-5-03.4"], "status": "planerad" },
+            { "id": "MU-5-03-04", "typ": "teori", "titel": "Konstmusik: skriven för att lyssna på", "mal": ["MU-5-03.1","MU-5-03.2"], "status": "planerad" },
+            { "id": "MU-5-03-05", "typ": "teori", "titel": "Populärmusik: musiken i radion", "mal": ["MU-5-03.1","MU-5-03.2"], "status": "planerad" },
+            { "id": "MU-5-03-06", "typ": "ovning", "titel": "Vilka instrument hör hemma var?", "mal": ["MU-5-03.2"], "status": "planerad" },
+            { "id": "MU-5-03-07", "typ": "teori", "titel": "Gehör, noter, inspelning", "mal": ["MU-5-03.3"], "status": "planerad" },
+            { "id": "MU-5-03-08", "typ": "ovning", "titel": "Lyssningsprotokoll", "mal": ["MU-5-03.1"], "status": "planerad" },
+            { "id": "MU-5-03-09", "typ": "sammanfattning", "titel": "Sammanfattning: Folkmusik, konstmusik, populärmusik", "mal": ["MU-5-03.1","MU-5-03.2","MU-5-03.3","MU-5-03.4"], "status": "planerad" },
+            { "id": "MU-5-03-10", "typ": "diagnos", "titel": "Diagnos: Folkmusik, konstmusik, populärmusik", "mal": ["MU-5-03.1","MU-5-03.2","MU-5-03.3","MU-5-03.4"], "status": "planerad" },
+            { "id": "MU-5-03-11", "typ": "repetition", "titel": "En gång till: Folkmusik, konstmusik, populärmusik", "mal": ["MU-5-03.1","MU-5-03.2","MU-5-03.3","MU-5-03.4"], "status": "planerad" },
+            { "id": "MU-5-03-12", "typ": "utmaning", "titel": "Utmaning: Folkmusik, konstmusik, populärmusik", "mal": ["MU-5-03.1","MU-5-03.2","MU-5-03.3","MU-5-03.4"], "status": "planerad" }
+          ] },
+        { "id": "MU-5-04", "titel": "Skapa: rytmkomp och grafisk notation", "termin": "vt", "veckor": 5,
+          "laroplan": ["MU.4-6.1.3","MU.4-6.1.2","MU.4-6.2.5","MU.4-6.2.4"],
+          "forkunskaper": ["MU-5-02","MU-4-01"],
+          "mal": [
+            {"id":"MU-5-04.1","text":"Jag kan bygga ett rytmkomp i flera lager."},
+            {"id":"MU-5-04.2","text":"Jag kan notera musik grafiskt så att någon annan kan spela den."},
+            {"id":"MU-5-04.3","text":"Jag kan improvisera en rytm som svar på en annan."},
+            {"id":"MU-5-04.4","text":"Jag kan ge och ta emot respons på en komposition."}
+          ],
+          "missuppfattningar": ["Improvisera betyder att spela vad som helst.","Grafisk notation är slarviga noter – den behöver ingen förklaring."],
+          "blad": [
+            { "id": "MU-5-04-01", "typ": "teori", "titel": "Rytmkomp i lager", "mal": ["MU-5-04.1"], "status": "planerad" },
+            { "id": "MU-5-04-02", "typ": "ovning", "titel": "Rutnätet: skriv ett komp", "mal": ["MU-5-04.1"], "status": "planerad" },
+            { "id": "MU-5-04-03", "typ": "teori", "titel": "Grafisk notation", "mal": ["MU-5-04.2"], "status": "planerad" },
+            { "id": "MU-5-04-04", "typ": "ovning", "titel": "Tolka partituret", "mal": ["MU-5-04.2"], "status": "planerad" },
+            { "id": "MU-5-04-05", "typ": "teori", "titel": "Improvisera: fråga och svar", "mal": ["MU-5-04.3"], "status": "planerad" },
+            { "id": "MU-5-04-06", "typ": "projekt", "titel": "Vår komposition: plan", "mal": ["MU-5-04.1","MU-5-04.2"], "status": "planerad" },
+            { "id": "MU-5-04-07", "typ": "projekt", "titel": "Vår komposition: respons och utvärdering", "mal": ["MU-5-04.4"], "status": "planerad" },
+            { "id": "MU-5-04-08", "typ": "sammanfattning", "titel": "Sammanfattning: Skapa: rytmkomp och grafisk notation", "mal": ["MU-5-04.1","MU-5-04.2","MU-5-04.3","MU-5-04.4"], "status": "planerad" },
+            { "id": "MU-5-04-09", "typ": "diagnos", "titel": "Diagnos: Skapa: rytmkomp och grafisk notation", "mal": ["MU-5-04.1","MU-5-04.2","MU-5-04.3","MU-5-04.4"], "status": "planerad" },
+            { "id": "MU-5-04-10", "typ": "repetition", "titel": "En gång till: Skapa: rytmkomp och grafisk notation", "mal": ["MU-5-04.1","MU-5-04.2","MU-5-04.3","MU-5-04.4"], "status": "planerad" },
+            { "id": "MU-5-04-11", "typ": "utmaning", "titel": "Utmaning: Skapa: rytmkomp och grafisk notation", "mal": ["MU-5-04.1","MU-5-04.2","MU-5-04.3","MU-5-04.4"], "status": "planerad" }
+          ] }
+      ] },
+    { "ak": "6",
+      "oversikt": "Året leder fram till betygskriterierna: kompets roller, musikens funktion i film, dans och vardag, musik från olika kulturer och en egen låt.",
+      "milstolpar": [
+        "Eleven musicerar och genomför sina sång- och spelstämmor med viss säkerhet och anpassar sitt musicerande till sammanhanget (bedöms i slutet av åk 6).",
+        "Eleven uttrycker idéer och tankar genom musikaliskt skapande och komponerar musikaliska uttryck med en fungerande form (bedöms i slutet av åk 6).",
+        "Eleven urskiljer och ger exempel på instrument och musikaliska karaktärsdrag i olika typer av musik (bedöms i slutet av åk 6).",
+        "Eleven uttrycker förståelse för musikens innehåll, funktion och betydelse i något sammanhang (bedöms i slutet av åk 6)."
+      ],
+      "enheter": [
+        { "id": "MU-6-01", "titel": "Kompet: trummor, bas och ackord", "termin": "ht", "veckor": 6,
+          "laroplan": ["MU.4-6.2.2","MU.4-6.1.1","MU.4-6.2.4","MU.4-6.2.5"],
+          "forkunskaper": ["MU-5-01","MU-4-04"],
+          "mal": [
+            {"id":"MU-6-01.1","text":"Jag kan läsa ett enkelt trumkomp i rutnät och i noter."},
+            {"id":"MU-6-01.2","text":"Jag kan spela eller skriva en basstämma på ackordens grundtoner."},
+            {"id":"MU-6-01.3","text":"Jag kan följa ett ackordschema med taktstreck och repristecken."},
+            {"id":"MU-6-01.4","text":"Jag kan förklara hur stämmorna i ett komp hänger ihop."}
+          ],
+          "missuppfattningar": ["Baskaggen och virveln spelar på samma slag.","Basisten kan spela vilka toner som helst bara rytmen stämmer."],
+          "blad": [
+            { "id": "MU-6-01-01", "typ": "teori", "titel": "Trumsetet och grundkompet", "mal": ["MU-6-01.1"], "status": "utkast" },
+            { "id": "MU-6-01-02", "typ": "ovning", "titel": "Skriv och läs trumkomp", "mal": ["MU-6-01.1"], "status": "utkast" },
+            { "id": "MU-6-01-03", "typ": "teori", "titel": "Basen spelar grundtonen", "mal": ["MU-6-01.2"], "status": "utkast" },
+            { "id": "MU-6-01-04", "typ": "ovning", "titel": "Hitta grundtonerna", "mal": ["MU-6-01.2"], "status": "utkast" },
+            { "id": "MU-6-01-05", "typ": "teori", "titel": "Ackordschema och repristecken", "mal": ["MU-6-01.3"], "status": "utkast" },
+            { "id": "MU-6-01-06", "typ": "ovning", "titel": "Hur många takter spelas?", "mal": ["MU-6-01.3"], "status": "utkast" },
+            { "id": "MU-6-01-07", "typ": "teori", "titel": "Stämmorna tillsammans", "mal": ["MU-6-01.4"], "status": "utkast" },
+            { "id": "MU-6-01-08", "typ": "projekt", "titel": "Ensemblekort: vår låt", "mal": ["MU-6-01.1","MU-6-01.2","MU-6-01.3","MU-6-01.4"], "status": "utkast" },
+            { "id": "MU-6-01-09", "typ": "sammanfattning", "titel": "Sammanfattning: Kompet: trummor, bas och ackord", "mal": ["MU-6-01.1","MU-6-01.2","MU-6-01.3","MU-6-01.4"], "status": "utkast" },
+            { "id": "MU-6-01-10", "typ": "diagnos", "titel": "Diagnos: Kompet: trummor, bas och ackord", "mal": ["MU-6-01.1","MU-6-01.2","MU-6-01.3","MU-6-01.4"], "status": "utkast" },
+            { "id": "MU-6-01-11", "typ": "repetition", "titel": "En gång till: Kompet: trummor, bas och ackord", "mal": ["MU-6-01.1","MU-6-01.2","MU-6-01.3","MU-6-01.4"], "status": "utkast" },
+            { "id": "MU-6-01-12", "typ": "utmaning", "titel": "Utmaning: Kompet: trummor, bas och ackord", "mal": ["MU-6-01.1","MU-6-01.2","MU-6-01.3","MU-6-01.4"], "status": "utkast" }
+          ] },
+        { "id": "MU-6-02", "titel": "Musik som påverkar: film, dans och vardag", "termin": "ht", "veckor": 5,
+          "laroplan": ["MU.4-6.3.1","MU.4-6.3.2","MU.4-6.1.4"],
+          "forkunskaper": ["MU-2-01","MU-5-03"],
+          "mal": [
+            {"id":"MU-6-02.1","text":"Jag kan beskriva hur musik används i vardagen och vid högtider."},
+            {"id":"MU-6-02.2","text":"Jag kan förklara hur tempo, dynamik, klang och tonart skapar stämning."},
+            {"id":"MU-6-02.3","text":"Jag kan beskriva hur musik samspelar med bild, text och dans."},
+            {"id":"MU-6-02.4","text":"Jag kan välja och motivera musik till en scen."}
+          ],
+          "missuppfattningar": ["Filmmusiken märks inte – den påverkar inte hur man upplever filmen.","Musik betyder samma sak för alla människor."],
+          "blad": [
+            { "id": "MU-6-02-01", "typ": "teori", "titel": "Musik i vardag och högtid", "mal": ["MU-6-02.1"], "status": "planerad" },
+            { "id": "MU-6-02-02", "typ": "ovning", "titel": "När hör du musik?", "mal": ["MU-6-02.1"], "status": "planerad" },
+            { "id": "MU-6-02-03", "typ": "teori", "titel": "Så skapar musiken stämning", "mal": ["MU-6-02.2"], "status": "planerad" },
+            { "id": "MU-6-02-04", "typ": "ovning", "titel": "Vilka byggstenar ger vilken känsla?", "mal": ["MU-6-02.2"], "status": "planerad" },
+            { "id": "MU-6-02-05", "typ": "teori", "titel": "Musik och bild", "mal": ["MU-6-02.3"], "status": "planerad" },
+            { "id": "MU-6-02-06", "typ": "teori", "titel": "Musik och dans", "mal": ["MU-6-02.3"], "status": "planerad" },
+            { "id": "MU-6-02-07", "typ": "laboration", "titel": "Samma scen, tre sorters musik", "mal": ["MU-6-02.3","MU-6-02.4"], "status": "planerad" },
+            { "id": "MU-6-02-08", "typ": "skriv", "titel": "Min musik till scenen", "mal": ["MU-6-02.4"], "status": "planerad" },
+            { "id": "MU-6-02-09", "typ": "sammanfattning", "titel": "Sammanfattning: Musik som påverkar: film, dans och vardag", "mal": ["MU-6-02.1","MU-6-02.2","MU-6-02.3","MU-6-02.4"], "status": "planerad" },
+            { "id": "MU-6-02-10", "typ": "diagnos", "titel": "Diagnos: Musik som påverkar: film, dans och vardag", "mal": ["MU-6-02.1","MU-6-02.2","MU-6-02.3","MU-6-02.4"], "status": "planerad" },
+            { "id": "MU-6-02-11", "typ": "repetition", "titel": "En gång till: Musik som påverkar: film, dans och vardag", "mal": ["MU-6-02.1","MU-6-02.2","MU-6-02.3","MU-6-02.4"], "status": "planerad" },
+            { "id": "MU-6-02-12", "typ": "utmaning", "titel": "Utmaning: Musik som påverkar: film, dans och vardag", "mal": ["MU-6-02.1","MU-6-02.2","MU-6-02.3","MU-6-02.4"], "status": "planerad" }
+          ] },
+        { "id": "MU-6-03", "titel": "Musik i världen", "termin": "vt", "veckor": 5,
+          "laroplan": ["MU.4-6.3.4","MU.4-6.3.3","MU.4-6.2.1"],
+          "forkunskaper": ["MU-5-03"],
+          "mal": [
+            {"id":"MU-6-03.1","text":"Jag kan beskriva kännetecken för musik från några olika delar av världen."},
+            {"id":"MU-6-03.2","text":"Jag kan namnge och beskriva instrument från olika kulturer."},
+            {"id":"MU-6-03.3","text":"Jag kan jämföra två musikstycken med musikens ord."},
+            {"id":"MU-6-03.4","text":"Jag kan berätta hur musikstilar blandas när människor möts."}
+          ],
+          "missuppfattningar": ["Musik från andra kulturer är \"enklare\" än västerländsk konstmusik.","Varje land har en enda sorts musik."],
+          "blad": [
+            { "id": "MU-6-03-01", "typ": "teori", "titel": "Rytmernas Västafrika", "mal": ["MU-6-03.1","MU-6-03.2"], "status": "planerad" },
+            { "id": "MU-6-03-02", "typ": "teori", "titel": "Ragor och sitar: Indien", "mal": ["MU-6-03.1","MU-6-03.2"], "status": "planerad" },
+            { "id": "MU-6-03-03", "typ": "teori", "titel": "Gamelan, panflöjt och didgeridoo", "mal": ["MU-6-03.1","MU-6-03.2"], "status": "planerad" },
+            { "id": "MU-6-03-04", "typ": "teori", "titel": "Samisk, nordisk och romsk musik", "mal": ["MU-6-03.1","MU-6-03.4"], "status": "planerad" },
+            { "id": "MU-6-03-05", "typ": "ovning", "titel": "Vilket instrument, vilken plats?", "mal": ["MU-6-03.2"], "status": "planerad" },
+            { "id": "MU-6-03-06", "typ": "ovning", "titel": "Jämför två stycken", "mal": ["MU-6-03.3"], "status": "planerad" },
+            { "id": "MU-6-03-07", "typ": "teori", "titel": "Musik som möts: reggae, salsa, hiphop", "mal": ["MU-6-03.4"], "status": "planerad" },
+            { "id": "MU-6-03-08", "typ": "laboration", "titel": "Polyrytm: två mot tre", "mal": ["MU-6-03.1"], "status": "planerad" },
+            { "id": "MU-6-03-09", "typ": "sammanfattning", "titel": "Sammanfattning: Musik i världen", "mal": ["MU-6-03.1","MU-6-03.2","MU-6-03.3","MU-6-03.4"], "status": "planerad" },
+            { "id": "MU-6-03-10", "typ": "diagnos", "titel": "Diagnos: Musik i världen", "mal": ["MU-6-03.1","MU-6-03.2","MU-6-03.3","MU-6-03.4"], "status": "planerad" },
+            { "id": "MU-6-03-11", "typ": "repetition", "titel": "En gång till: Musik i världen", "mal": ["MU-6-03.1","MU-6-03.2","MU-6-03.3","MU-6-03.4"], "status": "planerad" },
+            { "id": "MU-6-03-12", "typ": "utmaning", "titel": "Utmaning: Musik i världen", "mal": ["MU-6-03.1","MU-6-03.2","MU-6-03.3","MU-6-03.4"], "status": "planerad" }
+          ] },
+        { "id": "MU-6-04", "titel": "Skriv en egen låt", "termin": "vt", "veckor": 6,
+          "laroplan": ["MU.4-6.1.3","MU.4-6.2.4","MU.4-6.1.1","MU.4-6.2.3"],
+          "forkunskaper": ["MU-5-01","MU-5-02"],
+          "mal": [
+            {"id":"MU-6-04.1","text":"Jag kan skriva en låttext med rim och rytm som passar pulsen."},
+            {"id":"MU-6-04.2","text":"Jag kan välja ackordföljd och form till min låt."},
+            {"id":"MU-6-04.3","text":"Jag kan göra en melodi som passar ackorden."},
+            {"id":"MU-6-04.4","text":"Jag kan framföra, spela in eller notera låten och utvärdera den."}
+          ],
+          "missuppfattningar": ["En låt måste börja med texten.","Melodin kan gå hur som helst oberoende av ackorden."],
+          "blad": [
+            { "id": "MU-6-04-01", "typ": "teori", "titel": "Låttext: rim, rytm och krok", "mal": ["MU-6-04.1"], "status": "planerad" },
+            { "id": "MU-6-04-02", "typ": "ovning", "titel": "Räkna stavelser och hitta rim", "mal": ["MU-6-04.1"], "status": "planerad" },
+            { "id": "MU-6-04-03", "typ": "teori", "titel": "Fyra ackord räcker långt", "mal": ["MU-6-04.2"], "status": "planerad" },
+            { "id": "MU-6-04-04", "typ": "ovning", "titel": "Välj ackordföljd", "mal": ["MU-6-04.2"], "status": "planerad" },
+            { "id": "MU-6-04-05", "typ": "teori", "titel": "Melodi på ackordens toner", "mal": ["MU-6-04.3"], "status": "planerad" },
+            { "id": "MU-6-04-06", "typ": "ovning", "titel": "Vilka toner passar?", "mal": ["MU-6-04.3"], "status": "planerad" },
+            { "id": "MU-6-04-07", "typ": "projekt", "titel": "Låtverkstad: planering", "mal": ["MU-6-04.1","MU-6-04.2","MU-6-04.3"], "status": "planerad" },
+            { "id": "MU-6-04-08", "typ": "projekt", "titel": "Låtverkstad: utvärdering", "mal": ["MU-6-04.4"], "status": "planerad" },
+            { "id": "MU-6-04-09", "typ": "sammanfattning", "titel": "Sammanfattning: Skriv en egen låt", "mal": ["MU-6-04.1","MU-6-04.2","MU-6-04.3","MU-6-04.4"], "status": "planerad" },
+            { "id": "MU-6-04-10", "typ": "diagnos", "titel": "Diagnos: Skriv en egen låt", "mal": ["MU-6-04.1","MU-6-04.2","MU-6-04.3","MU-6-04.4"], "status": "planerad" },
+            { "id": "MU-6-04-11", "typ": "repetition", "titel": "En gång till: Skriv en egen låt", "mal": ["MU-6-04.1","MU-6-04.2","MU-6-04.3","MU-6-04.4"], "status": "planerad" },
+            { "id": "MU-6-04-12", "typ": "utmaning", "titel": "Utmaning: Skriv en egen låt", "mal": ["MU-6-04.1","MU-6-04.2","MU-6-04.3","MU-6-04.4"], "status": "planerad" }
+          ] }
+      ] },
+    { "ak": "7",
+      "oversikt": "Musikteorin skärps med skalor, tonarter och ackompanjemang, vi lär oss hur hörsel och röst skadas och skyddas och börjar musikhistorien.",
+      "milstolpar": [
+        "Efter åk 7 kan eleven bygga dur- och mollskalor och förklara tonart och förtecken.",
+        "Efter åk 7 kan eleven bygga ackorden I, IV och V i en tonart och använda en kompmodell och en basgång.",
+        "Efter åk 7 kan eleven förklara hur hörsel- och röstskador uppstår och förebyggs.",
+        "Efter åk 7 kan eleven beskriva konstmusiken från medeltid till wienklassicism med epoker, kännetecken och tonsättare."
+      ],
+      "enheter": [
+        { "id": "MU-7-01", "titel": "Skalor och tonarter", "termin": "ht", "veckor": 5,
+          "laroplan": ["MU.7-9.2.4","MU.7-9.2.5"],
+          "forkunskaper": ["MU-4-02","MU-5-01"],
+          "mal": [
+            {"id":"MU-7-01.1","text":"Jag kan förklara hel- och halvtonsteg på klaviaturen."},
+            {"id":"MU-7-01.2","text":"Jag kan bygga en durskala från valfri ton."},
+            {"id":"MU-7-01.3","text":"Jag kan förklara skillnaden mellan dur- och mollskala."},
+            {"id":"MU-7-01.4","text":"Jag kan läsa fasta förtecken och säga vilken tonart ett stycke går i."}
+          ],
+          "missuppfattningar": ["Svarta tangenter är alltid halvtoner och vita alltid heltoner.","Ett kors höjer tonen ett helt tonsteg."],
+          "blad": [
+            { "id": "MU-7-01-01", "typ": "teori", "titel": "Heltonsteg och halvtonsteg", "mal": ["MU-7-01.1"], "status": "planerad" },
+            { "id": "MU-7-01-02", "typ": "ovning", "titel": "Hel eller halv?", "mal": ["MU-7-01.1"], "status": "planerad" },
+            { "id": "MU-7-01-03", "typ": "teori", "titel": "Durskalans mönster", "mal": ["MU-7-01.2"], "status": "planerad" },
+            { "id": "MU-7-01-04", "typ": "ovning", "titel": "Bygg durskalor", "mal": ["MU-7-01.2"], "status": "planerad" },
+            { "id": "MU-7-01-05", "typ": "teori", "titel": "Mollskalan och parallelltonarter", "mal": ["MU-7-01.3"], "status": "planerad" },
+            { "id": "MU-7-01-06", "typ": "teori", "titel": "Kors, b och återställningstecken", "mal": ["MU-7-01.4"], "status": "planerad" },
+            { "id": "MU-7-01-07", "typ": "ovning", "titel": "Vilken tonart?", "mal": ["MU-7-01.4"], "status": "planerad" },
+            { "id": "MU-7-01-08", "typ": "laboration", "titel": "Pentatonisk improvisation på svarta tangenter", "mal": ["MU-7-01.1"], "status": "planerad" },
+            { "id": "MU-7-01-09", "typ": "sammanfattning", "titel": "Sammanfattning: Skalor och tonarter", "mal": ["MU-7-01.1","MU-7-01.2","MU-7-01.3","MU-7-01.4"], "status": "planerad" },
+            { "id": "MU-7-01-10", "typ": "diagnos", "titel": "Diagnos: Skalor och tonarter", "mal": ["MU-7-01.1","MU-7-01.2","MU-7-01.3","MU-7-01.4"], "status": "planerad" },
+            { "id": "MU-7-01-11", "typ": "repetition", "titel": "En gång till: Skalor och tonarter", "mal": ["MU-7-01.1","MU-7-01.2","MU-7-01.3","MU-7-01.4"], "status": "planerad" },
+            { "id": "MU-7-01-12", "typ": "utmaning", "titel": "Utmaning: Skalor och tonarter", "mal": ["MU-7-01.1","MU-7-01.2","MU-7-01.3","MU-7-01.4"], "status": "planerad" }
+          ] },
+        { "id": "MU-7-02", "titel": "Ackord och ackompanjemang", "termin": "ht", "veckor": 6,
+          "laroplan": ["MU.7-9.2.4","MU.7-9.2.2","MU.7-9.1.1","MU.7-9.2.5"],
+          "forkunskaper": ["MU-7-01","MU-6-01"],
+          "mal": [
+            {"id":"MU-7-02.1","text":"Jag kan bygga dur- och mollackord från valfri grundton."},
+            {"id":"MU-7-02.2","text":"Jag kan hitta ackorden I, IV och V i en tonart."},
+            {"id":"MU-7-02.3","text":"Jag kan spela eller beskriva kompmodeller: block, brutet ackord, off-beat."},
+            {"id":"MU-7-02.4","text":"Jag kan skriva en basgång med grundton, kvint och genomgångston."}
+          ],
+          "missuppfattningar": ["Alla ackord i en durtonart är durackord.","Am och A är samma ackord skrivet på två sätt."],
+          "blad": [
+            { "id": "MU-7-02-01", "typ": "teori", "titel": "Stor och liten ters", "mal": ["MU-7-02.1"], "status": "planerad" },
+            { "id": "MU-7-02-02", "typ": "ovning", "titel": "Bygg dur och moll", "mal": ["MU-7-02.1"], "status": "planerad" },
+            { "id": "MU-7-02-03", "typ": "teori", "titel": "Tonartens ackord: I, IV och V", "mal": ["MU-7-02.2"], "status": "planerad" },
+            { "id": "MU-7-02-04", "typ": "ovning", "titel": "Transponera en ackordföljd", "mal": ["MU-7-02.2"], "status": "planerad" },
+            { "id": "MU-7-02-05", "typ": "teori", "titel": "Kompmodeller", "mal": ["MU-7-02.3"], "status": "planerad" },
+            { "id": "MU-7-02-06", "typ": "ovning", "titel": "Vilket komp?", "mal": ["MU-7-02.3"], "status": "planerad" },
+            { "id": "MU-7-02-07", "typ": "teori", "titel": "Basgångar", "mal": ["MU-7-02.4"], "status": "planerad" },
+            { "id": "MU-7-02-08", "typ": "ovning", "titel": "Skriv en basgång", "mal": ["MU-7-02.4"], "status": "planerad" },
+            { "id": "MU-7-02-09", "typ": "projekt", "titel": "Kompa en låt på två sätt", "mal": ["MU-7-02.2","MU-7-02.3","MU-7-02.4"], "status": "planerad" },
+            { "id": "MU-7-02-10", "typ": "sammanfattning", "titel": "Sammanfattning: Ackord och ackompanjemang", "mal": ["MU-7-02.1","MU-7-02.2","MU-7-02.3","MU-7-02.4"], "status": "planerad" },
+            { "id": "MU-7-02-11", "typ": "diagnos", "titel": "Diagnos: Ackord och ackompanjemang", "mal": ["MU-7-02.1","MU-7-02.2","MU-7-02.3","MU-7-02.4"], "status": "planerad" },
+            { "id": "MU-7-02-12", "typ": "repetition", "titel": "En gång till: Ackord och ackompanjemang", "mal": ["MU-7-02.1","MU-7-02.2","MU-7-02.3","MU-7-02.4"], "status": "planerad" },
+            { "id": "MU-7-02-13", "typ": "utmaning", "titel": "Utmaning: Ackord och ackompanjemang", "mal": ["MU-7-02.1","MU-7-02.2","MU-7-02.3","MU-7-02.4"], "status": "planerad" }
+          ] },
+        { "id": "MU-7-03", "titel": "Ljud, hörsel och röst", "termin": "vt", "veckor": 4,
+          "laroplan": ["MU.7-9.2.3","MU.7-9.2.1"],
+          "forkunskaper": ["MU-4-03"],
+          "mal": [
+            {"id":"MU-7-03.1","text":"Jag kan förklara hur ljud mäts i decibel och hur örat uppfattar ljud."},
+            {"id":"MU-7-03.2","text":"Jag kan förklara hur hörselskador och tinnitus uppstår."},
+            {"id":"MU-7-03.3","text":"Jag kan beskriva hur jag skyddar hörseln vid musik och i hörlurar."},
+            {"id":"MU-7-03.4","text":"Jag kan förklara målbrottet och hur rösten vårdas och skadas."}
+          ],
+          "missuppfattningar": ["Hörseln återhämtar sig alltid om man vilar.","Dubbelt så många decibel betyder dubbelt så starkt.","Hesa röster \"tränas upp\" av att man tar i mer."],
+          "blad": [
+            { "id": "MU-7-03-01", "typ": "teori", "titel": "Decibel – en skala som lurar", "mal": ["MU-7-03.1"], "status": "planerad" },
+            { "id": "MU-7-03-02", "typ": "ovning", "titel": "Räkna med decibel", "mal": ["MU-7-03.1"], "status": "planerad" },
+            { "id": "MU-7-03-03", "typ": "teori", "titel": "Örat och hårcellerna", "mal": ["MU-7-03.2"], "status": "planerad" },
+            { "id": "MU-7-03-04", "typ": "teori", "titel": "Hur länge tål örat?", "mal": ["MU-7-03.2","MU-7-03.3"], "status": "planerad" },
+            { "id": "MU-7-03-05", "typ": "ovning", "titel": "Tid och ljudnivå", "mal": ["MU-7-03.3"], "status": "planerad" },
+            { "id": "MU-7-03-06", "typ": "teori", "titel": "Rösten växer: målbrottet och röstvård", "mal": ["MU-7-03.4"], "status": "planerad" },
+            { "id": "MU-7-03-07", "typ": "ovning", "titel": "Rätt eller fel om röst och hörsel", "mal": ["MU-7-03.2","MU-7-03.3","MU-7-03.4"], "status": "planerad" },
+            { "id": "MU-7-03-08", "typ": "laboration", "titel": "Mät ljudet runt dig", "mal": ["MU-7-03.1","MU-7-03.3"], "status": "planerad" },
+            { "id": "MU-7-03-09", "typ": "sammanfattning", "titel": "Sammanfattning: Ljud, hörsel och röst", "mal": ["MU-7-03.1","MU-7-03.2","MU-7-03.3","MU-7-03.4"], "status": "planerad" },
+            { "id": "MU-7-03-10", "typ": "diagnos", "titel": "Diagnos: Ljud, hörsel och röst", "mal": ["MU-7-03.1","MU-7-03.2","MU-7-03.3","MU-7-03.4"], "status": "planerad" },
+            { "id": "MU-7-03-11", "typ": "repetition", "titel": "En gång till: Ljud, hörsel och röst", "mal": ["MU-7-03.1","MU-7-03.2","MU-7-03.3","MU-7-03.4"], "status": "planerad" },
+            { "id": "MU-7-03-12", "typ": "utmaning", "titel": "Utmaning: Ljud, hörsel och röst", "mal": ["MU-7-03.1","MU-7-03.2","MU-7-03.3","MU-7-03.4"], "status": "planerad" }
+          ] },
+        { "id": "MU-7-04", "titel": "Musikhistoria 1: medeltid till wienklassicism", "termin": "vt", "veckor": 6,
+          "laroplan": ["MU.7-9.3.5","MU.7-9.3.4"],
+          "forkunskaper": ["MU-5-03"],
+          "mal": [
+            {"id":"MU-7-04.1","text":"Jag kan placera medeltid, renässans, barock och wienklassicism på en tidslinje."},
+            {"id":"MU-7-04.2","text":"Jag kan beskriva musikaliska kännetecken och typiska instrument för varje epok."},
+            {"id":"MU-7-04.3","text":"Jag kan berätta om några tonsättare och verk."},
+            {"id":"MU-7-04.4","text":"Jag kan koppla musiken till samhället: kyrka, hov och borgerskap."}
+          ],
+          "missuppfattningar": ["\"Klassisk musik\" är en enda stil.","Tonsättare har alltid varit fria konstnärer som skrev vad de ville."],
+          "blad": [
+            { "id": "MU-7-04-01", "typ": "teori", "titel": "Medeltiden: enstämmigt i kyrkan, trubadurer på torget", "mal": ["MU-7-04.1","MU-7-04.2"], "status": "planerad" },
+            { "id": "MU-7-04-02", "typ": "teori", "titel": "Renässansen: flera stämmor", "mal": ["MU-7-04.2"], "status": "planerad" },
+            { "id": "MU-7-04-03", "typ": "teori", "titel": "Barocken: Bach, Vivaldi och generalbasen", "mal": ["MU-7-04.2","MU-7-04.3"], "status": "planerad" },
+            { "id": "MU-7-04-04", "typ": "teori", "titel": "Wienklassicismen: Haydn, Mozart, Beethoven", "mal": ["MU-7-04.2","MU-7-04.3"], "status": "planerad" },
+            { "id": "MU-7-04-05", "typ": "ovning", "titel": "Vilken epok?", "mal": ["MU-7-04.1","MU-7-04.2"], "status": "planerad" },
+            { "id": "MU-7-04-06", "typ": "ovning", "titel": "Tonsättare och verk", "mal": ["MU-7-04.3"], "status": "planerad" },
+            { "id": "MU-7-04-07", "typ": "teori", "titel": "Vem betalade musiken?", "mal": ["MU-7-04.4"], "status": "planerad" },
+            { "id": "MU-7-04-08", "typ": "laboration", "titel": "Klipp och sortera musikens tidslinje", "mal": ["MU-7-04.1"], "status": "planerad" },
+            { "id": "MU-7-04-09", "typ": "sammanfattning", "titel": "Sammanfattning: Musikhistoria 1: medeltid till wienklassicism", "mal": ["MU-7-04.1","MU-7-04.2","MU-7-04.3","MU-7-04.4"], "status": "planerad" },
+            { "id": "MU-7-04-10", "typ": "diagnos", "titel": "Diagnos: Musikhistoria 1: medeltid till wienklassicism", "mal": ["MU-7-04.1","MU-7-04.2","MU-7-04.3","MU-7-04.4"], "status": "planerad" },
+            { "id": "MU-7-04-11", "typ": "repetition", "titel": "En gång till: Musikhistoria 1: medeltid till wienklassicism", "mal": ["MU-7-04.1","MU-7-04.2","MU-7-04.3","MU-7-04.4"], "status": "planerad" },
+            { "id": "MU-7-04-12", "typ": "utmaning", "titel": "Utmaning: Musikhistoria 1: medeltid till wienklassicism", "mal": ["MU-7-04.1","MU-7-04.2","MU-7-04.3","MU-7-04.4"], "status": "planerad" }
+          ] }
+      ] },
+    { "ak": "8",
+      "oversikt": "Musikhistorien fortsätter in i 1900-talet, populärmusikens rötter i blues och jazz utforskas, och vi undersöker musik i film och spel och digitala verktyg.",
+      "milstolpar": [
+        "Efter åk 8 kan eleven beskriva romantiken och 1900-talets konstmusik med kännetecken och tonsättare.",
+        "Efter åk 8 kan eleven förklara bluesens tolvtaktersform och hur blues, jazz och rock hänger ihop.",
+        "Efter åk 8 kan eleven analysera hur musik skapar mening i film och spel.",
+        "Efter åk 8 kan eleven bygga en låt i ett digitalt verktyg med spår, loopar och enkel mixning."
+      ],
+      "enheter": [
+        { "id": "MU-8-01", "titel": "Musikhistoria 2: romantiken och 1900-talet", "termin": "ht", "veckor": 5,
+          "laroplan": ["MU.7-9.3.5","MU.7-9.3.4"],
+          "forkunskaper": ["MU-7-04"],
+          "mal": [
+            {"id":"MU-8-01.1","text":"Jag kan beskriva romantikens musik och ge exempel på tonsättare."},
+            {"id":"MU-8-01.2","text":"Jag kan beskriva hur 1900-talets tonsättare bröt mot reglerna."},
+            {"id":"MU-8-01.3","text":"Jag kan berätta om några nordiska tonsättare."},
+            {"id":"MU-8-01.4","text":"Jag kan jämföra två verk från olika epoker."}
+          ],
+          "missuppfattningar": ["Romantiken handlar om kärlekssånger.","Efter 1900 skrevs ingen konstmusik."],
+          "blad": [
+            { "id": "MU-8-01-01", "typ": "teori", "titel": "Romantiken: känslan först", "mal": ["MU-8-01.1"], "status": "planerad" },
+            { "id": "MU-8-01-02", "typ": "teori", "titel": "Nationalromantik i Norden", "mal": ["MU-8-01.1","MU-8-01.3"], "status": "planerad" },
+            { "id": "MU-8-01-03", "typ": "teori", "titel": "1900-talet: nya ljud, nya regler", "mal": ["MU-8-01.2"], "status": "planerad" },
+            { "id": "MU-8-01-04", "typ": "ovning", "titel": "Epok och kännetecken", "mal": ["MU-8-01.1","MU-8-01.2"], "status": "planerad" },
+            { "id": "MU-8-01-05", "typ": "ovning", "titel": "Tonsättarporträtt", "mal": ["MU-8-01.1","MU-8-01.3"], "status": "planerad" },
+            { "id": "MU-8-01-06", "typ": "ovning", "titel": "Jämför två verk", "mal": ["MU-8-01.4"], "status": "planerad" },
+            { "id": "MU-8-01-07", "typ": "skriv", "titel": "Lyssningsanalys", "mal": ["MU-8-01.4"], "status": "planerad" },
+            { "id": "MU-8-01-08", "typ": "sammanfattning", "titel": "Sammanfattning: Musikhistoria 2: romantiken och 1900-talet", "mal": ["MU-8-01.1","MU-8-01.2","MU-8-01.3","MU-8-01.4"], "status": "planerad" },
+            { "id": "MU-8-01-09", "typ": "diagnos", "titel": "Diagnos: Musikhistoria 2: romantiken och 1900-talet", "mal": ["MU-8-01.1","MU-8-01.2","MU-8-01.3","MU-8-01.4"], "status": "planerad" },
+            { "id": "MU-8-01-10", "typ": "repetition", "titel": "En gång till: Musikhistoria 2: romantiken och 1900-talet", "mal": ["MU-8-01.1","MU-8-01.2","MU-8-01.3","MU-8-01.4"], "status": "planerad" },
+            { "id": "MU-8-01-11", "typ": "utmaning", "titel": "Utmaning: Musikhistoria 2: romantiken och 1900-talet", "mal": ["MU-8-01.1","MU-8-01.2","MU-8-01.3","MU-8-01.4"], "status": "planerad" }
+          ] },
+        { "id": "MU-8-02", "titel": "Blues, jazz och rock", "termin": "ht", "veckor": 6,
+          "laroplan": ["MU.7-9.3.5","MU.7-9.3.4","MU.7-9.1.2","MU.7-9.2.4"],
+          "forkunskaper": ["MU-7-02"],
+          "mal": [
+            {"id":"MU-8-02.1","text":"Jag kan berätta hur bluesen växte fram."},
+            {"id":"MU-8-02.2","text":"Jag kan skriva och följa en tolvtakters blues."},
+            {"id":"MU-8-02.3","text":"Jag kan improvisera med en bluesskala eller pentatonisk skala."},
+            {"id":"MU-8-02.4","text":"Jag kan beskriva hur jazz och rock växte ur bluesen."}
+          ],
+          "missuppfattningar": ["Blues betyder bara \"ledsen musik\".","Improvisation i jazz saknar regler."],
+          "blad": [
+            { "id": "MU-8-02-01", "typ": "teori", "titel": "Bluesens rötter", "mal": ["MU-8-02.1"], "status": "planerad" },
+            { "id": "MU-8-02-02", "typ": "teori", "titel": "Tolvtaktersbluesen", "mal": ["MU-8-02.2"], "status": "planerad" },
+            { "id": "MU-8-02-03", "typ": "ovning", "titel": "Skriv tolvan i tre tonarter", "mal": ["MU-8-02.2"], "status": "planerad" },
+            { "id": "MU-8-02-04", "typ": "teori", "titel": "Bluesskalan och call and response", "mal": ["MU-8-02.3"], "status": "planerad" },
+            { "id": "MU-8-02-05", "typ": "laboration", "titel": "Improvisera över tolvan", "mal": ["MU-8-02.3"], "status": "planerad" },
+            { "id": "MU-8-02-06", "typ": "teori", "titel": "Jazz: swing och improvisation", "mal": ["MU-8-02.4"], "status": "planerad" },
+            { "id": "MU-8-02-07", "typ": "teori", "titel": "Rock'n'roll: 1950-talets ungdomsmusik", "mal": ["MU-8-02.4"], "status": "planerad" },
+            { "id": "MU-8-02-08", "typ": "ovning", "titel": "Släktträdet: från blues till rock", "mal": ["MU-8-02.1","MU-8-02.4"], "status": "planerad" },
+            { "id": "MU-8-02-09", "typ": "skriv", "titel": "Skriv en bluestext (AAB)", "mal": ["MU-8-02.2"], "status": "planerad" },
+            { "id": "MU-8-02-10", "typ": "sammanfattning", "titel": "Sammanfattning: Blues, jazz och rock", "mal": ["MU-8-02.1","MU-8-02.2","MU-8-02.3","MU-8-02.4"], "status": "planerad" },
+            { "id": "MU-8-02-11", "typ": "diagnos", "titel": "Diagnos: Blues, jazz och rock", "mal": ["MU-8-02.1","MU-8-02.2","MU-8-02.3","MU-8-02.4"], "status": "planerad" },
+            { "id": "MU-8-02-12", "typ": "repetition", "titel": "En gång till: Blues, jazz och rock", "mal": ["MU-8-02.1","MU-8-02.2","MU-8-02.3","MU-8-02.4"], "status": "planerad" },
+            { "id": "MU-8-02-13", "typ": "utmaning", "titel": "Utmaning: Blues, jazz och rock", "mal": ["MU-8-02.1","MU-8-02.2","MU-8-02.3","MU-8-02.4"], "status": "planerad" }
+          ] },
+        { "id": "MU-8-03", "titel": "Musik i film och spel", "termin": "vt", "veckor": 4,
+          "laroplan": ["MU.7-9.3.2","MU.7-9.1.4"],
+          "forkunskaper": ["MU-6-02"],
+          "mal": [
+            {"id":"MU-8-03.1","text":"Jag kan skilja på musik i och utanför berättelsen (diegetisk och icke-diegetisk)."},
+            {"id":"MU-8-03.2","text":"Jag kan förklara ledmotiv och hur musik styr känslor."},
+            {"id":"MU-8-03.3","text":"Jag kan beskriva hur spelmusik anpassar sig efter spelaren."},
+            {"id":"MU-8-03.4","text":"Jag kan planera musik och ljud till en kort scen."}
+          ],
+          "missuppfattningar": ["Tystnad i film betyder att ljudläggaren glömt något.","Spelmusik är en färdig låt som bara spelas om och om."],
+          "blad": [
+            { "id": "MU-8-03-01", "typ": "teori", "titel": "Musik i och utanför berättelsen", "mal": ["MU-8-03.1"], "status": "planerad" },
+            { "id": "MU-8-03-02", "typ": "ovning", "titel": "Hör rollfiguren musiken?", "mal": ["MU-8-03.1"], "status": "planerad" },
+            { "id": "MU-8-03-03", "typ": "teori", "titel": "Ledmotiv", "mal": ["MU-8-03.2"], "status": "planerad" },
+            { "id": "MU-8-03-04", "typ": "teori", "titel": "Spänning, sorg, triumf – filmmusikens verktyg", "mal": ["MU-8-03.2"], "status": "planerad" },
+            { "id": "MU-8-03-05", "typ": "ovning", "titel": "Vilket verktyg används?", "mal": ["MU-8-03.2"], "status": "planerad" },
+            { "id": "MU-8-03-06", "typ": "teori", "titel": "Spelmusik: lager och loopar", "mal": ["MU-8-03.3"], "status": "planerad" },
+            { "id": "MU-8-03-07", "typ": "projekt", "titel": "Ljudlägg en scen: cue sheet", "mal": ["MU-8-03.4"], "status": "planerad" },
+            { "id": "MU-8-03-08", "typ": "sammanfattning", "titel": "Sammanfattning: Musik i film och spel", "mal": ["MU-8-03.1","MU-8-03.2","MU-8-03.3","MU-8-03.4"], "status": "planerad" },
+            { "id": "MU-8-03-09", "typ": "diagnos", "titel": "Diagnos: Musik i film och spel", "mal": ["MU-8-03.1","MU-8-03.2","MU-8-03.3","MU-8-03.4"], "status": "planerad" },
+            { "id": "MU-8-03-10", "typ": "repetition", "titel": "En gång till: Musik i film och spel", "mal": ["MU-8-03.1","MU-8-03.2","MU-8-03.3","MU-8-03.4"], "status": "planerad" },
+            { "id": "MU-8-03-11", "typ": "utmaning", "titel": "Utmaning: Musik i film och spel", "mal": ["MU-8-03.1","MU-8-03.2","MU-8-03.3","MU-8-03.4"], "status": "planerad" }
+          ] },
+        { "id": "MU-8-04", "titel": "Digital musik: spela in och bygga en låt", "termin": "vt", "veckor": 5,
+          "laroplan": ["MU.7-9.2.2","MU.7-9.1.3","MU.7-9.2.5"],
+          "forkunskaper": ["MU-5-04","MU-6-04"],
+          "mal": [
+            {"id":"MU-8-04.1","text":"Jag kan förklara spår, loop, sampling och MIDI."},
+            {"id":"MU-8-04.2","text":"Jag kan bygga ett arrangemang med intro, uppbyggnad och variation."},
+            {"id":"MU-8-04.3","text":"Jag kan förklara grunderna i mixning: volym, panorering, eko."},
+            {"id":"MU-8-04.4","text":"Jag kan läsa ett pianorullsdiagram."}
+          ],
+          "missuppfattningar": ["MIDI är ljud.","Ju fler spår, desto bättre låt."],
+          "blad": [
+            { "id": "MU-8-04-01", "typ": "teori", "titel": "Spår och loopar", "mal": ["MU-8-04.1"], "status": "planerad" },
+            { "id": "MU-8-04-02", "typ": "teori", "titel": "MIDI och ljud – två olika saker", "mal": ["MU-8-04.1"], "status": "planerad" },
+            { "id": "MU-8-04-03", "typ": "ovning", "titel": "MIDI eller ljud?", "mal": ["MU-8-04.1"], "status": "planerad" },
+            { "id": "MU-8-04-04", "typ": "teori", "titel": "Pianorullen", "mal": ["MU-8-04.4"], "status": "planerad" },
+            { "id": "MU-8-04-05", "typ": "ovning", "titel": "Läs pianorullen", "mal": ["MU-8-04.4"], "status": "planerad" },
+            { "id": "MU-8-04-06", "typ": "teori", "titel": "Arrangera: lägg till och ta bort", "mal": ["MU-8-04.2"], "status": "planerad" },
+            { "id": "MU-8-04-07", "typ": "teori", "titel": "Mixa: volym, panorering, eko", "mal": ["MU-8-04.3"], "status": "planerad" },
+            { "id": "MU-8-04-08", "typ": "projekt", "titel": "Min låt i åtta spår: plan och logg", "mal": ["MU-8-04.2","MU-8-04.3"], "status": "planerad" },
+            { "id": "MU-8-04-09", "typ": "sammanfattning", "titel": "Sammanfattning: Digital musik: spela in och bygga en låt", "mal": ["MU-8-04.1","MU-8-04.2","MU-8-04.3","MU-8-04.4"], "status": "planerad" },
+            { "id": "MU-8-04-10", "typ": "diagnos", "titel": "Diagnos: Digital musik: spela in och bygga en låt", "mal": ["MU-8-04.1","MU-8-04.2","MU-8-04.3","MU-8-04.4"], "status": "planerad" },
+            { "id": "MU-8-04-11", "typ": "repetition", "titel": "En gång till: Digital musik: spela in och bygga en låt", "mal": ["MU-8-04.1","MU-8-04.2","MU-8-04.3","MU-8-04.4"], "status": "planerad" },
+            { "id": "MU-8-04-12", "typ": "utmaning", "titel": "Utmaning: Digital musik: spela in och bygga en låt", "mal": ["MU-8-04.1","MU-8-04.2","MU-8-04.3","MU-8-04.4"], "status": "planerad" }
+          ] }
+      ] },
+    { "ak": "9",
+      "oversikt": "Sista året: populärmusiken från 1960 till i dag, musikens roll för identitet och samhälle, upphovsrätten och ett eget låtprojekt mot betygskriterierna.",
+      "milstolpar": [
+        "Eleven musicerar och genomför sina sång- och spelstämmor med viss säkerhet och anpassar sitt musicerande till sammanhanget och musikens karaktär (bedöms i slutet av åk 9).",
+        "Eleven uttrycker idéer genom musikaliskt skapande och komponerar musik med fungerande form och karaktäristisk stil (bedöms i slutet av åk 9).",
+        "Eleven urskiljer och jämför musikaliska karaktärsdrag i musik från olika tidsperioder och genrer (bedöms i slutet av åk 9).",
+        "Eleven uttrycker förståelse för musikens innehåll, funktion och betydelse i olika sammanhang (bedöms i slutet av åk 9)."
+      ],
+      "enheter": [
+        { "id": "MU-9-01", "titel": "Populärmusik från 1960 till i dag", "termin": "ht", "veckor": 6,
+          "laroplan": ["MU.7-9.3.5","MU.7-9.3.4","MU.7-9.2.1"],
+          "forkunskaper": ["MU-8-02"],
+          "mal": [
+            {"id":"MU-9-01.1","text":"Jag kan beskriva kännetecken för pop, rock, soul, reggae, punk, hiphop och elektronisk dansmusik."},
+            {"id":"MU-9-01.2","text":"Jag kan placera genrerna i tid och förklara hur de påverkat varandra."},
+            {"id":"MU-9-01.3","text":"Jag kan beskriva instrumentens och röstens roll i olika genrer."},
+            {"id":"MU-9-01.4","text":"Jag kan jämföra två låtar från olika genrer med musikaliska begrepp."}
+          ],
+          "missuppfattningar": ["En genre har skarpa gränser – en låt hör hemma i exakt en.","Äldre populärmusik var \"enklare\" än dagens."],
+          "blad": [
+            { "id": "MU-9-01-01", "typ": "teori", "titel": "1960-talet: pop, rock och soul", "mal": ["MU-9-01.1","MU-9-01.2"], "status": "planerad" },
+            { "id": "MU-9-01-02", "typ": "teori", "titel": "1970-talet: reggae, disco, punk, hårdrock", "mal": ["MU-9-01.1","MU-9-01.2"], "status": "planerad" },
+            { "id": "MU-9-01-03", "typ": "teori", "titel": "1980–90-talet: hiphop, synt och grunge", "mal": ["MU-9-01.1","MU-9-01.2"], "status": "planerad" },
+            { "id": "MU-9-01-04", "typ": "teori", "titel": "2000-talet: elektroniskt, strömmat och blandat", "mal": ["MU-9-01.1","MU-9-01.2"], "status": "planerad" },
+            { "id": "MU-9-01-05", "typ": "ovning", "titel": "Genrekartan", "mal": ["MU-9-01.1","MU-9-01.2"], "status": "planerad" },
+            { "id": "MU-9-01-06", "typ": "teori", "titel": "Rösten i olika genrer", "mal": ["MU-9-01.3"], "status": "planerad" },
+            { "id": "MU-9-01-07", "typ": "ovning", "titel": "Instrument och sound", "mal": ["MU-9-01.3"], "status": "planerad" },
+            { "id": "MU-9-01-08", "typ": "skriv", "titel": "Jämför två låtar", "mal": ["MU-9-01.4"], "status": "planerad" },
+            { "id": "MU-9-01-09", "typ": "sammanfattning", "titel": "Sammanfattning: Populärmusik från 1960 till i dag", "mal": ["MU-9-01.1","MU-9-01.2","MU-9-01.3","MU-9-01.4"], "status": "planerad" },
+            { "id": "MU-9-01-10", "typ": "diagnos", "titel": "Diagnos: Populärmusik från 1960 till i dag", "mal": ["MU-9-01.1","MU-9-01.2","MU-9-01.3","MU-9-01.4"], "status": "planerad" },
+            { "id": "MU-9-01-11", "typ": "repetition", "titel": "En gång till: Populärmusik från 1960 till i dag", "mal": ["MU-9-01.1","MU-9-01.2","MU-9-01.3","MU-9-01.4"], "status": "planerad" },
+            { "id": "MU-9-01-12", "typ": "utmaning", "titel": "Utmaning: Populärmusik från 1960 till i dag", "mal": ["MU-9-01.1","MU-9-01.2","MU-9-01.3","MU-9-01.4"], "status": "planerad" }
+          ] },
+        { "id": "MU-9-02", "titel": "Musik, identitet och samhälle", "termin": "ht", "veckor": 4,
+          "laroplan": ["MU.7-9.3.1"],
+          "forkunskaper": ["MU-6-02"],
+          "mal": [
+            {"id":"MU-9-02.1","text":"Jag kan förklara hur musik uttrycker identitet och grupptillhörighet."},
+            {"id":"MU-9-02.2","text":"Jag kan ge exempel på musik som protest och som propaganda."},
+            {"id":"MU-9-02.3","text":"Jag kan resonera om normer i musikvärlden."},
+            {"id":"MU-9-02.4","text":"Jag kan beskriva musikens funktion vid ceremonier och högtider i olika kulturer."}
+          ],
+          "missuppfattningar": ["Musiksmak är helt och hållet ett eget val, opåverkat av omgivningen.","Musik är bara underhållning."],
+          "blad": [
+            { "id": "MU-9-02-01", "typ": "teori", "titel": "Musik och \"vi\": subkulturer", "mal": ["MU-9-02.1"], "status": "planerad" },
+            { "id": "MU-9-02-02", "typ": "ovning", "titel": "Musik, stil och tillhörighet", "mal": ["MU-9-02.1"], "status": "planerad" },
+            { "id": "MU-9-02-03", "typ": "teori", "titel": "Protestsånger och propagandamusik", "mal": ["MU-9-02.2"], "status": "planerad" },
+            { "id": "MU-9-02-04", "typ": "ovning", "titel": "Vad vill sången?", "mal": ["MU-9-02.2"], "status": "planerad" },
+            { "id": "MU-9-02-05", "typ": "teori", "titel": "Vem får spela vad? Normer i musiken", "mal": ["MU-9-02.3"], "status": "planerad" },
+            { "id": "MU-9-02-06", "typ": "teori", "titel": "Musik vid livets högtider", "mal": ["MU-9-02.4"], "status": "planerad" },
+            { "id": "MU-9-02-07", "typ": "ovning", "titel": "Debattkort om musik och samhälle", "mal": ["MU-9-02.2","MU-9-02.3"], "status": "planerad" },
+            { "id": "MU-9-02-08", "typ": "sammanfattning", "titel": "Sammanfattning: Musik, identitet och samhälle", "mal": ["MU-9-02.1","MU-9-02.2","MU-9-02.3","MU-9-02.4"], "status": "planerad" },
+            { "id": "MU-9-02-09", "typ": "diagnos", "titel": "Diagnos: Musik, identitet och samhälle", "mal": ["MU-9-02.1","MU-9-02.2","MU-9-02.3","MU-9-02.4"], "status": "planerad" },
+            { "id": "MU-9-02-10", "typ": "repetition", "titel": "En gång till: Musik, identitet och samhälle", "mal": ["MU-9-02.1","MU-9-02.2","MU-9-02.3","MU-9-02.4"], "status": "planerad" },
+            { "id": "MU-9-02-11", "typ": "utmaning", "titel": "Utmaning: Musik, identitet och samhälle", "mal": ["MU-9-02.1","MU-9-02.2","MU-9-02.3","MU-9-02.4"], "status": "planerad" }
+          ] },
+        { "id": "MU-9-03", "titel": "Vem äger musiken?", "termin": "vt", "veckor": 4,
+          "laroplan": ["MU.7-9.3.3"],
+          "forkunskaper": [],
+          "mal": [
+            {"id":"MU-9-03.1","text":"Jag kan förklara vad upphovsrätt är och hur länge den gäller."},
+            {"id":"MU-9-03.2","text":"Jag kan skilja på upphovsperson, artist och skivbolag och deras rättigheter."},
+            {"id":"MU-9-03.3","text":"Jag vet vad som gäller när jag använder musik i film, på nätet och på fest."},
+            {"id":"MU-9-03.4","text":"Jag kan resonera om sampling, covers och AI-genererad musik."}
+          ],
+          "missuppfattningar": ["Köper jag en låt äger jag den och får göra vad jag vill.","Det är fritt fram att använda musik om man inte tjänar pengar på det.","30 sekunder av en låt får alltid användas."],
+          "blad": [
+            { "id": "MU-9-03-01", "typ": "teori", "titel": "Upphovsrätt: verk, upphov och 70 år", "mal": ["MU-9-03.1"], "status": "planerad" },
+            { "id": "MU-9-03-02", "typ": "ovning", "titel": "Skyddat eller fritt?", "mal": ["MU-9-03.1"], "status": "planerad" },
+            { "id": "MU-9-03-03", "typ": "teori", "titel": "Tre som har rätt: låtskrivare, artist, producent", "mal": ["MU-9-03.2"], "status": "planerad" },
+            { "id": "MU-9-03-04", "typ": "teori", "titel": "Spela, strömma, lägga upp – vad gäller?", "mal": ["MU-9-03.3"], "status": "planerad" },
+            { "id": "MU-9-03-05", "typ": "ovning", "titel": "Sex fall om musik", "mal": ["MU-9-03.3"], "status": "planerad" },
+            { "id": "MU-9-03-06", "typ": "teori", "titel": "Sampling, cover och AI", "mal": ["MU-9-03.4"], "status": "planerad" },
+            { "id": "MU-9-03-07", "typ": "ovning", "titel": "Debatt: var går gränsen för att låna?", "mal": ["MU-9-03.4"], "status": "planerad" },
+            { "id": "MU-9-03-08", "typ": "sammanfattning", "titel": "Sammanfattning: Vem äger musiken?", "mal": ["MU-9-03.1","MU-9-03.2","MU-9-03.3","MU-9-03.4"], "status": "planerad" },
+            { "id": "MU-9-03-09", "typ": "diagnos", "titel": "Diagnos: Vem äger musiken?", "mal": ["MU-9-03.1","MU-9-03.2","MU-9-03.3","MU-9-03.4"], "status": "planerad" },
+            { "id": "MU-9-03-10", "typ": "repetition", "titel": "En gång till: Vem äger musiken?", "mal": ["MU-9-03.1","MU-9-03.2","MU-9-03.3","MU-9-03.4"], "status": "planerad" },
+            { "id": "MU-9-03-11", "typ": "utmaning", "titel": "Utmaning: Vem äger musiken?", "mal": ["MU-9-03.1","MU-9-03.2","MU-9-03.3","MU-9-03.4"], "status": "planerad" }
+          ] },
+        { "id": "MU-9-04", "titel": "Eget låtprojekt: skriva, arrangera, framföra", "termin": "vt", "veckor": 8,
+          "laroplan": ["MU.7-9.1.3","MU.7-9.1.1","MU.7-9.1.2","MU.7-9.1.4","MU.7-9.2.4","MU.7-9.2.2"],
+          "forkunskaper": ["MU-6-04","MU-7-02","MU-8-04"],
+          "mal": [
+            {"id":"MU-9-04.1","text":"Jag kan komponera en låt i en vald genre med genretypiska drag."},
+            {"id":"MU-9-04.2","text":"Jag kan arrangera låten för ensemble eller digitalt."},
+            {"id":"MU-9-04.3","text":"Jag kan öva in och framföra min stämma med säkerhet."},
+            {"id":"MU-9-04.4","text":"Jag kan dokumentera och utvärdera processen och resultatet."}
+          ],
+          "missuppfattningar": ["Genretypiskt betyder att kopiera en befintlig låt.","Att öva är att spela igenom låten från början till slut många gånger."],
+          "blad": [
+            { "id": "MU-9-04-01", "typ": "teori", "titel": "Välj genre: vad gör stilen?", "mal": ["MU-9-04.1"], "status": "planerad" },
+            { "id": "MU-9-04-02", "typ": "ovning", "titel": "Genrens checklista", "mal": ["MU-9-04.1"], "status": "planerad" },
+            { "id": "MU-9-04-03", "typ": "teori", "titel": "Arrangemang: vem spelar vad, när?", "mal": ["MU-9-04.2"], "status": "planerad" },
+            { "id": "MU-9-04-04", "typ": "ovning", "titel": "Rita arrangemangskartan", "mal": ["MU-9-04.2"], "status": "planerad" },
+            { "id": "MU-9-04-05", "typ": "teori", "titel": "Öva smart", "mal": ["MU-9-04.3"], "status": "planerad" },
+            { "id": "MU-9-04-06", "typ": "teori", "titel": "Scennärvaro och samspel", "mal": ["MU-9-04.3"], "status": "planerad" },
+            { "id": "MU-9-04-07", "typ": "projekt", "titel": "Låtprojekt: plan", "mal": ["MU-9-04.1","MU-9-04.2"], "status": "planerad" },
+            { "id": "MU-9-04-08", "typ": "projekt", "titel": "Låtprojekt: loggbok", "mal": ["MU-9-04.4"], "status": "planerad" },
+            { "id": "MU-9-04-09", "typ": "projekt", "titel": "Låtprojekt: utvärdering mot kriterierna", "mal": ["MU-9-04.4"], "status": "planerad" },
+            { "id": "MU-9-04-10", "typ": "sammanfattning", "titel": "Sammanfattning: Eget låtprojekt: skriva, arrangera, framföra", "mal": ["MU-9-04.1","MU-9-04.2","MU-9-04.3","MU-9-04.4"], "status": "planerad" },
+            { "id": "MU-9-04-11", "typ": "diagnos", "titel": "Diagnos: Eget låtprojekt: skriva, arrangera, framföra", "mal": ["MU-9-04.1","MU-9-04.2","MU-9-04.3","MU-9-04.4"], "status": "planerad" },
+            { "id": "MU-9-04-12", "typ": "repetition", "titel": "En gång till: Eget låtprojekt: skriva, arrangera, framföra", "mal": ["MU-9-04.1","MU-9-04.2","MU-9-04.3","MU-9-04.4"], "status": "planerad" },
+            { "id": "MU-9-04-13", "typ": "utmaning", "titel": "Utmaning: Eget låtprojekt: skriva, arrangera, framföra", "mal": ["MU-9-04.1","MU-9-04.2","MU-9-04.3","MU-9-04.4"], "status": "planerad" }
+          ] }
+      ] }
+  ]
+}
