@@ -755,17 +755,17 @@
           "3 tröjor och 4 byxor ger 3 + 4 = 7 kombinationer."
         ],
         "blad": [
-          {"id":"MA-5-11-01","typ":"teori","titel":"Slump och chans","mal":["MA-5-11.1"],"status":"planerad"},
-          {"id":"MA-5-11-02","typ":"ovning","titel":"Hur stor är chansen?","mal":["MA-5-11.1"],"status":"planerad"},
-          {"id":"MA-5-11-03","typ":"laboration","titel":"Kasta tärning 60 gånger","mal":["MA-5-11.1","MA-5-11.2"],"status":"planerad"},
-          {"id":"MA-5-11-04","typ":"teori","titel":"Jämför chanser","mal":["MA-5-11.2"],"status":"planerad"},
-          {"id":"MA-5-11-05","typ":"ovning","titel":"Vilket lyckohjul väljer du?","mal":["MA-5-11.2"],"status":"planerad"},
-          {"id":"MA-5-11-06","typ":"teori","titel":"Hur många sätt finns det?","mal":["MA-5-11.3"],"status":"planerad"},
-          {"id":"MA-5-11-07","typ":"ovning","titel":"Glassar, tröjor och koder","mal":["MA-5-11.3"],"status":"planerad"},
-          {"id":"MA-5-11-08","typ":"sammanfattning","titel":"Sannolikhet och kombinatorik på en sida","mal":["MA-5-11.1","MA-5-11.2","MA-5-11.3"],"status":"planerad"},
-          {"id":"MA-5-11-09","typ":"diagnos","titel":"Diagnos: sannolikhet och kombinatorik","mal":["MA-5-11.1","MA-5-11.2","MA-5-11.3"],"status":"planerad"},
-          {"id":"MA-5-11-10","typ":"repetition","titel":"Repetition: sannolikhet och kombinatorik","mal":["MA-5-11.1","MA-5-11.2","MA-5-11.3"],"status":"planerad"},
-          {"id":"MA-5-11-11","typ":"utmaning","titel":"Utmaning: rättvist spel?","mal":["MA-5-11.1","MA-5-11.2","MA-5-11.3"],"status":"planerad"}
+          {"id":"MA-5-11-01","typ":"teori","titel":"Slump och chans","mal":["MA-5-11.1"],"status":"utkast"},
+          {"id":"MA-5-11-02","typ":"ovning","titel":"Hur stor är chansen?","mal":["MA-5-11.1"],"status":"utkast"},
+          {"id":"MA-5-11-03","typ":"laboration","titel":"Kasta tärning 60 gånger","mal":["MA-5-11.1","MA-5-11.2"],"status":"utkast"},
+          {"id":"MA-5-11-04","typ":"teori","titel":"Jämför chanser","mal":["MA-5-11.2"],"status":"utkast"},
+          {"id":"MA-5-11-05","typ":"ovning","titel":"Vilket lyckohjul väljer du?","mal":["MA-5-11.2"],"status":"utkast"},
+          {"id":"MA-5-11-06","typ":"teori","titel":"Hur många sätt finns det?","mal":["MA-5-11.3"],"status":"utkast"},
+          {"id":"MA-5-11-07","typ":"ovning","titel":"Glassar, tröjor och koder","mal":["MA-5-11.3"],"status":"utkast"},
+          {"id":"MA-5-11-08","typ":"sammanfattning","titel":"Sannolikhet och kombinatorik på en sida","mal":["MA-5-11.1","MA-5-11.2","MA-5-11.3"],"status":"utkast"},
+          {"id":"MA-5-11-09","typ":"diagnos","titel":"Diagnos: sannolikhet och kombinatorik","mal":["MA-5-11.1","MA-5-11.2","MA-5-11.3"],"status":"utkast"},
+          {"id":"MA-5-11-10","typ":"repetition","titel":"Repetition: sannolikhet och kombinatorik","mal":["MA-5-11.1","MA-5-11.2","MA-5-11.3"],"status":"utkast"},
+          {"id":"MA-5-11-11","typ":"utmaning","titel":"Utmaning: rättvist spel?","mal":["MA-5-11.1","MA-5-11.2","MA-5-11.3"],"status":"utkast"}
         ]
       },
       { "id": "MA-5-12", "titel": "Mönster, uttryck och programmering", "termin": "vt", "veckor": 3,
