@@ -220,20 +220,20 @@
       "Plattorna flyter omkring på ett hav av flytande lava."
      ],
      "blad": [
-      { "id": "GE-5-02-01", "typ": "teori", "titel": "Resan mot jordens mitt", "mal": ["GE-5-02.1"], "status": "planerad" },
-      { "id": "GE-5-02-02", "typ": "ovning", "titel": "Skorpa, mantel och kärna", "mal": ["GE-5-02.1"], "status": "planerad" },
-      { "id": "GE-5-02-03", "typ": "teori", "titel": "Plattor som rör sig", "mal": ["GE-5-02.2"], "status": "planerad" },
-      { "id": "GE-5-02-04", "typ": "laboration", "titel": "Plattgränser av papper", "mal": ["GE-5-02.2"], "status": "planerad" },
-      { "id": "GE-5-02-05", "typ": "ovning", "titel": "Var möts plattorna?", "mal": ["GE-5-02.2"], "status": "planerad" },
-      { "id": "GE-5-02-06", "typ": "teori", "titel": "Vulkaner", "mal": ["GE-5-02.3"], "status": "planerad" },
-      { "id": "GE-5-02-07", "typ": "teori", "titel": "Jordbävningar och tsunamier", "mal": ["GE-5-02.3"], "status": "planerad" },
-      { "id": "GE-5-02-08", "typ": "ovning", "titel": "Utbrott och skalv", "mal": ["GE-5-02.3"], "status": "planerad" },
-      { "id": "GE-5-02-09", "typ": "teori", "titel": "Inre och yttre krafter", "mal": ["GE-5-02.4"], "status": "planerad" },
-      { "id": "GE-5-02-10", "typ": "ovning", "titel": "Bygger upp eller nöter ner?", "mal": ["GE-5-02.4"], "status": "planerad" },
-      { "id": "GE-5-02-11", "typ": "sammanfattning", "titel": "Sammanfattning: Jordens inre krafter", "mal": ["GE-5-02.1", "GE-5-02.2", "GE-5-02.3", "GE-5-02.4"], "status": "planerad" },
-      { "id": "GE-5-02-12", "typ": "diagnos", "titel": "Diagnos: Jordens inre krafter", "mal": ["GE-5-02.1", "GE-5-02.2", "GE-5-02.3", "GE-5-02.4"], "status": "planerad" },
-      { "id": "GE-5-02-13", "typ": "repetition", "titel": "En gång till: jordens inre krafter", "mal": ["GE-5-02.1", "GE-5-02.2", "GE-5-02.3", "GE-5-02.4"], "status": "planerad" },
-      { "id": "GE-5-02-14", "typ": "utmaning", "titel": "Utmaning: Varför har Sverige inga vulkaner?", "mal": ["GE-5-02.1", "GE-5-02.2", "GE-5-02.3", "GE-5-02.4"], "status": "planerad" }
+      { "id": "GE-5-02-01", "typ": "teori", "titel": "Resan mot jordens mitt", "mal": ["GE-5-02.1"], "status": "utkast" },
+      { "id": "GE-5-02-02", "typ": "ovning", "titel": "Skorpa, mantel och kärna", "mal": ["GE-5-02.1"], "status": "utkast" },
+      { "id": "GE-5-02-03", "typ": "teori", "titel": "Plattor som rör sig", "mal": ["GE-5-02.2"], "status": "utkast" },
+      { "id": "GE-5-02-04", "typ": "laboration", "titel": "Plattgränser av papper", "mal": ["GE-5-02.2"], "status": "utkast" },
+      { "id": "GE-5-02-05", "typ": "ovning", "titel": "Var möts plattorna?", "mal": ["GE-5-02.2"], "status": "utkast" },
+      { "id": "GE-5-02-06", "typ": "teori", "titel": "Vulkaner", "mal": ["GE-5-02.3"], "status": "utkast" },
+      { "id": "GE-5-02-07", "typ": "teori", "titel": "Jordbävningar och tsunamier", "mal": ["GE-5-02.3"], "status": "utkast" },
+      { "id": "GE-5-02-08", "typ": "ovning", "titel": "Utbrott och skalv", "mal": ["GE-5-02.3"], "status": "utkast" },
+      { "id": "GE-5-02-09", "typ": "teori", "titel": "Inre och yttre krafter", "mal": ["GE-5-02.4"], "status": "utkast" },
+      { "id": "GE-5-02-10", "typ": "ovning", "titel": "Bygger upp eller nöter ner?", "mal": ["GE-5-02.4"], "status": "utkast" },
+      { "id": "GE-5-02-11", "typ": "sammanfattning", "titel": "Sammanfattning: Jordens inre krafter", "mal": ["GE-5-02.1", "GE-5-02.2", "GE-5-02.3", "GE-5-02.4"], "status": "utkast" },
+      { "id": "GE-5-02-12", "typ": "diagnos", "titel": "Diagnos: Jordens inre krafter", "mal": ["GE-5-02.1", "GE-5-02.2", "GE-5-02.3", "GE-5-02.4"], "status": "utkast" },
+      { "id": "GE-5-02-13", "typ": "repetition", "titel": "En gång till: jordens inre krafter", "mal": ["GE-5-02.1", "GE-5-02.2", "GE-5-02.3", "GE-5-02.4"], "status": "utkast" },
+      { "id": "GE-5-02-14", "typ": "utmaning", "titel": "Utmaning: Varför har Sverige inga vulkaner?", "mal": ["GE-5-02.1", "GE-5-02.2", "GE-5-02.3", "GE-5-02.4"], "status": "utkast" }
      ]
     },
     {
