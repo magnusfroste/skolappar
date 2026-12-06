@@ -345,18 +345,18 @@
       "Yttrandefrihet betyder att man får säga vad som helst till vem som helst."
      ],
      "blad": [
-      { "id": "SH-2-01-01", "typ": "teori", "titel": "Vad är demokrati?", "mal": ["SH-2-01.1"], "status": "planerad" },
-      { "id": "SH-2-01-02", "typ": "teori", "titel": "Rösta – flest röster vinner", "mal": ["SH-2-01.1"], "status": "planerad" },
-      { "id": "SH-2-01-03", "typ": "ovning", "titel": "Räkna röster", "mal": ["SH-2-01.1"], "status": "planerad" },
-      { "id": "SH-2-01-04", "typ": "teori", "titel": "Klassrådet", "mal": ["SH-2-01.2"], "status": "planerad" },
-      { "id": "SH-2-01-05", "typ": "laboration", "titel": "Vi håller klassråd", "mal": ["SH-2-01.2"], "status": "planerad" },
-      { "id": "SH-2-01-06", "typ": "ovning", "titel": "Vem gör vad på klassrådet?", "mal": ["SH-2-01.2"], "status": "planerad" },
-      { "id": "SH-2-01-07", "typ": "teori", "titel": "Jag får tycka – du får tycka", "mal": ["SH-2-01.3"], "status": "planerad" },
-      { "id": "SH-2-01-08", "typ": "ovning", "titel": "Åsikt och skäl", "mal": ["SH-2-01.3"], "status": "planerad" },
-      { "id": "SH-2-01-09", "typ": "sammanfattning", "titel": "Sammanfattning: Vi bestämmer – demokrati i klassen", "mal": ["SH-2-01.1", "SH-2-01.2", "SH-2-01.3"], "status": "planerad" },
-      { "id": "SH-2-01-10", "typ": "diagnos", "titel": "Diagnos: Vi bestämmer – demokrati i klassen", "mal": ["SH-2-01.1", "SH-2-01.2", "SH-2-01.3"], "status": "planerad" },
-      { "id": "SH-2-01-11", "typ": "repetition", "titel": "En gång till: rösta och klassråd", "mal": ["SH-2-01.1", "SH-2-01.2", "SH-2-01.3"], "status": "planerad" },
-      { "id": "SH-2-01-12", "typ": "utmaning", "titel": "Utmaning: Rösta på tre sätt", "mal": ["SH-2-01.1", "SH-2-01.2", "SH-2-01.3"], "status": "planerad" }
+      { "id": "SH-2-01-01", "typ": "teori", "titel": "Vad är demokrati?", "mal": ["SH-2-01.1"], "status": "utkast" },
+      { "id": "SH-2-01-02", "typ": "teori", "titel": "Rösta – flest röster vinner", "mal": ["SH-2-01.1"], "status": "utkast" },
+      { "id": "SH-2-01-03", "typ": "ovning", "titel": "Räkna röster", "mal": ["SH-2-01.1"], "status": "utkast" },
+      { "id": "SH-2-01-04", "typ": "teori", "titel": "Klassrådet", "mal": ["SH-2-01.2"], "status": "utkast" },
+      { "id": "SH-2-01-05", "typ": "laboration", "titel": "Vi håller klassråd", "mal": ["SH-2-01.2"], "status": "utkast" },
+      { "id": "SH-2-01-06", "typ": "ovning", "titel": "Vem gör vad på klassrådet?", "mal": ["SH-2-01.2"], "status": "utkast" },
+      { "id": "SH-2-01-07", "typ": "teori", "titel": "Jag får tycka – du får tycka", "mal": ["SH-2-01.3"], "status": "utkast" },
+      { "id": "SH-2-01-08", "typ": "ovning", "titel": "Åsikt och skäl", "mal": ["SH-2-01.3"], "status": "utkast" },
+      { "id": "SH-2-01-09", "typ": "sammanfattning", "titel": "Sammanfattning: Vi bestämmer – demokrati i klassen", "mal": ["SH-2-01.1", "SH-2-01.2", "SH-2-01.3"], "status": "utkast" },
+      { "id": "SH-2-01-10", "typ": "diagnos", "titel": "Diagnos: Vi bestämmer – demokrati i klassen", "mal": ["SH-2-01.1", "SH-2-01.2", "SH-2-01.3"], "status": "utkast" },
+      { "id": "SH-2-01-11", "typ": "repetition", "titel": "En gång till: rösta och klassråd", "mal": ["SH-2-01.1", "SH-2-01.2", "SH-2-01.3"], "status": "utkast" },
+      { "id": "SH-2-01-12", "typ": "utmaning", "titel": "Utmaning: Rösta på tre sätt", "mal": ["SH-2-01.1", "SH-2-01.2", "SH-2-01.3"], "status": "utkast" }
      ]
     },
     {
