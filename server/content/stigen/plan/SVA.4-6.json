@@ -2157,7 +2157,7 @@
         "SVA-5-06.1",
         "SVA-5-06.3"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SVA-5-06-02",
@@ -2166,7 +2166,7 @@
        "mal": [
         "SVA-5-06.1"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SVA-5-06-03",
@@ -2175,7 +2175,7 @@
        "mal": [
         "SVA-5-06.1"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SVA-5-06-04",
@@ -2184,7 +2184,7 @@
        "mal": [
         "SVA-5-06.2"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SVA-5-06-05",
@@ -2193,7 +2193,7 @@
        "mal": [
         "SVA-5-06.2"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SVA-5-06-06",
@@ -2202,7 +2202,7 @@
        "mal": [
         "SVA-5-06.3"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SVA-5-06-07",
@@ -2211,7 +2211,7 @@
        "mal": [
         "SVA-5-06.3"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SVA-5-06-08",
@@ -2220,7 +2220,7 @@
        "mal": [
         "SVA-5-06.4"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SVA-5-06-09",
@@ -2229,7 +2229,7 @@
        "mal": [
         "SVA-5-06.4"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SVA-5-06-10",
@@ -2241,7 +2241,7 @@
         "SVA-5-06.3",
         "SVA-5-06.4"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SVA-5-06-11",
@@ -2253,7 +2253,7 @@
         "SVA-5-06.3",
         "SVA-5-06.4"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SVA-5-06-12",
@@ -2265,7 +2265,7 @@
         "SVA-5-06.3",
         "SVA-5-06.4"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SVA-5-06-13",
@@ -2277,7 +2277,7 @@
         "SVA-5-06.3",
         "SVA-5-06.4"
        ],
-       "status": "planerad"
+       "status": "utkast"
       }
      ]
     },
