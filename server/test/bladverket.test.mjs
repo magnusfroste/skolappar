@@ -343,6 +343,13 @@ describe('Bladverket sheets', () => {
       }).join('');
       assert.equal(spelled, code.word, `${sheet.template}/${sheet.seed}`);
       assert.ok(code.key.length > code.numbers.length, 'there are wrong answers in the table too');
+      // the wrong answers are possible answers too: a time is on the clock face, a fraction a proper one
+      for (const k of keyAnswers) {
+        if (/^(klockan|halv|fem|tio|tjugo|kvart)\b/.test(k)) assert.ok(clockWords(k) >= 0, k);
+        if (/^\d{1,2}:\d\d$/.test(k)) assert.ok(Number(k.split(':')[0]) <= 12, k);
+        const f = /^\{(\d+)\/(\d+)\}$/.exec(k);
+        if (f) assert.ok(Number(f[1]) < Number(f[2]) && Number(f[2]) <= 20, k);
+      }
       assert.ok(THEMES.find((t) => t.id === sheet.theme).words.includes(code.word), 'the word belongs to the theme');
     }
     assert.ok(codes > 1500, `${codes} sheets had a code`);

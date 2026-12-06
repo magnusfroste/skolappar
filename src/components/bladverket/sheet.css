@@ -270,7 +270,7 @@
 
 .st-clock-rim { fill: var(--soft); stroke: var(--main); stroke-width: 2.4; }
 .st-clock-face { fill: #fff; }
-.st-clock-num { font: 900 12.5px "Nunito", system-ui, sans-serif; fill: var(--ink); }
+.st-clock-num { font: 800 11.5px "Nunito", system-ui, sans-serif; fill: var(--ink); letter-spacing: -0.04em; }
 .st-hand-h { stroke: var(--ink); stroke-width: 4.6; }
 .st-hand-m { stroke: var(--main); stroke-width: 2.8; }
 .st-sheet[data-ink="bw"] .st-hand-m { stroke: #222; stroke-width: 2.2; }

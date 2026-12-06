@@ -54,6 +54,9 @@ function mysteryCode(blocks: Block[], words: string[], rng: ReturnType<typeof rn
     // a digital time: another hour (9:15 -> 10:15)
     const tm = /^(\d+):(\d\d)$/.exec(a);
     if (tm) return [1, -1, 2].map((k) => { const h = Number(tm[1]) + k; return `${h < 1 ? h + 12 : h > 12 ? h - 12 : h}:${tm[2]}`; });
+    // a time in words: another hour on the clock face (halv 12 -> halv 1, never halv 13)
+    const tw = /^((?:klockan|halv|fem|tio|tjugo|kvart)\b.*?)(\d+)$/.exec(a);
+    if (tw) return [1, -1].map((k) => `${tw[1]}${((Number(tw[2]) + k + 11) % 12) + 1}`);
     const m = /(\d+)(?!.*\d)/.exec(a);
     if (!m) return [];
     const x = Number(m[1]);

@@ -36,7 +36,8 @@ export function Rich({ text, box = 12, answer }: { text: string; box?: number; a
         const f = /^\{(\d+)\/(\d+)\}$/.exec(p);
         if (f) return <Frac key={i} a={f[1]} b={f[2]} />;
         if (p === '□') return answer != null ? <span key={i} className="st-filled">{answer}</span> : <span key={i} className="st-box" style={{ width: mm(box) }} />;
-        return <Fragment key={i}>{p}</Fragment>;
+        // a number keeps its unit on the same line: 50 %, 12 kr, 4 cm
+        return <Fragment key={i}>{p.replace(/(\d) (?=(?:%|kr|cm|mm|km|m²|m)(?![\wåäö]))/g, '$1\u00a0')}</Fragment>;
       })}
     </>
   );
@@ -70,7 +71,7 @@ export function ClockFace({ h, m, hands = true, size = 34, numbers = true }: { h
       {ticks}
       {numbers && Array.from({ length: 12 }, (_, i) => {
         const a = ((i + 1) / 12) * Math.PI * 2;
-        return <text key={i} x={Math.sin(a) * 32.5} y={-Math.cos(a) * 32.5 + 4.3} textAnchor="middle" className="st-clock-num">{i + 1}</text>;
+        return <text key={i} x={Math.sin(a) * 31.5} y={-Math.cos(a) * 31.5 + 4} textAnchor="middle" className="st-clock-num">{i + 1}</text>;
       })}
       {hands && <>
         <line x1="0" y1="0" x2={Math.sin(hourA) * 21} y2={-Math.cos(hourA) * 21} className="st-hand-h" strokeLinecap="round" />
