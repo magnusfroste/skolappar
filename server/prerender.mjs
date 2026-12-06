@@ -8,6 +8,7 @@ import { guideMarkdown, GUIDE_TITLE } from './guide.mjs';
 import { landing } from './landing.mjs';
 import { TERMS } from './mailings.mjs';
 import { lessonCode } from './klass.mjs';
+import { SHEET_TEMPLATES, BLADVERKET_TITLE, BLADVERKET_SUBTITLE, BLADVERKET_DESCRIPTION, CURRICULUM, curriculumPoint, gradeSpan, sheetTemplate } from './content/bladverket.mjs';
 
 import { readFileSync } from 'node:fs';
 
@@ -195,6 +196,25 @@ export function pageFor(path, { store, siteUrl }) {
   if (p === '/klass') {
     return { status: 200, canonical: canonical(p), title: fullTitle(STATIC[p].title), description: STATIC[p].description,
       body: `<h1>Klassläget</h1><p>${esc(STATIC[p].description)}</p><p>Eleverna loggar inte in och lämnar inga uppgifter. Du ser bara hur klassen gör tillsammans – inte vem som gjort vad.</p>` };
+  }
+  // Bladverket: worksheets made in the browser from templates (src/lib/bladverket); the server gives each
+  // template its own page text. /stenciler was the working name.
+  const stencil = /^\/stenciler(\/.*)?$/.exec(p);
+  if (stencil) return { status: 301, location: `/bladverket${stencil[1] || ''}` };
+  if (p === '/bladverket') {
+    return { status: 200, canonical: canonical(p), title: fullTitle(`${BLADVERKET_TITLE} – ${BLADVERKET_SUBTITLE}`), description: BLADVERKET_DESCRIPTION,
+      body: `<h1>${esc(BLADVERKET_TITLE)} – ${esc(BLADVERKET_SUBTITLE)}</h1><p>${esc(BLADVERKET_DESCRIPTION)}</p>` +
+        `<ul>${SHEET_TEMPLATES.map((t) => `<li><a href="/bladverket/${t.id}">${esc(t.title)}</a> – ${esc(t.subtitle)}, ${esc(gradeSpan(t))}</li>`).join('')}</ul>` };
+  }
+  const sheet = /^\/bladverket\/([a-z-]+)$/.exec(p);
+  if (sheet) {
+    const t = sheetTemplate(sheet[1]);
+    if (!t) return { status: 404, noindex: true };
+    const points = Object.values(t.lgr).flat().map(curriculumPoint);
+    return { status: 200, canonical: canonical(p), title: fullTitle(`${t.title} – arbetsblad för ${gradeSpan(t)}`),
+      description: `Ett arbetsblad i matematik: ${t.title.toLocaleLowerCase('sv')} (${t.subtitle}), ${gradeSpan(t)}, tre nivåer, med facit. Gratis och utan inloggning.`,
+      body: `<h1>${esc(t.title)} – ${esc(t.subtitle)}</h1><p>Arbetsblad för ${esc(gradeSpan(t))} i tre nivåer, med facit på egen sida. Alla tal och svar är gjorda av kod.</p>` +
+        `<h2>Centralt innehåll (${esc(CURRICULUM.name)})</h2><ul>${points.map((x) => `<li>${esc(x.text)}</li>`).join('')}</ul><p><a href="/bladverket">${esc(BLADVERKET_TITLE)}</a></p>` };
   }
   if (p === '/for-skolor') {
     return { status: 200, canonical: canonical(p), title: fullTitle(FOR_SCHOOLS.title), description: FOR_SCHOOLS.description,

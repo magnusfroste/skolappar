@@ -130,6 +130,8 @@ export default function Index() {
             <p className="mt-3 text-center text-sm text-muted-foreground md:text-left">
               Lärare?{" "}
               <Link to="/klass" className="font-medium text-primary underline-offset-4 hover:underline">Ge klassen en app och följ hur det går – klassläget</Link>
+              {" · "}
+              <Link to="/bladverket" className="font-medium text-primary underline-offset-4 hover:underline">Arbetsblad med facit – Bladverket</Link>
             </p>
             <p className="mt-1 text-center text-sm text-muted-foreground md:text-left">
               Rektor eller IT? <Link to="/for-skolor" className="font-medium text-primary underline-offset-4 hover:underline">För skolor</Link> – vad som sparas och hur apparna granskas.
