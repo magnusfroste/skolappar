@@ -1,0 +1,450 @@
+{
+ "amne": "SH",
+ "namn": "Samhällskunskap",
+ "laroplan": "LGR22",
+ "ide": "I åk 4–6 byggs samhället upp som en lärobok i sex spår som alla återkommer: individen och gruppen, ekonomin, demokratin, lagen och rättigheterna, medierna och granskningen. Åk 4 håller sig nära eleven (normer, elevråd, kommunen, lagar, barnets rättigheter och skyddsnät), åk 5 förklarar pengar, arbete och skatt, medier och källkritik samt de nationella minoriteterna, och åk 6 visar hur Sverige styrs – riksdag, regering, val och partier – och låter eleven granska en aktuell samhällsfråga. Politiska frågor beskrivs sakligt, med flera sidor och utan att ta ställning.",
+ "arskurser": [
+  {
+   "ak": "4",
+   "oversikt": "Åk 4 börjar med oss själva – roller, normer och jämställdhet – och går vidare till hur vi bestämmer tillsammans, i elevrådet och i kommunen. Vi lär oss varför samhället behöver lagar och vad barnkonventionen och samhällets skyddsnät betyder för barn.",
+   "milstolpar": [
+    "Efter åk 4 kan eleven förklara vad normer och roller är och ge exempel på hur de påverkar människor.",
+    "Efter åk 4 kan eleven förklara vad demokrati är, hur beslut fattas i elevråd och kommun och hur man kan påverka.",
+    "Efter åk 4 kan eleven förklara varför lagar behövs och vad som händer när någon bryter mot dem.",
+    "Efter åk 4 kan eleven berätta om barnkonventionens grundprinciper och vart barn kan vända sig för att få hjälp."
+   ],
+   "enheter": [
+    {
+     "id": "SH-4-01",
+     "titel": "Roller, normer och jämställdhet",
+     "termin": "ht",
+     "veckor": 2,
+     "laroplan": [
+      "SH.4-6.1.1"
+     ],
+     "forkunskaper": [
+      "RE-2-03"
+     ],
+     "mal": [
+      { "id": "SH-4-01.1", "text": "Jag kan förklara vad en social roll och en norm är." },
+      { "id": "SH-4-01.2", "text": "Jag kan ge exempel på hur normer påverkar oss och hur de kan förändras." },
+      { "id": "SH-4-01.3", "text": "Jag kan förklara vad jämställdhet betyder och ge exempel från vardagen." }
+     ],
+     "missuppfattningar": [
+      "Normer är samma sak som lagar.",
+      "Normer är alltid dåliga."
+     ],
+     "blad": [
+      { "id": "SH-4-01-01", "typ": "teori", "titel": "Många roller på en dag", "mal": ["SH-4-01.1"], "status": "planerad" },
+      { "id": "SH-4-01-02", "typ": "teori", "titel": "Normer – de osynliga reglerna", "mal": ["SH-4-01.1"], "status": "planerad" },
+      { "id": "SH-4-01-03", "typ": "ovning", "titel": "Roll eller norm?", "mal": ["SH-4-01.1"], "status": "planerad" },
+      { "id": "SH-4-01-04", "typ": "teori", "titel": "Normer ändras", "mal": ["SH-4-01.2"], "status": "planerad" },
+      { "id": "SH-4-01-05", "typ": "ovning", "titel": "Förr, nu och hos någon annan", "mal": ["SH-4-01.2"], "status": "planerad" },
+      { "id": "SH-4-01-06", "typ": "teori", "titel": "Jämställdhet", "mal": ["SH-4-01.3"], "status": "planerad" },
+      { "id": "SH-4-01-07", "typ": "ovning", "titel": "Rättvist mellan könen?", "mal": ["SH-4-01.3"], "status": "planerad" },
+      { "id": "SH-4-01-08", "typ": "sammanfattning", "titel": "Sammanfattning: Roller, normer och jämställdhet", "mal": ["SH-4-01.1", "SH-4-01.2", "SH-4-01.3"], "status": "planerad" },
+      { "id": "SH-4-01-09", "typ": "diagnos", "titel": "Diagnos: Roller, normer och jämställdhet", "mal": ["SH-4-01.1", "SH-4-01.2", "SH-4-01.3"], "status": "planerad" },
+      { "id": "SH-4-01-10", "typ": "repetition", "titel": "En gång till: roller och normer", "mal": ["SH-4-01.1", "SH-4-01.2", "SH-4-01.3"], "status": "planerad" },
+      { "id": "SH-4-01-11", "typ": "utmaning", "titel": "Utmaning: Normspanarna", "mal": ["SH-4-01.1", "SH-4-01.2", "SH-4-01.3"], "status": "planerad" }
+     ]
+    },
+    {
+     "id": "SH-4-02",
+     "titel": "Demokrati – att bestämma tillsammans",
+     "termin": "ht",
+     "veckor": 3,
+     "laroplan": [
+      "SH.4-6.3.1"
+     ],
+     "forkunskaper": [
+      "SH-3-02"
+     ],
+     "mal": [
+      { "id": "SH-4-02.1", "text": "Jag kan förklara vad demokrati är och hur den skiljer sig från diktatur." },
+      { "id": "SH-4-02.2", "text": "Jag kan förklara skillnaden mellan direkt och representativ demokrati." },
+      { "id": "SH-4-02.3", "text": "Jag kan berätta hur elevrådet och kommunen fattar beslut." },
+      { "id": "SH-4-02.4", "text": "Jag kan ge exempel på hur barn och vuxna kan påverka ett beslut." }
+     ],
+     "missuppfattningar": [
+      "I en demokrati får majoriteten bestämma vad som helst.",
+      "Barn kan inte påverka något förrän de får rösta."
+     ],
+     "blad": [
+      { "id": "SH-4-02-01", "typ": "teori", "titel": "Folket styr", "mal": ["SH-4-02.1"], "status": "planerad" },
+      { "id": "SH-4-02-02", "typ": "ovning", "titel": "Demokrati eller diktatur?", "mal": ["SH-4-02.1"], "status": "planerad" },
+      { "id": "SH-4-02-03", "typ": "teori", "titel": "Direkt eller genom ombud?", "mal": ["SH-4-02.2"], "status": "planerad" },
+      { "id": "SH-4-02-04", "typ": "ovning", "titel": "Två sätt att bestämma", "mal": ["SH-4-02.2"], "status": "planerad" },
+      { "id": "SH-4-02-05", "typ": "teori", "titel": "Elevrådet", "mal": ["SH-4-02.3"], "status": "planerad" },
+      { "id": "SH-4-02-06", "typ": "teori", "titel": "Kommunen bestämmer nära dig", "mal": ["SH-4-02.3"], "status": "planerad" },
+      { "id": "SH-4-02-07", "typ": "ovning", "titel": "Vem bestämmer vad?", "mal": ["SH-4-02.3"], "status": "planerad" },
+      { "id": "SH-4-02-08", "typ": "teori", "titel": "Så kan du påverka", "mal": ["SH-4-02.4"], "status": "planerad" },
+      { "id": "SH-4-02-09", "typ": "ovning", "titel": "Välj rätt väg", "mal": ["SH-4-02.4"], "status": "planerad" },
+      { "id": "SH-4-02-10", "typ": "skriv", "titel": "Skriv ett förslag till kommunen eller rektorn", "mal": ["SH-4-02.4"], "status": "planerad" },
+      { "id": "SH-4-02-11", "typ": "sammanfattning", "titel": "Sammanfattning: Demokrati – att bestämma tillsammans", "mal": ["SH-4-02.1", "SH-4-02.2", "SH-4-02.3", "SH-4-02.4"], "status": "planerad" },
+      { "id": "SH-4-02-12", "typ": "diagnos", "titel": "Diagnos: Demokrati – att bestämma tillsammans", "mal": ["SH-4-02.1", "SH-4-02.2", "SH-4-02.3", "SH-4-02.4"], "status": "planerad" },
+      { "id": "SH-4-02-13", "typ": "repetition", "titel": "En gång till: demokrati", "mal": ["SH-4-02.1", "SH-4-02.2", "SH-4-02.3", "SH-4-02.4"], "status": "planerad" },
+      { "id": "SH-4-02-14", "typ": "utmaning", "titel": "Utmaning: Ön där alla ska bestämma", "mal": ["SH-4-02.1", "SH-4-02.2", "SH-4-02.3", "SH-4-02.4"], "status": "planerad" }
+     ]
+    },
+    {
+     "id": "SH-4-03",
+     "titel": "Lagar och regler",
+     "termin": "vt",
+     "veckor": 2,
+     "laroplan": [
+      "SH.4-6.4.1"
+     ],
+     "forkunskaper": [
+      "SH-1-01"
+     ],
+     "mal": [
+      { "id": "SH-4-03.1", "text": "Jag kan förklara skillnaden mellan en regel och en lag och varför samhället behöver lagar." },
+      { "id": "SH-4-03.2", "text": "Jag kan berätta vad polis, åklagare och domstol gör." },
+      { "id": "SH-4-03.3", "text": "Jag vet vad straffmyndig betyder och kan ge exempel på vad ett brott kan leda till." }
+     ],
+     "missuppfattningar": [
+      "Den som är under 15 år kan göra vad som helst utan att något händer.",
+      "Polisen bestämmer straffet."
+     ],
+     "blad": [
+      { "id": "SH-4-03-01", "typ": "teori", "titel": "Varför behövs lagar?", "mal": ["SH-4-03.1"], "status": "planerad" },
+      { "id": "SH-4-03-02", "typ": "ovning", "titel": "Regel eller lag?", "mal": ["SH-4-03.1"], "status": "planerad" },
+      { "id": "SH-4-03-03", "typ": "teori", "titel": "Från brott till dom", "mal": ["SH-4-03.2"], "status": "planerad" },
+      { "id": "SH-4-03-04", "typ": "ovning", "titel": "Vem gör vad?", "mal": ["SH-4-03.2"], "status": "planerad" },
+      { "id": "SH-4-03-05", "typ": "teori", "titel": "Femton år – straffmyndig", "mal": ["SH-4-03.3"], "status": "planerad" },
+      { "id": "SH-4-03-06", "typ": "ovning", "titel": "Vad händer sen?", "mal": ["SH-4-03.3"], "status": "planerad" },
+      { "id": "SH-4-03-07", "typ": "sammanfattning", "titel": "Sammanfattning: Lagar och regler", "mal": ["SH-4-03.1", "SH-4-03.2", "SH-4-03.3"], "status": "planerad" },
+      { "id": "SH-4-03-08", "typ": "diagnos", "titel": "Diagnos: Lagar och regler", "mal": ["SH-4-03.1", "SH-4-03.2", "SH-4-03.3"], "status": "planerad" },
+      { "id": "SH-4-03-09", "typ": "repetition", "titel": "En gång till: lagar och regler", "mal": ["SH-4-03.1", "SH-4-03.2", "SH-4-03.3"], "status": "planerad" },
+      { "id": "SH-4-03-10", "typ": "utmaning", "titel": "Utmaning: Landet utan lagar", "mal": ["SH-4-03.1", "SH-4-03.2", "SH-4-03.3"], "status": "planerad" }
+     ]
+    },
+    {
+     "id": "SH-4-04",
+     "titel": "Barnets rättigheter och samhällets skyddsnät",
+     "termin": "vt",
+     "veckor": 2,
+     "laroplan": [
+      "SH.4-6.4.2",
+      "SH.4-6.1.2"
+     ],
+     "forkunskaper": [
+      "SH-3-02"
+     ],
+     "mal": [
+      { "id": "SH-4-04.1", "text": "Jag kan förklara barnkonventionens fyra grundprinciper." },
+      { "id": "SH-4-04.2", "text": "Jag kan berätta vilka vuxna i skolan och samhället som ska hjälpa barn." },
+      { "id": "SH-4-04.3", "text": "Jag vet vart jag kan vända mig om jag eller en kompis behöver hjälp." }
+     ],
+     "missuppfattningar": [
+      "Barnkonventionen är goda råd som ingen måste följa.",
+      "Att be en vuxen om hjälp är att skvallra."
+     ],
+     "blad": [
+      { "id": "SH-4-04-01", "typ": "teori", "titel": "Fyra grundprinciper", "mal": ["SH-4-04.1"], "status": "planerad" },
+      { "id": "SH-4-04-02", "typ": "ovning", "titel": "Vilken princip?", "mal": ["SH-4-04.1"], "status": "planerad" },
+      { "id": "SH-4-04-03", "typ": "teori", "titel": "Skyddsnätet i skolan", "mal": ["SH-4-04.2"], "status": "planerad" },
+      { "id": "SH-4-04-04", "typ": "teori", "titel": "Skyddsnätet i samhället", "mal": ["SH-4-04.2"], "status": "planerad" },
+      { "id": "SH-4-04-05", "typ": "ovning", "titel": "Vem hjälper till med vad?", "mal": ["SH-4-04.2"], "status": "planerad" },
+      { "id": "SH-4-04-06", "typ": "teori", "titel": "Vart kan jag vända mig?", "mal": ["SH-4-04.3"], "status": "planerad" },
+      { "id": "SH-4-04-07", "typ": "ovning", "titel": "Vad skulle du råda en kompis?", "mal": ["SH-4-04.3"], "status": "planerad" },
+      { "id": "SH-4-04-08", "typ": "sammanfattning", "titel": "Sammanfattning: Barnets rättigheter och samhällets skyddsnät", "mal": ["SH-4-04.1", "SH-4-04.2", "SH-4-04.3"], "status": "planerad" },
+      { "id": "SH-4-04-09", "typ": "diagnos", "titel": "Diagnos: Barnets rättigheter och samhällets skyddsnät", "mal": ["SH-4-04.1", "SH-4-04.2", "SH-4-04.3"], "status": "planerad" },
+      { "id": "SH-4-04-10", "typ": "repetition", "titel": "En gång till: rättigheter och skyddsnät", "mal": ["SH-4-04.1", "SH-4-04.2", "SH-4-04.3"], "status": "planerad" },
+      { "id": "SH-4-04-11", "typ": "utmaning", "titel": "Utmaning: Rättighetskartan", "mal": ["SH-4-04.1", "SH-4-04.2", "SH-4-04.3"], "status": "planerad" }
+     ]
+    }
+   ]
+  },
+  {
+   "ak": "5",
+   "oversikt": "Åk 5 följer pengarna – från arbete och lön till budget, skatt och det vi betalar gemensamt – och lär ut källkritikens frågor och hur medier fungerar. Vi läser också om Sveriges fem nationella minoriteter och om samerna som urfolk.",
+   "milstolpar": [
+    "Efter åk 5 kan eleven göra en enkel budget och förklara sambandet mellan arbete, inkomst, konsumtion och skatt.",
+    "Efter åk 5 kan eleven berätta vad kommun, region och stat använder skatten till.",
+    "Efter åk 5 kan eleven beskriva mediernas uppgifter och granska en källa med källkritiska frågor.",
+    "Efter åk 5 kan eleven berätta om de nationella minoriteternas kultur, historia och rättigheter."
+   ],
+   "enheter": [
+    {
+     "id": "SH-5-01",
+     "titel": "Pengar, arbete och skatt",
+     "termin": "ht",
+     "veckor": 4,
+     "laroplan": [
+      "SH.4-6.2.1",
+      "SH.4-6.2.2",
+      "SH.4-6.2.3"
+     ],
+     "forkunskaper": [
+      "SH-3-04"
+     ],
+     "mal": [
+      { "id": "SH-5-01.1", "text": "Jag kan förklara inkomst, utgift och budget och göra en enkel budget." },
+      { "id": "SH-5-01.2", "text": "Jag kan förklara vad det innebär att spara och att låna." },
+      { "id": "SH-5-01.3", "text": "Jag kan beskriva hur arbete, lön och konsumtion hänger ihop." },
+      { "id": "SH-5-01.4", "text": "Jag kan förklara vad skatt är och vad kommun, region och stat använder den till." },
+      { "id": "SH-5-01.5", "text": "Jag kan ge exempel på att barn har olika ekonomiska villkor, i Sverige och i världen." }
+     ],
+     "missuppfattningar": [
+      "Den som lånar pengar betalar bara tillbaka det den lånade.",
+      "Det som betalas med skatt är gratis."
+     ],
+     "blad": [
+      { "id": "SH-5-01-01", "typ": "teori", "titel": "Inkomster och utgifter", "mal": ["SH-5-01.1"], "status": "planerad" },
+      { "id": "SH-5-01-02", "typ": "ovning", "titel": "Gör en budget", "mal": ["SH-5-01.1"], "status": "planerad" },
+      { "id": "SH-5-01-03", "typ": "teori", "titel": "Spara och låna", "mal": ["SH-5-01.2"], "status": "planerad" },
+      { "id": "SH-5-01-04", "typ": "ovning", "titel": "Vad kostar lånet?", "mal": ["SH-5-01.2"], "status": "planerad" },
+      { "id": "SH-5-01-05", "typ": "teori", "titel": "Arbete, lön och konsumtion", "mal": ["SH-5-01.3"], "status": "planerad" },
+      { "id": "SH-5-01-06", "typ": "ovning", "titel": "Pengarnas kretslopp", "mal": ["SH-5-01.3"], "status": "planerad" },
+      { "id": "SH-5-01-07", "typ": "teori", "titel": "Skatt – den gemensamma kassan", "mal": ["SH-5-01.4"], "status": "planerad" },
+      { "id": "SH-5-01-08", "typ": "teori", "titel": "Kommun, region och stat", "mal": ["SH-5-01.4"], "status": "planerad" },
+      { "id": "SH-5-01-09", "typ": "ovning", "titel": "Vem betalar vad?", "mal": ["SH-5-01.4"], "status": "planerad" },
+      { "id": "SH-5-01-10", "typ": "teori", "titel": "Olika villkor för barn", "mal": ["SH-5-01.5"], "status": "planerad" },
+      { "id": "SH-5-01-11", "typ": "ovning", "titel": "Samma dag – olika liv", "mal": ["SH-5-01.5"], "status": "planerad" },
+      { "id": "SH-5-01-12", "typ": "laboration", "titel": "Rollkort: månadens budget", "mal": ["SH-5-01.1", "SH-5-01.2"], "status": "planerad" },
+      { "id": "SH-5-01-13", "typ": "sammanfattning", "titel": "Sammanfattning: Pengar, arbete och skatt", "mal": ["SH-5-01.1", "SH-5-01.2", "SH-5-01.3", "SH-5-01.4", "SH-5-01.5"], "status": "planerad" },
+      { "id": "SH-5-01-14", "typ": "diagnos", "titel": "Diagnos: Pengar, arbete och skatt", "mal": ["SH-5-01.1", "SH-5-01.2", "SH-5-01.3", "SH-5-01.4", "SH-5-01.5"], "status": "planerad" },
+      { "id": "SH-5-01-15", "typ": "repetition", "titel": "En gång till: pengar och skatt", "mal": ["SH-5-01.1", "SH-5-01.2", "SH-5-01.3", "SH-5-01.4", "SH-5-01.5"], "status": "planerad" },
+      { "id": "SH-5-01-16", "typ": "utmaning", "titel": "Utmaning: Kommunens svåra val", "mal": ["SH-5-01.1", "SH-5-01.2", "SH-5-01.3", "SH-5-01.4", "SH-5-01.5"], "status": "planerad" }
+     ]
+    },
+    {
+     "id": "SH-5-02",
+     "titel": "Medier och källkritik",
+     "termin": "vt",
+     "veckor": 3,
+     "laroplan": [
+      "SH.4-6.5.1",
+      "SH.4-6.5.2",
+      "SH.4-6.6.2"
+     ],
+     "forkunskaper": [
+      "SH-3-03"
+     ],
+     "mal": [
+      { "id": "SH-5-02.1", "text": "Jag kan beskriva mediernas uppgifter: informera, granska, underhålla och bilda opinion." },
+      { "id": "SH-5-02.2", "text": "Jag kan skilja på nyhet, åsikt och reklam." },
+      { "id": "SH-5-02.3", "text": "Jag kan granska en källa med frågorna vem, vad, när, varför och hur." },
+      { "id": "SH-5-02.4", "text": "Jag kan förklara vilka lagar och hänsyn som gäller när man skriver och delar på nätet." }
+     ],
+     "missuppfattningar": [
+      "Det som många har delat är sant.",
+      "Den första träffen i en sökning är den bästa källan."
+     ],
+     "blad": [
+      { "id": "SH-5-02-01", "typ": "teori", "titel": "Vad gör medierna?", "mal": ["SH-5-02.1"], "status": "planerad" },
+      { "id": "SH-5-02-02", "typ": "ovning", "titel": "Fyra uppgifter", "mal": ["SH-5-02.1"], "status": "planerad" },
+      { "id": "SH-5-02-03", "typ": "teori", "titel": "Nyhet, åsikt eller reklam?", "mal": ["SH-5-02.2"], "status": "planerad" },
+      { "id": "SH-5-02-04", "typ": "ovning", "titel": "Sortera texterna", "mal": ["SH-5-02.2"], "status": "planerad" },
+      { "id": "SH-5-02-05", "typ": "teori", "titel": "Källkritikens frågor", "mal": ["SH-5-02.3"], "status": "planerad" },
+      { "id": "SH-5-02-06", "typ": "ovning", "titel": "Källuppgift: två inlägg om samma händelse", "mal": ["SH-5-02.3"], "status": "planerad" },
+      { "id": "SH-5-02-07", "typ": "teori", "titel": "Bilder som luras", "mal": ["SH-5-02.3"], "status": "planerad" },
+      { "id": "SH-5-02-08", "typ": "teori", "titel": "Lagen gäller på nätet också", "mal": ["SH-5-02.4"], "status": "planerad" },
+      { "id": "SH-5-02-09", "typ": "ovning", "titel": "Får man göra så?", "mal": ["SH-5-02.4"], "status": "planerad" },
+      { "id": "SH-5-02-10", "typ": "skriv", "titel": "Skriv en nyhetsartikel", "mal": ["SH-5-02.1", "SH-5-02.2"], "status": "planerad" },
+      { "id": "SH-5-02-11", "typ": "sammanfattning", "titel": "Sammanfattning: Medier och källkritik", "mal": ["SH-5-02.1", "SH-5-02.2", "SH-5-02.3", "SH-5-02.4"], "status": "planerad" },
+      { "id": "SH-5-02-12", "typ": "diagnos", "titel": "Diagnos: Medier och källkritik", "mal": ["SH-5-02.1", "SH-5-02.2", "SH-5-02.3", "SH-5-02.4"], "status": "planerad" },
+      { "id": "SH-5-02-13", "typ": "repetition", "titel": "En gång till: medier och källkritik", "mal": ["SH-5-02.1", "SH-5-02.2", "SH-5-02.3", "SH-5-02.4"], "status": "planerad" },
+      { "id": "SH-5-02-14", "typ": "utmaning", "titel": "Utmaning: Ryktet på skolan", "mal": ["SH-5-02.1", "SH-5-02.2", "SH-5-02.3", "SH-5-02.4"], "status": "planerad" }
+     ]
+    },
+    {
+     "id": "SH-5-03",
+     "titel": "Sveriges nationella minoriteter",
+     "termin": "vt",
+     "veckor": 3,
+     "laroplan": [
+      "SH.4-6.4.3"
+     ],
+     "forkunskaper": [],
+     "mal": [
+      { "id": "SH-5-03.1", "text": "Jag kan namnge de fem nationella minoriteterna och minoritetsspråken." },
+      { "id": "SH-5-03.2", "text": "Jag kan berätta om samerna som urfolk: Sápmi, språk, renskötsel och Sametinget." },
+      { "id": "SH-5-03.3", "text": "Jag kan berätta något om historia och kultur hos judar, romer, sverigefinnar och tornedalingar." },
+      { "id": "SH-5-03.4", "text": "Jag kan förklara vilka rättigheter de nationella minoriteterna har och varför." }
+     ],
+     "missuppfattningar": [
+      "Nationella minoriteter är människor som nyligen har flyttat till Sverige.",
+      "Alla samer arbetar med renar."
+     ],
+     "blad": [
+      { "id": "SH-5-03-01", "typ": "teori", "titel": "Fem minoriteter – fem språk", "mal": ["SH-5-03.1"], "status": "planerad" },
+      { "id": "SH-5-03-02", "typ": "ovning", "titel": "Minoriteter och språk", "mal": ["SH-5-03.1"], "status": "planerad" },
+      { "id": "SH-5-03-03", "typ": "teori", "titel": "Samerna – urfolk i Sápmi", "mal": ["SH-5-03.2"], "status": "planerad" },
+      { "id": "SH-5-03-04", "typ": "teori", "titel": "Renen, språken och Sametinget", "mal": ["SH-5-03.2"], "status": "planerad" },
+      { "id": "SH-5-03-05", "typ": "ovning", "titel": "Sápmi på kartan", "mal": ["SH-5-03.2"], "status": "planerad" },
+      { "id": "SH-5-03-06", "typ": "teori", "titel": "Sverigefinnar och tornedalingar", "mal": ["SH-5-03.3"], "status": "planerad" },
+      { "id": "SH-5-03-07", "typ": "teori", "titel": "Judar i Sverige", "mal": ["SH-5-03.3"], "status": "planerad" },
+      { "id": "SH-5-03-08", "typ": "teori", "titel": "Romer i Sverige", "mal": ["SH-5-03.3"], "status": "planerad" },
+      { "id": "SH-5-03-09", "typ": "ovning", "titel": "Fyra minoriteter", "mal": ["SH-5-03.3"], "status": "planerad" },
+      { "id": "SH-5-03-10", "typ": "teori", "titel": "Rätten till språk och kultur", "mal": ["SH-5-03.4"], "status": "planerad" },
+      { "id": "SH-5-03-11", "typ": "ovning", "titel": "Rättigheter i vardagen", "mal": ["SH-5-03.4"], "status": "planerad" },
+      { "id": "SH-5-03-12", "typ": "sammanfattning", "titel": "Sammanfattning: Sveriges nationella minoriteter", "mal": ["SH-5-03.1", "SH-5-03.2", "SH-5-03.3", "SH-5-03.4"], "status": "planerad" },
+      { "id": "SH-5-03-13", "typ": "diagnos", "titel": "Diagnos: Sveriges nationella minoriteter", "mal": ["SH-5-03.1", "SH-5-03.2", "SH-5-03.3", "SH-5-03.4"], "status": "planerad" },
+      { "id": "SH-5-03-14", "typ": "repetition", "titel": "En gång till: nationella minoriteter", "mal": ["SH-5-03.1", "SH-5-03.2", "SH-5-03.3", "SH-5-03.4"], "status": "planerad" },
+      { "id": "SH-5-03-15", "typ": "utmaning", "titel": "Utmaning: Skylten på två språk", "mal": ["SH-5-03.1", "SH-5-03.2", "SH-5-03.3", "SH-5-03.4"], "status": "planerad" }
+     ]
+    }
+   ]
+  },
+  {
+   "ak": "6",
+   "oversikt": "Åk 6 handlar om hur Sverige styrs: grundlagarna, riksdagen, regeringen, valen och partierna. Vi fördjupar de mänskliga rättigheterna och skyddet mot diskriminering, följer ett brott genom rättsväsendet och granskar en aktuell samhällsfråga ur flera perspektiv.",
+   "milstolpar": [
+    "Efter åk 6 visar eleven grundläggande kunskaper om demokrati och mänskliga rättigheter (bedöms i slutet av åk 6).",
+    "Efter åk 6 visar eleven grundläggande kunskaper om förhållanden och strukturer i samhället, beskriver enkla samband inom dem och för enkla resonemang om hur människor kan påverka och påverkas (bedöms i slutet av åk 6).",
+    "Efter åk 6 för eleven enkla resonemang om samhällsfrågor och granskar information och åsikter i olika källor med enkla källkritiska argument (bedöms i slutet av åk 6)."
+   ],
+   "enheter": [
+    {
+     "id": "SH-6-01",
+     "titel": "Så styrs Sverige",
+     "termin": "ht",
+     "veckor": 4,
+     "laroplan": [
+      "SH.4-6.3.1",
+      "SH.4-6.3.2"
+     ],
+     "forkunskaper": [
+      "SH-4-02"
+     ],
+     "mal": [
+      { "id": "SH-6-01.1", "text": "Jag kan förklara vad grundlagarna är och att all offentlig makt utgår från folket." },
+      { "id": "SH-6-01.2", "text": "Jag kan beskriva riksdagens och regeringens olika uppdrag." },
+      { "id": "SH-6-01.3", "text": "Jag kan förklara hur allmänna val går till." },
+      { "id": "SH-6-01.4", "text": "Jag kan berätta vad ett parti är och ge exempel på frågor där partier tycker olika." },
+      { "id": "SH-6-01.5", "text": "Jag kan beskriva hur en lag kommer till." }
+     ],
+     "missuppfattningar": [
+      "Folket väljer statsministern direkt.",
+      "Kungen bestämmer över regeringen."
+     ],
+     "blad": [
+      { "id": "SH-6-01-01", "typ": "teori", "titel": "Makten utgår från folket", "mal": ["SH-6-01.1"], "status": "planerad" },
+      { "id": "SH-6-01-02", "typ": "ovning", "titel": "Grundlagarna", "mal": ["SH-6-01.1"], "status": "planerad" },
+      { "id": "SH-6-01-03", "typ": "teori", "titel": "Riksdagen", "mal": ["SH-6-01.2"], "status": "planerad" },
+      { "id": "SH-6-01-04", "typ": "teori", "titel": "Regeringen", "mal": ["SH-6-01.2"], "status": "planerad" },
+      { "id": "SH-6-01-05", "typ": "ovning", "titel": "Riksdag eller regering?", "mal": ["SH-6-01.2"], "status": "planerad" },
+      { "id": "SH-6-01-06", "typ": "teori", "titel": "Valdagen", "mal": ["SH-6-01.3"], "status": "planerad" },
+      { "id": "SH-6-01-07", "typ": "ovning", "titel": "Från röst till mandat", "mal": ["SH-6-01.3"], "status": "planerad" },
+      { "id": "SH-6-01-08", "typ": "teori", "titel": "Partier och idéer", "mal": ["SH-6-01.4"], "status": "planerad" },
+      { "id": "SH-6-01-09", "typ": "ovning", "titel": "Skiljelinjer: samma fråga – olika svar", "mal": ["SH-6-01.4"], "status": "planerad" },
+      { "id": "SH-6-01-10", "typ": "teori", "titel": "Hur blir en lag till?", "mal": ["SH-6-01.5"], "status": "planerad" },
+      { "id": "SH-6-01-11", "typ": "ovning", "titel": "Lagens väg", "mal": ["SH-6-01.5"], "status": "planerad" },
+      { "id": "SH-6-01-12", "typ": "laboration", "titel": "Klassens riksdag", "mal": ["SH-6-01.2", "SH-6-01.5"], "status": "planerad" },
+      { "id": "SH-6-01-13", "typ": "sammanfattning", "titel": "Sammanfattning: Så styrs Sverige", "mal": ["SH-6-01.1", "SH-6-01.2", "SH-6-01.3", "SH-6-01.4", "SH-6-01.5"], "status": "planerad" },
+      { "id": "SH-6-01-14", "typ": "diagnos", "titel": "Diagnos: Så styrs Sverige", "mal": ["SH-6-01.1", "SH-6-01.2", "SH-6-01.3", "SH-6-01.4", "SH-6-01.5"], "status": "planerad" },
+      { "id": "SH-6-01-15", "typ": "repetition", "titel": "En gång till: hur Sverige styrs", "mal": ["SH-6-01.1", "SH-6-01.2", "SH-6-01.3", "SH-6-01.4", "SH-6-01.5"], "status": "planerad" },
+      { "id": "SH-6-01-16", "typ": "utmaning", "titel": "Utmaning: Bilda regering", "mal": ["SH-6-01.1", "SH-6-01.2", "SH-6-01.3", "SH-6-01.4", "SH-6-01.5"], "status": "planerad" }
+     ]
+    },
+    {
+     "id": "SH-6-02",
+     "titel": "Mänskliga rättigheter och likabehandling",
+     "termin": "ht",
+     "veckor": 2,
+     "laroplan": [
+      "SH.4-6.4.2",
+      "SH.4-6.2.3"
+     ],
+     "forkunskaper": [
+      "SH-4-04"
+     ],
+     "mal": [
+      { "id": "SH-6-02.1", "text": "Jag kan berätta om FN:s förklaring om de mänskliga rättigheterna och ge exempel på rättigheter." },
+      { "id": "SH-6-02.2", "text": "Jag kan förklara vad diskriminering är och namnge diskrimineringsgrunderna." },
+      { "id": "SH-6-02.3", "text": "Jag kan ge exempel på att barns villkor skiljer sig åt i världen och vad det kan bero på." }
+     ],
+     "missuppfattningar": [
+      "Diskriminering är när någon är elak.",
+      "Mänskliga rättigheter följs i alla länder som har skrivit under."
+     ],
+     "blad": [
+      { "id": "SH-6-02-01", "typ": "teori", "titel": "Trettio artiklar för alla människor", "mal": ["SH-6-02.1"], "status": "planerad" },
+      { "id": "SH-6-02-02", "typ": "ovning", "titel": "Vilken rättighet?", "mal": ["SH-6-02.1"], "status": "planerad" },
+      { "id": "SH-6-02-03", "typ": "teori", "titel": "Likabehandling och diskriminering", "mal": ["SH-6-02.2"], "status": "planerad" },
+      { "id": "SH-6-02-04", "typ": "ovning", "titel": "Diskriminering eller inte?", "mal": ["SH-6-02.2"], "status": "planerad" },
+      { "id": "SH-6-02-05", "typ": "teori", "titel": "Barns villkor i världen", "mal": ["SH-6-02.3"], "status": "planerad" },
+      { "id": "SH-6-02-06", "typ": "ovning", "titel": "Rättigheter på pappret och i verkligheten", "mal": ["SH-6-02.3"], "status": "planerad" },
+      { "id": "SH-6-02-07", "typ": "sammanfattning", "titel": "Sammanfattning: Mänskliga rättigheter och likabehandling", "mal": ["SH-6-02.1", "SH-6-02.2", "SH-6-02.3"], "status": "planerad" },
+      { "id": "SH-6-02-08", "typ": "diagnos", "titel": "Diagnos: Mänskliga rättigheter och likabehandling", "mal": ["SH-6-02.1", "SH-6-02.2", "SH-6-02.3"], "status": "planerad" },
+      { "id": "SH-6-02-09", "typ": "repetition", "titel": "En gång till: rättigheter och likabehandling", "mal": ["SH-6-02.1", "SH-6-02.2", "SH-6-02.3"], "status": "planerad" },
+      { "id": "SH-6-02-10", "typ": "utmaning", "titel": "Utmaning: Rättighetsreportern", "mal": ["SH-6-02.1", "SH-6-02.2", "SH-6-02.3"], "status": "planerad" }
+     ]
+    },
+    {
+     "id": "SH-6-03",
+     "titel": "Brott och straff",
+     "termin": "vt",
+     "veckor": 2,
+     "laroplan": [
+      "SH.4-6.4.1"
+     ],
+     "forkunskaper": [
+      "SH-4-03"
+     ],
+     "mal": [
+      { "id": "SH-6-03.1", "text": "Jag kan beskriva vad som händer i en rättegång och vilka som deltar." },
+      { "id": "SH-6-03.2", "text": "Jag kan ge exempel på påföljder och förklara vad de är till för." },
+      { "id": "SH-6-03.3", "text": "Jag kan resonera om vad kriminalitet kan bero på och vad den kostar individen och samhället." }
+     ],
+     "missuppfattningar": [
+      "Den som är misstänkt är skyldig.",
+      "Straff finns bara för att hämnas."
+     ],
+     "blad": [
+      { "id": "SH-6-03-01", "typ": "teori", "titel": "I rättssalen", "mal": ["SH-6-03.1"], "status": "planerad" },
+      { "id": "SH-6-03-02", "typ": "ovning", "titel": "Rollkort: rättegången om den stulna cykeln", "mal": ["SH-6-03.1"], "status": "planerad" },
+      { "id": "SH-6-03-03", "typ": "teori", "titel": "Påföljder – vad händer efter domen?", "mal": ["SH-6-03.2"], "status": "planerad" },
+      { "id": "SH-6-03-04", "typ": "ovning", "titel": "Vilken påföljd?", "mal": ["SH-6-03.2"], "status": "planerad" },
+      { "id": "SH-6-03-05", "typ": "teori", "titel": "Varför begår människor brott – och vad kostar det?", "mal": ["SH-6-03.3"], "status": "planerad" },
+      { "id": "SH-6-03-06", "typ": "ovning", "titel": "Brottets följder", "mal": ["SH-6-03.3"], "status": "planerad" },
+      { "id": "SH-6-03-07", "typ": "sammanfattning", "titel": "Sammanfattning: Brott och straff", "mal": ["SH-6-03.1", "SH-6-03.2", "SH-6-03.3"], "status": "planerad" },
+      { "id": "SH-6-03-08", "typ": "diagnos", "titel": "Diagnos: Brott och straff", "mal": ["SH-6-03.1", "SH-6-03.2", "SH-6-03.3"], "status": "planerad" },
+      { "id": "SH-6-03-09", "typ": "repetition", "titel": "En gång till: brott och straff", "mal": ["SH-6-03.1", "SH-6-03.2", "SH-6-03.3"], "status": "planerad" },
+      { "id": "SH-6-03-10", "typ": "utmaning", "titel": "Utmaning: Du är nämndeman", "mal": ["SH-6-03.1", "SH-6-03.2", "SH-6-03.3"], "status": "planerad" }
+     ]
+    },
+    {
+     "id": "SH-6-04",
+     "titel": "Granska en samhällsfråga",
+     "termin": "vt",
+     "veckor": 2,
+     "laroplan": [
+      "SH.4-6.6.1",
+      "SH.4-6.6.2",
+      "SH.4-6.5.1",
+      "SH.4-6.5.2",
+      "SH.4-6.1.1"
+     ],
+     "forkunskaper": [
+      "SH-5-02"
+     ],
+     "mal": [
+      { "id": "SH-6-04.1", "text": "Jag kan beskriva en aktuell samhällsfråga ur flera perspektiv." },
+      { "id": "SH-6-04.2", "text": "Jag kan urskilja avsändare, budskap och syfte i en källa." },
+      { "id": "SH-6-04.3", "text": "Jag kan argumentera sakligt för en åsikt och bemöta ett motargument." }
+     ],
+     "missuppfattningar": [
+      "Den som har en åsikt har inga fakta.",
+      "En källa som är partisk är oanvändbar."
+     ],
+     "blad": [
+      { "id": "SH-6-04-01", "typ": "teori", "titel": "En fråga – flera sidor", "mal": ["SH-6-04.1"], "status": "planerad" },
+      { "id": "SH-6-04-02", "typ": "ovning", "titel": "Perspektivkorten", "mal": ["SH-6-04.1"], "status": "planerad" },
+      { "id": "SH-6-04-03", "typ": "teori", "titel": "Avsändare, budskap och syfte", "mal": ["SH-6-04.2"], "status": "planerad" },
+      { "id": "SH-6-04-04", "typ": "ovning", "titel": "Källuppgift: affischen, inlägget och artikeln", "mal": ["SH-6-04.2"], "status": "planerad" },
+      { "id": "SH-6-04-05", "typ": "teori", "titel": "Argumentera sakligt", "mal": ["SH-6-04.3"], "status": "planerad" },
+      { "id": "SH-6-04-06", "typ": "ovning", "titel": "Tes, argument, motargument", "mal": ["SH-6-04.3"], "status": "planerad" },
+      { "id": "SH-6-04-07", "typ": "skriv", "titel": "Min insändare", "mal": ["SH-6-04.3"], "status": "planerad" },
+      { "id": "SH-6-04-08", "typ": "sammanfattning", "titel": "Sammanfattning: Granska en samhällsfråga", "mal": ["SH-6-04.1", "SH-6-04.2", "SH-6-04.3"], "status": "planerad" },
+      { "id": "SH-6-04-09", "typ": "diagnos", "titel": "Diagnos: Granska en samhällsfråga", "mal": ["SH-6-04.1", "SH-6-04.2", "SH-6-04.3"], "status": "planerad" },
+      { "id": "SH-6-04-10", "typ": "repetition", "titel": "En gång till: granska och argumentera", "mal": ["SH-6-04.1", "SH-6-04.2", "SH-6-04.3"], "status": "planerad" },
+      { "id": "SH-6-04-11", "typ": "utmaning", "titel": "Utmaning: Debatten", "mal": ["SH-6-04.1", "SH-6-04.2", "SH-6-04.3"], "status": "planerad" }
+     ]
+    }
+   ]
+  }
+ ]
+}
