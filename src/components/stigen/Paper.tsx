@@ -271,7 +271,6 @@ function Foot({ sheet, page, total, opts, seed, kind }: { sheet: SheetModel; pag
     <footer className="sg-foot">
       <span>
         {sheet.id} · version {sheet.version}{sheet.andrat ? ` · ändrat ${sheet.andrat}` : ''}
-        {sheet.draft && <> · <span className="sg-foot-draft">{sheet.draft}</span></>}
       </span>
       <span>
         {kind === 'facit' ? 'Facit · ' : ''}
