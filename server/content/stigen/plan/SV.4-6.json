@@ -1894,7 +1894,7 @@
         "SV-5-01.1",
         "SV-5-01.2"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-5-01-02",
@@ -1903,7 +1903,7 @@
        "mal": [
         "SV-5-01.1"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-5-01-03",
@@ -1912,7 +1912,7 @@
        "mal": [
         "SV-5-01.1"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-5-01-04",
@@ -1921,7 +1921,7 @@
        "mal": [
         "SV-5-01.2"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-5-01-05",
@@ -1930,7 +1930,7 @@
        "mal": [
         "SV-5-01.2"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-5-01-06",
@@ -1939,7 +1939,7 @@
        "mal": [
         "SV-5-01.2"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-5-01-07",
@@ -1948,7 +1948,7 @@
        "mal": [
         "SV-5-01.3"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-5-01-08",
@@ -1957,7 +1957,7 @@
        "mal": [
         "SV-5-01.3"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-5-01-09",
@@ -1966,7 +1966,7 @@
        "mal": [
         "SV-5-01.3"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-5-01-10",
@@ -1975,7 +1975,7 @@
        "mal": [
         "SV-5-01.4"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-5-01-11",
@@ -1987,7 +1987,7 @@
         "SV-5-01.3",
         "SV-5-01.4"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-5-01-12",
@@ -1999,7 +1999,7 @@
         "SV-5-01.3",
         "SV-5-01.4"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-5-01-13",
@@ -2011,7 +2011,7 @@
         "SV-5-01.3",
         "SV-5-01.4"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-5-01-14",
@@ -2023,7 +2023,7 @@
         "SV-5-01.3",
         "SV-5-01.4"
        ],
-       "status": "planerad"
+       "status": "utkast"
       }
      ]
     },
