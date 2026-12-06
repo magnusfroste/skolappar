@@ -465,22 +465,22 @@
             "Segregation handlar bara om var utrikes födda bor."
           ],
           "blad": [
-            { "id": "SH-9-02-01", "typ": "teori", "titel": "Välfärdens tre delar: försäkringar, tjänster och bidrag", "mal": ["SH-9-02.1"], "status": "planerad" },
-            { "id": "SH-9-02-02", "typ": "teori", "titel": "Välfärden genom ett liv", "mal": ["SH-9-02.1"], "status": "planerad" },
-            { "id": "SH-9-02-03", "typ": "teori", "titel": "Sjukvården och a-kassan på nära håll", "mal": ["SH-9-02.1"], "status": "planerad" },
-            { "id": "SH-9-02-04", "typ": "ovning", "titel": "Vem betalar, vem får?", "mal": ["SH-9-02.1"], "status": "planerad" },
-            { "id": "SH-9-02-05", "typ": "teori", "titel": "Varför kommer människor till Sverige?", "mal": ["SH-9-02.2"], "status": "planerad" },
-            { "id": "SH-9-02-06", "typ": "teori", "titel": "Asyl: från ansökan till beslut", "mal": ["SH-9-02.2"], "status": "planerad" },
-            { "id": "SH-9-02-07", "typ": "ovning", "titel": "Migrationens ord", "mal": ["SH-9-02.2"], "status": "planerad" },
-            { "id": "SH-9-02-08", "typ": "teori", "titel": "Integration och segregation", "mal": ["SH-9-02.3"], "status": "planerad" },
-            { "id": "SH-9-02-09", "typ": "ovning", "titel": "Läs kartan över en stad", "mal": ["SH-9-02.3"], "status": "planerad" },
-            { "id": "SH-9-02-10", "typ": "teori", "titel": "Välfärdens utmaningar: fler äldre, färre som arbetar", "mal": ["SH-9-02.4"], "status": "planerad" },
-            { "id": "SH-9-02-11", "typ": "ovning", "titel": "Debattkort: olika syn på integration", "mal": ["SH-9-02.4"], "status": "planerad" },
-            { "id": "SH-9-02-12", "typ": "skriv", "titel": "Analysera en samhällsfråga ur flera perspektiv på E-, C- och A-nivå", "mal": ["SH-9-02.3", "SH-9-02.4"], "status": "planerad" },
-            { "id": "SH-9-02-13", "typ": "sammanfattning", "titel": "Sammanfattning: välfärd och migration", "mal": ["SH-9-02.1", "SH-9-02.2", "SH-9-02.3", "SH-9-02.4"], "status": "planerad" },
-            { "id": "SH-9-02-14", "typ": "diagnos", "titel": "Diagnos: välfärd och migration", "mal": ["SH-9-02.1", "SH-9-02.2", "SH-9-02.3", "SH-9-02.4"], "status": "planerad" },
-            { "id": "SH-9-02-15", "typ": "repetition", "titel": "En gång till: välfärd och migration", "mal": ["SH-9-02.1", "SH-9-02.2", "SH-9-02.3", "SH-9-02.4"], "status": "planerad" },
-            { "id": "SH-9-02-16", "typ": "utmaning", "titel": "Kommunens budget: tio miljoner för lite", "mal": ["SH-9-02.1", "SH-9-02.2", "SH-9-02.3", "SH-9-02.4"], "status": "planerad" }
+            { "id": "SH-9-02-01", "typ": "teori", "titel": "Välfärdens tre delar: försäkringar, tjänster och bidrag", "mal": ["SH-9-02.1"], "status": "utkast" },
+            { "id": "SH-9-02-02", "typ": "teori", "titel": "Välfärden genom ett liv", "mal": ["SH-9-02.1"], "status": "utkast" },
+            { "id": "SH-9-02-03", "typ": "teori", "titel": "Sjukvården och a-kassan på nära håll", "mal": ["SH-9-02.1"], "status": "utkast" },
+            { "id": "SH-9-02-04", "typ": "ovning", "titel": "Vem betalar, vem får?", "mal": ["SH-9-02.1"], "status": "utkast" },
+            { "id": "SH-9-02-05", "typ": "teori", "titel": "Varför kommer människor till Sverige?", "mal": ["SH-9-02.2"], "status": "utkast" },
+            { "id": "SH-9-02-06", "typ": "teori", "titel": "Asyl: från ansökan till beslut", "mal": ["SH-9-02.2"], "status": "utkast" },
+            { "id": "SH-9-02-07", "typ": "ovning", "titel": "Migrationens ord", "mal": ["SH-9-02.2"], "status": "utkast" },
+            { "id": "SH-9-02-08", "typ": "teori", "titel": "Integration och segregation", "mal": ["SH-9-02.3"], "status": "utkast" },
+            { "id": "SH-9-02-09", "typ": "ovning", "titel": "Läs kartan över en stad", "mal": ["SH-9-02.3"], "status": "utkast" },
+            { "id": "SH-9-02-10", "typ": "teori", "titel": "Välfärdens utmaningar: fler äldre, färre som arbetar", "mal": ["SH-9-02.4"], "status": "utkast" },
+            { "id": "SH-9-02-11", "typ": "ovning", "titel": "Debattkort: olika syn på integration", "mal": ["SH-9-02.4"], "status": "utkast" },
+            { "id": "SH-9-02-12", "typ": "skriv", "titel": "Analysera en samhällsfråga ur flera perspektiv på E-, C- och A-nivå", "mal": ["SH-9-02.3", "SH-9-02.4"], "status": "utkast" },
+            { "id": "SH-9-02-13", "typ": "sammanfattning", "titel": "Sammanfattning: välfärd och migration", "mal": ["SH-9-02.1", "SH-9-02.2", "SH-9-02.3", "SH-9-02.4"], "status": "utkast" },
+            { "id": "SH-9-02-14", "typ": "diagnos", "titel": "Diagnos: välfärd och migration", "mal": ["SH-9-02.1", "SH-9-02.2", "SH-9-02.3", "SH-9-02.4"], "status": "utkast" },
+            { "id": "SH-9-02-15", "typ": "repetition", "titel": "En gång till: välfärd och migration", "mal": ["SH-9-02.1", "SH-9-02.2", "SH-9-02.3", "SH-9-02.4"], "status": "utkast" },
+            { "id": "SH-9-02-16", "typ": "utmaning", "titel": "Kommunens budget: tio miljoner för lite", "mal": ["SH-9-02.1", "SH-9-02.2", "SH-9-02.3", "SH-9-02.4"], "status": "utkast" }
           ]
         },
         {
