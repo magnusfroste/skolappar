@@ -380,17 +380,17 @@
           ],
           "missuppfattningar": ["Fair play är att följa reglerna när domaren ser.","Den som gör flest mål är lagets viktigaste spelare."],
           "blad": [
-            { "id": "IDH-4-04-01", "typ": "teori", "titel": "Målspel, nätspel, slagspel", "mal": ["IDH-4-04.1"], "status": "planerad" },
-            { "id": "IDH-4-04-02", "typ": "ovning", "titel": "Vilken sorts spel?", "mal": ["IDH-4-04.1"], "status": "planerad" },
-            { "id": "IDH-4-04-03", "typ": "teori", "titel": "Fair play", "mal": ["IDH-4-04.2"], "status": "planerad" },
-            { "id": "IDH-4-04-04", "typ": "ovning", "titel": "Vad är fair play här?", "mal": ["IDH-4-04.2"], "status": "planerad" },
-            { "id": "IDH-4-04-05", "typ": "teori", "titel": "Fri yta och passning", "mal": ["IDH-4-04.3"], "status": "planerad" },
-            { "id": "IDH-4-04-06", "typ": "ovning", "titel": "Rita anfallet", "mal": ["IDH-4-04.3"], "status": "planerad" },
-            { "id": "IDH-4-04-07", "typ": "laboration", "titel": "Uppfinn ett spel", "mal": ["IDH-4-04.1","IDH-4-04.4"], "status": "planerad" },
-            { "id": "IDH-4-04-08", "typ": "sammanfattning", "titel": "Sammanfattning: Spel, regler och fair play", "mal": ["IDH-4-04.1","IDH-4-04.2","IDH-4-04.3","IDH-4-04.4"], "status": "planerad" },
-            { "id": "IDH-4-04-09", "typ": "diagnos", "titel": "Diagnos: Spel, regler och fair play", "mal": ["IDH-4-04.1","IDH-4-04.2","IDH-4-04.3","IDH-4-04.4"], "status": "planerad" },
-            { "id": "IDH-4-04-10", "typ": "repetition", "titel": "En gång till: Spel, regler och fair play", "mal": ["IDH-4-04.1","IDH-4-04.2","IDH-4-04.3","IDH-4-04.4"], "status": "planerad" },
-            { "id": "IDH-4-04-11", "typ": "utmaning", "titel": "Utmaning: Spel, regler och fair play", "mal": ["IDH-4-04.1","IDH-4-04.2","IDH-4-04.3","IDH-4-04.4"], "status": "planerad" }
+            { "id": "IDH-4-04-01", "typ": "teori", "titel": "Målspel, nätspel, slagspel", "mal": ["IDH-4-04.1"], "status": "utkast" },
+            { "id": "IDH-4-04-02", "typ": "ovning", "titel": "Vilken sorts spel?", "mal": ["IDH-4-04.1"], "status": "utkast" },
+            { "id": "IDH-4-04-03", "typ": "teori", "titel": "Fair play", "mal": ["IDH-4-04.2"], "status": "utkast" },
+            { "id": "IDH-4-04-04", "typ": "ovning", "titel": "Vad är fair play här?", "mal": ["IDH-4-04.2"], "status": "utkast" },
+            { "id": "IDH-4-04-05", "typ": "teori", "titel": "Fri yta och passning", "mal": ["IDH-4-04.3"], "status": "utkast" },
+            { "id": "IDH-4-04-06", "typ": "ovning", "titel": "Rita anfallet", "mal": ["IDH-4-04.3"], "status": "utkast" },
+            { "id": "IDH-4-04-07", "typ": "laboration", "titel": "Uppfinn ett spel", "mal": ["IDH-4-04.1","IDH-4-04.4"], "status": "utkast" },
+            { "id": "IDH-4-04-08", "typ": "sammanfattning", "titel": "Sammanfattning: Spel, regler och fair play", "mal": ["IDH-4-04.1","IDH-4-04.2","IDH-4-04.3","IDH-4-04.4"], "status": "utkast" },
+            { "id": "IDH-4-04-09", "typ": "diagnos", "titel": "Diagnos: Spel, regler och fair play", "mal": ["IDH-4-04.1","IDH-4-04.2","IDH-4-04.3","IDH-4-04.4"], "status": "utkast" },
+            { "id": "IDH-4-04-10", "typ": "repetition", "titel": "En gång till: Spel, regler och fair play", "mal": ["IDH-4-04.1","IDH-4-04.2","IDH-4-04.3","IDH-4-04.4"], "status": "utkast" },
+            { "id": "IDH-4-04-11", "typ": "utmaning", "titel": "Utmaning: Spel, regler och fair play", "mal": ["IDH-4-04.1","IDH-4-04.2","IDH-4-04.3","IDH-4-04.4"], "status": "utkast" }
           ] }
       ] },
     { "ak": "5",
