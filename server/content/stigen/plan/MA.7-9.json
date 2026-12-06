@@ -317,18 +317,18 @@
             "Alla tal i texten ska användas."
           ],
           "blad": [
-            {"id":"MA-7-11-01","typ":"teori","titel":"Fyra steg genom ett problem","mal":["MA-7-11.1"],"status":"planerad"},
-            {"id":"MA-7-11-02","typ":"ovning","titel":"Rita en bild, gör en tabell","mal":["MA-7-11.1"],"status":"planerad"},
-            {"id":"MA-7-11-03","typ":"teori","titel":"Pröva systematiskt och börja bakifrån","mal":["MA-7-11.1"],"status":"planerad"},
-            {"id":"MA-7-11-04","typ":"ovning","titel":"Välj strategi","mal":["MA-7-11.1"],"status":"planerad"},
-            {"id":"MA-7-11-05","typ":"teori","titel":"En lösning som går att följa","mal":["MA-7-11.2"],"status":"planerad"},
-            {"id":"MA-7-11-06","typ":"ovning","titel":"Rätta och jämför lösningar","mal":["MA-7-11.2"],"status":"planerad"},
-            {"id":"MA-7-11-07","typ":"teori","titel":"Från situation till fråga","mal":["MA-7-11.3"],"status":"planerad"},
-            {"id":"MA-7-11-08","typ":"ovning","titel":"Skriv frågorna själv","mal":["MA-7-11.3"],"status":"planerad"},
-            {"id":"MA-7-11-09","typ":"sammanfattning","titel":"Sammanfattning: problemlösning","mal":["MA-7-11.1","MA-7-11.2","MA-7-11.3"],"status":"planerad"},
-            {"id":"MA-7-11-10","typ":"diagnos","titel":"Diagnos: problemlösning","mal":["MA-7-11.1","MA-7-11.2","MA-7-11.3"],"status":"planerad"},
-            {"id":"MA-7-11-11","typ":"repetition","titel":"Repetition: problemlösning","mal":["MA-7-11.1","MA-7-11.2","MA-7-11.3"],"status":"planerad"},
-            {"id":"MA-7-11-12","typ":"utmaning","titel":"Utmaning: problemlösning","mal":["MA-7-11.1","MA-7-11.2","MA-7-11.3"],"status":"planerad"}
+            {"id":"MA-7-11-01","typ":"teori","titel":"Fyra steg genom ett problem","mal":["MA-7-11.1"],"status":"utkast"},
+            {"id":"MA-7-11-02","typ":"ovning","titel":"Rita en bild, gör en tabell","mal":["MA-7-11.1"],"status":"utkast"},
+            {"id":"MA-7-11-03","typ":"teori","titel":"Pröva systematiskt och börja bakifrån","mal":["MA-7-11.1"],"status":"utkast"},
+            {"id":"MA-7-11-04","typ":"ovning","titel":"Välj strategi","mal":["MA-7-11.1"],"status":"utkast"},
+            {"id":"MA-7-11-05","typ":"teori","titel":"En lösning som går att följa","mal":["MA-7-11.2"],"status":"utkast"},
+            {"id":"MA-7-11-06","typ":"ovning","titel":"Rätta och jämför lösningar","mal":["MA-7-11.2"],"status":"utkast"},
+            {"id":"MA-7-11-07","typ":"teori","titel":"Från situation till fråga","mal":["MA-7-11.3"],"status":"utkast"},
+            {"id":"MA-7-11-08","typ":"ovning","titel":"Skriv frågorna själv","mal":["MA-7-11.3"],"status":"utkast"},
+            {"id":"MA-7-11-09","typ":"sammanfattning","titel":"Sammanfattning: problemlösning","mal":["MA-7-11.1","MA-7-11.2","MA-7-11.3"],"status":"utkast"},
+            {"id":"MA-7-11-10","typ":"diagnos","titel":"Diagnos: problemlösning","mal":["MA-7-11.1","MA-7-11.2","MA-7-11.3"],"status":"utkast"},
+            {"id":"MA-7-11-11","typ":"repetition","titel":"Repetition: problemlösning","mal":["MA-7-11.1","MA-7-11.2","MA-7-11.3"],"status":"utkast"},
+            {"id":"MA-7-11-12","typ":"utmaning","titel":"Utmaning: problemlösning","mal":["MA-7-11.1","MA-7-11.2","MA-7-11.3"],"status":"utkast"}
           ] }
       ] },
     { "ak": "8",
