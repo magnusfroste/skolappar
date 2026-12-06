@@ -649,18 +649,18 @@
             "En uppskattning är en gissning och kan inte vara mer eller mindre bra."
           ],
           "blad": [
-            {"id":"MA-8-11-01","typ":"teori","titel":"Vad är en matematisk modell?","mal":["MA-8-11.2"],"status":"planerad"},
-            {"id":"MA-8-11-02","typ":"ovning","titel":"Bygg modellen","mal":["MA-8-11.2"],"status":"planerad"},
-            {"id":"MA-8-11-03","typ":"teori","titel":"Uppskatta det omöjliga: hur många …?","mal":["MA-8-11.1","MA-8-11.2"],"status":"planerad"},
-            {"id":"MA-8-11-04","typ":"ovning","titel":"Uppskattningsproblem","mal":["MA-8-11.1","MA-8-11.2"],"status":"planerad"},
-            {"id":"MA-8-11-05","typ":"teori","titel":"Lös ett enklare problem först","mal":["MA-8-11.1"],"status":"planerad"},
-            {"id":"MA-8-11-06","typ":"ovning","titel":"Problem i flera steg","mal":["MA-8-11.1"],"status":"planerad"},
-            {"id":"MA-8-11-07","typ":"teori","titel":"Håller lösningen? Värdera och förbättra","mal":["MA-8-11.3"],"status":"planerad"},
-            {"id":"MA-8-11-08","typ":"ovning","titel":"Granska och förbättra","mal":["MA-8-11.3"],"status":"planerad"},
-            {"id":"MA-8-11-09","typ":"sammanfattning","titel":"Sammanfattning: problemlösning och modeller","mal":["MA-8-11.1","MA-8-11.2","MA-8-11.3"],"status":"planerad"},
-            {"id":"MA-8-11-10","typ":"diagnos","titel":"Diagnos: problemlösning och modeller","mal":["MA-8-11.1","MA-8-11.2","MA-8-11.3"],"status":"planerad"},
-            {"id":"MA-8-11-11","typ":"repetition","titel":"Repetition: problemlösning och modeller","mal":["MA-8-11.1","MA-8-11.2","MA-8-11.3"],"status":"planerad"},
-            {"id":"MA-8-11-12","typ":"utmaning","titel":"Utmaning: problemlösning och modeller","mal":["MA-8-11.1","MA-8-11.2","MA-8-11.3"],"status":"planerad"}
+            {"id":"MA-8-11-01","typ":"teori","titel":"Vad är en matematisk modell?","mal":["MA-8-11.2"],"status":"utkast"},
+            {"id":"MA-8-11-02","typ":"ovning","titel":"Bygg modellen","mal":["MA-8-11.2"],"status":"utkast"},
+            {"id":"MA-8-11-03","typ":"teori","titel":"Uppskatta det omöjliga: hur många …?","mal":["MA-8-11.1","MA-8-11.2"],"status":"utkast"},
+            {"id":"MA-8-11-04","typ":"ovning","titel":"Uppskattningsproblem","mal":["MA-8-11.1","MA-8-11.2"],"status":"utkast"},
+            {"id":"MA-8-11-05","typ":"teori","titel":"Lös ett enklare problem först","mal":["MA-8-11.1"],"status":"utkast"},
+            {"id":"MA-8-11-06","typ":"ovning","titel":"Problem i flera steg","mal":["MA-8-11.1"],"status":"utkast"},
+            {"id":"MA-8-11-07","typ":"teori","titel":"Håller lösningen? Värdera och förbättra","mal":["MA-8-11.3"],"status":"utkast"},
+            {"id":"MA-8-11-08","typ":"ovning","titel":"Granska och förbättra","mal":["MA-8-11.3"],"status":"utkast"},
+            {"id":"MA-8-11-09","typ":"sammanfattning","titel":"Sammanfattning: problemlösning och modeller","mal":["MA-8-11.1","MA-8-11.2","MA-8-11.3"],"status":"utkast"},
+            {"id":"MA-8-11-10","typ":"diagnos","titel":"Diagnos: problemlösning och modeller","mal":["MA-8-11.1","MA-8-11.2","MA-8-11.3"],"status":"utkast"},
+            {"id":"MA-8-11-11","typ":"repetition","titel":"Repetition: problemlösning och modeller","mal":["MA-8-11.1","MA-8-11.2","MA-8-11.3"],"status":"utkast"},
+            {"id":"MA-8-11-12","typ":"utmaning","titel":"Utmaning: problemlösning och modeller","mal":["MA-8-11.1","MA-8-11.2","MA-8-11.3"],"status":"utkast"}
           ] }
       ] },
     { "ak": "9",
