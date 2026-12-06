@@ -500,18 +500,18 @@
       "Polisen bestämmer vilka lagar som gäller."
      ],
      "blad": [
-      { "id": "SH-3-01-01", "typ": "las", "titel": "Medan staden sover", "mal": ["SH-3-01.2"], "status": "planerad" },
-      { "id": "SH-3-01-02", "typ": "teori", "titel": "Det vi gör tillsammans", "mal": ["SH-3-01.2"], "status": "planerad" },
-      { "id": "SH-3-01-03", "typ": "ovning", "titel": "Vem tar hand om det?", "mal": ["SH-3-01.2"], "status": "planerad" },
-      { "id": "SH-3-01-04", "typ": "teori", "titel": "Kommunen", "mal": ["SH-3-01.1"], "status": "planerad" },
-      { "id": "SH-3-01-05", "typ": "ovning", "titel": "Kommunens uppgifter", "mal": ["SH-3-01.1"], "status": "planerad" },
-      { "id": "SH-3-01-06", "typ": "teori", "titel": "Skatt – vi betalar ihop", "mal": ["SH-3-01.3"], "status": "planerad" },
-      { "id": "SH-3-01-07", "typ": "ovning", "titel": "Vad räcker skatten till?", "mal": ["SH-3-01.3"], "status": "planerad" },
-      { "id": "SH-3-01-08", "typ": "laboration", "titel": "Samhällsspaning nära skolan", "mal": ["SH-3-01.1"], "status": "planerad" },
-      { "id": "SH-3-01-09", "typ": "sammanfattning", "titel": "Sammanfattning: Samhället omkring oss", "mal": ["SH-3-01.1", "SH-3-01.2", "SH-3-01.3"], "status": "planerad" },
-      { "id": "SH-3-01-10", "typ": "diagnos", "titel": "Diagnos: Samhället omkring oss", "mal": ["SH-3-01.1", "SH-3-01.2", "SH-3-01.3"], "status": "planerad" },
-      { "id": "SH-3-01-11", "typ": "repetition", "titel": "En gång till: samhället omkring oss", "mal": ["SH-3-01.1", "SH-3-01.2", "SH-3-01.3"], "status": "planerad" },
-      { "id": "SH-3-01-12", "typ": "utmaning", "titel": "Utmaning: Om kommunen stängde en dag", "mal": ["SH-3-01.1", "SH-3-01.2", "SH-3-01.3"], "status": "planerad" }
+      { "id": "SH-3-01-01", "typ": "las", "titel": "Medan staden sover", "mal": ["SH-3-01.2"], "status": "utkast" },
+      { "id": "SH-3-01-02", "typ": "teori", "titel": "Det vi gör tillsammans", "mal": ["SH-3-01.2"], "status": "utkast" },
+      { "id": "SH-3-01-03", "typ": "ovning", "titel": "Vem tar hand om det?", "mal": ["SH-3-01.2"], "status": "utkast" },
+      { "id": "SH-3-01-04", "typ": "teori", "titel": "Kommunen", "mal": ["SH-3-01.1"], "status": "utkast" },
+      { "id": "SH-3-01-05", "typ": "ovning", "titel": "Kommunens uppgifter", "mal": ["SH-3-01.1"], "status": "utkast" },
+      { "id": "SH-3-01-06", "typ": "teori", "titel": "Skatt – vi betalar ihop", "mal": ["SH-3-01.3"], "status": "utkast" },
+      { "id": "SH-3-01-07", "typ": "ovning", "titel": "Vad räcker skatten till?", "mal": ["SH-3-01.3"], "status": "utkast" },
+      { "id": "SH-3-01-08", "typ": "laboration", "titel": "Samhällsspaning nära skolan", "mal": ["SH-3-01.1"], "status": "utkast" },
+      { "id": "SH-3-01-09", "typ": "sammanfattning", "titel": "Sammanfattning: Samhället omkring oss", "mal": ["SH-3-01.1", "SH-3-01.2", "SH-3-01.3"], "status": "utkast" },
+      { "id": "SH-3-01-10", "typ": "diagnos", "titel": "Diagnos: Samhället omkring oss", "mal": ["SH-3-01.1", "SH-3-01.2", "SH-3-01.3"], "status": "utkast" },
+      { "id": "SH-3-01-11", "typ": "repetition", "titel": "En gång till: samhället omkring oss", "mal": ["SH-3-01.1", "SH-3-01.2", "SH-3-01.3"], "status": "utkast" },
+      { "id": "SH-3-01-12", "typ": "utmaning", "titel": "Utmaning: Om kommunen stängde en dag", "mal": ["SH-3-01.1", "SH-3-01.2", "SH-3-01.3"], "status": "utkast" }
      ]
     },
     {
