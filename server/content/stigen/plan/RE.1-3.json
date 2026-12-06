@@ -236,22 +236,22 @@
       "Asatron och den samiska religionen var samma sak."
      ],
      "blad": [
-      { "id": "RE-3-01-01", "typ": "teori", "titel": "Vad är en myt?", "mal": ["RE-3-01.1"], "status": "planerad" },
-      { "id": "RE-3-01-02", "typ": "ovning", "titel": "Myt, saga eller faktatext?", "mal": ["RE-3-01.1"], "status": "planerad" },
-      { "id": "RE-3-01-03", "typ": "teori", "titel": "Asagudarna", "mal": ["RE-3-01.2"], "status": "planerad" },
-      { "id": "RE-3-01-04", "typ": "las", "titel": "När Tors hammare försvann", "mal": ["RE-3-01.2"], "status": "planerad" },
-      { "id": "RE-3-01-05", "typ": "ovning", "titel": "Gudarna och veckans dagar", "mal": ["RE-3-01.2"], "status": "planerad" },
-      { "id": "RE-3-01-06", "typ": "teori", "titel": "Världsträdet Yggdrasil", "mal": ["RE-3-01.2"], "status": "planerad" },
-      { "id": "RE-3-01-07", "typ": "teori", "titel": "Gudarna på Olympen", "mal": ["RE-3-01.3"], "status": "planerad" },
-      { "id": "RE-3-01-08", "typ": "las", "titel": "Persefone och årstiderna", "mal": ["RE-3-01.3"], "status": "planerad" },
-      { "id": "RE-3-01-09", "typ": "ovning", "titel": "Grekiska gudar", "mal": ["RE-3-01.3"], "status": "planerad" },
-      { "id": "RE-3-01-10", "typ": "teori", "titel": "Samisk religion", "mal": ["RE-3-01.4"], "status": "planerad" },
-      { "id": "RE-3-01-11", "typ": "ovning", "titel": "Naturen, trumman och nåjden", "mal": ["RE-3-01.4"], "status": "planerad" },
-      { "id": "RE-3-01-12", "typ": "ovning", "titel": "Vad förklarar myten?", "mal": ["RE-3-01.1"], "status": "planerad" },
-      { "id": "RE-3-01-13", "typ": "sammanfattning", "titel": "Sammanfattning: Gudar och myter", "mal": ["RE-3-01.1", "RE-3-01.2", "RE-3-01.3", "RE-3-01.4"], "status": "planerad" },
-      { "id": "RE-3-01-14", "typ": "diagnos", "titel": "Diagnos: Gudar och myter", "mal": ["RE-3-01.1", "RE-3-01.2", "RE-3-01.3", "RE-3-01.4"], "status": "planerad" },
-      { "id": "RE-3-01-15", "typ": "repetition", "titel": "En gång till: gudar och myter", "mal": ["RE-3-01.1", "RE-3-01.2", "RE-3-01.3", "RE-3-01.4"], "status": "planerad" },
-      { "id": "RE-3-01-16", "typ": "utmaning", "titel": "Utmaning: Skriv en egen myt", "mal": ["RE-3-01.1", "RE-3-01.2", "RE-3-01.3", "RE-3-01.4"], "status": "planerad" }
+      { "id": "RE-3-01-01", "typ": "teori", "titel": "Vad är en myt?", "mal": ["RE-3-01.1"], "status": "utkast" },
+      { "id": "RE-3-01-02", "typ": "ovning", "titel": "Myt, saga eller faktatext?", "mal": ["RE-3-01.1"], "status": "utkast" },
+      { "id": "RE-3-01-03", "typ": "teori", "titel": "Asagudarna", "mal": ["RE-3-01.2"], "status": "utkast" },
+      { "id": "RE-3-01-04", "typ": "las", "titel": "När Tors hammare försvann", "mal": ["RE-3-01.2"], "status": "utkast" },
+      { "id": "RE-3-01-05", "typ": "ovning", "titel": "Gudarna och veckans dagar", "mal": ["RE-3-01.2"], "status": "utkast" },
+      { "id": "RE-3-01-06", "typ": "teori", "titel": "Världsträdet Yggdrasil", "mal": ["RE-3-01.2"], "status": "utkast" },
+      { "id": "RE-3-01-07", "typ": "teori", "titel": "Gudarna på Olympen", "mal": ["RE-3-01.3"], "status": "utkast" },
+      { "id": "RE-3-01-08", "typ": "las", "titel": "Persefone och årstiderna", "mal": ["RE-3-01.3"], "status": "utkast" },
+      { "id": "RE-3-01-09", "typ": "ovning", "titel": "Grekiska gudar", "mal": ["RE-3-01.3"], "status": "utkast" },
+      { "id": "RE-3-01-10", "typ": "teori", "titel": "Samisk religion", "mal": ["RE-3-01.4"], "status": "utkast" },
+      { "id": "RE-3-01-11", "typ": "ovning", "titel": "Naturen, trumman och nåjden", "mal": ["RE-3-01.4"], "status": "utkast" },
+      { "id": "RE-3-01-12", "typ": "ovning", "titel": "Vad förklarar myten?", "mal": ["RE-3-01.1"], "status": "utkast" },
+      { "id": "RE-3-01-13", "typ": "sammanfattning", "titel": "Sammanfattning: Gudar och myter", "mal": ["RE-3-01.1", "RE-3-01.2", "RE-3-01.3", "RE-3-01.4"], "status": "utkast" },
+      { "id": "RE-3-01-14", "typ": "diagnos", "titel": "Diagnos: Gudar och myter", "mal": ["RE-3-01.1", "RE-3-01.2", "RE-3-01.3", "RE-3-01.4"], "status": "utkast" },
+      { "id": "RE-3-01-15", "typ": "repetition", "titel": "En gång till: gudar och myter", "mal": ["RE-3-01.1", "RE-3-01.2", "RE-3-01.3", "RE-3-01.4"], "status": "utkast" },
+      { "id": "RE-3-01-16", "typ": "utmaning", "titel": "Utmaning: Skriv en egen myt", "mal": ["RE-3-01.1", "RE-3-01.2", "RE-3-01.3", "RE-3-01.4"], "status": "utkast" }
      ]
     },
     {
