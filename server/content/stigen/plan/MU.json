@@ -191,16 +191,16 @@
           ],
           "missuppfattningar": ["En ljudsaga blir bäst om alla ljud hörs hela tiden."],
           "blad": [
-            { "id": "MU-2-03-01", "typ": "teori", "titel": "Ljud kan berätta", "mal": ["MU-2-03.1"], "status": "planerad" },
-            { "id": "MU-2-03-02", "typ": "ovning", "titel": "Vilket ljud passar?", "mal": ["MU-2-03.1"], "status": "planerad" },
-            { "id": "MU-2-03-03", "typ": "teori", "titel": "Ljudplan – noter med bilder", "mal": ["MU-2-03.2"], "status": "planerad" },
-            { "id": "MU-2-03-04", "typ": "ovning", "titel": "Läs ljudplanen", "mal": ["MU-2-03.2"], "status": "planerad" },
-            { "id": "MU-2-03-05", "typ": "las", "titel": "Sagan: Natten i skogen", "mal": ["MU-2-03.1"], "status": "planerad" },
-            { "id": "MU-2-03-06", "typ": "projekt", "titel": "Vår ljudsaga", "mal": ["MU-2-03.1","MU-2-03.2","MU-2-03.3"], "status": "planerad" },
-            { "id": "MU-2-03-07", "typ": "sammanfattning", "titel": "Sammanfattning: Ljudsaga – berätta med ljud", "mal": ["MU-2-03.1","MU-2-03.2","MU-2-03.3"], "status": "planerad" },
-            { "id": "MU-2-03-08", "typ": "diagnos", "titel": "Diagnos: Ljudsaga – berätta med ljud", "mal": ["MU-2-03.1","MU-2-03.2","MU-2-03.3"], "status": "planerad" },
-            { "id": "MU-2-03-09", "typ": "repetition", "titel": "En gång till: Ljudsaga – berätta med ljud", "mal": ["MU-2-03.1","MU-2-03.2","MU-2-03.3"], "status": "planerad" },
-            { "id": "MU-2-03-10", "typ": "utmaning", "titel": "Utmaning: Ljudsaga – berätta med ljud", "mal": ["MU-2-03.1","MU-2-03.2","MU-2-03.3"], "status": "planerad" }
+            { "id": "MU-2-03-01", "typ": "teori", "titel": "Ljud kan berätta", "mal": ["MU-2-03.1"], "status": "utkast" },
+            { "id": "MU-2-03-02", "typ": "ovning", "titel": "Vilket ljud passar?", "mal": ["MU-2-03.1"], "status": "utkast" },
+            { "id": "MU-2-03-03", "typ": "teori", "titel": "Ljudplan – noter med bilder", "mal": ["MU-2-03.2"], "status": "utkast" },
+            { "id": "MU-2-03-04", "typ": "ovning", "titel": "Läs ljudplanen", "mal": ["MU-2-03.2"], "status": "utkast" },
+            { "id": "MU-2-03-05", "typ": "las", "titel": "Sagan: Natten i skogen", "mal": ["MU-2-03.1"], "status": "utkast" },
+            { "id": "MU-2-03-06", "typ": "projekt", "titel": "Vår ljudsaga", "mal": ["MU-2-03.1","MU-2-03.2","MU-2-03.3"], "status": "utkast" },
+            { "id": "MU-2-03-07", "typ": "sammanfattning", "titel": "Sammanfattning: Ljudsaga – berätta med ljud", "mal": ["MU-2-03.1","MU-2-03.2","MU-2-03.3"], "status": "utkast" },
+            { "id": "MU-2-03-08", "typ": "diagnos", "titel": "Diagnos: Ljudsaga – berätta med ljud", "mal": ["MU-2-03.1","MU-2-03.2","MU-2-03.3"], "status": "utkast" },
+            { "id": "MU-2-03-09", "typ": "repetition", "titel": "En gång till: Ljudsaga – berätta med ljud", "mal": ["MU-2-03.1","MU-2-03.2","MU-2-03.3"], "status": "utkast" },
+            { "id": "MU-2-03-10", "typ": "utmaning", "titel": "Utmaning: Ljudsaga – berätta med ljud", "mal": ["MU-2-03.1","MU-2-03.2","MU-2-03.3"], "status": "utkast" }
           ] }
       ] },
     { "ak": "3",
