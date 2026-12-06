@@ -363,6 +363,18 @@ describe('what agent_usage showed failing (2026-12-04)', () => {
     assert.equal((await call(admin, 'list_apps', {})).data.total, before);
   });
 
+  test('create_app keeps the maker\'s e-mail: given, from the GitHub account, or a note', async () => {
+    const given = await call(admin, 'create_app', { title: 'Epost given', description: 'Med e-post.', url: 'https://epost-a.skolappar.test/', submitter_email: 'maker@example.test' });
+    assert.equal(given.data.app.submitter_email, 'maker@example.test');
+    assert.equal(given.data.email_note, undefined);
+    await call(admin, 'set_setting', { key: 'submitter_by_owner', value: { SomeOwner: 'owner@example.test' } });
+    const byOwner = await call(admin, 'create_app', { title: 'Epost konto', description: 'Från kontot.', url: 'https://epost-b.skolappar.test/', source_url: 'https://github.com/someowner/epost-b' });
+    assert.equal(byOwner.data.app.submitter_email, 'owner@example.test');
+    const none = await call(admin, 'create_app', { title: 'Epost saknas', description: 'Utan e-post.', url: 'https://epost-c.skolappar.test/', source_url: 'https://github.com/annan/epost-c' });
+    assert.ok(!none.data.app.submitter_email);
+    assert.match(none.data.email_note, /submitter_email/);
+  });
+
   test('get_curriculum takes grade as a number, "åk 7" or a range, and says when it fits no stage', async () => {
     const stageOf = async (grade) => (await call(pub, 'get_curriculum', { subject: 'MA', grade })).data.points[0].id.split('.')[1];
     assert.equal(await stageOf(7), '7-9');
