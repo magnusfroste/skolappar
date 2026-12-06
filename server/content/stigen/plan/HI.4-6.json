@@ -119,24 +119,24 @@
       "De flesta på medeltiden var riddare eller bodde i borgar."
      ],
      "blad": [
-      { "id": "HI-4-03-01", "typ": "teori", "titel": "Medeltiden – femhundra år", "mal": ["HI-4-03.1"], "status": "planerad" },
-      { "id": "HI-4-03-02", "typ": "teori", "titel": "Bönderna och byn", "mal": ["HI-4-03.2"], "status": "planerad" },
-      { "id": "HI-4-03-03", "typ": "ovning", "titel": "Året i byn", "mal": ["HI-4-03.2"], "status": "planerad" },
-      { "id": "HI-4-03-04", "typ": "teori", "titel": "Staden innanför muren", "mal": ["HI-4-03.2"], "status": "planerad" },
-      { "id": "HI-4-03-05", "typ": "teori", "titel": "Hansan – köpmännens förbund", "mal": ["HI-4-03.3"], "status": "planerad" },
-      { "id": "HI-4-03-06", "typ": "ovning", "titel": "Varorna över Östersjön", "mal": ["HI-4-03.3"], "status": "planerad" },
-      { "id": "HI-4-03-07", "typ": "teori", "titel": "Klostret", "mal": ["HI-4-03.2"], "status": "planerad" },
-      { "id": "HI-4-03-08", "typ": "teori", "titel": "Borgen, riddaren och adeln", "mal": ["HI-4-03.1"], "status": "planerad" },
-      { "id": "HI-4-03-09", "typ": "ovning", "titel": "Fyra grupper i samhället", "mal": ["HI-4-03.1"], "status": "planerad" },
-      { "id": "HI-4-03-10", "typ": "teori", "titel": "Digerdöden", "mal": ["HI-4-03.4"], "status": "planerad" },
-      { "id": "HI-4-03-11", "typ": "ovning", "titel": "Källuppgift: när pesten kom", "mal": ["HI-4-03.4"], "status": "planerad" },
-      { "id": "HI-4-03-12", "typ": "teori", "titel": "Kalmarunionen", "mal": ["HI-4-03.5"], "status": "planerad" },
-      { "id": "HI-4-03-13", "typ": "ovning", "titel": "Tre riken, en drottning", "mal": ["HI-4-03.5"], "status": "planerad" },
-      { "id": "HI-4-03-14", "typ": "laboration", "titel": "Rollkort: marknadsdag i staden", "mal": ["HI-4-03.1", "HI-4-03.3"], "status": "planerad" },
-      { "id": "HI-4-03-15", "typ": "sammanfattning", "titel": "Sammanfattning: Medeltiden", "mal": ["HI-4-03.1", "HI-4-03.2", "HI-4-03.3", "HI-4-03.4", "HI-4-03.5"], "status": "planerad" },
-      { "id": "HI-4-03-16", "typ": "diagnos", "titel": "Diagnos: Medeltiden", "mal": ["HI-4-03.1", "HI-4-03.2", "HI-4-03.3", "HI-4-03.4", "HI-4-03.5"], "status": "planerad" },
-      { "id": "HI-4-03-17", "typ": "repetition", "titel": "En gång till: medeltiden", "mal": ["HI-4-03.1", "HI-4-03.2", "HI-4-03.3", "HI-4-03.4", "HI-4-03.5"], "status": "planerad" },
-      { "id": "HI-4-03-18", "typ": "utmaning", "titel": "Utmaning: Köpmannens räkenskaper", "mal": ["HI-4-03.1", "HI-4-03.2", "HI-4-03.3", "HI-4-03.4", "HI-4-03.5"], "status": "planerad" }
+      { "id": "HI-4-03-01", "typ": "teori", "titel": "Medeltiden – femhundra år", "mal": ["HI-4-03.1"], "status": "utkast" },
+      { "id": "HI-4-03-02", "typ": "teori", "titel": "Bönderna och byn", "mal": ["HI-4-03.2"], "status": "utkast" },
+      { "id": "HI-4-03-03", "typ": "ovning", "titel": "Året i byn", "mal": ["HI-4-03.2"], "status": "utkast" },
+      { "id": "HI-4-03-04", "typ": "teori", "titel": "Staden innanför muren", "mal": ["HI-4-03.2"], "status": "utkast" },
+      { "id": "HI-4-03-05", "typ": "teori", "titel": "Hansan – köpmännens förbund", "mal": ["HI-4-03.3"], "status": "utkast" },
+      { "id": "HI-4-03-06", "typ": "ovning", "titel": "Varorna över Östersjön", "mal": ["HI-4-03.3"], "status": "utkast" },
+      { "id": "HI-4-03-07", "typ": "teori", "titel": "Klostret", "mal": ["HI-4-03.2"], "status": "utkast" },
+      { "id": "HI-4-03-08", "typ": "teori", "titel": "Borgen, riddaren och adeln", "mal": ["HI-4-03.1"], "status": "utkast" },
+      { "id": "HI-4-03-09", "typ": "ovning", "titel": "Fyra grupper i samhället", "mal": ["HI-4-03.1"], "status": "utkast" },
+      { "id": "HI-4-03-10", "typ": "teori", "titel": "Digerdöden", "mal": ["HI-4-03.4"], "status": "utkast" },
+      { "id": "HI-4-03-11", "typ": "ovning", "titel": "Källuppgift: när pesten kom", "mal": ["HI-4-03.4"], "status": "utkast" },
+      { "id": "HI-4-03-12", "typ": "teori", "titel": "Kalmarunionen", "mal": ["HI-4-03.5"], "status": "utkast" },
+      { "id": "HI-4-03-13", "typ": "ovning", "titel": "Tre riken, en drottning", "mal": ["HI-4-03.5"], "status": "utkast" },
+      { "id": "HI-4-03-14", "typ": "laboration", "titel": "Rollkort: marknadsdag i staden", "mal": ["HI-4-03.1", "HI-4-03.3"], "status": "utkast" },
+      { "id": "HI-4-03-15", "typ": "sammanfattning", "titel": "Sammanfattning: Medeltiden", "mal": ["HI-4-03.1", "HI-4-03.2", "HI-4-03.3", "HI-4-03.4", "HI-4-03.5"], "status": "utkast" },
+      { "id": "HI-4-03-16", "typ": "diagnos", "titel": "Diagnos: Medeltiden", "mal": ["HI-4-03.1", "HI-4-03.2", "HI-4-03.3", "HI-4-03.4", "HI-4-03.5"], "status": "utkast" },
+      { "id": "HI-4-03-17", "typ": "repetition", "titel": "En gång till: medeltiden", "mal": ["HI-4-03.1", "HI-4-03.2", "HI-4-03.3", "HI-4-03.4", "HI-4-03.5"], "status": "utkast" },
+      { "id": "HI-4-03-18", "typ": "utmaning", "titel": "Utmaning: Köpmannens räkenskaper", "mal": ["HI-4-03.1", "HI-4-03.2", "HI-4-03.3", "HI-4-03.4", "HI-4-03.5"], "status": "utkast" }
      ]
     }
    ]
