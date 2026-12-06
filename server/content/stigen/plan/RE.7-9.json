@@ -1,0 +1,465 @@
+{
+  "amne": "RE",
+  "namn": "Religionskunskap",
+  "laroplan": "LGR22",
+  "ide": "Åk 7 börjar i frågan varför människor tror, ger grunderna i judendom, kristendom och islam och etikens första verktyg. Åk 8 fördjupar med hinduism och buddhism, kristendomens inriktningar och Sveriges väg från enhetskyrka till mångfald, samt livsfrågor om identitet och mening. Åk 9 lyfter blicken: sekulära livsåskådningar, religion i medier och samhälle, etiska modeller och en jämförande analys av världsreligionerna. Genom alla år gäller samma hållning: beskriva inifrån och utifrån, visa mångfalden inom varje tradition och aldrig be eleven lämna ut sin egen tro.",
+  "arskurser": [
+    {
+      "ak": "7",
+      "oversikt": "Året ger begreppen för att tala om religion och livsåskådning, de tre abrahamitiska religionernas tankar och praktik och ett första sätt att resonera om rätt och fel.",
+      "milstolpar": [
+        "Efter åk 7 kan eleven förklara vad religion och livsåskådning är och vad de kan betyda för människor.",
+        "Efter åk 7 kan eleven beskriva centrala tankegångar, urkunder, högtider och ritualer i judendom, kristendom och islam och jämföra dem.",
+        "Efter åk 7 kan eleven ge exempel på olika inriktningar och på att troende inom samma religion lever olika.",
+        "Efter åk 7 kan eleven analysera ett vardagsdilemma med hjälp av etiska modeller och egna argument."
+      ],
+      "enheter": [
+        {
+          "id": "RE-7-01",
+          "titel": "Varför tror människor? Religion och livsåskådning",
+          "termin": "ht",
+          "veckor": 2,
+          "laroplan": [
+            "RE.7-9.1.1",
+            "RE.7-9.1.5"
+          ],
+          "forkunskaper": [],
+          "mal": [
+            { "id": "RE-7-01.1", "text": "Jag kan förklara vad religion och livsåskådning är och skillnaden mellan dem." },
+            { "id": "RE-7-01.2", "text": "Jag kan resonera om vad religion och livsåskådning kan betyda för mening, gemenskap, identitet och förståelse av världen." },
+            { "id": "RE-7-01.3", "text": "Jag kan använda begreppen helig, ritual, myt, urkund och symbol för att beskriva en religion." },
+            { "id": "RE-7-01.4", "text": "Jag kan visa på kartan var världsreligionerna uppstod och var de finns i dag." }
+          ],
+          "missuppfattningar": [
+            "Alla troende inom en religion tror och gör likadant.",
+            "Religion handlar bara om att tro på en gud.",
+            "Den som inte är religiös har ingen livsåskådning.",
+            "En myt är en lögn."
+          ],
+          "blad": [
+            { "id": "RE-7-01-01", "typ": "teori", "titel": "Varför tror människor?", "mal": ["RE-7-01.1", "RE-7-01.2"], "status": "planerad" },
+            { "id": "RE-7-01-02", "typ": "teori", "titel": "Religion eller livsåskådning?", "mal": ["RE-7-01.1"], "status": "planerad" },
+            { "id": "RE-7-01-03", "typ": "ovning", "titel": "Tro, veta, tycka", "mal": ["RE-7-01.1"], "status": "planerad" },
+            { "id": "RE-7-01-04", "typ": "teori", "titel": "Fyra behov: mening, gemenskap, identitet och förståelse", "mal": ["RE-7-01.2"], "status": "planerad" },
+            { "id": "RE-7-01-05", "typ": "ovning", "titel": "Vad betyder tron för dem?", "mal": ["RE-7-01.2"], "status": "planerad" },
+            { "id": "RE-7-01-06", "typ": "teori", "titel": "Religionens byggstenar", "mal": ["RE-7-01.3"], "status": "planerad" },
+            { "id": "RE-7-01-07", "typ": "ovning", "titel": "Begrepp som öppnar dörrar", "mal": ["RE-7-01.3"], "status": "planerad" },
+            { "id": "RE-7-01-08", "typ": "teori", "titel": "Religionernas karta: uppkomst och utbredning", "mal": ["RE-7-01.4"], "status": "planerad" },
+            { "id": "RE-7-01-09", "typ": "ovning", "titel": "Världsreligionerna på kartan", "mal": ["RE-7-01.4"], "status": "planerad" },
+            { "id": "RE-7-01-10", "typ": "skriv", "titel": "Vad kan en livsåskådning betyda? Resonera på E-, C- och A-nivå", "mal": ["RE-7-01.1", "RE-7-01.2"], "status": "planerad" },
+            { "id": "RE-7-01-11", "typ": "sammanfattning", "titel": "Sammanfattning: religion och livsåskådning", "mal": ["RE-7-01.1", "RE-7-01.2", "RE-7-01.3", "RE-7-01.4"], "status": "planerad" },
+            { "id": "RE-7-01-12", "typ": "diagnos", "titel": "Diagnos: religion och livsåskådning", "mal": ["RE-7-01.1", "RE-7-01.2", "RE-7-01.3", "RE-7-01.4"], "status": "planerad" },
+            { "id": "RE-7-01-13", "typ": "repetition", "titel": "En gång till: religionens ord och karta", "mal": ["RE-7-01.1", "RE-7-01.2", "RE-7-01.3", "RE-7-01.4"], "status": "planerad" },
+            { "id": "RE-7-01-14", "typ": "utmaning", "titel": "Besökaren från en annan planet", "mal": ["RE-7-01.1", "RE-7-01.2", "RE-7-01.3", "RE-7-01.4"], "status": "planerad" }
+          ]
+        },
+        {
+          "id": "RE-7-02",
+          "titel": "Judendom, kristendom och islam – tre syskon",
+          "termin": "ht",
+          "veckor": 4,
+          "laroplan": [
+            "RE.7-9.1.2",
+            "RE.7-9.1.3",
+            "RE.7-9.1.4",
+            "RE.7-9.1.5"
+          ],
+          "forkunskaper": [
+            "RE-7-01"
+          ],
+          "mal": [
+            { "id": "RE-7-02.1", "text": "Jag kan beskriva centrala tankegångar i judendom, kristendom och islam." },
+            { "id": "RE-7-02.2", "text": "Jag kan jämföra de tre religionerna: gudsbild, människosyn, urkunder och högtider." },
+            { "id": "RE-7-02.3", "text": "Jag kan beskriva huvudinriktningar inom religionerna och förklara varför troende lever olika." },
+            { "id": "RE-7-02.4", "text": "Jag kan tolka symboler, berättelser och ritualer och förklara vad de kan betyda för troende." }
+          ],
+          "missuppfattningar": [
+            "Judar, kristna och muslimer tror på tre olika gudar.",
+            "Alla muslimer är araber och lever likadant.",
+            "Jesus finns inte i islam.",
+            "Gamla testamentet och den judiska bibeln är exakt samma bok."
+          ],
+          "blad": [
+            { "id": "RE-7-02-01", "typ": "teori", "titel": "Abrahams barn: en gemensam början", "mal": ["RE-7-02.1", "RE-7-02.2"], "status": "planerad" },
+            { "id": "RE-7-02-02", "typ": "teori", "titel": "Judendom: förbundet och Toran", "mal": ["RE-7-02.1"], "status": "planerad" },
+            { "id": "RE-7-02-03", "typ": "teori", "titel": "Judiskt liv: sabbat, kosher och högtider", "mal": ["RE-7-02.1", "RE-7-02.4"], "status": "planerad" },
+            { "id": "RE-7-02-04", "typ": "ovning", "titel": "Judendomens grunder", "mal": ["RE-7-02.1"], "status": "planerad" },
+            { "id": "RE-7-02-05", "typ": "teori", "titel": "Kristendom: Jesus, nåden och treenigheten", "mal": ["RE-7-02.1"], "status": "planerad" },
+            { "id": "RE-7-02-06", "typ": "teori", "titel": "Kristet liv: gudstjänst, dop och nattvard", "mal": ["RE-7-02.1", "RE-7-02.4"], "status": "planerad" },
+            { "id": "RE-7-02-07", "typ": "ovning", "titel": "Kristendomens grunder", "mal": ["RE-7-02.1"], "status": "planerad" },
+            { "id": "RE-7-02-08", "typ": "teori", "titel": "Islam: en Gud, Koranen och Muhammed", "mal": ["RE-7-02.1"], "status": "planerad" },
+            { "id": "RE-7-02-09", "typ": "teori", "titel": "Muslimskt liv: de fem pelarna", "mal": ["RE-7-02.1", "RE-7-02.4"], "status": "planerad" },
+            { "id": "RE-7-02-10", "typ": "ovning", "titel": "Islams grunder", "mal": ["RE-7-02.1"], "status": "planerad" },
+            { "id": "RE-7-02-11", "typ": "teori", "titel": "Tre religioner sida vid sida", "mal": ["RE-7-02.2"], "status": "planerad" },
+            { "id": "RE-7-02-12", "typ": "ovning", "titel": "Jämför: likheter och skillnader", "mal": ["RE-7-02.2"], "status": "planerad" },
+            { "id": "RE-7-02-13", "typ": "teori", "titel": "Inriktningar: samma religion på olika sätt", "mal": ["RE-7-02.3"], "status": "planerad" },
+            { "id": "RE-7-02-14", "typ": "ovning", "titel": "Samma tro – olika sätt att leva", "mal": ["RE-7-02.3"], "status": "planerad" },
+            { "id": "RE-7-02-15", "typ": "las", "titel": "Tolka en berättelse: Abraham och sonen", "mal": ["RE-7-02.4"], "status": "planerad" },
+            { "id": "RE-7-02-16", "typ": "ovning", "titel": "Symboler och ritualer", "mal": ["RE-7-02.4"], "status": "planerad" },
+            { "id": "RE-7-02-17", "typ": "skriv", "titel": "Jämför två religioner på E-, C- och A-nivå", "mal": ["RE-7-02.2", "RE-7-02.3"], "status": "planerad" },
+            { "id": "RE-7-02-18", "typ": "sammanfattning", "titel": "Sammanfattning: de abrahamitiska religionerna", "mal": ["RE-7-02.1", "RE-7-02.2", "RE-7-02.3", "RE-7-02.4"], "status": "planerad" },
+            { "id": "RE-7-02-19", "typ": "diagnos", "titel": "Diagnos: de abrahamitiska religionerna", "mal": ["RE-7-02.1", "RE-7-02.2", "RE-7-02.3", "RE-7-02.4"], "status": "planerad" },
+            { "id": "RE-7-02-20", "typ": "repetition", "titel": "En gång till: tre religioner, tre urkunder", "mal": ["RE-7-02.1", "RE-7-02.2", "RE-7-02.3", "RE-7-02.4"], "status": "planerad" },
+            { "id": "RE-7-02-21", "typ": "utmaning", "titel": "Jerusalem – en stad, tre heliga platser", "mal": ["RE-7-02.1", "RE-7-02.2", "RE-7-02.3", "RE-7-02.4"], "status": "planerad" }
+          ]
+        },
+        {
+          "id": "RE-7-03",
+          "titel": "Rätt och fel: börja tänka etiskt",
+          "termin": "vt",
+          "veckor": 2,
+          "laroplan": [
+            "RE.7-9.3.1",
+            "RE.7-9.3.2"
+          ],
+          "forkunskaper": [],
+          "mal": [
+            { "id": "RE-7-03.1", "text": "Jag kan förklara skillnaden mellan etik och moral och mellan värderingar, normer och lagar." },
+            { "id": "RE-7-03.2", "text": "Jag kan beskriva grundtanken i pliktetik, konsekvensetik och sinnelagsetik." },
+            { "id": "RE-7-03.3", "text": "Jag kan analysera ett vardagsdilemma med hjälp av modellerna och egna argument." }
+          ],
+          "missuppfattningar": [
+            "Etik är bara vad man tycker – alla svar är lika bra.",
+            "Det som är lagligt är alltid rätt.",
+            "En etisk modell ger ett färdigt svar."
+          ],
+          "blad": [
+            { "id": "RE-7-03-01", "typ": "teori", "titel": "Etik och moral – vad är skillnaden?", "mal": ["RE-7-03.1"], "status": "planerad" },
+            { "id": "RE-7-03-02", "typ": "ovning", "titel": "Värdering, norm eller lag?", "mal": ["RE-7-03.1"], "status": "planerad" },
+            { "id": "RE-7-03-03", "typ": "teori", "titel": "Tre sätt att tänka: plikten, följderna och avsikten", "mal": ["RE-7-03.2"], "status": "planerad" },
+            { "id": "RE-7-03-04", "typ": "ovning", "titel": "Vilken modell använder de?", "mal": ["RE-7-03.2"], "status": "planerad" },
+            { "id": "RE-7-03-05", "typ": "teori", "titel": "Den gyllene regeln i religioner och livsåskådningar", "mal": ["RE-7-03.2", "RE-7-03.3"], "status": "planerad" },
+            { "id": "RE-7-03-06", "typ": "teori", "titel": "Så analyserar du ett dilemma", "mal": ["RE-7-03.3"], "status": "planerad" },
+            { "id": "RE-7-03-07", "typ": "ovning", "titel": "Dilemmakort: vardagen", "mal": ["RE-7-03.3"], "status": "planerad" },
+            { "id": "RE-7-03-08", "typ": "skriv", "titel": "Ta ställning och motivera på E-, C- och A-nivå", "mal": ["RE-7-03.3"], "status": "planerad" },
+            { "id": "RE-7-03-09", "typ": "sammanfattning", "titel": "Sammanfattning: etikens grunder", "mal": ["RE-7-03.1", "RE-7-03.2", "RE-7-03.3"], "status": "planerad" },
+            { "id": "RE-7-03-10", "typ": "diagnos", "titel": "Diagnos: etikens grunder", "mal": ["RE-7-03.1", "RE-7-03.2", "RE-7-03.3"], "status": "planerad" },
+            { "id": "RE-7-03-11", "typ": "repetition", "titel": "En gång till: tre etiska modeller", "mal": ["RE-7-03.1", "RE-7-03.2", "RE-7-03.3"], "status": "planerad" },
+            { "id": "RE-7-03-12", "typ": "utmaning", "titel": "Plånboken på bussen: fyra slut", "mal": ["RE-7-03.1", "RE-7-03.2", "RE-7-03.3"], "status": "planerad" }
+          ]
+        }
+      ]
+    },
+    {
+      "ak": "8",
+      "oversikt": "Året går österut till hinduism och buddhism, följer kristendomens grenar och Sveriges väg från en enda tillåten tro till mångfald, och stannar vid livsfrågorna: vem är jag, vad är meningen, vad händer sedan?",
+      "milstolpar": [
+        "Efter åk 8 kan eleven beskriva centrala tankegångar i hinduism och buddhism och jämföra dem med de abrahamitiska religionerna.",
+        "Efter åk 8 kan eleven redogöra för kristendomens tre huvudinriktningar och för hur kristendomens roll i Sverige har förändrats.",
+        "Efter åk 8 kan eleven tolka symboler, ritualer och berättelser och förklara att de kan betyda olika saker för olika troende.",
+        "Efter åk 8 kan eleven resonera om livsfrågor utifrån olika religioners och livsåskådningars svar."
+      ],
+      "enheter": [
+        {
+          "id": "RE-8-01",
+          "titel": "Hinduism och buddhism",
+          "termin": "ht",
+          "veckor": 3,
+          "laroplan": [
+            "RE.7-9.1.2",
+            "RE.7-9.1.3",
+            "RE.7-9.1.4",
+            "RE.7-9.1.5"
+          ],
+          "forkunskaper": [
+            "RE-7-02"
+          ],
+          "mal": [
+            { "id": "RE-8-01.1", "text": "Jag kan beskriva centrala tankegångar i hinduismen: återfödelse, karma, dharma, moksha och gudsbilder." },
+            { "id": "RE-8-01.2", "text": "Jag kan beskriva centrala tankegångar i buddhismen: de fyra ädla sanningarna, den åttafaldiga vägen och nirvana." },
+            { "id": "RE-8-01.3", "text": "Jag kan jämföra hinduism och buddhism med varandra och med judendom, kristendom och islam." },
+            { "id": "RE-8-01.4", "text": "Jag kan beskriva inriktningar och tolka symboler, ritualer och berättelser i de två religionerna." }
+          ],
+          "missuppfattningar": [
+            "Buddha är en gud.",
+            "Karma är ett straff eller ett öde som inte går att ändra.",
+            "Nirvana är ett slags himmel.",
+            "Kastsystemet och hinduismen är samma sak."
+          ],
+          "blad": [
+            { "id": "RE-8-01-01", "typ": "teori", "titel": "Indien – två religioners vagga", "mal": ["RE-8-01.1", "RE-8-01.2"], "status": "planerad" },
+            { "id": "RE-8-01-02", "typ": "teori", "titel": "Hinduism: kretsloppet och vägen ut", "mal": ["RE-8-01.1"], "status": "planerad" },
+            { "id": "RE-8-01-03", "typ": "teori", "titel": "En gud eller många?", "mal": ["RE-8-01.1"], "status": "planerad" },
+            { "id": "RE-8-01-04", "typ": "teori", "titel": "Hinduiskt liv: puja, högtider och livets skeden", "mal": ["RE-8-01.1", "RE-8-01.4"], "status": "planerad" },
+            { "id": "RE-8-01-05", "typ": "ovning", "titel": "Hinduismens grunder", "mal": ["RE-8-01.1"], "status": "planerad" },
+            { "id": "RE-8-01-06", "typ": "teori", "titel": "Buddha och de fyra ädla sanningarna", "mal": ["RE-8-01.2"], "status": "planerad" },
+            { "id": "RE-8-01-07", "typ": "teori", "titel": "Den åttafaldiga vägen och nirvana", "mal": ["RE-8-01.2"], "status": "planerad" },
+            { "id": "RE-8-01-08", "typ": "teori", "titel": "Buddhistiskt liv: meditation, munkar och lekfolk", "mal": ["RE-8-01.2", "RE-8-01.4"], "status": "planerad" },
+            { "id": "RE-8-01-09", "typ": "ovning", "titel": "Buddhismens grunder", "mal": ["RE-8-01.2"], "status": "planerad" },
+            { "id": "RE-8-01-10", "typ": "teori", "titel": "Inriktningar: theravada, mahayana och hinduismens många vägar", "mal": ["RE-8-01.4"], "status": "planerad" },
+            { "id": "RE-8-01-11", "typ": "teori", "titel": "Cirkel och linje: två sätt att se på tiden", "mal": ["RE-8-01.3"], "status": "planerad" },
+            { "id": "RE-8-01-12", "typ": "ovning", "titel": "Jämför fem världsreligioner", "mal": ["RE-8-01.3"], "status": "planerad" },
+            { "id": "RE-8-01-13", "typ": "las", "titel": "Tolka en berättelse: de fyra mötena", "mal": ["RE-8-01.4"], "status": "planerad" },
+            { "id": "RE-8-01-14", "typ": "ovning", "titel": "Symboler: hjulet, lotusen och om-tecknet", "mal": ["RE-8-01.4"], "status": "planerad" },
+            { "id": "RE-8-01-15", "typ": "skriv", "titel": "Jämför synen på livet och döden på E-, C- och A-nivå", "mal": ["RE-8-01.3"], "status": "planerad" },
+            { "id": "RE-8-01-16", "typ": "sammanfattning", "titel": "Sammanfattning: hinduism och buddhism", "mal": ["RE-8-01.1", "RE-8-01.2", "RE-8-01.3", "RE-8-01.4"], "status": "planerad" },
+            { "id": "RE-8-01-17", "typ": "diagnos", "titel": "Diagnos: hinduism och buddhism", "mal": ["RE-8-01.1", "RE-8-01.2", "RE-8-01.3", "RE-8-01.4"], "status": "planerad" },
+            { "id": "RE-8-01-18", "typ": "repetition", "titel": "En gång till: karma, dharma och den åttafaldiga vägen", "mal": ["RE-8-01.1", "RE-8-01.2", "RE-8-01.3", "RE-8-01.4"], "status": "planerad" },
+            { "id": "RE-8-01-19", "typ": "utmaning", "titel": "Samma ord, olika mening: karma i vardagsspråk och i religionen", "mal": ["RE-8-01.1", "RE-8-01.2", "RE-8-01.3", "RE-8-01.4"], "status": "planerad" }
+          ]
+        },
+        {
+          "id": "RE-8-02",
+          "titel": "Kristendomens grenar och Sverige: från enhetskyrka till mångfald",
+          "termin": "vt",
+          "veckor": 3,
+          "laroplan": [
+            "RE.7-9.1.3",
+            "RE.7-9.2.2",
+            "RE.7-9.1.4"
+          ],
+          "forkunskaper": [
+            "RE-7-02"
+          ],
+          "mal": [
+            { "id": "RE-8-02.1", "text": "Jag kan beskriva kristendomens tre huvudinriktningar: katolska, ortodoxa och protestantiska kyrkor." },
+            { "id": "RE-8-02.2", "text": "Jag kan förklara hur Sverige blev kristet och sedan lutherskt och vad enhetskyrkan innebar." },
+            { "id": "RE-8-02.3", "text": "Jag kan förklara hur väckelse, frikyrkor, religionsfrihet och invandring ledde till dagens mångfald." },
+            { "id": "RE-8-02.4", "text": "Jag kan ge exempel på spår av kristendomen i dagens Sverige och tolka dem." }
+          ],
+          "missuppfattningar": [
+            "Katoliker är inte kristna.",
+            "Sverige har alltid haft religionsfrihet.",
+            "Svenska kyrkan är fortfarande statskyrka.",
+            "I ett sekulariserat land har kristendomen ingen betydelse längre."
+          ],
+          "blad": [
+            { "id": "RE-8-02-01", "typ": "teori", "titel": "En tro – tre grenar", "mal": ["RE-8-02.1"], "status": "planerad" },
+            { "id": "RE-8-02-02", "typ": "teori", "titel": "Katolskt, ortodoxt, protestantiskt: vad skiljer?", "mal": ["RE-8-02.1"], "status": "planerad" },
+            { "id": "RE-8-02-03", "typ": "ovning", "titel": "Kristendomens tre grenar", "mal": ["RE-8-02.1"], "status": "planerad" },
+            { "id": "RE-8-02-04", "typ": "teori", "titel": "Från asatro till katolskt Sverige", "mal": ["RE-8-02.2"], "status": "planerad" },
+            { "id": "RE-8-02-05", "typ": "teori", "titel": "Reformationen: Luther och Gustav Vasa", "mal": ["RE-8-02.2"], "status": "planerad" },
+            { "id": "RE-8-02-06", "typ": "teori", "titel": "Enhetskyrkan: en kung, ett folk, en tro", "mal": ["RE-8-02.2"], "status": "planerad" },
+            { "id": "RE-8-02-07", "typ": "ovning", "titel": "Makten och tron", "mal": ["RE-8-02.2"], "status": "planerad" },
+            { "id": "RE-8-02-08", "typ": "teori", "titel": "Väckelsen och frikyrkorna", "mal": ["RE-8-02.3"], "status": "planerad" },
+            { "id": "RE-8-02-09", "typ": "teori", "titel": "Religionsfrihet 1951 och kyrkan skild från staten 2000", "mal": ["RE-8-02.3"], "status": "planerad" },
+            { "id": "RE-8-02-10", "typ": "teori", "titel": "Mångfaldens Sverige i dag", "mal": ["RE-8-02.3"], "status": "planerad" },
+            { "id": "RE-8-02-11", "typ": "ovning", "titel": "Från enhet till mångfald: tidslinjen", "mal": ["RE-8-02.3"], "status": "planerad" },
+            { "id": "RE-8-02-12", "typ": "teori", "titel": "Spåren: kalendern, namnen och kyrkorummet", "mal": ["RE-8-02.4"], "status": "planerad" },
+            { "id": "RE-8-02-13", "typ": "ovning", "titel": "Tolka ett kyrkorum", "mal": ["RE-8-02.4"], "status": "planerad" },
+            { "id": "RE-8-02-14", "typ": "skriv", "titel": "Hur har kristendomens roll förändrats? Resonera på E-, C- och A-nivå", "mal": ["RE-8-02.2", "RE-8-02.3", "RE-8-02.4"], "status": "planerad" },
+            { "id": "RE-8-02-15", "typ": "sammanfattning", "titel": "Sammanfattning: kristendomen i Sverige", "mal": ["RE-8-02.1", "RE-8-02.2", "RE-8-02.3", "RE-8-02.4"], "status": "planerad" },
+            { "id": "RE-8-02-16", "typ": "diagnos", "titel": "Diagnos: kristendomen i Sverige", "mal": ["RE-8-02.1", "RE-8-02.2", "RE-8-02.3", "RE-8-02.4"], "status": "planerad" },
+            { "id": "RE-8-02-17", "typ": "repetition", "titel": "En gång till: grenarna och tidslinjen", "mal": ["RE-8-02.1", "RE-8-02.2", "RE-8-02.3", "RE-8-02.4"], "status": "planerad" },
+            { "id": "RE-8-02-18", "typ": "utmaning", "titel": "Husförhörsboken: vad berättar en kyrkbok?", "mal": ["RE-8-02.1", "RE-8-02.2", "RE-8-02.3", "RE-8-02.4"], "status": "planerad" }
+          ]
+        },
+        {
+          "id": "RE-8-03",
+          "titel": "Livsfrågor: vem är jag och vad är meningen?",
+          "termin": "vt",
+          "veckor": 2,
+          "laroplan": [
+            "RE.7-9.3.3",
+            "RE.7-9.1.1"
+          ],
+          "forkunskaper": [],
+          "mal": [
+            { "id": "RE-8-03.1", "text": "Jag kan förklara vad en livsfråga är och varför den saknar facit." },
+            { "id": "RE-8-03.2", "text": "Jag kan resonera om vad som formar en människas identitet och hur religion och livsåskådning kan spela in." },
+            { "id": "RE-8-03.3", "text": "Jag kan jämföra hur religioner och andra livsåskådningar svarar på frågor om kärlek, lidande, döden och meningen med livet." }
+          ],
+          "missuppfattningar": [
+            "Livsfrågor är bara till för religiösa.",
+            "Identiteten är färdig och består av en enda sak.",
+            "En religion har ett enda svar på varje livsfråga."
+          ],
+          "blad": [
+            { "id": "RE-8-03-01", "typ": "teori", "titel": "Frågor utan facit", "mal": ["RE-8-03.1"], "status": "planerad" },
+            { "id": "RE-8-03-02", "typ": "ovning", "titel": "Livsfråga eller faktafråga?", "mal": ["RE-8-03.1"], "status": "planerad" },
+            { "id": "RE-8-03-03", "typ": "teori", "titel": "Vem är jag? Identitetens många delar", "mal": ["RE-8-03.2"], "status": "planerad" },
+            { "id": "RE-8-03-04", "typ": "ovning", "titel": "Identitetskartan för en påhittad person", "mal": ["RE-8-03.2"], "status": "planerad" },
+            { "id": "RE-8-03-05", "typ": "teori", "titel": "Meningen med livet: fem svar", "mal": ["RE-8-03.3"], "status": "planerad" },
+            { "id": "RE-8-03-06", "typ": "teori", "titel": "Vad händer när vi dör?", "mal": ["RE-8-03.3"], "status": "planerad" },
+            { "id": "RE-8-03-07", "typ": "teori", "titel": "Kärlek och sexualitet: olika synsätt", "mal": ["RE-8-03.3"], "status": "planerad" },
+            { "id": "RE-8-03-08", "typ": "ovning", "titel": "Jämför svaren", "mal": ["RE-8-03.3"], "status": "planerad" },
+            { "id": "RE-8-03-09", "typ": "las", "titel": "Tre röster om lidandet", "mal": ["RE-8-03.3"], "status": "planerad" },
+            { "id": "RE-8-03-10", "typ": "skriv", "titel": "Skriv om en livsfråga – utan att lämna ut dig själv", "mal": ["RE-8-03.1", "RE-8-03.3"], "status": "planerad" },
+            { "id": "RE-8-03-11", "typ": "sammanfattning", "titel": "Sammanfattning: livsfrågor", "mal": ["RE-8-03.1", "RE-8-03.2", "RE-8-03.3"], "status": "planerad" },
+            { "id": "RE-8-03-12", "typ": "diagnos", "titel": "Diagnos: livsfrågor", "mal": ["RE-8-03.1", "RE-8-03.2", "RE-8-03.3"], "status": "planerad" },
+            { "id": "RE-8-03-13", "typ": "repetition", "titel": "En gång till: livsfrågor och svar", "mal": ["RE-8-03.1", "RE-8-03.2", "RE-8-03.3"], "status": "planerad" },
+            { "id": "RE-8-03-14", "typ": "utmaning", "titel": "Brev till en filosof", "mal": ["RE-8-03.1", "RE-8-03.2", "RE-8-03.3"], "status": "planerad" }
+          ]
+        }
+      ]
+    },
+    {
+      "ak": "9",
+      "oversikt": "Året handlar om religionens plats i ett modernt samhälle: livsåskådningar utan gud, sekularisering, mediebilder, konflikter och samförstånd – och om att kunna resonera med etiska modeller och jämföra religionerna på djupet.",
+      "milstolpar": [
+        "I slutet av åk 9 visar eleven kunskaper om religioner och andra livsåskådningar och för resonemang om likheter och skillnader i centrala tankegångar och religiösa praktiker mellan och inom olika religioner (bedöms i slutet av åk 9).",
+        "Eleven för resonemang om vad religion och livsåskådning kan betyda för människor (bedöms i slutet av åk 9).",
+        "Eleven för resonemang om frågor som rör relationen mellan religion och samhälle, till exempel sekularisering, religionsfrihet och mediebilder (bedöms i slutet av åk 9).",
+        "Eleven för resonemang om etik, moraliska frågor och livsfrågor med hjälp av etiska modeller, religiösa tolkningar och egna argument (bedöms i slutet av åk 9).",
+        "Skrivuppgifterna visar stegen mellan enkla (E), utvecklade (C) och välutvecklade (A) resonemang med en checklista per nivå."
+      ],
+      "enheter": [
+        {
+          "id": "RE-9-01",
+          "titel": "Livet utan gud? Sekulära livsåskådningar och sekularisering",
+          "termin": "ht",
+          "veckor": 2,
+          "laroplan": [
+            "RE.7-9.1.6",
+            "RE.7-9.2.2"
+          ],
+          "forkunskaper": [
+            "RE-8-02"
+          ],
+          "mal": [
+            { "id": "RE-9-01.1", "text": "Jag kan förklara begreppen ateism, agnosticism och sekulär humanism." },
+            { "id": "RE-9-01.2", "text": "Jag kan beskriva andra livshållningar, till exempel existentialism och privatreligiositet." },
+            { "id": "RE-9-01.3", "text": "Jag kan förklara vad sekularisering är och jämföra religionens betydelse i Sverige med andra delar av världen." }
+          ],
+          "missuppfattningar": [
+            "Ateism är en religion, och ateister saknar moral.",
+            "Sekulär betyder religionsfientlig.",
+            "Sekularisering betyder att religionen försvinner.",
+            "I Sverige tror ingen på något."
+          ],
+          "blad": [
+            { "id": "RE-9-01-01", "typ": "teori", "titel": "Kan man leva gott utan gud?", "mal": ["RE-9-01.1"], "status": "planerad" },
+            { "id": "RE-9-01-02", "typ": "teori", "titel": "Ateism, agnosticism och humanism", "mal": ["RE-9-01.1"], "status": "planerad" },
+            { "id": "RE-9-01-03", "typ": "ovning", "titel": "Vem tänker hur?", "mal": ["RE-9-01.1"], "status": "planerad" },
+            { "id": "RE-9-01-04", "typ": "teori", "titel": "Existentialism, naturen och \"något finns det nog\"", "mal": ["RE-9-01.2"], "status": "planerad" },
+            { "id": "RE-9-01-05", "typ": "ovning", "titel": "Livshållningar i vardagen", "mal": ["RE-9-01.2"], "status": "planerad" },
+            { "id": "RE-9-01-06", "typ": "teori", "titel": "Sekularisering: vad hände med religionen?", "mal": ["RE-9-01.3"], "status": "planerad" },
+            { "id": "RE-9-01-07", "typ": "teori", "titel": "Sverige och världen: hur ovanliga är vi?", "mal": ["RE-9-01.3"], "status": "planerad" },
+            { "id": "RE-9-01-08", "typ": "ovning", "titel": "Läs kartan över tro", "mal": ["RE-9-01.3"], "status": "planerad" },
+            { "id": "RE-9-01-09", "typ": "ovning", "titel": "Debattkort: religion i det offentliga rummet", "mal": ["RE-9-01.3"], "status": "planerad" },
+            { "id": "RE-9-01-10", "typ": "skriv", "titel": "Jämför en religiös och en sekulär livsåskådning på E-, C- och A-nivå", "mal": ["RE-9-01.1", "RE-9-01.3"], "status": "planerad" },
+            { "id": "RE-9-01-11", "typ": "sammanfattning", "titel": "Sammanfattning: sekulära livsåskådningar", "mal": ["RE-9-01.1", "RE-9-01.2", "RE-9-01.3"], "status": "planerad" },
+            { "id": "RE-9-01-12", "typ": "diagnos", "titel": "Diagnos: sekulära livsåskådningar", "mal": ["RE-9-01.1", "RE-9-01.2", "RE-9-01.3"], "status": "planerad" },
+            { "id": "RE-9-01-13", "typ": "repetition", "titel": "En gång till: sekulära ord och begrepp", "mal": ["RE-9-01.1", "RE-9-01.2", "RE-9-01.3"], "status": "planerad" },
+            { "id": "RE-9-01-14", "typ": "utmaning", "titel": "Ceremonier utan gud: namngivning, konfirmation och begravning", "mal": ["RE-9-01.1", "RE-9-01.2", "RE-9-01.3"], "status": "planerad" }
+          ]
+        },
+        {
+          "id": "RE-9-02",
+          "titel": "Religion i samhället: medier, konflikter och samförstånd",
+          "termin": "ht",
+          "veckor": 2,
+          "laroplan": [
+            "RE.7-9.2.1",
+            "RE.7-9.2.3",
+            "RE.7-9.2.2"
+          ],
+          "forkunskaper": [
+            "RE-9-01"
+          ],
+          "mal": [
+            { "id": "RE-9-02.1", "text": "Jag kan granska hur religion och religiösa människor framställs i medier och hur det kan påverka." },
+            { "id": "RE-9-02.2", "text": "Jag kan förklara vad religionsfrihet innebär och var dess gränser går." },
+            { "id": "RE-9-02.3", "text": "Jag kan redogöra för konflikter och samförstånd mellan religiösa och sekulära synsätt, till exempel om sexualitet och könsroller." },
+            { "id": "RE-9-02.4", "text": "Jag kan förklara hur religion kan användas både i konflikter och i fredsarbete." }
+          ],
+          "missuppfattningar": [
+            "Religionsfrihet gäller bara rätten att tro, inte rätten att slippa.",
+            "Religion är orsaken till de flesta krig.",
+            "Alla troende i en religion har samma syn på sexualitet och könsroller.",
+            "Medierna visar religion som den är."
+          ],
+          "blad": [
+            { "id": "RE-9-02-01", "typ": "teori", "titel": "Bilden av religion i medierna", "mal": ["RE-9-02.1"], "status": "planerad" },
+            { "id": "RE-9-02-02", "typ": "ovning", "titel": "Granska rubrikerna", "mal": ["RE-9-02.1"], "status": "planerad" },
+            { "id": "RE-9-02-03", "typ": "teori", "titel": "Religionsfrihet: rätten att tro och rätten att slippa", "mal": ["RE-9-02.2"], "status": "planerad" },
+            { "id": "RE-9-02-04", "typ": "ovning", "titel": "Var går gränsen? Fem fall", "mal": ["RE-9-02.2"], "status": "planerad" },
+            { "id": "RE-9-02-05", "typ": "teori", "titel": "Kvinnor, män och ledarskap i religionerna", "mal": ["RE-9-02.3"], "status": "planerad" },
+            { "id": "RE-9-02-06", "typ": "teori", "titel": "Religion och sexualitet: olika tolkningar", "mal": ["RE-9-02.3"], "status": "planerad" },
+            { "id": "RE-9-02-07", "typ": "ovning", "titel": "Samma religion, olika svar", "mal": ["RE-9-02.3"], "status": "planerad" },
+            { "id": "RE-9-02-08", "typ": "teori", "titel": "Religion i konflikt – och i fredsarbete", "mal": ["RE-9-02.4"], "status": "planerad" },
+            { "id": "RE-9-02-09", "typ": "ovning", "titel": "Orsak eller förklädnad?", "mal": ["RE-9-02.4"], "status": "planerad" },
+            { "id": "RE-9-02-10", "typ": "teori", "titel": "Dialog: när synsätt möts", "mal": ["RE-9-02.3", "RE-9-02.4"], "status": "planerad" },
+            { "id": "RE-9-02-11", "typ": "skriv", "titel": "Granska en mediebild av religion på E-, C- och A-nivå", "mal": ["RE-9-02.1"], "status": "planerad" },
+            { "id": "RE-9-02-12", "typ": "sammanfattning", "titel": "Sammanfattning: religion och samhälle", "mal": ["RE-9-02.1", "RE-9-02.2", "RE-9-02.3", "RE-9-02.4"], "status": "planerad" },
+            { "id": "RE-9-02-13", "typ": "diagnos", "titel": "Diagnos: religion och samhälle", "mal": ["RE-9-02.1", "RE-9-02.2", "RE-9-02.3", "RE-9-02.4"], "status": "planerad" },
+            { "id": "RE-9-02-14", "typ": "repetition", "titel": "En gång till: religionsfrihet och mediebilder", "mal": ["RE-9-02.1", "RE-9-02.2", "RE-9-02.3", "RE-9-02.4"], "status": "planerad" },
+            { "id": "RE-9-02-15", "typ": "utmaning", "titel": "Skolans matsal, bönerum och lucia: tre fall att lösa", "mal": ["RE-9-02.1", "RE-9-02.2", "RE-9-02.3", "RE-9-02.4"], "status": "planerad" }
+          ]
+        },
+        {
+          "id": "RE-9-03",
+          "titel": "Etikens modeller och de svåra frågorna",
+          "termin": "vt",
+          "veckor": 2,
+          "laroplan": [
+            "RE.7-9.3.1",
+            "RE.7-9.3.2"
+          ],
+          "forkunskaper": [
+            "RE-7-03"
+          ],
+          "mal": [
+            { "id": "RE-9-03.1", "text": "Jag kan förklara och jämföra pliktetik, konsekvensetik, dygdetik och sinnelagsetik." },
+            { "id": "RE-9-03.2", "text": "Jag kan pröva modellerna mot varandra och se deras styrkor och svagheter." },
+            { "id": "RE-9-03.3", "text": "Jag kan analysera frågor om frihet, rättvisa och solidaritet med modeller, religiösa tolkningar och egna argument." }
+          ],
+          "missuppfattningar": [
+            "Konsekvensetik betyder att ändamålet alltid helgar medlen.",
+            "Pliktetik är att lyda order.",
+            "Den som argumenterar bäst har rätt."
+          ],
+          "blad": [
+            { "id": "RE-9-03-01", "typ": "teori", "titel": "Fyra modeller på en sida", "mal": ["RE-9-03.1"], "status": "planerad" },
+            { "id": "RE-9-03-02", "typ": "ovning", "titel": "Känn igen modellen", "mal": ["RE-9-03.1"], "status": "planerad" },
+            { "id": "RE-9-03-03", "typ": "teori", "titel": "Spårvagnen: när modellerna krockar", "mal": ["RE-9-03.2"], "status": "planerad" },
+            { "id": "RE-9-03-04", "typ": "ovning", "titel": "Styrkor och svagheter", "mal": ["RE-9-03.2"], "status": "planerad" },
+            { "id": "RE-9-03-05", "typ": "teori", "titel": "Rättvisa: lika, efter behov eller efter prestation?", "mal": ["RE-9-03.3"], "status": "planerad" },
+            { "id": "RE-9-03-06", "typ": "teori", "titel": "Frihet och ansvar", "mal": ["RE-9-03.3"], "status": "planerad" },
+            { "id": "RE-9-03-07", "typ": "teori", "titel": "Solidaritet: hur långt sträcker sig vårt ansvar?", "mal": ["RE-9-03.3"], "status": "planerad" },
+            { "id": "RE-9-03-08", "typ": "ovning", "titel": "Dilemmakort: de svåra frågorna", "mal": ["RE-9-03.3"], "status": "planerad" },
+            { "id": "RE-9-03-09", "typ": "teori", "titel": "Vad säger religionerna? Etik i fem traditioner", "mal": ["RE-9-03.3"], "status": "planerad" },
+            { "id": "RE-9-03-10", "typ": "skriv", "titel": "Etisk analys på E-, C- och A-nivå", "mal": ["RE-9-03.2", "RE-9-03.3"], "status": "planerad" },
+            { "id": "RE-9-03-11", "typ": "sammanfattning", "titel": "Sammanfattning: etiska modeller", "mal": ["RE-9-03.1", "RE-9-03.2", "RE-9-03.3"], "status": "planerad" },
+            { "id": "RE-9-03-12", "typ": "diagnos", "titel": "Diagnos: etiska modeller", "mal": ["RE-9-03.1", "RE-9-03.2", "RE-9-03.3"], "status": "planerad" },
+            { "id": "RE-9-03-13", "typ": "repetition", "titel": "En gång till: fyra modeller", "mal": ["RE-9-03.1", "RE-9-03.2", "RE-9-03.3"], "status": "planerad" },
+            { "id": "RE-9-03-14", "typ": "utmaning", "titel": "Den självkörande bilen", "mal": ["RE-9-03.1", "RE-9-03.2", "RE-9-03.3"], "status": "planerad" }
+          ]
+        },
+        {
+          "id": "RE-9-04",
+          "titel": "Världsreligionerna på djupet: jämför, tolka, resonera",
+          "termin": "vt",
+          "veckor": 2,
+          "laroplan": [
+            "RE.7-9.1.2",
+            "RE.7-9.1.3",
+            "RE.7-9.1.4",
+            "RE.7-9.3.3"
+          ],
+          "forkunskaper": [
+            "RE-7-02",
+            "RE-8-01"
+          ],
+          "mal": [
+            { "id": "RE-9-04.1", "text": "Jag kan jämföra centrala tankegångar i de fem världsreligionerna." },
+            { "id": "RE-9-04.2", "text": "Jag kan förklara skillnader inom en religion: mellan inriktningar, mellan länder och mellan individer." },
+            { "id": "RE-9-04.3", "text": "Jag kan tolka texter ur urkunder och förklara att samma text kan läsas på flera sätt." },
+            { "id": "RE-9-04.4", "text": "Jag kan resonera om hur religionerna svarar på livsfrågor om identitet och mening." }
+          ],
+          "missuppfattningar": [
+            "En urkund kan bara läsas bokstavligt.",
+            "Skillnaderna mellan religioner är alltid större än skillnaderna inom dem.",
+            "Att jämföra religioner är att rangordna dem."
+          ],
+          "blad": [
+            { "id": "RE-9-04-01", "typ": "teori", "titel": "Fem religioner – en jämförelse", "mal": ["RE-9-04.1"], "status": "planerad" },
+            { "id": "RE-9-04-02", "typ": "ovning", "titel": "Jämförelsetabellen", "mal": ["RE-9-04.1"], "status": "planerad" },
+            { "id": "RE-9-04-03", "typ": "teori", "titel": "Mångfalden inuti: levd religion", "mal": ["RE-9-04.2"], "status": "planerad" },
+            { "id": "RE-9-04-04", "typ": "ovning", "titel": "Tre troende, en religion", "mal": ["RE-9-04.2"], "status": "planerad" },
+            { "id": "RE-9-04-05", "typ": "teori", "titel": "Att tolka en urkund: bokstavligt, historiskt, symboliskt", "mal": ["RE-9-04.3"], "status": "planerad" },
+            { "id": "RE-9-04-06", "typ": "las", "titel": "Tolka texter ur tre urkunder", "mal": ["RE-9-04.3"], "status": "planerad" },
+            { "id": "RE-9-04-07", "typ": "ovning", "titel": "Tolkningsverkstad", "mal": ["RE-9-04.3"], "status": "planerad" },
+            { "id": "RE-9-04-08", "typ": "teori", "titel": "Frälsning, befrielse, mening: vart är människan på väg?", "mal": ["RE-9-04.4"], "status": "planerad" },
+            { "id": "RE-9-04-09", "typ": "ovning", "titel": "Begreppskarta: religionerna", "mal": ["RE-9-04.1", "RE-9-04.4"], "status": "planerad" },
+            { "id": "RE-9-04-10", "typ": "skriv", "titel": "Slutuppgift åk 9: likheter och skillnader på E-, C- och A-nivå", "mal": ["RE-9-04.1", "RE-9-04.2"], "status": "planerad" },
+            { "id": "RE-9-04-11", "typ": "sammanfattning", "titel": "Sammanfattning: religionerna i jämförelse", "mal": ["RE-9-04.1", "RE-9-04.2", "RE-9-04.3", "RE-9-04.4"], "status": "planerad" },
+            { "id": "RE-9-04-12", "typ": "diagnos", "titel": "Diagnos: religionerna i jämförelse", "mal": ["RE-9-04.1", "RE-9-04.2", "RE-9-04.3", "RE-9-04.4"], "status": "planerad" },
+            { "id": "RE-9-04-13", "typ": "repetition", "titel": "En gång till: de fem religionerna", "mal": ["RE-9-04.1", "RE-9-04.2", "RE-9-04.3", "RE-9-04.4"], "status": "planerad" },
+            { "id": "RE-9-04-14", "typ": "utmaning", "titel": "Samma fråga till fem traditioner", "mal": ["RE-9-04.1", "RE-9-04.2", "RE-9-04.3", "RE-9-04.4"], "status": "planerad" }
+          ]
+        }
+      ]
+    }
+  ]
+}
