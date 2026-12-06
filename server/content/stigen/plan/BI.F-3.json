@@ -406,19 +406,19 @@
             "Grodynglet är en fisk som byts mot en groda."
           ],
           "blad": [
-            { "id": "BI-2-04-01", "typ": "teori", "titel": "Växtens delar och deras jobb", "mal": ["BI-2-04.1"], "status": "planerad" },
-            { "id": "BI-2-04-02", "typ": "ovning", "titel": "Rot, stjälk, blad, blomma", "mal": ["BI-2-04.1"], "status": "planerad" },
-            { "id": "BI-2-04-03", "typ": "teori", "titel": "Från frö till frö", "mal": ["BI-2-04.2"], "status": "planerad" },
-            { "id": "BI-2-04-04", "typ": "laboration", "titel": "Vad behöver ett frö för att gro?", "mal": ["BI-2-04.2","BI-2-04.4"], "status": "planerad" },
-            { "id": "BI-2-04-05", "typ": "teori", "titel": "Bin och blommor hjälps åt", "mal": ["BI-2-04.2"], "status": "planerad" },
-            { "id": "BI-2-04-06", "typ": "ovning", "titel": "Livets hjul: växten", "mal": ["BI-2-04.2"], "status": "planerad" },
-            { "id": "BI-2-04-07", "typ": "teori", "titel": "Från ägg till groda", "mal": ["BI-2-04.3"], "status": "planerad" },
-            { "id": "BI-2-04-08", "typ": "ovning", "titel": "Grodans liv", "mal": ["BI-2-04.3"], "status": "planerad" },
-            { "id": "BI-2-04-09", "typ": "laboration", "titel": "Stjälken dricker färg", "mal": ["BI-2-04.1","BI-2-04.4"], "status": "planerad" },
-            { "id": "BI-2-04-10", "typ": "sammanfattning", "titel": "Sammanfattning: livscykler", "mal": ["BI-2-04.1","BI-2-04.2","BI-2-04.3","BI-2-04.4"], "status": "planerad" },
-            { "id": "BI-2-04-11", "typ": "diagnos", "titel": "Diagnos: livscykler", "mal": ["BI-2-04.1","BI-2-04.2","BI-2-04.3","BI-2-04.4"], "status": "planerad" },
-            { "id": "BI-2-04-12", "typ": "repetition", "titel": "En gång till: växtens delar och livets hjul", "mal": ["BI-2-04.1","BI-2-04.2","BI-2-04.3","BI-2-04.4"], "status": "planerad" },
-            { "id": "BI-2-04-13", "typ": "utmaning", "titel": "Utmaning: maskrosens resa", "mal": ["BI-2-04.1","BI-2-04.2","BI-2-04.3","BI-2-04.4"], "status": "planerad" }
+            { "id": "BI-2-04-01", "typ": "teori", "titel": "Växtens delar och deras jobb", "mal": ["BI-2-04.1"], "status": "utkast" },
+            { "id": "BI-2-04-02", "typ": "ovning", "titel": "Rot, stjälk, blad, blomma", "mal": ["BI-2-04.1"], "status": "utkast" },
+            { "id": "BI-2-04-03", "typ": "teori", "titel": "Från frö till frö", "mal": ["BI-2-04.2"], "status": "utkast" },
+            { "id": "BI-2-04-04", "typ": "laboration", "titel": "Vad behöver ett frö för att gro?", "mal": ["BI-2-04.2","BI-2-04.4"], "status": "utkast" },
+            { "id": "BI-2-04-05", "typ": "teori", "titel": "Bin och blommor hjälps åt", "mal": ["BI-2-04.2"], "status": "utkast" },
+            { "id": "BI-2-04-06", "typ": "ovning", "titel": "Livets hjul: växten", "mal": ["BI-2-04.2"], "status": "utkast" },
+            { "id": "BI-2-04-07", "typ": "teori", "titel": "Från ägg till groda", "mal": ["BI-2-04.3"], "status": "utkast" },
+            { "id": "BI-2-04-08", "typ": "ovning", "titel": "Grodans liv", "mal": ["BI-2-04.3"], "status": "utkast" },
+            { "id": "BI-2-04-09", "typ": "laboration", "titel": "Stjälken dricker färg", "mal": ["BI-2-04.1","BI-2-04.4"], "status": "utkast" },
+            { "id": "BI-2-04-10", "typ": "sammanfattning", "titel": "Sammanfattning: livscykler", "mal": ["BI-2-04.1","BI-2-04.2","BI-2-04.3","BI-2-04.4"], "status": "utkast" },
+            { "id": "BI-2-04-11", "typ": "diagnos", "titel": "Diagnos: livscykler", "mal": ["BI-2-04.1","BI-2-04.2","BI-2-04.3","BI-2-04.4"], "status": "utkast" },
+            { "id": "BI-2-04-12", "typ": "repetition", "titel": "En gång till: växtens delar och livets hjul", "mal": ["BI-2-04.1","BI-2-04.2","BI-2-04.3","BI-2-04.4"], "status": "utkast" },
+            { "id": "BI-2-04-13", "typ": "utmaning", "titel": "Utmaning: maskrosens resa", "mal": ["BI-2-04.1","BI-2-04.2","BI-2-04.3","BI-2-04.4"], "status": "utkast" }
           ] }
       ] },
     { "ak": "3",
