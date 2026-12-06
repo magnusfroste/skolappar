@@ -70,20 +70,20 @@
       "Barn kan inte påverka något förrän de får rösta."
      ],
      "blad": [
-      { "id": "SH-4-02-01", "typ": "teori", "titel": "Folket styr", "mal": ["SH-4-02.1"], "status": "planerad" },
-      { "id": "SH-4-02-02", "typ": "ovning", "titel": "Demokrati eller diktatur?", "mal": ["SH-4-02.1"], "status": "planerad" },
-      { "id": "SH-4-02-03", "typ": "teori", "titel": "Direkt eller genom ombud?", "mal": ["SH-4-02.2"], "status": "planerad" },
-      { "id": "SH-4-02-04", "typ": "ovning", "titel": "Två sätt att bestämma", "mal": ["SH-4-02.2"], "status": "planerad" },
-      { "id": "SH-4-02-05", "typ": "teori", "titel": "Elevrådet", "mal": ["SH-4-02.3"], "status": "planerad" },
-      { "id": "SH-4-02-06", "typ": "teori", "titel": "Kommunen bestämmer nära dig", "mal": ["SH-4-02.3"], "status": "planerad" },
-      { "id": "SH-4-02-07", "typ": "ovning", "titel": "Vem bestämmer vad?", "mal": ["SH-4-02.3"], "status": "planerad" },
-      { "id": "SH-4-02-08", "typ": "teori", "titel": "Så kan du påverka", "mal": ["SH-4-02.4"], "status": "planerad" },
-      { "id": "SH-4-02-09", "typ": "ovning", "titel": "Välj rätt väg", "mal": ["SH-4-02.4"], "status": "planerad" },
-      { "id": "SH-4-02-10", "typ": "skriv", "titel": "Skriv ett förslag till kommunen eller rektorn", "mal": ["SH-4-02.4"], "status": "planerad" },
-      { "id": "SH-4-02-11", "typ": "sammanfattning", "titel": "Sammanfattning: Demokrati – att bestämma tillsammans", "mal": ["SH-4-02.1", "SH-4-02.2", "SH-4-02.3", "SH-4-02.4"], "status": "planerad" },
-      { "id": "SH-4-02-12", "typ": "diagnos", "titel": "Diagnos: Demokrati – att bestämma tillsammans", "mal": ["SH-4-02.1", "SH-4-02.2", "SH-4-02.3", "SH-4-02.4"], "status": "planerad" },
-      { "id": "SH-4-02-13", "typ": "repetition", "titel": "En gång till: demokrati", "mal": ["SH-4-02.1", "SH-4-02.2", "SH-4-02.3", "SH-4-02.4"], "status": "planerad" },
-      { "id": "SH-4-02-14", "typ": "utmaning", "titel": "Utmaning: Ön där alla ska bestämma", "mal": ["SH-4-02.1", "SH-4-02.2", "SH-4-02.3", "SH-4-02.4"], "status": "planerad" }
+      { "id": "SH-4-02-01", "typ": "teori", "titel": "Folket styr", "mal": ["SH-4-02.1"], "status": "utkast" },
+      { "id": "SH-4-02-02", "typ": "ovning", "titel": "Demokrati eller diktatur?", "mal": ["SH-4-02.1"], "status": "utkast" },
+      { "id": "SH-4-02-03", "typ": "teori", "titel": "Direkt eller genom ombud?", "mal": ["SH-4-02.2"], "status": "utkast" },
+      { "id": "SH-4-02-04", "typ": "ovning", "titel": "Två sätt att bestämma", "mal": ["SH-4-02.2"], "status": "utkast" },
+      { "id": "SH-4-02-05", "typ": "teori", "titel": "Elevrådet", "mal": ["SH-4-02.3"], "status": "utkast" },
+      { "id": "SH-4-02-06", "typ": "teori", "titel": "Kommunen bestämmer nära dig", "mal": ["SH-4-02.3"], "status": "utkast" },
+      { "id": "SH-4-02-07", "typ": "ovning", "titel": "Vem bestämmer vad?", "mal": ["SH-4-02.3"], "status": "utkast" },
+      { "id": "SH-4-02-08", "typ": "teori", "titel": "Så kan du påverka", "mal": ["SH-4-02.4"], "status": "utkast" },
+      { "id": "SH-4-02-09", "typ": "ovning", "titel": "Välj rätt väg", "mal": ["SH-4-02.4"], "status": "utkast" },
+      { "id": "SH-4-02-10", "typ": "skriv", "titel": "Skriv ett förslag till kommunen eller rektorn", "mal": ["SH-4-02.4"], "status": "utkast" },
+      { "id": "SH-4-02-11", "typ": "sammanfattning", "titel": "Sammanfattning: Demokrati – att bestämma tillsammans", "mal": ["SH-4-02.1", "SH-4-02.2", "SH-4-02.3", "SH-4-02.4"], "status": "utkast" },
+      { "id": "SH-4-02-12", "typ": "diagnos", "titel": "Diagnos: Demokrati – att bestämma tillsammans", "mal": ["SH-4-02.1", "SH-4-02.2", "SH-4-02.3", "SH-4-02.4"], "status": "utkast" },
+      { "id": "SH-4-02-13", "typ": "repetition", "titel": "En gång till: demokrati", "mal": ["SH-4-02.1", "SH-4-02.2", "SH-4-02.3", "SH-4-02.4"], "status": "utkast" },
+      { "id": "SH-4-02-14", "typ": "utmaning", "titel": "Utmaning: Ön där alla ska bestämma", "mal": ["SH-4-02.1", "SH-4-02.2", "SH-4-02.3", "SH-4-02.4"], "status": "utkast" }
      ]
     },
     {
