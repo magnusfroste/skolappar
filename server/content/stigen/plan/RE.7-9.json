@@ -443,20 +443,20 @@
             "Att jämföra religioner är att rangordna dem."
           ],
           "blad": [
-            { "id": "RE-9-04-01", "typ": "teori", "titel": "Fem religioner – en jämförelse", "mal": ["RE-9-04.1"], "status": "planerad" },
-            { "id": "RE-9-04-02", "typ": "ovning", "titel": "Jämförelsetabellen", "mal": ["RE-9-04.1"], "status": "planerad" },
-            { "id": "RE-9-04-03", "typ": "teori", "titel": "Mångfalden inuti: levd religion", "mal": ["RE-9-04.2"], "status": "planerad" },
-            { "id": "RE-9-04-04", "typ": "ovning", "titel": "Tre troende, en religion", "mal": ["RE-9-04.2"], "status": "planerad" },
-            { "id": "RE-9-04-05", "typ": "teori", "titel": "Att tolka en urkund: bokstavligt, historiskt, symboliskt", "mal": ["RE-9-04.3"], "status": "planerad" },
-            { "id": "RE-9-04-06", "typ": "las", "titel": "Tolka texter ur tre urkunder", "mal": ["RE-9-04.3"], "status": "planerad" },
-            { "id": "RE-9-04-07", "typ": "ovning", "titel": "Tolkningsverkstad", "mal": ["RE-9-04.3"], "status": "planerad" },
-            { "id": "RE-9-04-08", "typ": "teori", "titel": "Frälsning, befrielse, mening: vart är människan på väg?", "mal": ["RE-9-04.4"], "status": "planerad" },
-            { "id": "RE-9-04-09", "typ": "ovning", "titel": "Begreppskarta: religionerna", "mal": ["RE-9-04.1", "RE-9-04.4"], "status": "planerad" },
-            { "id": "RE-9-04-10", "typ": "skriv", "titel": "Slutuppgift åk 9: likheter och skillnader på E-, C- och A-nivå", "mal": ["RE-9-04.1", "RE-9-04.2"], "status": "planerad" },
-            { "id": "RE-9-04-11", "typ": "sammanfattning", "titel": "Sammanfattning: religionerna i jämförelse", "mal": ["RE-9-04.1", "RE-9-04.2", "RE-9-04.3", "RE-9-04.4"], "status": "planerad" },
-            { "id": "RE-9-04-12", "typ": "diagnos", "titel": "Diagnos: religionerna i jämförelse", "mal": ["RE-9-04.1", "RE-9-04.2", "RE-9-04.3", "RE-9-04.4"], "status": "planerad" },
-            { "id": "RE-9-04-13", "typ": "repetition", "titel": "En gång till: de fem religionerna", "mal": ["RE-9-04.1", "RE-9-04.2", "RE-9-04.3", "RE-9-04.4"], "status": "planerad" },
-            { "id": "RE-9-04-14", "typ": "utmaning", "titel": "Samma fråga till fem traditioner", "mal": ["RE-9-04.1", "RE-9-04.2", "RE-9-04.3", "RE-9-04.4"], "status": "planerad" }
+            { "id": "RE-9-04-01", "typ": "teori", "titel": "Fem religioner – en jämförelse", "mal": ["RE-9-04.1"], "status": "utkast" },
+            { "id": "RE-9-04-02", "typ": "ovning", "titel": "Jämförelsetabellen", "mal": ["RE-9-04.1"], "status": "utkast" },
+            { "id": "RE-9-04-03", "typ": "teori", "titel": "Mångfalden inuti: levd religion", "mal": ["RE-9-04.2"], "status": "utkast" },
+            { "id": "RE-9-04-04", "typ": "ovning", "titel": "Tre troende, en religion", "mal": ["RE-9-04.2"], "status": "utkast" },
+            { "id": "RE-9-04-05", "typ": "teori", "titel": "Att tolka en urkund: bokstavligt, historiskt, symboliskt", "mal": ["RE-9-04.3"], "status": "utkast" },
+            { "id": "RE-9-04-06", "typ": "las", "titel": "Tolka texter ur tre urkunder", "mal": ["RE-9-04.3"], "status": "utkast" },
+            { "id": "RE-9-04-07", "typ": "ovning", "titel": "Tolkningsverkstad", "mal": ["RE-9-04.3"], "status": "utkast" },
+            { "id": "RE-9-04-08", "typ": "teori", "titel": "Frälsning, befrielse, mening: vart är människan på väg?", "mal": ["RE-9-04.4"], "status": "utkast" },
+            { "id": "RE-9-04-09", "typ": "ovning", "titel": "Begreppskarta: religionerna", "mal": ["RE-9-04.1", "RE-9-04.4"], "status": "utkast" },
+            { "id": "RE-9-04-10", "typ": "skriv", "titel": "Slutuppgift åk 9: likheter och skillnader på E-, C- och A-nivå", "mal": ["RE-9-04.1", "RE-9-04.2"], "status": "utkast" },
+            { "id": "RE-9-04-11", "typ": "sammanfattning", "titel": "Sammanfattning: religionerna i jämförelse", "mal": ["RE-9-04.1", "RE-9-04.2", "RE-9-04.3", "RE-9-04.4"], "status": "utkast" },
+            { "id": "RE-9-04-12", "typ": "diagnos", "titel": "Diagnos: religionerna i jämförelse", "mal": ["RE-9-04.1", "RE-9-04.2", "RE-9-04.3", "RE-9-04.4"], "status": "utkast" },
+            { "id": "RE-9-04-13", "typ": "repetition", "titel": "En gång till: de fem religionerna", "mal": ["RE-9-04.1", "RE-9-04.2", "RE-9-04.3", "RE-9-04.4"], "status": "utkast" },
+            { "id": "RE-9-04-14", "typ": "utmaning", "titel": "Samma fråga till fem traditioner", "mal": ["RE-9-04.1", "RE-9-04.2", "RE-9-04.3", "RE-9-04.4"], "status": "utkast" }
           ]
         }
       ]
