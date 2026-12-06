@@ -55,19 +55,19 @@
             "Det finns ingen tyngdkraft när man står still."
           ],
           "blad": [
-            { "id": "FY-1-02-01", "typ": "teori", "titel": "Tyngdkraften drar nedåt", "mal": ["FY-1-02.1"], "status": "planerad" },
-            { "id": "FY-1-02-02", "typ": "laboration", "titel": "Vilken landar först?", "mal": ["FY-1-02.1","FY-1-02.4"], "status": "planerad" },
-            { "id": "FY-1-02-03", "typ": "ovning", "titel": "Upp och ner", "mal": ["FY-1-02.1"], "status": "planerad" },
-            { "id": "FY-1-02-04", "typ": "teori", "titel": "Gungbrädan – jämvikt", "mal": ["FY-1-02.2"], "status": "planerad" },
-            { "id": "FY-1-02-05", "typ": "laboration", "titel": "Linjalvågen", "mal": ["FY-1-02.2","FY-1-02.4"], "status": "planerad" },
-            { "id": "FY-1-02-06", "typ": "ovning", "titel": "Väger det jämnt?", "mal": ["FY-1-02.2"], "status": "planerad" },
-            { "id": "FY-1-02-07", "typ": "teori", "titel": "Tyngdpunkten – balansens hemlighet", "mal": ["FY-1-02.3"], "status": "planerad" },
-            { "id": "FY-1-02-08", "typ": "laboration", "titel": "Fjärilen som balanserar på fingret", "mal": ["FY-1-02.3"], "status": "planerad" },
-            { "id": "FY-1-02-09", "typ": "ovning", "titel": "Står stadigt eller välter?", "mal": ["FY-1-02.3"], "status": "planerad" },
-            { "id": "FY-1-02-10", "typ": "sammanfattning", "titel": "Sammanfattning: tyngdkraft och balans", "mal": ["FY-1-02.1","FY-1-02.2","FY-1-02.3","FY-1-02.4"], "status": "planerad" },
-            { "id": "FY-1-02-11", "typ": "diagnos", "titel": "Diagnos: tyngdkraft och balans", "mal": ["FY-1-02.1","FY-1-02.2","FY-1-02.3","FY-1-02.4"], "status": "planerad" },
-            { "id": "FY-1-02-12", "typ": "repetition", "titel": "En gång till: nedåt och i jämvikt", "mal": ["FY-1-02.1","FY-1-02.2","FY-1-02.3","FY-1-02.4"], "status": "planerad" },
-            { "id": "FY-1-02-13", "typ": "utmaning", "titel": "Utmaning: balanskonstnären", "mal": ["FY-1-02.1","FY-1-02.2","FY-1-02.3","FY-1-02.4"], "status": "planerad" }
+            { "id": "FY-1-02-01", "typ": "teori", "titel": "Tyngdkraften drar nedåt", "mal": ["FY-1-02.1"], "status": "utkast" },
+            { "id": "FY-1-02-02", "typ": "laboration", "titel": "Vilken landar först?", "mal": ["FY-1-02.1","FY-1-02.4"], "status": "utkast" },
+            { "id": "FY-1-02-03", "typ": "ovning", "titel": "Upp och ner", "mal": ["FY-1-02.1"], "status": "utkast" },
+            { "id": "FY-1-02-04", "typ": "teori", "titel": "Gungbrädan – jämvikt", "mal": ["FY-1-02.2"], "status": "utkast" },
+            { "id": "FY-1-02-05", "typ": "laboration", "titel": "Linjalvågen", "mal": ["FY-1-02.2","FY-1-02.4"], "status": "utkast" },
+            { "id": "FY-1-02-06", "typ": "ovning", "titel": "Väger det jämnt?", "mal": ["FY-1-02.2"], "status": "utkast" },
+            { "id": "FY-1-02-07", "typ": "teori", "titel": "Tyngdpunkten – balansens hemlighet", "mal": ["FY-1-02.3"], "status": "utkast" },
+            { "id": "FY-1-02-08", "typ": "laboration", "titel": "Fjärilen som balanserar på fingret", "mal": ["FY-1-02.3"], "status": "utkast" },
+            { "id": "FY-1-02-09", "typ": "ovning", "titel": "Står stadigt eller välter?", "mal": ["FY-1-02.3"], "status": "utkast" },
+            { "id": "FY-1-02-10", "typ": "sammanfattning", "titel": "Sammanfattning: tyngdkraft och balans", "mal": ["FY-1-02.1","FY-1-02.2","FY-1-02.3","FY-1-02.4"], "status": "utkast" },
+            { "id": "FY-1-02-11", "typ": "diagnos", "titel": "Diagnos: tyngdkraft och balans", "mal": ["FY-1-02.1","FY-1-02.2","FY-1-02.3","FY-1-02.4"], "status": "utkast" },
+            { "id": "FY-1-02-12", "typ": "repetition", "titel": "En gång till: nedåt och i jämvikt", "mal": ["FY-1-02.1","FY-1-02.2","FY-1-02.3","FY-1-02.4"], "status": "utkast" },
+            { "id": "FY-1-02-13", "typ": "utmaning", "titel": "Utmaning: balanskonstnären", "mal": ["FY-1-02.1","FY-1-02.2","FY-1-02.3","FY-1-02.4"], "status": "utkast" }
           ] }
       ] },
     { "ak": "2",
