@@ -3145,7 +3145,7 @@
               "mal": [
                 "MA-1-09.1"
               ],
-              "status": "planerad"
+              "status": "utkast"
             },
             {
               "id": "MA-1-09-02",
@@ -3154,7 +3154,7 @@
               "mal": [
                 "MA-1-09.1"
               ],
-              "status": "planerad"
+              "status": "utkast"
             },
             {
               "id": "MA-1-09-03",
@@ -3163,7 +3163,7 @@
               "mal": [
                 "MA-1-09.2"
               ],
-              "status": "planerad"
+              "status": "utkast"
             },
             {
               "id": "MA-1-09-04",
@@ -3172,7 +3172,7 @@
               "mal": [
                 "MA-1-09.2"
               ],
-              "status": "planerad"
+              "status": "utkast"
             },
             {
               "id": "MA-1-09-05",
@@ -3181,7 +3181,7 @@
               "mal": [
                 "MA-1-09.2"
               ],
-              "status": "planerad"
+              "status": "utkast"
             },
             {
               "id": "MA-1-09-06",
@@ -3190,7 +3190,7 @@
               "mal": [
                 "MA-1-09.3"
               ],
-              "status": "planerad"
+              "status": "utkast"
             },
             {
               "id": "MA-1-09-07",
@@ -3199,7 +3199,7 @@
               "mal": [
                 "MA-1-09.3"
               ],
-              "status": "planerad"
+              "status": "utkast"
             },
             {
               "id": "MA-1-09-08",
@@ -3208,7 +3208,7 @@
               "mal": [
                 "MA-1-09.3"
               ],
-              "status": "planerad"
+              "status": "utkast"
             },
             {
               "id": "MA-1-09-09",
@@ -3217,7 +3217,7 @@
               "mal": [
                 "MA-1-09.4"
               ],
-              "status": "planerad"
+              "status": "utkast"
             },
             {
               "id": "MA-1-09-10",
@@ -3226,7 +3226,7 @@
               "mal": [
                 "MA-1-09.4"
               ],
-              "status": "planerad"
+              "status": "utkast"
             },
             {
               "id": "MA-1-09-11",
@@ -3236,7 +3236,7 @@
                 "MA-1-09.1",
                 "MA-1-09.4"
               ],
-              "status": "planerad"
+              "status": "utkast"
             },
             {
               "id": "MA-1-09-12",
@@ -3248,7 +3248,7 @@
                 "MA-1-09.3",
                 "MA-1-09.4"
               ],
-              "status": "planerad"
+              "status": "utkast"
             },
             {
               "id": "MA-1-09-13",
@@ -3260,7 +3260,7 @@
                 "MA-1-09.3",
                 "MA-1-09.4"
               ],
-              "status": "planerad"
+              "status": "utkast"
             },
             {
               "id": "MA-1-09-14",
@@ -3272,7 +3272,7 @@
                 "MA-1-09.3",
                 "MA-1-09.4"
               ],
-              "status": "planerad"
+              "status": "utkast"
             },
             {
               "id": "MA-1-09-15",
@@ -3284,7 +3284,7 @@
                 "MA-1-09.3",
                 "MA-1-09.4"
               ],
-              "status": "planerad"
+              "status": "utkast"
             }
           ]
         },
