@@ -276,19 +276,19 @@
       "Runor var ett hemligt trolleriskript som ingen vanlig människa kunde."
      ],
      "blad": [
-      { "id": "HI-3-03-01", "typ": "teori", "titel": "Järnet ur myren", "mal": ["HI-3-03.1"], "status": "planerad" },
-      { "id": "HI-3-03-02", "typ": "ovning", "titel": "Brons eller järn?", "mal": ["HI-3-03.1"], "status": "planerad" },
-      { "id": "HI-3-03-03", "typ": "teori", "titel": "Långhuset", "mal": ["HI-3-03.2"], "status": "planerad" },
-      { "id": "HI-3-03-04", "typ": "ovning", "titel": "En dag på järnåldersgården", "mal": ["HI-3-03.2"], "status": "planerad" },
-      { "id": "HI-3-03-05", "typ": "teori", "titel": "Runor", "mal": ["HI-3-03.3"], "status": "planerad" },
-      { "id": "HI-3-03-06", "typ": "ovning", "titel": "Skriv med runor", "mal": ["HI-3-03.3"], "status": "planerad" },
-      { "id": "HI-3-03-07", "typ": "teori", "titel": "Tre åldrar på en tidslinje", "mal": ["HI-3-03.4"], "status": "planerad" },
-      { "id": "HI-3-03-08", "typ": "laboration", "titel": "Forntidens tidslinje – klipp och sortera", "mal": ["HI-3-03.4"], "status": "planerad" },
-      { "id": "HI-3-03-09", "typ": "ovning", "titel": "Vilken ålder?", "mal": ["HI-3-03.4"], "status": "planerad" },
-      { "id": "HI-3-03-10", "typ": "sammanfattning", "titel": "Sammanfattning: Järnåldern", "mal": ["HI-3-03.1", "HI-3-03.2", "HI-3-03.3", "HI-3-03.4"], "status": "planerad" },
-      { "id": "HI-3-03-11", "typ": "diagnos", "titel": "Diagnos: Järnåldern", "mal": ["HI-3-03.1", "HI-3-03.2", "HI-3-03.3", "HI-3-03.4"], "status": "planerad" },
-      { "id": "HI-3-03-12", "typ": "repetition", "titel": "En gång till: järnåldern och forntidens tidslinje", "mal": ["HI-3-03.1", "HI-3-03.2", "HI-3-03.3", "HI-3-03.4"], "status": "planerad" },
-      { "id": "HI-3-03-13", "typ": "utmaning", "titel": "Utmaning: Forntidsmysteriet", "mal": ["HI-3-03.1", "HI-3-03.2", "HI-3-03.3", "HI-3-03.4"], "status": "planerad" }
+      { "id": "HI-3-03-01", "typ": "teori", "titel": "Järnet ur myren", "mal": ["HI-3-03.1"], "status": "utkast" },
+      { "id": "HI-3-03-02", "typ": "ovning", "titel": "Brons eller järn?", "mal": ["HI-3-03.1"], "status": "utkast" },
+      { "id": "HI-3-03-03", "typ": "teori", "titel": "Långhuset", "mal": ["HI-3-03.2"], "status": "utkast" },
+      { "id": "HI-3-03-04", "typ": "ovning", "titel": "En dag på järnåldersgården", "mal": ["HI-3-03.2"], "status": "utkast" },
+      { "id": "HI-3-03-05", "typ": "teori", "titel": "Runor", "mal": ["HI-3-03.3"], "status": "utkast" },
+      { "id": "HI-3-03-06", "typ": "ovning", "titel": "Skriv med runor", "mal": ["HI-3-03.3"], "status": "utkast" },
+      { "id": "HI-3-03-07", "typ": "teori", "titel": "Tre åldrar på en tidslinje", "mal": ["HI-3-03.4"], "status": "utkast" },
+      { "id": "HI-3-03-08", "typ": "laboration", "titel": "Forntidens tidslinje – klipp och sortera", "mal": ["HI-3-03.4"], "status": "utkast" },
+      { "id": "HI-3-03-09", "typ": "ovning", "titel": "Vilken ålder?", "mal": ["HI-3-03.4"], "status": "utkast" },
+      { "id": "HI-3-03-10", "typ": "sammanfattning", "titel": "Sammanfattning: Järnåldern", "mal": ["HI-3-03.1", "HI-3-03.2", "HI-3-03.3", "HI-3-03.4"], "status": "utkast" },
+      { "id": "HI-3-03-11", "typ": "diagnos", "titel": "Diagnos: Järnåldern", "mal": ["HI-3-03.1", "HI-3-03.2", "HI-3-03.3", "HI-3-03.4"], "status": "utkast" },
+      { "id": "HI-3-03-12", "typ": "repetition", "titel": "En gång till: järnåldern och forntidens tidslinje", "mal": ["HI-3-03.1", "HI-3-03.2", "HI-3-03.3", "HI-3-03.4"], "status": "utkast" },
+      { "id": "HI-3-03-13", "typ": "utmaning", "titel": "Utmaning: Forntidsmysteriet", "mal": ["HI-3-03.1", "HI-3-03.2", "HI-3-03.3", "HI-3-03.4"], "status": "utkast" }
      ]
     }
    ]
