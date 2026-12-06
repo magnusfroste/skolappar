@@ -116,20 +116,20 @@
       "Ett gammalt foto visar allt om hur det var."
      ],
      "blad": [
-      { "id": "HI-2-01-01", "typ": "teori", "titel": "En plats – tre tider", "mal": ["HI-2-01.1"], "status": "planerad" },
-      { "id": "HI-2-01-02", "typ": "ovning", "titel": "Vad har ändrats?", "mal": ["HI-2-01.1"], "status": "planerad" },
-      { "id": "HI-2-01-03", "typ": "teori", "titel": "Spår av förr", "mal": ["HI-2-01.2"], "status": "planerad" },
-      { "id": "HI-2-01-04", "typ": "laboration", "titel": "Tidsdetektiven: promenad på hemorten", "mal": ["HI-2-01.2"], "status": "planerad" },
-      { "id": "HI-2-01-05", "typ": "ovning", "titel": "Vad berättar namnet?", "mal": ["HI-2-01.2"], "status": "planerad" },
-      { "id": "HI-2-01-06", "typ": "teori", "titel": "Livet på gården", "mal": ["HI-2-01.3"], "status": "planerad" },
-      { "id": "HI-2-01-07", "typ": "las", "titel": "Elsas dag på gården", "mal": ["HI-2-01.3"], "status": "planerad" },
-      { "id": "HI-2-01-08", "typ": "ovning", "titel": "Gården då – hemma nu", "mal": ["HI-2-01.3"], "status": "planerad" },
-      { "id": "HI-2-01-09", "typ": "teori", "titel": "Källor – så vet vi", "mal": ["HI-2-01.4"], "status": "planerad" },
-      { "id": "HI-2-01-10", "typ": "ovning", "titel": "Fråga bilden", "mal": ["HI-2-01.4"], "status": "planerad" },
-      { "id": "HI-2-01-11", "typ": "sammanfattning", "titel": "Sammanfattning: Hemorten förr och nu", "mal": ["HI-2-01.1", "HI-2-01.2", "HI-2-01.3", "HI-2-01.4"], "status": "planerad" },
-      { "id": "HI-2-01-12", "typ": "diagnos", "titel": "Diagnos: Hemorten förr och nu", "mal": ["HI-2-01.1", "HI-2-01.2", "HI-2-01.3", "HI-2-01.4"], "status": "planerad" },
-      { "id": "HI-2-01-13", "typ": "repetition", "titel": "En gång till: hemorten och källorna", "mal": ["HI-2-01.1", "HI-2-01.2", "HI-2-01.3", "HI-2-01.4"], "status": "planerad" },
-      { "id": "HI-2-01-14", "typ": "utmaning", "titel": "Utmaning: Om hundra år", "mal": ["HI-2-01.1", "HI-2-01.2", "HI-2-01.3", "HI-2-01.4"], "status": "planerad" }
+      { "id": "HI-2-01-01", "typ": "teori", "titel": "En plats – tre tider", "mal": ["HI-2-01.1"], "status": "utkast" },
+      { "id": "HI-2-01-02", "typ": "ovning", "titel": "Vad har ändrats?", "mal": ["HI-2-01.1"], "status": "utkast" },
+      { "id": "HI-2-01-03", "typ": "teori", "titel": "Spår av förr", "mal": ["HI-2-01.2"], "status": "utkast" },
+      { "id": "HI-2-01-04", "typ": "laboration", "titel": "Tidsdetektiven: promenad på hemorten", "mal": ["HI-2-01.2"], "status": "utkast" },
+      { "id": "HI-2-01-05", "typ": "ovning", "titel": "Vad berättar namnet?", "mal": ["HI-2-01.2"], "status": "utkast" },
+      { "id": "HI-2-01-06", "typ": "teori", "titel": "Livet på gården", "mal": ["HI-2-01.3"], "status": "utkast" },
+      { "id": "HI-2-01-07", "typ": "las", "titel": "Elsas dag på gården", "mal": ["HI-2-01.3"], "status": "utkast" },
+      { "id": "HI-2-01-08", "typ": "ovning", "titel": "Gården då – hemma nu", "mal": ["HI-2-01.3"], "status": "utkast" },
+      { "id": "HI-2-01-09", "typ": "teori", "titel": "Källor – så vet vi", "mal": ["HI-2-01.4"], "status": "utkast" },
+      { "id": "HI-2-01-10", "typ": "ovning", "titel": "Fråga bilden", "mal": ["HI-2-01.4"], "status": "utkast" },
+      { "id": "HI-2-01-11", "typ": "sammanfattning", "titel": "Sammanfattning: Hemorten förr och nu", "mal": ["HI-2-01.1", "HI-2-01.2", "HI-2-01.3", "HI-2-01.4"], "status": "utkast" },
+      { "id": "HI-2-01-12", "typ": "diagnos", "titel": "Diagnos: Hemorten förr och nu", "mal": ["HI-2-01.1", "HI-2-01.2", "HI-2-01.3", "HI-2-01.4"], "status": "utkast" },
+      { "id": "HI-2-01-13", "typ": "repetition", "titel": "En gång till: hemorten och källorna", "mal": ["HI-2-01.1", "HI-2-01.2", "HI-2-01.3", "HI-2-01.4"], "status": "utkast" },
+      { "id": "HI-2-01-14", "typ": "utmaning", "titel": "Utmaning: Om hundra år", "mal": ["HI-2-01.1", "HI-2-01.2", "HI-2-01.3", "HI-2-01.4"], "status": "utkast" }
      ]
     },
     {
