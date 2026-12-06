@@ -133,13 +133,13 @@ export default function StigenSheet() {
         <div className="st-print-skip mt-8 space-y-6">
           <nav aria-label="Bladet före och efter" className="grid gap-3 sm:grid-cols-2">
             {data.prev ? (
-              <Link to={data.prev.path} className="group flex items-center gap-3 rounded-2xl border border-border bg-card p-4 hover:border-primary/50">
+              <Link to={data.prev.path} className="group flex min-w-0 items-center gap-3 rounded-2xl border border-border bg-card p-4 hover:border-primary/50">
                 <ArrowLeft className="h-5 w-5 flex-none text-primary" aria-hidden="true" />
                 <span className="min-w-0"><span className="block text-xs font-bold uppercase tracking-wide text-muted-foreground">Bladet före{data.prev.same_unit ? '' : ' (förra arbetsområdet)'}</span><span className="block truncate font-semibold group-hover:underline">{data.prev.titel}</span></span>
               </Link>
-            ) : <span />}
+            ) : <span className="hidden sm:block" />}
             {data.next && (
-              <Link to={data.next.path} className="group flex items-center justify-end gap-3 rounded-2xl border border-border bg-card p-4 text-right hover:border-primary/50">
+              <Link to={data.next.path} className="group flex min-w-0 items-center justify-end gap-3 rounded-2xl border border-border bg-card p-4 text-right hover:border-primary/50">
                 <span className="min-w-0">
                   <span className="block text-xs font-bold uppercase tracking-wide text-muted-foreground">Nästa blad{data.next.same_unit ? '' : ' (nästa arbetsområde)'}</span>
                   <span className="block truncate font-semibold group-hover:underline">{data.next.titel}</span>

@@ -40,6 +40,7 @@ article.st-sheet.sg-sheet[data-fit="3"] { --sg-fit: 0.85; }
 /* ---------- header, name line, footer ---------- */
 .sg-sheet .st-head { padding: 2mm 4mm 2.2mm 5mm; }
 .sg-sheet .st-title { font-size: 21pt; line-height: 1.05; margin: 0.2mm 0 0.6mm; text-wrap: balance; }
+.sg-sheet .st-title.sg-title-long { font-size: 17pt; line-height: 1.1; }
 .sg-sheet .st-goal { font-size: 11.5pt; align-items: flex-start; line-height: 1.25; }
 .sg-sheet[data-band="f-1"] .st-goal, .sg-sheet[data-band="2-3"] .st-goal { font-size: 13pt; }
 .sg-sheet .st-goal-box { margin-top: 0.3mm; width: 4.6mm; height: 4.6mm; }
@@ -58,6 +59,7 @@ article.st-sheet.sg-sheet[data-fit="3"] { --sg-fit: 0.85; }
 /* ---------- the body: parts under each other ---------- */
 .sg-body { flex: 1 1 auto; min-height: 0; display: flex; flex-direction: column; gap: var(--sg-gap); }
 .sg-part[data-tight] { margin-top: calc(-1 * var(--sg-gap)); }
+.sg-part[data-follow] { margin-top: calc(-0.25 * var(--sg-gap)); }
 .sg-part { min-width: 0; display: flex; flex-direction: column; }
 .sg-part > * { min-width: 0; }
 .sg-part[data-grow] > :last-child { flex: 1 1 auto; }
@@ -108,6 +110,11 @@ article.st-sheet.sg-sheet[data-fit="3"] { --sg-fit: 0.85; }
 .sg-task-body > p { font-weight: 600; }
 .sg-task-short .sg-task-body { flex-direction: row; flex-wrap: wrap; align-items: flex-end; column-gap: 5mm; }
 .sg-task-short .sg-task-body > p { flex: 1 1 60%; }
+/* two short tasks on one row: the question, then a line to answer on that takes the rest of the half */
+.sg-pair { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); column-gap: 7mm; align-items: start; }
+.sg-pair .sg-task-short .sg-task-body { column-gap: 2.5mm; row-gap: 0; }
+.sg-pair .sg-task-short .sg-task-body > p { flex: 0 1 auto; }
+.sg-fill { flex: 1 1 18mm; min-width: 18mm; height: calc(var(--sg-line) - 2.6mm); border-bottom: 0.3mm solid var(--sg-rule); margin-bottom: 0.9mm; }
 .sg-sheet .st-word-answer { margin-left: auto; }
 /* lines to write on: as many as the task asks for (--n); spare ones wait above them and show when the part
    gets more room on its page, so more room means more lines, not wider ones */
@@ -115,8 +122,8 @@ article.st-sheet.sg-sheet[data-fit="3"] { --sg-fit: 0.85; }
 /* out of the flow: a printer's layout must never count the spare lines into the height of their part */
 .sg-lines-in { position: absolute; left: 0; right: 0; bottom: 0; display: flex; flex-direction: column; }
 .sg-lines-in > span { flex: none; height: var(--sg-line); border-bottom: 0.3mm solid var(--sg-rule); }
-.sg-draw { flex: 1 1 auto; min-height: 40mm; border: 0.35mm solid var(--line); border-radius: 2.5mm; background: #fff; }
-.sg-draw-small { min-height: 24mm; flex: none; margin-bottom: 1mm; }
+.sg-draw { flex: 1 1 auto; min-height: 32mm; border: 0.35mm solid var(--line); border-radius: 2.5mm; background: #fff; }
+.sg-draw-small { min-height: 20mm; flex: none; margin-bottom: 1mm; }
 .sg-sheet[data-ink="bw"] .sg-draw { border-color: #777; }
 .sg-val { list-style: none; display: flex; flex-wrap: wrap; gap: 1.6mm 8mm; }
 .sg-val li { display: flex; align-items: center; gap: 1.8mm; font-weight: 700; }

@@ -36,6 +36,10 @@ function markdown(md, { math = false } = {}) {
 const tag = (text, soft = false) => `<span class="st-stage-tag${soft ? ' st-tag-soft' : ''}">${esc(text)}</span>`;
 // lines to write on: `n` of them, and a few spare ones that only show when the page has room left for the part
 const SPARE_LINES = 4;
+// a task this short (characters of its text; fewer in the large type of the youngest) can stand beside another one
+const PAIR_MAX = 32;
+const PAIR_MAX_YOUNG = 22;
+const PAIR_MAX_OPTIONS = 26;
 const lines = (n) => `<div class="sg-lines" data-n="${n}" style="--n:${n}"><div class="sg-lines-in">${'<span></span>'.repeat(n + SPARE_LINES)}</div></div>`;
 const answerLine = (w = 34) => `<div class="st-word-answer">Svar: <span class="st-answer"><span class="st-line" style="width:${w}mm"></span></span></div>`;
 const example = (svar) => { const m = /^\(exempel\)\s*/i.exec(svar); return m ? `<em>Till exempel:</em> ${svar.slice(m[0].length)}` : svar; };
@@ -134,13 +138,27 @@ export function renderSheet(sheet, ctx) {
       case 'uppgifter': {
         const tasks = parseTasks(part.lines);
         const head = `<h3 class="sg-tasks-head">${tag(title || 'Uppgifter')}</h3>`;
-        tasks.forEach((t, i) => {
-          taskCount += 1;
+        // two short tasks share a row, the way a workbook sets them: half the paper for twice the tasks
+        const made = tasks.map((t) => {
           const area = answerArea(t, { young });
           const short = area.startsWith('<div class="st-word-answer"');
-          push('uppgifter', `${i === 0 ? head : ''}<div class="sg-task${short ? ' sg-task-short' : ''}"><span class="st-num">${t.n}</span><div class="sg-task-body"><p>${inline(t.text, { math })}</p>${area}</div></div>`,
-            { grow: /sg-lines|sg-draw/.test(area) });
+          const options = t.val ? t.val.replace(/\s*\|\s*/g, ' ') : '';
+          const half = String(t.text).length <= (young ? PAIR_MAX_YOUNG : PAIR_MAX) && (short || (Boolean(t.val) && options.length <= PAIR_MAX_OPTIONS));
+          const row = (inPair) => `<div class="sg-task${short ? ' sg-task-short' : ''}"><span class="st-num">${t.n}</span><div class="sg-task-body"><p>${inline(t.text, { math })}</p>${inPair && short ? '<span class="sg-fill"></span>' : area}</div></div>`;
+          return { area, half, row };
         });
+        for (let i = 0; i < made.length; i++) {
+          const m = made[i];
+          const first = i === 0;
+          if (m.half && made[i + 1]?.half) {
+            taskCount += 2;
+            push('uppgifter', `${first ? head : ''}<div class="sg-pair">${m.row(true)}${made[i + 1].row(true)}</div>`, { follow: !first });
+            i += 1;
+            continue;
+          }
+          taskCount += 1;
+          push('uppgifter', `${first ? head : ''}${m.row(false)}`, { grow: /sg-lines|sg-draw/.test(m.area), follow: !first });
+        }
         key('uppgifter', `<section class="sg-key"><h3>${tag(title || 'Uppgifter')}</h3><ol class="sg-key-list">${tasks.map((t) => `<li><span class="st-num">${t.n}</span><span>${t.svar ? example(inline(t.svar, { math })) : '<em>svar saknas</em>'}</span></li>`).join('')}</ol></section>`);
         break;
       }
@@ -172,7 +190,7 @@ export function renderSheet(sheet, ctx) {
           `${got.gor ? `<div class="sg-lab-steps"><h4>${LAB_NAMES.gor}</h4><ol>${steps(got.gor.join(' ')).map((x) => `<li>${inline(x, { math })}</li>`).join('')}</ol></div>` : ''}</div></section>`);
         const asks = questions((got.skriv || []).join(' '));
         if (asks.length) {
-          push('laboration', `<section class="sg-protocol"><h4>${LAB_NAMES.skriv}</h4>${asks.map((q) => `<div class="sg-protocol-row"><p>${inline(q, { math })}</p>${lines(2)}</div>`).join('')}</section>`, { grow: true });
+          push('laboration', `<section class="sg-protocol"><h4>${LAB_NAMES.skriv}</h4>${asks.map((q) => `<div class="sg-protocol-row"><p>${inline(q, { math })}</p>${lines(asks.length > 3 ? 1 : 2)}</div>`).join('')}</section>`, { grow: true });
         }
         break;
       }

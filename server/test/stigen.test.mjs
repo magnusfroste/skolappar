@@ -193,7 +193,7 @@ describe('Stigen: a plan and its sheets from files (a small tree of its own)', (
   test('a sheet becomes parts of a page: every block, in the order written, answers only on the answer page', () => {
     const m = st.sheet('MA-4-01-01');
     const blocks = m.parts.map((p) => p.block);
-    assert.deepEqual(blocks, ['prose', 'prose', 'fakta', 'prose', 'exempel', 'begrepp', 'figur', 'figur', 'uppgifter', 'uppgifter', 'uppgifter', 'uppgifter', 'uppgifter',
+    assert.deepEqual(blocks, ['prose', 'prose', 'fakta', 'prose', 'exempel', 'begrepp', 'figur', 'figur', 'uppgifter', 'uppgifter', 'uppgifter', 'uppgifter',
       'vemharratt', 'diskutera', 'laboration', 'laboration', 'generator', 'okantblock']);
     const html = m.parts.filter((p) => p.kind === 'html').map((p) => p.html);
     for (const h of html) assert.ok(balanced(h), h.slice(0, 80));
@@ -204,12 +204,13 @@ describe('Stigen: a plan and its sheets from files (a small tree of its own)', (
     assert.match(all, /<aside class="sg-box sg-fakta"><h3>Visste du\?<\/h3>/);
     assert.match(all, /<section class="st-howto sg-exempel"><h2>Så här gör du<\/h2><div class="sg-md"><ol><li>Räkna delarna\.<\/li>/);
     assert.match(all, /<dt>täljare<\/dt><dd>talet över strecket<\/dd>/);
-    // tasks: a short answer line, choices, a blank in the text, lines, a frame to draw in
-    assert.match(all, /<span class="st-num">1<\/span><div class="sg-task-body"><p>Hur många fjärdedelar är en hel\?<\/p><div class="st-word-answer">/);
-    assert.equal((html[9].match(/sg-ring/g) || []).length, 3);
-    assert.match(html[10], /en halv är <span class="sg-blank"><\/span> fjärdedelar\.<\/p><\/div>/);
-    assert.match(html[11], /Skriv så att en kompis förstår\.<\/p><div class="sg-lines" data-n="3" style="--n:3">/);
-    assert.match(html[12], /<div class="sg-draw"><\/div>/);
+    // tasks: two short ones side by side (a line to answer on, choices), a blank in the text, lines, a frame to draw in
+    assert.match(html[8], /^<h3 class="sg-tasks-head">.*<div class="sg-pair"><div class="sg-task sg-task-short"><span class="st-num">1<\/span><div class="sg-task-body"><p>Hur många fjärdedelar är en hel\?<\/p><span class="sg-fill"><\/span>/);
+    assert.equal((html[8].match(/sg-ring/g) || []).length, 3);
+    assert.equal(m.parts[9].follow, true, 'the next task of a block follows close');
+    assert.match(html[9], /en halv är <span class="sg-blank"><\/span> fjärdedelar\.<\/p><\/div>/);
+    assert.match(html[10], /Skriv så att en kompis förstår\.<\/p><div class="sg-lines" data-n="3" style="--n:3">/);
+    assert.match(html[11], /<div class="sg-draw"><\/div>/);
     assert.match(all, /<span class="st-claim-who">Nora<\/span><p class="st-claim-says">/);
     assert.match(all, /Jag tycker att/);
     assert.match(all, /<li><span class="sg-check"><\/span><span>en penna \(blyerts, mjuk\)<\/span><\/li>/);

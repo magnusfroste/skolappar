@@ -40,19 +40,38 @@ export function PageFrame({ children, className }: { children: ReactNode; classN
 
 // ---------- laying parts out on pages ----------
 
-/** Something that stays together on a page. `tight` puts it right under the one before (rows of a list). */
-export interface Unit { key: string; block: string; html?: string; node?: ReactNode; grow?: boolean; tight?: boolean; growBy?: number }
+/** Something that stays together on a page. `tight` puts it right under the one before (rows of a list), `follow` a little closer (the next task of a block). */
+export interface Unit { key: string; block: string; html?: string; node?: ReactNode; grow?: boolean; tight?: boolean; follow?: boolean; growBy?: number }
 
-interface Layout { fit: number; pages: number[][]; grown: Record<number, number>; over: boolean }
+interface Layout { fit: number; pages: number[][]; grown: Record<number, number>; over: boolean; grids: number[] }
 const FITS = [0, 1, 2, 3];
 const MAX_GROW_MM = 30;   // lines and frames may get this much more room; `growBy` is the share of its own height a part may grow
+
+/**
+ * Bladverket sets a block's tasks in as many columns as its template says, which is right on Bladverket's own
+ * sheet. Here the type can be larger and the tasks wider (a division with a remainder has two boxes), so a grid
+ * that sticks out of the paper gets fewer columns. Returns the columns of every grid, in document order.
+ */
+function fitGrids(root: HTMLElement): number[] {
+  return [...root.querySelectorAll<HTMLElement>('.st-grid')].map((g) => {
+    const asked = Number(g.dataset.cols || /repeat\((\d+)/.exec(g.style.gridTemplateColumns)?.[1] || 0);
+    if (!asked) return 0;
+    g.dataset.cols = String(asked);
+    let n = asked;
+    const set = () => { g.style.gridTemplateColumns = `repeat(${n}, 1fr)`; };
+    const over = () => { const edge = g.getBoundingClientRect().right + 0.5; return [...g.children].some((c) => c.getBoundingClientRect().right > edge); };
+    set();
+    while (n > 1 && over()) { n -= 1; set(); }
+    return n;
+  });
+}
 
 // the hidden copy must not own the ids a figure's parts point at (url(#…)): the copy on the page does
 const withoutIds = (html: string) => html.replace(/ id="/g, ' data-id="');
 
 function UnitView({ unit, minHeight, measuring, first }: { unit: Unit; minHeight?: number; measuring?: boolean; first?: boolean }) {
   const style: CSSProperties | undefined = minHeight ? { minHeight } : undefined;
-  const common = { className: 'sg-part', 'data-block': unit.block, 'data-grow': unit.grow ? '' : undefined, 'data-tight': unit.tight && !first ? '' : undefined, style };
+  const common = { className: 'sg-part', 'data-block': unit.block, 'data-grow': unit.grow ? '' : undefined, 'data-tight': unit.tight && !first ? '' : undefined, 'data-follow': unit.follow && !first ? '' : undefined, style };
   return unit.html != null ? <div {...common} dangerouslySetInnerHTML={{ __html: measuring ? withoutIds(unit.html) : unit.html }} /> : <div {...common}>{unit.node}</div>;
 }
 
@@ -71,15 +90,21 @@ export function Paged({ units, max, sheetClass, attrs, head, foot, onPages, labe
   const [fonts, setFonts] = useState(0);
   const signature = `${units.map((u) => u.key).join('|')}#${max ?? ''}`;
 
+  // the pages are made when the fonts are there (measured in a fallback font they would be made twice, and anything
+  // counting pages in between would count wrong), and again if a font arrives later
   useEffect(() => {
     let live = true;
-    document.fonts?.ready.then(() => { if (live) setFonts((n) => n + 1); });
-    return () => { live = false; };
+    const done = () => { if (live) setFonts((n) => n + 1); };
+    const set = document.fonts;
+    if (!set?.ready) { done(); return () => { live = false; }; }
+    set.ready.then(done, done);
+    set.addEventListener?.('loadingdone', done);
+    return () => { live = false; set.removeEventListener?.('loadingdone', done); };
   }, []);
 
   useLayoutEffect(() => {
     const root = measure.current;
-    if (!root || !root.offsetWidth) return;   // not laid out (print, or a hidden tab): keep what we have
+    if (!fonts || !root || !root.offsetWidth) return;   // fonts on their way, or not laid out (print, a hidden tab): keep what we have
     const sheets = root.querySelectorAll<HTMLElement>(':scope > .st-sheet');
     const [first, next, flow] = [sheets[0], sheets[1], sheets[2]];
     const parts = () => [...flow.querySelectorAll<HTMLElement>(':scope > .sg-body > .sg-part')];
@@ -88,6 +113,7 @@ export function Paged({ units, max, sheetClass, attrs, head, foot, onPages, labe
     let natural: Layout | null = null;
     for (const fit of FITS) {
       for (const s of sheets) s.dataset.fit = String(fit);
+      const grids = fitGrids(flow);
       const cap = [first, next].map((s) => s.querySelector<HTMLElement>(':scope > .sg-body')!.clientHeight);
       const els = parts();
       const top = els.map((e) => e.offsetTop);
@@ -112,17 +138,26 @@ export function Paged({ units, max, sheetClass, attrs, head, foot, onPages, labe
         const each = Math.min((spare - mm) / growers.length, MAX_GROW_MM * mm);
         for (const i of growers) grown[i] = Math.floor(height[i] + Math.min(each, height[i] * (units[i].growBy ?? 1)));
       });
-      best = { fit, pages, grown, over: over || (max != null && pages.length > max) };
-      natural ??= best;
+      best = { fit, pages, grown, grids, over: over || (max != null && pages.length > max) };
+      if (!natural || pages.length < natural.pages.length) natural = best;
       if (!best.over) break;
       if (max == null && fit === 0) break;      // no limit: natural size, as many pages as it takes
     }
-    if (best?.over) best = natural;             // smaller type did not help: natural size, and the extra page shows
+    // smaller type did not bring it down to its pages: the fewest pages it can take, in the largest type that gives them
+    if (best?.over) best = natural;
     for (const s of sheets) s.dataset.fit = String(best?.fit ?? 0);
+    fitGrids(flow);
     if (best) setLayout((old) => (JSON.stringify(old) === JSON.stringify(best) ? old : best));
   // the units' content is in the signature; the measuring runs again when the fonts have arrived
   // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [signature, fonts]);
+
+  // the pages get the columns that were measured (React leaves a style alone that it did not change itself)
+  const shown = useRef<HTMLDivElement>(null);
+  useLayoutEffect(() => {
+    if (!layout) return;
+    shown.current?.querySelectorAll<HTMLElement>('.st-grid').forEach((g, i) => { if (layout.grids[i]) g.style.gridTemplateColumns = `repeat(${layout.grids[i]}, 1fr)`; });
+  });
 
   const total = layout?.pages.length || 0;
   useEffect(() => { if (total) onPages?.(total); }, [total]); // eslint-disable-line react-hooks/exhaustive-deps
@@ -135,7 +170,7 @@ export function Paged({ units, max, sheetClass, attrs, head, foot, onPages, labe
         <article {...sheetProps}>{head(1)}<div className="sg-body" />{foot(1, 2)}</article>
         <article {...sheetProps} className={cn(sheetProps.className, 'sg-flow')}><div className="sg-body">{units.map((u) => <UnitView key={u.key} unit={u} measuring />)}</div></article>
       </div>
-      <div className="sg-pages">
+      <div className="sg-pages" ref={shown}>
         {layout?.pages.map((list, p) => (
           <PageFrame key={p}>
             <article {...sheetProps} data-fit={layout.fit} data-page={p + 1} aria-label={`${label}, sida ${p + 1} av ${total}`}>
@@ -254,7 +289,7 @@ export function SheetPages({ sheet, opts = {}, onPages }: { sheet: SheetModel; o
   const units = useMemo(() => {
     const out: Unit[] = [];
     sheet.parts.forEach((p: Part, i) => {
-      if (p.kind === 'html') { out.push({ key: `${sheet.id}:${i}:${p.html.length}`, block: p.block, html: p.html, grow: p.grow }); return; }
+      if (p.kind === 'html') { out.push({ key: `${sheet.id}:${i}:${p.html.length}`, block: p.block, html: p.html, grow: p.grow, follow: p.follow }); return; }
       const g = generated.find((x) => x.part.n === p.n);
       if (!g || !g.made) { out.push({ key: `${sheet.id}:${i}:none`, block: 'generator', node: <p className="sg-gen-missing">Uppgifterna i blocket ”{p.mall}” kan inte skapas: mallen finns inte i Bladverket.</p> }); return; }
       g.blocks.forEach((b, j) => out.push({
@@ -275,7 +310,7 @@ export function SheetPages({ sheet, opts = {}, onPages }: { sheet: SheetModel; o
       <header className="st-head">
         <div className="st-head-text">
           <div className="st-kicker"><span>{sheet.subject.namn}</span><span>{sheet.ak_namn}</span><span>{sheet.typ_namn}</span></div>
-          <h1 className="st-title">{sheet.titel}</h1>
+          <h1 className={cn('st-title', sheet.titel.length > 30 && 'sg-title-long')}>{sheet.titel}</h1>
           <div className="sg-goals">{sheet.mal.map((g) => <div key={g.id} className="st-goal"><span className="st-goal-box" aria-hidden="true" /><span>{g.text}</span></div>)}</div>
         </div>
         <div className="sg-head-side">

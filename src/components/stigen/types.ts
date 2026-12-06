@@ -1,6 +1,6 @@
 // The models of Stigen's pages, as the server sends them (server/stigen.mjs is the one source).
 
-export interface HtmlPart { kind: 'html'; block: string; html: string; grow?: boolean; figure?: { width: number; ratio: number }; with?: string[] }
+export interface HtmlPart { kind: 'html'; block: string; html: string; grow?: boolean; follow?: boolean; figure?: { width: number; ratio: number }; with?: string[] }
 export interface GeneratorPart { kind: 'generator'; block: 'generator'; n: number; mall: string; template: string | null; niva: 1 | 2 | 3; ak: number | null; title: string; grow?: boolean }
 export type Part = HtmlPart | GeneratorPart;
 

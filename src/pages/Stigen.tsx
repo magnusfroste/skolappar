@@ -371,17 +371,20 @@ function UnitPage({ m }: { m: UnitPageModel }) {
       <p className="text-sm font-bold text-muted-foreground">Arbetsområde {m.number.index} av {m.number.of} · {u.id}</p>
       <h1 className="mt-1 text-3xl font-heading font-black text-balance md:text-5xl">{m.h1}</h1>
       <p className="mt-2 text-lg text-muted-foreground">{m.lead}</p>
-      <div className="mt-5 flex flex-wrap items-center gap-2">
-        <Button asChild className="gap-2 rounded-full" aria-disabled={m.written === 0}>
+      {m.written === 0 && <p className="mt-5 max-w-2xl rounded-2xl border border-dashed border-border bg-card p-4 text-sm text-muted-foreground" data-unwritten>Inga blad i arbetsområdet är skrivna än. Planen nedan visar vilka som ska komma – häftet går att skriva ut när de första bladen finns.</p>}
+      {m.written > 0 && <div className="mt-5 flex flex-wrap items-center gap-2">
+        <Button asChild className="gap-2 rounded-full">
           <Link to={`${m.booklet_path}?skrivut=hafte`}><Printer className="h-4 w-4" aria-hidden="true" /> Skriv ut hela enheten</Link>
         </Button>
         <Button asChild variant="outline" className="rounded-full"><Link to={`${m.booklet_path}?skrivut=facit`}>Skriv ut facit och lärarstöd</Link></Button>
         <Link to={m.booklet_path} className="px-2 text-sm font-semibold text-primary underline-offset-4 hover:underline">Titta på häftet först</Link>
-      </div>
-      <p className="mt-2 text-sm text-muted-foreground">
-        Häftet har en framsida med målen att bocka av och {m.written === 0 ? 'inga blad än' : `${m.written} ${m.written === 1 ? 'skrivet blad' : 'skrivna blad'} (${m.pages} ${m.pages === 1 ? 'sida' : 'sidor'})`}.
-        {u.blad.length > m.written ? ` ${u.blad.length - m.written} blad är planerade men inte skrivna, och är inte med.` : ''}
-      </p>
+      </div>}
+      {m.written > 0 && (
+        <p className="mt-2 text-sm text-muted-foreground">
+          Häftet har en framsida med målen att bocka av och {m.written} {m.written === 1 ? 'skrivet blad' : 'skrivna blad'}.
+          {u.blad.length > m.written ? ` ${u.blad.length - m.written} blad är planerade men inte skrivna, och är inte med.` : ''}
+        </p>
+      )}
 
       <div className="mt-8 grid gap-5 lg:grid-cols-[1.15fr_1fr]">
         <Card aria-labelledby="mal">

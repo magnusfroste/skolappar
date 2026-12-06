@@ -119,7 +119,15 @@ export async function sweep({ base: givenBase = process.env.BASE, only = process
       await page.goto(site.base + path, { waitUntil: 'domcontentloaded' });
       await page.waitForFunction(ready, null, { timeout: 20000 }).catch(() => {});
       await page.evaluate(() => document.fonts?.ready);
-      await page.waitForTimeout(60);
+      // settled: the same pages twice in a row (a late font, or a booklet's page numbers, lays things out once more)
+      const count = () => page.evaluate(() => [...document.querySelectorAll('.sg-paper')].map((p) => `${p.dataset.pages}:${p.dataset.fit}`).join() + (document.querySelector('[data-booklet]')?.dataset.pages || ''));
+      let seen = await count();
+      for (let i = 0; i < 20; i++) {
+        await page.waitForTimeout(120);
+        const now = await count();
+        if (now === seen) break;
+        seen = now;
+      }
     };
     const check = (where, papers, { limit = true } = {}) => {
       for (const e of errors) fail(where, `error on the page: ${e}`);
@@ -154,6 +162,20 @@ export async function sweep({ base: givenBase = process.env.BASE, only = process
 
     if (ids.length) notes.push((await page.evaluate(() => [...document.fonts].some((f) => /Nunito/.test(f.family) && f.status === 'loaded'))) ? 'measured in the site\'s own font' : 'the web font could not be fetched: measured in the fallback font');
 
+    // the sheets to keep pictures of: with ONLY those; otherwise the first two of every subject, the first of every
+    // type and the first with generated tasks
+    const sample = [];
+    if (shots) {
+      const seen = new Set();
+      for (const id of ids) {
+        const m = stigen.sheet(id);
+        const marks = [`type:${m.typ}`, ...(m.generators ? ['generator'] : []), `subject:${m.subject.id}:${[...seen].filter((x) => x.startsWith(`subject:${m.subject.id}:`)).length < 2 ? sample.filter((s) => stigen.sheet(s).subject.id === m.subject.id).length : 'x'}`];
+        if (only || marks.some((x) => !x.endsWith(':x') && !seen.has(x))) { sample.push(id); marks.forEach((x) => seen.add(x)); }
+        if (sample.length >= 40) break;
+      }
+    }
+    const keep = (unitId) => sample.some((id) => id.startsWith(`${unitId}-`));
+
     // ---------- every unit's booklet ----------
     const unitIds = stigen.unitIds().filter((u) => !only || only.includes(u) || only.some((o) => o.startsWith(`${u}-`)));
     let booklets = 0;
@@ -180,21 +202,20 @@ export async function sweep({ base: givenBase = process.env.BASE, only = process
       await open(`/stigen/enhet/${id}/hafte?del=facit`, () => Boolean(document.querySelector('[data-booklet][data-ready]')));
       const keyPdf = await page.pdf({ preferCSSPageSize: true, printBackground: true });
       if (pdfPages(keyPdf) !== state.key) fail(where, `the printed teacher's part has ${pdfPages(keyPdf)} pages, the screen shows ${state.key}`);
-      if (shots) { mkdirSync(shots, { recursive: true }); writeFileSync(join(shots, `hafte-${id}.pdf`), pdf); writeFileSync(join(shots, `hafte-${id}-facit.pdf`), keyPdf); }
+      if (shots && keep(id)) { mkdirSync(shots, { recursive: true }); writeFileSync(join(shots, `hafte-${id}.pdf`), pdf); writeFileSync(join(shots, `hafte-${id}-facit.pdf`), keyPdf); }
       booklets += 1;
     }
 
     // ---------- pictures to look at ----------
     if (shots) {
       mkdirSync(shots, { recursive: true });
-      const sample = ids.filter((id) => !only || only.includes(id)).slice(0, only ? 40 : 6);
       for (const id of sample) {
         for (const part of ['blad', 'facit']) {
           await open(`/stigen/blad/${id}?del=${part}`, () => document.querySelectorAll('.sg-paper[data-pages]').length >= 2);
           writeFileSync(join(shots, `blad-${id}${part === 'facit' ? '-facit' : ''}.pdf`), await page.pdf({ preferCSSPageSize: true, printBackground: true }));
         }
       }
-      const first = stigen.sheetIds()[0];
+      const first = sample[0];
       const unit = first ? stigen.sheet(first).unit : null;
       const grade = first ? stigen.sheet(first).grade.path : null;
       const subject = first ? stigen.sheet(first).subject.path : null;
