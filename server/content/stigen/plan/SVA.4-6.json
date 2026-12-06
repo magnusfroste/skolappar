@@ -2801,7 +2801,7 @@
        "mal": [
         "SVA-6-02.1"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SVA-6-02-02",
@@ -2810,7 +2810,7 @@
        "mal": [
         "SVA-6-02.1"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SVA-6-02-03",
@@ -2819,7 +2819,7 @@
        "mal": [
         "SVA-6-02.1"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SVA-6-02-04",
@@ -2828,7 +2828,7 @@
        "mal": [
         "SVA-6-02.2"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SVA-6-02-05",
@@ -2837,7 +2837,7 @@
        "mal": [
         "SVA-6-02.2"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SVA-6-02-06",
@@ -2846,7 +2846,7 @@
        "mal": [
         "SVA-6-02.3"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SVA-6-02-07",
@@ -2855,7 +2855,7 @@
        "mal": [
         "SVA-6-02.4"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SVA-6-02-08",
@@ -2864,7 +2864,7 @@
        "mal": [
         "SVA-6-02.4"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SVA-6-02-09",
@@ -2876,7 +2876,7 @@
         "SVA-6-02.3",
         "SVA-6-02.4"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SVA-6-02-10",
@@ -2888,7 +2888,7 @@
         "SVA-6-02.3",
         "SVA-6-02.4"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SVA-6-02-11",
@@ -2900,7 +2900,7 @@
         "SVA-6-02.3",
         "SVA-6-02.4"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SVA-6-02-12",
@@ -2912,7 +2912,7 @@
         "SVA-6-02.3",
         "SVA-6-02.4"
        ],
-       "status": "planerad"
+       "status": "utkast"
       }
      ]
     },
