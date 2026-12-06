@@ -278,21 +278,21 @@
       "Grönland är lika stort som Afrika, det ser man på kartan."
      ],
      "blad": [
-      { "id": "GE-3-01-01", "typ": "teori", "titel": "Sju världsdelar", "mal": ["GE-3-01.1"], "status": "planerad" },
-      { "id": "GE-3-01-02", "typ": "ovning", "titel": "Världsdelarna på kartan", "mal": ["GE-3-01.1"], "status": "planerad" },
-      { "id": "GE-3-01-03", "typ": "teori", "titel": "Världshaven", "mal": ["GE-3-01.2"], "status": "planerad" },
-      { "id": "GE-3-01-04", "typ": "ovning", "titel": "Hav och världsdelar", "mal": ["GE-3-01.2"], "status": "planerad" },
-      { "id": "GE-3-01-05", "typ": "teori", "titel": "Ekvatorn och polerna", "mal": ["GE-3-01.3"], "status": "planerad" },
-      { "id": "GE-3-01-06", "typ": "ovning", "titel": "Norr och söder om ekvatorn", "mal": ["GE-3-01.3"], "status": "planerad" },
-      { "id": "GE-3-01-07", "typ": "teori", "titel": "Glob eller karta – vem visar rätt?", "mal": ["GE-3-01.4"], "status": "planerad" },
-      { "id": "GE-3-01-08", "typ": "laboration", "titel": "Skala en apelsin", "mal": ["GE-3-01.4"], "status": "planerad" },
-      { "id": "GE-3-01-09", "typ": "ovning", "titel": "Jämför storlekar", "mal": ["GE-3-01.4"], "status": "planerad" },
-      { "id": "GE-3-01-10", "typ": "teori", "titel": "Kartan i skärmen", "mal": ["GE-3-01.5"], "status": "planerad" },
-      { "id": "GE-3-01-11", "typ": "ovning", "titel": "Zooma in, zooma ut", "mal": ["GE-3-01.5"], "status": "planerad" },
-      { "id": "GE-3-01-12", "typ": "sammanfattning", "titel": "Sammanfattning: Världsdelar och världshav", "mal": ["GE-3-01.1", "GE-3-01.2", "GE-3-01.3", "GE-3-01.4", "GE-3-01.5"], "status": "planerad" },
-      { "id": "GE-3-01-13", "typ": "diagnos", "titel": "Diagnos: Världsdelar och världshav", "mal": ["GE-3-01.1", "GE-3-01.2", "GE-3-01.3", "GE-3-01.4", "GE-3-01.5"], "status": "planerad" },
-      { "id": "GE-3-01-14", "typ": "repetition", "titel": "En gång till: världsdelar och hav", "mal": ["GE-3-01.1", "GE-3-01.2", "GE-3-01.3", "GE-3-01.4", "GE-3-01.5"], "status": "planerad" },
-      { "id": "GE-3-01-15", "typ": "utmaning", "titel": "Utmaning: Jorden runt på åtta ledtrådar", "mal": ["GE-3-01.1", "GE-3-01.2", "GE-3-01.3", "GE-3-01.4", "GE-3-01.5"], "status": "planerad" }
+      { "id": "GE-3-01-01", "typ": "teori", "titel": "Sju världsdelar", "mal": ["GE-3-01.1"], "status": "utkast" },
+      { "id": "GE-3-01-02", "typ": "ovning", "titel": "Världsdelarna på kartan", "mal": ["GE-3-01.1"], "status": "utkast" },
+      { "id": "GE-3-01-03", "typ": "teori", "titel": "Världshaven", "mal": ["GE-3-01.2"], "status": "utkast" },
+      { "id": "GE-3-01-04", "typ": "ovning", "titel": "Hav och världsdelar", "mal": ["GE-3-01.2"], "status": "utkast" },
+      { "id": "GE-3-01-05", "typ": "teori", "titel": "Ekvatorn och polerna", "mal": ["GE-3-01.3"], "status": "utkast" },
+      { "id": "GE-3-01-06", "typ": "ovning", "titel": "Norr och söder om ekvatorn", "mal": ["GE-3-01.3"], "status": "utkast" },
+      { "id": "GE-3-01-07", "typ": "teori", "titel": "Glob eller karta – vem visar rätt?", "mal": ["GE-3-01.4"], "status": "utkast" },
+      { "id": "GE-3-01-08", "typ": "laboration", "titel": "Skala en apelsin", "mal": ["GE-3-01.4"], "status": "utkast" },
+      { "id": "GE-3-01-09", "typ": "ovning", "titel": "Jämför storlekar", "mal": ["GE-3-01.4"], "status": "utkast" },
+      { "id": "GE-3-01-10", "typ": "teori", "titel": "Kartan i skärmen", "mal": ["GE-3-01.5"], "status": "utkast" },
+      { "id": "GE-3-01-11", "typ": "ovning", "titel": "Zooma in, zooma ut", "mal": ["GE-3-01.5"], "status": "utkast" },
+      { "id": "GE-3-01-12", "typ": "sammanfattning", "titel": "Sammanfattning: Världsdelar och världshav", "mal": ["GE-3-01.1", "GE-3-01.2", "GE-3-01.3", "GE-3-01.4", "GE-3-01.5"], "status": "utkast" },
+      { "id": "GE-3-01-13", "typ": "diagnos", "titel": "Diagnos: Världsdelar och världshav", "mal": ["GE-3-01.1", "GE-3-01.2", "GE-3-01.3", "GE-3-01.4", "GE-3-01.5"], "status": "utkast" },
+      { "id": "GE-3-01-14", "typ": "repetition", "titel": "En gång till: världsdelar och hav", "mal": ["GE-3-01.1", "GE-3-01.2", "GE-3-01.3", "GE-3-01.4", "GE-3-01.5"], "status": "utkast" },
+      { "id": "GE-3-01-15", "typ": "utmaning", "titel": "Utmaning: Jorden runt på åtta ledtrådar", "mal": ["GE-3-01.1", "GE-3-01.2", "GE-3-01.3", "GE-3-01.4", "GE-3-01.5"], "status": "utkast" }
      ]
     },
     {
