@@ -140,10 +140,6 @@ export default function Index() {
               <Link to="/vad-ska-man-kunna" className="font-medium text-primary underline-offset-4 hover:underline">Vad ska man kunna i varje årskurs? Läroplanen, förklarad</Link>
             </p>
             <p className="mt-1 text-center text-sm text-muted-foreground md:text-left">
-              Förälder?{" "}
-              <Link to="/vad-ska-man-kunna" className="font-medium text-primary underline-offset-4 hover:underline">Vad ska man kunna i varje årskurs? Läroplanen, förklarad</Link>
-            </p>
-            <p className="mt-1 text-center text-sm text-muted-foreground md:text-left">
               Rektor eller IT? <Link to="/for-skolor" className="font-medium text-primary underline-offset-4 hover:underline">För skolor</Link> – vad som sparas och hur apparna granskas.
             </p>
           </div>

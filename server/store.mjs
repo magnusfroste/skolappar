@@ -120,6 +120,18 @@ export function createStore(db, { mailer, curriculum, shipholm, siteUrl = 'https
     try { return JSON.parse(r.check_result)[key] ?? null; } catch { return null; }
   }
 
+  // Class mode: apps that have told skolappar about a round (the snippet's round events), read again
+  // at most every five minutes – with the check's finding, what lets a teacher pick an app on /klass.
+  let roundsSeen = { at: 0, ids: new Set() };
+  function reportsRounds(id) {
+    if (Date.now() - roundsSeen.at > 300_000) {
+      roundsSeen = { at: Date.now(), ids: new Set(db.prepare(`SELECT DISTINCT app_id FROM app_events_daily WHERE event IN ('round_start','round_done')`).all().map((r) => r.app_id)) };
+    }
+    return roundsSeen.ids.has(id);
+  }
+  /** Can a teacher pick the app in class mode: its last check found the snippet and round events, or it has reported rounds. */
+  const classMode = (r) => checkField(r, 'class_mode') === true || reportsRounds(r.id);
+
   /** From the last automatic check: ['ai', 'read_aloud', 'listen'] – what the app needs the internet for. */
   function needsInternet(r) {
     if (!r.check_result) return [];
@@ -1003,6 +1015,8 @@ export function createStore(db, { mailer, curriculum, shipholm, siteUrl = 'https
       needs_internet: needsInternet(r),
       // the corner the app asked for Kotten, Skolappar's floating home button (<meta name="skolappar:kotten">)
       kotten: checkField(r, 'kotten'),
+      // a teacher can pick it on /klass: it loads the snippet and reports its rounds
+      class_mode: classMode(r),
       created_at: r.created_at,
       updated_at: r.updated_at,
     };
@@ -1142,7 +1156,7 @@ export function createStore(db, { mailer, curriculum, shipholm, siteUrl = 'https
     return scores;
   }
 
-  function listPublicApps({ search, subjects, ages, types, curriculumArea, sort = 'newest' } = {}) {
+  function listPublicApps({ search, subjects, ages, types, curriculumArea, classOnly = false, sort = 'newest' } = {}) {
     const where = [`status IN ('approved','featured')`];
     const params = [];
     let rows = db.prepare(`SELECT * FROM apps WHERE ${where.join(' AND ')} ORDER BY ${SORTS[sort] || SORTS.newest}`).all(...params);
@@ -1159,6 +1173,7 @@ export function createStore(db, { mailer, curriculum, shipholm, siteUrl = 'https
     filterBy('age', ages);
     filterBy('app_type', types);
     if (curriculumArea) apps = apps.filter((a) => a.curriculum.some((p) => p.area_id === curriculumArea || p.id === curriculumArea));
+    if (classOnly) apps = apps.filter((a) => a.class_mode);
     if (search) apps = searchApps(apps, search);
     return apps;
   }

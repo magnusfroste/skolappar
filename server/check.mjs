@@ -156,6 +156,11 @@ export function createChecker({ fetchPage, now = () => Date.now() }) {
     if (foreignScripts.length) add('own_files', 'warn', `Skript hämtas från andra webbplatser: ${foreignScripts.join(', ')}. Lägg dem i appen, så fungerar den även när de inte svarar.`, 'teknik');
     else add('own_files', 'ok', 'Alla skript ligger på appens egen adress.', 'teknik');
 
+    // class mode: a teacher can pick the app only when it loads the snippet and tells it about rounds
+    const classMode = snippet && /\bround_done\b/.test(text);
+    if (classMode) add('class_mode', 'ok', 'Appen berättar om sina omgångar (round_done): lärare kan välja den i klassläget.', 'kodsnutten');
+    else add('class_mode', 'warn', `Appen ${snippet ? 'berättar inte om sina omgångar' : 'saknar kodsnutten'}, så den går inte att välja i klassläget (skolappar.org/klass). Skicka skolappar.event('round_start') och skolappar.event('round_done', procent) runt varje omgång.`, 'kodsnutten');
+
     if (snippet) add('snippet', 'ok', 'Kodsnutten kotten.js är med: skaparen får se hur appen används.', 'kodsnutten');
     else add('snippet', 'warn', 'Kodsnutten kotten.js saknas. Med den ser skaparen hur långt barnen kommer och var de slutar – anonymt.', 'kodsnutten');
 
@@ -205,6 +210,6 @@ export function createChecker({ fetchPage, now = () => Date.now() }) {
     add('weight', weight > HEAVY ? 'warn' : 'ok',
       `Sidan, dess skript och stilmallar väger ${partial ? 'minst ' : ''}${mb} MB${weight > HEAVY ? '. Det är tungt för en platta på skolans nät; komprimera och ladda bara det som behövs' : ''}.`, 'teknik');
 
-    return done({ final_url: final.href, title: title || null, needs_internet: needs, kotten, version, updated });
+    return done({ final_url: final.href, title: title || null, needs_internet: needs, kotten, class_mode: classMode, version, updated });
   };
 }

@@ -36,7 +36,7 @@ describe('check_app', () => {
     const check = createChecker({ fetchPage: fakeWeb({
       'https://klocka.example/': { body: GOOD },
       'https://klocka.example/app.css': { type: 'text/css', body: '.board{touch-action:manipulation}' },
-      'https://klocka.example/app.js': { type: 'text/javascript', body: 'localStorage.setItem("level", 2)' },
+      'https://klocka.example/app.js': { type: 'text/javascript', body: 'localStorage.setItem("level", 2);skolappar.event("round_done",80)' },
     }) });
     const r = await check('https://klocka.example/');
     assert.equal(r.passed, true, JSON.stringify(r.checks.filter((c) => c.status !== 'ok')));
@@ -93,6 +93,26 @@ describe('check_app', () => {
     assert.match(both.checks.find((c) => c.id === 'needs_internet').message, /AI och uppläsning.*inget att fylla i/);
     assert.deepEqual((await web('new Audio("/ljud/hej.mp3")')).needs_internet, []);
     assert.deepEqual((await web('x("https://api.shipholm.com/listen")')).needs_internet, ['listen']);
+  });
+
+  test('class mode: an app with the snippet that reports its rounds can be picked by a teacher', async () => {
+    const web = (body, js) => createChecker({ fetchPage: fakeWeb({
+      'https://runda.example/': { body },
+      'https://runda.example/app.css': { type: 'text/css', body: '.board{touch-action:manipulation}' },
+      'https://runda.example/app.js': { type: 'text/javascript', body: js },
+    }) })('https://runda.example/');
+    const rounds = 'skolappar.event("round_start");skolappar.event("round_done",80)';
+    const yes = await web(GOOD, rounds);
+    assert.equal(yes.class_mode, true);
+    assert.equal(status(yes, 'class_mode'), 'ok');
+    const noRounds = await web(GOOD, 'skolappar.event("level",2)');
+    assert.equal(noRounds.class_mode, false);
+    assert.equal(status(noRounds, 'class_mode'), 'warn');
+    assert.match(noRounds.checks.find((c) => c.id === 'class_mode').message, /berättar inte om sina omgångar/);
+    assert.equal(noRounds.passed, true, 'a warning, not a failure');
+    const noSnippet = await web(GOOD.replace(/<script src="https:\/\/www\.skolappar\.com\/kotten\.js" defer><\/script>/, ''), rounds);
+    assert.equal(noSnippet.class_mode, false, 'the rounds reach no one without the snippet');
+    assert.match(noSnippet.checks.find((c) => c.id === 'class_mode').message, /saknar kodsnutten/);
   });
 
   test('what breaks the guide is a fail; what could be better is a warning', async () => {

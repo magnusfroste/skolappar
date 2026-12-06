@@ -23,8 +23,8 @@ export default function ClassStart() {
   const preset = useRef(false);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
-  const { data: apps = [], isLoading } = useApps({ search: search.trim() || undefined, sort: "recommended" });
-  const { data: all = [] } = useApps({ sort: "recommended" });
+  const { data: apps = [], isLoading } = useApps({ search: search.trim() || undefined, sort: "recommended", klass: true });
+  const { data: all = [] } = useApps({ sort: "recommended", klass: true });
   const mine = useMemo(() => savedLessons(), []);
 
   // an app's page links here with ?app=<id>: it is picked from the start
@@ -119,6 +119,7 @@ export default function ClassStart() {
         <section className="mt-10 grid gap-6 lg:grid-cols-[1fr_20rem]" aria-labelledby="valj">
           <div>
             <h2 id="valj" className="font-heading text-2xl font-bold">Välj appar</h2>
+            <p className="mt-1 text-sm text-muted-foreground">Här finns apparna som berättar om sina omgångar, så att du ser klassens resultat.</p>
             <div className="relative mt-3">
               <Search className="absolute left-3 top-1/2 h-5 w-5 -translate-y-1/2 text-muted-foreground" />
               <Input

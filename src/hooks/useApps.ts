@@ -20,6 +20,8 @@ export interface App {
   needs_internet?: string[];
   /** The corner the app asked for Kotten, Skolappar's home button (read from its HTML by the check). */
   kotten?: 'top-left' | 'top-right' | 'bottom-left' | 'bottom-right' | null;
+  /** A teacher can pick it in class mode: it loads the snippet and reports its rounds. */
+  class_mode?: boolean;
   profile?: {
     display_name: string | null;
     avatar_url: string | null;
@@ -88,6 +90,8 @@ interface AppsFilters {
   /** An area of Lgr22, e.g. MA.1-3.1. */
   lgr?: string;
   sort?: 'recommended' | 'newest' | 'popular' | 'comments';
+  /** Only apps a teacher can pick in class mode. */
+  klass?: boolean;
 }
 
 export function useApps(filters: AppsFilters = {}) {
@@ -101,6 +105,7 @@ export function useApps(filters: AppsFilters = {}) {
       if (filters.types?.length) q.set('types', filters.types.join(','));
       if (filters.lgr) q.set('lgr', filters.lgr);
       if (filters.sort) q.set('sort', filters.sort);
+      if (filters.klass) q.set('klass', '1');
       return api.get<App[]>(`/api/apps?${q}`);
     },
     // while a new search or filter loads, the last list stays (no flashing placeholders while typing)

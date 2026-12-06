@@ -517,7 +517,7 @@ export function createTools({ store, images, checkApp, journey, curriculum, chec
       title: 'Kontrollera alla publicerade appar igen',
       description: 'Kör den automatiska kontrollen (check_app) på varje publicerad app igen, en i taget, och sparar resultatet – ' +
         'till exempel efter att kontrollen lärt sig något nytt (vad appen behöver internet för, som katalogen visar på kortet). ' +
-        'Svarar med hur många som kontrollerades och vilka som behöver internet.',
+        'Svarar med hur många som kontrollerades, hur många som kan väljas i klassläget och vilka som behöver internet.',
       inputSchema: obj({}),
       annotations: { readOnlyHint: false, destructiveHint: false, idempotentHint: true },
       handler: async () => {
@@ -525,14 +525,16 @@ export function createTools({ store, images, checkApp, journey, curriculum, chec
         const apps = store.listAdminApps().filter((a) => ['approved', 'featured'].includes(a.status));
         const online = [];
         let failed = 0;
+        let classMode = 0;
         for (const a of apps) {
           try {
             const result = await checkApp(a.url);
             store.saveCheck(a.id, result);
+            if (result.class_mode) classMode += 1;
             if (result.needs_internet?.length) online.push({ title: a.title, needs_internet: result.needs_internet });
           } catch { failed += 1; }
         }
-        return { checked: apps.length - failed, failed, needs_internet: online };
+        return { checked: apps.length - failed, failed, class_mode: classMode, needs_internet: online };
       },
     },
     {
