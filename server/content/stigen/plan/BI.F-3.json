@@ -534,16 +534,16 @@
             "Hälsa handlar bara om kroppen."
           ],
           "blad": [
-            { "id": "BI-3-04-01", "typ": "teori", "titel": "Tallriksmodellen", "mal": ["BI-3-04.1"], "status": "planerad" },
-            { "id": "BI-3-04-02", "typ": "ovning", "titel": "Bygg en lunch", "mal": ["BI-3-04.1"], "status": "planerad" },
-            { "id": "BI-3-04-03", "typ": "teori", "titel": "Sömn och rörelse", "mal": ["BI-3-04.2"], "status": "planerad" },
-            { "id": "BI-3-04-04", "typ": "ovning", "titel": "Dygnet runt", "mal": ["BI-3-04.2"], "status": "planerad" },
-            { "id": "BI-3-04-05", "typ": "teori", "titel": "Vänner och känslor", "mal": ["BI-3-04.3"], "status": "planerad" },
-            { "id": "BI-3-04-06", "typ": "ovning", "titel": "Vad kan man göra?", "mal": ["BI-3-04.3"], "status": "planerad" },
-            { "id": "BI-3-04-07", "typ": "sammanfattning", "titel": "Sammanfattning: hälsa", "mal": ["BI-3-04.1","BI-3-04.2","BI-3-04.3"], "status": "planerad" },
-            { "id": "BI-3-04-08", "typ": "diagnos", "titel": "Diagnos: hälsa", "mal": ["BI-3-04.1","BI-3-04.2","BI-3-04.3"], "status": "planerad" },
-            { "id": "BI-3-04-09", "typ": "repetition", "titel": "En gång till: må bra", "mal": ["BI-3-04.1","BI-3-04.2","BI-3-04.3"], "status": "planerad" },
-            { "id": "BI-3-04-10", "typ": "utmaning", "titel": "Utmaning: hälsoveckan", "mal": ["BI-3-04.1","BI-3-04.2","BI-3-04.3"], "status": "planerad" }
+            { "id": "BI-3-04-01", "typ": "teori", "titel": "Tallriksmodellen", "mal": ["BI-3-04.1"], "status": "utkast" },
+            { "id": "BI-3-04-02", "typ": "ovning", "titel": "Bygg en lunch", "mal": ["BI-3-04.1"], "status": "utkast" },
+            { "id": "BI-3-04-03", "typ": "teori", "titel": "Sömn och rörelse", "mal": ["BI-3-04.2"], "status": "utkast" },
+            { "id": "BI-3-04-04", "typ": "ovning", "titel": "Dygnet runt", "mal": ["BI-3-04.2"], "status": "utkast" },
+            { "id": "BI-3-04-05", "typ": "teori", "titel": "Vänner och känslor", "mal": ["BI-3-04.3"], "status": "utkast" },
+            { "id": "BI-3-04-06", "typ": "ovning", "titel": "Vad kan man göra?", "mal": ["BI-3-04.3"], "status": "utkast" },
+            { "id": "BI-3-04-07", "typ": "sammanfattning", "titel": "Sammanfattning: hälsa", "mal": ["BI-3-04.1","BI-3-04.2","BI-3-04.3"], "status": "utkast" },
+            { "id": "BI-3-04-08", "typ": "diagnos", "titel": "Diagnos: hälsa", "mal": ["BI-3-04.1","BI-3-04.2","BI-3-04.3"], "status": "utkast" },
+            { "id": "BI-3-04-09", "typ": "repetition", "titel": "En gång till: må bra", "mal": ["BI-3-04.1","BI-3-04.2","BI-3-04.3"], "status": "utkast" },
+            { "id": "BI-3-04-10", "typ": "utmaning", "titel": "Utmaning: hälsoveckan", "mal": ["BI-3-04.1","BI-3-04.2","BI-3-04.3"], "status": "utkast" }
           ] },
         { "id": "BI-3-05", "titel": "Naturforskare: fältstudie och berättelser", "termin": "vt", "veckor": 3,
           "laroplan": ["BI.1-3.5.1","BI.1-3.5.2","BI.1-3.1.2","FY.1-3.5.1","KE.1-3.5.1","FY.1-3.5.2","KE.1-3.5.2","FY.1-3.1.2","KE.1-3.1.2"],
