@@ -74,23 +74,23 @@
       "Julen är kristendomens viktigaste högtid."
      ],
      "blad": [
-      { "id": "RE-4-02-01", "typ": "teori", "titel": "Jesus från Nasaret", "mal": ["RE-4-02.1"], "status": "planerad" },
-      { "id": "RE-4-02-02", "typ": "ovning", "titel": "Jesu liv på en tidslinje", "mal": ["RE-4-02.1"], "status": "planerad" },
-      { "id": "RE-4-02-03", "typ": "teori", "titel": "Kärlek, förlåtelse och en Gud som är tre", "mal": ["RE-4-02.1"], "status": "planerad" },
-      { "id": "RE-4-02-04", "typ": "teori", "titel": "Bibeln – två testamenten", "mal": ["RE-4-02.2"], "status": "planerad" },
-      { "id": "RE-4-02-05", "typ": "las", "titel": "Den förlorade sonen", "mal": ["RE-4-02.2"], "status": "planerad" },
-      { "id": "RE-4-02-06", "typ": "ovning", "titel": "Tolka liknelsen", "mal": ["RE-4-02.2"], "status": "planerad" },
-      { "id": "RE-4-02-07", "typ": "teori", "titel": "Påsken – den viktigaste högtiden", "mal": ["RE-4-02.3"], "status": "planerad" },
-      { "id": "RE-4-02-08", "typ": "teori", "titel": "Från dop till begravning", "mal": ["RE-4-02.3"], "status": "planerad" },
-      { "id": "RE-4-02-09", "typ": "ovning", "titel": "Högtider och ritualer", "mal": ["RE-4-02.3"], "status": "planerad" },
-      { "id": "RE-4-02-10", "typ": "teori", "titel": "Kyrkans rum", "mal": ["RE-4-02.4"], "status": "planerad" },
-      { "id": "RE-4-02-11", "typ": "ovning", "titel": "Hitta i kyrkan", "mal": ["RE-4-02.4"], "status": "planerad" },
-      { "id": "RE-4-02-12", "typ": "teori", "titel": "En tro – många kyrkor", "mal": ["RE-4-02.5"], "status": "planerad" },
-      { "id": "RE-4-02-13", "typ": "ovning", "titel": "Tre grenar", "mal": ["RE-4-02.5"], "status": "planerad" },
-      { "id": "RE-4-02-14", "typ": "sammanfattning", "titel": "Sammanfattning: Kristendomen", "mal": ["RE-4-02.1", "RE-4-02.2", "RE-4-02.3", "RE-4-02.4", "RE-4-02.5"], "status": "planerad" },
-      { "id": "RE-4-02-15", "typ": "diagnos", "titel": "Diagnos: Kristendomen", "mal": ["RE-4-02.1", "RE-4-02.2", "RE-4-02.3", "RE-4-02.4", "RE-4-02.5"], "status": "planerad" },
-      { "id": "RE-4-02-16", "typ": "repetition", "titel": "En gång till: kristendomen", "mal": ["RE-4-02.1", "RE-4-02.2", "RE-4-02.3", "RE-4-02.4", "RE-4-02.5"], "status": "planerad" },
-      { "id": "RE-4-02-17", "typ": "utmaning", "titel": "Utmaning: Kyrkoårets hjul", "mal": ["RE-4-02.1", "RE-4-02.2", "RE-4-02.3", "RE-4-02.4", "RE-4-02.5"], "status": "planerad" }
+      { "id": "RE-4-02-01", "typ": "teori", "titel": "Jesus från Nasaret", "mal": ["RE-4-02.1"], "status": "utkast" },
+      { "id": "RE-4-02-02", "typ": "ovning", "titel": "Jesu liv på en tidslinje", "mal": ["RE-4-02.1"], "status": "utkast" },
+      { "id": "RE-4-02-03", "typ": "teori", "titel": "Kärlek, förlåtelse och en Gud som är tre", "mal": ["RE-4-02.1"], "status": "utkast" },
+      { "id": "RE-4-02-04", "typ": "teori", "titel": "Bibeln – två testamenten", "mal": ["RE-4-02.2"], "status": "utkast" },
+      { "id": "RE-4-02-05", "typ": "las", "titel": "Den förlorade sonen", "mal": ["RE-4-02.2"], "status": "utkast" },
+      { "id": "RE-4-02-06", "typ": "ovning", "titel": "Tolka liknelsen", "mal": ["RE-4-02.2"], "status": "utkast" },
+      { "id": "RE-4-02-07", "typ": "teori", "titel": "Påsken – den viktigaste högtiden", "mal": ["RE-4-02.3"], "status": "utkast" },
+      { "id": "RE-4-02-08", "typ": "teori", "titel": "Från dop till begravning", "mal": ["RE-4-02.3"], "status": "utkast" },
+      { "id": "RE-4-02-09", "typ": "ovning", "titel": "Högtider och ritualer", "mal": ["RE-4-02.3"], "status": "utkast" },
+      { "id": "RE-4-02-10", "typ": "teori", "titel": "Kyrkans rum", "mal": ["RE-4-02.4"], "status": "utkast" },
+      { "id": "RE-4-02-11", "typ": "ovning", "titel": "Hitta i kyrkan", "mal": ["RE-4-02.4"], "status": "utkast" },
+      { "id": "RE-4-02-12", "typ": "teori", "titel": "En tro – många kyrkor", "mal": ["RE-4-02.5"], "status": "utkast" },
+      { "id": "RE-4-02-13", "typ": "ovning", "titel": "Tre grenar", "mal": ["RE-4-02.5"], "status": "utkast" },
+      { "id": "RE-4-02-14", "typ": "sammanfattning", "titel": "Sammanfattning: Kristendomen", "mal": ["RE-4-02.1", "RE-4-02.2", "RE-4-02.3", "RE-4-02.4", "RE-4-02.5"], "status": "utkast" },
+      { "id": "RE-4-02-15", "typ": "diagnos", "titel": "Diagnos: Kristendomen", "mal": ["RE-4-02.1", "RE-4-02.2", "RE-4-02.3", "RE-4-02.4", "RE-4-02.5"], "status": "utkast" },
+      { "id": "RE-4-02-16", "typ": "repetition", "titel": "En gång till: kristendomen", "mal": ["RE-4-02.1", "RE-4-02.2", "RE-4-02.3", "RE-4-02.4", "RE-4-02.5"], "status": "utkast" },
+      { "id": "RE-4-02-17", "typ": "utmaning", "titel": "Utmaning: Kyrkoårets hjul", "mal": ["RE-4-02.1", "RE-4-02.2", "RE-4-02.3", "RE-4-02.4", "RE-4-02.5"], "status": "utkast" }
      ]
     },
     {
@@ -335,19 +335,19 @@
       "Sverige har alltid haft religionsfrihet."
      ],
      "blad": [
-      { "id": "RE-6-02-01", "typ": "teori", "titel": "Kristna spår i vardagen", "mal": ["RE-6-02.1"], "status": "planerad" },
-      { "id": "RE-6-02-02", "typ": "ovning", "titel": "Spåren i almanackan", "mal": ["RE-6-02.1"], "status": "planerad" },
-      { "id": "RE-6-02-03", "typ": "teori", "titel": "När alla måste tillhöra kyrkan", "mal": ["RE-6-02.2"], "status": "planerad" },
-      { "id": "RE-6-02-04", "typ": "teori", "titel": "Vägen till religionsfrihet", "mal": ["RE-6-02.2"], "status": "planerad" },
-      { "id": "RE-6-02-05", "typ": "ovning", "titel": "Tidslinje: från tvång till frihet", "mal": ["RE-6-02.2"], "status": "planerad" },
-      { "id": "RE-6-02-06", "typ": "teori", "titel": "Sverige i dag – många sätt att tro", "mal": ["RE-6-02.3"], "status": "planerad" },
-      { "id": "RE-6-02-07", "typ": "ovning", "titel": "Läs diagrammet", "mal": ["RE-6-02.3"], "status": "planerad" },
-      { "id": "RE-6-02-08", "typ": "teori", "titel": "Bilden av religion", "mal": ["RE-6-02.4"], "status": "planerad" },
-      { "id": "RE-6-02-09", "typ": "ovning", "titel": "Källuppgift: tre sätt att visa samma högtid", "mal": ["RE-6-02.4"], "status": "planerad" },
-      { "id": "RE-6-02-10", "typ": "sammanfattning", "titel": "Sammanfattning: Religion i Sverige förr och nu", "mal": ["RE-6-02.1", "RE-6-02.2", "RE-6-02.3", "RE-6-02.4"], "status": "planerad" },
-      { "id": "RE-6-02-11", "typ": "diagnos", "titel": "Diagnos: Religion i Sverige förr och nu", "mal": ["RE-6-02.1", "RE-6-02.2", "RE-6-02.3", "RE-6-02.4"], "status": "planerad" },
-      { "id": "RE-6-02-12", "typ": "repetition", "titel": "En gång till: religion och samhälle", "mal": ["RE-6-02.1", "RE-6-02.2", "RE-6-02.3", "RE-6-02.4"], "status": "planerad" },
-      { "id": "RE-6-02-13", "typ": "utmaning", "titel": "Utmaning: Hemortens religiösa karta", "mal": ["RE-6-02.1", "RE-6-02.2", "RE-6-02.3", "RE-6-02.4"], "status": "planerad" }
+      { "id": "RE-6-02-01", "typ": "teori", "titel": "Kristna spår i vardagen", "mal": ["RE-6-02.1"], "status": "utkast" },
+      { "id": "RE-6-02-02", "typ": "ovning", "titel": "Spåren i almanackan", "mal": ["RE-6-02.1"], "status": "utkast" },
+      { "id": "RE-6-02-03", "typ": "teori", "titel": "När alla måste tillhöra kyrkan", "mal": ["RE-6-02.2"], "status": "utkast" },
+      { "id": "RE-6-02-04", "typ": "teori", "titel": "Vägen till religionsfrihet", "mal": ["RE-6-02.2"], "status": "utkast" },
+      { "id": "RE-6-02-05", "typ": "ovning", "titel": "Tidslinje: från tvång till frihet", "mal": ["RE-6-02.2"], "status": "utkast" },
+      { "id": "RE-6-02-06", "typ": "teori", "titel": "Sverige i dag – många sätt att tro", "mal": ["RE-6-02.3"], "status": "utkast" },
+      { "id": "RE-6-02-07", "typ": "ovning", "titel": "Läs diagrammet", "mal": ["RE-6-02.3"], "status": "utkast" },
+      { "id": "RE-6-02-08", "typ": "teori", "titel": "Bilden av religion", "mal": ["RE-6-02.4"], "status": "utkast" },
+      { "id": "RE-6-02-09", "typ": "ovning", "titel": "Källuppgift: tre sätt att visa samma högtid", "mal": ["RE-6-02.4"], "status": "utkast" },
+      { "id": "RE-6-02-10", "typ": "sammanfattning", "titel": "Sammanfattning: Religion i Sverige förr och nu", "mal": ["RE-6-02.1", "RE-6-02.2", "RE-6-02.3", "RE-6-02.4"], "status": "utkast" },
+      { "id": "RE-6-02-11", "typ": "diagnos", "titel": "Diagnos: Religion i Sverige förr och nu", "mal": ["RE-6-02.1", "RE-6-02.2", "RE-6-02.3", "RE-6-02.4"], "status": "utkast" },
+      { "id": "RE-6-02-12", "typ": "repetition", "titel": "En gång till: religion och samhälle", "mal": ["RE-6-02.1", "RE-6-02.2", "RE-6-02.3", "RE-6-02.4"], "status": "utkast" },
+      { "id": "RE-6-02-13", "typ": "utmaning", "titel": "Utmaning: Hemortens religiösa karta", "mal": ["RE-6-02.1", "RE-6-02.2", "RE-6-02.3", "RE-6-02.4"], "status": "utkast" }
      ]
     },
     {
