@@ -282,16 +282,16 @@
             "När man sover gör kroppen ingenting."
           ],
           "blad": [
-            { "id": "BI-1-05-01", "typ": "teori", "titel": "Kroppen behöver vila, mat och rörelse", "mal": ["BI-1-05.1"], "status": "planerad" },
-            { "id": "BI-1-05-02", "typ": "ovning", "titel": "En bra dag för kroppen", "mal": ["BI-1-05.1"], "status": "planerad" },
-            { "id": "BI-1-05-03", "typ": "teori", "titel": "Tvätta händerna – så här", "mal": ["BI-1-05.2"], "status": "planerad" },
-            { "id": "BI-1-05-04", "typ": "laboration", "titel": "Glitterbaciller", "mal": ["BI-1-05.2"], "status": "planerad" },
-            { "id": "BI-1-05-05", "typ": "teori", "titel": "En bra kompis", "mal": ["BI-1-05.3"], "status": "planerad" },
-            { "id": "BI-1-05-06", "typ": "ovning", "titel": "Kompiskort", "mal": ["BI-1-05.3"], "status": "planerad" },
-            { "id": "BI-1-05-07", "typ": "sammanfattning", "titel": "Sammanfattning: må bra", "mal": ["BI-1-05.1","BI-1-05.2","BI-1-05.3"], "status": "planerad" },
-            { "id": "BI-1-05-08", "typ": "diagnos", "titel": "Diagnos: må bra", "mal": ["BI-1-05.1","BI-1-05.2","BI-1-05.3"], "status": "planerad" },
-            { "id": "BI-1-05-09", "typ": "repetition", "titel": "En gång till: sova, äta, röra sig, tvätta", "mal": ["BI-1-05.1","BI-1-05.2","BI-1-05.3"], "status": "planerad" },
-            { "id": "BI-1-05-10", "typ": "utmaning", "titel": "Utmaning: hälsodetektiven", "mal": ["BI-1-05.1","BI-1-05.2","BI-1-05.3"], "status": "planerad" }
+            { "id": "BI-1-05-01", "typ": "teori", "titel": "Kroppen behöver vila, mat och rörelse", "mal": ["BI-1-05.1"], "status": "utkast" },
+            { "id": "BI-1-05-02", "typ": "ovning", "titel": "En bra dag för kroppen", "mal": ["BI-1-05.1"], "status": "utkast" },
+            { "id": "BI-1-05-03", "typ": "teori", "titel": "Tvätta händerna – så här", "mal": ["BI-1-05.2"], "status": "utkast" },
+            { "id": "BI-1-05-04", "typ": "laboration", "titel": "Glitterbaciller", "mal": ["BI-1-05.2"], "status": "utkast" },
+            { "id": "BI-1-05-05", "typ": "teori", "titel": "En bra kompis", "mal": ["BI-1-05.3"], "status": "utkast" },
+            { "id": "BI-1-05-06", "typ": "ovning", "titel": "Kompiskort", "mal": ["BI-1-05.3"], "status": "utkast" },
+            { "id": "BI-1-05-07", "typ": "sammanfattning", "titel": "Sammanfattning: må bra", "mal": ["BI-1-05.1","BI-1-05.2","BI-1-05.3"], "status": "utkast" },
+            { "id": "BI-1-05-08", "typ": "diagnos", "titel": "Diagnos: må bra", "mal": ["BI-1-05.1","BI-1-05.2","BI-1-05.3"], "status": "utkast" },
+            { "id": "BI-1-05-09", "typ": "repetition", "titel": "En gång till: sova, äta, röra sig, tvätta", "mal": ["BI-1-05.1","BI-1-05.2","BI-1-05.3"], "status": "utkast" },
+            { "id": "BI-1-05-10", "typ": "utmaning", "titel": "Utmaning: hälsodetektiven", "mal": ["BI-1-05.1","BI-1-05.2","BI-1-05.3"], "status": "utkast" }
           ] }
       ] },
     { "ak": "2",
