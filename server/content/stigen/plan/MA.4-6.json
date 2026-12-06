@@ -165,19 +165,19 @@
           "Resten ska alltid bara skrivas upp – i ett problem behöver man inte fundera på vad den betyder."
         ],
         "blad": [
-          {"id":"MA-4-05-01","typ":"teori","titel":"Dela lika eller mäta upp?","mal":["MA-4-05.1"],"status":"planerad"},
-          {"id":"MA-4-05-02","typ":"ovning","titel":"Division och multiplikation hör ihop","mal":["MA-4-05.1"],"status":"planerad"},
-          {"id":"MA-4-05-03","typ":"teori","titel":"När det blir något över – rest","mal":["MA-4-05.2"],"status":"planerad"},
-          {"id":"MA-4-05-04","typ":"ovning","titel":"Division med rest","mal":["MA-4-05.2"],"status":"planerad"},
-          {"id":"MA-4-05-05","typ":"teori","titel":"Dela med 10 och 100","mal":["MA-4-05.3"],"status":"planerad"},
-          {"id":"MA-4-05-06","typ":"ovning","titel":"Dela tiotal och hundratal","mal":["MA-4-05.3"],"status":"planerad"},
-          {"id":"MA-4-05-07","typ":"teori","titel":"Kort division","mal":["MA-4-05.4"],"status":"planerad"},
-          {"id":"MA-4-05-08","typ":"ovning","titel":"Kort division steg för steg","mal":["MA-4-05.4"],"status":"planerad"},
-          {"id":"MA-4-05-09","typ":"ovning","titel":"Vad gör vi med resten?","mal":["MA-4-05.2","MA-4-05.4"],"status":"planerad"},
-          {"id":"MA-4-05-10","typ":"sammanfattning","titel":"Division på en sida","mal":["MA-4-05.1","MA-4-05.2","MA-4-05.3","MA-4-05.4"],"status":"planerad"},
-          {"id":"MA-4-05-11","typ":"diagnos","titel":"Diagnos: division","mal":["MA-4-05.1","MA-4-05.2","MA-4-05.3","MA-4-05.4"],"status":"planerad"},
-          {"id":"MA-4-05-12","typ":"repetition","titel":"Repetition: division","mal":["MA-4-05.1","MA-4-05.2","MA-4-05.3","MA-4-05.4"],"status":"planerad"},
-          {"id":"MA-4-05-13","typ":"utmaning","titel":"Utmaning: divisionsdetektiven","mal":["MA-4-05.1","MA-4-05.2","MA-4-05.3","MA-4-05.4"],"status":"planerad"}
+          {"id":"MA-4-05-01","typ":"teori","titel":"Dela lika eller mäta upp?","mal":["MA-4-05.1"],"status":"utkast"},
+          {"id":"MA-4-05-02","typ":"ovning","titel":"Division och multiplikation hör ihop","mal":["MA-4-05.1"],"status":"utkast"},
+          {"id":"MA-4-05-03","typ":"teori","titel":"När det blir något över – rest","mal":["MA-4-05.2"],"status":"utkast"},
+          {"id":"MA-4-05-04","typ":"ovning","titel":"Division med rest","mal":["MA-4-05.2"],"status":"utkast"},
+          {"id":"MA-4-05-05","typ":"teori","titel":"Dela med 10 och 100","mal":["MA-4-05.3"],"status":"utkast"},
+          {"id":"MA-4-05-06","typ":"ovning","titel":"Dela tiotal och hundratal","mal":["MA-4-05.3"],"status":"utkast"},
+          {"id":"MA-4-05-07","typ":"teori","titel":"Kort division","mal":["MA-4-05.4"],"status":"utkast"},
+          {"id":"MA-4-05-08","typ":"ovning","titel":"Kort division steg för steg","mal":["MA-4-05.4"],"status":"utkast"},
+          {"id":"MA-4-05-09","typ":"ovning","titel":"Vad gör vi med resten?","mal":["MA-4-05.2","MA-4-05.4"],"status":"utkast"},
+          {"id":"MA-4-05-10","typ":"sammanfattning","titel":"Division på en sida","mal":["MA-4-05.1","MA-4-05.2","MA-4-05.3","MA-4-05.4"],"status":"utkast"},
+          {"id":"MA-4-05-11","typ":"diagnos","titel":"Diagnos: division","mal":["MA-4-05.1","MA-4-05.2","MA-4-05.3","MA-4-05.4"],"status":"utkast"},
+          {"id":"MA-4-05-12","typ":"repetition","titel":"Repetition: division","mal":["MA-4-05.1","MA-4-05.2","MA-4-05.3","MA-4-05.4"],"status":"utkast"},
+          {"id":"MA-4-05-13","typ":"utmaning","titel":"Utmaning: divisionsdetektiven","mal":["MA-4-05.1","MA-4-05.2","MA-4-05.3","MA-4-05.4"],"status":"utkast"}
         ]
       },
       { "id": "MA-4-06", "titel": "Decimaltal: tiondelar och hundradelar", "termin": "vt", "veckor": 4,
