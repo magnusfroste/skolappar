@@ -538,19 +538,19 @@
       "När majoriteten har bestämt behöver ingen lyssna på de andra."
      ],
      "blad": [
-      { "id": "SH-3-02-01", "typ": "teori", "titel": "Mänskliga rättigheter – för alla", "mal": ["SH-3-02.1"], "status": "planerad" },
-      { "id": "SH-3-02-02", "typ": "ovning", "titel": "Vilken rättighet handlar det om?", "mal": ["SH-3-02.1"], "status": "planerad" },
-      { "id": "SH-3-02-03", "typ": "teori", "titel": "Barnkonventionen är lag", "mal": ["SH-3-02.2"], "status": "planerad" },
-      { "id": "SH-3-02-04", "typ": "ovning", "titel": "Barnets bästa", "mal": ["SH-3-02.2"], "status": "planerad" },
-      { "id": "SH-3-02-05", "typ": "teori", "titel": "Majoriteten bestämmer – men alla räknas", "mal": ["SH-3-02.3"], "status": "planerad" },
-      { "id": "SH-3-02-06", "typ": "ovning", "titel": "Rättvis omröstning?", "mal": ["SH-3-02.3"], "status": "planerad" },
-      { "id": "SH-3-02-07", "typ": "teori", "titel": "Yttrandefrihet", "mal": ["SH-3-02.4"], "status": "planerad" },
-      { "id": "SH-3-02-08", "typ": "ovning", "titel": "Säga sin mening – var går gränsen?", "mal": ["SH-3-02.4"], "status": "planerad" },
-      { "id": "SH-3-02-09", "typ": "laboration", "titel": "Rollkort: skolgårdens nya regel", "mal": ["SH-3-02.3", "SH-3-02.4"], "status": "planerad" },
-      { "id": "SH-3-02-10", "typ": "sammanfattning", "titel": "Sammanfattning: Rättigheter och demokrati", "mal": ["SH-3-02.1", "SH-3-02.2", "SH-3-02.3", "SH-3-02.4"], "status": "planerad" },
-      { "id": "SH-3-02-11", "typ": "diagnos", "titel": "Diagnos: Rättigheter och demokrati", "mal": ["SH-3-02.1", "SH-3-02.2", "SH-3-02.3", "SH-3-02.4"], "status": "planerad" },
-      { "id": "SH-3-02-12", "typ": "repetition", "titel": "En gång till: rättigheter och demokrati", "mal": ["SH-3-02.1", "SH-3-02.2", "SH-3-02.3", "SH-3-02.4"], "status": "planerad" },
-      { "id": "SH-3-02-13", "typ": "utmaning", "titel": "Utmaning: Landet utan rättigheter", "mal": ["SH-3-02.1", "SH-3-02.2", "SH-3-02.3", "SH-3-02.4"], "status": "planerad" }
+      { "id": "SH-3-02-01", "typ": "teori", "titel": "Mänskliga rättigheter – för alla", "mal": ["SH-3-02.1"], "status": "utkast" },
+      { "id": "SH-3-02-02", "typ": "ovning", "titel": "Vilken rättighet handlar det om?", "mal": ["SH-3-02.1"], "status": "utkast" },
+      { "id": "SH-3-02-03", "typ": "teori", "titel": "Barnkonventionen är lag", "mal": ["SH-3-02.2"], "status": "utkast" },
+      { "id": "SH-3-02-04", "typ": "ovning", "titel": "Barnets bästa", "mal": ["SH-3-02.2"], "status": "utkast" },
+      { "id": "SH-3-02-05", "typ": "teori", "titel": "Majoriteten bestämmer – men alla räknas", "mal": ["SH-3-02.3"], "status": "utkast" },
+      { "id": "SH-3-02-06", "typ": "ovning", "titel": "Rättvis omröstning?", "mal": ["SH-3-02.3"], "status": "utkast" },
+      { "id": "SH-3-02-07", "typ": "teori", "titel": "Yttrandefrihet", "mal": ["SH-3-02.4"], "status": "utkast" },
+      { "id": "SH-3-02-08", "typ": "ovning", "titel": "Säga sin mening – var går gränsen?", "mal": ["SH-3-02.4"], "status": "utkast" },
+      { "id": "SH-3-02-09", "typ": "laboration", "titel": "Rollkort: skolgårdens nya regel", "mal": ["SH-3-02.3", "SH-3-02.4"], "status": "utkast" },
+      { "id": "SH-3-02-10", "typ": "sammanfattning", "titel": "Sammanfattning: Rättigheter och demokrati", "mal": ["SH-3-02.1", "SH-3-02.2", "SH-3-02.3", "SH-3-02.4"], "status": "utkast" },
+      { "id": "SH-3-02-11", "typ": "diagnos", "titel": "Diagnos: Rättigheter och demokrati", "mal": ["SH-3-02.1", "SH-3-02.2", "SH-3-02.3", "SH-3-02.4"], "status": "utkast" },
+      { "id": "SH-3-02-12", "typ": "repetition", "titel": "En gång till: rättigheter och demokrati", "mal": ["SH-3-02.1", "SH-3-02.2", "SH-3-02.3", "SH-3-02.4"], "status": "utkast" },
+      { "id": "SH-3-02-13", "typ": "utmaning", "titel": "Utmaning: Landet utan rättigheter", "mal": ["SH-3-02.1", "SH-3-02.2", "SH-3-02.3", "SH-3-02.4"], "status": "utkast" }
      ]
     },
     {
