@@ -382,19 +382,19 @@
             "En tyngre pendel svänger fortare."
           ],
           "blad": [
-            { "id": "FY-6-04-01", "typ": "teori", "titel": "Variabler: det du ändrar, det du mäter, det du håller lika", "mal": ["FY-6-04.1"], "status": "planerad" },
-            { "id": "FY-6-04-02", "typ": "laboration", "titel": "Pendeln: vad bestämmer svängningstiden?", "mal": ["FY-6-04.1"], "status": "planerad" },
-            { "id": "FY-6-04-03", "typ": "ovning", "titel": "Värdera och förbättra", "mal": ["FY-6-04.1"], "status": "planerad" },
-            { "id": "FY-6-04-04", "typ": "las", "titel": "Celsius och termometern", "mal": ["FY-6-04.2"], "status": "planerad" },
-            { "id": "FY-6-04-05", "typ": "las", "titel": "Volta och det första batteriet", "mal": ["FY-6-04.2"], "status": "planerad" },
-            { "id": "FY-6-04-06", "typ": "las", "titel": "Galilei, Newton och tyngdkraften", "mal": ["FY-6-04.2"], "status": "planerad" },
-            { "id": "FY-6-04-07", "typ": "ovning", "titel": "Upptäckter på tidslinjen", "mal": ["FY-6-04.2"], "status": "planerad" },
-            { "id": "FY-6-04-08", "typ": "teori", "titel": "Evighetsmaskinen som aldrig fungerar", "mal": ["FY-6-04.3"], "status": "planerad" },
-            { "id": "FY-6-04-09", "typ": "ovning", "titel": "Källkoll: fysik", "mal": ["FY-6-04.3"], "status": "planerad" },
-            { "id": "FY-6-04-10", "typ": "sammanfattning", "titel": "Sammanfattning: undersöka och granska", "mal": ["FY-6-04.1","FY-6-04.2","FY-6-04.3"], "status": "planerad" },
-            { "id": "FY-6-04-11", "typ": "diagnos", "titel": "Diagnos: undersöka och granska", "mal": ["FY-6-04.1","FY-6-04.2","FY-6-04.3"], "status": "planerad" },
-            { "id": "FY-6-04-12", "typ": "repetition", "titel": "En gång till: variabler och felkällor", "mal": ["FY-6-04.1","FY-6-04.2","FY-6-04.3"], "status": "planerad" },
-            { "id": "FY-6-04-13", "typ": "utmaning", "titel": "Utmaning: granska experimentet", "mal": ["FY-6-04.1","FY-6-04.2","FY-6-04.3"], "status": "planerad" }
+            { "id": "FY-6-04-01", "typ": "teori", "titel": "Variabler: det du ändrar, det du mäter, det du håller lika", "mal": ["FY-6-04.1"], "status": "utkast" },
+            { "id": "FY-6-04-02", "typ": "laboration", "titel": "Pendeln: vad bestämmer svängningstiden?", "mal": ["FY-6-04.1"], "status": "utkast" },
+            { "id": "FY-6-04-03", "typ": "ovning", "titel": "Värdera och förbättra", "mal": ["FY-6-04.1"], "status": "utkast" },
+            { "id": "FY-6-04-04", "typ": "las", "titel": "Celsius och termometern", "mal": ["FY-6-04.2"], "status": "utkast" },
+            { "id": "FY-6-04-05", "typ": "las", "titel": "Volta och det första batteriet", "mal": ["FY-6-04.2"], "status": "utkast" },
+            { "id": "FY-6-04-06", "typ": "las", "titel": "Galilei, Newton och tyngdkraften", "mal": ["FY-6-04.2"], "status": "utkast" },
+            { "id": "FY-6-04-07", "typ": "ovning", "titel": "Upptäckter på tidslinjen", "mal": ["FY-6-04.2"], "status": "utkast" },
+            { "id": "FY-6-04-08", "typ": "teori", "titel": "Evighetsmaskinen som aldrig fungerar", "mal": ["FY-6-04.3"], "status": "utkast" },
+            { "id": "FY-6-04-09", "typ": "ovning", "titel": "Källkoll: fysik", "mal": ["FY-6-04.3"], "status": "utkast" },
+            { "id": "FY-6-04-10", "typ": "sammanfattning", "titel": "Sammanfattning: undersöka och granska", "mal": ["FY-6-04.1","FY-6-04.2","FY-6-04.3"], "status": "utkast" },
+            { "id": "FY-6-04-11", "typ": "diagnos", "titel": "Diagnos: undersöka och granska", "mal": ["FY-6-04.1","FY-6-04.2","FY-6-04.3"], "status": "utkast" },
+            { "id": "FY-6-04-12", "typ": "repetition", "titel": "En gång till: variabler och felkällor", "mal": ["FY-6-04.1","FY-6-04.2","FY-6-04.3"], "status": "utkast" },
+            { "id": "FY-6-04-13", "typ": "utmaning", "titel": "Utmaning: granska experimentet", "mal": ["FY-6-04.1","FY-6-04.2","FY-6-04.3"], "status": "utkast" }
           ] }
       ] }
   ]
