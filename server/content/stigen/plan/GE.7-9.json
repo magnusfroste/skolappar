@@ -79,20 +79,20 @@
             "GIS är samma sak som GPS."
           ],
           "blad": [
-            { "id": "GE-7-02-01", "typ": "teori", "titel": "Kartans språk: skala, gradnät och tecken", "mal": ["GE-7-02.1"], "status": "planerad" },
-            { "id": "GE-7-02-02", "typ": "ovning", "titel": "Läge, avstånd och höjd", "mal": ["GE-7-02.1"], "status": "planerad" },
-            { "id": "GE-7-02-03", "typ": "teori", "titel": "Varför ljuger alla världskartor?", "mal": ["GE-7-02.2"], "status": "planerad" },
-            { "id": "GE-7-02-04", "typ": "laboration", "titel": "Skala apelsinen – gör din egen projektion", "mal": ["GE-7-02.2"], "status": "planerad" },
-            { "id": "GE-7-02-05", "typ": "ovning", "titel": "Jämför projektioner", "mal": ["GE-7-02.2"], "status": "planerad" },
-            { "id": "GE-7-02-06", "typ": "teori", "titel": "GIS – kartor i lager", "mal": ["GE-7-02.3"], "status": "planerad" },
-            { "id": "GE-7-02-07", "typ": "ovning", "titel": "Lager på lager", "mal": ["GE-7-02.3"], "status": "planerad" },
-            { "id": "GE-7-02-08", "typ": "teori", "titel": "Tematiska kartor: mönster som syns", "mal": ["GE-7-02.4"], "status": "planerad" },
-            { "id": "GE-7-02-09", "typ": "ovning", "titel": "Vilken karta svarar på frågan?", "mal": ["GE-7-02.4"], "status": "planerad" },
-            { "id": "GE-7-02-10", "typ": "skriv", "titel": "Var ska den nya skolan ligga? En GIS-analys på papper", "mal": ["GE-7-02.3", "GE-7-02.4"], "status": "planerad" },
-            { "id": "GE-7-02-11", "typ": "sammanfattning", "titel": "Sammanfattning: kartan och GIS", "mal": ["GE-7-02.1", "GE-7-02.2", "GE-7-02.3", "GE-7-02.4"], "status": "planerad" },
-            { "id": "GE-7-02-12", "typ": "diagnos", "titel": "Diagnos: kartan och GIS", "mal": ["GE-7-02.1", "GE-7-02.2", "GE-7-02.3", "GE-7-02.4"], "status": "planerad" },
-            { "id": "GE-7-02-13", "typ": "repetition", "titel": "En gång till: skala, gradnät och lager", "mal": ["GE-7-02.1", "GE-7-02.2", "GE-7-02.3", "GE-7-02.4"], "status": "planerad" },
-            { "id": "GE-7-02-14", "typ": "utmaning", "titel": "Kartdetektiven", "mal": ["GE-7-02.1", "GE-7-02.2", "GE-7-02.3", "GE-7-02.4"], "status": "planerad" }
+            { "id": "GE-7-02-01", "typ": "teori", "titel": "Kartans språk: skala, gradnät och tecken", "mal": ["GE-7-02.1"], "status": "utkast" },
+            { "id": "GE-7-02-02", "typ": "ovning", "titel": "Läge, avstånd och höjd", "mal": ["GE-7-02.1"], "status": "utkast" },
+            { "id": "GE-7-02-03", "typ": "teori", "titel": "Varför ljuger alla världskartor?", "mal": ["GE-7-02.2"], "status": "utkast" },
+            { "id": "GE-7-02-04", "typ": "laboration", "titel": "Skala apelsinen – gör din egen projektion", "mal": ["GE-7-02.2"], "status": "utkast" },
+            { "id": "GE-7-02-05", "typ": "ovning", "titel": "Jämför projektioner", "mal": ["GE-7-02.2"], "status": "utkast" },
+            { "id": "GE-7-02-06", "typ": "teori", "titel": "GIS – kartor i lager", "mal": ["GE-7-02.3"], "status": "utkast" },
+            { "id": "GE-7-02-07", "typ": "ovning", "titel": "Lager på lager", "mal": ["GE-7-02.3"], "status": "utkast" },
+            { "id": "GE-7-02-08", "typ": "teori", "titel": "Tematiska kartor: mönster som syns", "mal": ["GE-7-02.4"], "status": "utkast" },
+            { "id": "GE-7-02-09", "typ": "ovning", "titel": "Vilken karta svarar på frågan?", "mal": ["GE-7-02.4"], "status": "utkast" },
+            { "id": "GE-7-02-10", "typ": "skriv", "titel": "Var ska den nya skolan ligga? En GIS-analys på papper", "mal": ["GE-7-02.3", "GE-7-02.4"], "status": "utkast" },
+            { "id": "GE-7-02-11", "typ": "sammanfattning", "titel": "Sammanfattning: kartan och GIS", "mal": ["GE-7-02.1", "GE-7-02.2", "GE-7-02.3", "GE-7-02.4"], "status": "utkast" },
+            { "id": "GE-7-02-12", "typ": "diagnos", "titel": "Diagnos: kartan och GIS", "mal": ["GE-7-02.1", "GE-7-02.2", "GE-7-02.3", "GE-7-02.4"], "status": "utkast" },
+            { "id": "GE-7-02-13", "typ": "repetition", "titel": "En gång till: skala, gradnät och lager", "mal": ["GE-7-02.1", "GE-7-02.2", "GE-7-02.3", "GE-7-02.4"], "status": "utkast" },
+            { "id": "GE-7-02-14", "typ": "utmaning", "titel": "Kartdetektiven", "mal": ["GE-7-02.1", "GE-7-02.2", "GE-7-02.3", "GE-7-02.4"], "status": "utkast" }
           ]
         },
         {
