@@ -116,17 +116,17 @@
             "En växt behöver bara vatten – inte ljus."
           ],
           "blad": [
-            { "id": "BI-F-05-01", "typ": "teori", "titel": "Vad behöver ett frö?", "mal": ["BI-F-05.1"], "status": "planerad" },
-            { "id": "BI-F-05-02", "typ": "laboration", "titel": "Så en böna i en burk", "mal": ["BI-F-05.1"], "status": "planerad" },
-            { "id": "BI-F-05-03", "typ": "ovning", "titel": "Bönans dagbok", "mal": ["BI-F-05.1"], "status": "planerad" },
-            { "id": "BI-F-05-04", "typ": "teori", "titel": "Rot, stjälk, blad och blomma", "mal": ["BI-F-05.2"], "status": "planerad" },
-            { "id": "BI-F-05-05", "typ": "ovning", "titel": "Växtens delar", "mal": ["BI-F-05.2"], "status": "planerad" },
-            { "id": "BI-F-05-06", "typ": "teori", "titel": "Våren kommer!", "mal": ["BI-F-05.3"], "status": "planerad" },
-            { "id": "BI-F-05-07", "typ": "laboration", "titel": "Vårteckensjakt", "mal": ["BI-F-05.3"], "status": "planerad" },
-            { "id": "BI-F-05-08", "typ": "sammanfattning", "titel": "Det här har jag lärt mig om frön och vår", "mal": ["BI-F-05.1","BI-F-05.2","BI-F-05.3"], "status": "planerad" },
-            { "id": "BI-F-05-09", "typ": "diagnos", "titel": "Visa vad du kan: frön och vår", "mal": ["BI-F-05.1","BI-F-05.2","BI-F-05.3"], "status": "planerad" },
-            { "id": "BI-F-05-10", "typ": "repetition", "titel": "En gång till: från frö till planta", "mal": ["BI-F-05.1","BI-F-05.2","BI-F-05.3"], "status": "planerad" },
-            { "id": "BI-F-05-11", "typ": "utmaning", "titel": "Kluring: vad hände med bönan i skåpet?", "mal": ["BI-F-05.1","BI-F-05.2","BI-F-05.3"], "status": "planerad" }
+            { "id": "BI-F-05-01", "typ": "teori", "titel": "Vad behöver ett frö?", "mal": ["BI-F-05.1"], "status": "utkast" },
+            { "id": "BI-F-05-02", "typ": "laboration", "titel": "Så en böna i en burk", "mal": ["BI-F-05.1"], "status": "utkast" },
+            { "id": "BI-F-05-03", "typ": "ovning", "titel": "Bönans dagbok", "mal": ["BI-F-05.1"], "status": "utkast" },
+            { "id": "BI-F-05-04", "typ": "teori", "titel": "Rot, stjälk, blad och blomma", "mal": ["BI-F-05.2"], "status": "utkast" },
+            { "id": "BI-F-05-05", "typ": "ovning", "titel": "Växtens delar", "mal": ["BI-F-05.2"], "status": "utkast" },
+            { "id": "BI-F-05-06", "typ": "teori", "titel": "Våren kommer!", "mal": ["BI-F-05.3"], "status": "utkast" },
+            { "id": "BI-F-05-07", "typ": "laboration", "titel": "Vårteckensjakt", "mal": ["BI-F-05.3"], "status": "utkast" },
+            { "id": "BI-F-05-08", "typ": "sammanfattning", "titel": "Det här har jag lärt mig om frön och vår", "mal": ["BI-F-05.1","BI-F-05.2","BI-F-05.3"], "status": "utkast" },
+            { "id": "BI-F-05-09", "typ": "diagnos", "titel": "Visa vad du kan: frön och vår", "mal": ["BI-F-05.1","BI-F-05.2","BI-F-05.3"], "status": "utkast" },
+            { "id": "BI-F-05-10", "typ": "repetition", "titel": "En gång till: från frö till planta", "mal": ["BI-F-05.1","BI-F-05.2","BI-F-05.3"], "status": "utkast" },
+            { "id": "BI-F-05-11", "typ": "utmaning", "titel": "Kluring: vad hände med bönan i skåpet?", "mal": ["BI-F-05.1","BI-F-05.2","BI-F-05.3"], "status": "utkast" }
           ] },
         { "id": "BI-F-06", "titel": "Vi är rädda om naturen", "termin": "vt", "veckor": 2, "del": "forskoleklassen",
           "laroplan": [],
@@ -140,14 +140,14 @@
             "Allt skräp ska i samma påse."
           ],
           "blad": [
-            { "id": "BI-F-06-01", "typ": "teori", "titel": "Skräpet som inte försvinner", "mal": ["BI-F-06.1"], "status": "planerad" },
-            { "id": "BI-F-06-02", "typ": "laboration", "titel": "Skräpplockardag", "mal": ["BI-F-06.1","BI-F-06.2"], "status": "planerad" },
-            { "id": "BI-F-06-03", "typ": "teori", "titel": "Sortera rätt", "mal": ["BI-F-06.2"], "status": "planerad" },
-            { "id": "BI-F-06-04", "typ": "ovning", "titel": "Var ska det ligga?", "mal": ["BI-F-06.2"], "status": "planerad" },
-            { "id": "BI-F-06-05", "typ": "sammanfattning", "titel": "Det här har jag lärt mig om skräp och sortering", "mal": ["BI-F-06.1","BI-F-06.2"], "status": "planerad" },
-            { "id": "BI-F-06-06", "typ": "diagnos", "titel": "Visa vad du kan: rädda om naturen", "mal": ["BI-F-06.1","BI-F-06.2"], "status": "planerad" },
-            { "id": "BI-F-06-07", "typ": "repetition", "titel": "En gång till: sortera", "mal": ["BI-F-06.1","BI-F-06.2"], "status": "planerad" },
-            { "id": "BI-F-06-08", "typ": "utmaning", "titel": "Kluring: bananskalet och burken", "mal": ["BI-F-06.1","BI-F-06.2"], "status": "planerad" }
+            { "id": "BI-F-06-01", "typ": "teori", "titel": "Skräpet som inte försvinner", "mal": ["BI-F-06.1"], "status": "utkast" },
+            { "id": "BI-F-06-02", "typ": "laboration", "titel": "Skräpplockardag", "mal": ["BI-F-06.1","BI-F-06.2"], "status": "utkast" },
+            { "id": "BI-F-06-03", "typ": "teori", "titel": "Sortera rätt", "mal": ["BI-F-06.2"], "status": "utkast" },
+            { "id": "BI-F-06-04", "typ": "ovning", "titel": "Var ska det ligga?", "mal": ["BI-F-06.2"], "status": "utkast" },
+            { "id": "BI-F-06-05", "typ": "sammanfattning", "titel": "Det här har jag lärt mig om skräp och sortering", "mal": ["BI-F-06.1","BI-F-06.2"], "status": "utkast" },
+            { "id": "BI-F-06-06", "typ": "diagnos", "titel": "Visa vad du kan: rädda om naturen", "mal": ["BI-F-06.1","BI-F-06.2"], "status": "utkast" },
+            { "id": "BI-F-06-07", "typ": "repetition", "titel": "En gång till: sortera", "mal": ["BI-F-06.1","BI-F-06.2"], "status": "utkast" },
+            { "id": "BI-F-06-08", "typ": "utmaning", "titel": "Kluring: bananskalet och burken", "mal": ["BI-F-06.1","BI-F-06.2"], "status": "utkast" }
           ] }
       ] },
     { "ak": "1",
@@ -257,17 +257,17 @@
             "Småkryp är inga djur."
           ],
           "blad": [
-            { "id": "BI-1-04-01", "typ": "teori", "titel": "Våren vaknar", "mal": ["BI-1-04.1"], "status": "planerad" },
-            { "id": "BI-1-04-02", "typ": "ovning", "titel": "Tre vårblommor", "mal": ["BI-1-04.1"], "status": "planerad" },
-            { "id": "BI-1-04-03", "typ": "teori", "titel": "Sex ben eller åtta?", "mal": ["BI-1-04.2"], "status": "planerad" },
-            { "id": "BI-1-04-04", "typ": "ovning", "titel": "Insekt eller spindel?", "mal": ["BI-1-04.2"], "status": "planerad" },
-            { "id": "BI-1-04-05", "typ": "laboration", "titel": "Småkrypssafari", "mal": ["BI-1-04.2","BI-1-04.4"], "status": "planerad" },
-            { "id": "BI-1-04-06", "typ": "teori", "titel": "Från ägg till fjäril", "mal": ["BI-1-04.3"], "status": "planerad" },
-            { "id": "BI-1-04-07", "typ": "ovning", "titel": "Fjärilens liv i ordning", "mal": ["BI-1-04.3"], "status": "planerad" },
-            { "id": "BI-1-04-08", "typ": "sammanfattning", "titel": "Sammanfattning: vår och småkryp", "mal": ["BI-1-04.1","BI-1-04.2","BI-1-04.3","BI-1-04.4"], "status": "planerad" },
-            { "id": "BI-1-04-09", "typ": "diagnos", "titel": "Diagnos: vår och småkryp", "mal": ["BI-1-04.1","BI-1-04.2","BI-1-04.3","BI-1-04.4"], "status": "planerad" },
-            { "id": "BI-1-04-10", "typ": "repetition", "titel": "En gång till: vårblommor och småkryp", "mal": ["BI-1-04.1","BI-1-04.2","BI-1-04.3","BI-1-04.4"], "status": "planerad" },
-            { "id": "BI-1-04-11", "typ": "utmaning", "titel": "Utmaning: vem har ätit på bladet?", "mal": ["BI-1-04.1","BI-1-04.2","BI-1-04.3","BI-1-04.4"], "status": "planerad" }
+            { "id": "BI-1-04-01", "typ": "teori", "titel": "Våren vaknar", "mal": ["BI-1-04.1"], "status": "utkast" },
+            { "id": "BI-1-04-02", "typ": "ovning", "titel": "Tre vårblommor", "mal": ["BI-1-04.1"], "status": "utkast" },
+            { "id": "BI-1-04-03", "typ": "teori", "titel": "Sex ben eller åtta?", "mal": ["BI-1-04.2"], "status": "utkast" },
+            { "id": "BI-1-04-04", "typ": "ovning", "titel": "Insekt eller spindel?", "mal": ["BI-1-04.2"], "status": "utkast" },
+            { "id": "BI-1-04-05", "typ": "laboration", "titel": "Småkrypssafari", "mal": ["BI-1-04.2","BI-1-04.4"], "status": "utkast" },
+            { "id": "BI-1-04-06", "typ": "teori", "titel": "Från ägg till fjäril", "mal": ["BI-1-04.3"], "status": "utkast" },
+            { "id": "BI-1-04-07", "typ": "ovning", "titel": "Fjärilens liv i ordning", "mal": ["BI-1-04.3"], "status": "utkast" },
+            { "id": "BI-1-04-08", "typ": "sammanfattning", "titel": "Sammanfattning: vår och småkryp", "mal": ["BI-1-04.1","BI-1-04.2","BI-1-04.3","BI-1-04.4"], "status": "utkast" },
+            { "id": "BI-1-04-09", "typ": "diagnos", "titel": "Diagnos: vår och småkryp", "mal": ["BI-1-04.1","BI-1-04.2","BI-1-04.3","BI-1-04.4"], "status": "utkast" },
+            { "id": "BI-1-04-10", "typ": "repetition", "titel": "En gång till: vårblommor och småkryp", "mal": ["BI-1-04.1","BI-1-04.2","BI-1-04.3","BI-1-04.4"], "status": "utkast" },
+            { "id": "BI-1-04-11", "typ": "utmaning", "titel": "Utmaning: vem har ätit på bladet?", "mal": ["BI-1-04.1","BI-1-04.2","BI-1-04.3","BI-1-04.4"], "status": "utkast" }
           ] },
         { "id": "BI-1-05", "titel": "Må bra varje dag", "termin": "vt", "veckor": 2,
           "laroplan": ["BI.1-3.2.3","FY.1-3.2.3","KE.1-3.2.3"],
@@ -282,16 +282,16 @@
             "När man sover gör kroppen ingenting."
           ],
           "blad": [
-            { "id": "BI-1-05-01", "typ": "teori", "titel": "Kroppen behöver vila, mat och rörelse", "mal": ["BI-1-05.1"], "status": "planerad" },
-            { "id": "BI-1-05-02", "typ": "ovning", "titel": "En bra dag för kroppen", "mal": ["BI-1-05.1"], "status": "planerad" },
-            { "id": "BI-1-05-03", "typ": "teori", "titel": "Tvätta händerna – så här", "mal": ["BI-1-05.2"], "status": "planerad" },
-            { "id": "BI-1-05-04", "typ": "laboration", "titel": "Glitterbaciller", "mal": ["BI-1-05.2"], "status": "planerad" },
-            { "id": "BI-1-05-05", "typ": "teori", "titel": "En bra kompis", "mal": ["BI-1-05.3"], "status": "planerad" },
-            { "id": "BI-1-05-06", "typ": "ovning", "titel": "Kompiskort", "mal": ["BI-1-05.3"], "status": "planerad" },
-            { "id": "BI-1-05-07", "typ": "sammanfattning", "titel": "Sammanfattning: må bra", "mal": ["BI-1-05.1","BI-1-05.2","BI-1-05.3"], "status": "planerad" },
-            { "id": "BI-1-05-08", "typ": "diagnos", "titel": "Diagnos: må bra", "mal": ["BI-1-05.1","BI-1-05.2","BI-1-05.3"], "status": "planerad" },
-            { "id": "BI-1-05-09", "typ": "repetition", "titel": "En gång till: sova, äta, röra sig, tvätta", "mal": ["BI-1-05.1","BI-1-05.2","BI-1-05.3"], "status": "planerad" },
-            { "id": "BI-1-05-10", "typ": "utmaning", "titel": "Utmaning: hälsodetektiven", "mal": ["BI-1-05.1","BI-1-05.2","BI-1-05.3"], "status": "planerad" }
+            { "id": "BI-1-05-01", "typ": "teori", "titel": "Kroppen behöver vila, mat och rörelse", "mal": ["BI-1-05.1"], "status": "utkast" },
+            { "id": "BI-1-05-02", "typ": "ovning", "titel": "En bra dag för kroppen", "mal": ["BI-1-05.1"], "status": "utkast" },
+            { "id": "BI-1-05-03", "typ": "teori", "titel": "Tvätta händerna – så här", "mal": ["BI-1-05.2"], "status": "utkast" },
+            { "id": "BI-1-05-04", "typ": "laboration", "titel": "Glitterbaciller", "mal": ["BI-1-05.2"], "status": "utkast" },
+            { "id": "BI-1-05-05", "typ": "teori", "titel": "En bra kompis", "mal": ["BI-1-05.3"], "status": "utkast" },
+            { "id": "BI-1-05-06", "typ": "ovning", "titel": "Kompiskort", "mal": ["BI-1-05.3"], "status": "utkast" },
+            { "id": "BI-1-05-07", "typ": "sammanfattning", "titel": "Sammanfattning: må bra", "mal": ["BI-1-05.1","BI-1-05.2","BI-1-05.3"], "status": "utkast" },
+            { "id": "BI-1-05-08", "typ": "diagnos", "titel": "Diagnos: må bra", "mal": ["BI-1-05.1","BI-1-05.2","BI-1-05.3"], "status": "utkast" },
+            { "id": "BI-1-05-09", "typ": "repetition", "titel": "En gång till: sova, äta, röra sig, tvätta", "mal": ["BI-1-05.1","BI-1-05.2","BI-1-05.3"], "status": "utkast" },
+            { "id": "BI-1-05-10", "typ": "utmaning", "titel": "Utmaning: hälsodetektiven", "mal": ["BI-1-05.1","BI-1-05.2","BI-1-05.3"], "status": "utkast" }
           ] }
       ] },
     { "ak": "2",
@@ -406,19 +406,19 @@
             "Grodynglet är en fisk som byts mot en groda."
           ],
           "blad": [
-            { "id": "BI-2-04-01", "typ": "teori", "titel": "Växtens delar och deras jobb", "mal": ["BI-2-04.1"], "status": "planerad" },
-            { "id": "BI-2-04-02", "typ": "ovning", "titel": "Rot, stjälk, blad, blomma", "mal": ["BI-2-04.1"], "status": "planerad" },
-            { "id": "BI-2-04-03", "typ": "teori", "titel": "Från frö till frö", "mal": ["BI-2-04.2"], "status": "planerad" },
-            { "id": "BI-2-04-04", "typ": "laboration", "titel": "Vad behöver ett frö för att gro?", "mal": ["BI-2-04.2","BI-2-04.4"], "status": "planerad" },
-            { "id": "BI-2-04-05", "typ": "teori", "titel": "Bin och blommor hjälps åt", "mal": ["BI-2-04.2"], "status": "planerad" },
-            { "id": "BI-2-04-06", "typ": "ovning", "titel": "Livets hjul: växten", "mal": ["BI-2-04.2"], "status": "planerad" },
-            { "id": "BI-2-04-07", "typ": "teori", "titel": "Från ägg till groda", "mal": ["BI-2-04.3"], "status": "planerad" },
-            { "id": "BI-2-04-08", "typ": "ovning", "titel": "Grodans liv", "mal": ["BI-2-04.3"], "status": "planerad" },
-            { "id": "BI-2-04-09", "typ": "laboration", "titel": "Stjälken dricker färg", "mal": ["BI-2-04.1","BI-2-04.4"], "status": "planerad" },
-            { "id": "BI-2-04-10", "typ": "sammanfattning", "titel": "Sammanfattning: livscykler", "mal": ["BI-2-04.1","BI-2-04.2","BI-2-04.3","BI-2-04.4"], "status": "planerad" },
-            { "id": "BI-2-04-11", "typ": "diagnos", "titel": "Diagnos: livscykler", "mal": ["BI-2-04.1","BI-2-04.2","BI-2-04.3","BI-2-04.4"], "status": "planerad" },
-            { "id": "BI-2-04-12", "typ": "repetition", "titel": "En gång till: växtens delar och livets hjul", "mal": ["BI-2-04.1","BI-2-04.2","BI-2-04.3","BI-2-04.4"], "status": "planerad" },
-            { "id": "BI-2-04-13", "typ": "utmaning", "titel": "Utmaning: maskrosens resa", "mal": ["BI-2-04.1","BI-2-04.2","BI-2-04.3","BI-2-04.4"], "status": "planerad" }
+            { "id": "BI-2-04-01", "typ": "teori", "titel": "Växtens delar och deras jobb", "mal": ["BI-2-04.1"], "status": "utkast" },
+            { "id": "BI-2-04-02", "typ": "ovning", "titel": "Rot, stjälk, blad, blomma", "mal": ["BI-2-04.1"], "status": "utkast" },
+            { "id": "BI-2-04-03", "typ": "teori", "titel": "Från frö till frö", "mal": ["BI-2-04.2"], "status": "utkast" },
+            { "id": "BI-2-04-04", "typ": "laboration", "titel": "Vad behöver ett frö för att gro?", "mal": ["BI-2-04.2","BI-2-04.4"], "status": "utkast" },
+            { "id": "BI-2-04-05", "typ": "teori", "titel": "Bin och blommor hjälps åt", "mal": ["BI-2-04.2"], "status": "utkast" },
+            { "id": "BI-2-04-06", "typ": "ovning", "titel": "Livets hjul: växten", "mal": ["BI-2-04.2"], "status": "utkast" },
+            { "id": "BI-2-04-07", "typ": "teori", "titel": "Från ägg till groda", "mal": ["BI-2-04.3"], "status": "utkast" },
+            { "id": "BI-2-04-08", "typ": "ovning", "titel": "Grodans liv", "mal": ["BI-2-04.3"], "status": "utkast" },
+            { "id": "BI-2-04-09", "typ": "laboration", "titel": "Stjälken dricker färg", "mal": ["BI-2-04.1","BI-2-04.4"], "status": "utkast" },
+            { "id": "BI-2-04-10", "typ": "sammanfattning", "titel": "Sammanfattning: livscykler", "mal": ["BI-2-04.1","BI-2-04.2","BI-2-04.3","BI-2-04.4"], "status": "utkast" },
+            { "id": "BI-2-04-11", "typ": "diagnos", "titel": "Diagnos: livscykler", "mal": ["BI-2-04.1","BI-2-04.2","BI-2-04.3","BI-2-04.4"], "status": "utkast" },
+            { "id": "BI-2-04-12", "typ": "repetition", "titel": "En gång till: växtens delar och livets hjul", "mal": ["BI-2-04.1","BI-2-04.2","BI-2-04.3","BI-2-04.4"], "status": "utkast" },
+            { "id": "BI-2-04-13", "typ": "utmaning", "titel": "Utmaning: maskrosens resa", "mal": ["BI-2-04.1","BI-2-04.2","BI-2-04.3","BI-2-04.4"], "status": "utkast" }
           ] }
       ] },
     { "ak": "3",
@@ -534,16 +534,16 @@
             "Hälsa handlar bara om kroppen."
           ],
           "blad": [
-            { "id": "BI-3-04-01", "typ": "teori", "titel": "Tallriksmodellen", "mal": ["BI-3-04.1"], "status": "planerad" },
-            { "id": "BI-3-04-02", "typ": "ovning", "titel": "Bygg en lunch", "mal": ["BI-3-04.1"], "status": "planerad" },
-            { "id": "BI-3-04-03", "typ": "teori", "titel": "Sömn och rörelse", "mal": ["BI-3-04.2"], "status": "planerad" },
-            { "id": "BI-3-04-04", "typ": "ovning", "titel": "Dygnet runt", "mal": ["BI-3-04.2"], "status": "planerad" },
-            { "id": "BI-3-04-05", "typ": "teori", "titel": "Vänner och känslor", "mal": ["BI-3-04.3"], "status": "planerad" },
-            { "id": "BI-3-04-06", "typ": "ovning", "titel": "Vad kan man göra?", "mal": ["BI-3-04.3"], "status": "planerad" },
-            { "id": "BI-3-04-07", "typ": "sammanfattning", "titel": "Sammanfattning: hälsa", "mal": ["BI-3-04.1","BI-3-04.2","BI-3-04.3"], "status": "planerad" },
-            { "id": "BI-3-04-08", "typ": "diagnos", "titel": "Diagnos: hälsa", "mal": ["BI-3-04.1","BI-3-04.2","BI-3-04.3"], "status": "planerad" },
-            { "id": "BI-3-04-09", "typ": "repetition", "titel": "En gång till: må bra", "mal": ["BI-3-04.1","BI-3-04.2","BI-3-04.3"], "status": "planerad" },
-            { "id": "BI-3-04-10", "typ": "utmaning", "titel": "Utmaning: hälsoveckan", "mal": ["BI-3-04.1","BI-3-04.2","BI-3-04.3"], "status": "planerad" }
+            { "id": "BI-3-04-01", "typ": "teori", "titel": "Tallriksmodellen", "mal": ["BI-3-04.1"], "status": "utkast" },
+            { "id": "BI-3-04-02", "typ": "ovning", "titel": "Bygg en lunch", "mal": ["BI-3-04.1"], "status": "utkast" },
+            { "id": "BI-3-04-03", "typ": "teori", "titel": "Sömn och rörelse", "mal": ["BI-3-04.2"], "status": "utkast" },
+            { "id": "BI-3-04-04", "typ": "ovning", "titel": "Dygnet runt", "mal": ["BI-3-04.2"], "status": "utkast" },
+            { "id": "BI-3-04-05", "typ": "teori", "titel": "Vänner och känslor", "mal": ["BI-3-04.3"], "status": "utkast" },
+            { "id": "BI-3-04-06", "typ": "ovning", "titel": "Vad kan man göra?", "mal": ["BI-3-04.3"], "status": "utkast" },
+            { "id": "BI-3-04-07", "typ": "sammanfattning", "titel": "Sammanfattning: hälsa", "mal": ["BI-3-04.1","BI-3-04.2","BI-3-04.3"], "status": "utkast" },
+            { "id": "BI-3-04-08", "typ": "diagnos", "titel": "Diagnos: hälsa", "mal": ["BI-3-04.1","BI-3-04.2","BI-3-04.3"], "status": "utkast" },
+            { "id": "BI-3-04-09", "typ": "repetition", "titel": "En gång till: må bra", "mal": ["BI-3-04.1","BI-3-04.2","BI-3-04.3"], "status": "utkast" },
+            { "id": "BI-3-04-10", "typ": "utmaning", "titel": "Utmaning: hälsoveckan", "mal": ["BI-3-04.1","BI-3-04.2","BI-3-04.3"], "status": "utkast" }
           ] },
         { "id": "BI-3-05", "titel": "Naturforskare: fältstudie och berättelser", "termin": "vt", "veckor": 3,
           "laroplan": ["BI.1-3.5.1","BI.1-3.5.2","BI.1-3.1.2","FY.1-3.5.1","KE.1-3.5.1","FY.1-3.5.2","KE.1-3.5.2","FY.1-3.1.2","KE.1-3.1.2"],
@@ -559,17 +559,17 @@
             "Kunskap om naturen har alltid funnits i böcker."
           ],
           "blad": [
-            { "id": "BI-3-05-01", "typ": "teori", "titel": "Så arbetar en naturforskare", "mal": ["BI-3-05.1"], "status": "planerad" },
-            { "id": "BI-3-05-02", "typ": "laboration", "titel": "Min ruta på skolgården", "mal": ["BI-3-05.1","BI-3-05.2"], "status": "planerad" },
-            { "id": "BI-3-05-03", "typ": "ovning", "titel": "Från anteckning till tabell", "mal": ["BI-3-05.1"], "status": "planerad" },
-            { "id": "BI-3-05-04", "typ": "las", "titel": "Linné – pojken som älskade blommor", "mal": ["BI-3-05.3"], "status": "planerad" },
-            { "id": "BI-3-05-05", "typ": "las", "titel": "Hur vet vi vart fåglarna flyger?", "mal": ["BI-3-05.3"], "status": "planerad" },
-            { "id": "BI-3-05-06", "typ": "ovning", "titel": "Artbingo", "mal": ["BI-3-05.2"], "status": "planerad" },
-            { "id": "BI-3-05-07", "typ": "skriv", "titel": "Min forskarrapport", "mal": ["BI-3-05.1"], "status": "planerad" },
-            { "id": "BI-3-05-08", "typ": "sammanfattning", "titel": "Sammanfattning: naturforskaren", "mal": ["BI-3-05.1","BI-3-05.2","BI-3-05.3"], "status": "planerad" },
-            { "id": "BI-3-05-09", "typ": "diagnos", "titel": "Diagnos: naturforskaren", "mal": ["BI-3-05.1","BI-3-05.2","BI-3-05.3"], "status": "planerad" },
-            { "id": "BI-3-05-10", "typ": "repetition", "titel": "En gång till: observera och dokumentera", "mal": ["BI-3-05.1","BI-3-05.2","BI-3-05.3"], "status": "planerad" },
-            { "id": "BI-3-05-11", "typ": "utmaning", "titel": "Utmaning: forskarfrågan", "mal": ["BI-3-05.1","BI-3-05.2","BI-3-05.3"], "status": "planerad" }
+            { "id": "BI-3-05-01", "typ": "teori", "titel": "Så arbetar en naturforskare", "mal": ["BI-3-05.1"], "status": "utkast" },
+            { "id": "BI-3-05-02", "typ": "laboration", "titel": "Min ruta på skolgården", "mal": ["BI-3-05.1","BI-3-05.2"], "status": "utkast" },
+            { "id": "BI-3-05-03", "typ": "ovning", "titel": "Från anteckning till tabell", "mal": ["BI-3-05.1"], "status": "utkast" },
+            { "id": "BI-3-05-04", "typ": "las", "titel": "Linné – pojken som älskade blommor", "mal": ["BI-3-05.3"], "status": "utkast" },
+            { "id": "BI-3-05-05", "typ": "las", "titel": "Hur vet vi vart fåglarna flyger?", "mal": ["BI-3-05.3"], "status": "utkast" },
+            { "id": "BI-3-05-06", "typ": "ovning", "titel": "Artbingo", "mal": ["BI-3-05.2"], "status": "utkast" },
+            { "id": "BI-3-05-07", "typ": "skriv", "titel": "Min forskarrapport", "mal": ["BI-3-05.1"], "status": "utkast" },
+            { "id": "BI-3-05-08", "typ": "sammanfattning", "titel": "Sammanfattning: naturforskaren", "mal": ["BI-3-05.1","BI-3-05.2","BI-3-05.3"], "status": "utkast" },
+            { "id": "BI-3-05-09", "typ": "diagnos", "titel": "Diagnos: naturforskaren", "mal": ["BI-3-05.1","BI-3-05.2","BI-3-05.3"], "status": "utkast" },
+            { "id": "BI-3-05-10", "typ": "repetition", "titel": "En gång till: observera och dokumentera", "mal": ["BI-3-05.1","BI-3-05.2","BI-3-05.3"], "status": "utkast" },
+            { "id": "BI-3-05-11", "typ": "utmaning", "titel": "Utmaning: forskarfrågan", "mal": ["BI-3-05.1","BI-3-05.2","BI-3-05.3"], "status": "utkast" }
           ] }
       ] }
   ]
