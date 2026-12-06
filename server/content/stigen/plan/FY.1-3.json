@@ -1,0 +1,266 @@
+{
+  "amne": "FY", "namn": "Fysik", "laroplan": "LGR22",
+  "ide": "I åk 1–3 delar fysik, biologi och kemi ett gemensamt centralt innehåll. Fysiken tar de teman som handlar om kraft, rörelse och rymden – väder och årstidernas ljus och värme, tyngdkraft, jämvikt, balans och friktion, magneter, ljus, ljud, solen, månen och planeterna – medan arter, kropp och hälsa ligger i biologins plan och material, vatten och luft i kemins. Allt börjar i leken och på skolgården: gissa först, pröva sedan, berätta vad som hände. Varje år kommer kraft och rörelse tillbaka, lite djupare.",
+  "arskurser": [
+    { "ak": "1",
+      "oversikt": "Fysiken börjar med det man kan se och känna: vädret och årstiderna följs med termometer och väderdagbok, och på lekplatsen undersöker vi tyngdkraft, jämvikt och balans.",
+      "milstolpar": [
+        "Efter åk 1 kan eleven beskriva vädret med ord och symboler och läsa av en termometer.",
+        "Efter åk 1 kan eleven berätta hur ljus och värme ändras med årstiderna.",
+        "Efter åk 1 kan eleven berätta att tyngdkraften drar allt nedåt och få en gungbräda i jämvikt.",
+        "Efter åk 1 har eleven gissat, prövat och berättat vad som hände i flera små experiment."
+      ],
+      "enheter": [
+        { "id": "FY-1-01", "titel": "Vädret och årstiderna", "termin": "ht", "veckor": 4,
+          "laroplan": ["FY.1-3.1.1","FY.1-3.2.2","FY.1-3.5.1","BI.1-3.1.1","KE.1-3.1.1","BI.1-3.2.2","KE.1-3.2.2","BI.1-3.5.1","KE.1-3.5.1"],
+          "forkunskaper": [],
+          "mal": [
+            { "id": "FY-1-01.1", "text": "Jag kan beskriva vädret med ord och symboler." },
+            { "id": "FY-1-01.2", "text": "Jag kan läsa av en termometer och säga om det är varmt eller kallt, över eller under noll." },
+            { "id": "FY-1-01.3", "text": "Jag kan berätta hur ljuset och värmen ändras med årstiderna." },
+            { "id": "FY-1-01.4", "text": "Jag kan föra en väderdagbok i en tabell." }
+          ],
+          "missuppfattningar": [
+            "Moln är rök eller bomull.",
+            "Vinden kommer av att träden viftar.",
+            "Solen står lika högt på himlen hela året."
+          ],
+          "blad": [
+            { "id": "FY-1-01-01", "typ": "teori", "titel": "Vad är väder?", "mal": ["FY-1-01.1"], "status": "planerad" },
+            { "id": "FY-1-01-02", "typ": "ovning", "titel": "Vädersymboler", "mal": ["FY-1-01.1"], "status": "planerad" },
+            { "id": "FY-1-01-03", "typ": "teori", "titel": "Termometern", "mal": ["FY-1-01.2"], "status": "planerad" },
+            { "id": "FY-1-01-04", "typ": "ovning", "titel": "Varmt eller kallt?", "mal": ["FY-1-01.2"], "status": "planerad" },
+            { "id": "FY-1-01-05", "typ": "laboration", "titel": "Mät temperaturen ute och inne", "mal": ["FY-1-01.2","FY-1-01.4"], "status": "planerad" },
+            { "id": "FY-1-01-06", "typ": "teori", "titel": "Ljusa sommarkvällar, mörka vintermorgnar", "mal": ["FY-1-01.3"], "status": "planerad" },
+            { "id": "FY-1-01-07", "typ": "ovning", "titel": "Året och solen", "mal": ["FY-1-01.3"], "status": "planerad" },
+            { "id": "FY-1-01-08", "typ": "laboration", "titel": "Väderdagbok i en vecka", "mal": ["FY-1-01.1","FY-1-01.4"], "status": "planerad" },
+            { "id": "FY-1-01-09", "typ": "laboration", "titel": "Skuggpinnen", "mal": ["FY-1-01.3"], "status": "planerad" },
+            { "id": "FY-1-01-10", "typ": "sammanfattning", "titel": "Sammanfattning: väder och årstider", "mal": ["FY-1-01.1","FY-1-01.2","FY-1-01.3","FY-1-01.4"], "status": "planerad" },
+            { "id": "FY-1-01-11", "typ": "diagnos", "titel": "Diagnos: väder och årstider", "mal": ["FY-1-01.1","FY-1-01.2","FY-1-01.3","FY-1-01.4"], "status": "planerad" },
+            { "id": "FY-1-01-12", "typ": "repetition", "titel": "En gång till: väder och termometer", "mal": ["FY-1-01.1","FY-1-01.2","FY-1-01.3","FY-1-01.4"], "status": "planerad" },
+            { "id": "FY-1-01-13", "typ": "utmaning", "titel": "Utmaning: väderspanaren", "mal": ["FY-1-01.1","FY-1-01.2","FY-1-01.3","FY-1-01.4"], "status": "planerad" }
+          ] },
+        { "id": "FY-1-02", "titel": "Tyngdkraft och balans på lekplatsen", "termin": "vt", "veckor": 4,
+          "laroplan": ["FY.1-3.3.1","FY.1-3.5.1","BI.1-3.3.1","KE.1-3.3.1","BI.1-3.5.1","KE.1-3.5.1"],
+          "forkunskaper": ["BI-F-04"],
+          "mal": [
+            { "id": "FY-1-02.1", "text": "Jag kan berätta att tyngdkraften drar allt nedåt mot marken." },
+            { "id": "FY-1-02.2", "text": "Jag kan få en gungbräda i jämvikt och förklara hur jag gjorde." },
+            { "id": "FY-1-02.3", "text": "Jag kan hitta tyngdpunkten på en sak genom att balansera den." },
+            { "id": "FY-1-02.4", "text": "Jag kan gissa, pröva och berätta vad som hände." }
+          ],
+          "missuppfattningar": [
+            "Tunga saker faller alltid fortare än lätta.",
+            "Den som är tyngst vinner alltid på gungbrädan.",
+            "Det finns ingen tyngdkraft när man står still."
+          ],
+          "blad": [
+            { "id": "FY-1-02-01", "typ": "teori", "titel": "Tyngdkraften drar nedåt", "mal": ["FY-1-02.1"], "status": "planerad" },
+            { "id": "FY-1-02-02", "typ": "laboration", "titel": "Vilken landar först?", "mal": ["FY-1-02.1","FY-1-02.4"], "status": "planerad" },
+            { "id": "FY-1-02-03", "typ": "ovning", "titel": "Upp och ner", "mal": ["FY-1-02.1"], "status": "planerad" },
+            { "id": "FY-1-02-04", "typ": "teori", "titel": "Gungbrädan – jämvikt", "mal": ["FY-1-02.2"], "status": "planerad" },
+            { "id": "FY-1-02-05", "typ": "laboration", "titel": "Linjalvågen", "mal": ["FY-1-02.2","FY-1-02.4"], "status": "planerad" },
+            { "id": "FY-1-02-06", "typ": "ovning", "titel": "Väger det jämnt?", "mal": ["FY-1-02.2"], "status": "planerad" },
+            { "id": "FY-1-02-07", "typ": "teori", "titel": "Tyngdpunkten – balansens hemlighet", "mal": ["FY-1-02.3"], "status": "planerad" },
+            { "id": "FY-1-02-08", "typ": "laboration", "titel": "Fjärilen som balanserar på fingret", "mal": ["FY-1-02.3"], "status": "planerad" },
+            { "id": "FY-1-02-09", "typ": "ovning", "titel": "Står stadigt eller välter?", "mal": ["FY-1-02.3"], "status": "planerad" },
+            { "id": "FY-1-02-10", "typ": "sammanfattning", "titel": "Sammanfattning: tyngdkraft och balans", "mal": ["FY-1-02.1","FY-1-02.2","FY-1-02.3","FY-1-02.4"], "status": "planerad" },
+            { "id": "FY-1-02-11", "typ": "diagnos", "titel": "Diagnos: tyngdkraft och balans", "mal": ["FY-1-02.1","FY-1-02.2","FY-1-02.3","FY-1-02.4"], "status": "planerad" },
+            { "id": "FY-1-02-12", "typ": "repetition", "titel": "En gång till: nedåt och i jämvikt", "mal": ["FY-1-02.1","FY-1-02.2","FY-1-02.3","FY-1-02.4"], "status": "planerad" },
+            { "id": "FY-1-02-13", "typ": "utmaning", "titel": "Utmaning: balanskonstnären", "mal": ["FY-1-02.1","FY-1-02.2","FY-1-02.3","FY-1-02.4"], "status": "planerad" }
+          ] }
+      ] },
+    { "ak": "2",
+      "oversikt": "Vi undersöker det sinnena tar emot – ljus, ljud och värme – som fysik: var kommer ljuset ifrån, vad är en skugga, vad är det som darrar när det låter? Sedan magneter, och friktionen som både bromsar och hjälper oss.",
+      "milstolpar": [
+        "Efter åk 2 kan eleven förklara hur en skugga blir till och att ljud är vibrationer.",
+        "Efter åk 2 kan eleven sortera saker efter om en magnet drar i dem och berätta om magnetens två poler.",
+        "Efter åk 2 kan eleven förklara vad friktion är och ge exempel på när den hjälper och när den stör.",
+        "Efter åk 2 kan eleven göra ett rättvist test: ändra en sak, mäta och jämföra."
+      ],
+      "enheter": [
+        { "id": "FY-2-01", "titel": "Ljus och skugga, ljud och värme", "termin": "ht", "veckor": 4,
+          "laroplan": ["FY.1-3.2.2","FY.1-3.5.1","BI.1-3.2.2","KE.1-3.2.2","BI.1-3.5.1","KE.1-3.5.1"],
+          "forkunskaper": ["BI-1-02"],
+          "mal": [
+            { "id": "FY-2-01.1", "text": "Jag kan ge exempel på ljuskällor och förklara hur en skugga blir till." },
+            { "id": "FY-2-01.2", "text": "Jag kan förklara att ljud är något som darrar." },
+            { "id": "FY-2-01.3", "text": "Jag kan berätta hur ljus och ljud når ögat och örat." },
+            { "id": "FY-2-01.4", "text": "Jag kan undersöka varmt och kallt både med känseln och med termometer." }
+          ],
+          "missuppfattningar": [
+            "Månen lyser själv.",
+            "Skuggan är något som kommer ut ur kroppen.",
+            "Ljud är luft som blåser som vind.",
+            "Vantar och täcken gör värme."
+          ],
+          "blad": [
+            { "id": "FY-2-01-01", "typ": "teori", "titel": "Ljuskällor – det som lyser själv", "mal": ["FY-2-01.1"], "status": "planerad" },
+            { "id": "FY-2-01-02", "typ": "ovning", "titel": "Lyser själv eller blir belyst?", "mal": ["FY-2-01.1"], "status": "planerad" },
+            { "id": "FY-2-01-03", "typ": "teori", "titel": "Så blir en skugga till", "mal": ["FY-2-01.1"], "status": "planerad" },
+            { "id": "FY-2-01-04", "typ": "laboration", "titel": "Skuggteater", "mal": ["FY-2-01.1"], "status": "planerad" },
+            { "id": "FY-2-01-05", "typ": "teori", "titel": "Ljud är darrningar", "mal": ["FY-2-01.2"], "status": "planerad" },
+            { "id": "FY-2-01-06", "typ": "laboration", "titel": "Dansande riskorn", "mal": ["FY-2-01.2"], "status": "planerad" },
+            { "id": "FY-2-01-07", "typ": "laboration", "titel": "Snörtelefonen", "mal": ["FY-2-01.2","FY-2-01.3"], "status": "planerad" },
+            { "id": "FY-2-01-08", "typ": "ovning", "titel": "Starkt och svagt, ljust och mörkt", "mal": ["FY-2-01.2"], "status": "planerad" },
+            { "id": "FY-2-01-09", "typ": "teori", "titel": "Ljus och ljud når fram", "mal": ["FY-2-01.3"], "status": "planerad" },
+            { "id": "FY-2-01-10", "typ": "teori", "titel": "Varmt och kallt – kan man lita på känseln?", "mal": ["FY-2-01.4"], "status": "planerad" },
+            { "id": "FY-2-01-11", "typ": "laboration", "titel": "Tre skålar vatten", "mal": ["FY-2-01.4"], "status": "planerad" },
+            { "id": "FY-2-01-12", "typ": "ovning", "titel": "Ljus, ljud och värme", "mal": ["FY-2-01.3","FY-2-01.4"], "status": "planerad" },
+            { "id": "FY-2-01-13", "typ": "sammanfattning", "titel": "Sammanfattning: ljus, ljud och värme", "mal": ["FY-2-01.1","FY-2-01.2","FY-2-01.3","FY-2-01.4"], "status": "planerad" },
+            { "id": "FY-2-01-14", "typ": "diagnos", "titel": "Diagnos: ljus, ljud och värme", "mal": ["FY-2-01.1","FY-2-01.2","FY-2-01.3","FY-2-01.4"], "status": "planerad" },
+            { "id": "FY-2-01-15", "typ": "repetition", "titel": "En gång till: skuggor och ljud", "mal": ["FY-2-01.1","FY-2-01.2","FY-2-01.3","FY-2-01.4"], "status": "planerad" },
+            { "id": "FY-2-01-16", "typ": "utmaning", "titel": "Utmaning: skuggdetektiven", "mal": ["FY-2-01.1","FY-2-01.2","FY-2-01.3","FY-2-01.4"], "status": "planerad" }
+          ] },
+        { "id": "FY-2-02", "titel": "Magneter", "termin": "vt", "veckor": 2,
+          "laroplan": ["FY.1-3.4.1","FY.1-3.5.1","BI.1-3.4.1","KE.1-3.4.1","BI.1-3.5.1","KE.1-3.5.1"],
+          "forkunskaper": ["KE-1-01"],
+          "mal": [
+            { "id": "FY-2-02.1", "text": "Jag kan undersöka vilka saker en magnet drar till sig." },
+            { "id": "FY-2-02.2", "text": "Jag kan berätta att en magnet har två poler och vad som händer när poler möts." },
+            { "id": "FY-2-02.3", "text": "Jag kan berätta vad en kompass är och göra en enkel kompass." }
+          ],
+          "missuppfattningar": [
+            "Magneter drar till sig alla metaller.",
+            "En större magnet är alltid starkare.",
+            "Magneten måste röra vid saken för att dra i den."
+          ],
+          "blad": [
+            { "id": "FY-2-02-01", "typ": "teori", "titel": "Vad fastnar på magneten?", "mal": ["FY-2-02.1"], "status": "planerad" },
+            { "id": "FY-2-02-02", "typ": "laboration", "titel": "Magnetjakten", "mal": ["FY-2-02.1"], "status": "planerad" },
+            { "id": "FY-2-02-03", "typ": "ovning", "titel": "Magnetisk eller inte?", "mal": ["FY-2-02.1"], "status": "planerad" },
+            { "id": "FY-2-02-04", "typ": "teori", "titel": "Nordpol och sydpol", "mal": ["FY-2-02.2"], "status": "planerad" },
+            { "id": "FY-2-02-05", "typ": "ovning", "titel": "Dra ihop eller stöta bort?", "mal": ["FY-2-02.2"], "status": "planerad" },
+            { "id": "FY-2-02-06", "typ": "teori", "titel": "Kompassen visar norr", "mal": ["FY-2-02.3"], "status": "planerad" },
+            { "id": "FY-2-02-07", "typ": "laboration", "titel": "Gör en egen kompass", "mal": ["FY-2-02.3"], "status": "planerad" },
+            { "id": "FY-2-02-08", "typ": "sammanfattning", "titel": "Sammanfattning: magneter", "mal": ["FY-2-02.1","FY-2-02.2","FY-2-02.3"], "status": "planerad" },
+            { "id": "FY-2-02-09", "typ": "diagnos", "titel": "Diagnos: magneter", "mal": ["FY-2-02.1","FY-2-02.2","FY-2-02.3"], "status": "planerad" },
+            { "id": "FY-2-02-10", "typ": "repetition", "titel": "En gång till: magneter och poler", "mal": ["FY-2-02.1","FY-2-02.2","FY-2-02.3"], "status": "planerad" },
+            { "id": "FY-2-02-11", "typ": "utmaning", "titel": "Utmaning: magnettricket", "mal": ["FY-2-02.1","FY-2-02.2","FY-2-02.3"], "status": "planerad" }
+          ] },
+        { "id": "FY-2-03", "titel": "Friktion – glida och bromsa", "termin": "vt", "veckor": 3,
+          "laroplan": ["FY.1-3.3.1","FY.1-3.5.1","BI.1-3.3.1","KE.1-3.3.1","BI.1-3.5.1","KE.1-3.5.1"],
+          "forkunskaper": ["FY-1-02"],
+          "mal": [
+            { "id": "FY-2-03.1", "text": "Jag kan förklara vad friktion är med egna ord." },
+            { "id": "FY-2-03.2", "text": "Jag kan ge exempel på när vi vill ha mycket friktion och när vi vill ha lite." },
+            { "id": "FY-2-03.3", "text": "Jag kan göra ett rättvist test och mäta hur långt något rullar." }
+          ],
+          "missuppfattningar": [
+            "Saker stannar av sig själva.",
+            "Friktion är alltid något dåligt.",
+            "Det spelar ingen roll om man ändrar flera saker samtidigt i ett test."
+          ],
+          "blad": [
+            { "id": "FY-2-03-01", "typ": "teori", "titel": "Varför stannar bollen?", "mal": ["FY-2-03.1"], "status": "planerad" },
+            { "id": "FY-2-03-02", "typ": "laboration", "titel": "Dra skon över golvet", "mal": ["FY-2-03.1","FY-2-03.3"], "status": "planerad" },
+            { "id": "FY-2-03-03", "typ": "ovning", "titel": "Strävt eller halt?", "mal": ["FY-2-03.1"], "status": "planerad" },
+            { "id": "FY-2-03-04", "typ": "teori", "titel": "Bra friktion, besvärlig friktion", "mal": ["FY-2-03.2"], "status": "planerad" },
+            { "id": "FY-2-03-05", "typ": "ovning", "titel": "Mer eller mindre friktion?", "mal": ["FY-2-03.2"], "status": "planerad" },
+            { "id": "FY-2-03-06", "typ": "teori", "titel": "Ett rättvist test", "mal": ["FY-2-03.3"], "status": "planerad" },
+            { "id": "FY-2-03-07", "typ": "laboration", "titel": "Bilbanan: vilket underlag bromsar mest?", "mal": ["FY-2-03.3"], "status": "planerad" },
+            { "id": "FY-2-03-08", "typ": "sammanfattning", "titel": "Sammanfattning: friktion", "mal": ["FY-2-03.1","FY-2-03.2","FY-2-03.3"], "status": "planerad" },
+            { "id": "FY-2-03-09", "typ": "diagnos", "titel": "Diagnos: friktion", "mal": ["FY-2-03.1","FY-2-03.2","FY-2-03.3"], "status": "planerad" },
+            { "id": "FY-2-03-10", "typ": "repetition", "titel": "En gång till: friktion", "mal": ["FY-2-03.1","FY-2-03.2","FY-2-03.3"], "status": "planerad" },
+            { "id": "FY-2-03-11", "typ": "utmaning", "titel": "Utmaning: pulkabacken", "mal": ["FY-2-03.1","FY-2-03.2","FY-2-03.3"], "status": "planerad" }
+          ] }
+      ] },
+    { "ak": "3",
+      "oversikt": "Blicken lyfts mot himlen: varför blir det dag och natt, varför ser månen olika ut, vilka planeter finns – och hur kom människan ut i rymden? Året avslutas med berättelser om forskare och en samlad repetition av kraft och rörelse.",
+      "milstolpar": [
+        "Efter åk 3 visar eleven grundläggande kunskaper om kraft och rörelse: tyngdkraft, tyngdpunkt, jämvikt, balans och friktion, med exempel från lek (bedöms i slutet av åk 3).",
+        "Efter åk 3 visar eleven grundläggande kunskaper om solsystemets himlakroppar och deras rörelser: dag och natt, år, månens faser och planeterna (bedöms i slutet av åk 3).",
+        "Efter åk 3 beskriver eleven enkla naturvetenskapliga samband utifrån egna upplevelser, till exempel varför skuggan flyttar sig under dagen (bedöms i slutet av åk 3).",
+        "Efter åk 3 utför eleven enkla observationer och experiment efter tydliga instruktioner och dokumenterar dem (bedöms i slutet av åk 3).",
+        "Efter åk 3 kan eleven berätta om människans resor i rymden och om en forskare som ändrade vår bild av världen."
+      ],
+      "enheter": [
+        { "id": "FY-3-01", "titel": "Solen, jorden och månen", "termin": "ht", "veckor": 4,
+          "laroplan": ["FY.1-3.3.2","FY.1-3.1.1","BI.1-3.3.2","KE.1-3.3.2","BI.1-3.1.1","KE.1-3.1.1"],
+          "forkunskaper": ["FY-1-01"],
+          "mal": [
+            { "id": "FY-3-01.1", "text": "Jag kan förklara varför det blir dag och natt." },
+            { "id": "FY-3-01.2", "text": "Jag kan berätta att jorden går ett varv runt solen på ett år." },
+            { "id": "FY-3-01.3", "text": "Jag kan beskriva månens faser och förklara varför månen ser olika ut." },
+            { "id": "FY-3-01.4", "text": "Jag kan visa med en modell hur jorden, solen och månen rör sig." }
+          ],
+          "missuppfattningar": [
+            "Solen går runt jorden.",
+            "Månen lyser själv.",
+            "Månens faser beror på jordens skugga.",
+            "Det blir natt för att moln eller berg täcker solen."
+          ],
+          "blad": [
+            { "id": "FY-3-01-01", "typ": "teori", "titel": "Jorden snurrar – dag och natt", "mal": ["FY-3-01.1"], "status": "planerad" },
+            { "id": "FY-3-01-02", "typ": "laboration", "titel": "Lampan och klotet", "mal": ["FY-3-01.1","FY-3-01.4"], "status": "planerad" },
+            { "id": "FY-3-01-03", "typ": "ovning", "titel": "Dag eller natt?", "mal": ["FY-3-01.1"], "status": "planerad" },
+            { "id": "FY-3-01-04", "typ": "teori", "titel": "Ett varv runt solen – ett år", "mal": ["FY-3-01.2"], "status": "planerad" },
+            { "id": "FY-3-01-05", "typ": "ovning", "titel": "Dygn, månad och år", "mal": ["FY-3-01.2"], "status": "planerad" },
+            { "id": "FY-3-01-06", "typ": "teori", "titel": "Månen lyser inte själv", "mal": ["FY-3-01.3"], "status": "planerad" },
+            { "id": "FY-3-01-07", "typ": "teori", "titel": "Månens faser", "mal": ["FY-3-01.3"], "status": "planerad" },
+            { "id": "FY-3-01-08", "typ": "laboration", "titel": "Måndagbok", "mal": ["FY-3-01.3"], "status": "planerad" },
+            { "id": "FY-3-01-09", "typ": "ovning", "titel": "Vilken fas?", "mal": ["FY-3-01.3"], "status": "planerad" },
+            { "id": "FY-3-01-10", "typ": "laboration", "titel": "Vi är solen, jorden och månen", "mal": ["FY-3-01.4"], "status": "planerad" },
+            { "id": "FY-3-01-11", "typ": "sammanfattning", "titel": "Sammanfattning: sol, jord och måne", "mal": ["FY-3-01.1","FY-3-01.2","FY-3-01.3","FY-3-01.4"], "status": "planerad" },
+            { "id": "FY-3-01-12", "typ": "diagnos", "titel": "Diagnos: sol, jord och måne", "mal": ["FY-3-01.1","FY-3-01.2","FY-3-01.3","FY-3-01.4"], "status": "planerad" },
+            { "id": "FY-3-01-13", "typ": "repetition", "titel": "En gång till: dag, natt och måne", "mal": ["FY-3-01.1","FY-3-01.2","FY-3-01.3","FY-3-01.4"], "status": "planerad" },
+            { "id": "FY-3-01-14", "typ": "utmaning", "titel": "Utmaning: rymdreportern", "mal": ["FY-3-01.1","FY-3-01.2","FY-3-01.3","FY-3-01.4"], "status": "planerad" }
+          ] },
+        { "id": "FY-3-02", "titel": "Solsystemet och människan i rymden", "termin": "vt", "veckor": 4,
+          "laroplan": ["FY.1-3.3.2","FY.1-3.5.2","BI.1-3.3.2","KE.1-3.3.2","BI.1-3.5.2","KE.1-3.5.2"],
+          "forkunskaper": ["FY-3-01"],
+          "mal": [
+            { "id": "FY-3-02.1", "text": "Jag kan namnge solsystemets åtta planeter i ordning från solen." },
+            { "id": "FY-3-02.2", "text": "Jag kan berätta vad som skiljer en stjärna, en planet och en måne." },
+            { "id": "FY-3-02.3", "text": "Jag kan berätta om människans resor i rymden." },
+            { "id": "FY-3-02.4", "text": "Jag kan berätta hur det är att leva på en rymdstation." }
+          ],
+          "missuppfattningar": [
+            "Solen är ingen stjärna.",
+            "Stjärnorna är små och ligger nära.",
+            "På rymdstationen finns ingen tyngdkraft.",
+            "Planeterna ligger på en rak rad efter solen."
+          ],
+          "blad": [
+            { "id": "FY-3-02-01", "typ": "teori", "titel": "Solen – vår stjärna", "mal": ["FY-3-02.2"], "status": "planerad" },
+            { "id": "FY-3-02-02", "typ": "teori", "titel": "Åtta planeter", "mal": ["FY-3-02.1"], "status": "planerad" },
+            { "id": "FY-3-02-03", "typ": "ovning", "titel": "Planeternas ordning", "mal": ["FY-3-02.1"], "status": "planerad" },
+            { "id": "FY-3-02-04", "typ": "teori", "titel": "Stenplaneter och gasjättar", "mal": ["FY-3-02.1"], "status": "planerad" },
+            { "id": "FY-3-02-05", "typ": "laboration", "titel": "Solsystemet på skolgården", "mal": ["FY-3-02.1"], "status": "planerad" },
+            { "id": "FY-3-02-06", "typ": "teori", "titel": "Stjärna, planet eller måne?", "mal": ["FY-3-02.2"], "status": "planerad" },
+            { "id": "FY-3-02-07", "typ": "ovning", "titel": "Vad är vad i rymden?", "mal": ["FY-3-02.2"], "status": "planerad" },
+            { "id": "FY-3-02-08", "typ": "las", "titel": "Första stegen på månen", "mal": ["FY-3-02.3"], "status": "planerad" },
+            { "id": "FY-3-02-09", "typ": "teori", "titel": "Människan i rymden – en tidslinje", "mal": ["FY-3-02.3"], "status": "planerad" },
+            { "id": "FY-3-02-10", "typ": "teori", "titel": "Livet på rymdstationen", "mal": ["FY-3-02.4"], "status": "planerad" },
+            { "id": "FY-3-02-11", "typ": "ovning", "titel": "Astronautens dag", "mal": ["FY-3-02.3","FY-3-02.4"], "status": "planerad" },
+            { "id": "FY-3-02-12", "typ": "sammanfattning", "titel": "Sammanfattning: solsystemet", "mal": ["FY-3-02.1","FY-3-02.2","FY-3-02.3","FY-3-02.4"], "status": "planerad" },
+            { "id": "FY-3-02-13", "typ": "diagnos", "titel": "Diagnos: solsystemet", "mal": ["FY-3-02.1","FY-3-02.2","FY-3-02.3","FY-3-02.4"], "status": "planerad" },
+            { "id": "FY-3-02-14", "typ": "repetition", "titel": "En gång till: planeter och rymdfärder", "mal": ["FY-3-02.1","FY-3-02.2","FY-3-02.3","FY-3-02.4"], "status": "planerad" },
+            { "id": "FY-3-02-15", "typ": "utmaning", "titel": "Utmaning: rymdresebyrån", "mal": ["FY-3-02.1","FY-3-02.2","FY-3-02.3","FY-3-02.4"], "status": "planerad" }
+          ] },
+        { "id": "FY-3-03", "titel": "Kraft och rörelse – forskarna och du", "termin": "vt", "veckor": 2,
+          "laroplan": ["FY.1-3.3.1","FY.1-3.5.1","FY.1-3.5.2","BI.1-3.3.1","KE.1-3.3.1","BI.1-3.5.1","KE.1-3.5.1","BI.1-3.5.2","KE.1-3.5.2"],
+          "forkunskaper": ["FY-1-02","FY-2-03"],
+          "mal": [
+            { "id": "FY-3-03.1", "text": "Jag kan förklara tyngdkraft, tyngdpunkt, jämvikt och friktion med exempel från lek." },
+            { "id": "FY-3-03.2", "text": "Jag kan göra ett experiment efter en instruktion och skriva vad som hände." },
+            { "id": "FY-3-03.3", "text": "Jag kan berätta hur en forskare kom fram till ny kunskap." }
+          ],
+          "missuppfattningar": [
+            "Tunga saker faller fortare än lätta.",
+            "Det forskare en gång sagt är alltid sant."
+          ],
+          "blad": [
+            { "id": "FY-3-03-01", "typ": "las", "titel": "Galilei och de fallande kulorna", "mal": ["FY-3-03.3"], "status": "planerad" },
+            { "id": "FY-3-03-02", "typ": "las", "titel": "Newton och äpplet", "mal": ["FY-3-03.3"], "status": "planerad" },
+            { "id": "FY-3-03-03", "typ": "teori", "titel": "Fyra ord om kraft", "mal": ["FY-3-03.1"], "status": "planerad" },
+            { "id": "FY-3-03-04", "typ": "ovning", "titel": "Krafter på lekplatsen", "mal": ["FY-3-03.1"], "status": "planerad" },
+            { "id": "FY-3-03-05", "typ": "laboration", "titel": "Fallskärmen", "mal": ["FY-3-03.2"], "status": "planerad" },
+            { "id": "FY-3-03-06", "typ": "sammanfattning", "titel": "Sammanfattning: kraft och rörelse", "mal": ["FY-3-03.1","FY-3-03.2","FY-3-03.3"], "status": "planerad" },
+            { "id": "FY-3-03-07", "typ": "diagnos", "titel": "Diagnos: kraft och rörelse", "mal": ["FY-3-03.1","FY-3-03.2","FY-3-03.3"], "status": "planerad" },
+            { "id": "FY-3-03-08", "typ": "repetition", "titel": "En gång till: fyra ord om kraft", "mal": ["FY-3-03.1","FY-3-03.2","FY-3-03.3"], "status": "planerad" },
+            { "id": "FY-3-03-09", "typ": "utmaning", "titel": "Utmaning: lekplatsens ingenjör", "mal": ["FY-3-03.1","FY-3-03.2","FY-3-03.3"], "status": "planerad" }
+          ] }
+      ] }
+  ]
+}

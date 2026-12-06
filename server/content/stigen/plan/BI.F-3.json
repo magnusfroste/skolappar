@@ -1,0 +1,573 @@
+{
+  "amne": "BI", "namn": "Biologi", "laroplan": "LGR22",
+  "ide": "Biologin börjar ute: i förskoleklassen och åk 1 följer vi årstiderna, träden, småkrypen och de egna sinnena. I åk 2–3 ordnas det vi sett – djurens grupper, livscykler, kroppens organ – och knyts ihop i näringskedjor och anpassningar. I åk 1–3 delar biologi, fysik och kemi ett gemensamt centralt innehåll: biologin bär årstider, arter, näringskedjor, kropp och hälsa, medan kraft och rörelse, rymden, material, vatten och luft ligger i fysikens och kemins planer. Varje enhet har teorisidor som förklarar, övningar, och minst en undersökning ute eller i klassrummet.",
+  "arskurser": [
+    { "ak": "F",
+      "oversikt": "I förskoleklassen är naturen ett äventyr: vi går ut, tittar, känner, sorterar och gissar innan vi prövar. Bladen är bilder att prata om, saker att göra ute och små undersökningar – läraren läser, barnen ritar, ringar in och berättar.",
+      "milstolpar": [
+        "Efter förskoleklassen kan eleven namnge några träd, djur och växter nära skolan och sortera dem på olika sätt.",
+        "Efter förskoleklassen kan eleven berätta att is är fruset vatten, att saker faller nedåt och att ett frö behöver vatten för att gro.",
+        "Efter förskoleklassen har eleven prövat att gissa först, undersöka sedan och berätta med ord och bild vad som hände.",
+        "Efter förskoleklassen kan eleven sortera skräp och berätta varför det inte hör hemma i naturen."
+      ],
+      "enheter": [
+        { "id": "BI-F-01", "titel": "Höst i naturen: löv och träd", "termin": "ht", "veckor": 4, "del": "forskoleklassen",
+          "laroplan": [],
+          "forkunskaper": [],
+          "mal": [
+            { "id": "BI-F-01.1", "text": "Jag kan berätta vad som händer med löven på hösten." },
+            { "id": "BI-F-01.2", "text": "Jag kan känna igen löv från björk, lönn, ek och rönn." },
+            { "id": "BI-F-01.3", "text": "Jag kan sortera saker från naturen på olika sätt." }
+          ],
+          "missuppfattningar": [
+            "Alla träd tappar sina löv på hösten – även granen.",
+            "Löven faller bara för att det blåser."
+          ],
+          "blad": [
+            { "id": "BI-F-01-01", "typ": "teori", "titel": "Varför faller löven?", "mal": ["BI-F-01.1"], "status": "planerad" },
+            { "id": "BI-F-01-02", "typ": "ovning", "titel": "Höstens färger", "mal": ["BI-F-01.1"], "status": "planerad" },
+            { "id": "BI-F-01-03", "typ": "laboration", "titel": "Lövjakt på skolgården", "mal": ["BI-F-01.2","BI-F-01.3"], "status": "planerad" },
+            { "id": "BI-F-01-04", "typ": "teori", "titel": "Fyra träd och deras löv", "mal": ["BI-F-01.2"], "status": "planerad" },
+            { "id": "BI-F-01-05", "typ": "ovning", "titel": "Vilket löv är det?", "mal": ["BI-F-01.2"], "status": "planerad" },
+            { "id": "BI-F-01-06", "typ": "ovning", "titel": "Sortera höstens skatter", "mal": ["BI-F-01.3"], "status": "planerad" },
+            { "id": "BI-F-01-07", "typ": "sammanfattning", "titel": "Det här har jag lärt mig om hösten", "mal": ["BI-F-01.1","BI-F-01.2","BI-F-01.3"], "status": "planerad" },
+            { "id": "BI-F-01-08", "typ": "diagnos", "titel": "Visa vad du kan: hösten", "mal": ["BI-F-01.1","BI-F-01.2","BI-F-01.3"], "status": "planerad" },
+            { "id": "BI-F-01-09", "typ": "repetition", "titel": "En gång till: löv och träd", "mal": ["BI-F-01.1","BI-F-01.2","BI-F-01.3"], "status": "planerad" },
+            { "id": "BI-F-01-10", "typ": "utmaning", "titel": "Kluring: barr eller löv?", "mal": ["BI-F-01.1","BI-F-01.2","BI-F-01.3"], "status": "planerad" }
+          ] },
+        { "id": "BI-F-02", "titel": "Djur nära oss", "termin": "ht", "veckor": 4, "del": "forskoleklassen",
+          "laroplan": [],
+          "forkunskaper": [],
+          "mal": [
+            { "id": "BI-F-02.1", "text": "Jag kan namnge några djur som lever nära mig." },
+            { "id": "BI-F-02.2", "text": "Jag kan sortera djur efter päls, fjädrar eller fjäll och efter hur många ben de har." },
+            { "id": "BI-F-02.3", "text": "Jag kan berätta vad ett djur behöver för att leva." }
+          ],
+          "missuppfattningar": [
+            "Småkryp och maskar är inga djur.",
+            "Allt som flyger är fåglar."
+          ],
+          "blad": [
+            { "id": "BI-F-02-01", "typ": "teori", "titel": "Djur finns överallt", "mal": ["BI-F-02.1"], "status": "planerad" },
+            { "id": "BI-F-02-02", "typ": "ovning", "titel": "Vem bor var?", "mal": ["BI-F-02.1"], "status": "planerad" },
+            { "id": "BI-F-02-03", "typ": "teori", "titel": "Päls, fjädrar eller fjäll?", "mal": ["BI-F-02.2"], "status": "planerad" },
+            { "id": "BI-F-02-04", "typ": "ovning", "titel": "Sortera djuren", "mal": ["BI-F-02.2"], "status": "planerad" },
+            { "id": "BI-F-02-05", "typ": "laboration", "titel": "Småkrypsjakt med burk och lupp", "mal": ["BI-F-02.1","BI-F-02.2"], "status": "planerad" },
+            { "id": "BI-F-02-06", "typ": "teori", "titel": "Vad behöver ett djur?", "mal": ["BI-F-02.3"], "status": "planerad" },
+            { "id": "BI-F-02-07", "typ": "ovning", "titel": "Mat, vatten och ett bo", "mal": ["BI-F-02.3"], "status": "planerad" },
+            { "id": "BI-F-02-08", "typ": "sammanfattning", "titel": "Det här har jag lärt mig om djur", "mal": ["BI-F-02.1","BI-F-02.2","BI-F-02.3"], "status": "planerad" },
+            { "id": "BI-F-02-09", "typ": "diagnos", "titel": "Visa vad du kan: djur nära oss", "mal": ["BI-F-02.1","BI-F-02.2","BI-F-02.3"], "status": "planerad" },
+            { "id": "BI-F-02-10", "typ": "repetition", "titel": "En gång till: djur och deras kroppar", "mal": ["BI-F-02.1","BI-F-02.2","BI-F-02.3"], "status": "planerad" },
+            { "id": "BI-F-02-11", "typ": "utmaning", "titel": "Kluring: vem är jag?", "mal": ["BI-F-02.1","BI-F-02.2","BI-F-02.3"], "status": "planerad" }
+          ] },
+        { "id": "BI-F-03", "titel": "Is, snö och vatten", "termin": "vt", "veckor": 3, "del": "forskoleklassen",
+          "laroplan": [],
+          "forkunskaper": [],
+          "mal": [
+            { "id": "BI-F-03.1", "text": "Jag kan berätta att is är fruset vatten och att is smälter när det blir varmt." },
+            { "id": "BI-F-03.2", "text": "Jag kan gissa först och sedan undersöka vad som händer." }
+          ],
+          "missuppfattningar": [
+            "Is och vatten är två olika ämnen.",
+            "Isen försvinner när den smälter."
+          ],
+          "blad": [
+            { "id": "BI-F-03-01", "typ": "teori", "titel": "Is är vatten", "mal": ["BI-F-03.1"], "status": "planerad" },
+            { "id": "BI-F-03-02", "typ": "laboration", "titel": "Vem smälter först?", "mal": ["BI-F-03.1","BI-F-03.2"], "status": "planerad" },
+            { "id": "BI-F-03-03", "typ": "ovning", "titel": "Fryser eller smälter?", "mal": ["BI-F-03.1"], "status": "planerad" },
+            { "id": "BI-F-03-04", "typ": "laboration", "titel": "Frys in en skatt", "mal": ["BI-F-03.1","BI-F-03.2"], "status": "planerad" },
+            { "id": "BI-F-03-05", "typ": "sammanfattning", "titel": "Det här har jag lärt mig om is och vatten", "mal": ["BI-F-03.1","BI-F-03.2"], "status": "planerad" },
+            { "id": "BI-F-03-06", "typ": "diagnos", "titel": "Visa vad du kan: is och vatten", "mal": ["BI-F-03.1","BI-F-03.2"], "status": "planerad" },
+            { "id": "BI-F-03-07", "typ": "repetition", "titel": "En gång till: smälta och frysa", "mal": ["BI-F-03.1","BI-F-03.2"], "status": "planerad" },
+            { "id": "BI-F-03-08", "typ": "utmaning", "titel": "Kluring: snögubben i vanten", "mal": ["BI-F-03.1","BI-F-03.2"], "status": "planerad" }
+          ] },
+        { "id": "BI-F-04", "titel": "Rulla, glida, falla", "termin": "vt", "veckor": 3, "del": "forskoleklassen",
+          "laroplan": [],
+          "forkunskaper": [],
+          "mal": [
+            { "id": "BI-F-04.1", "text": "Jag kan berätta att saker faller nedåt när jag släpper dem." },
+            { "id": "BI-F-04.2", "text": "Jag kan undersöka vad som rullar och glider lätt och vad som går trögt." }
+          ],
+          "missuppfattningar": [
+            "Tunga saker faller alltid mycket fortare än lätta.",
+            "Saker stannar av sig själva – inget bromsar dem."
+          ],
+          "blad": [
+            { "id": "BI-F-04-01", "typ": "teori", "titel": "Allt faller nedåt", "mal": ["BI-F-04.1"], "status": "planerad" },
+            { "id": "BI-F-04-02", "typ": "laboration", "titel": "Släpp och titta", "mal": ["BI-F-04.1"], "status": "planerad" },
+            { "id": "BI-F-04-03", "typ": "teori", "titel": "Halt eller strävt?", "mal": ["BI-F-04.2"], "status": "planerad" },
+            { "id": "BI-F-04-04", "typ": "laboration", "titel": "Bilbanan i backen", "mal": ["BI-F-04.2"], "status": "planerad" },
+            { "id": "BI-F-04-05", "typ": "ovning", "titel": "Rullar, glider eller står still?", "mal": ["BI-F-04.1","BI-F-04.2"], "status": "planerad" },
+            { "id": "BI-F-04-06", "typ": "sammanfattning", "titel": "Det här har jag lärt mig om att rulla, glida och falla", "mal": ["BI-F-04.1","BI-F-04.2"], "status": "planerad" },
+            { "id": "BI-F-04-07", "typ": "diagnos", "titel": "Visa vad du kan: rulla, glida, falla", "mal": ["BI-F-04.1","BI-F-04.2"], "status": "planerad" },
+            { "id": "BI-F-04-08", "typ": "repetition", "titel": "En gång till: nedåt och trögt", "mal": ["BI-F-04.1","BI-F-04.2"], "status": "planerad" },
+            { "id": "BI-F-04-09", "typ": "utmaning", "titel": "Kluring: kulbanan", "mal": ["BI-F-04.1","BI-F-04.2"], "status": "planerad" }
+          ] },
+        { "id": "BI-F-05", "titel": "Vår: frön som gror", "termin": "vt", "veckor": 4, "del": "forskoleklassen",
+          "laroplan": [],
+          "forkunskaper": ["BI-F-01"],
+          "mal": [
+            { "id": "BI-F-05.1", "text": "Jag kan berätta vad ett frö behöver för att gro." },
+            { "id": "BI-F-05.2", "text": "Jag kan namnge växtens delar: rot, stjälk, blad och blomma." },
+            { "id": "BI-F-05.3", "text": "Jag kan hitta vårtecken ute och rita dem." }
+          ],
+          "missuppfattningar": [
+            "Ett frö är inte levande.",
+            "En växt behöver bara vatten – inte ljus."
+          ],
+          "blad": [
+            { "id": "BI-F-05-01", "typ": "teori", "titel": "Vad behöver ett frö?", "mal": ["BI-F-05.1"], "status": "planerad" },
+            { "id": "BI-F-05-02", "typ": "laboration", "titel": "Så en böna i en burk", "mal": ["BI-F-05.1"], "status": "planerad" },
+            { "id": "BI-F-05-03", "typ": "ovning", "titel": "Bönans dagbok", "mal": ["BI-F-05.1"], "status": "planerad" },
+            { "id": "BI-F-05-04", "typ": "teori", "titel": "Rot, stjälk, blad och blomma", "mal": ["BI-F-05.2"], "status": "planerad" },
+            { "id": "BI-F-05-05", "typ": "ovning", "titel": "Växtens delar", "mal": ["BI-F-05.2"], "status": "planerad" },
+            { "id": "BI-F-05-06", "typ": "teori", "titel": "Våren kommer!", "mal": ["BI-F-05.3"], "status": "planerad" },
+            { "id": "BI-F-05-07", "typ": "laboration", "titel": "Vårteckensjakt", "mal": ["BI-F-05.3"], "status": "planerad" },
+            { "id": "BI-F-05-08", "typ": "sammanfattning", "titel": "Det här har jag lärt mig om frön och vår", "mal": ["BI-F-05.1","BI-F-05.2","BI-F-05.3"], "status": "planerad" },
+            { "id": "BI-F-05-09", "typ": "diagnos", "titel": "Visa vad du kan: frön och vår", "mal": ["BI-F-05.1","BI-F-05.2","BI-F-05.3"], "status": "planerad" },
+            { "id": "BI-F-05-10", "typ": "repetition", "titel": "En gång till: från frö till planta", "mal": ["BI-F-05.1","BI-F-05.2","BI-F-05.3"], "status": "planerad" },
+            { "id": "BI-F-05-11", "typ": "utmaning", "titel": "Kluring: vad hände med bönan i skåpet?", "mal": ["BI-F-05.1","BI-F-05.2","BI-F-05.3"], "status": "planerad" }
+          ] },
+        { "id": "BI-F-06", "titel": "Vi är rädda om naturen", "termin": "vt", "veckor": 2, "del": "forskoleklassen",
+          "laroplan": [],
+          "forkunskaper": [],
+          "mal": [
+            { "id": "BI-F-06.1", "text": "Jag kan berätta varför skräp inte hör hemma i naturen." },
+            { "id": "BI-F-06.2", "text": "Jag kan sortera skräp i rätt kärl: papper, plast, glas, metall och matrester." }
+          ],
+          "missuppfattningar": [
+            "Skräp i naturen försvinner av sig självt.",
+            "Allt skräp ska i samma påse."
+          ],
+          "blad": [
+            { "id": "BI-F-06-01", "typ": "teori", "titel": "Skräpet som inte försvinner", "mal": ["BI-F-06.1"], "status": "planerad" },
+            { "id": "BI-F-06-02", "typ": "laboration", "titel": "Skräpplockardag", "mal": ["BI-F-06.1","BI-F-06.2"], "status": "planerad" },
+            { "id": "BI-F-06-03", "typ": "teori", "titel": "Sortera rätt", "mal": ["BI-F-06.2"], "status": "planerad" },
+            { "id": "BI-F-06-04", "typ": "ovning", "titel": "Var ska det ligga?", "mal": ["BI-F-06.2"], "status": "planerad" },
+            { "id": "BI-F-06-05", "typ": "sammanfattning", "titel": "Det här har jag lärt mig om skräp och sortering", "mal": ["BI-F-06.1","BI-F-06.2"], "status": "planerad" },
+            { "id": "BI-F-06-06", "typ": "diagnos", "titel": "Visa vad du kan: rädda om naturen", "mal": ["BI-F-06.1","BI-F-06.2"], "status": "planerad" },
+            { "id": "BI-F-06-07", "typ": "repetition", "titel": "En gång till: sortera", "mal": ["BI-F-06.1","BI-F-06.2"], "status": "planerad" },
+            { "id": "BI-F-06-08", "typ": "utmaning", "titel": "Kluring: bananskalet och burken", "mal": ["BI-F-06.1","BI-F-06.2"], "status": "planerad" }
+          ] }
+      ] },
+    { "ak": "1",
+      "oversikt": "Året i naturen är ramen: höst, vinter och vår följs ute, med träd, djurens vinter, vårblommor och småkryp. Däremellan lär vi känna de fem sinnena och vad kroppen behöver för att må bra.",
+      "milstolpar": [
+        "Efter åk 1 kan eleven berätta om de fyra årstiderna och ge exempel på vad som händer i naturen under var och en.",
+        "Efter åk 1 kan eleven skilja lövträd från barrträd och namnge sex träd, tre vårblommor och några vinterfåglar.",
+        "Efter åk 1 kan eleven namnge de fem sinnena och deras sinnesorgan.",
+        "Efter åk 1 kan eleven räkna benen på ett småkryp och säga om det är en insekt eller en spindel.",
+        "Efter åk 1 har eleven gjort enkla fältstudier och ritat och berättat vad hen såg."
+      ],
+      "enheter": [
+        { "id": "BI-1-01", "titel": "Hösten – naturen gör sig redo", "termin": "ht", "veckor": 4,
+          "laroplan": ["BI.1-3.1.1","BI.1-3.1.2","BI.1-3.5.1","FY.1-3.1.1","KE.1-3.1.1","FY.1-3.1.2","KE.1-3.1.2","FY.1-3.5.1","KE.1-3.5.1"],
+          "forkunskaper": ["BI-F-01"],
+          "mal": [
+            { "id": "BI-1-01.1", "text": "Jag kan berätta om de fyra årstiderna och vad som händer i naturen på hösten." },
+            { "id": "BI-1-01.2", "text": "Jag kan skilja på lövträd och barrträd och namnge björk, ek, lönn, rönn, gran och tall." },
+            { "id": "BI-1-01.3", "text": "Jag kan berätta hur några djur gör sig redo för vintern." },
+            { "id": "BI-1-01.4", "text": "Jag kan göra en enkel undersökning ute och rita vad jag ser." }
+          ],
+          "missuppfattningar": [
+            "Alla träd tappar bladen på hösten – även granen.",
+            "Det blir höst för att träden tappar löven.",
+            "Barr är inte blad."
+          ],
+          "blad": [
+            { "id": "BI-1-01-01", "typ": "teori", "titel": "Fyra årstider", "mal": ["BI-1-01.1"], "status": "planerad" },
+            { "id": "BI-1-01-02", "typ": "ovning", "titel": "Årets hjul", "mal": ["BI-1-01.1"], "status": "planerad" },
+            { "id": "BI-1-01-03", "typ": "teori", "titel": "Lövträd och barrträd", "mal": ["BI-1-01.2"], "status": "planerad" },
+            { "id": "BI-1-01-04", "typ": "ovning", "titel": "Vilket träd?", "mal": ["BI-1-01.2"], "status": "planerad" },
+            { "id": "BI-1-01-05", "typ": "laboration", "titel": "Mitt träd – en fältstudie", "mal": ["BI-1-01.2","BI-1-01.4"], "status": "planerad" },
+            { "id": "BI-1-01-06", "typ": "teori", "titel": "Varför blir löven gula?", "mal": ["BI-1-01.1"], "status": "planerad" },
+            { "id": "BI-1-01-07", "typ": "teori", "titel": "Djuren gör sig redo", "mal": ["BI-1-01.3"], "status": "planerad" },
+            { "id": "BI-1-01-08", "typ": "ovning", "titel": "Redo för vintern", "mal": ["BI-1-01.3"], "status": "planerad" },
+            { "id": "BI-1-01-09", "typ": "laboration", "titel": "Sortera löv och gör en tabell", "mal": ["BI-1-01.2","BI-1-01.4"], "status": "planerad" },
+            { "id": "BI-1-01-10", "typ": "sammanfattning", "titel": "Hösten på en sida", "mal": ["BI-1-01.1","BI-1-01.2","BI-1-01.3","BI-1-01.4"], "status": "planerad" },
+            { "id": "BI-1-01-11", "typ": "diagnos", "titel": "Diagnos: hösten", "mal": ["BI-1-01.1","BI-1-01.2","BI-1-01.3","BI-1-01.4"], "status": "planerad" },
+            { "id": "BI-1-01-12", "typ": "repetition", "titel": "En gång till: träd och årstider", "mal": ["BI-1-01.1","BI-1-01.2","BI-1-01.3","BI-1-01.4"], "status": "planerad" },
+            { "id": "BI-1-01-13", "typ": "utmaning", "titel": "Utmaning: höstdetektiven", "mal": ["BI-1-01.1","BI-1-01.2","BI-1-01.3","BI-1-01.4"], "status": "planerad" }
+          ] },
+        { "id": "BI-1-02", "titel": "Mina fem sinnen", "termin": "ht", "veckor": 3,
+          "laroplan": ["BI.1-3.2.2","BI.1-3.5.1","FY.1-3.2.2","KE.1-3.2.2","FY.1-3.5.1","KE.1-3.5.1"],
+          "forkunskaper": [],
+          "mal": [
+            { "id": "BI-1-02.1", "text": "Jag kan namnge de fem sinnena och vilket sinnesorgan som hör till vart och ett." },
+            { "id": "BI-1-02.2", "text": "Jag kan berätta vad ögat, örat, näsan, tungan och huden hjälper mig med." },
+            { "id": "BI-1-02.3", "text": "Jag kan undersöka mina sinnen och berätta vad jag märkte." }
+          ],
+          "missuppfattningar": [
+            "Vi ser för att ögat skickar ut en blick.",
+            "Känseln finns bara i fingrarna.",
+            "Smaken sitter bara i tungan – näsan har inget med smak att göra."
+          ],
+          "blad": [
+            { "id": "BI-1-02-01", "typ": "teori", "titel": "Fem sinnen – fem hjälpare", "mal": ["BI-1-02.1"], "status": "planerad" },
+            { "id": "BI-1-02-02", "typ": "ovning", "titel": "Vilket sinne använder jag?", "mal": ["BI-1-02.1"], "status": "planerad" },
+            { "id": "BI-1-02-03", "typ": "teori", "titel": "Ögat och örat", "mal": ["BI-1-02.2"], "status": "planerad" },
+            { "id": "BI-1-02-04", "typ": "ovning", "titel": "Se och höra", "mal": ["BI-1-02.2"], "status": "planerad" },
+            { "id": "BI-1-02-05", "typ": "teori", "titel": "Näsan, tungan och huden", "mal": ["BI-1-02.2"], "status": "planerad" },
+            { "id": "BI-1-02-06", "typ": "ovning", "titel": "Lukta, smaka och känna", "mal": ["BI-1-02.2"], "status": "planerad" },
+            { "id": "BI-1-02-07", "typ": "laboration", "titel": "Känn-lådan", "mal": ["BI-1-02.3"], "status": "planerad" },
+            { "id": "BI-1-02-08", "typ": "laboration", "titel": "Smaka med näsan stängd", "mal": ["BI-1-02.3"], "status": "planerad" },
+            { "id": "BI-1-02-09", "typ": "sammanfattning", "titel": "Sammanfattning: sinnena", "mal": ["BI-1-02.1","BI-1-02.2","BI-1-02.3"], "status": "planerad" },
+            { "id": "BI-1-02-10", "typ": "diagnos", "titel": "Diagnos: sinnena", "mal": ["BI-1-02.1","BI-1-02.2","BI-1-02.3"], "status": "planerad" },
+            { "id": "BI-1-02-11", "typ": "repetition", "titel": "En gång till: sinnen och sinnesorgan", "mal": ["BI-1-02.1","BI-1-02.2","BI-1-02.3"], "status": "planerad" },
+            { "id": "BI-1-02-12", "typ": "utmaning", "titel": "Utmaning: sinnenas mysterium", "mal": ["BI-1-02.1","BI-1-02.2","BI-1-02.3"], "status": "planerad" }
+          ] },
+        { "id": "BI-1-03", "titel": "Vinter – hur klarar djuren kylan?", "termin": "vt", "veckor": 3,
+          "laroplan": ["BI.1-3.1.1","BI.1-3.1.2","FY.1-3.1.1","KE.1-3.1.1","FY.1-3.1.2","KE.1-3.1.2"],
+          "forkunskaper": ["BI-1-01"],
+          "mal": [
+            { "id": "BI-1-03.1", "text": "Jag kan berätta om tre sätt som djur klarar vintern: flytta, sova och stanna vakna." },
+            { "id": "BI-1-03.2", "text": "Jag kan ge exempel på djur som gör på varje sätt." },
+            { "id": "BI-1-03.3", "text": "Jag kan känna igen spår av några djur i snön." }
+          ],
+          "missuppfattningar": [
+            "Alla fåglar flyttar söderut på vintern.",
+            "Djur som sover hela vintern är döda.",
+            "Träden är döda på vintern."
+          ],
+          "blad": [
+            { "id": "BI-1-03-01", "typ": "teori", "titel": "Tre sätt att klara vintern", "mal": ["BI-1-03.1"], "status": "planerad" },
+            { "id": "BI-1-03-02", "typ": "ovning", "titel": "Flytta, sova eller stanna?", "mal": ["BI-1-03.1","BI-1-03.2"], "status": "planerad" },
+            { "id": "BI-1-03-03", "typ": "teori", "titel": "Vem sover i vinter?", "mal": ["BI-1-03.2"], "status": "planerad" },
+            { "id": "BI-1-03-04", "typ": "teori", "titel": "Fåglarna som stannar", "mal": ["BI-1-03.2"], "status": "planerad" },
+            { "id": "BI-1-03-05", "typ": "laboration", "titel": "Fågelbordet – räkna och rita", "mal": ["BI-1-03.2"], "status": "planerad" },
+            { "id": "BI-1-03-06", "typ": "teori", "titel": "Spår i snön", "mal": ["BI-1-03.3"], "status": "planerad" },
+            { "id": "BI-1-03-07", "typ": "ovning", "titel": "Vems spår?", "mal": ["BI-1-03.3"], "status": "planerad" },
+            { "id": "BI-1-03-08", "typ": "sammanfattning", "titel": "Sammanfattning: vintern", "mal": ["BI-1-03.1","BI-1-03.2","BI-1-03.3"], "status": "planerad" },
+            { "id": "BI-1-03-09", "typ": "diagnos", "titel": "Diagnos: vintern", "mal": ["BI-1-03.1","BI-1-03.2","BI-1-03.3"], "status": "planerad" },
+            { "id": "BI-1-03-10", "typ": "repetition", "titel": "En gång till: djurens vinter", "mal": ["BI-1-03.1","BI-1-03.2","BI-1-03.3"], "status": "planerad" },
+            { "id": "BI-1-03-11", "typ": "utmaning", "titel": "Utmaning: spårmysteriet", "mal": ["BI-1-03.1","BI-1-03.2","BI-1-03.3"], "status": "planerad" }
+          ] },
+        { "id": "BI-1-04", "titel": "Våren och småkrypen", "termin": "vt", "veckor": 4,
+          "laroplan": ["BI.1-3.1.1","BI.1-3.1.2","BI.1-3.5.1","FY.1-3.1.1","KE.1-3.1.1","FY.1-3.1.2","KE.1-3.1.2","FY.1-3.5.1","KE.1-3.5.1"],
+          "forkunskaper": ["BI-1-03"],
+          "mal": [
+            { "id": "BI-1-04.1", "text": "Jag kan berätta om vårtecken och namnge tussilago, blåsippa och vitsippa." },
+            { "id": "BI-1-04.2", "text": "Jag kan skilja på insekter och spindlar genom att räkna benen." },
+            { "id": "BI-1-04.3", "text": "Jag kan berätta hur en fjäril växer: ägg, larv, puppa, fjäril." },
+            { "id": "BI-1-04.4", "text": "Jag kan undersöka småkryp försiktigt och släppa tillbaka dem." }
+          ],
+          "missuppfattningar": [
+            "Spindlar är insekter.",
+            "Larven och fjärilen är två olika djur.",
+            "Småkryp är inga djur."
+          ],
+          "blad": [
+            { "id": "BI-1-04-01", "typ": "teori", "titel": "Våren vaknar", "mal": ["BI-1-04.1"], "status": "planerad" },
+            { "id": "BI-1-04-02", "typ": "ovning", "titel": "Tre vårblommor", "mal": ["BI-1-04.1"], "status": "planerad" },
+            { "id": "BI-1-04-03", "typ": "teori", "titel": "Sex ben eller åtta?", "mal": ["BI-1-04.2"], "status": "planerad" },
+            { "id": "BI-1-04-04", "typ": "ovning", "titel": "Insekt eller spindel?", "mal": ["BI-1-04.2"], "status": "planerad" },
+            { "id": "BI-1-04-05", "typ": "laboration", "titel": "Småkrypssafari", "mal": ["BI-1-04.2","BI-1-04.4"], "status": "planerad" },
+            { "id": "BI-1-04-06", "typ": "teori", "titel": "Från ägg till fjäril", "mal": ["BI-1-04.3"], "status": "planerad" },
+            { "id": "BI-1-04-07", "typ": "ovning", "titel": "Fjärilens liv i ordning", "mal": ["BI-1-04.3"], "status": "planerad" },
+            { "id": "BI-1-04-08", "typ": "sammanfattning", "titel": "Sammanfattning: vår och småkryp", "mal": ["BI-1-04.1","BI-1-04.2","BI-1-04.3","BI-1-04.4"], "status": "planerad" },
+            { "id": "BI-1-04-09", "typ": "diagnos", "titel": "Diagnos: vår och småkryp", "mal": ["BI-1-04.1","BI-1-04.2","BI-1-04.3","BI-1-04.4"], "status": "planerad" },
+            { "id": "BI-1-04-10", "typ": "repetition", "titel": "En gång till: vårblommor och småkryp", "mal": ["BI-1-04.1","BI-1-04.2","BI-1-04.3","BI-1-04.4"], "status": "planerad" },
+            { "id": "BI-1-04-11", "typ": "utmaning", "titel": "Utmaning: vem har ätit på bladet?", "mal": ["BI-1-04.1","BI-1-04.2","BI-1-04.3","BI-1-04.4"], "status": "planerad" }
+          ] },
+        { "id": "BI-1-05", "titel": "Må bra varje dag", "termin": "vt", "veckor": 2,
+          "laroplan": ["BI.1-3.2.3","FY.1-3.2.3","KE.1-3.2.3"],
+          "forkunskaper": [],
+          "mal": [
+            { "id": "BI-1-05.1", "text": "Jag kan berätta varför kroppen behöver sömn, mat och rörelse." },
+            { "id": "BI-1-05.2", "text": "Jag kan visa hur man tvättar händerna och säga när man ska göra det." },
+            { "id": "BI-1-05.3", "text": "Jag kan ge exempel på vad en bra kompis gör." }
+          ],
+          "missuppfattningar": [
+            "Händerna är rena om de ser rena ut.",
+            "När man sover gör kroppen ingenting."
+          ],
+          "blad": [
+            { "id": "BI-1-05-01", "typ": "teori", "titel": "Kroppen behöver vila, mat och rörelse", "mal": ["BI-1-05.1"], "status": "planerad" },
+            { "id": "BI-1-05-02", "typ": "ovning", "titel": "En bra dag för kroppen", "mal": ["BI-1-05.1"], "status": "planerad" },
+            { "id": "BI-1-05-03", "typ": "teori", "titel": "Tvätta händerna – så här", "mal": ["BI-1-05.2"], "status": "planerad" },
+            { "id": "BI-1-05-04", "typ": "laboration", "titel": "Glitterbaciller", "mal": ["BI-1-05.2"], "status": "planerad" },
+            { "id": "BI-1-05-05", "typ": "teori", "titel": "En bra kompis", "mal": ["BI-1-05.3"], "status": "planerad" },
+            { "id": "BI-1-05-06", "typ": "ovning", "titel": "Kompiskort", "mal": ["BI-1-05.3"], "status": "planerad" },
+            { "id": "BI-1-05-07", "typ": "sammanfattning", "titel": "Sammanfattning: må bra", "mal": ["BI-1-05.1","BI-1-05.2","BI-1-05.3"], "status": "planerad" },
+            { "id": "BI-1-05-08", "typ": "diagnos", "titel": "Diagnos: må bra", "mal": ["BI-1-05.1","BI-1-05.2","BI-1-05.3"], "status": "planerad" },
+            { "id": "BI-1-05-09", "typ": "repetition", "titel": "En gång till: sova, äta, röra sig, tvätta", "mal": ["BI-1-05.1","BI-1-05.2","BI-1-05.3"], "status": "planerad" },
+            { "id": "BI-1-05-10", "typ": "utmaning", "titel": "Utmaning: hälsodetektiven", "mal": ["BI-1-05.1","BI-1-05.2","BI-1-05.3"], "status": "planerad" }
+          ] }
+      ] },
+    { "ak": "2",
+      "oversikt": "Vi går djupare in i skogen och i kroppen: svampar som varken är växter eller djur, skelett, muskler, hjärta och lungor. På våren sorterar vi djuren i grupper och följer livet från frö till frö och från ägg till groda.",
+      "milstolpar": [
+        "Efter åk 2 kan eleven berätta att svampar är en egen grupp och namnge svampens delar.",
+        "Efter åk 2 kan eleven peka ut skelett, muskler, hjärta, lungor, hjärna och magsäck och säga vad de gör.",
+        "Efter åk 2 kan eleven sortera ryggradsdjur i fem grupper och ge exempel på svenska arter i varje.",
+        "Efter åk 2 kan eleven beskriva en växts och en grodas livscykel.",
+        "Efter åk 2 kan eleven göra ett experiment där bara en sak ändras och berätta vad resultatet visar."
+      ],
+      "enheter": [
+        { "id": "BI-2-01", "titel": "Svampar, bär och höstskog", "termin": "ht", "veckor": 3,
+          "laroplan": ["BI.1-3.1.2","BI.1-3.1.1","FY.1-3.1.2","KE.1-3.1.2","FY.1-3.1.1","KE.1-3.1.1"],
+          "forkunskaper": ["BI-1-01"],
+          "mal": [
+            { "id": "BI-2-01.1", "text": "Jag kan berätta att svampar varken är växter eller djur." },
+            { "id": "BI-2-01.2", "text": "Jag kan namnge svampens delar: hatt, fot och mycel." },
+            { "id": "BI-2-01.3", "text": "Jag kan känna igen kantarell, flugsvamp och karljohan – och vet att man aldrig äter en svamp utan att en vuxen som kan svamp har sagt ja." },
+            { "id": "BI-2-01.4", "text": "Jag kan känna igen blåbär och lingon och deras ris." }
+          ],
+          "missuppfattningar": [
+            "Svampar är växter.",
+            "Svampen är bara det som syns ovanför marken.",
+            "Man ser på färgen om en svamp är giftig."
+          ],
+          "blad": [
+            { "id": "BI-2-01-01", "typ": "teori", "titel": "Varken växt eller djur", "mal": ["BI-2-01.1"], "status": "planerad" },
+            { "id": "BI-2-01-02", "typ": "teori", "titel": "Hatt, fot och mycel", "mal": ["BI-2-01.2"], "status": "planerad" },
+            { "id": "BI-2-01-03", "typ": "ovning", "titel": "Svampens delar", "mal": ["BI-2-01.1","BI-2-01.2"], "status": "planerad" },
+            { "id": "BI-2-01-04", "typ": "teori", "titel": "Tre svampar att känna igen", "mal": ["BI-2-01.3"], "status": "planerad" },
+            { "id": "BI-2-01-05", "typ": "ovning", "titel": "Svampdetektiven", "mal": ["BI-2-01.3"], "status": "planerad" },
+            { "id": "BI-2-01-06", "typ": "laboration", "titel": "Sporavtryck", "mal": ["BI-2-01.2"], "status": "planerad" },
+            { "id": "BI-2-01-07", "typ": "teori", "titel": "Blåbär, lingon och skogens golv", "mal": ["BI-2-01.4"], "status": "planerad" },
+            { "id": "BI-2-01-08", "typ": "ovning", "titel": "Bär och ris", "mal": ["BI-2-01.4"], "status": "planerad" },
+            { "id": "BI-2-01-09", "typ": "sammanfattning", "titel": "Sammanfattning: svampar och bär", "mal": ["BI-2-01.1","BI-2-01.2","BI-2-01.3","BI-2-01.4"], "status": "planerad" },
+            { "id": "BI-2-01-10", "typ": "diagnos", "titel": "Diagnos: svampar och bär", "mal": ["BI-2-01.1","BI-2-01.2","BI-2-01.3","BI-2-01.4"], "status": "planerad" },
+            { "id": "BI-2-01-11", "typ": "repetition", "titel": "En gång till: svampens delar och tre arter", "mal": ["BI-2-01.1","BI-2-01.2","BI-2-01.3","BI-2-01.4"], "status": "planerad" },
+            { "id": "BI-2-01-12", "typ": "utmaning", "titel": "Utmaning: häxringen", "mal": ["BI-2-01.1","BI-2-01.2","BI-2-01.3","BI-2-01.4"], "status": "planerad" }
+          ] },
+        { "id": "BI-2-02", "titel": "Kroppen: skelett, muskler, hjärta och lungor", "termin": "ht", "veckor": 4,
+          "laroplan": ["BI.1-3.2.1","FY.1-3.2.1","KE.1-3.2.1"],
+          "forkunskaper": ["BI-1-02"],
+          "mal": [
+            { "id": "BI-2-02.1", "text": "Jag kan berätta vad skelettet och musklerna gör." },
+            { "id": "BI-2-02.2", "text": "Jag kan peka ut hjärtat, lungorna, hjärnan och magsäcken på en bild och säga vad de gör." },
+            { "id": "BI-2-02.3", "text": "Jag kan känna min puls och berätta varför den slår fortare när jag springer." }
+          ],
+          "missuppfattningar": [
+            "Hjärtat sitter långt till vänster och ser ut som ett kärlekshjärta.",
+            "Benen i kroppen är döda, som pinnar.",
+            "Luften vi andas in hamnar i magen."
+          ],
+          "blad": [
+            { "id": "BI-2-02-01", "typ": "teori", "titel": "Skelettet håller dig uppe", "mal": ["BI-2-02.1"], "status": "planerad" },
+            { "id": "BI-2-02-02", "typ": "ovning", "titel": "Skelettets delar", "mal": ["BI-2-02.1"], "status": "planerad" },
+            { "id": "BI-2-02-03", "typ": "teori", "titel": "Muskler kan bara dra", "mal": ["BI-2-02.1"], "status": "planerad" },
+            { "id": "BI-2-02-04", "typ": "laboration", "titel": "Böj armen och känn", "mal": ["BI-2-02.1"], "status": "planerad" },
+            { "id": "BI-2-02-05", "typ": "teori", "titel": "Hjärtat är en pump", "mal": ["BI-2-02.2"], "status": "planerad" },
+            { "id": "BI-2-02-06", "typ": "laboration", "titel": "Känn din puls", "mal": ["BI-2-02.3"], "status": "planerad" },
+            { "id": "BI-2-02-07", "typ": "teori", "titel": "Lungorna hämtar luft", "mal": ["BI-2-02.2"], "status": "planerad" },
+            { "id": "BI-2-02-08", "typ": "ovning", "titel": "Andas in, andas ut", "mal": ["BI-2-02.2","BI-2-02.3"], "status": "planerad" },
+            { "id": "BI-2-02-09", "typ": "teori", "titel": "Hjärnan bestämmer", "mal": ["BI-2-02.2"], "status": "planerad" },
+            { "id": "BI-2-02-10", "typ": "ovning", "titel": "Var sitter organen?", "mal": ["BI-2-02.2"], "status": "planerad" },
+            { "id": "BI-2-02-11", "typ": "sammanfattning", "titel": "Sammanfattning: kroppen", "mal": ["BI-2-02.1","BI-2-02.2","BI-2-02.3"], "status": "planerad" },
+            { "id": "BI-2-02-12", "typ": "diagnos", "titel": "Diagnos: kroppen", "mal": ["BI-2-02.1","BI-2-02.2","BI-2-02.3"], "status": "planerad" },
+            { "id": "BI-2-02-13", "typ": "repetition", "titel": "En gång till: kroppens delar", "mal": ["BI-2-02.1","BI-2-02.2","BI-2-02.3"], "status": "planerad" },
+            { "id": "BI-2-02-14", "typ": "utmaning", "titel": "Utmaning: kroppens rekord", "mal": ["BI-2-02.1","BI-2-02.2","BI-2-02.3"], "status": "planerad" }
+          ] },
+        { "id": "BI-2-03", "titel": "Djurens grupper", "termin": "vt", "veckor": 4,
+          "laroplan": ["BI.1-3.1.2","FY.1-3.1.2","KE.1-3.1.2"],
+          "forkunskaper": ["BI-F-02"],
+          "mal": [
+            { "id": "BI-2-03.1", "text": "Jag kan sortera ryggradsdjur i däggdjur, fåglar, fiskar, groddjur och kräldjur." },
+            { "id": "BI-2-03.2", "text": "Jag kan berätta vad som är typiskt för varje grupp." },
+            { "id": "BI-2-03.3", "text": "Jag kan namnge minst tio djur som lever i Sverige och säga vilken grupp de hör till." }
+          ],
+          "missuppfattningar": [
+            "Valen är en fisk.",
+            "Fladdermusen är en fågel.",
+            "Grodor och ödlor är samma sorts djur."
+          ],
+          "blad": [
+            { "id": "BI-2-03-01", "typ": "teori", "titel": "Med eller utan ryggrad", "mal": ["BI-2-03.1"], "status": "planerad" },
+            { "id": "BI-2-03-02", "typ": "teori", "titel": "Däggdjur", "mal": ["BI-2-03.2"], "status": "planerad" },
+            { "id": "BI-2-03-03", "typ": "teori", "titel": "Fåglar", "mal": ["BI-2-03.2"], "status": "planerad" },
+            { "id": "BI-2-03-04", "typ": "ovning", "titel": "Däggdjur eller fågel?", "mal": ["BI-2-03.1","BI-2-03.2"], "status": "planerad" },
+            { "id": "BI-2-03-05", "typ": "teori", "titel": "Fiskar, groddjur och kräldjur", "mal": ["BI-2-03.2"], "status": "planerad" },
+            { "id": "BI-2-03-06", "typ": "ovning", "titel": "Fem grupper", "mal": ["BI-2-03.1","BI-2-03.2"], "status": "planerad" },
+            { "id": "BI-2-03-07", "typ": "laboration", "titel": "Fågelskådning från fönstret", "mal": ["BI-2-03.3"], "status": "planerad" },
+            { "id": "BI-2-03-08", "typ": "ovning", "titel": "Djur i Sverige – vem är vem?", "mal": ["BI-2-03.3"], "status": "planerad" },
+            { "id": "BI-2-03-09", "typ": "skriv", "titel": "Faktatext: mitt djur", "mal": ["BI-2-03.2","BI-2-03.3"], "status": "planerad" },
+            { "id": "BI-2-03-10", "typ": "sammanfattning", "titel": "Sammanfattning: djurens grupper", "mal": ["BI-2-03.1","BI-2-03.2","BI-2-03.3"], "status": "planerad" },
+            { "id": "BI-2-03-11", "typ": "diagnos", "titel": "Diagnos: djurens grupper", "mal": ["BI-2-03.1","BI-2-03.2","BI-2-03.3"], "status": "planerad" },
+            { "id": "BI-2-03-12", "typ": "repetition", "titel": "En gång till: fem grupper", "mal": ["BI-2-03.1","BI-2-03.2","BI-2-03.3"], "status": "planerad" },
+            { "id": "BI-2-03-13", "typ": "utmaning", "titel": "Utmaning: de luriga djuren", "mal": ["BI-2-03.1","BI-2-03.2","BI-2-03.3"], "status": "planerad" }
+          ] },
+        { "id": "BI-2-04", "titel": "Från frö till frö – livets hjul", "termin": "vt", "veckor": 4,
+          "laroplan": ["BI.1-3.1.1","BI.1-3.5.1","FY.1-3.1.1","KE.1-3.1.1","FY.1-3.5.1","KE.1-3.5.1"],
+          "forkunskaper": ["BI-F-05"],
+          "mal": [
+            { "id": "BI-2-04.1", "text": "Jag kan namnge växtens delar och berätta vad varje del gör." },
+            { "id": "BI-2-04.2", "text": "Jag kan beskriva en växts livscykel från frö till nytt frö." },
+            { "id": "BI-2-04.3", "text": "Jag kan beskriva grodans livscykel." },
+            { "id": "BI-2-04.4", "text": "Jag kan göra ett experiment där jag bara ändrar en sak." }
+          ],
+          "missuppfattningar": [
+            "Växten får sin mat ur jorden.",
+            "Ett frö behöver ljus för att börja gro.",
+            "Grodynglet är en fisk som byts mot en groda."
+          ],
+          "blad": [
+            { "id": "BI-2-04-01", "typ": "teori", "titel": "Växtens delar och deras jobb", "mal": ["BI-2-04.1"], "status": "planerad" },
+            { "id": "BI-2-04-02", "typ": "ovning", "titel": "Rot, stjälk, blad, blomma", "mal": ["BI-2-04.1"], "status": "planerad" },
+            { "id": "BI-2-04-03", "typ": "teori", "titel": "Från frö till frö", "mal": ["BI-2-04.2"], "status": "planerad" },
+            { "id": "BI-2-04-04", "typ": "laboration", "titel": "Vad behöver ett frö för att gro?", "mal": ["BI-2-04.2","BI-2-04.4"], "status": "planerad" },
+            { "id": "BI-2-04-05", "typ": "teori", "titel": "Bin och blommor hjälps åt", "mal": ["BI-2-04.2"], "status": "planerad" },
+            { "id": "BI-2-04-06", "typ": "ovning", "titel": "Livets hjul: växten", "mal": ["BI-2-04.2"], "status": "planerad" },
+            { "id": "BI-2-04-07", "typ": "teori", "titel": "Från ägg till groda", "mal": ["BI-2-04.3"], "status": "planerad" },
+            { "id": "BI-2-04-08", "typ": "ovning", "titel": "Grodans liv", "mal": ["BI-2-04.3"], "status": "planerad" },
+            { "id": "BI-2-04-09", "typ": "laboration", "titel": "Stjälken dricker färg", "mal": ["BI-2-04.1","BI-2-04.4"], "status": "planerad" },
+            { "id": "BI-2-04-10", "typ": "sammanfattning", "titel": "Sammanfattning: livscykler", "mal": ["BI-2-04.1","BI-2-04.2","BI-2-04.3","BI-2-04.4"], "status": "planerad" },
+            { "id": "BI-2-04-11", "typ": "diagnos", "titel": "Diagnos: livscykler", "mal": ["BI-2-04.1","BI-2-04.2","BI-2-04.3","BI-2-04.4"], "status": "planerad" },
+            { "id": "BI-2-04-12", "typ": "repetition", "titel": "En gång till: växtens delar och livets hjul", "mal": ["BI-2-04.1","BI-2-04.2","BI-2-04.3","BI-2-04.4"], "status": "planerad" },
+            { "id": "BI-2-04-13", "typ": "utmaning", "titel": "Utmaning: maskrosens resa", "mal": ["BI-2-04.1","BI-2-04.2","BI-2-04.3","BI-2-04.4"], "status": "planerad" }
+          ] }
+      ] },
+    { "ak": "3",
+      "oversikt": "Nu knyts trådarna ihop: näringskedjor visar hur allt levande hänger samman, anpassningar förklarar varför djur och växter ser ut som de gör, och kroppens organ arbetar tillsammans. Året slutar med en egen fältstudie och berättelser om naturforskare.",
+      "milstolpar": [
+        "Efter åk 3 visar eleven grundläggande kunskaper om naturen: årstider, livscykler, arter i närmiljön och enkla näringskedjor (bedöms i slutet av åk 3).",
+        "Efter åk 3 visar eleven grundläggande kunskaper om kropp och hälsa: några organ och deras funktion, sinnena och vad som får oss att må bra (bedöms i slutet av åk 3).",
+        "Efter åk 3 beskriver eleven enkla samband i naturen och människokroppen utifrån egna upplevelser, till exempel vem som blir mat åt vem och varför pulsen ökar när man springer (bedöms i slutet av åk 3).",
+        "Efter åk 3 utför eleven enkla fältstudier, observationer och experiment efter tydliga instruktioner och dokumenterar dem med ord och bild (bedöms i slutet av åk 3).",
+        "Efter åk 3 kan eleven återge en berättelse om hur kunskap om naturen har vuxit fram."
+      ],
+      "enheter": [
+        { "id": "BI-3-01", "titel": "Näringskedjor – vem äter vem?", "termin": "ht", "veckor": 4,
+          "laroplan": ["BI.1-3.1.3","BI.1-3.1.2","FY.1-3.1.3","KE.1-3.1.3","FY.1-3.1.2","KE.1-3.1.2"],
+          "forkunskaper": ["BI-2-03"],
+          "mal": [
+            { "id": "BI-3-01.1", "text": "Jag kan förklara att nästan all mat i naturen börjar med en växt och solen." },
+            { "id": "BI-3-01.2", "text": "Jag kan rita en näringskedja med pilarna åt rätt håll." },
+            { "id": "BI-3-01.3", "text": "Jag kan använda orden växtätare, rovdjur, allätare och nedbrytare." },
+            { "id": "BI-3-01.4", "text": "Jag kan berätta vad som kan hända i en näringskedja om en art försvinner." }
+          ],
+          "missuppfattningar": [
+            "Pilen i en näringskedja betyder \"äter\".",
+            "Rovdjur är elaka och växtätare är snälla.",
+            "Djuren högst upp i kedjan behöver inte växterna."
+          ],
+          "blad": [
+            { "id": "BI-3-01-01", "typ": "teori", "titel": "Allt börjar med solen", "mal": ["BI-3-01.1"], "status": "planerad" },
+            { "id": "BI-3-01-02", "typ": "teori", "titel": "Näringskedjan", "mal": ["BI-3-01.2"], "status": "planerad" },
+            { "id": "BI-3-01-03", "typ": "ovning", "titel": "Rita pilarna rätt", "mal": ["BI-3-01.2"], "status": "planerad" },
+            { "id": "BI-3-01-04", "typ": "teori", "titel": "Växtätare, rovdjur och allätare", "mal": ["BI-3-01.3"], "status": "planerad" },
+            { "id": "BI-3-01-05", "typ": "ovning", "titel": "Vem äter vad?", "mal": ["BI-3-01.3"], "status": "planerad" },
+            { "id": "BI-3-01-06", "typ": "teori", "titel": "Nedbrytarna städar", "mal": ["BI-3-01.3"], "status": "planerad" },
+            { "id": "BI-3-01-07", "typ": "laboration", "titel": "Daggmaskburken", "mal": ["BI-3-01.3"], "status": "planerad" },
+            { "id": "BI-3-01-08", "typ": "teori", "titel": "Om en försvinner", "mal": ["BI-3-01.4"], "status": "planerad" },
+            { "id": "BI-3-01-09", "typ": "ovning", "titel": "Kedjor i skogen, sjön och på ängen", "mal": ["BI-3-01.2","BI-3-01.4"], "status": "planerad" },
+            { "id": "BI-3-01-10", "typ": "ovning", "titel": "Klipp och bygg kedjor", "mal": ["BI-3-01.2","BI-3-01.3"], "status": "planerad" },
+            { "id": "BI-3-01-11", "typ": "sammanfattning", "titel": "Sammanfattning: näringskedjor", "mal": ["BI-3-01.1","BI-3-01.2","BI-3-01.3","BI-3-01.4"], "status": "planerad" },
+            { "id": "BI-3-01-12", "typ": "diagnos", "titel": "Diagnos: näringskedjor", "mal": ["BI-3-01.1","BI-3-01.2","BI-3-01.3","BI-3-01.4"], "status": "planerad" },
+            { "id": "BI-3-01-13", "typ": "repetition", "titel": "En gång till: pilar och ord", "mal": ["BI-3-01.1","BI-3-01.2","BI-3-01.3","BI-3-01.4"], "status": "planerad" },
+            { "id": "BI-3-01-14", "typ": "utmaning", "titel": "Utmaning: mysteriet på ängen", "mal": ["BI-3-01.1","BI-3-01.2","BI-3-01.3","BI-3-01.4"], "status": "planerad" }
+          ] },
+        { "id": "BI-3-02", "titel": "Anpassad för sitt liv", "termin": "ht", "veckor": 3,
+          "laroplan": ["BI.1-3.1.1","BI.1-3.1.2","FY.1-3.1.1","KE.1-3.1.1","FY.1-3.1.2","KE.1-3.1.2"],
+          "forkunskaper": ["BI-1-03"],
+          "mal": [
+            { "id": "BI-3-02.1", "text": "Jag kan förklara vad en anpassning är och ge exempel." },
+            { "id": "BI-3-02.2", "text": "Jag kan berätta hur djur och växter är anpassade till årstiderna." },
+            { "id": "BI-3-02.3", "text": "Jag kan para ihop djur och växter med livsmiljöerna skog, sjö, äng och hav." }
+          ],
+          "missuppfattningar": [
+            "Djuren bestämmer sig för att skaffa tjock päls.",
+            "Alla djur kan leva överallt.",
+            "Växter gör ingenting för att klara vintern."
+          ],
+          "blad": [
+            { "id": "BI-3-02-01", "typ": "teori", "titel": "Byggd för sitt liv", "mal": ["BI-3-02.1"], "status": "planerad" },
+            { "id": "BI-3-02-02", "typ": "ovning", "titel": "Näbbar och fötter", "mal": ["BI-3-02.1"], "status": "planerad" },
+            { "id": "BI-3-02-03", "typ": "laboration", "titel": "Näbb-testet", "mal": ["BI-3-02.1"], "status": "planerad" },
+            { "id": "BI-3-02-04", "typ": "teori", "titel": "Konsten att inte synas", "mal": ["BI-3-02.1"], "status": "planerad" },
+            { "id": "BI-3-02-05", "typ": "teori", "titel": "Vinterpäls och vita fjädrar", "mal": ["BI-3-02.2"], "status": "planerad" },
+            { "id": "BI-3-02-06", "typ": "ovning", "titel": "Sommar och vinter", "mal": ["BI-3-02.2"], "status": "planerad" },
+            { "id": "BI-3-02-07", "typ": "teori", "titel": "Fyra livsmiljöer", "mal": ["BI-3-02.3"], "status": "planerad" },
+            { "id": "BI-3-02-08", "typ": "ovning", "titel": "Vem bor var i naturen?", "mal": ["BI-3-02.3"], "status": "planerad" },
+            { "id": "BI-3-02-09", "typ": "sammanfattning", "titel": "Sammanfattning: anpassningar", "mal": ["BI-3-02.1","BI-3-02.2","BI-3-02.3"], "status": "planerad" },
+            { "id": "BI-3-02-10", "typ": "diagnos", "titel": "Diagnos: anpassningar", "mal": ["BI-3-02.1","BI-3-02.2","BI-3-02.3"], "status": "planerad" },
+            { "id": "BI-3-02-11", "typ": "repetition", "titel": "En gång till: anpassningar", "mal": ["BI-3-02.1","BI-3-02.2","BI-3-02.3"], "status": "planerad" },
+            { "id": "BI-3-02-12", "typ": "utmaning", "titel": "Utmaning: uppfinn ett djur", "mal": ["BI-3-02.1","BI-3-02.2","BI-3-02.3"], "status": "planerad" }
+          ] },
+        { "id": "BI-3-03", "titel": "Kroppen arbetar: mat, blod och luft", "termin": "vt", "veckor": 4,
+          "laroplan": ["BI.1-3.2.1","FY.1-3.2.1","KE.1-3.2.1"],
+          "forkunskaper": ["BI-2-02"],
+          "mal": [
+            { "id": "BI-3-03.1", "text": "Jag kan beskriva matens väg genom kroppen." },
+            { "id": "BI-3-03.2", "text": "Jag kan förklara hur hjärtat, blodet och lungorna samarbetar." },
+            { "id": "BI-3-03.3", "text": "Jag kan berätta vad hjärnan och nerverna gör." },
+            { "id": "BI-3-03.4", "text": "Jag kan förklara varför tänderna behöver borstas." }
+          ],
+          "missuppfattningar": [
+            "Maten försvinner i magen.",
+            "Blodet är blått inne i kroppen.",
+            "Mjölktänder behöver inte borstas eftersom de ändå ramlar ut."
+          ],
+          "blad": [
+            { "id": "BI-3-03-01", "typ": "teori", "titel": "Matens resa", "mal": ["BI-3-03.1"], "status": "planerad" },
+            { "id": "BI-3-03-02", "typ": "ovning", "titel": "Från mun till toalett", "mal": ["BI-3-03.1"], "status": "planerad" },
+            { "id": "BI-3-03-03", "typ": "laboration", "titel": "Bygg matens väg", "mal": ["BI-3-03.1"], "status": "planerad" },
+            { "id": "BI-3-03-04", "typ": "teori", "titel": "Blodet åker runt", "mal": ["BI-3-03.2"], "status": "planerad" },
+            { "id": "BI-3-03-05", "typ": "teori", "titel": "Lungor och hjärta samarbetar", "mal": ["BI-3-03.2"], "status": "planerad" },
+            { "id": "BI-3-03-06", "typ": "ovning", "titel": "Runt, runt i kroppen", "mal": ["BI-3-03.2"], "status": "planerad" },
+            { "id": "BI-3-03-07", "typ": "laboration", "titel": "Puls före och efter", "mal": ["BI-3-03.2"], "status": "planerad" },
+            { "id": "BI-3-03-08", "typ": "teori", "titel": "Hjärnan och nerverna", "mal": ["BI-3-03.3"], "status": "planerad" },
+            { "id": "BI-3-03-09", "typ": "laboration", "titel": "Linjaltestet – hur snabb är du?", "mal": ["BI-3-03.3"], "status": "planerad" },
+            { "id": "BI-3-03-10", "typ": "teori", "titel": "Tänderna", "mal": ["BI-3-03.4"], "status": "planerad" },
+            { "id": "BI-3-03-11", "typ": "ovning", "titel": "Tandkoll", "mal": ["BI-3-03.4"], "status": "planerad" },
+            { "id": "BI-3-03-12", "typ": "sammanfattning", "titel": "Sammanfattning: kroppen arbetar", "mal": ["BI-3-03.1","BI-3-03.2","BI-3-03.3","BI-3-03.4"], "status": "planerad" },
+            { "id": "BI-3-03-13", "typ": "diagnos", "titel": "Diagnos: kroppen arbetar", "mal": ["BI-3-03.1","BI-3-03.2","BI-3-03.3","BI-3-03.4"], "status": "planerad" },
+            { "id": "BI-3-03-14", "typ": "repetition", "titel": "En gång till: organen och deras jobb", "mal": ["BI-3-03.1","BI-3-03.2","BI-3-03.3","BI-3-03.4"], "status": "planerad" },
+            { "id": "BI-3-03-15", "typ": "utmaning", "titel": "Utmaning: en smörgås berättar", "mal": ["BI-3-03.1","BI-3-03.2","BI-3-03.3","BI-3-03.4"], "status": "planerad" }
+          ] },
+        { "id": "BI-3-04", "titel": "Hälsa: mat, sömn, rörelse och vänner", "termin": "vt", "veckor": 2,
+          "laroplan": ["BI.1-3.2.3","FY.1-3.2.3","KE.1-3.2.3"],
+          "forkunskaper": ["BI-1-05"],
+          "mal": [
+            { "id": "BI-3-04.1", "text": "Jag kan lägga upp en måltid efter tallriksmodellen." },
+            { "id": "BI-3-04.2", "text": "Jag kan förklara varför sömn och rörelse är viktigt för kroppen och hjärnan." },
+            { "id": "BI-3-04.3", "text": "Jag kan berätta hur vänner och känslor påverkar hur vi mår." }
+          ],
+          "missuppfattningar": [
+            "Nyttig mat är bara grönsaker.",
+            "Den som sover lite hinner mer.",
+            "Hälsa handlar bara om kroppen."
+          ],
+          "blad": [
+            { "id": "BI-3-04-01", "typ": "teori", "titel": "Tallriksmodellen", "mal": ["BI-3-04.1"], "status": "planerad" },
+            { "id": "BI-3-04-02", "typ": "ovning", "titel": "Bygg en lunch", "mal": ["BI-3-04.1"], "status": "planerad" },
+            { "id": "BI-3-04-03", "typ": "teori", "titel": "Sömn och rörelse", "mal": ["BI-3-04.2"], "status": "planerad" },
+            { "id": "BI-3-04-04", "typ": "ovning", "titel": "Dygnet runt", "mal": ["BI-3-04.2"], "status": "planerad" },
+            { "id": "BI-3-04-05", "typ": "teori", "titel": "Vänner och känslor", "mal": ["BI-3-04.3"], "status": "planerad" },
+            { "id": "BI-3-04-06", "typ": "ovning", "titel": "Vad kan man göra?", "mal": ["BI-3-04.3"], "status": "planerad" },
+            { "id": "BI-3-04-07", "typ": "sammanfattning", "titel": "Sammanfattning: hälsa", "mal": ["BI-3-04.1","BI-3-04.2","BI-3-04.3"], "status": "planerad" },
+            { "id": "BI-3-04-08", "typ": "diagnos", "titel": "Diagnos: hälsa", "mal": ["BI-3-04.1","BI-3-04.2","BI-3-04.3"], "status": "planerad" },
+            { "id": "BI-3-04-09", "typ": "repetition", "titel": "En gång till: må bra", "mal": ["BI-3-04.1","BI-3-04.2","BI-3-04.3"], "status": "planerad" },
+            { "id": "BI-3-04-10", "typ": "utmaning", "titel": "Utmaning: hälsoveckan", "mal": ["BI-3-04.1","BI-3-04.2","BI-3-04.3"], "status": "planerad" }
+          ] },
+        { "id": "BI-3-05", "titel": "Naturforskare: fältstudie och berättelser", "termin": "vt", "veckor": 3,
+          "laroplan": ["BI.1-3.5.1","BI.1-3.5.2","BI.1-3.1.2","FY.1-3.5.1","KE.1-3.5.1","FY.1-3.5.2","KE.1-3.5.2","FY.1-3.1.2","KE.1-3.1.2"],
+          "forkunskaper": ["BI-3-01"],
+          "mal": [
+            { "id": "BI-3-05.1", "text": "Jag kan göra en fältstudie: observera, räkna, rita och skriva." },
+            { "id": "BI-3-05.2", "text": "Jag kan namnge minst åtta arter av djur, växter och svampar nära skolan." },
+            { "id": "BI-3-05.3", "text": "Jag kan berätta om en person som upptäckt något om naturen och hur det gick till." }
+          ],
+          "missuppfattningar": [
+            "Forskare vet redan svaren.",
+            "En undersökning behöver bara göras en gång.",
+            "Kunskap om naturen har alltid funnits i böcker."
+          ],
+          "blad": [
+            { "id": "BI-3-05-01", "typ": "teori", "titel": "Så arbetar en naturforskare", "mal": ["BI-3-05.1"], "status": "planerad" },
+            { "id": "BI-3-05-02", "typ": "laboration", "titel": "Min ruta på skolgården", "mal": ["BI-3-05.1","BI-3-05.2"], "status": "planerad" },
+            { "id": "BI-3-05-03", "typ": "ovning", "titel": "Från anteckning till tabell", "mal": ["BI-3-05.1"], "status": "planerad" },
+            { "id": "BI-3-05-04", "typ": "las", "titel": "Linné – pojken som älskade blommor", "mal": ["BI-3-05.3"], "status": "planerad" },
+            { "id": "BI-3-05-05", "typ": "las", "titel": "Hur vet vi vart fåglarna flyger?", "mal": ["BI-3-05.3"], "status": "planerad" },
+            { "id": "BI-3-05-06", "typ": "ovning", "titel": "Artbingo", "mal": ["BI-3-05.2"], "status": "planerad" },
+            { "id": "BI-3-05-07", "typ": "skriv", "titel": "Min forskarrapport", "mal": ["BI-3-05.1"], "status": "planerad" },
+            { "id": "BI-3-05-08", "typ": "sammanfattning", "titel": "Sammanfattning: naturforskaren", "mal": ["BI-3-05.1","BI-3-05.2","BI-3-05.3"], "status": "planerad" },
+            { "id": "BI-3-05-09", "typ": "diagnos", "titel": "Diagnos: naturforskaren", "mal": ["BI-3-05.1","BI-3-05.2","BI-3-05.3"], "status": "planerad" },
+            { "id": "BI-3-05-10", "typ": "repetition", "titel": "En gång till: observera och dokumentera", "mal": ["BI-3-05.1","BI-3-05.2","BI-3-05.3"], "status": "planerad" },
+            { "id": "BI-3-05-11", "typ": "utmaning", "titel": "Utmaning: forskarfrågan", "mal": ["BI-3-05.1","BI-3-05.2","BI-3-05.3"], "status": "planerad" }
+          ] }
+      ] }
+  ]
+}
