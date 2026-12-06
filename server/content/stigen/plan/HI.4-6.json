@@ -175,21 +175,21 @@
       "Reformationen handlade bara om tro."
      ],
      "blad": [
-      { "id": "HI-5-01-01", "typ": "teori", "titel": "Stockholms blodbad", "mal": ["HI-5-01.1"], "status": "planerad" },
-      { "id": "HI-5-01-02", "typ": "teori", "titel": "Upproret – från Dalarna till tronen", "mal": ["HI-5-01.1"], "status": "planerad" },
-      { "id": "HI-5-01-03", "typ": "ovning", "titel": "Vägen till makten", "mal": ["HI-5-01.1"], "status": "planerad" },
-      { "id": "HI-5-01-04", "typ": "teori", "titel": "Reformationen: kungen och kyrkan", "mal": ["HI-5-01.2"], "status": "planerad" },
-      { "id": "HI-5-01-05", "typ": "ovning", "titel": "Före och efter reformationen", "mal": ["HI-5-01.2"], "status": "planerad" },
-      { "id": "HI-5-01-06", "typ": "teori", "titel": "En kung med fast hand", "mal": ["HI-5-01.3"], "status": "planerad" },
-      { "id": "HI-5-01-07", "typ": "teori", "titel": "Dackefejden – bönderna gör uppror", "mal": ["HI-5-01.3"], "status": "planerad" },
-      { "id": "HI-5-01-08", "typ": "ovning", "titel": "Kungen och bönderna", "mal": ["HI-5-01.3"], "status": "planerad" },
-      { "id": "HI-5-01-09", "typ": "teori", "titel": "Vem berättar om Gustav?", "mal": ["HI-5-01.4"], "status": "planerad" },
-      { "id": "HI-5-01-10", "typ": "ovning", "titel": "Källuppgift: krönikan och brevet", "mal": ["HI-5-01.4"], "status": "planerad" },
-      { "id": "HI-5-01-11", "typ": "teori", "titel": "Gustav Vasa i dag", "mal": ["HI-5-01.4"], "status": "planerad" },
-      { "id": "HI-5-01-12", "typ": "sammanfattning", "titel": "Sammanfattning: Gustav Vasa och reformationen", "mal": ["HI-5-01.1", "HI-5-01.2", "HI-5-01.3", "HI-5-01.4"], "status": "planerad" },
-      { "id": "HI-5-01-13", "typ": "diagnos", "titel": "Diagnos: Gustav Vasa och reformationen", "mal": ["HI-5-01.1", "HI-5-01.2", "HI-5-01.3", "HI-5-01.4"], "status": "planerad" },
-      { "id": "HI-5-01-14", "typ": "repetition", "titel": "En gång till: Gustav Vasa och reformationen", "mal": ["HI-5-01.1", "HI-5-01.2", "HI-5-01.3", "HI-5-01.4"], "status": "planerad" },
-      { "id": "HI-5-01-15", "typ": "utmaning", "titel": "Utmaning: Dackes försvarstal", "mal": ["HI-5-01.1", "HI-5-01.2", "HI-5-01.3", "HI-5-01.4"], "status": "planerad" }
+      { "id": "HI-5-01-01", "typ": "teori", "titel": "Stockholms blodbad", "mal": ["HI-5-01.1"], "status": "utkast" },
+      { "id": "HI-5-01-02", "typ": "teori", "titel": "Upproret – från Dalarna till tronen", "mal": ["HI-5-01.1"], "status": "utkast" },
+      { "id": "HI-5-01-03", "typ": "ovning", "titel": "Vägen till makten", "mal": ["HI-5-01.1"], "status": "utkast" },
+      { "id": "HI-5-01-04", "typ": "teori", "titel": "Reformationen: kungen och kyrkan", "mal": ["HI-5-01.2"], "status": "utkast" },
+      { "id": "HI-5-01-05", "typ": "ovning", "titel": "Före och efter reformationen", "mal": ["HI-5-01.2"], "status": "utkast" },
+      { "id": "HI-5-01-06", "typ": "teori", "titel": "En kung med fast hand", "mal": ["HI-5-01.3"], "status": "utkast" },
+      { "id": "HI-5-01-07", "typ": "teori", "titel": "Dackefejden – bönderna gör uppror", "mal": ["HI-5-01.3"], "status": "utkast" },
+      { "id": "HI-5-01-08", "typ": "ovning", "titel": "Kungen och bönderna", "mal": ["HI-5-01.3"], "status": "utkast" },
+      { "id": "HI-5-01-09", "typ": "teori", "titel": "Vem berättar om Gustav?", "mal": ["HI-5-01.4"], "status": "utkast" },
+      { "id": "HI-5-01-10", "typ": "ovning", "titel": "Källuppgift: krönikan och brevet", "mal": ["HI-5-01.4"], "status": "utkast" },
+      { "id": "HI-5-01-11", "typ": "teori", "titel": "Gustav Vasa i dag", "mal": ["HI-5-01.4"], "status": "utkast" },
+      { "id": "HI-5-01-12", "typ": "sammanfattning", "titel": "Sammanfattning: Gustav Vasa och reformationen", "mal": ["HI-5-01.1", "HI-5-01.2", "HI-5-01.3", "HI-5-01.4"], "status": "utkast" },
+      { "id": "HI-5-01-13", "typ": "diagnos", "titel": "Diagnos: Gustav Vasa och reformationen", "mal": ["HI-5-01.1", "HI-5-01.2", "HI-5-01.3", "HI-5-01.4"], "status": "utkast" },
+      { "id": "HI-5-01-14", "typ": "repetition", "titel": "En gång till: Gustav Vasa och reformationen", "mal": ["HI-5-01.1", "HI-5-01.2", "HI-5-01.3", "HI-5-01.4"], "status": "utkast" },
+      { "id": "HI-5-01-15", "typ": "utmaning", "titel": "Utmaning: Dackes försvarstal", "mal": ["HI-5-01.1", "HI-5-01.2", "HI-5-01.3", "HI-5-01.4"], "status": "utkast" }
      ]
     },
     {
