@@ -32,16 +32,16 @@
       "Det syns alltid utanpå hur någon känner sig."
      ],
      "blad": [
-      { "id": "SH-F-01-01", "typ": "teori", "titel": "Lika och olika – och lika mycket värda", "mal": ["SH-F-01.1"], "status": "planerad" },
-      { "id": "SH-F-01-02", "typ": "ovning", "titel": "Lika och olika", "mal": ["SH-F-01.1"], "status": "planerad" },
-      { "id": "SH-F-01-03", "typ": "teori", "titel": "Så gör en bra kompis", "mal": ["SH-F-01.2"], "status": "planerad" },
-      { "id": "SH-F-01-04", "typ": "ovning", "titel": "Bra kompis eller inte?", "mal": ["SH-F-01.2"], "status": "planerad" },
-      { "id": "SH-F-01-05", "typ": "teori", "titel": "Hur känns det?", "mal": ["SH-F-01.3"], "status": "planerad" },
-      { "id": "SH-F-01-06", "typ": "ovning", "titel": "Känslornas ansikten", "mal": ["SH-F-01.3"], "status": "planerad" },
-      { "id": "SH-F-01-07", "typ": "sammanfattning", "titel": "Sammanfattning: Vi i klassen", "mal": ["SH-F-01.1", "SH-F-01.2", "SH-F-01.3"], "status": "planerad" },
-      { "id": "SH-F-01-08", "typ": "diagnos", "titel": "Diagnos: Vi i klassen", "mal": ["SH-F-01.1", "SH-F-01.2", "SH-F-01.3"], "status": "planerad" },
-      { "id": "SH-F-01-09", "typ": "repetition", "titel": "En gång till: kompisar och känslor", "mal": ["SH-F-01.1", "SH-F-01.2", "SH-F-01.3"], "status": "planerad" },
-      { "id": "SH-F-01-10", "typ": "utmaning", "titel": "Utmaning: Kompissolen", "mal": ["SH-F-01.1", "SH-F-01.2", "SH-F-01.3"], "status": "planerad" }
+      { "id": "SH-F-01-01", "typ": "teori", "titel": "Lika och olika – och lika mycket värda", "mal": ["SH-F-01.1"], "status": "utkast" },
+      { "id": "SH-F-01-02", "typ": "ovning", "titel": "Lika och olika", "mal": ["SH-F-01.1"], "status": "utkast" },
+      { "id": "SH-F-01-03", "typ": "teori", "titel": "Så gör en bra kompis", "mal": ["SH-F-01.2"], "status": "utkast" },
+      { "id": "SH-F-01-04", "typ": "ovning", "titel": "Bra kompis eller inte?", "mal": ["SH-F-01.2"], "status": "utkast" },
+      { "id": "SH-F-01-05", "typ": "teori", "titel": "Hur känns det?", "mal": ["SH-F-01.3"], "status": "utkast" },
+      { "id": "SH-F-01-06", "typ": "ovning", "titel": "Känslornas ansikten", "mal": ["SH-F-01.3"], "status": "utkast" },
+      { "id": "SH-F-01-07", "typ": "sammanfattning", "titel": "Sammanfattning: Vi i klassen", "mal": ["SH-F-01.1", "SH-F-01.2", "SH-F-01.3"], "status": "utkast" },
+      { "id": "SH-F-01-08", "typ": "diagnos", "titel": "Diagnos: Vi i klassen", "mal": ["SH-F-01.1", "SH-F-01.2", "SH-F-01.3"], "status": "utkast" },
+      { "id": "SH-F-01-09", "typ": "repetition", "titel": "En gång till: kompisar och känslor", "mal": ["SH-F-01.1", "SH-F-01.2", "SH-F-01.3"], "status": "utkast" },
+      { "id": "SH-F-01-10", "typ": "utmaning", "titel": "Utmaning: Kompissolen", "mal": ["SH-F-01.1", "SH-F-01.2", "SH-F-01.3"], "status": "utkast" }
      ]
     },
     {
