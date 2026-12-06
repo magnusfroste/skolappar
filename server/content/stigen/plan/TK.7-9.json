@@ -410,16 +410,16 @@
           ],
           "missuppfattningar": ["Att räkna upp delar är att förklara hur de samverkar.","Ett resonemang är en åsikt.","En snygg ritning är en bra dokumentation."],
           "blad": [
-            { "id": "TK-9-05-01", "typ": "teori", "titel": "Så bedöms teknik: tre delar", "mal": ["TK-9-05.1","TK-9-05.2","TK-9-05.3"], "status": "planerad" },
-            { "id": "TK-9-05-02", "typ": "ovning", "titel": "Resonera i flera led", "mal": ["TK-9-05.1"], "status": "planerad" },
-            { "id": "TK-9-05-03", "typ": "ovning", "titel": "Tekniken förr och nu", "mal": ["TK-9-05.1"], "status": "planerad" },
-            { "id": "TK-9-05-04", "typ": "laboration", "titel": "Undersök en vardagspryl", "mal": ["TK-9-05.2"], "status": "planerad" },
-            { "id": "TK-9-05-05", "typ": "ovning", "titel": "Förklara hur delarna samverkar", "mal": ["TK-9-05.2"], "status": "planerad" },
-            { "id": "TK-9-05-06", "typ": "ovning", "titel": "Från behov till lösning på en lektion", "mal": ["TK-9-05.3"], "status": "planerad" },
-            { "id": "TK-9-05-07", "typ": "sammanfattning", "titel": "Sammanfattning: tekniken åk 7–9", "mal": ["TK-9-05.1","TK-9-05.2","TK-9-05.3"], "status": "planerad" },
-            { "id": "TK-9-05-08", "typ": "diagnos", "titel": "Diagnos: teknikens tre delar", "mal": ["TK-9-05.1","TK-9-05.2","TK-9-05.3"], "status": "planerad" },
-            { "id": "TK-9-05-09", "typ": "repetition", "titel": "En gång till: system, faser och konsekvenser", "mal": ["TK-9-05.1","TK-9-05.2","TK-9-05.3"], "status": "planerad" },
-            { "id": "TK-9-05-10", "typ": "utmaning", "titel": "Utmaning: ett svar på A-nivå", "mal": ["TK-9-05.1","TK-9-05.2","TK-9-05.3"], "status": "planerad" }
+            { "id": "TK-9-05-01", "typ": "teori", "titel": "Så bedöms teknik: tre delar", "mal": ["TK-9-05.1","TK-9-05.2","TK-9-05.3"], "status": "utkast" },
+            { "id": "TK-9-05-02", "typ": "ovning", "titel": "Resonera i flera led", "mal": ["TK-9-05.1"], "status": "utkast" },
+            { "id": "TK-9-05-03", "typ": "ovning", "titel": "Tekniken förr och nu", "mal": ["TK-9-05.1"], "status": "utkast" },
+            { "id": "TK-9-05-04", "typ": "laboration", "titel": "Undersök en vardagspryl", "mal": ["TK-9-05.2"], "status": "utkast" },
+            { "id": "TK-9-05-05", "typ": "ovning", "titel": "Förklara hur delarna samverkar", "mal": ["TK-9-05.2"], "status": "utkast" },
+            { "id": "TK-9-05-06", "typ": "ovning", "titel": "Från behov till lösning på en lektion", "mal": ["TK-9-05.3"], "status": "utkast" },
+            { "id": "TK-9-05-07", "typ": "sammanfattning", "titel": "Sammanfattning: tekniken åk 7–9", "mal": ["TK-9-05.1","TK-9-05.2","TK-9-05.3"], "status": "utkast" },
+            { "id": "TK-9-05-08", "typ": "diagnos", "titel": "Diagnos: teknikens tre delar", "mal": ["TK-9-05.1","TK-9-05.2","TK-9-05.3"], "status": "utkast" },
+            { "id": "TK-9-05-09", "typ": "repetition", "titel": "En gång till: system, faser och konsekvenser", "mal": ["TK-9-05.1","TK-9-05.2","TK-9-05.3"], "status": "utkast" },
+            { "id": "TK-9-05-10", "typ": "utmaning", "titel": "Utmaning: ett svar på A-nivå", "mal": ["TK-9-05.1","TK-9-05.2","TK-9-05.3"], "status": "utkast" }
           ] }
       ] }
   ]
