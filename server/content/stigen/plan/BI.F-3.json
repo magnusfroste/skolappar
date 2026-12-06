@@ -48,17 +48,17 @@
             "Allt som flyger är fåglar."
           ],
           "blad": [
-            { "id": "BI-F-02-01", "typ": "teori", "titel": "Djur finns överallt", "mal": ["BI-F-02.1"], "status": "planerad" },
-            { "id": "BI-F-02-02", "typ": "ovning", "titel": "Vem bor var?", "mal": ["BI-F-02.1"], "status": "planerad" },
-            { "id": "BI-F-02-03", "typ": "teori", "titel": "Päls, fjädrar eller fjäll?", "mal": ["BI-F-02.2"], "status": "planerad" },
-            { "id": "BI-F-02-04", "typ": "ovning", "titel": "Sortera djuren", "mal": ["BI-F-02.2"], "status": "planerad" },
-            { "id": "BI-F-02-05", "typ": "laboration", "titel": "Småkrypsjakt med burk och lupp", "mal": ["BI-F-02.1","BI-F-02.2"], "status": "planerad" },
-            { "id": "BI-F-02-06", "typ": "teori", "titel": "Vad behöver ett djur?", "mal": ["BI-F-02.3"], "status": "planerad" },
-            { "id": "BI-F-02-07", "typ": "ovning", "titel": "Mat, vatten och ett bo", "mal": ["BI-F-02.3"], "status": "planerad" },
-            { "id": "BI-F-02-08", "typ": "sammanfattning", "titel": "Det här har jag lärt mig om djur", "mal": ["BI-F-02.1","BI-F-02.2","BI-F-02.3"], "status": "planerad" },
-            { "id": "BI-F-02-09", "typ": "diagnos", "titel": "Visa vad du kan: djur nära oss", "mal": ["BI-F-02.1","BI-F-02.2","BI-F-02.3"], "status": "planerad" },
-            { "id": "BI-F-02-10", "typ": "repetition", "titel": "En gång till: djur och deras kroppar", "mal": ["BI-F-02.1","BI-F-02.2","BI-F-02.3"], "status": "planerad" },
-            { "id": "BI-F-02-11", "typ": "utmaning", "titel": "Kluring: vem är jag?", "mal": ["BI-F-02.1","BI-F-02.2","BI-F-02.3"], "status": "planerad" }
+            { "id": "BI-F-02-01", "typ": "teori", "titel": "Djur finns överallt", "mal": ["BI-F-02.1"], "status": "utkast" },
+            { "id": "BI-F-02-02", "typ": "ovning", "titel": "Vem bor var?", "mal": ["BI-F-02.1"], "status": "utkast" },
+            { "id": "BI-F-02-03", "typ": "teori", "titel": "Päls, fjädrar eller fjäll?", "mal": ["BI-F-02.2"], "status": "utkast" },
+            { "id": "BI-F-02-04", "typ": "ovning", "titel": "Sortera djuren", "mal": ["BI-F-02.2"], "status": "utkast" },
+            { "id": "BI-F-02-05", "typ": "laboration", "titel": "Småkrypsjakt med burk och lupp", "mal": ["BI-F-02.1","BI-F-02.2"], "status": "utkast" },
+            { "id": "BI-F-02-06", "typ": "teori", "titel": "Vad behöver ett djur?", "mal": ["BI-F-02.3"], "status": "utkast" },
+            { "id": "BI-F-02-07", "typ": "ovning", "titel": "Mat, vatten och ett bo", "mal": ["BI-F-02.3"], "status": "utkast" },
+            { "id": "BI-F-02-08", "typ": "sammanfattning", "titel": "Det här har jag lärt mig om djur", "mal": ["BI-F-02.1","BI-F-02.2","BI-F-02.3"], "status": "utkast" },
+            { "id": "BI-F-02-09", "typ": "diagnos", "titel": "Visa vad du kan: djur nära oss", "mal": ["BI-F-02.1","BI-F-02.2","BI-F-02.3"], "status": "utkast" },
+            { "id": "BI-F-02-10", "typ": "repetition", "titel": "En gång till: djur och deras kroppar", "mal": ["BI-F-02.1","BI-F-02.2","BI-F-02.3"], "status": "utkast" },
+            { "id": "BI-F-02-11", "typ": "utmaning", "titel": "Kluring: vem är jag?", "mal": ["BI-F-02.1","BI-F-02.2","BI-F-02.3"], "status": "utkast" }
           ] },
         { "id": "BI-F-03", "titel": "Is, snö och vatten", "termin": "vt", "veckor": 3, "del": "forskoleklassen",
           "laroplan": [],
