@@ -25,7 +25,7 @@ const blanks = (text) => text.replace(/_{3,}/g, '<span class="sg-blank"></span>'
 /** Text on one line: **bold**, *italic*, ___ a blank to write in; fractions stacked when `math`. */
 export function inline(text, { math = false } = {}) {
   let s = esc(String(text ?? '').trim());
-  s = s.replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>').replace(/(^|[\s(])\*([^*\s][^*]*)\*/g, '$1<em>$2</em>');
+  s = s.replace(/`([^`\n]+)`/g, '<code>$1</code>').replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>').replace(/(^|[\s(])\*([^*\s][^*]*)\*/g, '$1<em>$2</em>');
   return mapText(s, (t) => { const b = blanks(t); return math ? stack(b) : b; });
 }
 
@@ -38,7 +38,10 @@ function keepLines(md) {
   const lines = md.split('\n');
   const kind = (l) => (!l.trim() || /^(#{1,6}\s|```|\s*([-*+]|\d+[.)])\s|\s*\|)/.test(l) ? null
     : /^>\s?/.test(l) ? (/^>\s?(\s*$|#{1,6}\s|\s*([-*+]|\d+[.)])\s|\s*\|)/.test(l) ? null : 'quote') : /^\s{2,}/.test(l) ? null : 'para');
-  return lines.map((l, i) => (kind(l) && kind(l) === kind(lines[i + 1] ?? '') ? `${l.replace(/\s+$/, '')}\u0003` : l)).join('\n');
+  // nothing inside a fenced code block is touched: its lines are kept by the block itself
+  let fence = false;
+  const inCode = lines.map((l) => { const f = /^\s*```/.test(l); const was = fence; if (f) fence = !fence; return was || f; });
+  return lines.map((l, i) => (!inCode[i] && !inCode[i + 1] && kind(l) && kind(l) === kind(lines[i + 1] ?? '') ? `${l.replace(/\s+$/, '')}\u0003` : l)).join('\n');
 }
 
 /** Markdown of a sheet (prose, a fact box, an example): the site's converter, plus tick boxes, blanks and fractions. */
@@ -174,8 +177,40 @@ export function renderSheet(sheet, ctx) {
   const push = (block, html, extra = {}) => parts.push({ kind: 'html', block, html, ...extra });
   const key = (block, html, extra = {}) => facit.push({ kind: 'html', block, html, ...extra });
 
+  // a drawing: the figure's number is taken by the caller (a :::figur) or here (a picture written outside one)
+  const draw = (source, title, own = false) => {
+    if (own) fig += 1;
+    const caption = title ? `<figcaption>${inline(title)}</figcaption>` : '';
+    const safe = sanitizeSvg(source, { prefix: `${ctx.id}-f${fig}`, label: title });
+    for (const r of safe.removed) removed.push({ figure: fig, what: r });
+    if (!safe.svg) {
+      figures.push({ n: fig, caption: title, error: safe.error, ...(own ? { outside: true } : {}) });
+      return { html: `<figure class="sg-figur sg-rita"><div class="sg-rita-box"><p class="sg-screen"><b>Bilden kan inte visas</b> (${esc(safe.error || 'okänt fel')}).</p></div>${caption}</figure>`, extra: {} };
+    }
+    figures.push({ n: fig, caption: title, ...(own ? { outside: true } : {}) });
+    const [, , w, h] = safe.viewBox.split(' ').map(Number);
+    // drawn at the size it was written for – a viewBox unit is a CSS pixel (a fifth more for the youngest) – but
+    // never taller than about a quarter of the page
+    const width = Math.round(Math.min(w * (young ? 1.2 : 1), (FIGURE_MAX_HEIGHT * w) / h));
+    return { html: `<figure class="sg-figur"><div class="sg-svg" style="width:min(100%, ${width}px); aspect-ratio:${w} / ${h}">${safe.svg}</div>${caption}</figure>`, extra: { figure: { width, ratio: Math.round((w / h) * 100) / 100 } } };
+  };
+  // a picture written outside :::figur (in the text or in a task) is drawn all the same, never shown as markup
+  const SVG = /<svg\b[\s\S]*?<\/svg>/gi;
+
   for (const part of sheet.parts) {
     if (part.kind === 'prose') {
+      if (SVG.test(part.text)) {
+        SVG.lastIndex = 0;
+        let at = 0;
+        for (const m of part.text.matchAll(SVG)) {
+          for (const c of part.text.slice(at, m.index).split(/\n{2,}/).map((x) => x.trim()).filter(Boolean)) push('prose', `<div class="sg-prose">${markdown(c, { math })}</div>`);
+          const drawn = draw(m[0], '', true);
+          push('figur', drawn.html, drawn.extra);
+          at = m.index + m[0].length;
+        }
+        for (const c of part.text.slice(at).split(/\n{2,}/).map((x) => x.trim()).filter(Boolean)) push('prose', `<div class="sg-prose">${markdown(c, { math })}</div>`);
+        continue;
+      }
       // one part per paragraph, list or table; a heading stays with what follows it
       const chunks = part.text.split(/\n{2,}/).map((c) => c.trim()).filter(Boolean);
       for (let i = 0; i < chunks.length; i++) {
@@ -208,19 +243,8 @@ export function renderSheet(sheet, ctx) {
           push('figur', `<figure class="sg-figur sg-rita"><div class="sg-rita-box"><p class="sg-screen"><b>Bilden är inte ritad än.</b> Den ska visa: ${esc(rita[1].replace(/\s+/g, ' ').trim())}</p></div>${caption}</figure>`);
           break;
         }
-        const safe = sanitizeSvg(body, { prefix: `${ctx.id}-f${fig}`, label: title });
-        for (const r of safe.removed) removed.push({ figure: fig, what: r });
-        if (!safe.svg) {
-          figures.push({ n: fig, caption: title, error: safe.error });
-          push('figur', `<figure class="sg-figur sg-rita"><div class="sg-rita-box"><p class="sg-screen"><b>Bilden kan inte visas</b> (${esc(safe.error || 'okänt fel')}).</p></div>${caption}</figure>`);
-          break;
-        }
-        figures.push({ n: fig, caption: title });
-        const [, , w, h] = safe.viewBox.split(' ').map(Number);
-        // drawn at the size it was written for – a viewBox unit is a CSS pixel (a fifth more for the youngest) – but
-        // never taller than about a quarter of the page
-        const width = Math.round(Math.min(w * (young ? 1.2 : 1), (FIGURE_MAX_HEIGHT * w) / h));
-        push('figur', `<figure class="sg-figur"><div class="sg-svg" style="width:min(100%, ${width}px); aspect-ratio:${w} / ${h}">${safe.svg}</div>${caption}</figure>`, { figure: { width, ratio: Math.round((w / h) * 100) / 100 } });
+        const drawn = draw(body, title);
+        push('figur', drawn.html, drawn.extra);
         break;
       }
       case 'uppgifter': {
@@ -229,7 +253,8 @@ export function renderSheet(sheet, ctx) {
         const head = `<h3 class="sg-tasks-head">${tag(title || 'Uppgifter')}</h3>`;
         // two short tasks share a row, the way a workbook sets them: half the paper for twice the tasks
         const made = tasks.map((t) => {
-          const own = bullets[t.n]?.text ?? t.text;   // the task's text without its list
+          const pics = [];
+          const own = String(bullets[t.n]?.text ?? t.text).replace(SVG, (svg) => { pics.push(draw(svg, '', true).html); return ' '; }).replace(/\s{2,}/g, ' ').trim();   // the task's text without its list or its pictures
           const sub = Boolean(subParts(own));
           let area = answerArea(t, { young });
           // parts with one short answer each: a line after every part instead of one "Svar:" for them all
@@ -239,7 +264,7 @@ export function renderSheet(sheet, ctx) {
           const short = !sub && !bullets[t.n] && area.startsWith('<div class="st-word-answer"');
           const options = t.val ? t.val.replace(/\s*\|\s*/g, ' ') : '';
           const half = !sub && !bullets[t.n] && String(t.text).length <= (young ? PAIR_MAX_YOUNG : PAIR_MAX) && (short || (Boolean(t.val) && options.length <= PAIR_MAX_OPTIONS));
-          const row = (inPair) => `<div class="sg-task${short ? ' sg-task-short' : ''}"><span class="st-num">${t.n}</span><div class="sg-task-body">${taskText(own, { math, write: each })}${bullets[t.n] ? `<ul class="sg-task-list">${bullets[t.n].items.map((x) => `<li>${inline(x, { math })}</li>`).join('')}</ul>` : ''}${inPair && short ? '<span class="sg-fill"></span>' : area}</div></div>`;
+          const row = (inPair) => `<div class="sg-task${short ? ' sg-task-short' : ''}"><span class="st-num">${t.n}</span><div class="sg-task-body">${taskText(own, { math, write: each })}${pics.join('')}${bullets[t.n] ? `<ul class="sg-task-list">${bullets[t.n].items.map((x) => `<li>${inline(x, { math })}</li>`).join('')}</ul>` : ''}${inPair && short ? '<span class="sg-fill"></span>' : area}</div></div>`;
           return { area, half, row };
         });
         for (let i = 0; i < made.length; i++) {

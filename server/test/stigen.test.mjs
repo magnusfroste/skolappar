@@ -409,6 +409,20 @@ describe('Stigen: tasks the way the authors write them', () => {
     assert.equal(tasks(['1. Vad är (a) ett ord?', '   svar: x']).includes('sg-subs'), false, 'one letter is not a list');
   });
 
+  test('a picture written outside :::figur is drawn, never shown as markup; code keeps its lines', () => {
+    const svg = '<svg viewBox="0 0 100 40" xmlns="http://www.w3.org/2000/svg"><rect x="1" y="1" width="98" height="38"/><script>x</script></svg>';
+    const inTask = tasks(['1. Läs rutnätet.', `   ${svg}`, '   svar: x']);
+    assert.match(inTask, /<p>Läs rutnätet\.<\/p>.*<figure class="sg-figur"><div class="sg-svg"[^>]*><svg [^>]*viewBox="0 0 100 40"/s);
+    assert.doesNotMatch(inTask, /&lt;svg|<script/);
+    const r = renderSheet({ parts: [{ kind: 'prose', text: `Ett takt:\n\n${svg}\n\nSå läser du den.\n\n\`\`\`\nn = 1\nwhile n < 3:\n    n = n + 1\n\`\`\`\n\nKör \`print(n)\`.` }] }, { id: 'X', subject: 'MA' });
+    const html = r.parts.map((p) => p.html).join('\n');
+    assert.ok(r.parts.some((p) => p.block === 'figur' && /<svg /.test(p.html)));
+    assert.deepEqual(r.figures.map((f) => f.outside), [true]);
+    assert.doesNotMatch(html, /&lt;svg|<script/);
+    assert.match(html, /<pre><code>n = 1\nwhile n &lt; 3:\n {4}n = n \+ 1/, 'no line marks inside code');
+    assert.equal(inline('Vad ger `23 % 5`?'), 'Vad ger <code>23 % 5</code>?');
+  });
+
   test('a matching task: the lettered column with lines, the numbered column beside it', () => {
     const html = tasks(['1. Para ihop: a) talmannen b) JO. 1) leder riksdagen 2) tar emot klagomål', '   svar: a1, b2']);
     assert.match(html, /<div class="sg-match"><div><ul class="sg-subs sg-subs-lines"><li><b>a\)<\/b> <span>talmannen<\/span><span class="sg-sub-line"><\/span><\/li><li><b>b\)<\/b> <span>JO\.<\/span>/);
@@ -479,7 +493,7 @@ describe('Stigen: every written sheet', () => {
       const count = (name) => parsed.blocks.filter((b) => b.name === name).length;
       assert.equal(key.filter((p) => p.block === 'larare').length, count('larare'), `${id}: the teacher's notes`);
       assert.equal(key.filter((p) => p.block === 'vemharratt').length, count('vemharratt'), id);
-      assert.equal(m.figures.length, count('figur'), id);
+      assert.equal(m.figures.filter((f) => !f.outside).length, count('figur'), id);   // a picture outside :::figur is drawn too, marked `outside`
       assert.ok(m.figures.every((f) => !f.error), `${id}: every figure can be shown`);
       for (const g of m.parts.filter((p) => p.kind === 'generator')) {
         assert.ok(sheetTemplate(g.template), `${id}: generator ${g.mall} is a Bladverket template`);
