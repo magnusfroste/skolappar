@@ -564,23 +564,23 @@
             "Sverige har alltid varit ett invandringsland – eller aldrig varit det."
           ],
           "blad": [
-            { "id": "HI-9-04-01", "typ": "teori", "titel": "Folkhemmet: en idé blir politik", "mal": ["HI-9-04.1"], "status": "planerad" },
-            { "id": "HI-9-04-02", "typ": "teori", "titel": "Rekordåren och reformerna", "mal": ["HI-9-04.1"], "status": "planerad" },
-            { "id": "HI-9-04-03", "typ": "teori", "titel": "Folkhemmets skuggsidor", "mal": ["HI-9-04.1"], "status": "planerad" },
-            { "id": "HI-9-04-04", "typ": "ovning", "titel": "Välfärdens framväxt", "mal": ["HI-9-04.1"], "status": "planerad" },
-            { "id": "HI-9-04-05", "typ": "teori", "titel": "Kön, jämställdhet och sexualitet: hundra år av förändring", "mal": ["HI-9-04.2"], "status": "planerad" },
-            { "id": "HI-9-04-06", "typ": "ovning", "titel": "Kontinuitet eller förändring?", "mal": ["HI-9-04.2"], "status": "planerad" },
-            { "id": "HI-9-04-07", "typ": "teori", "titel": "Lång linje: levnadsvillkor", "mal": ["HI-9-04.3"], "status": "planerad" },
-            { "id": "HI-9-04-08", "typ": "teori", "titel": "Lång linje: migration, från utvandring till invandring", "mal": ["HI-9-04.3"], "status": "planerad" },
-            { "id": "HI-9-04-09", "typ": "teori", "titel": "Lång linje: makt – vem bestämmer?", "mal": ["HI-9-04.3"], "status": "planerad" },
-            { "id": "HI-9-04-10", "typ": "ovning", "titel": "Följ linjen", "mal": ["HI-9-04.3"], "status": "planerad" },
-            { "id": "HI-9-04-11", "typ": "teori", "titel": "Var det bättre förr? Historia som argument", "mal": ["HI-9-04.4"], "status": "planerad" },
-            { "id": "HI-9-04-12", "typ": "ovning", "titel": "Historiebruk i debatten", "mal": ["HI-9-04.4"], "status": "planerad" },
-            { "id": "HI-9-04-13", "typ": "skriv", "titel": "Slutuppgift åk 9: en lång linje på E-, C- och A-nivå", "mal": ["HI-9-04.3", "HI-9-04.4"], "status": "planerad" },
-            { "id": "HI-9-04-14", "typ": "sammanfattning", "titel": "Sammanfattning: välfärd och långa linjer", "mal": ["HI-9-04.1", "HI-9-04.2", "HI-9-04.3", "HI-9-04.4"], "status": "planerad" },
-            { "id": "HI-9-04-15", "typ": "diagnos", "titel": "Diagnos: välfärd och långa linjer", "mal": ["HI-9-04.1", "HI-9-04.2", "HI-9-04.3", "HI-9-04.4"], "status": "planerad" },
-            { "id": "HI-9-04-16", "typ": "repetition", "titel": "En gång till: välfärden och linjerna", "mal": ["HI-9-04.1", "HI-9-04.2", "HI-9-04.3", "HI-9-04.4"], "status": "planerad" },
-            { "id": "HI-9-04-17", "typ": "utmaning", "titel": "Museet om vår tid: vad ska sparas?", "mal": ["HI-9-04.1", "HI-9-04.2", "HI-9-04.3", "HI-9-04.4"], "status": "planerad" }
+            { "id": "HI-9-04-01", "typ": "teori", "titel": "Folkhemmet: en idé blir politik", "mal": ["HI-9-04.1"], "status": "utkast" },
+            { "id": "HI-9-04-02", "typ": "teori", "titel": "Rekordåren och reformerna", "mal": ["HI-9-04.1"], "status": "utkast" },
+            { "id": "HI-9-04-03", "typ": "teori", "titel": "Folkhemmets skuggsidor", "mal": ["HI-9-04.1"], "status": "utkast" },
+            { "id": "HI-9-04-04", "typ": "ovning", "titel": "Välfärdens framväxt", "mal": ["HI-9-04.1"], "status": "utkast" },
+            { "id": "HI-9-04-05", "typ": "teori", "titel": "Kön, jämställdhet och sexualitet: hundra år av förändring", "mal": ["HI-9-04.2"], "status": "utkast" },
+            { "id": "HI-9-04-06", "typ": "ovning", "titel": "Kontinuitet eller förändring?", "mal": ["HI-9-04.2"], "status": "utkast" },
+            { "id": "HI-9-04-07", "typ": "teori", "titel": "Lång linje: levnadsvillkor", "mal": ["HI-9-04.3"], "status": "utkast" },
+            { "id": "HI-9-04-08", "typ": "teori", "titel": "Lång linje: migration, från utvandring till invandring", "mal": ["HI-9-04.3"], "status": "utkast" },
+            { "id": "HI-9-04-09", "typ": "teori", "titel": "Lång linje: makt – vem bestämmer?", "mal": ["HI-9-04.3"], "status": "utkast" },
+            { "id": "HI-9-04-10", "typ": "ovning", "titel": "Följ linjen", "mal": ["HI-9-04.3"], "status": "utkast" },
+            { "id": "HI-9-04-11", "typ": "teori", "titel": "Var det bättre förr? Historia som argument", "mal": ["HI-9-04.4"], "status": "utkast" },
+            { "id": "HI-9-04-12", "typ": "ovning", "titel": "Historiebruk i debatten", "mal": ["HI-9-04.4"], "status": "utkast" },
+            { "id": "HI-9-04-13", "typ": "skriv", "titel": "Slutuppgift åk 9: en lång linje på E-, C- och A-nivå", "mal": ["HI-9-04.3", "HI-9-04.4"], "status": "utkast" },
+            { "id": "HI-9-04-14", "typ": "sammanfattning", "titel": "Sammanfattning: välfärd och långa linjer", "mal": ["HI-9-04.1", "HI-9-04.2", "HI-9-04.3", "HI-9-04.4"], "status": "utkast" },
+            { "id": "HI-9-04-15", "typ": "diagnos", "titel": "Diagnos: välfärd och långa linjer", "mal": ["HI-9-04.1", "HI-9-04.2", "HI-9-04.3", "HI-9-04.4"], "status": "utkast" },
+            { "id": "HI-9-04-16", "typ": "repetition", "titel": "En gång till: välfärden och linjerna", "mal": ["HI-9-04.1", "HI-9-04.2", "HI-9-04.3", "HI-9-04.4"], "status": "utkast" },
+            { "id": "HI-9-04-17", "typ": "utmaning", "titel": "Museet om vår tid: vad ska sparas?", "mal": ["HI-9-04.1", "HI-9-04.2", "HI-9-04.3", "HI-9-04.4"], "status": "utkast" }
           ]
         }
       ]
