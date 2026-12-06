@@ -130,16 +130,16 @@
       "Rättigheterna gäller bara barn i Sverige."
      ],
      "blad": [
-      { "id": "SH-F-04-01", "typ": "teori", "titel": "Alla barn – samma rättigheter", "mal": ["SH-F-04.1"], "status": "planerad" },
-      { "id": "SH-F-04-02", "typ": "ovning", "titel": "Vilka barn gäller det?", "mal": ["SH-F-04.1"], "status": "planerad" },
-      { "id": "SH-F-04-03", "typ": "teori", "titel": "Rätt att leka, lära och vara trygg", "mal": ["SH-F-04.2"], "status": "planerad" },
-      { "id": "SH-F-04-04", "typ": "ovning", "titel": "Vilken rättighet ser du?", "mal": ["SH-F-04.2"], "status": "planerad" },
-      { "id": "SH-F-04-05", "typ": "teori", "titel": "Behöver eller vill ha?", "mal": ["SH-F-04.3"], "status": "planerad" },
-      { "id": "SH-F-04-06", "typ": "ovning", "titel": "Sortera: behöver och vill ha", "mal": ["SH-F-04.3"], "status": "planerad" },
-      { "id": "SH-F-04-07", "typ": "sammanfattning", "titel": "Sammanfattning: Barn har rättigheter", "mal": ["SH-F-04.1", "SH-F-04.2", "SH-F-04.3"], "status": "planerad" },
-      { "id": "SH-F-04-08", "typ": "diagnos", "titel": "Diagnos: Barn har rättigheter", "mal": ["SH-F-04.1", "SH-F-04.2", "SH-F-04.3"], "status": "planerad" },
-      { "id": "SH-F-04-09", "typ": "repetition", "titel": "En gång till: barnets rättigheter", "mal": ["SH-F-04.1", "SH-F-04.2", "SH-F-04.3"], "status": "planerad" },
-      { "id": "SH-F-04-10", "typ": "utmaning", "titel": "Utmaning: Rättighetsdetektiven", "mal": ["SH-F-04.1", "SH-F-04.2", "SH-F-04.3"], "status": "planerad" }
+      { "id": "SH-F-04-01", "typ": "teori", "titel": "Alla barn – samma rättigheter", "mal": ["SH-F-04.1"], "status": "utkast" },
+      { "id": "SH-F-04-02", "typ": "ovning", "titel": "Vilka barn gäller det?", "mal": ["SH-F-04.1"], "status": "utkast" },
+      { "id": "SH-F-04-03", "typ": "teori", "titel": "Rätt att leka, lära och vara trygg", "mal": ["SH-F-04.2"], "status": "utkast" },
+      { "id": "SH-F-04-04", "typ": "ovning", "titel": "Vilken rättighet ser du?", "mal": ["SH-F-04.2"], "status": "utkast" },
+      { "id": "SH-F-04-05", "typ": "teori", "titel": "Behöver eller vill ha?", "mal": ["SH-F-04.3"], "status": "utkast" },
+      { "id": "SH-F-04-06", "typ": "ovning", "titel": "Sortera: behöver och vill ha", "mal": ["SH-F-04.3"], "status": "utkast" },
+      { "id": "SH-F-04-07", "typ": "sammanfattning", "titel": "Sammanfattning: Barn har rättigheter", "mal": ["SH-F-04.1", "SH-F-04.2", "SH-F-04.3"], "status": "utkast" },
+      { "id": "SH-F-04-08", "typ": "diagnos", "titel": "Diagnos: Barn har rättigheter", "mal": ["SH-F-04.1", "SH-F-04.2", "SH-F-04.3"], "status": "utkast" },
+      { "id": "SH-F-04-09", "typ": "repetition", "titel": "En gång till: barnets rättigheter", "mal": ["SH-F-04.1", "SH-F-04.2", "SH-F-04.3"], "status": "utkast" },
+      { "id": "SH-F-04-10", "typ": "utmaning", "titel": "Utmaning: Rättighetsdetektiven", "mal": ["SH-F-04.1", "SH-F-04.2", "SH-F-04.3"], "status": "utkast" }
      ]
     },
     {
@@ -160,17 +160,17 @@
       "Förr i tiden fanns inga barn som lekte."
      ],
      "blad": [
-      { "id": "SH-F-05-01", "typ": "teori", "titel": "Platser där jag bor", "mal": ["SH-F-05.1"], "status": "planerad" },
-      { "id": "SH-F-05-02", "typ": "laboration", "titel": "Promenaden: vad finns runt skolan?", "mal": ["SH-F-05.1"], "status": "planerad" },
-      { "id": "SH-F-05-03", "typ": "ovning", "titel": "Vad gör man där?", "mal": ["SH-F-05.1"], "status": "planerad" },
-      { "id": "SH-F-05-04", "typ": "teori", "titel": "När mormors mormor var liten", "mal": ["SH-F-05.2"], "status": "planerad" },
-      { "id": "SH-F-05-05", "typ": "ovning", "titel": "Förr eller nu?", "mal": ["SH-F-05.2"], "status": "planerad" },
-      { "id": "SH-F-05-06", "typ": "teori", "titel": "Stad och land", "mal": ["SH-F-05.3"], "status": "planerad" },
-      { "id": "SH-F-05-07", "typ": "ovning", "titel": "Var hör det hemma?", "mal": ["SH-F-05.3"], "status": "planerad" },
-      { "id": "SH-F-05-08", "typ": "sammanfattning", "titel": "Sammanfattning: Där jag bor – förr och nu", "mal": ["SH-F-05.1", "SH-F-05.2", "SH-F-05.3"], "status": "planerad" },
-      { "id": "SH-F-05-09", "typ": "diagnos", "titel": "Diagnos: Där jag bor – förr och nu", "mal": ["SH-F-05.1", "SH-F-05.2", "SH-F-05.3"], "status": "planerad" },
-      { "id": "SH-F-05-10", "typ": "repetition", "titel": "En gång till: platser förr och nu", "mal": ["SH-F-05.1", "SH-F-05.2", "SH-F-05.3"], "status": "planerad" },
-      { "id": "SH-F-05-11", "typ": "utmaning", "titel": "Utmaning: Bygg din egen plats", "mal": ["SH-F-05.1", "SH-F-05.2", "SH-F-05.3"], "status": "planerad" }
+      { "id": "SH-F-05-01", "typ": "teori", "titel": "Platser där jag bor", "mal": ["SH-F-05.1"], "status": "utkast" },
+      { "id": "SH-F-05-02", "typ": "laboration", "titel": "Promenaden: vad finns runt skolan?", "mal": ["SH-F-05.1"], "status": "utkast" },
+      { "id": "SH-F-05-03", "typ": "ovning", "titel": "Vad gör man där?", "mal": ["SH-F-05.1"], "status": "utkast" },
+      { "id": "SH-F-05-04", "typ": "teori", "titel": "När mormors mormor var liten", "mal": ["SH-F-05.2"], "status": "utkast" },
+      { "id": "SH-F-05-05", "typ": "ovning", "titel": "Förr eller nu?", "mal": ["SH-F-05.2"], "status": "utkast" },
+      { "id": "SH-F-05-06", "typ": "teori", "titel": "Stad och land", "mal": ["SH-F-05.3"], "status": "utkast" },
+      { "id": "SH-F-05-07", "typ": "ovning", "titel": "Var hör det hemma?", "mal": ["SH-F-05.3"], "status": "utkast" },
+      { "id": "SH-F-05-08", "typ": "sammanfattning", "titel": "Sammanfattning: Där jag bor – förr och nu", "mal": ["SH-F-05.1", "SH-F-05.2", "SH-F-05.3"], "status": "utkast" },
+      { "id": "SH-F-05-09", "typ": "diagnos", "titel": "Diagnos: Där jag bor – förr och nu", "mal": ["SH-F-05.1", "SH-F-05.2", "SH-F-05.3"], "status": "utkast" },
+      { "id": "SH-F-05-10", "typ": "repetition", "titel": "En gång till: platser förr och nu", "mal": ["SH-F-05.1", "SH-F-05.2", "SH-F-05.3"], "status": "utkast" },
+      { "id": "SH-F-05-11", "typ": "utmaning", "titel": "Utmaning: Bygg din egen plats", "mal": ["SH-F-05.1", "SH-F-05.2", "SH-F-05.3"], "status": "utkast" }
      ]
     },
     {
@@ -190,15 +190,15 @@
       "Det spelar ingen roll vad ett enda barn gör."
      ],
      "blad": [
-      { "id": "SH-F-06-01", "typ": "teori", "titel": "Skräp – vart tar det vägen?", "mal": ["SH-F-06.1"], "status": "planerad" },
-      { "id": "SH-F-06-02", "typ": "ovning", "titel": "Sortera rätt", "mal": ["SH-F-06.1"], "status": "planerad" },
-      { "id": "SH-F-06-03", "typ": "laboration", "titel": "Skräpjakten", "mal": ["SH-F-06.1"], "status": "planerad" },
-      { "id": "SH-F-06-04", "typ": "teori", "titel": "Spara på det vi har", "mal": ["SH-F-06.2"], "status": "planerad" },
-      { "id": "SH-F-06-05", "typ": "ovning", "titel": "Slösa eller spara?", "mal": ["SH-F-06.2"], "status": "planerad" },
-      { "id": "SH-F-06-06", "typ": "sammanfattning", "titel": "Sammanfattning: Vi tar hand om vår jord", "mal": ["SH-F-06.1", "SH-F-06.2"], "status": "planerad" },
-      { "id": "SH-F-06-07", "typ": "diagnos", "titel": "Diagnos: Vi tar hand om vår jord", "mal": ["SH-F-06.1", "SH-F-06.2"], "status": "planerad" },
-      { "id": "SH-F-06-08", "typ": "repetition", "titel": "En gång till: sortera och spara", "mal": ["SH-F-06.1", "SH-F-06.2"], "status": "planerad" },
-      { "id": "SH-F-06-09", "typ": "utmaning", "titel": "Utmaning: Av gammalt blir nytt", "mal": ["SH-F-06.1", "SH-F-06.2"], "status": "planerad" }
+      { "id": "SH-F-06-01", "typ": "teori", "titel": "Skräp – vart tar det vägen?", "mal": ["SH-F-06.1"], "status": "utkast" },
+      { "id": "SH-F-06-02", "typ": "ovning", "titel": "Sortera rätt", "mal": ["SH-F-06.1"], "status": "utkast" },
+      { "id": "SH-F-06-03", "typ": "laboration", "titel": "Skräpjakten", "mal": ["SH-F-06.1"], "status": "utkast" },
+      { "id": "SH-F-06-04", "typ": "teori", "titel": "Spara på det vi har", "mal": ["SH-F-06.2"], "status": "utkast" },
+      { "id": "SH-F-06-05", "typ": "ovning", "titel": "Slösa eller spara?", "mal": ["SH-F-06.2"], "status": "utkast" },
+      { "id": "SH-F-06-06", "typ": "sammanfattning", "titel": "Sammanfattning: Vi tar hand om vår jord", "mal": ["SH-F-06.1", "SH-F-06.2"], "status": "utkast" },
+      { "id": "SH-F-06-07", "typ": "diagnos", "titel": "Diagnos: Vi tar hand om vår jord", "mal": ["SH-F-06.1", "SH-F-06.2"], "status": "utkast" },
+      { "id": "SH-F-06-08", "typ": "repetition", "titel": "En gång till: sortera och spara", "mal": ["SH-F-06.1", "SH-F-06.2"], "status": "utkast" },
+      { "id": "SH-F-06-09", "typ": "utmaning", "titel": "Utmaning: Av gammalt blir nytt", "mal": ["SH-F-06.1", "SH-F-06.2"], "status": "utkast" }
      ]
     }
    ]
@@ -265,18 +265,18 @@
       "Vid ett övergångsställe stannar bilarna alltid."
      ],
      "blad": [
-      { "id": "SH-1-02-01", "typ": "teori", "titel": "Trafiken runt skolan", "mal": ["SH-1-02.1"], "status": "planerad" },
-      { "id": "SH-1-02-02", "typ": "teori", "titel": "Stanna, titta, lyssna", "mal": ["SH-1-02.1"], "status": "planerad" },
-      { "id": "SH-1-02-03", "typ": "ovning", "titel": "Gå över gatan", "mal": ["SH-1-02.1"], "status": "planerad" },
-      { "id": "SH-1-02-04", "typ": "teori", "titel": "Vägmärken och trafikljus", "mal": ["SH-1-02.2"], "status": "planerad" },
-      { "id": "SH-1-02-05", "typ": "ovning", "titel": "Vad betyder märket?", "mal": ["SH-1-02.2"], "status": "planerad" },
-      { "id": "SH-1-02-06", "typ": "teori", "titel": "Syns du i mörkret?", "mal": ["SH-1-02.3"], "status": "planerad" },
-      { "id": "SH-1-02-07", "typ": "laboration", "titel": "Reflextestet", "mal": ["SH-1-02.3"], "status": "planerad" },
-      { "id": "SH-1-02-08", "typ": "ovning", "titel": "Hjälm, bälte och reflex", "mal": ["SH-1-02.3"], "status": "planerad" },
-      { "id": "SH-1-02-09", "typ": "sammanfattning", "titel": "Sammanfattning: I trafiken", "mal": ["SH-1-02.1", "SH-1-02.2", "SH-1-02.3"], "status": "planerad" },
-      { "id": "SH-1-02-10", "typ": "diagnos", "titel": "Diagnos: I trafiken", "mal": ["SH-1-02.1", "SH-1-02.2", "SH-1-02.3"], "status": "planerad" },
-      { "id": "SH-1-02-11", "typ": "repetition", "titel": "En gång till: säker i trafiken", "mal": ["SH-1-02.1", "SH-1-02.2", "SH-1-02.3"], "status": "planerad" },
-      { "id": "SH-1-02-12", "typ": "utmaning", "titel": "Utmaning: Trafikdetektiven", "mal": ["SH-1-02.1", "SH-1-02.2", "SH-1-02.3"], "status": "planerad" }
+      { "id": "SH-1-02-01", "typ": "teori", "titel": "Trafiken runt skolan", "mal": ["SH-1-02.1"], "status": "utkast" },
+      { "id": "SH-1-02-02", "typ": "teori", "titel": "Stanna, titta, lyssna", "mal": ["SH-1-02.1"], "status": "utkast" },
+      { "id": "SH-1-02-03", "typ": "ovning", "titel": "Gå över gatan", "mal": ["SH-1-02.1"], "status": "utkast" },
+      { "id": "SH-1-02-04", "typ": "teori", "titel": "Vägmärken och trafikljus", "mal": ["SH-1-02.2"], "status": "utkast" },
+      { "id": "SH-1-02-05", "typ": "ovning", "titel": "Vad betyder märket?", "mal": ["SH-1-02.2"], "status": "utkast" },
+      { "id": "SH-1-02-06", "typ": "teori", "titel": "Syns du i mörkret?", "mal": ["SH-1-02.3"], "status": "utkast" },
+      { "id": "SH-1-02-07", "typ": "laboration", "titel": "Reflextestet", "mal": ["SH-1-02.3"], "status": "utkast" },
+      { "id": "SH-1-02-08", "typ": "ovning", "titel": "Hjälm, bälte och reflex", "mal": ["SH-1-02.3"], "status": "utkast" },
+      { "id": "SH-1-02-09", "typ": "sammanfattning", "titel": "Sammanfattning: I trafiken", "mal": ["SH-1-02.1", "SH-1-02.2", "SH-1-02.3"], "status": "utkast" },
+      { "id": "SH-1-02-10", "typ": "diagnos", "titel": "Diagnos: I trafiken", "mal": ["SH-1-02.1", "SH-1-02.2", "SH-1-02.3"], "status": "utkast" },
+      { "id": "SH-1-02-11", "typ": "repetition", "titel": "En gång till: säker i trafiken", "mal": ["SH-1-02.1", "SH-1-02.2", "SH-1-02.3"], "status": "utkast" },
+      { "id": "SH-1-02-12", "typ": "utmaning", "titel": "Utmaning: Trafikdetektiven", "mal": ["SH-1-02.1", "SH-1-02.2", "SH-1-02.3"], "status": "utkast" }
      ]
     },
     {
@@ -381,20 +381,20 @@
       "Man ringer 112 för alla sorters frågor."
      ],
      "blad": [
-      { "id": "SH-2-02-01", "typ": "teori", "titel": "Alla jobb behövs", "mal": ["SH-2-02.1"], "status": "planerad" },
-      { "id": "SH-2-02-02", "typ": "ovning", "titel": "Vem gör vad?", "mal": ["SH-2-02.1"], "status": "planerad" },
-      { "id": "SH-2-02-03", "typ": "las", "titel": "En natt på brandstationen", "mal": ["SH-2-02.2"], "status": "planerad" },
-      { "id": "SH-2-02-04", "typ": "teori", "titel": "112 – när det är bråttom", "mal": ["SH-2-02.2"], "status": "planerad" },
-      { "id": "SH-2-02-05", "typ": "ovning", "titel": "Ringa 112 eller inte?", "mal": ["SH-2-02.2"], "status": "planerad" },
-      { "id": "SH-2-02-06", "typ": "teori", "titel": "Varor och tjänster", "mal": ["SH-2-02.3"], "status": "planerad" },
-      { "id": "SH-2-02-07", "typ": "ovning", "titel": "Vara eller tjänst?", "mal": ["SH-2-02.3"], "status": "planerad" },
-      { "id": "SH-2-02-08", "typ": "teori", "titel": "Så gör du en intervju", "mal": ["SH-2-02.4"], "status": "planerad" },
-      { "id": "SH-2-02-09", "typ": "skriv", "titel": "Intervjua en vuxen om jobbet", "mal": ["SH-2-02.4"], "status": "planerad" },
-      { "id": "SH-2-02-10", "typ": "ovning", "titel": "Bra frågor", "mal": ["SH-2-02.4"], "status": "planerad" },
-      { "id": "SH-2-02-11", "typ": "sammanfattning", "titel": "Sammanfattning: Yrken och de som hjälper oss", "mal": ["SH-2-02.1", "SH-2-02.2", "SH-2-02.3", "SH-2-02.4"], "status": "planerad" },
-      { "id": "SH-2-02-12", "typ": "diagnos", "titel": "Diagnos: Yrken och de som hjälper oss", "mal": ["SH-2-02.1", "SH-2-02.2", "SH-2-02.3", "SH-2-02.4"], "status": "planerad" },
-      { "id": "SH-2-02-13", "typ": "repetition", "titel": "En gång till: yrken och hjälpare", "mal": ["SH-2-02.1", "SH-2-02.2", "SH-2-02.3", "SH-2-02.4"], "status": "planerad" },
-      { "id": "SH-2-02-14", "typ": "utmaning", "titel": "Utmaning: Yrkesgåtor", "mal": ["SH-2-02.1", "SH-2-02.2", "SH-2-02.3", "SH-2-02.4"], "status": "planerad" }
+      { "id": "SH-2-02-01", "typ": "teori", "titel": "Alla jobb behövs", "mal": ["SH-2-02.1"], "status": "utkast" },
+      { "id": "SH-2-02-02", "typ": "ovning", "titel": "Vem gör vad?", "mal": ["SH-2-02.1"], "status": "utkast" },
+      { "id": "SH-2-02-03", "typ": "las", "titel": "En natt på brandstationen", "mal": ["SH-2-02.2"], "status": "utkast" },
+      { "id": "SH-2-02-04", "typ": "teori", "titel": "112 – när det är bråttom", "mal": ["SH-2-02.2"], "status": "utkast" },
+      { "id": "SH-2-02-05", "typ": "ovning", "titel": "Ringa 112 eller inte?", "mal": ["SH-2-02.2"], "status": "utkast" },
+      { "id": "SH-2-02-06", "typ": "teori", "titel": "Varor och tjänster", "mal": ["SH-2-02.3"], "status": "utkast" },
+      { "id": "SH-2-02-07", "typ": "ovning", "titel": "Vara eller tjänst?", "mal": ["SH-2-02.3"], "status": "utkast" },
+      { "id": "SH-2-02-08", "typ": "teori", "titel": "Så gör du en intervju", "mal": ["SH-2-02.4"], "status": "utkast" },
+      { "id": "SH-2-02-09", "typ": "skriv", "titel": "Intervjua en vuxen om jobbet", "mal": ["SH-2-02.4"], "status": "utkast" },
+      { "id": "SH-2-02-10", "typ": "ovning", "titel": "Bra frågor", "mal": ["SH-2-02.4"], "status": "utkast" },
+      { "id": "SH-2-02-11", "typ": "sammanfattning", "titel": "Sammanfattning: Yrken och de som hjälper oss", "mal": ["SH-2-02.1", "SH-2-02.2", "SH-2-02.3", "SH-2-02.4"], "status": "utkast" },
+      { "id": "SH-2-02-12", "typ": "diagnos", "titel": "Diagnos: Yrken och de som hjälper oss", "mal": ["SH-2-02.1", "SH-2-02.2", "SH-2-02.3", "SH-2-02.4"], "status": "utkast" },
+      { "id": "SH-2-02-13", "typ": "repetition", "titel": "En gång till: yrken och hjälpare", "mal": ["SH-2-02.1", "SH-2-02.2", "SH-2-02.3", "SH-2-02.4"], "status": "utkast" },
+      { "id": "SH-2-02-14", "typ": "utmaning", "titel": "Utmaning: Yrkesgåtor", "mal": ["SH-2-02.1", "SH-2-02.2", "SH-2-02.3", "SH-2-02.4"], "status": "utkast" }
      ]
     },
     {
@@ -538,19 +538,19 @@
       "När majoriteten har bestämt behöver ingen lyssna på de andra."
      ],
      "blad": [
-      { "id": "SH-3-02-01", "typ": "teori", "titel": "Mänskliga rättigheter – för alla", "mal": ["SH-3-02.1"], "status": "planerad" },
-      { "id": "SH-3-02-02", "typ": "ovning", "titel": "Vilken rättighet handlar det om?", "mal": ["SH-3-02.1"], "status": "planerad" },
-      { "id": "SH-3-02-03", "typ": "teori", "titel": "Barnkonventionen är lag", "mal": ["SH-3-02.2"], "status": "planerad" },
-      { "id": "SH-3-02-04", "typ": "ovning", "titel": "Barnets bästa", "mal": ["SH-3-02.2"], "status": "planerad" },
-      { "id": "SH-3-02-05", "typ": "teori", "titel": "Majoriteten bestämmer – men alla räknas", "mal": ["SH-3-02.3"], "status": "planerad" },
-      { "id": "SH-3-02-06", "typ": "ovning", "titel": "Rättvis omröstning?", "mal": ["SH-3-02.3"], "status": "planerad" },
-      { "id": "SH-3-02-07", "typ": "teori", "titel": "Yttrandefrihet", "mal": ["SH-3-02.4"], "status": "planerad" },
-      { "id": "SH-3-02-08", "typ": "ovning", "titel": "Säga sin mening – var går gränsen?", "mal": ["SH-3-02.4"], "status": "planerad" },
-      { "id": "SH-3-02-09", "typ": "laboration", "titel": "Rollkort: skolgårdens nya regel", "mal": ["SH-3-02.3", "SH-3-02.4"], "status": "planerad" },
-      { "id": "SH-3-02-10", "typ": "sammanfattning", "titel": "Sammanfattning: Rättigheter och demokrati", "mal": ["SH-3-02.1", "SH-3-02.2", "SH-3-02.3", "SH-3-02.4"], "status": "planerad" },
-      { "id": "SH-3-02-11", "typ": "diagnos", "titel": "Diagnos: Rättigheter och demokrati", "mal": ["SH-3-02.1", "SH-3-02.2", "SH-3-02.3", "SH-3-02.4"], "status": "planerad" },
-      { "id": "SH-3-02-12", "typ": "repetition", "titel": "En gång till: rättigheter och demokrati", "mal": ["SH-3-02.1", "SH-3-02.2", "SH-3-02.3", "SH-3-02.4"], "status": "planerad" },
-      { "id": "SH-3-02-13", "typ": "utmaning", "titel": "Utmaning: Landet utan rättigheter", "mal": ["SH-3-02.1", "SH-3-02.2", "SH-3-02.3", "SH-3-02.4"], "status": "planerad" }
+      { "id": "SH-3-02-01", "typ": "teori", "titel": "Mänskliga rättigheter – för alla", "mal": ["SH-3-02.1"], "status": "utkast" },
+      { "id": "SH-3-02-02", "typ": "ovning", "titel": "Vilken rättighet handlar det om?", "mal": ["SH-3-02.1"], "status": "utkast" },
+      { "id": "SH-3-02-03", "typ": "teori", "titel": "Barnkonventionen är lag", "mal": ["SH-3-02.2"], "status": "utkast" },
+      { "id": "SH-3-02-04", "typ": "ovning", "titel": "Barnets bästa", "mal": ["SH-3-02.2"], "status": "utkast" },
+      { "id": "SH-3-02-05", "typ": "teori", "titel": "Majoriteten bestämmer – men alla räknas", "mal": ["SH-3-02.3"], "status": "utkast" },
+      { "id": "SH-3-02-06", "typ": "ovning", "titel": "Rättvis omröstning?", "mal": ["SH-3-02.3"], "status": "utkast" },
+      { "id": "SH-3-02-07", "typ": "teori", "titel": "Yttrandefrihet", "mal": ["SH-3-02.4"], "status": "utkast" },
+      { "id": "SH-3-02-08", "typ": "ovning", "titel": "Säga sin mening – var går gränsen?", "mal": ["SH-3-02.4"], "status": "utkast" },
+      { "id": "SH-3-02-09", "typ": "laboration", "titel": "Rollkort: skolgårdens nya regel", "mal": ["SH-3-02.3", "SH-3-02.4"], "status": "utkast" },
+      { "id": "SH-3-02-10", "typ": "sammanfattning", "titel": "Sammanfattning: Rättigheter och demokrati", "mal": ["SH-3-02.1", "SH-3-02.2", "SH-3-02.3", "SH-3-02.4"], "status": "utkast" },
+      { "id": "SH-3-02-11", "typ": "diagnos", "titel": "Diagnos: Rättigheter och demokrati", "mal": ["SH-3-02.1", "SH-3-02.2", "SH-3-02.3", "SH-3-02.4"], "status": "utkast" },
+      { "id": "SH-3-02-12", "typ": "repetition", "titel": "En gång till: rättigheter och demokrati", "mal": ["SH-3-02.1", "SH-3-02.2", "SH-3-02.3", "SH-3-02.4"], "status": "utkast" },
+      { "id": "SH-3-02-13", "typ": "utmaning", "titel": "Utmaning: Landet utan rättigheter", "mal": ["SH-3-02.1", "SH-3-02.2", "SH-3-02.3", "SH-3-02.4"], "status": "utkast" }
      ]
     },
     {
