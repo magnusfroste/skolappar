@@ -43,7 +43,7 @@ export function PageFrame({ children, className }: { children: ReactNode; classN
 /** Something that stays together on a page. `tight` puts it right under the one before (rows of a list), `follow` a little closer (the next task of a block). */
 export interface Unit { key: string; block: string; html?: string; node?: ReactNode; grow?: boolean; tight?: boolean; follow?: boolean; growBy?: number }
 
-interface Layout { fit: number; pages: number[][]; grown: Record<number, number>; over: boolean; grids: number[] }
+interface Layout { fit: number; pages: number[][]; grown: Record<number, number>; over: boolean; tall: boolean; grids: number[] }
 const FITS = [0, 1, 2, 3];
 const MAX_GROW_MM = 30;   // lines and frames may get this much more room; `growBy` is the share of its own height a part may grow
 
@@ -138,7 +138,7 @@ export function Paged({ units, max, sheetClass, attrs, head, foot, onPages, labe
         const each = Math.min((spare - mm) / growers.length, MAX_GROW_MM * mm);
         for (const i of growers) grown[i] = Math.floor(height[i] + Math.min(each, height[i] * (units[i].growBy ?? 1)));
       });
-      best = { fit, pages, grown, grids, over: over || (max != null && pages.length > max) };
+      best = { fit, pages, grown, grids, tall: over, over: over || (max != null && pages.length > max) };
       if (!natural || pages.length < natural.pages.length) natural = best;
       if (!best.over) break;
       if (max == null && fit === 0) break;      // no limit: natural size, as many pages as it takes
@@ -164,7 +164,7 @@ export function Paged({ units, max, sheetClass, attrs, head, foot, onPages, labe
 
   const sheetProps = { className: cn('st-sheet sg-sheet', sheetClass), lang: 'sv', ...attrs };
   return (
-    <div className="sg-paper" id={id} data-pages={total || undefined} data-max={max} data-fit={layout?.fit} data-over={layout?.over ? '1' : undefined}>
+    <div className="sg-paper" id={id} data-pages={total || undefined} data-max={max} data-fit={layout?.fit} data-over={layout?.over ? '1' : undefined} data-tall={layout?.tall ? '1' : undefined}>
       <div className="sg-measure" ref={measure} aria-hidden="true">
         <article {...sheetProps}>{head(0)}<div className="sg-body" />{foot(0, 1)}</article>
         <article {...sheetProps}>{head(1)}<div className="sg-body" />{foot(1, 2)}</article>

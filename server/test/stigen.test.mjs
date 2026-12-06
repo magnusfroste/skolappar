@@ -380,6 +380,43 @@ describe('Stigen: figures', () => {
   });
 });
 
+describe('Stigen: tasks the way the authors write them', () => {
+  const tasks = (lines, subject = 'SV') => renderSheet({ parts: [{ kind: 'block', name: 'uppgifter', title: '', lines }] }, { id: 'X', subject }).parts.map((p) => p.html).join('\n');
+
+  test('two underscores are the letters missing in a word, three a word; neither becomes bold', () => {
+    assert.equal(inline('a) __u b) ett ___ ord'), 'a) <span class="sg-blank sg-blank-short"></span>u b) ett <span class="sg-blank"></span> ord');
+    const html = tasks(['1. Skriv sj eller sk: a) __u b) __ina c) __ö', '   svar: a) sj b) sj c) sj']);
+    assert.doesNotMatch(html, /<strong>|__|sg-lines|st-word-answer/, 'the blanks are where the pupil writes');
+  });
+
+  test('parts a), b) … stand in columns with a line each, sentences one under the other', () => {
+    const grid = tasks(['1. Stat (S) eller kommun (K)? a) grundskolan b) polisen c) sophämtningen d) försvaret', '   svar: a) K b) S c) K d) S']);
+    assert.match(grid, /<p>Stat \(S\) eller kommun \(K\)\?<\/p><ul class="sg-subs sg-subs-grid" style="--sg-col:\d+mm"><li><b>a\)<\/b> <span>grundskolan<\/span><span class="sg-sub-line"><\/span><\/li>/);
+    assert.equal((grid.match(/sg-sub-line/g) || []).length, 4);
+    assert.doesNotMatch(grid, /st-word-answer/, 'no single "Svar:" for four answers');
+    const lines = tasks(['1. Sant eller falskt? a) Grundlagar är lättare att ändra än andra lagar. b) Alla får läsa myndigheters handlingar.', '   svar: a) falskt b) sant']);
+    assert.match(lines, /class="sg-subs sg-subs-lines"/);
+    const open = tasks(['1. Förklara: a) varför det regnar b) varför det snöar', '   rader: 3', '   svar: (exempel) x']);
+    assert.match(open, /sg-lines" data-n="3"/, 'lines asked for stay');
+    assert.equal(tasks(['1. Vad är (a) ett ord?', '   svar: x']).includes('sg-subs'), false, 'one letter is not a list');
+  });
+
+  test('a matching task: the lettered column with lines, the numbered column beside it', () => {
+    const html = tasks(['1. Para ihop: a) talmannen b) JO. 1) leder riksdagen 2) tar emot klagomål', '   svar: a1, b2']);
+    assert.match(html, /<div class="sg-match"><div><ul class="sg-subs sg-subs-lines"><li><b>a\)<\/b> <span>talmannen<\/span><span class="sg-sub-line"><\/span><\/li><li><b>b\)<\/b> <span>JO\.<\/span>/);
+    assert.match(html, /<li><b>2\)<\/b> <span>tar emot klagomål<\/span><\/li><\/ul><\/div><\/div>/);
+    const headed = tasks(['1. Para ihop. Regler: A) Bälte. B) Fart. Fysik: 1) tröghet, 2) friktion', '   svar: A1 B2']);
+    assert.match(headed, /<b>A\)<\/b>.*<p class="sg-match-head">Fysik:<\/p>.*<b>1\)<\/b> <span>tröghet<\/span>/);
+  });
+
+  test('two short tasks share a row; a quote of the sheet is not the curriculum\'s', () => {
+    const html = tasks(['1. 3 + 4', '   svar: 7', '   kontroll: 3+4', '2. 5 + 2', '   svar: 7', '   kontroll: 5+2', '3. Förklara hur du tänkte när du räknade.', '   svar: (exempel) x'], 'MA');
+    assert.equal((html.match(/class="sg-pair"/g) || []).length, 1);
+    const quote = renderSheet({ parts: [{ kind: 'prose', text: '> En rad ur en dikt.' }] }, { id: 'X', subject: 'SV' }).parts[0].html;
+    assert.match(quote, /<blockquote class="sg-quote">/);
+  });
+});
+
 describe('Stigen: every written sheet', () => {
   const ids = stigen.sheetIds();
   test('renders: pupil\'s parts and answer parts, known blocks only, safe figures, every answer on the answer page', () => {
@@ -395,7 +432,7 @@ describe('Stigen: every written sheet', () => {
       for (const p of [...pupil, ...key]) {
         assert.ok(balanced(p.html), `${id}: ${p.block} is well-formed`);
         assert.doesNotMatch(p.html, /<script|javascript:|\son[a-z]+\s*=|<iframe|<object|<embed|<link|<meta|<style/i, `${id}: ${p.block}`);
-        for (const [, src] of p.html.matchAll(/(?:href|src)="([^"]*)"/g)) assert.ok(src.startsWith('/stigen/') || (p.block !== 'figur' && /^(https?:|mailto:|#|\/)/.test(src)), `${id}: ${src}`);
+        for (const [, src] of p.html.matchAll(/(?:href|src)="([^"]*)"/g)) assert.ok(src.startsWith('/stigen/') || (p.block === 'figur' ? src.startsWith(`#${id}-f`) : /^(https?:|mailto:|#|\/)/.test(src)), `${id}: ${src}`);
       }
       const pupilHtml = pupil.map((p) => p.html).join('\n');
       assert.doesNotMatch(pupilHtml, /sg-key|st-teacher|st-typical/, `${id}: no answers on the pupil's page`);

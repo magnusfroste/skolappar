@@ -17,7 +17,10 @@ export const KNOWN_BLOCKS = ['fakta', 'exempel', 'begrepp', 'figur', 'uppgifter'
 const mapText = (html, fn) => html.split(/(<[^>]+>)/).map((x, i) => (i % 2 ? x : fn(x))).join('');
 // 3/4 as a stacked fraction (maths sheets): digits/digits that are not part of a longer number or a date
 const stack = (text) => text.replace(/(^|[^\d/,.\wåäöÅÄÖ])(\d{1,3})\/(\d{1,3})(?![\d/]|[,.]\d)/g, '$1<span class="st-frac"><span>$2</span><span>$3</span></span>');
-const blanks = (text) => text.replace(/_{3,}/g, '<span class="sg-blank"></span>');
+// ___ a word to write in; __ (two) the letters missing in a word ("__ärna"), a shorter blank
+const BLANK = /_{2,}/;
+const blanks = (text) => text.replace(/_{3,}/g, '<span class="sg-blank"></span>').replace(/_{2}/g, '<span class="sg-blank sg-blank-short"></span>')
+  .replace(/\u0001/g, '<span class="sg-blank"></span>').replace(/\u0002/g, '<span class="sg-blank sg-blank-short"></span>');
 
 /** Text on one line: **bold**, *italic*, ___ a blank to write in; fractions stacked when `math`. */
 export function inline(text, { math = false } = {}) {
@@ -28,8 +31,10 @@ export function inline(text, { math = false } = {}) {
 
 /** Markdown of a sheet (prose, a fact box, an example): the site's converter, plus tick boxes, blanks and fractions. */
 function markdown(md, { math = false } = {}) {
-  const src = String(md || '').replace(/^(\s*[-*+]\s+)\[ \]\s*/gm, '$1☐ ');
-  const html = markdownToHtml(src, { headingOffset: 0 });
+  // blanks first, or the converter takes "__a b __" for bold
+  const src = String(md || '').replace(/^(\s*[-*+]\s+)\[ \]\s*/gm, '$1☐ ').replace(/_{3,}/g, '\u0001').replace(/_{2}/g, '\u0002');
+  // a quote of the sheet's own is marked as such: a bare <blockquote> on the site holds the curriculum's words
+  const html = markdownToHtml(src, { headingOffset: 0 }).replace(/<blockquote>/g, '<blockquote class="sg-quote">');
   return mapText(html, (t) => { const b = blanks(t).replace(/☐ ?/g, '<span class="sg-check"></span>'); return math ? stack(b) : b; });
 }
 
@@ -37,8 +42,8 @@ const tag = (text, soft = false) => `<span class="st-stage-tag${soft ? ' st-tag-
 // lines to write on: `n` of them, and a few spare ones that only show when the page has room left for the part
 const SPARE_LINES = 4;
 // a task this short (characters of its text; fewer in the large type of the youngest) can stand beside another one
-const PAIR_MAX = 32;
-const PAIR_MAX_YOUNG = 22;
+const PAIR_MAX = 36;
+const PAIR_MAX_YOUNG = 28;
 const PAIR_MAX_OPTIONS = 26;
 const lines = (n) => `<div class="sg-lines" data-n="${n}" style="--n:${n}"><div class="sg-lines-in">${'<span></span>'.repeat(n + SPARE_LINES)}</div></div>`;
 const answerLine = (w = 34) => `<div class="st-word-answer">Svar: <span class="st-answer"><span class="st-line" style="width:${w}mm"></span></span></div>`;
@@ -50,7 +55,7 @@ function answerArea(t, { young }) {
     const options = t.val.split('|').map((o) => o.trim()).filter(Boolean);
     return `<ul class="sg-val">${options.map((o) => `<li><span class="sg-ring"></span><span>${inline(o)}</span></li>`).join('')}</ul>`;
   }
-  if (/_{3,}/.test(t.text)) return '';
+  if (BLANK.test(t.text)) return '';
   const draws = /\b(rita|måla|skissa|teckna|färglägg|draw)\b/i.test(t.text);
   if (t.rader !== undefined) {
     const n = Math.max(0, Math.min(12, Number.parseInt(t.rader, 10) || 0));
@@ -61,6 +66,54 @@ function answerArea(t, { young }) {
   const svar = String(t.svar || '').replace(/^\(exempel\)\s*/i, '');
   if (t.kontroll !== undefined || svar.length <= 18) return answerLine(young ? 44 : 38);
   return lines(svar.length <= 70 ? 1 : 2);
+}
+
+/**
+ * A task's parts named in its text – "Skriv sj eller sk: a) __u b) __ina c) __ö" – as { head, items, pairs }, when
+ * the letters run a), b), c) … from a (or A), B) …); otherwise null. A list numbered 1), 2) … after the last part
+ * ("Para ihop: a) … d) … 1) … 4) …") is the other column of a matching task: `pairs`.
+ */
+function subParts(text) {
+  const marks = [...String(text).matchAll(/(^|\s)\(?([a-hA-H])\)\s/g)];
+  const run = [];
+  const lower = (c) => c === c.toLowerCase();
+  for (const m of marks) if (m[2].toLowerCase().charCodeAt(0) - 97 === run.length && (!run.length || lower(m[2]) === lower(run[0][2]))) run.push(m);
+  if (run.length < 2) return null;
+  const at = (m) => m.index + m[1].length;
+  const items = run.map((m, i) => text.slice(at(m) + m[0].length - m[1].length, i + 1 < run.length ? at(run[i + 1]) : undefined).trim());
+  let pairs = null;
+  const last = items.at(-1);
+  const nums = [...last.matchAll(/(^|\s)([1-9])\)\s/g)];
+  const numRun = [];
+  for (const m of nums) if (Number(m[2]) === numRun.length + 1) numRun.push(m);
+  if (numRun.length >= 2) {
+    const nAt = (m) => m.index + m[1].length;
+    const lead = last.slice(0, nAt(numRun[0])).trim();
+    pairs = { head: '', items: numRun.map((m, i) => last.slice(nAt(m) + m[0].length - m[1].length, i + 1 < numRun.length ? nAt(numRun[i + 1]) : undefined).trim().replace(/[,;]$/, '')) };
+    // "d) religionsfrihet. Fysik: 1) …": what stands between the last part and the numbers heads the second column
+    const split = /^(.*?[.:!?])\s+(.+)$/.exec(lead);
+    items[items.length - 1] = (split ? split[1] : lead).replace(/[,;]$/, '');
+    if (split) pairs.head = split[2];
+  }
+  return { head: text.slice(0, at(run[0])).trim(), items: items.map((x) => x.replace(/[,;]$/, '')), upper: run[0][2] !== run[0][2].toLowerCase(), pairs };
+}
+
+/** The text of a task; its parts a), b) … side by side when they are short, one under the other when they are sentences. */
+function taskText(text, { math, write = false }) {
+  const sub = subParts(text);
+  if (!sub) return `<p>${inline(text, { math })}</p>`;
+  const name = (i) => (sub.upper ? String.fromCharCode(65 + i) : String.fromCharCode(97 + i));
+  const longest = Math.max(...sub.items.map((x) => x.replace(/_+/g, '___').length));
+  const long = longest > 34 || (!write && sub.items.join(' ').length > 90 && longest > 22);
+  // short parts stand in columns as wide as the longest needs (about 2 mm a letter, more with a line to write on)
+  const col = Math.min(85, Math.round(longest * 2.1 + 8 + (write ? 16 : 0)));
+  const cls = long ? ' sg-subs-lines' : (write || sub.items.length >= 4 ? ' sg-subs-grid' : '');
+  const list = (items, names, extra, lines) => `<ul class="sg-subs${extra}"${extra.includes('grid') ? ` style="--sg-col:${col}mm"` : ''}>${items.map((x, i) => `<li><b>${names(i)})</b> <span>${inline(x, { math })}</span>${lines && !BLANK.test(x) ? '<span class="sg-sub-line"></span>' : ''}</li>`).join('')}</ul>`;
+  if (sub.pairs) {
+    // matching: a short line after each lettered part for the number that belongs to it
+    return `${sub.head ? `<p>${inline(sub.head, { math })}</p>` : ''}<div class="sg-match"><div>${list(sub.items, name, ' sg-subs-lines', write)}</div><div>${sub.pairs.head ? `<p class="sg-match-head">${inline(sub.pairs.head, { math })}</p>` : ''}${list(sub.pairs.items, (i) => String(i + 1), ' sg-subs-lines', false)}</div></div>`;
+  }
+  return `${sub.head ? `<p>${inline(sub.head, { math })}</p>` : ''}${list(sub.items, name, cls, write)}`;
 }
 
 /** `key: value` fields as an object of lists (a key may come back). */
@@ -140,11 +193,16 @@ export function renderSheet(sheet, ctx) {
         const head = `<h3 class="sg-tasks-head">${tag(title || 'Uppgifter')}</h3>`;
         // two short tasks share a row, the way a workbook sets them: half the paper for twice the tasks
         const made = tasks.map((t) => {
-          const area = answerArea(t, { young });
-          const short = area.startsWith('<div class="st-word-answer"');
+          const sub = Boolean(subParts(t.text));
+          let area = answerArea(t, { young });
+          // parts with one short answer each: a line after every part instead of one "Svar:" for them all
+          const keyParts = subParts(String(t.svar || ''));
+          const each = sub && !t.rader && (area.startsWith('<div class="st-word-answer"') || (keyParts && keyParts.items.every((x) => x.length <= 18)));
+          if (each) area = '';
+          const short = !sub && area.startsWith('<div class="st-word-answer"');
           const options = t.val ? t.val.replace(/\s*\|\s*/g, ' ') : '';
-          const half = String(t.text).length <= (young ? PAIR_MAX_YOUNG : PAIR_MAX) && (short || (Boolean(t.val) && options.length <= PAIR_MAX_OPTIONS));
-          const row = (inPair) => `<div class="sg-task${short ? ' sg-task-short' : ''}"><span class="st-num">${t.n}</span><div class="sg-task-body"><p>${inline(t.text, { math })}</p>${inPair && short ? '<span class="sg-fill"></span>' : area}</div></div>`;
+          const half = !sub && String(t.text).length <= (young ? PAIR_MAX_YOUNG : PAIR_MAX) && (short || (Boolean(t.val) && options.length <= PAIR_MAX_OPTIONS));
+          const row = (inPair) => `<div class="sg-task${short ? ' sg-task-short' : ''}"><span class="st-num">${t.n}</span><div class="sg-task-body">${taskText(t.text, { math, write: each })}${inPair && short ? '<span class="sg-fill"></span>' : area}</div></div>`;
           return { area, half, row };
         });
         for (let i = 0; i < made.length; i++) {

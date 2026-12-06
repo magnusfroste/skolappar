@@ -7,14 +7,16 @@
 //   BASE=http://127.0.0.1:8080 node scripts/stigen-sweep.mjs (or against a site that is already running)
 //
 // It needs Playwright (not a dependency of the site): `npm i --no-save playwright`, or point PLAYWRIGHT at a
-// node_modules folder that has it. ONLY=BI-5-02-01,MA-4-03 (sheet or unit ids), SHOTS=/a/folder (screenshots
+// node_modules folder that has it. ONLY=BI-5-02-01,MA-4-03,SV (sheet, unit or subject ids), SHOTS=/a/folder (screenshots
 // of the pages at a phone and a laptop, and PDFs of the example sheets and booklets, to look at).
 //
 // A sheet fails when
 //  - the page reports an error, or the sheet never gets laid out,
-//  - it needs more pages than its `sidor` says, or one part is taller than a page (data-over),
+//  - one part is taller than a page (data-tall),
 //  - anything is drawn outside its A4 page, or sticks out of its own part sideways,
 //  - a generated block has no tasks, or its tasks and its key do not have the same letters.
+// A sheet whose content needs more pages than its `sidor` is not a fault of the page: it prints on the pages it
+// needs, at full size, and is listed (LONG lines; LONGER=/a/file.tsv writes the list) – the authors' work list.
 // A booklet fails when its page numbers do not run 1…n without a gap, when the printed PDF does not have
 // those n pages, or when the teacher's part does not print on its own.
 import { createRequire } from 'node:module';
@@ -61,7 +63,7 @@ const measure = () => {
     const problems = [];
     const pages = [...paper.querySelectorAll('.sg-pages .st-sheet')];
     if (!paper.dataset.pages) problems.push('never laid out');
-    if (paper.dataset.over) problems.push(`needs ${pages.length} pages, may take ${paper.dataset.max || 'one page per part'}`);
+    if (paper.dataset.tall) problems.push('one part is taller than a page');
     pages.forEach((s, p) => {
       const box = s.getBoundingClientRect();
       const k = box.width / 793.7;   // the preview's scale
@@ -70,6 +72,7 @@ const measure = () => {
       if (body && body.scrollHeight > body.clientHeight + 1) problems.push(`page ${p + 1}: ${mm((body.scrollHeight - body.clientHeight) * k)} mm too much`);
       if (s.scrollHeight > s.clientHeight + 1) problems.push(`page ${p + 1}: taller than A4`);
       for (const e of s.querySelectorAll('*')) {
+        if (e.closest('.sg-lines-in')) continue;   // spare lines wait above their part, clipped by it
         const b = e.getBoundingClientRect();
         if (!b.width || !b.height) continue;
         if (b.bottom > box.bottom + 1 || b.right > box.right + 1 || b.left < box.left - 1 || b.top < box.top - 1) { problems.push(`page ${p + 1}: outside the page: ${e.tagName.toLowerCase()}.${String(e.className?.baseVal ?? e.className).split(' ')[0]}`); break; }
@@ -105,6 +108,7 @@ export async function sweep({ base: givenBase = process.env.BASE, only = process
   const stigen = loadStigen({ curriculum: loadCurriculum(), log: quiet });
   const wanted = (id) => !only || only.some((o) => id === o || id.startsWith(`${o}-`));
   const failures = []; const notes = [];
+  const longer = new Map();   // sheets whose content needs more pages than their `sidor`: printed on more, listed
   const fail = (where, what) => { failures.push(`${where}: ${what}`); };
   try {
     const context = await browser.newContext({ viewport: { width: 1366, height: 900 } });
@@ -134,7 +138,7 @@ export async function sweep({ base: givenBase = process.env.BASE, only = process
       if (!papers.length) fail(where, 'no paper on the page');
       for (const p of papers) {
         for (const x of p.problems) fail(`${where} ${p.id}`, x);
-        if (limit && p.max && p.pages > p.max) fail(`${where} ${p.id}`, `${p.pages} pages, the sheet says ${p.max}`);
+        if (limit && p.max && p.pages > p.max) longer.set(p.id.replace(/^(blad|facit)-/, ''), { pages: p.pages, sidor: p.max });
         if (p.missing) fail(`${where} ${p.id}`, 'a generator block names a template Bladverket does not have');
         if (p.fit >= 2) notes.push(`${where} ${p.id}: drawn ${p.fit} steps smaller to fit`);
       }
@@ -177,7 +181,7 @@ export async function sweep({ base: givenBase = process.env.BASE, only = process
     const keep = (unitId) => sample.some((id) => id.startsWith(`${unitId}-`));
 
     // ---------- every unit's booklet ----------
-    const unitIds = stigen.unitIds().filter((u) => !only || only.includes(u) || only.some((o) => o.startsWith(`${u}-`)));
+    const unitIds = stigen.unitIds().filter((u) => !only || only.some((o) => o === u || o.startsWith(`${u}-`) || u.startsWith(`${o}-`)));
     let booklets = 0;
     for (const id of unitIds) {
       const written = stigen.unit(id).blad.filter((b) => b.written);
@@ -237,7 +241,7 @@ export async function sweep({ base: givenBase = process.env.BASE, only = process
         await p.close();
       }
     }
-    return { sheets: done, booklets, failures, notes };
+    return { sheets: done, booklets, failures, notes, longer: [...longer].map(([id, x]) => ({ id, ...x })) };
   } finally {
     await browser.close();
     await site.stop();
@@ -249,6 +253,8 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
   if (r.skipped) { console.error(`stigen-sweep: not run – ${r.skipped}`); process.exit(2); }
   for (const n of r.notes) console.log(`note  ${n}`);
   for (const f of r.failures) console.log(`FAIL  ${f}`);
-  console.log(`${r.sheets} sheets and ${r.booklets} booklets swept: ${r.failures.length ? `${r.failures.length} failures` : 'all hold their pages'}`);
+  for (const l of r.longer) console.log(`LONG  ${l.id}: ${l.pages} pages, the sheet says ${l.sidor}`);
+  if (process.env.LONGER) writeFileSync(process.env.LONGER, r.longer.map((l) => `${l.id}\t${l.pages}\t${l.sidor}`).join('\n') + '\n');
+  console.log(`${r.sheets} sheets and ${r.booklets} booklets swept: ${r.failures.length ? `${r.failures.length} failures` : 'no layout faults'}; ${r.longer.length} sheets need more pages than their sidor`);
   process.exit(r.failures.length ? 1 : 0);
 }

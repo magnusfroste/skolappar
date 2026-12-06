@@ -186,6 +186,9 @@ export function loadStigen({ curriculum, dir = defaultDir, siteUrl = 'https://ww
     return out.sort((a, b) => GRADES.indexOf(a.ak) - GRADES.indexOf(b.ak) || a.id.localeCompare(b.id)).map(unitLine);
   }
 
+  // figures still to draw, read from the file without rendering the sheet (the same test renderSheet makes)
+  const ritaCount = (b) => (b.written ? b.parsed.parts.filter((p) => p.kind === 'block' && p.name === 'figur' && /^rita:\s*\S/.test(p.lines.join('\n').trim())).length : 0);
+
   const rendered = new Map();
   /** A written sheet as parts of a page (cached: the files do not change while the server runs). */
   function render(sheet) {
@@ -213,14 +216,22 @@ export function loadStigen({ curriculum, dir = defaultDir, siteUrl = 'https://ww
         ...c, ...tally(c), mal: goals.length,
         mal_utan_blad: goals.filter(({ g, u }) => !taught(g, u, false)).length,
         mal_utan_skrivet_blad: goals.filter(({ g, u }) => !taught(g, u, true)).length,
-        rita: all.filter((b) => b.written).reduce((n, b) => n + render(b).figures.filter((f) => f.rita).length, 0),
+        rita: all.reduce((n, b) => n + ritaCount(b), 0),
       });
     }
     return rows;
   }
+  // the numbers do not change while the server runs: counted once, when first asked for
+  let rowsOnce = null;
+  const coverageRowsOnce = () => (rowsOnce ||= coverageRows());
+  let coverageOnce = null;
 
   function coveragePage() {
-    const rows = coverageRows();
+    return (coverageOnce ||= coverageModel());
+  }
+
+  function coverageModel() {
+    const rows = coverageRowsOnce();
     const sum = rows.reduce((a, r) => { for (const k of ['enheter', 'planerad', 'utkast', 'granskad', 'utprovad', 'totalt', 'skrivna', 'granskade', 'utprovade', 'mal', 'mal_utan_blad', 'mal_utan_skrivet_blad', 'rita']) a[k] = (a[k] || 0) + r[k]; return a; }, {});
     const written = [...sheets.values()].filter((b) => b.written);
     const goalsWithout = [];
@@ -269,7 +280,7 @@ export function loadStigen({ curriculum, dir = defaultDir, siteUrl = 'https://ww
   // ---------- the pages ----------
 
   function overviewPage() {
-    const rows = coverageRows();
+    const rows = coverageRowsOnce();
     const total = rows.reduce((a, r) => ({ totalt: a.totalt + r.totalt, skrivna: a.skrivna + r.skrivna, granskade: a.granskade + r.granskade, enheter: a.enheter + r.enheter }), { totalt: 0, skrivna: 0, granskade: 0, enheter: 0 });
     return {
       kind: 'overview', status: 200, path: STIGEN_BASE,
