@@ -39,7 +39,7 @@ interface Nav { grades: { ak: string; namn: string; path: string | null; current
 interface Neighbour { id: string; titel: string; path: string; typ_namn?: string; planned_between?: number; same_unit?: boolean }
 
 export interface OverviewModel extends Base {
-  kind: 'overview'; aim: string; kotten: string; draft: string; paper: string;
+  kind: 'overview'; aim: string; kotten: string; feedback: { text: string; label: string; href: string }; draft: string; paper: string;
   grades: { ak: string; namn: string; long: string }[];
   totals: { totalt: number; skrivna: number; granskade: number; enheter: number };
   subjects: (SubjectRef & { planned: boolean; cells: ({ ak: string; path: string | null; enheter: number; veckor: number; totalt: number; skrivna: number; granskade: number } | null)[] })[];

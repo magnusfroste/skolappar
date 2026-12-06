@@ -87,10 +87,14 @@ function Overview({ m }: { m: OverviewModel }) {
       <p className="mt-4 text-[0.95rem] leading-relaxed text-muted-foreground">
         {m.aim}{' '}
         {m.totals.totalt > 0 && m.totals.skrivna === m.totals.totalt
-          ? <>Just nu: <b className="text-foreground">{m.totals.totalt}</b> blad i {areas(m.totals.enheter)}, varav {m.totals.granskade} granskade av en lärare.{' '}</>
+          ? <>Just nu: <b className="text-foreground">{m.totals.totalt}</b> blad i {areas(m.totals.enheter)}.{' '}</>
           : <>Just nu: <b className="text-foreground">{m.totals.skrivna}</b> av {m.totals.totalt} planerade blad är skrivna, i {areas(m.totals.enheter)}.{' '}</>}
         <Link to={m.coverage.path} className="font-semibold text-primary underline underline-offset-4">{m.coverage.label}</Link>
       </p>
+      <p className="mt-2 text-[0.95rem] leading-relaxed text-muted-foreground" data-feedback>
+        {m.feedback.text}{' '}
+        <a href={m.feedback.href} className="font-semibold text-primary underline underline-offset-4">{m.feedback.label}</a>
+</p>
 
       {/* from a tablet: one row per subject, one column per year */}
       <div className="mt-8 hidden overflow-hidden rounded-2xl border border-border bg-card shadow-sm md:block">

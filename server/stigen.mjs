@@ -308,8 +308,9 @@ export function loadStigen({ curriculum, dir = defaultDir, siteUrl = 'https://ww
       h1: 'Stigen',
       lead: 'En studieplan från förskoleklass till årskurs 9 i varje ämne: arbetsområden i ordning, med mål och milstolpar – och arbetsblad att skriva ut som leder till målen. Teori, övningar, laborationer och diagnoser, med facit på egen sida.',
       aim: total.totalt > 0 && total.skrivna === total.totalt
-        ? 'Målet är att en elev ska kunna gå hela vägen från F till 9 med bladen. Nu är alla planerade blad skrivna – nästa steg är att lärare granskar dem och att klasser provar dem.'
+        ? 'Målet är att en elev ska kunna gå hela vägen från F till 9 med bladen – och nu finns blad för hela vägen.'
         : 'Målet är att en elev ska kunna gå hela vägen från F till 9 med bladen. Dit är det en bit kvar.',
+      feedback: { text: 'Ser du något som kan bli bättre? Lämna gärna synpunkter, så rättar vi och blir bättre – tillsammans.', label: 'Skriv till oss', href: `mailto:info@skolappar.org?subject=${encodeURIComponent('Synpunkter på Stigen')}` },
       kotten: 'Från skärm till pärm! I apparna tränar du, med penna och papper visar du vad du kan. Det ena utesluter inte det andra.',
       draft: 'Blad märkta Utkast är skrivna men inte granskade av en lärare än. Läs dem med den blicken – och rapportera gärna fel.',
       paper: 'Ingen inloggning, och ingenting sparas om någon elev. Vad eleven kan bockar hen av på papperet: i rutan vid varje mål och i checklistan på häftets framsida.',
@@ -628,7 +629,7 @@ const counts = (c) => `${c.skrivna} av ${c.totalt} blad skrivna${c.granskade ? `
 export function stigenHtml(m) {
   let out = `<h1>${esc(m.h1)}</h1><p>${esc(m.lead)}</p>`;
   if (m.kind === 'overview') {
-    out += `<p>${esc(m.kotten)}</p><p>${esc(m.aim)} ${link(m.coverage.path, m.coverage.label)}</p><p>${esc(m.draft)}</p><p>${esc(m.paper)}</p>`;
+    out += `<p>${esc(m.kotten)}</p><p>${esc(m.aim)} ${link(m.coverage.path, m.coverage.label)}</p><p>${esc(m.feedback.text)} <a href="${esc(m.feedback.href)}">${esc(m.feedback.label)}</a></p><p>${esc(m.draft)}</p><p>${esc(m.paper)}</p>`;
     out += m.subjects.map((s) => `<h2>${link(s.planned ? s.path : null, s.namn)}</h2><p>${s.cells.filter(Boolean).map((c) => (c.path ? `${link(c.path, c.ak === 'F' ? 'Förskoleklass' : `Åk ${c.ak}`)} (${c.enheter} enheter, ${c.skrivna} av ${c.totalt} blad skrivna)` : `${c.ak === 'F' ? 'Förskoleklass' : `Åk ${c.ak}`} (ingen plan än)`)).join(' · ')}</p>`).join('');
   } else if (m.kind === 'subject') {
     if (m.ide) out += `<p>${esc(m.ide)}</p>`;
