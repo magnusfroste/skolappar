@@ -37,22 +37,22 @@
             "Berg och kuster har alltid sett ut som i dag."
           ],
           "blad": [
-            { "id": "GE-7-01-01", "typ": "teori", "titel": "Jordens inre – varför rör sig plattorna?", "mal": ["GE-7-01.1"], "status": "planerad" },
-            { "id": "GE-7-01-02", "typ": "ovning", "titel": "Jordens skal och plattor", "mal": ["GE-7-01.1"], "status": "planerad" },
-            { "id": "GE-7-01-03", "typ": "teori", "titel": "Tre sorters plattgränser", "mal": ["GE-7-01.2"], "status": "planerad" },
-            { "id": "GE-7-01-04", "typ": "ovning", "titel": "Plattgränser på kartan", "mal": ["GE-7-01.2"], "status": "planerad" },
-            { "id": "GE-7-01-05", "typ": "teori", "titel": "Jordbävningar och tsunamier", "mal": ["GE-7-01.3"], "status": "planerad" },
-            { "id": "GE-7-01-06", "typ": "teori", "titel": "Vulkaner och bergskedjor", "mal": ["GE-7-01.3"], "status": "planerad" },
-            { "id": "GE-7-01-07", "typ": "ovning", "titel": "När jorden skakar och sprutar", "mal": ["GE-7-01.3"], "status": "planerad" },
-            { "id": "GE-7-01-08", "typ": "teori", "titel": "Vittring och erosion – krafterna utifrån", "mal": ["GE-7-01.4"], "status": "planerad" },
-            { "id": "GE-7-01-09", "typ": "teori", "titel": "Isen som formade Sverige", "mal": ["GE-7-01.4"], "status": "planerad" },
-            { "id": "GE-7-01-10", "typ": "ovning", "titel": "Spår i landskapet", "mal": ["GE-7-01.4"], "status": "planerad" },
-            { "id": "GE-7-01-11", "typ": "laboration", "titel": "Vatten som gräver – erosion i liten skala", "mal": ["GE-7-01.4"], "status": "planerad" },
-            { "id": "GE-7-01-12", "typ": "skriv", "titel": "Förklara ett landskap: orsak och konsekvens", "mal": ["GE-7-01.2", "GE-7-01.3", "GE-7-01.4"], "status": "planerad" },
-            { "id": "GE-7-01-13", "typ": "sammanfattning", "titel": "Sammanfattning: jordens krafter", "mal": ["GE-7-01.1", "GE-7-01.2", "GE-7-01.3", "GE-7-01.4"], "status": "planerad" },
-            { "id": "GE-7-01-14", "typ": "diagnos", "titel": "Diagnos: jordens krafter", "mal": ["GE-7-01.1", "GE-7-01.2", "GE-7-01.3", "GE-7-01.4"], "status": "planerad" },
-            { "id": "GE-7-01-15", "typ": "repetition", "titel": "En gång till: plattor, skalv och erosion", "mal": ["GE-7-01.1", "GE-7-01.2", "GE-7-01.3", "GE-7-01.4"], "status": "planerad" },
-            { "id": "GE-7-01-16", "typ": "utmaning", "titel": "Mysteriet med ön som steg ur havet", "mal": ["GE-7-01.1", "GE-7-01.2", "GE-7-01.3", "GE-7-01.4"], "status": "planerad" }
+            { "id": "GE-7-01-01", "typ": "teori", "titel": "Jordens inre – varför rör sig plattorna?", "mal": ["GE-7-01.1"], "status": "utkast" },
+            { "id": "GE-7-01-02", "typ": "ovning", "titel": "Jordens skal och plattor", "mal": ["GE-7-01.1"], "status": "utkast" },
+            { "id": "GE-7-01-03", "typ": "teori", "titel": "Tre sorters plattgränser", "mal": ["GE-7-01.2"], "status": "utkast" },
+            { "id": "GE-7-01-04", "typ": "ovning", "titel": "Plattgränser på kartan", "mal": ["GE-7-01.2"], "status": "utkast" },
+            { "id": "GE-7-01-05", "typ": "teori", "titel": "Jordbävningar och tsunamier", "mal": ["GE-7-01.3"], "status": "utkast" },
+            { "id": "GE-7-01-06", "typ": "teori", "titel": "Vulkaner och bergskedjor", "mal": ["GE-7-01.3"], "status": "utkast" },
+            { "id": "GE-7-01-07", "typ": "ovning", "titel": "När jorden skakar och sprutar", "mal": ["GE-7-01.3"], "status": "utkast" },
+            { "id": "GE-7-01-08", "typ": "teori", "titel": "Vittring och erosion – krafterna utifrån", "mal": ["GE-7-01.4"], "status": "utkast" },
+            { "id": "GE-7-01-09", "typ": "teori", "titel": "Isen som formade Sverige", "mal": ["GE-7-01.4"], "status": "utkast" },
+            { "id": "GE-7-01-10", "typ": "ovning", "titel": "Spår i landskapet", "mal": ["GE-7-01.4"], "status": "utkast" },
+            { "id": "GE-7-01-11", "typ": "laboration", "titel": "Vatten som gräver – erosion i liten skala", "mal": ["GE-7-01.4"], "status": "utkast" },
+            { "id": "GE-7-01-12", "typ": "skriv", "titel": "Förklara ett landskap: orsak och konsekvens", "mal": ["GE-7-01.2", "GE-7-01.3", "GE-7-01.4"], "status": "utkast" },
+            { "id": "GE-7-01-13", "typ": "sammanfattning", "titel": "Sammanfattning: jordens krafter", "mal": ["GE-7-01.1", "GE-7-01.2", "GE-7-01.3", "GE-7-01.4"], "status": "utkast" },
+            { "id": "GE-7-01-14", "typ": "diagnos", "titel": "Diagnos: jordens krafter", "mal": ["GE-7-01.1", "GE-7-01.2", "GE-7-01.3", "GE-7-01.4"], "status": "utkast" },
+            { "id": "GE-7-01-15", "typ": "repetition", "titel": "En gång till: plattor, skalv och erosion", "mal": ["GE-7-01.1", "GE-7-01.2", "GE-7-01.3", "GE-7-01.4"], "status": "utkast" },
+            { "id": "GE-7-01-16", "typ": "utmaning", "titel": "Mysteriet med ön som steg ur havet", "mal": ["GE-7-01.1", "GE-7-01.2", "GE-7-01.3", "GE-7-01.4"], "status": "utkast" }
           ]
         },
         {
