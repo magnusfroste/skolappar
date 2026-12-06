@@ -337,7 +337,7 @@ export function loadStigen({ curriculum, dir = defaultDir, siteUrl = 'https://ww
     if (!curriculum || !['3', '6', '9'].includes(ak)) return null;
     const all = curriculum.criteria(s.kod, { year: ak }) || [];
     const c = all.find((x) => x.step === 'E') || all.find((x) => !x.step);
-    const more = `/vad-ska-man-kunna/${s.slug}/ak-${ak}#bedoms`;
+    const more = { path: `/vad-ska-man-kunna/${s.slug}/ak-${ak}#bedoms`, label: `Allt om ${lc(s.namn)} i årskurs ${ak} i Vad ska man kunna?` };
     if (!c) return { year: ak, none: `Läroplanen har inga kriterier i ${lc(s.namn)} för slutet av årskurs ${ak}. Milstolparna här är våra egna steg.`, more };
     return {
       year: ak, heading: c.heading, text: c.text, ref: { label: c.ref.label, regulation: c.ref.regulation, version: c.ref.version }, more,

@@ -289,10 +289,14 @@ function Grade({ m }: { m: GradeModel }) {
           {m.milstolpar.length > 0 && <ul className="mt-3 list-disc space-y-1.5 pl-5 leading-relaxed">{m.milstolpar.map((t) => <li key={t}>{t}</li>)}</ul>}
           {m.criteria && (
             <div className="mt-5 border-t border-border pt-4">
-              <h3 className="font-heading text-lg font-bold">{m.criteria.heading}</h3>
-              <SourceLine refTo={m.criteria.ref} />
-              <Quoted className="mt-3 space-y-2.5 text-[0.95rem]">{m.criteria.text.map((t) => <p key={t}>{t}</p>)}</Quoted>
-              <Ours className="mt-3">{m.criteria.explanation}</Ours>
+              {m.criteria.text ? (
+                <>
+                  <h3 className="font-heading text-lg font-bold">{m.criteria.heading}</h3>
+                  {m.criteria.ref && <SourceLine refTo={m.criteria.ref} />}
+                  <Quoted className="mt-3 space-y-2.5 text-[0.95rem]">{m.criteria.text.map((t) => <p key={t}>{t}</p>)}</Quoted>
+                  {m.criteria.explanation && <Ours className="mt-3">{m.criteria.explanation}</Ours>}
+                </>
+              ) : m.criteria.none && <Ours>{m.criteria.none}</Ours>}
               {m.criteria.more && <Link to={m.criteria.more.path} className="mt-3 inline-flex items-center gap-1 text-sm font-semibold text-primary underline-offset-4 hover:underline">{m.criteria.more.label} <ArrowRight className="h-4 w-4" aria-hidden="true" /></Link>}
             </div>
           )}
@@ -430,13 +434,13 @@ function UnitPage({ m }: { m: UnitPageModel }) {
 
       <nav aria-label="Arbetsområdet före och efter" className="mt-10 grid gap-3 sm:grid-cols-2">
         {m.prev ? (
-          <Link to={m.prev.path} className="group flex items-center gap-3 rounded-2xl border border-border bg-card p-4 hover:border-primary/50">
+          <Link to={m.prev.path} className="group flex min-w-0 items-center gap-3 rounded-2xl border border-border bg-card p-4 hover:border-primary/50">
             <ArrowLeft className="h-5 w-5 flex-none text-primary" aria-hidden="true" />
             <span className="min-w-0"><span className="block text-xs font-bold uppercase tracking-wide text-muted-foreground">Före</span><span className="block truncate font-semibold group-hover:underline">{m.prev.titel}</span></span>
           </Link>
-        ) : <span />}
+        ) : <span className="hidden sm:block" />}
         {m.next && (
-          <Link to={m.next.path} className="group flex items-center justify-end gap-3 rounded-2xl border border-border bg-card p-4 text-right hover:border-primary/50">
+          <Link to={m.next.path} className="group flex min-w-0 items-center justify-end gap-3 rounded-2xl border border-border bg-card p-4 text-right hover:border-primary/50">
             <span className="min-w-0"><span className="block text-xs font-bold uppercase tracking-wide text-muted-foreground">Sedan</span><span className="block truncate font-semibold group-hover:underline">{m.next.titel}</span></span>
             <ArrowRight className="h-5 w-5 flex-none text-primary" aria-hidden="true" />
           </Link>

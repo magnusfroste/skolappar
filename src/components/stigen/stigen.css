@@ -92,7 +92,7 @@ article.st-sheet.sg-sheet[data-fit="3"] { --sg-fit: 0.85; --sg-linefit: 0.9; lin
 .sg-exempel { padding: 2.2mm 4mm 2.6mm; }
 .sg-exempel .sg-md { font-size: 0.96em; }
 .sg-diskutera { border-style: dashed; }
-.sg-begrepp dl { display: grid; grid-template-columns: max-content 1fr; gap: 0.8mm 4mm; border-top: 0.3mm solid var(--line); padding-top: 1.2mm; }
+.sg-begrepp dl { display: grid; grid-template-columns: fit-content(42%) minmax(0, 1fr); gap: 0.8mm 4mm; border-top: 0.3mm solid var(--line); padding-top: 1.2mm; }
 .sg-begrepp dl > div { display: contents; }
 .sg-begrepp dt { font-weight: 900; }
 
@@ -240,3 +240,9 @@ article.st-sheet.sg-sheet.sg-cover { padding: 16mm 16mm 8mm; gap: 6mm; }
 /* a list the author wrote under a task */
 .sg-task-list { list-style: disc; padding-left: 5.5mm; font-weight: 600; }
 .sg-task-list li + li { margin-top: 0.4mm; }
+/* a table of many columns (a map's squares, a year's months): smaller and closer, so it stays on the paper */
+.sg-sheet .sg-table-wide table { font-size: 0.8em; width: 100%; }
+.sg-sheet .sg-table-wide :is(th, td) { padding: 0.5mm 1mm; }
+.sg-sheet .sg-table-xwide table { font-size: 0.76em; }
+.sg-sheet .sg-table-xwide :is(th, td) { padding: 0.4mm 0.7mm; }
+.sg-prose table, .sg-md table { max-width: 100%; }

@@ -53,7 +53,7 @@ export interface SubjectModel extends Base {
 export interface GradeModel extends Base {
   kind: 'grade'; subject: SubjectRef; ak: string; ak_namn: string; curriculum: string;
   stage: { id: string; label: string; ref: Ref | null } | null; which: string; milstolpar: string[];
-  criteria: { heading: string; text: string[]; ref: Ref; explanation: string; more: { path: string; label: string } | null } | null;
+  criteria: { heading?: string; text?: string[]; ref?: Ref; explanation?: string; none?: string; year: string; more: { path: string; label: string } | null } | null;
   veckor: number; blad: Counts; units: UnitModel[]; laroplan_path: string | null;
   prev: { path: string; namn: string } | null; next: { path: string; namn: string } | null; nav: Nav;
 }

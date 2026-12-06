@@ -46,7 +46,10 @@ function markdown(md, { math = false } = {}) {
   // blanks first, or the converter takes "__a b __" for bold
   const src = keepLines(String(md || '').replace(/^(\s*[-*+]\s+)\[ \]\s*/gm, '$1☐ ').replace(/_{3,}/g, '\u0001').replace(/_{2}/g, '\u0002'));
   // a quote of the sheet's own is marked as such: a bare <blockquote> on the site holds the curriculum's words
-  const html = markdownToHtml(src, { headingOffset: 0 }).replace(/<blockquote>/g, '<blockquote class="sg-quote">').replace(/\u0003 ?/g, '<br>');
+  const html = markdownToHtml(src, { headingOffset: 0 }).replace(/<blockquote>/g, '<blockquote class="sg-quote">').replace(/\u0003 ?/g, '<br>')
+    // a table of many columns is set smaller (counted on its head row)
+    .replace(/<table><thead><tr>(.*?)<\/tr>/g, (m, row) => { const n = (row.match(/<th>/g) || []).length; return n > 7 ? `<div class="${n > 12 ? 'sg-table-wide sg-table-xwide' : 'sg-table-wide'}">${m}` : m; })
+    .replace(/(<div class="sg-table-wide[^"]*"><table>[\s\S]*?<\/table>)/g, '$1</div>');
   return mapText(html, (t) => { const b = blanks(t).replace(/☐ ?/g, '<span class="sg-check"></span>'); return math ? stack(b) : b; });
 }
 

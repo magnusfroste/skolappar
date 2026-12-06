@@ -277,6 +277,8 @@ describe('Stigen: a plan and its sheets from files (a small tree of its own)', (
     assert.match(g3.criteria.heading, /godtagbara kunskaper i slutet av årskurs 3/);
     assert.ok(g3.criteria.text.length && g3.criteria.text.every((t) => curriculum.isQuote(t)));
     assert.match(g3.criteria.explanation, /våra egna ord.*läroplanens text är den som gäller/);
+    assert.match(g3.criteria.more.path, /^\/vad-ska-man-kunna\/[a-z-]+\/ak-3#bedoms$/);
+    assert.ok(g3.criteria.more.label);
     assert.match(st.page('/stigen/matematik/ak-f').which, /ingen kursplan/);
     for (const q of quotesIn(stigenHtml(g3))) assert.ok(curriculum.isQuote(q), q);
 

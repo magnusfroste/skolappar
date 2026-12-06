@@ -15,6 +15,8 @@
 //  - one part is taller than a page (data-tall),
 //  - anything is drawn outside its A4 page, or sticks out of its own part sideways,
 //  - a generated block has no tasks, or its tasks and its key do not have the same letters.
+// Every other page of the path (overview, subjects, grades, units, booklets, coverage) is opened at a phone's width
+// and fails on an error or a page wider than the screen (with ONLY, only when PAGES=1).
 // A sheet whose content needs more pages than its `sidor` is not a fault of the page: it prints on the pages it
 // needs, at full size, and is listed (LONG lines; LONGER=/a/file.tsv writes the list) – the authors' work list.
 // A booklet fails when its page numbers do not run 1…n without a gap, when the printed PDF does not have
@@ -208,6 +210,28 @@ export async function sweep({ base: givenBase = process.env.BASE, only = process
       if (pdfPages(keyPdf) !== state.key) fail(where, `the printed teacher's part has ${pdfPages(keyPdf)} pages, the screen shows ${state.key}`);
       if (shots && keep(id)) { mkdirSync(shots, { recursive: true }); writeFileSync(join(shots, `hafte-${id}.pdf`), pdf); writeFileSync(join(shots, `hafte-${id}-facit.pdf`), keyPdf); }
       booklets += 1;
+    }
+
+    // ---------- every other page of the path, at a phone's width: no error, nothing wider than the screen ----------
+    const pagesToSee = only && !process.env.PAGES ? [] : stigen.paths().filter((x) => !x.startsWith('/stigen/blad/'));
+    if (pagesToSee.length) {
+      const phone = await browser.newContext({ viewport: { width: 390, height: 844 } });
+      await phone.route((url) => !url.href.startsWith(site.base), (r) => r.abort());
+      let next = 0;
+      await Promise.all([0, 1, 2, 3].map(async () => {
+        const p = await phone.newPage();
+        let at = '';
+        p.on('pageerror', (e) => fail(`${at} at 390px`, `error on the page: ${e.message}`));
+        while (next < pagesToSee.length) {
+          at = pagesToSee[next++];
+          await p.goto(site.base + at, { waitUntil: 'load' });
+          await p.waitForTimeout(250);
+          const wide = await p.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
+          if (wide > 1) fail(`${at} at 390px`, `the page is ${wide}px wider than the screen`);
+        }
+      }));
+      await phone.close();
+      notes.push(`${pagesToSee.length} pages of the path opened at 390px`);
     }
 
     // ---------- pictures to look at ----------
