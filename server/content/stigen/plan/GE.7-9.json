@@ -217,19 +217,19 @@
             "Urbanisering betyder att det byggs fler städer."
           ],
           "blad": [
-            { "id": "GE-8-02-01", "typ": "teori", "titel": "Varför flyttar människor? Push och pull", "mal": ["GE-8-02.1"], "status": "planerad" },
-            { "id": "GE-8-02-02", "typ": "ovning", "titel": "Skäl att stanna, skäl att gå", "mal": ["GE-8-02.1"], "status": "planerad" },
-            { "id": "GE-8-02-03", "typ": "teori", "titel": "Världens migrationsmönster", "mal": ["GE-8-02.2"], "status": "planerad" },
-            { "id": "GE-8-02-04", "typ": "teori", "titel": "Landet man lämnar och landet man kommer till", "mal": ["GE-8-02.2"], "status": "planerad" },
-            { "id": "GE-8-02-05", "typ": "ovning", "titel": "Flöden på kartan", "mal": ["GE-8-02.2"], "status": "planerad" },
-            { "id": "GE-8-02-06", "typ": "teori", "titel": "Världen flyttar till staden", "mal": ["GE-8-02.3"], "status": "planerad" },
-            { "id": "GE-8-02-07", "typ": "teori", "titel": "Megastäder: möjligheter och problem", "mal": ["GE-8-02.3"], "status": "planerad" },
-            { "id": "GE-8-02-08", "typ": "ovning", "titel": "Stadens dragkraft", "mal": ["GE-8-02.3"], "status": "planerad" },
-            { "id": "GE-8-02-09", "typ": "skriv", "titel": "Flytta eller stanna? Ett resonemang i flera led", "mal": ["GE-8-02.1", "GE-8-02.2", "GE-8-02.3"], "status": "planerad" },
-            { "id": "GE-8-02-10", "typ": "sammanfattning", "titel": "Sammanfattning: migration och städer", "mal": ["GE-8-02.1", "GE-8-02.2", "GE-8-02.3"], "status": "planerad" },
-            { "id": "GE-8-02-11", "typ": "diagnos", "titel": "Diagnos: migration och städer", "mal": ["GE-8-02.1", "GE-8-02.2", "GE-8-02.3"], "status": "planerad" },
-            { "id": "GE-8-02-12", "typ": "repetition", "titel": "En gång till: push, pull och urbanisering", "mal": ["GE-8-02.1", "GE-8-02.2", "GE-8-02.3"], "status": "planerad" },
-            { "id": "GE-8-02-13", "typ": "utmaning", "titel": "Planera en stad för en miljon nya invånare", "mal": ["GE-8-02.1", "GE-8-02.2", "GE-8-02.3"], "status": "planerad" }
+            { "id": "GE-8-02-01", "typ": "teori", "titel": "Varför flyttar människor? Push och pull", "mal": ["GE-8-02.1"], "status": "utkast" },
+            { "id": "GE-8-02-02", "typ": "ovning", "titel": "Skäl att stanna, skäl att gå", "mal": ["GE-8-02.1"], "status": "utkast" },
+            { "id": "GE-8-02-03", "typ": "teori", "titel": "Världens migrationsmönster", "mal": ["GE-8-02.2"], "status": "utkast" },
+            { "id": "GE-8-02-04", "typ": "teori", "titel": "Landet man lämnar och landet man kommer till", "mal": ["GE-8-02.2"], "status": "utkast" },
+            { "id": "GE-8-02-05", "typ": "ovning", "titel": "Flöden på kartan", "mal": ["GE-8-02.2"], "status": "utkast" },
+            { "id": "GE-8-02-06", "typ": "teori", "titel": "Världen flyttar till staden", "mal": ["GE-8-02.3"], "status": "utkast" },
+            { "id": "GE-8-02-07", "typ": "teori", "titel": "Megastäder: möjligheter och problem", "mal": ["GE-8-02.3"], "status": "utkast" },
+            { "id": "GE-8-02-08", "typ": "ovning", "titel": "Stadens dragkraft", "mal": ["GE-8-02.3"], "status": "utkast" },
+            { "id": "GE-8-02-09", "typ": "skriv", "titel": "Flytta eller stanna? Ett resonemang i flera led", "mal": ["GE-8-02.1", "GE-8-02.2", "GE-8-02.3"], "status": "utkast" },
+            { "id": "GE-8-02-10", "typ": "sammanfattning", "titel": "Sammanfattning: migration och städer", "mal": ["GE-8-02.1", "GE-8-02.2", "GE-8-02.3"], "status": "utkast" },
+            { "id": "GE-8-02-11", "typ": "diagnos", "titel": "Diagnos: migration och städer", "mal": ["GE-8-02.1", "GE-8-02.2", "GE-8-02.3"], "status": "utkast" },
+            { "id": "GE-8-02-12", "typ": "repetition", "titel": "En gång till: push, pull och urbanisering", "mal": ["GE-8-02.1", "GE-8-02.2", "GE-8-02.3"], "status": "utkast" },
+            { "id": "GE-8-02-13", "typ": "utmaning", "titel": "Planera en stad för en miljon nya invånare", "mal": ["GE-8-02.1", "GE-8-02.2", "GE-8-02.3"], "status": "utkast" }
           ]
         },
         {
