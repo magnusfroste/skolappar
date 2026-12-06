@@ -612,7 +612,7 @@
       "milstolpar": [
         "Efter åk 7 kan eleven förklara hur kondition tränas och använda puls och ansträngningsskala.",
         "Efter åk 7 kan eleven orientera med karta och kompass i okänd terräng och läsa höjdkurvor.",
-        "Efter åk 7 kan eleven L-ABC, stabilt sidoläge och hjärt-lungräddning 30:2.",
+        "Efter åk 7 kan eleven SX-ABC, stabilt sidoläge och hjärt-lungräddning 30:2.",
         "Efter åk 7 kan eleven analysera en rörelse och förklara hur teknik förebygger skador."
       ],
       "enheter": [
@@ -670,7 +670,7 @@
           "laroplan": ["IDH.7-9.3.8","IDH.7-9.3.7"],
           "forkunskaper": ["IDH-5-03","IDH-6-04"],
           "mal": [
-            {"id":"IDH-7-03.1","text":"Jag kan undersöka en person enligt L-ABC."},
+            {"id":"IDH-7-03.1","text":"Jag kan undersöka en person enligt SX-ABC."},
             {"id":"IDH-7-03.2","text":"Jag kan lägga en medvetslös som andas i stabilt sidoläge."},
             {"id":"IDH-7-03.3","text":"Jag kan utföra hjärt-lungräddning 30:2 och veta när den behövs."},
             {"id":"IDH-7-03.4","text":"Jag kan förklara hur en hjärtstartare används."},
@@ -678,7 +678,7 @@
           ],
           "missuppfattningar": ["Man kan skada någon genom att börja med hjärt-lungräddning i onödan – bäst att vänta.","En hjärtstartare kan ge en stöt till någon som inte behöver det."],
           "blad": [
-            { "id": "IDH-7-03-01", "typ": "teori", "titel": "L-ABC: ordningen som räddar liv", "mal": ["IDH-7-03.1"], "status": "utkast" },
+            { "id": "IDH-7-03-01", "typ": "teori", "titel": "SX-ABC: ordningen som räddar liv", "mal": ["IDH-7-03.1"], "status": "utkast" },
             { "id": "IDH-7-03-02", "typ": "ovning", "titel": "Vad kollar du först?", "mal": ["IDH-7-03.1"], "status": "utkast" },
             { "id": "IDH-7-03-03", "typ": "teori", "titel": "Medvetslös som andas: sidoläge", "mal": ["IDH-7-03.2"], "status": "utkast" },
             { "id": "IDH-7-03-04", "typ": "teori", "titel": "Hjärtstopp: larma och 30:2", "mal": ["IDH-7-03.3"], "status": "utkast" },
@@ -915,7 +915,7 @@
           "mal": [
             {"id":"IDH-9-04.1","text":"Jag kan planera och genomföra en friluftsaktivitet under vinter eller sommar."},
             {"id":"IDH-9-04.2","text":"Jag kan orientera i okänd miljö med karta, kompass och digitala hjälpmedel."},
-            {"id":"IDH-9-04.3","text":"Jag kan hantera nödsituationer på land: larm, L-ABC, HLR."},
+            {"id":"IDH-9-04.3","text":"Jag kan hantera nödsituationer på land: larm, SX-ABC, HLR."},
             {"id":"IDH-9-04.4","text":"Jag kan hantera nödsituationer vid vatten och is."},
             {"id":"IDH-9-04.5","text":"Jag kan bedöma risker och förebygga dem."}
           ],
