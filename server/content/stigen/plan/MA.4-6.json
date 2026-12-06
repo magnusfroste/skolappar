@@ -602,19 +602,19 @@
           "20 % är alltid mer än 10 % – oavsett vad man räknar procenten av."
         ],
         "blad": [
-          {"id":"MA-5-06-01","typ":"teori","titel":"Procent betyder hundradel","mal":["MA-5-06.1"],"status":"planerad"},
-          {"id":"MA-5-06-02","typ":"ovning","titel":"Procent i hundrarutan","mal":["MA-5-06.1"],"status":"planerad"},
-          {"id":"MA-5-06-03","typ":"teori","titel":"Tre sätt att skriva samma del","mal":["MA-5-06.2"],"status":"planerad"},
-          {"id":"MA-5-06-04","typ":"ovning","titel":"Procent, bråk och decimaltal","mal":["MA-5-06.2"],"status":"planerad"},
-          {"id":"MA-5-06-05","typ":"teori","titel":"Hälften, en fjärdedel, en tiondel","mal":["MA-5-06.3"],"status":"planerad"},
-          {"id":"MA-5-06-06","typ":"ovning","titel":"Räkna ut procent av ett tal","mal":["MA-5-06.3"],"status":"planerad"},
-          {"id":"MA-5-06-07","typ":"ovning","titel":"10 % och 1 % som byggstenar","mal":["MA-5-06.3"],"status":"planerad"},
-          {"id":"MA-5-06-08","typ":"teori","titel":"Rea! Hur mycket billigare?","mal":["MA-5-06.4"],"status":"planerad"},
-          {"id":"MA-5-06-09","typ":"ovning","titel":"Rea och andelar","mal":["MA-5-06.4"],"status":"planerad"},
-          {"id":"MA-5-06-10","typ":"sammanfattning","titel":"Procent på en sida","mal":["MA-5-06.1","MA-5-06.2","MA-5-06.3","MA-5-06.4"],"status":"planerad"},
-          {"id":"MA-5-06-11","typ":"diagnos","titel":"Diagnos: procent","mal":["MA-5-06.1","MA-5-06.2","MA-5-06.3","MA-5-06.4"],"status":"planerad"},
-          {"id":"MA-5-06-12","typ":"repetition","titel":"Repetition: procent","mal":["MA-5-06.1","MA-5-06.2","MA-5-06.3","MA-5-06.4"],"status":"planerad"},
-          {"id":"MA-5-06-13","typ":"utmaning","titel":"Utmaning: procentklurigheter","mal":["MA-5-06.2","MA-5-06.3","MA-5-06.4"],"status":"planerad"}
+          {"id":"MA-5-06-01","typ":"teori","titel":"Procent betyder hundradel","mal":["MA-5-06.1"],"status":"utkast"},
+          {"id":"MA-5-06-02","typ":"ovning","titel":"Procent i hundrarutan","mal":["MA-5-06.1"],"status":"utkast"},
+          {"id":"MA-5-06-03","typ":"teori","titel":"Tre sätt att skriva samma del","mal":["MA-5-06.2"],"status":"utkast"},
+          {"id":"MA-5-06-04","typ":"ovning","titel":"Procent, bråk och decimaltal","mal":["MA-5-06.2"],"status":"utkast"},
+          {"id":"MA-5-06-05","typ":"teori","titel":"Hälften, en fjärdedel, en tiondel","mal":["MA-5-06.3"],"status":"utkast"},
+          {"id":"MA-5-06-06","typ":"ovning","titel":"Räkna ut procent av ett tal","mal":["MA-5-06.3"],"status":"utkast"},
+          {"id":"MA-5-06-07","typ":"ovning","titel":"10 % och 1 % som byggstenar","mal":["MA-5-06.3"],"status":"utkast"},
+          {"id":"MA-5-06-08","typ":"teori","titel":"Rea! Hur mycket billigare?","mal":["MA-5-06.4"],"status":"utkast"},
+          {"id":"MA-5-06-09","typ":"ovning","titel":"Rea och andelar","mal":["MA-5-06.4"],"status":"utkast"},
+          {"id":"MA-5-06-10","typ":"sammanfattning","titel":"Procent på en sida","mal":["MA-5-06.1","MA-5-06.2","MA-5-06.3","MA-5-06.4"],"status":"utkast"},
+          {"id":"MA-5-06-11","typ":"diagnos","titel":"Diagnos: procent","mal":["MA-5-06.1","MA-5-06.2","MA-5-06.3","MA-5-06.4"],"status":"utkast"},
+          {"id":"MA-5-06-12","typ":"repetition","titel":"Repetition: procent","mal":["MA-5-06.1","MA-5-06.2","MA-5-06.3","MA-5-06.4"],"status":"utkast"},
+          {"id":"MA-5-06-13","typ":"utmaning","titel":"Utmaning: procentklurigheter","mal":["MA-5-06.2","MA-5-06.3","MA-5-06.4"],"status":"utkast"}
         ]
       },
       { "id": "MA-5-07", "titel": "Vinklar och area", "termin": "vt", "veckor": 4,
