@@ -642,9 +642,9 @@ function fail(message) {
   throw new ToolFailure(message);
 }
 
-export function createMcpHandler({ store, images, checkApp, journey, content, curriculum, checkCurriculumNow, siteUrl = 'https://www.skolappar.org', log = console }) {
+export function createMcpHandler({ store, images, checkApp, journey, content, curriculum, stigen, checkCurriculumNow, siteUrl = 'https://www.skolappar.org', log = console }) {
   const adminTools = createTools({ store, images, checkApp, journey, curriculum, checkCurriculumNow });
-  const publicTools = createPublicTools({ store, images, checkApp, content, curriculum, siteUrl, fail, imageHint: IMAGE_HINT, categoryHint: CATEGORY_HINT });
+  const publicTools = createPublicTools({ store, images, checkApp, content, curriculum, stigen, siteUrl, fail, imageHint: IMAGE_HINT, categoryHint: CATEGORY_HINT });
   // With a key: the administration, plus the open tools it has no version of (submit_app, app_status …).
   const adminNames = new Set(adminTools.map((t) => t.name));
   // What agents send instead of the field's name (agent_usage, 2026-11-27): another word for the same

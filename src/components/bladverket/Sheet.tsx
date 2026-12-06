@@ -531,3 +531,6 @@ export function AnswerKey({ sheet, options, gradeLabel }: { sheet: Sheet; option
     </article>
   );
 }
+
+// One block of tasks, for sheets that are laid out elsewhere (Stigen's :::generator, src/components/stigen).
+export { BlockView };
