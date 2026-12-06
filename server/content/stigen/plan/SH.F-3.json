@@ -643,16 +643,16 @@
       "Hjälm behövs bara när man cyklar fort."
      ],
      "blad": [
-      { "id": "SH-3-05-01", "typ": "teori", "titel": "Är cykeln hel?", "mal": ["SH-3-05.1"], "status": "planerad" },
-      { "id": "SH-3-05-02", "typ": "ovning", "titel": "Kolla cykeln", "mal": ["SH-3-05.1"], "status": "planerad" },
-      { "id": "SH-3-05-03", "typ": "teori", "titel": "Regler för dig som cyklar", "mal": ["SH-3-05.2"], "status": "planerad" },
-      { "id": "SH-3-05-04", "typ": "ovning", "titel": "Vem kör först?", "mal": ["SH-3-05.2"], "status": "planerad" },
-      { "id": "SH-3-05-05", "typ": "teori", "titel": "Välj den säkra vägen", "mal": ["SH-3-05.3"], "status": "planerad" },
-      { "id": "SH-3-05-06", "typ": "ovning", "titel": "Planera vägen", "mal": ["SH-3-05.3"], "status": "planerad" },
-      { "id": "SH-3-05-07", "typ": "sammanfattning", "titel": "Sammanfattning: Cykla säkert", "mal": ["SH-3-05.1", "SH-3-05.2", "SH-3-05.3"], "status": "planerad" },
-      { "id": "SH-3-05-08", "typ": "diagnos", "titel": "Diagnos: Cykla säkert", "mal": ["SH-3-05.1", "SH-3-05.2", "SH-3-05.3"], "status": "planerad" },
-      { "id": "SH-3-05-09", "typ": "repetition", "titel": "En gång till: cykla säkert", "mal": ["SH-3-05.1", "SH-3-05.2", "SH-3-05.3"], "status": "planerad" },
-      { "id": "SH-3-05-10", "typ": "utmaning", "titel": "Utmaning: Cykelkörkortet", "mal": ["SH-3-05.1", "SH-3-05.2", "SH-3-05.3"], "status": "planerad" }
+      { "id": "SH-3-05-01", "typ": "teori", "titel": "Är cykeln hel?", "mal": ["SH-3-05.1"], "status": "utkast" },
+      { "id": "SH-3-05-02", "typ": "ovning", "titel": "Kolla cykeln", "mal": ["SH-3-05.1"], "status": "utkast" },
+      { "id": "SH-3-05-03", "typ": "teori", "titel": "Regler för dig som cyklar", "mal": ["SH-3-05.2"], "status": "utkast" },
+      { "id": "SH-3-05-04", "typ": "ovning", "titel": "Vem kör först?", "mal": ["SH-3-05.2"], "status": "utkast" },
+      { "id": "SH-3-05-05", "typ": "teori", "titel": "Välj den säkra vägen", "mal": ["SH-3-05.3"], "status": "utkast" },
+      { "id": "SH-3-05-06", "typ": "ovning", "titel": "Planera vägen", "mal": ["SH-3-05.3"], "status": "utkast" },
+      { "id": "SH-3-05-07", "typ": "sammanfattning", "titel": "Sammanfattning: Cykla säkert", "mal": ["SH-3-05.1", "SH-3-05.2", "SH-3-05.3"], "status": "utkast" },
+      { "id": "SH-3-05-08", "typ": "diagnos", "titel": "Diagnos: Cykla säkert", "mal": ["SH-3-05.1", "SH-3-05.2", "SH-3-05.3"], "status": "utkast" },
+      { "id": "SH-3-05-09", "typ": "repetition", "titel": "En gång till: cykla säkert", "mal": ["SH-3-05.1", "SH-3-05.2", "SH-3-05.3"], "status": "utkast" },
+      { "id": "SH-3-05-10", "typ": "utmaning", "titel": "Utmaning: Cykelkörkortet", "mal": ["SH-3-05.1", "SH-3-05.2", "SH-3-05.3"], "status": "utkast" }
      ]
     }
    ]
