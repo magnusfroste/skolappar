@@ -615,7 +615,7 @@
        "mal": [
         "SV-F-05.1"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-F-05-02",
@@ -624,7 +624,7 @@
        "mal": [
         "SV-F-05.1"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-F-05-03",
@@ -633,7 +633,7 @@
        "mal": [
         "SV-F-05.1"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-F-05-04",
@@ -642,7 +642,7 @@
        "mal": [
         "SV-F-05.2"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-F-05-05",
@@ -651,7 +651,7 @@
        "mal": [
         "SV-F-05.2"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-F-05-06",
@@ -660,7 +660,7 @@
        "mal": [
         "SV-F-05.2"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-F-05-07",
@@ -669,7 +669,7 @@
        "mal": [
         "SV-F-05.3"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-F-05-08",
@@ -678,7 +678,7 @@
        "mal": [
         "SV-F-05.3"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-F-05-09",
@@ -689,7 +689,7 @@
         "SV-F-05.2",
         "SV-F-05.3"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-F-05-10",
@@ -700,7 +700,7 @@
         "SV-F-05.2",
         "SV-F-05.3"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-F-05-11",
@@ -711,7 +711,7 @@
         "SV-F-05.2",
         "SV-F-05.3"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-F-05-12",
@@ -722,7 +722,7 @@
         "SV-F-05.2",
         "SV-F-05.3"
        ],
-       "status": "planerad"
+       "status": "utkast"
       }
      ]
     },
