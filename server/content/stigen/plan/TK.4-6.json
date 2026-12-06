@@ -321,18 +321,18 @@
             "Nytt är alltid bättre."
           ],
           "blad": [
-            { "id": "TK-6-04-01", "typ": "teori", "titel": "Varje val har en baksida", "mal": ["TK-6-04.1"], "status": "planerad" },
-            { "id": "TK-6-04-02", "typ": "ovning", "titel": "Fyra sätt att resa", "mal": ["TK-6-04.1"], "status": "planerad" },
-            { "id": "TK-6-04-03", "typ": "teori", "titel": "Från vagga till grav: en saks livscykel", "mal": ["TK-6-04.1"], "status": "planerad" },
-            { "id": "TK-6-04-04", "typ": "las", "titel": "Boktryckarkonsten – tekniken som spred orden", "mal": ["TK-6-04.2"], "status": "planerad" },
-            { "id": "TK-6-04-05", "typ": "teori", "titel": "Tekniken som förändrade vardagen", "mal": ["TK-6-04.2"], "status": "planerad" },
-            { "id": "TK-6-04-06", "typ": "ovning", "titel": "Varför förändras teknik?", "mal": ["TK-6-04.2"], "status": "planerad" },
-            { "id": "TK-6-04-07", "typ": "teori", "titel": "Möjligheter och risker", "mal": ["TK-6-04.3"], "status": "planerad" },
-            { "id": "TK-6-04-08", "typ": "skriv", "titel": "Argumentera: självkörande bussar i vår stad?", "mal": ["TK-6-04.3"], "status": "planerad" },
-            { "id": "TK-6-04-09", "typ": "sammanfattning", "titel": "Sammanfattning: teknikval", "mal": ["TK-6-04.1","TK-6-04.2","TK-6-04.3"], "status": "planerad" },
-            { "id": "TK-6-04-10", "typ": "diagnos", "titel": "Diagnos: teknikval", "mal": ["TK-6-04.1","TK-6-04.2","TK-6-04.3"], "status": "planerad" },
-            { "id": "TK-6-04-11", "typ": "repetition", "titel": "En gång till: för- och nackdelar", "mal": ["TK-6-04.1","TK-6-04.2","TK-6-04.3"], "status": "planerad" },
-            { "id": "TK-6-04-12", "typ": "utmaning", "titel": "Utmaning: tekniknämnden", "mal": ["TK-6-04.1","TK-6-04.2","TK-6-04.3"], "status": "planerad" }
+            { "id": "TK-6-04-01", "typ": "teori", "titel": "Varje val har en baksida", "mal": ["TK-6-04.1"], "status": "utkast" },
+            { "id": "TK-6-04-02", "typ": "ovning", "titel": "Fyra sätt att resa", "mal": ["TK-6-04.1"], "status": "utkast" },
+            { "id": "TK-6-04-03", "typ": "teori", "titel": "Från vagga till grav: en saks livscykel", "mal": ["TK-6-04.1"], "status": "utkast" },
+            { "id": "TK-6-04-04", "typ": "las", "titel": "Boktryckarkonsten – tekniken som spred orden", "mal": ["TK-6-04.2"], "status": "utkast" },
+            { "id": "TK-6-04-05", "typ": "teori", "titel": "Tekniken som förändrade vardagen", "mal": ["TK-6-04.2"], "status": "utkast" },
+            { "id": "TK-6-04-06", "typ": "ovning", "titel": "Varför förändras teknik?", "mal": ["TK-6-04.2"], "status": "utkast" },
+            { "id": "TK-6-04-07", "typ": "teori", "titel": "Möjligheter och risker", "mal": ["TK-6-04.3"], "status": "utkast" },
+            { "id": "TK-6-04-08", "typ": "skriv", "titel": "Argumentera: självkörande bussar i vår stad?", "mal": ["TK-6-04.3"], "status": "utkast" },
+            { "id": "TK-6-04-09", "typ": "sammanfattning", "titel": "Sammanfattning: teknikval", "mal": ["TK-6-04.1","TK-6-04.2","TK-6-04.3"], "status": "utkast" },
+            { "id": "TK-6-04-10", "typ": "diagnos", "titel": "Diagnos: teknikval", "mal": ["TK-6-04.1","TK-6-04.2","TK-6-04.3"], "status": "utkast" },
+            { "id": "TK-6-04-11", "typ": "repetition", "titel": "En gång till: för- och nackdelar", "mal": ["TK-6-04.1","TK-6-04.2","TK-6-04.3"], "status": "utkast" },
+            { "id": "TK-6-04-12", "typ": "utmaning", "titel": "Utmaning: tekniknämnden", "mal": ["TK-6-04.1","TK-6-04.2","TK-6-04.3"], "status": "utkast" }
           ] }
       ] }
   ]
