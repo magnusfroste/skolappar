@@ -24,17 +24,17 @@
             "Den som pratar högst har rätt att prata först."
           ],
           "blad": [
-            { "id": "SV-F-01-01", "typ": "teori", "titel": "Öronen på skaft – vad hör du?", "mal": ["SV-F-01.1"], "status": "planerad" },
-            { "id": "SV-F-01-02", "typ": "laboration", "titel": "Ljudjakten: lyssna ute och inne", "mal": ["SV-F-01.1"], "status": "planerad" },
-            { "id": "SV-F-01-03", "typ": "ovning", "titel": "Vilket ljud hör ihop med bilden?", "mal": ["SV-F-01.1"], "status": "planerad" },
-            { "id": "SV-F-01-04", "typ": "teori", "titel": "Lyssna och gör", "mal": ["SV-F-01.2"], "status": "planerad" },
-            { "id": "SV-F-01-05", "typ": "ovning", "titel": "Rita det du hör", "mal": ["SV-F-01.2"], "status": "planerad" },
-            { "id": "SV-F-01-06", "typ": "teori", "titel": "Prata och lyssna – vi turas om", "mal": ["SV-F-01.3"], "status": "planerad" },
-            { "id": "SV-F-01-07", "typ": "ovning", "titel": "Berätta för en kompis", "mal": ["SV-F-01.3"], "status": "planerad" },
-            { "id": "SV-F-01-08", "typ": "sammanfattning", "titel": "Det här kan jag: lyssna", "mal": ["SV-F-01.1","SV-F-01.2","SV-F-01.3"], "status": "planerad" },
-            { "id": "SV-F-01-09", "typ": "diagnos", "titel": "Diagnos: lyssna", "mal": ["SV-F-01.1","SV-F-01.2","SV-F-01.3"], "status": "planerad" },
-            { "id": "SV-F-01-10", "typ": "repetition", "titel": "Träna mer: lyssna", "mal": ["SV-F-01.1","SV-F-01.2","SV-F-01.3"], "status": "planerad" },
-            { "id": "SV-F-01-11", "typ": "utmaning", "titel": "Utmaning: ljudgåtor", "mal": ["SV-F-01.1","SV-F-01.2","SV-F-01.3"], "status": "planerad" }
+            { "id": "SV-F-01-01", "typ": "teori", "titel": "Öronen på skaft – vad hör du?", "mal": ["SV-F-01.1"], "status": "utkast" },
+            { "id": "SV-F-01-02", "typ": "laboration", "titel": "Ljudjakten: lyssna ute och inne", "mal": ["SV-F-01.1"], "status": "utkast" },
+            { "id": "SV-F-01-03", "typ": "ovning", "titel": "Vilket ljud hör ihop med bilden?", "mal": ["SV-F-01.1"], "status": "utkast" },
+            { "id": "SV-F-01-04", "typ": "teori", "titel": "Lyssna och gör", "mal": ["SV-F-01.2"], "status": "utkast" },
+            { "id": "SV-F-01-05", "typ": "ovning", "titel": "Rita det du hör", "mal": ["SV-F-01.2"], "status": "utkast" },
+            { "id": "SV-F-01-06", "typ": "teori", "titel": "Prata och lyssna – vi turas om", "mal": ["SV-F-01.3"], "status": "utkast" },
+            { "id": "SV-F-01-07", "typ": "ovning", "titel": "Berätta för en kompis", "mal": ["SV-F-01.3"], "status": "utkast" },
+            { "id": "SV-F-01-08", "typ": "sammanfattning", "titel": "Det här kan jag: lyssna", "mal": ["SV-F-01.1","SV-F-01.2","SV-F-01.3"], "status": "utkast" },
+            { "id": "SV-F-01-09", "typ": "diagnos", "titel": "Diagnos: lyssna", "mal": ["SV-F-01.1","SV-F-01.2","SV-F-01.3"], "status": "utkast" },
+            { "id": "SV-F-01-10", "typ": "repetition", "titel": "Träna mer: lyssna", "mal": ["SV-F-01.1","SV-F-01.2","SV-F-01.3"], "status": "utkast" },
+            { "id": "SV-F-01-11", "typ": "utmaning", "titel": "Utmaning: ljudgåtor", "mal": ["SV-F-01.1","SV-F-01.2","SV-F-01.3"], "status": "utkast" }
           ] },
         { "id": "SV-F-02", "titel": "Rim och ramsor", "termin": "ht", "veckor": 4,
           "del": "forskoleklassen", "laroplan": [], "forkunskaper": ["SV-F-01"],
