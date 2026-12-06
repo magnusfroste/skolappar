@@ -10,6 +10,8 @@ import { TERMS } from './mailings.mjs';
 import { lessonCode } from './klass.mjs';
 import { SHEET_TEMPLATES, BLADVERKET_TITLE, BLADVERKET_SUBTITLE, BLADVERKET_DESCRIPTION, CURRICULUM, curriculumPoint, gradeSpan, sheetTemplate } from './content/bladverket.mjs';
 
+import { laroplanHtml, LAROPLAN_BASE } from './laroplan.mjs';
+
 import { readFileSync } from 'node:fs';
 
 // "För skolor" (/for-skolor): one Markdown file that the React page imports too, so the page and its
@@ -58,7 +60,7 @@ const NOINDEX = /^\/(admin|min-sida|auth|reset-password|profil|ideer\/ny)(\/|$)/
  * The page at this path: {status, title, description, canonical, image, jsonLd[], body, noindex}.
  * status 404 when nothing lives there (the browser still gets the app, which shows "finns inte").
  */
-export function pageFor(path, { store, siteUrl }) {
+export function pageFor(path, { store, siteUrl, laroplan }) {
   const p = path.replace(/\/+$/, '') || '/';
   const canonical = (x) => siteUrl + (x === '/' ? '/' : x);
 
@@ -215,6 +217,19 @@ export function pageFor(path, { store, siteUrl }) {
       description: `Ett arbetsblad i matematik: ${t.title.toLocaleLowerCase('sv')} (${t.subtitle}), ${gradeSpan(t)}, tre nivåer, med facit. Gratis och utan inloggning.`,
       body: `<h1>${esc(t.title)} – ${esc(t.subtitle)}</h1><p>Arbetsblad för ${esc(gradeSpan(t))} i tre nivåer, med facit på egen sida. Alla tal och svar är gjorda av kod.</p>` +
         `<h2>Centralt innehåll (${esc(CURRICULUM.name)})</h2><ul>${points.map((x) => `<li>${esc(x.text)}</li>`).join('')}</ul><p><a href="/bladverket">${esc(BLADVERKET_TITLE)}</a></p>` };
+  }
+  // "Vad ska man kunna?": the curriculum per subject and grade (server/laroplan.mjs)
+  if (laroplan && (p === LAROPLAN_BASE || p.startsWith(`${LAROPLAN_BASE}/`))) {
+    const m = laroplan.page(p);
+    if (!m) return { status: 404, noindex: true };
+    if (m.status === 301) return { status: 301, location: m.location };
+    const crumbs = [['Vad ska man kunna?', LAROPLAN_BASE], ...(m.subject ? [[m.subject.name, m.subject.path]] : []), ...(m.kind === 'grade' ? [[`Åk ${m.grade}`, m.path]] : []), ...(m.kind === 'change' ? [['2028', m.path]] : [])];
+    return {
+      status: 200, canonical: canonical(m.path), title: fullTitle(m.title), description: m.description,
+      jsonLd: [{ '@context': 'https://schema.org', '@type': 'BreadcrumbList',
+        itemListElement: crumbs.map(([name, path], i) => ({ '@type': 'ListItem', position: i + 1, name, item: canonical(path) })) }],
+      body: laroplanHtml(m),
+    };
   }
   if (p === '/for-skolor') {
     return { status: 200, canonical: canonical(p), title: fullTitle(FOR_SCHOOLS.title), description: FOR_SCHOOLS.description,

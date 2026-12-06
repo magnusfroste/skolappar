@@ -1,0 +1,165 @@
+{
+ "status": "PROPOSAL – NOT RULES",
+ "about": "Skolverket's proposals for new curricula and syllabuses for the ten-year grundskola (from autumn 2028), as published for consultation 2026-11-09 to 2027-01-20. Skolverket removes them from its web after the consultation; this is a copy for reading and comparing. Nothing here is decided: reworked proposals go to the government 2027-05-14 and the government decides. No page, tool or answer may show this content as what applies. Kept: the grundskola's common parts, timetable, impact assessment and the syllabuses of the subjects we carry (plus modern languages and the new Grundläggande svenska). Left out: mother tongues, sign language, dance, Jewish studies, and the other school forms.",
+ "page": "https://www.skolverket.se/om-skolverket/det-har-gor-skolverket/skolverkets-remisser/remisser/2026-11-09-remiss-forslag-pa-nya-laroplaner-och-kursplaner-for-grundskolan-anpassade-grundskolan-specialskolan-och-sameskolan",
+ "fetched": "2026-12-06",
+ "publisher": "Skolverket",
+ "files": [
+  {
+   "file": "Konsekvensutredning_Tioårig_grundskola.pdf",
+   "source": "https://www.skolverket.se/download/18.76a8bb051a1a1b6316b9a07/1793968909410/Konsekvensutredning%20Tio%C3%A5rig%20grundskola.pdf",
+   "bytes": 1106102,
+   "sha256": "be07d886c519ddd231fbba27fdfb47fe7f2bab27fa0dd032f854a784d67c1a79"
+  },
+  {
+   "file": "Inledande_delar_1_-_4,_grundskolan.pdf",
+   "source": "https://www.skolverket.se/download/18.76a8bb051a1a1b6316b9a0b/1793968982054/Inledande%20delar%201%20-%204,%20grundskolan.pdf",
+   "bytes": 325534,
+   "sha256": "16cec80b1cb6f82fb40c0b8daeb5f459c413714d0299464719fd3681289b8205"
+  },
+  {
+   "file": "Fritidshemmet_–_grundskola.pdf",
+   "source": "https://www.skolverket.se/download/18.76a8bb051a1a1b6316b9a0f/1793969029150/Fritidshemmet%20%E2%80%93%20grundskola.pdf",
+   "bytes": 189728,
+   "sha256": "f4bd7f2f12a697d94f236db1b3e6cdbef8737c5b4ec04b22dee9a5f599ec859b"
+  },
+  {
+   "file": "Skolverkets_förslag_till_nya_timplaner.pdf",
+   "source": "https://www.skolverket.se/download/18.76a8bb051a1a1b6316b9a13/1793969062231/Skolverkets%20f%C3%B6rslag%20till%20nya%20timplaner.pdf",
+   "bytes": 188585,
+   "sha256": "91a6ed02d643f66bfa52845ec43965521b766aebc999708fa1dccf56d6a9d001"
+  },
+  {
+   "file": "Bild_–_grundskola.pdf",
+   "source": "https://www.skolverket.se/download/18.76a8bb051a1a1b6316b9af8/1793969941115/Bild%20%E2%80%93%20grundskola.pdf",
+   "bytes": 259118,
+   "sha256": "0401ab2461dd1b5604777a9e9bec7d4d13b8ad76569e661d445bf75df24bfda8"
+  },
+  {
+   "file": "Biologi_–_grundskola.pdf",
+   "source": "https://www.skolverket.se/download/18.76a8bb051a1a1b6316b9af9/1793969941139/Biologi%20%E2%80%93%20grundskola.pdf",
+   "bytes": 280454,
+   "sha256": "3db3dce7c47e02af59b8bcb3f312b7b1c47a1c22d7a2795ecbfe7048a3fab797"
+  },
+  {
+   "file": "Engelska_–_grundskola.pdf",
+   "source": "https://www.skolverket.se/download/18.76a8bb051a1a1b6316b9afb/1793969941189/Engelska%20%E2%80%93%20grundskola.pdf",
+   "bytes": 271887,
+   "sha256": "0679617ed1f75985ca67ed55bb7d4bdafa34cd28553044335d51df2ce2b9c656"
+  },
+  {
+   "file": "Fysik_–_grundskola.pdf",
+   "source": "https://www.skolverket.se/download/18.76a8bb051a1a1b6316b9afc/1793969941212/Fysik%20%E2%80%93%20grundskola.pdf",
+   "bytes": 264579,
+   "sha256": "41d57e71155e86c3ff32366b82bb98636f80b52bd3565d20872dbb344826aede"
+  },
+  {
+   "file": "Geografi_–_grundskola.pdf",
+   "source": "https://www.skolverket.se/download/18.76a8bb051a1a1b6316b9afd/1793969941236/Geografi%20%E2%80%93%20grundskola.pdf",
+   "bytes": 283227,
+   "sha256": "46a554f4855b2277f543eee2303a274954db2f17b185bc5cf84fe4b0ce080667"
+  },
+  {
+   "file": "Grundläggande_svenska_–_grundskola.pdf",
+   "source": "https://www.skolverket.se/download/18.76a8bb051a1a1b6316b9afe/1793969941260/Grundl%C3%A4ggande%20svenska%20%E2%80%93%20grundskola.pdf",
+   "bytes": 275178,
+   "sha256": "5bde299a8faebdab9ace38002e598c7e368747e5f3da2b568941c5f5f6fb8318"
+  },
+  {
+   "file": "Hem-_och_konsumentkunskap_–_grundskola.pdf",
+   "source": "https://www.skolverket.se/download/18.76a8bb051a1a1b6316b9aff/1793969941285/Hem-%20och%20konsumentkunskap%20%E2%80%93%20grundskola.pdf",
+   "bytes": 237788,
+   "sha256": "fd709bffbf181cb7c167ee7ef3027f781d5c1a4f70ce32a833d7d001c8cbdaa7"
+  },
+  {
+   "file": "Historia_–_grundskola.pdf",
+   "source": "https://www.skolverket.se/download/18.76a8bb051a1a1b6316b9b00/1793969941307/Historia%20%E2%80%93%20grundskola.pdf",
+   "bytes": 288843,
+   "sha256": "18fc12b0610780174707737234c59baa8a70f4ec14673b77f6a023244f54fad2"
+  },
+  {
+   "file": "Idrott_och_hälsa_–_grundskola.pdf",
+   "source": "https://www.skolverket.se/download/18.76a8bb051a1a1b6316b9b01/1793969941330/Idrott%20och%20h%C3%A4lsa%20%E2%80%93%20grundskola.pdf",
+   "bytes": 258236,
+   "sha256": "ad94ef0bd415797b33675d807919ef250598007ab0e9143170bf20b36f2d7efe"
+  },
+  {
+   "file": "Kemi_–_grundskola.pdf",
+   "source": "https://www.skolverket.se/download/18.76a8bb051a1a1b6316b9b03/1793969941375/Kemi%20%E2%80%93%20grundskola.pdf",
+   "bytes": 259859,
+   "sha256": "5f785203986c6d7e407bd00e36e4a96330e1c644644f29bdebab60294c5ee869"
+  },
+  {
+   "file": "Matematik_–_grundskola.pdf",
+   "source": "https://www.skolverket.se/download/18.76a8bb051a1a1b6316b9b04/1793969941398/Matematik%20%E2%80%93%20grundskola.pdf",
+   "bytes": 323638,
+   "sha256": "a1b5dbe3c3bda35c8c15c368187af057b9708102c7d76e3e903418cb8d8ee96f"
+  },
+  {
+   "file": "Moderna_språk_inom_ramen_för_skolans_val_–_grundskola.pdf",
+   "source": "https://www.skolverket.se/download/18.76a8bb051a1a1b6316b9b05/1793969941423/Moderna%20spr%C3%A5k%20inom%20ramen%20f%C3%B6r%20skolans%20val%20%E2%80%93%20grundskola.pdf",
+   "bytes": 223407,
+   "sha256": "16aa971028470707bd50b9a74d69fea14269e6a0d5d694189d24263ac0998856"
+  },
+  {
+   "file": "Moderna_språk_inom_ramen_för_språkval_–_grundskola.pdf",
+   "source": "https://www.skolverket.se/download/18.76a8bb051a1a1b6316b9b06/1793969941444/Moderna%20spr%C3%A5k%20inom%20ramen%20f%C3%B6r%20spr%C3%A5kval%20%E2%80%93%20grundskola.pdf",
+   "bytes": 245792,
+   "sha256": "55e9daded3fcc000c3ef6e932f2c91f230fbfb93e350ea87f079a08aefb053d7"
+  },
+  {
+   "file": "Moderna_språk_kinesiska_inom_ramen_för_skolans_val_–_grundskola.pdf",
+   "source": "https://www.skolverket.se/download/18.76a8bb051a1a1b6316b9b07/1793969941466/Moderna%20spr%C3%A5k%20kinesiska%20inom%20ramen%20f%C3%B6r%20skolans%20val%20%E2%80%93%20grundskola.pdf",
+   "bytes": 224226,
+   "sha256": "9eac24e19c2dddb92d205867c891a48de4f465031b046a4057a1da4268c7ea60"
+  },
+  {
+   "file": "Moderna_språk_kinesiska_inom_ramen_för_språkval_–_grundskola.pdf",
+   "source": "https://www.skolverket.se/download/18.76a8bb051a1a1b6316b9b08/1793969941487/Moderna%20spr%C3%A5k%20kinesiska%20inom%20ramen%20f%C3%B6r%20spr%C3%A5kval%20%E2%80%93%20grundskola.pdf",
+   "bytes": 247333,
+   "sha256": "9b3fe8fd7fc84da967ecd6b1616d1edbd42cb7a2a47a7e6a45b4da8364dba03d"
+  },
+  {
+   "file": "Musik_–_grundskola.pdf",
+   "source": "https://www.skolverket.se/download/18.76a8bb051a1a1b6316b9b12/1793969941750/Musik%20%E2%80%93%20grundskola.pdf",
+   "bytes": 252955,
+   "sha256": "10e491a3664a8055242ce52e5d0833225fbaa2dcecc800ce3527d84e0dfb8241"
+  },
+  {
+   "file": "Religionskunskap_–_grundskola.pdf",
+   "source": "https://www.skolverket.se/download/18.76a8bb051a1a1b6316b9b13/1793969941772/Religionskunskap%20%E2%80%93%20grundskola.pdf",
+   "bytes": 281132,
+   "sha256": "3f97444ceb6fd3eaa2bb62a2023bd889cde3454bcd7fabf075a15aa78f32e053"
+  },
+  {
+   "file": "Samhällskunskap_–_grundskola.pdf",
+   "source": "https://www.skolverket.se/download/18.76a8bb051a1a1b6316b9b14/1793969941795/Samh%C3%A4llskunskap%20%E2%80%93%20grundskola.pdf",
+   "bytes": 277392,
+   "sha256": "8da850ae07fb64238d5f09469016bfa850db4ff347b3db46988752b72f7e31a0"
+  },
+  {
+   "file": "Slöjd_–_grundskola.pdf",
+   "source": "https://www.skolverket.se/download/18.76a8bb051a1a1b6316b9b15/1793969941817/Sl%C3%B6jd%20%E2%80%93%20grundskola.pdf",
+   "bytes": 248503,
+   "sha256": "ef846b122209bac3260c9e802a6051e2b3da9a1930cfa87d6340a9b89db72664"
+  },
+  {
+   "file": "Svenska_–_grundskola.pdf",
+   "source": "https://www.skolverket.se/download/18.76a8bb051a1a1b6316b9b16/1793969941839/Svenska%20%E2%80%93%20grundskola.pdf",
+   "bytes": 318987,
+   "sha256": "20b5e15ec32298f9deaf10d689bb3741d5e48aa3b23eccdff5f39b9b3d8d6b93"
+  },
+  {
+   "file": "Svenska_som_andraspråk_–_grundskola.pdf",
+   "source": "https://www.skolverket.se/download/18.76a8bb051a1a1b6316b9b17/1793969941863/Svenska%20som%20andraspr%C3%A5k%20%E2%80%93%20grundskola.pdf",
+   "bytes": 359255,
+   "sha256": "4bd794c4da64f212a29664f81007876db756d612fcff9d341ebf966f70fe0e87"
+  },
+  {
+   "file": "Teknik_–_grundskola.pdf",
+   "source": "https://www.skolverket.se/download/18.76a8bb051a1a1b6316b9b1a/1793969954367/Teknik%20%E2%80%93%20grundskola.pdf",
+   "bytes": 243584,
+   "sha256": "e766644d541ed878be495dc9adb8c0f28a683e41c984fc9d179625f823acb688"
+  }
+ ]
+}

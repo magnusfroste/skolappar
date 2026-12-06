@@ -49,6 +49,8 @@ export function buildLlmsTxt(store, siteUrl) {
     `A starter template with the hard parts solved: ${siteUrl}/starter/ (files: get_starter over MCP). ` +
     `Agent skills (SKILL.md): ${siteUrl}/skills\n\n` +
     `Teachers: printable maths worksheets for grades 1–6 with answer keys, made by code from the curriculum: ${siteUrl}/bladverket\n\n` +
+    `Parents and teachers: what the Swedish curriculum says per subject and grade, quoted with its source: ${siteUrl}/vad-ska-man-kunna ` +
+    '(agents: get_curriculum and quote_curriculum over MCP)\n\n' +
     `Submit the finished app over MCP at ${siteUrl}/mcp (streamable HTTP, no key): ` +
     'get_guide, list_categories, submit_app (needs the parent\'s first name and e-mail address), then app_status and app_stats.\n\n';
   if (extra) out += `${extra}\n\n`;
@@ -73,7 +75,7 @@ const STATIC_PAGES = [
   ['/integritet', 'yearly', '0.3'],
 ];
 
-export function buildSitemap(store, siteUrl) {
+export function buildSitemap(store, siteUrl, laroplan = null) {
   const today = day();
   const urls = STATIC_PAGES.map(([path, freq, prio]) =>
     `  <url>\n    <loc>${xml(siteUrl + path)}</loc>\n    <lastmod>${today}</lastmod>\n    <changefreq>${freq}</changefreq>\n    <priority>${prio}</priority>\n  </url>`
@@ -86,6 +88,11 @@ export function buildSitemap(store, siteUrl) {
   }
   for (const l of landingPages(store)) {
     urls.push(`  <url>\n    <loc>${xml(siteUrl + landingPath(l.subject, l.age))}</loc>\n    <lastmod>${today}</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>${l.age ? '0.7' : '0.8'}</priority>\n  </url>`);
+  }
+  // "Vad ska man kunna?": the overview, each subject and each subject × grade
+  for (const path of laroplan?.paths() || []) {
+    const depth = path.split('/').length;
+    urls.push(`  <url>\n    <loc>${xml(siteUrl + path)}</loc>\n    <lastmod>${today}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>${depth <= 3 ? '0.8' : '0.7'}</priority>\n  </url>`);
   }
   return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.join('\n')}\n</urlset>\n`;
 }

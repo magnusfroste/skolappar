@@ -1,0 +1,31 @@
+{
+ "about": "Word explanations shown beside a quote on /vad-ska-man-kunna, marked as ours (never as the curriculum's words). Only plain definitions of a term that stands in the quoted text – nothing about what a child should manage or when. 'match' is looked for in the quote, lower case; 'subjects' limits where.",
+ "terms": [
+  { "term": "naturliga tal", "match": ["naturliga tal"], "subjects": ["MA"], "text": "Naturliga tal är talen 0, 1, 2, 3 och så vidare." },
+  { "term": "positionssystemet", "match": ["positionssystemet"], "subjects": ["MA"], "text": "Positionssystemet är att en siffras värde beror på var i talet den står: i 52 är femman värd 50 och tvåan värd 2." },
+  { "term": "bråkform", "match": ["bråkform"], "subjects": ["MA"], "text": "Tal i bråkform skrivs med bråkstreck, till exempel 1/2 och 3/4." },
+  { "term": "decimalform", "match": ["decimalform"], "subjects": ["MA"], "text": "Tal i decimalform skrivs med decimaltecken, till exempel 0,5 och 2,75." },
+  { "term": "rationella tal", "match": ["rationella tal"], "subjects": ["MA"], "text": "Rationella tal är alla tal som kan skrivas som ett bråk av två heltal, till exempel 3/4, 0,5 och −2." },
+  { "term": "reella tal", "match": ["reella tal"], "subjects": ["MA"], "text": "Reella tal är alla tal på tallinjen – också de som inte kan skrivas som bråk, till exempel π." },
+  { "term": "de fyra räknesätten", "match": ["de fyra räknesätten"], "subjects": ["MA"], "text": "De fyra räknesätten är addition (plus), subtraktion (minus), multiplikation (gånger) och division (delat med)." },
+  { "term": "överslagsräkning", "match": ["överslagsräkning"], "subjects": ["MA"], "text": "Överslagsräkning är att räkna ungefär, med avrundade tal." },
+  { "term": "rimlighetsbedömning", "match": ["rimlighetsbedömning"], "subjects": ["MA"], "text": "Rimlighetsbedömning är att fundera över om ett svar kan stämma." },
+  { "term": "likhetstecknet", "match": ["likhetstecknet"], "subjects": ["MA"], "text": "Likhetstecknet (=) visar att det som står till vänster är lika mycket som det som står till höger." },
+  { "term": "obekanta tal", "match": ["obekanta tal"], "subjects": ["MA"], "text": "Ett obekant tal är ett tal man inte vet än, till exempel rutan i 3 + □ = 7." },
+  { "term": "variabler", "match": ["variabler"], "subjects": ["MA"], "text": "En variabel är en bokstav eller symbol som står för ett tal som kan variera, till exempel x." },
+  { "term": "ekvationer", "match": ["ekvationer"], "subjects": ["MA"], "text": "En ekvation är en likhet med ett obekant tal, till exempel x + 3 = 7." },
+  { "term": "storheter", "match": ["storheter"], "subjects": ["MA"], "text": "En storhet är något som går att mäta, till exempel längd, massa (vikt), volym och tid." },
+  { "term": "proportionella samband", "match": ["proportionella samband", "proportionalitet"], "subjects": ["MA"], "text": "I ett proportionellt samband ändras två saker i samma takt: dubbelt så många äpplen kostar dubbelt så mycket." },
+  { "term": "sannolikhet", "match": ["sannolikhet"], "subjects": ["MA"], "text": "Sannolikhet är hur troligt det är att något händer." },
+  { "term": "koordinatsystem", "match": ["koordinatsystem"], "subjects": ["MA"], "text": "Ett koordinatsystem har två tallinjer som korsar varandra, så att en punkts läge kan anges med två tal." },
+  { "term": "skala", "match": ["skala "], "subjects": ["MA"], "text": "Skala är hur mycket en bild eller karta är förminskad eller förstorad jämfört med verkligheten." },
+  { "term": "skönlitteratur", "match": ["skönlitteratur", "skönlitterära"], "subjects": ["SV", "SVA"], "text": "Skönlitteratur är påhittade berättelser, dikter och dramatik." },
+  { "term": "sakprosa", "match": ["sakprosa"], "subjects": ["SV", "SVA"], "text": "Sakprosa är texter om verkligheten, till exempel faktatexter, instruktioner och nyhetsartiklar." },
+  { "term": "lässtrategier", "match": ["lässtrategier"], "subjects": ["SV", "SVA"], "text": "Lässtrategier är sätt att ta sig an en text för att förstå den." },
+  { "term": "ordklasser", "match": ["ordklasser"], "subjects": ["SV", "SVA"], "text": "Ordklasser är grupper av ord, till exempel substantiv, verb och adjektiv." },
+  { "term": "skiljetecken", "match": ["skiljetecken"], "subjects": ["SV", "SVA"], "text": "Skiljetecken är till exempel punkt, frågetecken, utropstecken och kommatecken." },
+  { "term": "näringskedjor", "match": ["näringskedjor"], "subjects": ["BI"], "text": "En näringskedja visar vem som äter vem i naturen." },
+  { "term": "ekosystem", "match": ["ekosystem"], "subjects": ["BI"], "text": "Ett ekosystem är allt levande i ett område och miljön det lever i." },
+  { "term": "fotosyntes", "match": ["fotosyntes"], "subjects": ["BI"], "text": "Fotosyntes är hur växter gör socker och syre av koldioxid, vatten och solljus." }
+ ]
+}

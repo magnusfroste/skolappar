@@ -243,9 +243,10 @@ export function createPublicTools({ store, images, checkApp, content, curriculum
     },
     {
       name: 'get_curriculum',
-      title: 'Läroplanen (Lgr22): centralt innehåll',
+      title: 'Läroplanen (Lgr22): centralt innehåll, syfte och kriterier',
       description:
-        'Det centrala innehållet i grundskolans kursplaner (Lgr22), från Skolverkets öppna data. Utan argument: ämnena med stadier (1-3, 4-6, 7-9) och områden. ' +
+        'Grundskolans kursplaner (Lgr22), från Skolverkets öppna data. Utan argument: ämnena med stadier (1-3, 4-6, 7-9) och områden. ' +
+        'Med subject och include: också ämnets syfte med de långsiktiga målen ("förmågorna") och kriterierna (åk 3 där de finns; betygskriterier E–A i slutet av åk 6 och 9), ordagrant och med hänvisning (SKOLFS, version, giltighet). ' +
         'Med subject, stage, area eller search: punkterna, var och en med ett id (t.ex. MA.1-3.1.2). Använd det för att välja vad appen ska träna innan du bygger, ' +
         'och ange sedan id:n som curriculum_ids i submit_app. Skolappars årskurser: FK–2 och delar av 3–6 hör till stadiet 1-3, 3–6 annars till 4-6.',
       inputSchema: obj({
@@ -254,10 +255,12 @@ export function createPublicTools({ store, images, checkApp, content, curriculum
         grade: { type: ['string', 'integer'], maxLength: 20, description: 'I stället för stage: en årskurs (0–9, "åk 7", "F" för förskoleklass) eller Skolappars årskurs (fk-2, 3-6, 7-9). Blir stadiet den hör till.' },
         area: { type: 'string', pattern: AREA_ID, description: 'Ett områdes id, t.ex. MA.1-3.1.' },
         search: { type: 'string', minLength: 2, maxLength: 80, description: 'Ett eller flera ord, t.ex. bråk, klockan eller gånger. Vardagsord leds till läroplanens ord (klockan → tid); flest träffar först. Hittas inget kommer områdena att välja bland.' },
+        include: { type: 'array', items: { type: 'string', enum: ['purpose', 'criteria'] }, maxItems: 2, uniqueItems: true,
+          description: 'Kräver subject. purpose: ämnets syfte och långsiktiga mål. criteria: kriterierna – med stage eller grade bara de som hör till stadiet (åk 5 → slutet av åk 6), annars alla.' },
         limit: { type: 'integer', minimum: 1, maximum: 200, default: 60 },
       }),
       annotations: RO,
-      handler: ({ subject, stage, grade, area, search, limit = 60 }) => {
+      handler: ({ subject, stage, grade, area, search, include = [], limit = 60 }) => {
         if (!curriculum) fail('Läroplanen är inte tillgänglig just nu.');
         if (grade !== undefined && grade !== '') {
           const fromGrade = stageOfGrade(grade) ?? fail(`Okänd årskurs "${grade}". Ange 0–9 (0 eller F = förskoleklass), "åk 7", ett spann inom ett stadium (4-6) eller stage: 1-3, 4-6 eller 7-9.`);
@@ -265,11 +268,22 @@ export function createPublicTools({ store, images, checkApp, content, curriculum
           stage = fromGrade;
         }
         const source = `Skolverket, ${curriculum.source.name} (hämtad ${curriculum.source.fetched})`;
-        if (!subject && !stage && !area && !search) return { source, subjects: curriculum.overview() };
+        if (include.length && !subject) fail('include kräver subject, t.ex. subject: "MA", include: ["purpose", "criteria"].');
+        if (!subject && !stage && !area && !search) return { source, curriculum: curriculum.meta, subjects: curriculum.overview() };
         const points = curriculum.search({ subject, stage, area, q: search, limit });
         if (points.unknownSubject) {
           fail(`Okänt ämne "${subject}". Ange koden eller namnet: ${curriculum.overview().map((s) => `${s.subject} (${s.name})`).join(', ')}.`);
         }
+        // the rest of the syllabus, word for word: why the subject is taught and what is assessed
+        const more = {};
+        if (include.includes('purpose')) more.purpose = curriculum.purpose(subject);
+        if (include.includes('criteria')) {
+          const st = stage || null;
+          const within = st ? st.split('-').map(Number) : null;
+          more.criteria = curriculum.criteria(subject).filter((c) => !within || (Number(c.year) >= within[0] && Number(c.year) <= within[1]));
+          more.criteria_note = 'D och B har ingen egen text: kunskaperna bedöms sammantaget ligga mellan stegen. Orden i emphasis är de som läroplanen sätter i fetstil – de skiljer nivåerna åt.';
+        }
+        if (include.length) return { source, curriculum: curriculum.meta, ...((stage || area || search) ? { points } : {}), ...more };
         if (points.length || !search) return { source, points };
         // nothing has the word: Lgr22 is general – give the areas to choose from instead of an empty list
         const code = curriculum.subjectCode(subject);
@@ -280,6 +294,36 @@ export function createPublicTools({ store, images, checkApp, content, curriculum
           hint: `Ingen punkt innehåller "${search}" – läroplanen skriver allmänt (klockan är till exempel "tid" i MA.1-3.3.3). ` +
             'Välj ett område nedan och hämta dess punkter med area, eller sök på ett bredare ord.',
           areas: areas.slice(0, 40),
+        };
+      },
+    },
+    {
+      name: 'quote_curriculum',
+      title: 'Citat ur läroplanen',
+      description:
+        'Sök i hela kursplanerna – centralt innehåll, syfte och kriterier – och få ordagranna citat med hänvisning (läroplan, SKOLFS, version, ändringsdatum, giltighet). ' +
+        'För svar på "vad ska man kunna i matte i åk 3?" och liknande: citera, säg var det står, förklara sedan med egna ord – och blanda aldrig ihop de två. ' +
+        'Läroplanen anger innehåll per stadium (1-3, 4-6, 7-9), aldrig per årskurs: säg inte vad som hör till en viss årskurs. Vardagsord leds till läroplanens ord (klockan → tid). ' +
+        'parts: true söker i stället i läroplanens inledande delar (värdegrund, övergripande mål, förskoleklassen, fritidshemmet).',
+      inputSchema: obj({
+        query: { type: 'string', minLength: 2, maxLength: 120, description: 'Ett eller flera ord, t.ex. bråk, resonemang eller källkritik.' },
+        subject: { type: 'string', maxLength: 40, description: 'Ämnets kod eller namn, t.ex. MA, Matematik eller matte.' },
+        grade: { type: ['string', 'integer'], maxLength: 20, description: 'En årskurs 1–9: ger stadiet den hör till.' },
+        kinds: { type: 'array', items: { type: 'string', enum: ['content', 'purpose', 'criteria'] }, maxItems: 3, uniqueItems: true, description: 'Vad som söks: centralt innehåll, syfte, kriterier. Utelämnat: alla tre.' },
+        parts: { type: 'boolean', default: false, description: 'Sök i läroplanens del 1–4 i stället för i kursplanerna.' },
+        limit: { type: 'integer', minimum: 1, maximum: 50, default: 12 },
+      }, ['query']),
+      annotations: RO,
+      handler: ({ query, subject, grade, kinds, parts = false, limit = 12 }) => {
+        if (!curriculum) fail('Läroplanen är inte tillgänglig just nu.');
+        let stage;
+        if (grade !== undefined && grade !== '') stage = stageOfGrade(grade) ?? fail(`Okänd årskurs "${grade}". Ange 1–9.`);
+        const quotes = curriculum.quotes({ q: query, subject, grade: stage ? Number(stage[0]) : undefined, kinds: parts ? ['part'] : kinds, limit });
+        if (quotes.unknownSubject) fail(`Okänt ämne "${subject}". Ange koden eller namnet: ${curriculum.overview().map((s) => `${s.subject} (${s.name})`).join(', ')}.`);
+        return {
+          curriculum: curriculum.meta, quotes,
+          ...(quotes.length ? {} : { hint: 'Inget i texten har de orden – läroplanen skriver allmänt. Pröva ett bredare ord, eller hämta ämnets områden med get_curriculum.' }),
+          pages: `${siteUrl}/vad-ska-man-kunna`,
         };
       },
     },

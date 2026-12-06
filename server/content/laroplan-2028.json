@@ -1,0 +1,99 @@
+{
+ "about": "What comes after the curriculum we store, and until when ours is valid. Hand-kept: every fact below was read on Skolverket's pages on the date in 'checked' and has its source. Nothing here is taken from the proposals themselves. Change the facts and the date together.",
+ "replaces": "LGR22",
+ "current_source": { "publisher": "Skolverket", "title": "Läroplan (Lgr22) för grundskolan samt för förskoleklassen och fritidshemmet", "url": "https://www.skolverket.se/undervisning/grundskolan/laroplan-lgr22-for-grundskolan-samt-for-forskoleklassen-och-fritidshemmet" },
+ "checked": "2026-12-06",
+ "valid": {
+  "short": "gäller till och med vårterminen 2028",
+  "text": "Den här läroplanen gäller till och med vårterminen 2028. Höstterminen 2028 börjar nya läroplaner och kursplaner gälla för de flesta elever. De som då har ett eller två år kvar i grundskolan läser klart enligt den här."
+ },
+ "summary": [
+  "Hösten 2028 blir grundskolan tioårig. Förskoleklassen blir nya årskurs 1 och alla årskurser får ett nummer högre – det som i dag heter åk 3 heter då åk 4.",
+  "Samtidigt börjar nya läroplaner och kursplaner gälla för de flesta elever, och betygen A–F ersätts steg för steg av en skala från 1 till 10.",
+  "De nya kursplanerna är inte beslutade än. Det som står på den här sidan är dagens läroplan."
+ ],
+ "facts": [
+  {
+   "id": "tioarig",
+   "title": "Grundskolan blir tioårig hösten 2028",
+   "status": "beslutat",
+   "text": [
+    "Från hösten 2028 blir grundskolan tioårig. Lågstadiet blir fyraårigt och förskoleklassen upphör som egen skolform – den ersätts av en ny årskurs 1.",
+    "Barnen börjar första klass det år de fyller 6 år. Barn som är födda 2022 börjar alltså i årskurs 1 i stället för i förskoleklass."
+   ],
+   "source": "tioarig"
+  },
+  {
+   "id": "arskurser",
+   "title": "Alla årskurser får ett nummer högre",
+   "status": "beslutat",
+   "text": [
+    "När förskoleklassen blir nya årskurs 1 byter alla andra årskurser namn till nästa nummer. Den som skulle ha börjat i årskurs 1 hösten 2028 börjar i stället i årskurs 2, och den som skulle ha börjat i årskurs 9 blir bland de första som börjar i årskurs 10.",
+    "Ingen elev hoppar över en klass, och grundskolan slutar vid samma ålder som nu."
+   ],
+   "source": "tioarig"
+  },
+  {
+   "id": "nya-laroplaner",
+   "title": "Nya läroplaner och kursplaner från höstterminen 2028",
+   "status": "beslutat att de kommer – innehållet är inte beslutat",
+   "text": [
+    "Höstterminen 2028 börjar undervisningen enligt nya läroplaner och kursplaner för de flesta elever.",
+    "Undantag: de elever som bara har ett eller två år kvar i grundskolan läser klart enligt de nuvarande läroplanerna och kursplanerna.",
+    "Skolverkets förslag till nya läroplaner och kursplaner är på remiss från den 9 november 2026 till och med den 20 januari 2027. Efter det lämnar Skolverket omarbetade förslag till regeringen den 14 maj 2027. Det är regeringen som beslutar om läroplanerna."
+   ],
+   "source": "nya-laroplaner"
+  },
+  {
+   "id": "betyg",
+   "title": "Betygen blir 1–10 i stället för A–F",
+   "status": "beslutat",
+   "text": [
+    "Mellan 2028 och 2031 införs ett nytt betygssystem med en betygsskala i tio steg, där 1 är det lägsta betyget och 10 det högsta. Skalan har ingen godkäntgräns: alla betyg uttrycker en nivå av kunskaper, från begränsade till utmärkta.",
+    "Elever som hösten 2028 börjar i nya årskurs 9 eller 10 – det som i dag heter årskurs 8 och 9 – går klart med dagens betyg. Elever som då börjar i nya årskurs 8, dagens årskurs 7, får betyg enligt den nya skalan."
+   ],
+   "levels": [
+    { "grades": "1–3", "name": "begränsade kunskaper" },
+    { "grades": "4–5", "name": "godtagbara kunskaper" },
+    { "grades": "6–7", "name": "goda kunskaper" },
+    { "grades": "8–9", "name": "mycket goda kunskaper" },
+    { "grades": "10", "name": "utmärkta kunskaper" }
+   ],
+   "source": "betyg"
+  }
+ ],
+ "grades": {
+  "title": "Vilken årskurs börjar mitt barn i hösten 2028?",
+  "intro": "Leta upp var barnet går läsåret 2027/28. Till höger står vad årskursen heter när höstterminen 2028 börjar.",
+  "columns": ["Läsåret 2027/28", "Hösten 2028 börjar barnet i"],
+  "rows": [
+   ["Förskolan (barn födda 2022)", "årskurs 1"],
+   ["Förskoleklass", "årskurs 2"],
+   ["Årskurs 1", "årskurs 3"],
+   ["Årskurs 2", "årskurs 4"],
+   ["Årskurs 3", "årskurs 5"],
+   ["Årskurs 4", "årskurs 6"],
+   ["Årskurs 5", "årskurs 7"],
+   ["Årskurs 6", "årskurs 8"],
+   ["Årskurs 7", "årskurs 9"],
+   ["Årskurs 8", "årskurs 10"],
+   ["Årskurs 9", "gymnasiet (grundskolan är klar)"]
+  ],
+  "note": "Barnet flyttar upp ett år som vanligt och årskursen får dessutom ett nummer högre. Ingen hoppar över en klass.",
+  "source": "tioarig"
+ },
+ "proposal": {
+  "label": "Förslag – inte beslutat",
+  "text": [
+   "I Skolverkets förslag anges mål och innehåll för varje stadium, och i svenska, svenska som andraspråk och matematik även för vissa årskurser i lågstadiet. Förslagen kan ändras efter remissen, och regeringen har inte beslutat om dem.",
+   "Vi visar därför inget ur förslagen som om det vore regler. När de nya läroplanerna är beslutade lägger vi in dem här, bredvid dagens."
+  ],
+  "source": "nya-laroplaner"
+ },
+ "sources": {
+  "tioarig": { "publisher": "Skolverket", "title": "Tioårig grundskola", "url": "https://www.skolverket.se/styrning-och-ansvar/en-skola-i-forandring/tioarig-grundskola", "updated": "2026-11-23" },
+  "nya-laroplaner": { "publisher": "Skolverket", "title": "De nya läro- och kursplanerna", "url": "https://www.skolverket.se/styrning-och-ansvar/en-skola-i-forandring/nya-laroplaner-och-kursplaner", "updated": "2026-11-12" },
+  "betyg": { "publisher": "Skolverket", "title": "Nytt betygssystem", "url": "https://www.skolverket.se/styrning-och-ansvar/en-skola-i-forandring/nytt-betygssystem" },
+  "remiss": { "publisher": "Skolverket", "title": "Remiss: Förslag på nya läroplaner och kursplaner", "url": "https://www.skolverket.se/om-skolverket/det-har-gor-skolverket/skolverkets-remisser/remisser/2026-11-09-remiss-forslag-pa-nya-laroplaner-och-kursplaner-for-grundskolan-anpassade-grundskolan-specialskolan-och-sameskolan" }
+ }
+}
