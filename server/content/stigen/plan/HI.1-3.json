@@ -240,17 +240,17 @@
       "Hällristningar är bokstäver som går att läsa."
      ],
      "blad": [
-      { "id": "HI-3-02-01", "typ": "teori", "titel": "Den glänsande metallen", "mal": ["HI-3-02.1"], "status": "planerad" },
-      { "id": "HI-3-02-02", "typ": "ovning", "titel": "Byta till sig brons", "mal": ["HI-3-02.1"], "status": "planerad" },
-      { "id": "HI-3-02-03", "typ": "teori", "titel": "Bilder i berget", "mal": ["HI-3-02.2"], "status": "planerad" },
-      { "id": "HI-3-02-04", "typ": "ovning", "titel": "Tolka hällristningen", "mal": ["HI-3-02.2"], "status": "planerad" },
-      { "id": "HI-3-02-05", "typ": "laboration", "titel": "Rista din egen berättelse", "mal": ["HI-3-02.2"], "status": "planerad" },
-      { "id": "HI-3-02-06", "typ": "teori", "titel": "Sten eller brons?", "mal": ["HI-3-02.3"], "status": "planerad" },
-      { "id": "HI-3-02-07", "typ": "ovning", "titel": "Jämför två åldrar", "mal": ["HI-3-02.3"], "status": "planerad" },
-      { "id": "HI-3-02-08", "typ": "sammanfattning", "titel": "Sammanfattning: Bronsåldern", "mal": ["HI-3-02.1", "HI-3-02.2", "HI-3-02.3"], "status": "planerad" },
-      { "id": "HI-3-02-09", "typ": "diagnos", "titel": "Diagnos: Bronsåldern", "mal": ["HI-3-02.1", "HI-3-02.2", "HI-3-02.3"], "status": "planerad" },
-      { "id": "HI-3-02-10", "typ": "repetition", "titel": "En gång till: bronsåldern", "mal": ["HI-3-02.1", "HI-3-02.2", "HI-3-02.3"], "status": "planerad" },
-      { "id": "HI-3-02-11", "typ": "utmaning", "titel": "Utmaning: Handelsresan", "mal": ["HI-3-02.1", "HI-3-02.2", "HI-3-02.3"], "status": "planerad" }
+      { "id": "HI-3-02-01", "typ": "teori", "titel": "Den glänsande metallen", "mal": ["HI-3-02.1"], "status": "utkast" },
+      { "id": "HI-3-02-02", "typ": "ovning", "titel": "Byta till sig brons", "mal": ["HI-3-02.1"], "status": "utkast" },
+      { "id": "HI-3-02-03", "typ": "teori", "titel": "Bilder i berget", "mal": ["HI-3-02.2"], "status": "utkast" },
+      { "id": "HI-3-02-04", "typ": "ovning", "titel": "Tolka hällristningen", "mal": ["HI-3-02.2"], "status": "utkast" },
+      { "id": "HI-3-02-05", "typ": "laboration", "titel": "Rista din egen berättelse", "mal": ["HI-3-02.2"], "status": "utkast" },
+      { "id": "HI-3-02-06", "typ": "teori", "titel": "Sten eller brons?", "mal": ["HI-3-02.3"], "status": "utkast" },
+      { "id": "HI-3-02-07", "typ": "ovning", "titel": "Jämför två åldrar", "mal": ["HI-3-02.3"], "status": "utkast" },
+      { "id": "HI-3-02-08", "typ": "sammanfattning", "titel": "Sammanfattning: Bronsåldern", "mal": ["HI-3-02.1", "HI-3-02.2", "HI-3-02.3"], "status": "utkast" },
+      { "id": "HI-3-02-09", "typ": "diagnos", "titel": "Diagnos: Bronsåldern", "mal": ["HI-3-02.1", "HI-3-02.2", "HI-3-02.3"], "status": "utkast" },
+      { "id": "HI-3-02-10", "typ": "repetition", "titel": "En gång till: bronsåldern", "mal": ["HI-3-02.1", "HI-3-02.2", "HI-3-02.3"], "status": "utkast" },
+      { "id": "HI-3-02-11", "typ": "utmaning", "titel": "Utmaning: Handelsresan", "mal": ["HI-3-02.1", "HI-3-02.2", "HI-3-02.3"], "status": "utkast" }
      ]
     },
     {
