@@ -55,18 +55,18 @@
             "Det vita som syns ovanför kastrullen är vattenånga."
           ],
           "blad": [
-            { "id": "KE-1-02-01", "typ": "teori", "titel": "Vattnets tre former", "mal": ["KE-1-02.1"], "status": "planerad" },
-            { "id": "KE-1-02-02", "typ": "ovning", "titel": "Fast, flytande eller gas?", "mal": ["KE-1-02.1"], "status": "planerad" },
-            { "id": "KE-1-02-03", "typ": "teori", "titel": "Smälta och frysa", "mal": ["KE-1-02.2"], "status": "planerad" },
-            { "id": "KE-1-02-04", "typ": "laboration", "titel": "Isbiten på fatet", "mal": ["KE-1-02.2"], "status": "planerad" },
-            { "id": "KE-1-02-05", "typ": "laboration", "titel": "Muggen i frysen", "mal": ["KE-1-02.2"], "status": "planerad" },
-            { "id": "KE-1-02-06", "typ": "teori", "titel": "Vart tog pölen vägen?", "mal": ["KE-1-02.3"], "status": "planerad" },
-            { "id": "KE-1-02-07", "typ": "laboration", "titel": "Två fat – ett i solen, ett i skuggan", "mal": ["KE-1-02.3"], "status": "planerad" },
-            { "id": "KE-1-02-08", "typ": "ovning", "titel": "Vattnets förvandlingar", "mal": ["KE-1-02.2","KE-1-02.3"], "status": "planerad" },
-            { "id": "KE-1-02-09", "typ": "sammanfattning", "titel": "Sammanfattning: vattnets tre former", "mal": ["KE-1-02.1","KE-1-02.2","KE-1-02.3"], "status": "planerad" },
-            { "id": "KE-1-02-10", "typ": "diagnos", "titel": "Diagnos: vattnets tre former", "mal": ["KE-1-02.1","KE-1-02.2","KE-1-02.3"], "status": "planerad" },
-            { "id": "KE-1-02-11", "typ": "repetition", "titel": "En gång till: is, vatten, ånga", "mal": ["KE-1-02.1","KE-1-02.2","KE-1-02.3"], "status": "planerad" },
-            { "id": "KE-1-02-12", "typ": "utmaning", "titel": "Utmaning: den försvunna snögubben", "mal": ["KE-1-02.1","KE-1-02.2","KE-1-02.3"], "status": "planerad" }
+            { "id": "KE-1-02-01", "typ": "teori", "titel": "Vattnets tre former", "mal": ["KE-1-02.1"], "status": "utkast" },
+            { "id": "KE-1-02-02", "typ": "ovning", "titel": "Fast, flytande eller gas?", "mal": ["KE-1-02.1"], "status": "utkast" },
+            { "id": "KE-1-02-03", "typ": "teori", "titel": "Smälta och frysa", "mal": ["KE-1-02.2"], "status": "utkast" },
+            { "id": "KE-1-02-04", "typ": "laboration", "titel": "Isbiten på fatet", "mal": ["KE-1-02.2"], "status": "utkast" },
+            { "id": "KE-1-02-05", "typ": "laboration", "titel": "Muggen i frysen", "mal": ["KE-1-02.2"], "status": "utkast" },
+            { "id": "KE-1-02-06", "typ": "teori", "titel": "Vart tog pölen vägen?", "mal": ["KE-1-02.3"], "status": "utkast" },
+            { "id": "KE-1-02-07", "typ": "laboration", "titel": "Två fat – ett i solen, ett i skuggan", "mal": ["KE-1-02.3"], "status": "utkast" },
+            { "id": "KE-1-02-08", "typ": "ovning", "titel": "Vattnets förvandlingar", "mal": ["KE-1-02.2","KE-1-02.3"], "status": "utkast" },
+            { "id": "KE-1-02-09", "typ": "sammanfattning", "titel": "Sammanfattning: vattnets tre former", "mal": ["KE-1-02.1","KE-1-02.2","KE-1-02.3"], "status": "utkast" },
+            { "id": "KE-1-02-10", "typ": "diagnos", "titel": "Diagnos: vattnets tre former", "mal": ["KE-1-02.1","KE-1-02.2","KE-1-02.3"], "status": "utkast" },
+            { "id": "KE-1-02-11", "typ": "repetition", "titel": "En gång till: is, vatten, ånga", "mal": ["KE-1-02.1","KE-1-02.2","KE-1-02.3"], "status": "utkast" },
+            { "id": "KE-1-02-12", "typ": "utmaning", "titel": "Utmaning: den försvunna snögubben", "mal": ["KE-1-02.1","KE-1-02.2","KE-1-02.3"], "status": "utkast" }
           ] }
       ] },
     { "ak": "2",
@@ -149,17 +149,17 @@
             "Batterier kan slängas i vanliga soppåsen."
           ],
           "blad": [
-            { "id": "KE-2-03-01", "typ": "teori", "titel": "Skräp eller material?", "mal": ["KE-2-03.1"], "status": "planerad" },
-            { "id": "KE-2-03-02", "typ": "ovning", "titel": "Sortera förpackningarna", "mal": ["KE-2-03.1"], "status": "planerad" },
-            { "id": "KE-2-03-03", "typ": "teori", "titel": "Återvinning – gammalt blir nytt", "mal": ["KE-2-03.2"], "status": "planerad" },
-            { "id": "KE-2-03-04", "typ": "ovning", "titel": "Vad blir det sen?", "mal": ["KE-2-03.2"], "status": "planerad" },
-            { "id": "KE-2-03-05", "typ": "laboration", "titel": "Gör eget papper", "mal": ["KE-2-03.2"], "status": "planerad" },
-            { "id": "KE-2-03-06", "typ": "teori", "titel": "Pant och farligt avfall", "mal": ["KE-2-03.3"], "status": "planerad" },
-            { "id": "KE-2-03-07", "typ": "ovning", "titel": "Var slänger jag det?", "mal": ["KE-2-03.3"], "status": "planerad" },
-            { "id": "KE-2-03-08", "typ": "sammanfattning", "titel": "Sammanfattning: sortera och återvinna", "mal": ["KE-2-03.1","KE-2-03.2","KE-2-03.3"], "status": "planerad" },
-            { "id": "KE-2-03-09", "typ": "diagnos", "titel": "Diagnos: sortera och återvinna", "mal": ["KE-2-03.1","KE-2-03.2","KE-2-03.3"], "status": "planerad" },
-            { "id": "KE-2-03-10", "typ": "repetition", "titel": "En gång till: sortera rätt", "mal": ["KE-2-03.1","KE-2-03.2","KE-2-03.3"], "status": "planerad" },
-            { "id": "KE-2-03-11", "typ": "utmaning", "titel": "Utmaning: klassens sopspaning", "mal": ["KE-2-03.1","KE-2-03.2","KE-2-03.3"], "status": "planerad" }
+            { "id": "KE-2-03-01", "typ": "teori", "titel": "Skräp eller material?", "mal": ["KE-2-03.1"], "status": "utkast" },
+            { "id": "KE-2-03-02", "typ": "ovning", "titel": "Sortera förpackningarna", "mal": ["KE-2-03.1"], "status": "utkast" },
+            { "id": "KE-2-03-03", "typ": "teori", "titel": "Återvinning – gammalt blir nytt", "mal": ["KE-2-03.2"], "status": "utkast" },
+            { "id": "KE-2-03-04", "typ": "ovning", "titel": "Vad blir det sen?", "mal": ["KE-2-03.2"], "status": "utkast" },
+            { "id": "KE-2-03-05", "typ": "laboration", "titel": "Gör eget papper", "mal": ["KE-2-03.2"], "status": "utkast" },
+            { "id": "KE-2-03-06", "typ": "teori", "titel": "Pant och farligt avfall", "mal": ["KE-2-03.3"], "status": "utkast" },
+            { "id": "KE-2-03-07", "typ": "ovning", "titel": "Var slänger jag det?", "mal": ["KE-2-03.3"], "status": "utkast" },
+            { "id": "KE-2-03-08", "typ": "sammanfattning", "titel": "Sammanfattning: sortera och återvinna", "mal": ["KE-2-03.1","KE-2-03.2","KE-2-03.3"], "status": "utkast" },
+            { "id": "KE-2-03-09", "typ": "diagnos", "titel": "Diagnos: sortera och återvinna", "mal": ["KE-2-03.1","KE-2-03.2","KE-2-03.3"], "status": "utkast" },
+            { "id": "KE-2-03-10", "typ": "repetition", "titel": "En gång till: sortera rätt", "mal": ["KE-2-03.1","KE-2-03.2","KE-2-03.3"], "status": "utkast" },
+            { "id": "KE-2-03-11", "typ": "utmaning", "titel": "Utmaning: klassens sopspaning", "mal": ["KE-2-03.1","KE-2-03.2","KE-2-03.3"], "status": "utkast" }
           ] }
       ] },
     { "ak": "3",
@@ -218,19 +218,19 @@
             "Vatten som är klart är rent."
           ],
           "blad": [
-            { "id": "KE-3-02-01", "typ": "teori", "titel": "Fem sätt att dela upp", "mal": ["KE-3-02.1"], "status": "planerad" },
-            { "id": "KE-3-02-02", "typ": "ovning", "titel": "Vilken metod passar?", "mal": ["KE-3-02.1"], "status": "planerad" },
-            { "id": "KE-3-02-03", "typ": "teori", "titel": "Filtrering – hål som släpper igenom", "mal": ["KE-3-02.2"], "status": "planerad" },
-            { "id": "KE-3-02-04", "typ": "laboration", "titel": "Bästa filtret", "mal": ["KE-3-02.2","KE-3-02.3"], "status": "planerad" },
-            { "id": "KE-3-02-05", "typ": "teori", "titel": "Avdunstning – vattnet går, saltet stannar", "mal": ["KE-3-02.2"], "status": "planerad" },
-            { "id": "KE-3-02-06", "typ": "laboration", "titel": "Saltkristaller på fatet", "mal": ["KE-3-02.2"], "status": "planerad" },
-            { "id": "KE-3-02-07", "typ": "laboration", "titel": "Uppdraget: sand, salt, gem och pärlor", "mal": ["KE-3-02.1","KE-3-02.3"], "status": "planerad" },
-            { "id": "KE-3-02-08", "typ": "ovning", "titel": "Steg för steg", "mal": ["KE-3-02.1","KE-3-02.3"], "status": "planerad" },
-            { "id": "KE-3-02-09", "typ": "teori", "titel": "Klart men inte rent", "mal": ["KE-3-02.2"], "status": "planerad" },
-            { "id": "KE-3-02-10", "typ": "sammanfattning", "titel": "Sammanfattning: dela upp blandningar", "mal": ["KE-3-02.1","KE-3-02.2","KE-3-02.3"], "status": "planerad" },
-            { "id": "KE-3-02-11", "typ": "diagnos", "titel": "Diagnos: dela upp blandningar", "mal": ["KE-3-02.1","KE-3-02.2","KE-3-02.3"], "status": "planerad" },
-            { "id": "KE-3-02-12", "typ": "repetition", "titel": "En gång till: välj metod", "mal": ["KE-3-02.1","KE-3-02.2","KE-3-02.3"], "status": "planerad" },
-            { "id": "KE-3-02-13", "typ": "utmaning", "titel": "Utmaning: skeppsbrottet", "mal": ["KE-3-02.1","KE-3-02.2","KE-3-02.3"], "status": "planerad" }
+            { "id": "KE-3-02-01", "typ": "teori", "titel": "Fem sätt att dela upp", "mal": ["KE-3-02.1"], "status": "utkast" },
+            { "id": "KE-3-02-02", "typ": "ovning", "titel": "Vilken metod passar?", "mal": ["KE-3-02.1"], "status": "utkast" },
+            { "id": "KE-3-02-03", "typ": "teori", "titel": "Filtrering – hål som släpper igenom", "mal": ["KE-3-02.2"], "status": "utkast" },
+            { "id": "KE-3-02-04", "typ": "laboration", "titel": "Bästa filtret", "mal": ["KE-3-02.2","KE-3-02.3"], "status": "utkast" },
+            { "id": "KE-3-02-05", "typ": "teori", "titel": "Avdunstning – vattnet går, saltet stannar", "mal": ["KE-3-02.2"], "status": "utkast" },
+            { "id": "KE-3-02-06", "typ": "laboration", "titel": "Saltkristaller på fatet", "mal": ["KE-3-02.2"], "status": "utkast" },
+            { "id": "KE-3-02-07", "typ": "laboration", "titel": "Uppdraget: sand, salt, gem och pärlor", "mal": ["KE-3-02.1","KE-3-02.3"], "status": "utkast" },
+            { "id": "KE-3-02-08", "typ": "ovning", "titel": "Steg för steg", "mal": ["KE-3-02.1","KE-3-02.3"], "status": "utkast" },
+            { "id": "KE-3-02-09", "typ": "teori", "titel": "Klart men inte rent", "mal": ["KE-3-02.2"], "status": "utkast" },
+            { "id": "KE-3-02-10", "typ": "sammanfattning", "titel": "Sammanfattning: dela upp blandningar", "mal": ["KE-3-02.1","KE-3-02.2","KE-3-02.3"], "status": "utkast" },
+            { "id": "KE-3-02-11", "typ": "diagnos", "titel": "Diagnos: dela upp blandningar", "mal": ["KE-3-02.1","KE-3-02.2","KE-3-02.3"], "status": "utkast" },
+            { "id": "KE-3-02-12", "typ": "repetition", "titel": "En gång till: välj metod", "mal": ["KE-3-02.1","KE-3-02.2","KE-3-02.3"], "status": "utkast" },
+            { "id": "KE-3-02-13", "typ": "utmaning", "titel": "Utmaning: skeppsbrottet", "mal": ["KE-3-02.1","KE-3-02.2","KE-3-02.3"], "status": "utkast" }
           ] },
         { "id": "KE-3-03", "titel": "Material förr och nu – berättelser och kretslopp", "termin": "vt", "veckor": 2,
           "laroplan": ["KE.1-3.5.2","KE.1-3.4.1","BI.1-3.5.2","FY.1-3.5.2","BI.1-3.4.1","FY.1-3.4.1"],
@@ -245,15 +245,15 @@
             "Det som forskare trodde förr var bara dumheter."
           ],
           "blad": [
-            { "id": "KE-3-03-01", "typ": "las", "titel": "Saltets långa resa", "mal": ["KE-3-03.1"], "status": "planerad" },
-            { "id": "KE-3-03-02", "typ": "las", "titel": "Fyra element – en gammal idé som fick ge sig", "mal": ["KE-3-03.1"], "status": "planerad" },
-            { "id": "KE-3-03-03", "typ": "teori", "titel": "Material kan gå runt, runt", "mal": ["KE-3-03.2"], "status": "planerad" },
-            { "id": "KE-3-03-04", "typ": "ovning", "titel": "Sortera efter egenskaper", "mal": ["KE-3-03.2"], "status": "planerad" },
-            { "id": "KE-3-03-05", "typ": "laboration", "titel": "Magneten på återvinningen", "mal": ["KE-3-03.2"], "status": "planerad" },
-            { "id": "KE-3-03-06", "typ": "sammanfattning", "titel": "Sammanfattning: material förr och nu", "mal": ["KE-3-03.1","KE-3-03.2"], "status": "planerad" },
-            { "id": "KE-3-03-07", "typ": "diagnos", "titel": "Diagnos: material förr och nu", "mal": ["KE-3-03.1","KE-3-03.2"], "status": "planerad" },
-            { "id": "KE-3-03-08", "typ": "repetition", "titel": "En gång till: material och återvinning", "mal": ["KE-3-03.1","KE-3-03.2"], "status": "planerad" },
-            { "id": "KE-3-03-09", "typ": "utmaning", "titel": "Utmaning: framtidens material", "mal": ["KE-3-03.1","KE-3-03.2"], "status": "planerad" }
+            { "id": "KE-3-03-01", "typ": "las", "titel": "Saltets långa resa", "mal": ["KE-3-03.1"], "status": "utkast" },
+            { "id": "KE-3-03-02", "typ": "las", "titel": "Fyra element – en gammal idé som fick ge sig", "mal": ["KE-3-03.1"], "status": "utkast" },
+            { "id": "KE-3-03-03", "typ": "teori", "titel": "Material kan gå runt, runt", "mal": ["KE-3-03.2"], "status": "utkast" },
+            { "id": "KE-3-03-04", "typ": "ovning", "titel": "Sortera efter egenskaper", "mal": ["KE-3-03.2"], "status": "utkast" },
+            { "id": "KE-3-03-05", "typ": "laboration", "titel": "Magneten på återvinningen", "mal": ["KE-3-03.2"], "status": "utkast" },
+            { "id": "KE-3-03-06", "typ": "sammanfattning", "titel": "Sammanfattning: material förr och nu", "mal": ["KE-3-03.1","KE-3-03.2"], "status": "utkast" },
+            { "id": "KE-3-03-07", "typ": "diagnos", "titel": "Diagnos: material förr och nu", "mal": ["KE-3-03.1","KE-3-03.2"], "status": "utkast" },
+            { "id": "KE-3-03-08", "typ": "repetition", "titel": "En gång till: material och återvinning", "mal": ["KE-3-03.1","KE-3-03.2"], "status": "utkast" },
+            { "id": "KE-3-03-09", "typ": "utmaning", "titel": "Utmaning: framtidens material", "mal": ["KE-3-03.1","KE-3-03.2"], "status": "utkast" }
           ] }
       ] }
   ]

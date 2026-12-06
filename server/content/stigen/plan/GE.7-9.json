@@ -217,19 +217,19 @@
             "Urbanisering betyder att det byggs fler städer."
           ],
           "blad": [
-            { "id": "GE-8-02-01", "typ": "teori", "titel": "Varför flyttar människor? Push och pull", "mal": ["GE-8-02.1"], "status": "planerad" },
-            { "id": "GE-8-02-02", "typ": "ovning", "titel": "Skäl att stanna, skäl att gå", "mal": ["GE-8-02.1"], "status": "planerad" },
-            { "id": "GE-8-02-03", "typ": "teori", "titel": "Världens migrationsmönster", "mal": ["GE-8-02.2"], "status": "planerad" },
-            { "id": "GE-8-02-04", "typ": "teori", "titel": "Landet man lämnar och landet man kommer till", "mal": ["GE-8-02.2"], "status": "planerad" },
-            { "id": "GE-8-02-05", "typ": "ovning", "titel": "Flöden på kartan", "mal": ["GE-8-02.2"], "status": "planerad" },
-            { "id": "GE-8-02-06", "typ": "teori", "titel": "Världen flyttar till staden", "mal": ["GE-8-02.3"], "status": "planerad" },
-            { "id": "GE-8-02-07", "typ": "teori", "titel": "Megastäder: möjligheter och problem", "mal": ["GE-8-02.3"], "status": "planerad" },
-            { "id": "GE-8-02-08", "typ": "ovning", "titel": "Stadens dragkraft", "mal": ["GE-8-02.3"], "status": "planerad" },
-            { "id": "GE-8-02-09", "typ": "skriv", "titel": "Flytta eller stanna? Ett resonemang i flera led", "mal": ["GE-8-02.1", "GE-8-02.2", "GE-8-02.3"], "status": "planerad" },
-            { "id": "GE-8-02-10", "typ": "sammanfattning", "titel": "Sammanfattning: migration och städer", "mal": ["GE-8-02.1", "GE-8-02.2", "GE-8-02.3"], "status": "planerad" },
-            { "id": "GE-8-02-11", "typ": "diagnos", "titel": "Diagnos: migration och städer", "mal": ["GE-8-02.1", "GE-8-02.2", "GE-8-02.3"], "status": "planerad" },
-            { "id": "GE-8-02-12", "typ": "repetition", "titel": "En gång till: push, pull och urbanisering", "mal": ["GE-8-02.1", "GE-8-02.2", "GE-8-02.3"], "status": "planerad" },
-            { "id": "GE-8-02-13", "typ": "utmaning", "titel": "Planera en stad för en miljon nya invånare", "mal": ["GE-8-02.1", "GE-8-02.2", "GE-8-02.3"], "status": "planerad" }
+            { "id": "GE-8-02-01", "typ": "teori", "titel": "Varför flyttar människor? Push och pull", "mal": ["GE-8-02.1"], "status": "utkast" },
+            { "id": "GE-8-02-02", "typ": "ovning", "titel": "Skäl att stanna, skäl att gå", "mal": ["GE-8-02.1"], "status": "utkast" },
+            { "id": "GE-8-02-03", "typ": "teori", "titel": "Världens migrationsmönster", "mal": ["GE-8-02.2"], "status": "utkast" },
+            { "id": "GE-8-02-04", "typ": "teori", "titel": "Landet man lämnar och landet man kommer till", "mal": ["GE-8-02.2"], "status": "utkast" },
+            { "id": "GE-8-02-05", "typ": "ovning", "titel": "Flöden på kartan", "mal": ["GE-8-02.2"], "status": "utkast" },
+            { "id": "GE-8-02-06", "typ": "teori", "titel": "Världen flyttar till staden", "mal": ["GE-8-02.3"], "status": "utkast" },
+            { "id": "GE-8-02-07", "typ": "teori", "titel": "Megastäder: möjligheter och problem", "mal": ["GE-8-02.3"], "status": "utkast" },
+            { "id": "GE-8-02-08", "typ": "ovning", "titel": "Stadens dragkraft", "mal": ["GE-8-02.3"], "status": "utkast" },
+            { "id": "GE-8-02-09", "typ": "skriv", "titel": "Flytta eller stanna? Ett resonemang i flera led", "mal": ["GE-8-02.1", "GE-8-02.2", "GE-8-02.3"], "status": "utkast" },
+            { "id": "GE-8-02-10", "typ": "sammanfattning", "titel": "Sammanfattning: migration och städer", "mal": ["GE-8-02.1", "GE-8-02.2", "GE-8-02.3"], "status": "utkast" },
+            { "id": "GE-8-02-11", "typ": "diagnos", "titel": "Diagnos: migration och städer", "mal": ["GE-8-02.1", "GE-8-02.2", "GE-8-02.3"], "status": "utkast" },
+            { "id": "GE-8-02-12", "typ": "repetition", "titel": "En gång till: push, pull och urbanisering", "mal": ["GE-8-02.1", "GE-8-02.2", "GE-8-02.3"], "status": "utkast" },
+            { "id": "GE-8-02-13", "typ": "utmaning", "titel": "Planera en stad för en miljon nya invånare", "mal": ["GE-8-02.1", "GE-8-02.2", "GE-8-02.3"], "status": "utkast" }
           ]
         },
         {
@@ -260,22 +260,22 @@
             "I Sverige finns inga sårbara platser."
           ],
           "blad": [
-            { "id": "GE-8-03-01", "typ": "teori", "titel": "När blir en naturhändelse en katastrof?", "mal": ["GE-8-03.1"], "status": "planerad" },
-            { "id": "GE-8-03-02", "typ": "ovning", "titel": "Fara, sårbarhet och risk", "mal": ["GE-8-03.1"], "status": "planerad" },
-            { "id": "GE-8-03-03", "typ": "teori", "titel": "Översvämningar: floder, kuster och skyfall", "mal": ["GE-8-03.2"], "status": "planerad" },
-            { "id": "GE-8-03-04", "typ": "teori", "titel": "Torka och ökenspridning", "mal": ["GE-8-03.2"], "status": "planerad" },
-            { "id": "GE-8-03-05", "typ": "teori", "titel": "Tropiska cykloner", "mal": ["GE-8-03.2"], "status": "planerad" },
-            { "id": "GE-8-03-06", "typ": "ovning", "titel": "Sårbara platser på världskartan", "mal": ["GE-8-03.2"], "status": "planerad" },
-            { "id": "GE-8-03-07", "typ": "teori", "titel": "Samma skalv, olika följder", "mal": ["GE-8-03.3"], "status": "planerad" },
-            { "id": "GE-8-03-08", "typ": "ovning", "titel": "Jämför två katastrofer", "mal": ["GE-8-03.3"], "status": "planerad" },
-            { "id": "GE-8-03-09", "typ": "teori", "titel": "Bygga klokt: planering som räddar liv", "mal": ["GE-8-03.4"], "status": "planerad" },
-            { "id": "GE-8-03-10", "typ": "teori", "titel": "Sårbart i Sverige: skred, skyfall och stigande hav", "mal": ["GE-8-03.4"], "status": "planerad" },
-            { "id": "GE-8-03-11", "typ": "ovning", "titel": "Planera en säkrare stad", "mal": ["GE-8-03.4"], "status": "planerad" },
-            { "id": "GE-8-03-12", "typ": "skriv", "titel": "Analysera en sårbar plats", "mal": ["GE-8-03.1", "GE-8-03.3", "GE-8-03.4"], "status": "planerad" },
-            { "id": "GE-8-03-13", "typ": "sammanfattning", "titel": "Sammanfattning: sårbara platser", "mal": ["GE-8-03.1", "GE-8-03.2", "GE-8-03.3", "GE-8-03.4"], "status": "planerad" },
-            { "id": "GE-8-03-14", "typ": "diagnos", "titel": "Diagnos: sårbara platser", "mal": ["GE-8-03.1", "GE-8-03.2", "GE-8-03.3", "GE-8-03.4"], "status": "planerad" },
-            { "id": "GE-8-03-15", "typ": "repetition", "titel": "En gång till: risk och sårbarhet", "mal": ["GE-8-03.1", "GE-8-03.2", "GE-8-03.3", "GE-8-03.4"], "status": "planerad" },
-            { "id": "GE-8-03-16", "typ": "utmaning", "titel": "Du är kommunens riskutredare", "mal": ["GE-8-03.1", "GE-8-03.2", "GE-8-03.3", "GE-8-03.4"], "status": "planerad" }
+            { "id": "GE-8-03-01", "typ": "teori", "titel": "När blir en naturhändelse en katastrof?", "mal": ["GE-8-03.1"], "status": "utkast" },
+            { "id": "GE-8-03-02", "typ": "ovning", "titel": "Fara, sårbarhet och risk", "mal": ["GE-8-03.1"], "status": "utkast" },
+            { "id": "GE-8-03-03", "typ": "teori", "titel": "Översvämningar: floder, kuster och skyfall", "mal": ["GE-8-03.2"], "status": "utkast" },
+            { "id": "GE-8-03-04", "typ": "teori", "titel": "Torka och ökenspridning", "mal": ["GE-8-03.2"], "status": "utkast" },
+            { "id": "GE-8-03-05", "typ": "teori", "titel": "Tropiska cykloner", "mal": ["GE-8-03.2"], "status": "utkast" },
+            { "id": "GE-8-03-06", "typ": "ovning", "titel": "Sårbara platser på världskartan", "mal": ["GE-8-03.2"], "status": "utkast" },
+            { "id": "GE-8-03-07", "typ": "teori", "titel": "Samma skalv, olika följder", "mal": ["GE-8-03.3"], "status": "utkast" },
+            { "id": "GE-8-03-08", "typ": "ovning", "titel": "Jämför två katastrofer", "mal": ["GE-8-03.3"], "status": "utkast" },
+            { "id": "GE-8-03-09", "typ": "teori", "titel": "Bygga klokt: planering som räddar liv", "mal": ["GE-8-03.4"], "status": "utkast" },
+            { "id": "GE-8-03-10", "typ": "teori", "titel": "Sårbart i Sverige: skred, skyfall och stigande hav", "mal": ["GE-8-03.4"], "status": "utkast" },
+            { "id": "GE-8-03-11", "typ": "ovning", "titel": "Planera en säkrare stad", "mal": ["GE-8-03.4"], "status": "utkast" },
+            { "id": "GE-8-03-12", "typ": "skriv", "titel": "Analysera en sårbar plats", "mal": ["GE-8-03.1", "GE-8-03.3", "GE-8-03.4"], "status": "utkast" },
+            { "id": "GE-8-03-13", "typ": "sammanfattning", "titel": "Sammanfattning: sårbara platser", "mal": ["GE-8-03.1", "GE-8-03.2", "GE-8-03.3", "GE-8-03.4"], "status": "utkast" },
+            { "id": "GE-8-03-14", "typ": "diagnos", "titel": "Diagnos: sårbara platser", "mal": ["GE-8-03.1", "GE-8-03.2", "GE-8-03.3", "GE-8-03.4"], "status": "utkast" },
+            { "id": "GE-8-03-15", "typ": "repetition", "titel": "En gång till: risk och sårbarhet", "mal": ["GE-8-03.1", "GE-8-03.2", "GE-8-03.3", "GE-8-03.4"], "status": "utkast" },
+            { "id": "GE-8-03-16", "typ": "utmaning", "titel": "Du är kommunens riskutredare", "mal": ["GE-8-03.1", "GE-8-03.2", "GE-8-03.3", "GE-8-03.4"], "status": "utkast" }
           ]
         }
       ]
@@ -359,20 +359,20 @@
             "En gruva eller en vindkraftspark är antingen bra eller dålig – för alla."
           ],
           "blad": [
-            { "id": "GE-9-02-01", "typ": "teori", "titel": "Förnybart, icke-förnybart och det som kan ta slut ändå", "mal": ["GE-9-02.1"], "status": "planerad" },
-            { "id": "GE-9-02-02", "typ": "ovning", "titel": "Sortera resurserna", "mal": ["GE-9-02.1"], "status": "planerad" },
-            { "id": "GE-9-02-03", "typ": "teori", "titel": "Vatten – ojämnt fördelat", "mal": ["GE-9-02.2"], "status": "planerad" },
-            { "id": "GE-9-02-04", "typ": "teori", "titel": "Energi: från kol och olja till sol och vind", "mal": ["GE-9-02.2"], "status": "planerad" },
-            { "id": "GE-9-02-05", "typ": "teori", "titel": "Mark, skog och mat", "mal": ["GE-9-02.2"], "status": "planerad" },
-            { "id": "GE-9-02-06", "typ": "teori", "titel": "Metaller för mobilen och elbilen", "mal": ["GE-9-02.2"], "status": "planerad" },
-            { "id": "GE-9-02-07", "typ": "ovning", "titel": "Resurser på kartan", "mal": ["GE-9-02.2"], "status": "planerad" },
-            { "id": "GE-9-02-08", "typ": "teori", "titel": "Vem ska få använda marken? Intressekonflikter", "mal": ["GE-9-02.3"], "status": "planerad" },
-            { "id": "GE-9-02-09", "typ": "ovning", "titel": "Rollkort: gruvan vid sjön", "mal": ["GE-9-02.3"], "status": "planerad" },
-            { "id": "GE-9-02-10", "typ": "skriv", "titel": "Analysera en intressekonflikt på E-, C- och A-nivå", "mal": ["GE-9-02.1", "GE-9-02.3"], "status": "planerad" },
-            { "id": "GE-9-02-11", "typ": "sammanfattning", "titel": "Sammanfattning: naturresurser", "mal": ["GE-9-02.1", "GE-9-02.2", "GE-9-02.3"], "status": "planerad" },
-            { "id": "GE-9-02-12", "typ": "diagnos", "titel": "Diagnos: naturresurser", "mal": ["GE-9-02.1", "GE-9-02.2", "GE-9-02.3"], "status": "planerad" },
-            { "id": "GE-9-02-13", "typ": "repetition", "titel": "En gång till: resurser och konflikter", "mal": ["GE-9-02.1", "GE-9-02.2", "GE-9-02.3"], "status": "planerad" },
-            { "id": "GE-9-02-14", "typ": "utmaning", "titel": "Älven, kraftverket och laxen", "mal": ["GE-9-02.1", "GE-9-02.2", "GE-9-02.3"], "status": "planerad" }
+            { "id": "GE-9-02-01", "typ": "teori", "titel": "Förnybart, icke-förnybart och det som kan ta slut ändå", "mal": ["GE-9-02.1"], "status": "utkast" },
+            { "id": "GE-9-02-02", "typ": "ovning", "titel": "Sortera resurserna", "mal": ["GE-9-02.1"], "status": "utkast" },
+            { "id": "GE-9-02-03", "typ": "teori", "titel": "Vatten – ojämnt fördelat", "mal": ["GE-9-02.2"], "status": "utkast" },
+            { "id": "GE-9-02-04", "typ": "teori", "titel": "Energi: från kol och olja till sol och vind", "mal": ["GE-9-02.2"], "status": "utkast" },
+            { "id": "GE-9-02-05", "typ": "teori", "titel": "Mark, skog och mat", "mal": ["GE-9-02.2"], "status": "utkast" },
+            { "id": "GE-9-02-06", "typ": "teori", "titel": "Metaller för mobilen och elbilen", "mal": ["GE-9-02.2"], "status": "utkast" },
+            { "id": "GE-9-02-07", "typ": "ovning", "titel": "Resurser på kartan", "mal": ["GE-9-02.2"], "status": "utkast" },
+            { "id": "GE-9-02-08", "typ": "teori", "titel": "Vem ska få använda marken? Intressekonflikter", "mal": ["GE-9-02.3"], "status": "utkast" },
+            { "id": "GE-9-02-09", "typ": "ovning", "titel": "Rollkort: gruvan vid sjön", "mal": ["GE-9-02.3"], "status": "utkast" },
+            { "id": "GE-9-02-10", "typ": "skriv", "titel": "Analysera en intressekonflikt på E-, C- och A-nivå", "mal": ["GE-9-02.1", "GE-9-02.3"], "status": "utkast" },
+            { "id": "GE-9-02-11", "typ": "sammanfattning", "titel": "Sammanfattning: naturresurser", "mal": ["GE-9-02.1", "GE-9-02.2", "GE-9-02.3"], "status": "utkast" },
+            { "id": "GE-9-02-12", "typ": "diagnos", "titel": "Diagnos: naturresurser", "mal": ["GE-9-02.1", "GE-9-02.2", "GE-9-02.3"], "status": "utkast" },
+            { "id": "GE-9-02-13", "typ": "repetition", "titel": "En gång till: resurser och konflikter", "mal": ["GE-9-02.1", "GE-9-02.2", "GE-9-02.3"], "status": "utkast" },
+            { "id": "GE-9-02-14", "typ": "utmaning", "titel": "Älven, kraftverket och laxen", "mal": ["GE-9-02.1", "GE-9-02.2", "GE-9-02.3"], "status": "utkast" }
           ]
         },
         {

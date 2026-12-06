@@ -417,20 +417,20 @@
       "Det största myntet är alltid värt mest."
      ],
      "blad": [
-      { "id": "SH-2-03-01", "typ": "teori", "titel": "Varför finns pengar?", "mal": ["SH-2-03.1"], "status": "planerad" },
-      { "id": "SH-2-03-02", "typ": "teori", "titel": "Mynt och sedlar", "mal": ["SH-2-03.1"], "status": "planerad" },
-      { "id": "SH-2-03-03", "typ": "ovning", "titel": "Räkna mynt och sedlar", "mal": ["SH-2-03.1"], "status": "planerad" },
-      { "id": "SH-2-03-04", "typ": "teori", "titel": "Betala på olika sätt", "mal": ["SH-2-03.2"], "status": "planerad" },
-      { "id": "SH-2-03-05", "typ": "ovning", "titel": "Kontanter, kort eller mobil?", "mal": ["SH-2-03.2"], "status": "planerad" },
-      { "id": "SH-2-03-06", "typ": "teori", "titel": "Vad kostar det?", "mal": ["SH-2-03.3"], "status": "planerad" },
-      { "id": "SH-2-03-07", "typ": "ovning", "titel": "Billigast och dyrast", "mal": ["SH-2-03.3"], "status": "planerad" },
-      { "id": "SH-2-03-08", "typ": "laboration", "titel": "Klassens affär", "mal": ["SH-2-03.3"], "status": "planerad" },
-      { "id": "SH-2-03-09", "typ": "teori", "titel": "Spara till något", "mal": ["SH-2-03.4"], "status": "planerad" },
-      { "id": "SH-2-03-10", "typ": "ovning", "titel": "Sparplanen", "mal": ["SH-2-03.4"], "status": "planerad" },
-      { "id": "SH-2-03-11", "typ": "sammanfattning", "titel": "Sammanfattning: Pengar", "mal": ["SH-2-03.1", "SH-2-03.2", "SH-2-03.3", "SH-2-03.4"], "status": "planerad" },
-      { "id": "SH-2-03-12", "typ": "diagnos", "titel": "Diagnos: Pengar", "mal": ["SH-2-03.1", "SH-2-03.2", "SH-2-03.3", "SH-2-03.4"], "status": "planerad" },
-      { "id": "SH-2-03-13", "typ": "repetition", "titel": "En gång till: pengar", "mal": ["SH-2-03.1", "SH-2-03.2", "SH-2-03.3", "SH-2-03.4"], "status": "planerad" },
-      { "id": "SH-2-03-14", "typ": "utmaning", "titel": "Utmaning: Loppisen", "mal": ["SH-2-03.1", "SH-2-03.2", "SH-2-03.3", "SH-2-03.4"], "status": "planerad" }
+      { "id": "SH-2-03-01", "typ": "teori", "titel": "Varför finns pengar?", "mal": ["SH-2-03.1"], "status": "utkast" },
+      { "id": "SH-2-03-02", "typ": "teori", "titel": "Mynt och sedlar", "mal": ["SH-2-03.1"], "status": "utkast" },
+      { "id": "SH-2-03-03", "typ": "ovning", "titel": "Räkna mynt och sedlar", "mal": ["SH-2-03.1"], "status": "utkast" },
+      { "id": "SH-2-03-04", "typ": "teori", "titel": "Betala på olika sätt", "mal": ["SH-2-03.2"], "status": "utkast" },
+      { "id": "SH-2-03-05", "typ": "ovning", "titel": "Kontanter, kort eller mobil?", "mal": ["SH-2-03.2"], "status": "utkast" },
+      { "id": "SH-2-03-06", "typ": "teori", "titel": "Vad kostar det?", "mal": ["SH-2-03.3"], "status": "utkast" },
+      { "id": "SH-2-03-07", "typ": "ovning", "titel": "Billigast och dyrast", "mal": ["SH-2-03.3"], "status": "utkast" },
+      { "id": "SH-2-03-08", "typ": "laboration", "titel": "Klassens affär", "mal": ["SH-2-03.3"], "status": "utkast" },
+      { "id": "SH-2-03-09", "typ": "teori", "titel": "Spara till något", "mal": ["SH-2-03.4"], "status": "utkast" },
+      { "id": "SH-2-03-10", "typ": "ovning", "titel": "Sparplanen", "mal": ["SH-2-03.4"], "status": "utkast" },
+      { "id": "SH-2-03-11", "typ": "sammanfattning", "titel": "Sammanfattning: Pengar", "mal": ["SH-2-03.1", "SH-2-03.2", "SH-2-03.3", "SH-2-03.4"], "status": "utkast" },
+      { "id": "SH-2-03-12", "typ": "diagnos", "titel": "Diagnos: Pengar", "mal": ["SH-2-03.1", "SH-2-03.2", "SH-2-03.3", "SH-2-03.4"], "status": "utkast" },
+      { "id": "SH-2-03-13", "typ": "repetition", "titel": "En gång till: pengar", "mal": ["SH-2-03.1", "SH-2-03.2", "SH-2-03.3", "SH-2-03.4"], "status": "utkast" },
+      { "id": "SH-2-03-14", "typ": "utmaning", "titel": "Utmaning: Loppisen", "mal": ["SH-2-03.1", "SH-2-03.2", "SH-2-03.3", "SH-2-03.4"], "status": "utkast" }
      ]
     },
     {
@@ -454,16 +454,16 @@
       "På nätet gäller inga regler."
      ],
      "blad": [
-      { "id": "SH-2-04-01", "typ": "teori", "titel": "Samma regler på skärmen", "mal": ["SH-2-04.1"], "status": "planerad" },
-      { "id": "SH-2-04-02", "typ": "ovning", "titel": "Schysst eller inte schysst?", "mal": ["SH-2-04.1"], "status": "planerad" },
-      { "id": "SH-2-04-03", "typ": "teori", "titel": "Fråga först – bilder på andra", "mal": ["SH-2-04.2"], "status": "planerad" },
-      { "id": "SH-2-04-04", "typ": "ovning", "titel": "Får jag dela den?", "mal": ["SH-2-04.2"], "status": "planerad" },
-      { "id": "SH-2-04-05", "typ": "teori", "titel": "När något känns fel", "mal": ["SH-2-04.3"], "status": "planerad" },
-      { "id": "SH-2-04-06", "typ": "ovning", "titel": "Vad gör du?", "mal": ["SH-2-04.3"], "status": "planerad" },
-      { "id": "SH-2-04-07", "typ": "sammanfattning", "titel": "Sammanfattning: Schysst på nätet", "mal": ["SH-2-04.1", "SH-2-04.2", "SH-2-04.3"], "status": "planerad" },
-      { "id": "SH-2-04-08", "typ": "diagnos", "titel": "Diagnos: Schysst på nätet", "mal": ["SH-2-04.1", "SH-2-04.2", "SH-2-04.3"], "status": "planerad" },
-      { "id": "SH-2-04-09", "typ": "repetition", "titel": "En gång till: schysst på nätet", "mal": ["SH-2-04.1", "SH-2-04.2", "SH-2-04.3"], "status": "planerad" },
-      { "id": "SH-2-04-10", "typ": "utmaning", "titel": "Utmaning: Klassens nätlöften", "mal": ["SH-2-04.1", "SH-2-04.2", "SH-2-04.3"], "status": "planerad" }
+      { "id": "SH-2-04-01", "typ": "teori", "titel": "Samma regler på skärmen", "mal": ["SH-2-04.1"], "status": "utkast" },
+      { "id": "SH-2-04-02", "typ": "ovning", "titel": "Schysst eller inte schysst?", "mal": ["SH-2-04.1"], "status": "utkast" },
+      { "id": "SH-2-04-03", "typ": "teori", "titel": "Fråga först – bilder på andra", "mal": ["SH-2-04.2"], "status": "utkast" },
+      { "id": "SH-2-04-04", "typ": "ovning", "titel": "Får jag dela den?", "mal": ["SH-2-04.2"], "status": "utkast" },
+      { "id": "SH-2-04-05", "typ": "teori", "titel": "När något känns fel", "mal": ["SH-2-04.3"], "status": "utkast" },
+      { "id": "SH-2-04-06", "typ": "ovning", "titel": "Vad gör du?", "mal": ["SH-2-04.3"], "status": "utkast" },
+      { "id": "SH-2-04-07", "typ": "sammanfattning", "titel": "Sammanfattning: Schysst på nätet", "mal": ["SH-2-04.1", "SH-2-04.2", "SH-2-04.3"], "status": "utkast" },
+      { "id": "SH-2-04-08", "typ": "diagnos", "titel": "Diagnos: Schysst på nätet", "mal": ["SH-2-04.1", "SH-2-04.2", "SH-2-04.3"], "status": "utkast" },
+      { "id": "SH-2-04-09", "typ": "repetition", "titel": "En gång till: schysst på nätet", "mal": ["SH-2-04.1", "SH-2-04.2", "SH-2-04.3"], "status": "utkast" },
+      { "id": "SH-2-04-10", "typ": "utmaning", "titel": "Utmaning: Klassens nätlöften", "mal": ["SH-2-04.1", "SH-2-04.2", "SH-2-04.3"], "status": "utkast" }
      ]
     }
    ]
@@ -610,16 +610,16 @@
       "Det som är dyrast är alltid bäst."
      ],
      "blad": [
-      { "id": "SH-3-04-01", "typ": "teori", "titel": "Lön – pengar för arbete", "mal": ["SH-3-04.1"], "status": "planerad" },
-      { "id": "SH-3-04-02", "typ": "ovning", "titel": "Från arbete till matkasse", "mal": ["SH-3-04.1"], "status": "planerad" },
-      { "id": "SH-3-04-03", "typ": "teori", "titel": "Vad kostar en vanlig vecka?", "mal": ["SH-3-04.2"], "status": "planerad" },
-      { "id": "SH-3-04-04", "typ": "ovning", "titel": "Räkna och jämför", "mal": ["SH-3-04.2"], "status": "planerad" },
-      { "id": "SH-3-04-05", "typ": "teori", "titel": "Kontanter, kort eller mobil?", "mal": ["SH-3-04.3"], "status": "planerad" },
-      { "id": "SH-3-04-06", "typ": "ovning", "titel": "Välj sätt att betala", "mal": ["SH-3-04.3"], "status": "planerad" },
-      { "id": "SH-3-04-07", "typ": "sammanfattning", "titel": "Sammanfattning: Pengar i vardagen", "mal": ["SH-3-04.1", "SH-3-04.2", "SH-3-04.3"], "status": "planerad" },
-      { "id": "SH-3-04-08", "typ": "diagnos", "titel": "Diagnos: Pengar i vardagen", "mal": ["SH-3-04.1", "SH-3-04.2", "SH-3-04.3"], "status": "planerad" },
-      { "id": "SH-3-04-09", "typ": "repetition", "titel": "En gång till: pengar i vardagen", "mal": ["SH-3-04.1", "SH-3-04.2", "SH-3-04.3"], "status": "planerad" },
-      { "id": "SH-3-04-10", "typ": "utmaning", "titel": "Utmaning: Klassfesten för 300 kronor", "mal": ["SH-3-04.1", "SH-3-04.2", "SH-3-04.3"], "status": "planerad" }
+      { "id": "SH-3-04-01", "typ": "teori", "titel": "Lön – pengar för arbete", "mal": ["SH-3-04.1"], "status": "utkast" },
+      { "id": "SH-3-04-02", "typ": "ovning", "titel": "Från arbete till matkasse", "mal": ["SH-3-04.1"], "status": "utkast" },
+      { "id": "SH-3-04-03", "typ": "teori", "titel": "Vad kostar en vanlig vecka?", "mal": ["SH-3-04.2"], "status": "utkast" },
+      { "id": "SH-3-04-04", "typ": "ovning", "titel": "Räkna och jämför", "mal": ["SH-3-04.2"], "status": "utkast" },
+      { "id": "SH-3-04-05", "typ": "teori", "titel": "Kontanter, kort eller mobil?", "mal": ["SH-3-04.3"], "status": "utkast" },
+      { "id": "SH-3-04-06", "typ": "ovning", "titel": "Välj sätt att betala", "mal": ["SH-3-04.3"], "status": "utkast" },
+      { "id": "SH-3-04-07", "typ": "sammanfattning", "titel": "Sammanfattning: Pengar i vardagen", "mal": ["SH-3-04.1", "SH-3-04.2", "SH-3-04.3"], "status": "utkast" },
+      { "id": "SH-3-04-08", "typ": "diagnos", "titel": "Diagnos: Pengar i vardagen", "mal": ["SH-3-04.1", "SH-3-04.2", "SH-3-04.3"], "status": "utkast" },
+      { "id": "SH-3-04-09", "typ": "repetition", "titel": "En gång till: pengar i vardagen", "mal": ["SH-3-04.1", "SH-3-04.2", "SH-3-04.3"], "status": "utkast" },
+      { "id": "SH-3-04-10", "typ": "utmaning", "titel": "Utmaning: Klassfesten för 300 kronor", "mal": ["SH-3-04.1", "SH-3-04.2", "SH-3-04.3"], "status": "utkast" }
      ]
     },
     {
@@ -643,16 +643,16 @@
       "Hjälm behövs bara när man cyklar fort."
      ],
      "blad": [
-      { "id": "SH-3-05-01", "typ": "teori", "titel": "Är cykeln hel?", "mal": ["SH-3-05.1"], "status": "planerad" },
-      { "id": "SH-3-05-02", "typ": "ovning", "titel": "Kolla cykeln", "mal": ["SH-3-05.1"], "status": "planerad" },
-      { "id": "SH-3-05-03", "typ": "teori", "titel": "Regler för dig som cyklar", "mal": ["SH-3-05.2"], "status": "planerad" },
-      { "id": "SH-3-05-04", "typ": "ovning", "titel": "Vem kör först?", "mal": ["SH-3-05.2"], "status": "planerad" },
-      { "id": "SH-3-05-05", "typ": "teori", "titel": "Välj den säkra vägen", "mal": ["SH-3-05.3"], "status": "planerad" },
-      { "id": "SH-3-05-06", "typ": "ovning", "titel": "Planera vägen", "mal": ["SH-3-05.3"], "status": "planerad" },
-      { "id": "SH-3-05-07", "typ": "sammanfattning", "titel": "Sammanfattning: Cykla säkert", "mal": ["SH-3-05.1", "SH-3-05.2", "SH-3-05.3"], "status": "planerad" },
-      { "id": "SH-3-05-08", "typ": "diagnos", "titel": "Diagnos: Cykla säkert", "mal": ["SH-3-05.1", "SH-3-05.2", "SH-3-05.3"], "status": "planerad" },
-      { "id": "SH-3-05-09", "typ": "repetition", "titel": "En gång till: cykla säkert", "mal": ["SH-3-05.1", "SH-3-05.2", "SH-3-05.3"], "status": "planerad" },
-      { "id": "SH-3-05-10", "typ": "utmaning", "titel": "Utmaning: Cykelkörkortet", "mal": ["SH-3-05.1", "SH-3-05.2", "SH-3-05.3"], "status": "planerad" }
+      { "id": "SH-3-05-01", "typ": "teori", "titel": "Är cykeln hel?", "mal": ["SH-3-05.1"], "status": "utkast" },
+      { "id": "SH-3-05-02", "typ": "ovning", "titel": "Kolla cykeln", "mal": ["SH-3-05.1"], "status": "utkast" },
+      { "id": "SH-3-05-03", "typ": "teori", "titel": "Regler för dig som cyklar", "mal": ["SH-3-05.2"], "status": "utkast" },
+      { "id": "SH-3-05-04", "typ": "ovning", "titel": "Vem kör först?", "mal": ["SH-3-05.2"], "status": "utkast" },
+      { "id": "SH-3-05-05", "typ": "teori", "titel": "Välj den säkra vägen", "mal": ["SH-3-05.3"], "status": "utkast" },
+      { "id": "SH-3-05-06", "typ": "ovning", "titel": "Planera vägen", "mal": ["SH-3-05.3"], "status": "utkast" },
+      { "id": "SH-3-05-07", "typ": "sammanfattning", "titel": "Sammanfattning: Cykla säkert", "mal": ["SH-3-05.1", "SH-3-05.2", "SH-3-05.3"], "status": "utkast" },
+      { "id": "SH-3-05-08", "typ": "diagnos", "titel": "Diagnos: Cykla säkert", "mal": ["SH-3-05.1", "SH-3-05.2", "SH-3-05.3"], "status": "utkast" },
+      { "id": "SH-3-05-09", "typ": "repetition", "titel": "En gång till: cykla säkert", "mal": ["SH-3-05.1", "SH-3-05.2", "SH-3-05.3"], "status": "utkast" },
+      { "id": "SH-3-05-10", "typ": "utmaning", "titel": "Utmaning: Cykelkörkortet", "mal": ["SH-3-05.1", "SH-3-05.2", "SH-3-05.3"], "status": "utkast" }
      ]
     }
    ]

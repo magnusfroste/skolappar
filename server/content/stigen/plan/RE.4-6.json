@@ -204,21 +204,21 @@
       "Muslimer tillber Muhammed."
      ],
      "blad": [
-      { "id": "RE-5-02-01", "typ": "teori", "titel": "Muhammed och Koranen", "mal": ["RE-5-02.1"], "status": "planerad" },
-      { "id": "RE-5-02-02", "typ": "ovning", "titel": "Ord och begrepp i islam", "mal": ["RE-5-02.1"], "status": "planerad" },
-      { "id": "RE-5-02-03", "typ": "teori", "titel": "De fem pelarna", "mal": ["RE-5-02.2"], "status": "planerad" },
-      { "id": "RE-5-02-04", "typ": "ovning", "titel": "Pelare för pelare", "mal": ["RE-5-02.2"], "status": "planerad" },
-      { "id": "RE-5-02-05", "typ": "teori", "titel": "Moskén och bönen", "mal": ["RE-5-02.3"], "status": "planerad" },
-      { "id": "RE-5-02-06", "typ": "teori", "titel": "Vallfärden till Mecka", "mal": ["RE-5-02.3"], "status": "planerad" },
-      { "id": "RE-5-02-07", "typ": "ovning", "titel": "Hitta i moskén", "mal": ["RE-5-02.3"], "status": "planerad" },
-      { "id": "RE-5-02-08", "typ": "teori", "titel": "Ramadan, eid och levnadsregler", "mal": ["RE-5-02.4"], "status": "planerad" },
-      { "id": "RE-5-02-09", "typ": "ovning", "titel": "Året och vardagen", "mal": ["RE-5-02.4"], "status": "planerad" },
-      { "id": "RE-5-02-10", "typ": "teori", "titel": "Muslim på olika sätt", "mal": ["RE-5-02.5"], "status": "planerad" },
-      { "id": "RE-5-02-11", "typ": "ovning", "titel": "Sunni, shia och många vardagar", "mal": ["RE-5-02.5"], "status": "planerad" },
-      { "id": "RE-5-02-12", "typ": "sammanfattning", "titel": "Sammanfattning: Islam", "mal": ["RE-5-02.1", "RE-5-02.2", "RE-5-02.3", "RE-5-02.4", "RE-5-02.5"], "status": "planerad" },
-      { "id": "RE-5-02-13", "typ": "diagnos", "titel": "Diagnos: Islam", "mal": ["RE-5-02.1", "RE-5-02.2", "RE-5-02.3", "RE-5-02.4", "RE-5-02.5"], "status": "planerad" },
-      { "id": "RE-5-02-14", "typ": "repetition", "titel": "En gång till: islam", "mal": ["RE-5-02.1", "RE-5-02.2", "RE-5-02.3", "RE-5-02.4", "RE-5-02.5"], "status": "planerad" },
-      { "id": "RE-5-02-15", "typ": "utmaning", "titel": "Utmaning: Resan till Mecka", "mal": ["RE-5-02.1", "RE-5-02.2", "RE-5-02.3", "RE-5-02.4", "RE-5-02.5"], "status": "planerad" }
+      { "id": "RE-5-02-01", "typ": "teori", "titel": "Muhammed och Koranen", "mal": ["RE-5-02.1"], "status": "utkast" },
+      { "id": "RE-5-02-02", "typ": "ovning", "titel": "Ord och begrepp i islam", "mal": ["RE-5-02.1"], "status": "utkast" },
+      { "id": "RE-5-02-03", "typ": "teori", "titel": "De fem pelarna", "mal": ["RE-5-02.2"], "status": "utkast" },
+      { "id": "RE-5-02-04", "typ": "ovning", "titel": "Pelare för pelare", "mal": ["RE-5-02.2"], "status": "utkast" },
+      { "id": "RE-5-02-05", "typ": "teori", "titel": "Moskén och bönen", "mal": ["RE-5-02.3"], "status": "utkast" },
+      { "id": "RE-5-02-06", "typ": "teori", "titel": "Vallfärden till Mecka", "mal": ["RE-5-02.3"], "status": "utkast" },
+      { "id": "RE-5-02-07", "typ": "ovning", "titel": "Hitta i moskén", "mal": ["RE-5-02.3"], "status": "utkast" },
+      { "id": "RE-5-02-08", "typ": "teori", "titel": "Ramadan, eid och levnadsregler", "mal": ["RE-5-02.4"], "status": "utkast" },
+      { "id": "RE-5-02-09", "typ": "ovning", "titel": "Året och vardagen", "mal": ["RE-5-02.4"], "status": "utkast" },
+      { "id": "RE-5-02-10", "typ": "teori", "titel": "Muslim på olika sätt", "mal": ["RE-5-02.5"], "status": "utkast" },
+      { "id": "RE-5-02-11", "typ": "ovning", "titel": "Sunni, shia och många vardagar", "mal": ["RE-5-02.5"], "status": "utkast" },
+      { "id": "RE-5-02-12", "typ": "sammanfattning", "titel": "Sammanfattning: Islam", "mal": ["RE-5-02.1", "RE-5-02.2", "RE-5-02.3", "RE-5-02.4", "RE-5-02.5"], "status": "utkast" },
+      { "id": "RE-5-02-13", "typ": "diagnos", "titel": "Diagnos: Islam", "mal": ["RE-5-02.1", "RE-5-02.2", "RE-5-02.3", "RE-5-02.4", "RE-5-02.5"], "status": "utkast" },
+      { "id": "RE-5-02-14", "typ": "repetition", "titel": "En gång till: islam", "mal": ["RE-5-02.1", "RE-5-02.2", "RE-5-02.3", "RE-5-02.4", "RE-5-02.5"], "status": "utkast" },
+      { "id": "RE-5-02-15", "typ": "utmaning", "titel": "Utmaning: Resan till Mecka", "mal": ["RE-5-02.1", "RE-5-02.2", "RE-5-02.3", "RE-5-02.4", "RE-5-02.5"], "status": "utkast" }
      ]
     },
     {
@@ -244,17 +244,17 @@
       "Det medierna visar av en religion är hur alla troende är."
      ],
      "blad": [
-      { "id": "RE-5-03-01", "typ": "teori", "titel": "Abrahams barn", "mal": ["RE-5-03.1"], "status": "planerad" },
-      { "id": "RE-5-03-02", "typ": "ovning", "titel": "Lika i tre religioner", "mal": ["RE-5-03.1"], "status": "planerad" },
-      { "id": "RE-5-03-03", "typ": "teori", "titel": "Tre svar på samma frågor", "mal": ["RE-5-03.2"], "status": "planerad" },
-      { "id": "RE-5-03-04", "typ": "ovning", "titel": "Jämför i en tabell", "mal": ["RE-5-03.2"], "status": "planerad" },
-      { "id": "RE-5-03-05", "typ": "teori", "titel": "Jerusalem – helig för tre", "mal": ["RE-5-03.1"], "status": "planerad" },
-      { "id": "RE-5-03-06", "typ": "teori", "titel": "Religioner i medier", "mal": ["RE-5-03.3"], "status": "planerad" },
-      { "id": "RE-5-03-07", "typ": "ovning", "titel": "Källuppgift: rubriken och bilden", "mal": ["RE-5-03.3"], "status": "planerad" },
-      { "id": "RE-5-03-08", "typ": "sammanfattning", "titel": "Sammanfattning: Tre religioner med samma rötter", "mal": ["RE-5-03.1", "RE-5-03.2", "RE-5-03.3"], "status": "planerad" },
-      { "id": "RE-5-03-09", "typ": "diagnos", "titel": "Diagnos: Tre religioner med samma rötter", "mal": ["RE-5-03.1", "RE-5-03.2", "RE-5-03.3"], "status": "planerad" },
-      { "id": "RE-5-03-10", "typ": "repetition", "titel": "En gång till: likheter och skillnader", "mal": ["RE-5-03.1", "RE-5-03.2", "RE-5-03.3"], "status": "planerad" },
-      { "id": "RE-5-03-11", "typ": "utmaning", "titel": "Utmaning: Samtalet vid bordet", "mal": ["RE-5-03.1", "RE-5-03.2", "RE-5-03.3"], "status": "planerad" }
+      { "id": "RE-5-03-01", "typ": "teori", "titel": "Abrahams barn", "mal": ["RE-5-03.1"], "status": "utkast" },
+      { "id": "RE-5-03-02", "typ": "ovning", "titel": "Lika i tre religioner", "mal": ["RE-5-03.1"], "status": "utkast" },
+      { "id": "RE-5-03-03", "typ": "teori", "titel": "Tre svar på samma frågor", "mal": ["RE-5-03.2"], "status": "utkast" },
+      { "id": "RE-5-03-04", "typ": "ovning", "titel": "Jämför i en tabell", "mal": ["RE-5-03.2"], "status": "utkast" },
+      { "id": "RE-5-03-05", "typ": "teori", "titel": "Jerusalem – helig för tre", "mal": ["RE-5-03.1"], "status": "utkast" },
+      { "id": "RE-5-03-06", "typ": "teori", "titel": "Religioner i medier", "mal": ["RE-5-03.3"], "status": "utkast" },
+      { "id": "RE-5-03-07", "typ": "ovning", "titel": "Källuppgift: rubriken och bilden", "mal": ["RE-5-03.3"], "status": "utkast" },
+      { "id": "RE-5-03-08", "typ": "sammanfattning", "titel": "Sammanfattning: Tre religioner med samma rötter", "mal": ["RE-5-03.1", "RE-5-03.2", "RE-5-03.3"], "status": "utkast" },
+      { "id": "RE-5-03-09", "typ": "diagnos", "titel": "Diagnos: Tre religioner med samma rötter", "mal": ["RE-5-03.1", "RE-5-03.2", "RE-5-03.3"], "status": "utkast" },
+      { "id": "RE-5-03-10", "typ": "repetition", "titel": "En gång till: likheter och skillnader", "mal": ["RE-5-03.1", "RE-5-03.2", "RE-5-03.3"], "status": "utkast" },
+      { "id": "RE-5-03-11", "typ": "utmaning", "titel": "Utmaning: Samtalet vid bordet", "mal": ["RE-5-03.1", "RE-5-03.2", "RE-5-03.3"], "status": "utkast" }
      ]
     }
    ]
