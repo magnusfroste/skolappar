@@ -251,15 +251,15 @@
             "Det forskare en gång sagt är alltid sant."
           ],
           "blad": [
-            { "id": "FY-3-03-01", "typ": "las", "titel": "Galilei och de fallande kulorna", "mal": ["FY-3-03.3"], "status": "planerad" },
-            { "id": "FY-3-03-02", "typ": "las", "titel": "Newton och äpplet", "mal": ["FY-3-03.3"], "status": "planerad" },
-            { "id": "FY-3-03-03", "typ": "teori", "titel": "Fyra ord om kraft", "mal": ["FY-3-03.1"], "status": "planerad" },
-            { "id": "FY-3-03-04", "typ": "ovning", "titel": "Krafter på lekplatsen", "mal": ["FY-3-03.1"], "status": "planerad" },
-            { "id": "FY-3-03-05", "typ": "laboration", "titel": "Fallskärmen", "mal": ["FY-3-03.2"], "status": "planerad" },
-            { "id": "FY-3-03-06", "typ": "sammanfattning", "titel": "Sammanfattning: kraft och rörelse", "mal": ["FY-3-03.1","FY-3-03.2","FY-3-03.3"], "status": "planerad" },
-            { "id": "FY-3-03-07", "typ": "diagnos", "titel": "Diagnos: kraft och rörelse", "mal": ["FY-3-03.1","FY-3-03.2","FY-3-03.3"], "status": "planerad" },
-            { "id": "FY-3-03-08", "typ": "repetition", "titel": "En gång till: fyra ord om kraft", "mal": ["FY-3-03.1","FY-3-03.2","FY-3-03.3"], "status": "planerad" },
-            { "id": "FY-3-03-09", "typ": "utmaning", "titel": "Utmaning: lekplatsens ingenjör", "mal": ["FY-3-03.1","FY-3-03.2","FY-3-03.3"], "status": "planerad" }
+            { "id": "FY-3-03-01", "typ": "las", "titel": "Galilei och de fallande kulorna", "mal": ["FY-3-03.3"], "status": "utkast" },
+            { "id": "FY-3-03-02", "typ": "las", "titel": "Newton och äpplet", "mal": ["FY-3-03.3"], "status": "utkast" },
+            { "id": "FY-3-03-03", "typ": "teori", "titel": "Fyra ord om kraft", "mal": ["FY-3-03.1"], "status": "utkast" },
+            { "id": "FY-3-03-04", "typ": "ovning", "titel": "Krafter på lekplatsen", "mal": ["FY-3-03.1"], "status": "utkast" },
+            { "id": "FY-3-03-05", "typ": "laboration", "titel": "Fallskärmen", "mal": ["FY-3-03.2"], "status": "utkast" },
+            { "id": "FY-3-03-06", "typ": "sammanfattning", "titel": "Sammanfattning: kraft och rörelse", "mal": ["FY-3-03.1","FY-3-03.2","FY-3-03.3"], "status": "utkast" },
+            { "id": "FY-3-03-07", "typ": "diagnos", "titel": "Diagnos: kraft och rörelse", "mal": ["FY-3-03.1","FY-3-03.2","FY-3-03.3"], "status": "utkast" },
+            { "id": "FY-3-03-08", "typ": "repetition", "titel": "En gång till: fyra ord om kraft", "mal": ["FY-3-03.1","FY-3-03.2","FY-3-03.3"], "status": "utkast" },
+            { "id": "FY-3-03-09", "typ": "utmaning", "titel": "Utmaning: lekplatsens ingenjör", "mal": ["FY-3-03.1","FY-3-03.2","FY-3-03.3"], "status": "utkast" }
           ] }
       ] }
   ]
