@@ -610,16 +610,16 @@
       "Det som är dyrast är alltid bäst."
      ],
      "blad": [
-      { "id": "SH-3-04-01", "typ": "teori", "titel": "Lön – pengar för arbete", "mal": ["SH-3-04.1"], "status": "planerad" },
-      { "id": "SH-3-04-02", "typ": "ovning", "titel": "Från arbete till matkasse", "mal": ["SH-3-04.1"], "status": "planerad" },
-      { "id": "SH-3-04-03", "typ": "teori", "titel": "Vad kostar en vanlig vecka?", "mal": ["SH-3-04.2"], "status": "planerad" },
-      { "id": "SH-3-04-04", "typ": "ovning", "titel": "Räkna och jämför", "mal": ["SH-3-04.2"], "status": "planerad" },
-      { "id": "SH-3-04-05", "typ": "teori", "titel": "Kontanter, kort eller mobil?", "mal": ["SH-3-04.3"], "status": "planerad" },
-      { "id": "SH-3-04-06", "typ": "ovning", "titel": "Välj sätt att betala", "mal": ["SH-3-04.3"], "status": "planerad" },
-      { "id": "SH-3-04-07", "typ": "sammanfattning", "titel": "Sammanfattning: Pengar i vardagen", "mal": ["SH-3-04.1", "SH-3-04.2", "SH-3-04.3"], "status": "planerad" },
-      { "id": "SH-3-04-08", "typ": "diagnos", "titel": "Diagnos: Pengar i vardagen", "mal": ["SH-3-04.1", "SH-3-04.2", "SH-3-04.3"], "status": "planerad" },
-      { "id": "SH-3-04-09", "typ": "repetition", "titel": "En gång till: pengar i vardagen", "mal": ["SH-3-04.1", "SH-3-04.2", "SH-3-04.3"], "status": "planerad" },
-      { "id": "SH-3-04-10", "typ": "utmaning", "titel": "Utmaning: Klassfesten för 300 kronor", "mal": ["SH-3-04.1", "SH-3-04.2", "SH-3-04.3"], "status": "planerad" }
+      { "id": "SH-3-04-01", "typ": "teori", "titel": "Lön – pengar för arbete", "mal": ["SH-3-04.1"], "status": "utkast" },
+      { "id": "SH-3-04-02", "typ": "ovning", "titel": "Från arbete till matkasse", "mal": ["SH-3-04.1"], "status": "utkast" },
+      { "id": "SH-3-04-03", "typ": "teori", "titel": "Vad kostar en vanlig vecka?", "mal": ["SH-3-04.2"], "status": "utkast" },
+      { "id": "SH-3-04-04", "typ": "ovning", "titel": "Räkna och jämför", "mal": ["SH-3-04.2"], "status": "utkast" },
+      { "id": "SH-3-04-05", "typ": "teori", "titel": "Kontanter, kort eller mobil?", "mal": ["SH-3-04.3"], "status": "utkast" },
+      { "id": "SH-3-04-06", "typ": "ovning", "titel": "Välj sätt att betala", "mal": ["SH-3-04.3"], "status": "utkast" },
+      { "id": "SH-3-04-07", "typ": "sammanfattning", "titel": "Sammanfattning: Pengar i vardagen", "mal": ["SH-3-04.1", "SH-3-04.2", "SH-3-04.3"], "status": "utkast" },
+      { "id": "SH-3-04-08", "typ": "diagnos", "titel": "Diagnos: Pengar i vardagen", "mal": ["SH-3-04.1", "SH-3-04.2", "SH-3-04.3"], "status": "utkast" },
+      { "id": "SH-3-04-09", "typ": "repetition", "titel": "En gång till: pengar i vardagen", "mal": ["SH-3-04.1", "SH-3-04.2", "SH-3-04.3"], "status": "utkast" },
+      { "id": "SH-3-04-10", "typ": "utmaning", "titel": "Utmaning: Klassfesten för 300 kronor", "mal": ["SH-3-04.1", "SH-3-04.2", "SH-3-04.3"], "status": "utkast" }
      ]
     },
     {
