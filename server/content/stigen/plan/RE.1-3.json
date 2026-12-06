@@ -275,16 +275,16 @@
       "I dag får man inte prata om religion i skolan."
      ],
      "blad": [
-      { "id": "RE-3-02-01", "typ": "teori", "titel": "Kyrkan – byns mittpunkt", "mal": ["RE-3-02.1"], "status": "planerad" },
-      { "id": "RE-3-02-02", "typ": "ovning", "titel": "Söndag i byn", "mal": ["RE-3-02.1"], "status": "planerad" },
-      { "id": "RE-3-02-03", "typ": "teori", "titel": "Psalm och katekes i skolan", "mal": ["RE-3-02.2"], "status": "planerad" },
-      { "id": "RE-3-02-04", "typ": "ovning", "titel": "Ett schema från förr", "mal": ["RE-3-02.2"], "status": "planerad" },
-      { "id": "RE-3-02-05", "typ": "teori", "titel": "Skolan i dag: lära om religion", "mal": ["RE-3-02.3"], "status": "planerad" },
-      { "id": "RE-3-02-06", "typ": "ovning", "titel": "Förr och nu i skolan", "mal": ["RE-3-02.3"], "status": "planerad" },
-      { "id": "RE-3-02-07", "typ": "sammanfattning", "titel": "Sammanfattning: Kyrkan mitt i byn", "mal": ["RE-3-02.1", "RE-3-02.2", "RE-3-02.3"], "status": "planerad" },
-      { "id": "RE-3-02-08", "typ": "diagnos", "titel": "Diagnos: Kyrkan mitt i byn", "mal": ["RE-3-02.1", "RE-3-02.2", "RE-3-02.3"], "status": "planerad" },
-      { "id": "RE-3-02-09", "typ": "repetition", "titel": "En gång till: kyrkan och skolan förr", "mal": ["RE-3-02.1", "RE-3-02.2", "RE-3-02.3"], "status": "planerad" },
-      { "id": "RE-3-02-10", "typ": "utmaning", "titel": "Utmaning: Vad berättar kyrkan på vår ort?", "mal": ["RE-3-02.1", "RE-3-02.2", "RE-3-02.3"], "status": "planerad" }
+      { "id": "RE-3-02-01", "typ": "teori", "titel": "Kyrkan – byns mittpunkt", "mal": ["RE-3-02.1"], "status": "utkast" },
+      { "id": "RE-3-02-02", "typ": "ovning", "titel": "Söndag i byn", "mal": ["RE-3-02.1"], "status": "utkast" },
+      { "id": "RE-3-02-03", "typ": "teori", "titel": "Psalm och katekes i skolan", "mal": ["RE-3-02.2"], "status": "utkast" },
+      { "id": "RE-3-02-04", "typ": "ovning", "titel": "Ett schema från förr", "mal": ["RE-3-02.2"], "status": "utkast" },
+      { "id": "RE-3-02-05", "typ": "teori", "titel": "Skolan i dag: lära om religion", "mal": ["RE-3-02.3"], "status": "utkast" },
+      { "id": "RE-3-02-06", "typ": "ovning", "titel": "Förr och nu i skolan", "mal": ["RE-3-02.3"], "status": "utkast" },
+      { "id": "RE-3-02-07", "typ": "sammanfattning", "titel": "Sammanfattning: Kyrkan mitt i byn", "mal": ["RE-3-02.1", "RE-3-02.2", "RE-3-02.3"], "status": "utkast" },
+      { "id": "RE-3-02-08", "typ": "diagnos", "titel": "Diagnos: Kyrkan mitt i byn", "mal": ["RE-3-02.1", "RE-3-02.2", "RE-3-02.3"], "status": "utkast" },
+      { "id": "RE-3-02-09", "typ": "repetition", "titel": "En gång till: kyrkan och skolan förr", "mal": ["RE-3-02.1", "RE-3-02.2", "RE-3-02.3"], "status": "utkast" },
+      { "id": "RE-3-02-10", "typ": "utmaning", "titel": "Utmaning: Vad berättar kyrkan på vår ort?", "mal": ["RE-3-02.1", "RE-3-02.2", "RE-3-02.3"], "status": "utkast" }
      ]
     },
     {
