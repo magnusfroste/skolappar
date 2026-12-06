@@ -269,21 +269,21 @@
       "Alla samer arbetar med renar."
      ],
      "blad": [
-      { "id": "SH-5-03-01", "typ": "teori", "titel": "Fem minoriteter – fem språk", "mal": ["SH-5-03.1"], "status": "planerad" },
-      { "id": "SH-5-03-02", "typ": "ovning", "titel": "Minoriteter och språk", "mal": ["SH-5-03.1"], "status": "planerad" },
-      { "id": "SH-5-03-03", "typ": "teori", "titel": "Samerna – urfolk i Sápmi", "mal": ["SH-5-03.2"], "status": "planerad" },
-      { "id": "SH-5-03-04", "typ": "teori", "titel": "Renen, språken och Sametinget", "mal": ["SH-5-03.2"], "status": "planerad" },
-      { "id": "SH-5-03-05", "typ": "ovning", "titel": "Sápmi på kartan", "mal": ["SH-5-03.2"], "status": "planerad" },
-      { "id": "SH-5-03-06", "typ": "teori", "titel": "Sverigefinnar och tornedalingar", "mal": ["SH-5-03.3"], "status": "planerad" },
-      { "id": "SH-5-03-07", "typ": "teori", "titel": "Judar i Sverige", "mal": ["SH-5-03.3"], "status": "planerad" },
-      { "id": "SH-5-03-08", "typ": "teori", "titel": "Romer i Sverige", "mal": ["SH-5-03.3"], "status": "planerad" },
-      { "id": "SH-5-03-09", "typ": "ovning", "titel": "Fyra minoriteter", "mal": ["SH-5-03.3"], "status": "planerad" },
-      { "id": "SH-5-03-10", "typ": "teori", "titel": "Rätten till språk och kultur", "mal": ["SH-5-03.4"], "status": "planerad" },
-      { "id": "SH-5-03-11", "typ": "ovning", "titel": "Rättigheter i vardagen", "mal": ["SH-5-03.4"], "status": "planerad" },
-      { "id": "SH-5-03-12", "typ": "sammanfattning", "titel": "Sammanfattning: Sveriges nationella minoriteter", "mal": ["SH-5-03.1", "SH-5-03.2", "SH-5-03.3", "SH-5-03.4"], "status": "planerad" },
-      { "id": "SH-5-03-13", "typ": "diagnos", "titel": "Diagnos: Sveriges nationella minoriteter", "mal": ["SH-5-03.1", "SH-5-03.2", "SH-5-03.3", "SH-5-03.4"], "status": "planerad" },
-      { "id": "SH-5-03-14", "typ": "repetition", "titel": "En gång till: nationella minoriteter", "mal": ["SH-5-03.1", "SH-5-03.2", "SH-5-03.3", "SH-5-03.4"], "status": "planerad" },
-      { "id": "SH-5-03-15", "typ": "utmaning", "titel": "Utmaning: Skylten på två språk", "mal": ["SH-5-03.1", "SH-5-03.2", "SH-5-03.3", "SH-5-03.4"], "status": "planerad" }
+      { "id": "SH-5-03-01", "typ": "teori", "titel": "Fem minoriteter – fem språk", "mal": ["SH-5-03.1"], "status": "utkast" },
+      { "id": "SH-5-03-02", "typ": "ovning", "titel": "Minoriteter och språk", "mal": ["SH-5-03.1"], "status": "utkast" },
+      { "id": "SH-5-03-03", "typ": "teori", "titel": "Samerna – urfolk i Sápmi", "mal": ["SH-5-03.2"], "status": "utkast" },
+      { "id": "SH-5-03-04", "typ": "teori", "titel": "Renen, språken och Sametinget", "mal": ["SH-5-03.2"], "status": "utkast" },
+      { "id": "SH-5-03-05", "typ": "ovning", "titel": "Sápmi på kartan", "mal": ["SH-5-03.2"], "status": "utkast" },
+      { "id": "SH-5-03-06", "typ": "teori", "titel": "Sverigefinnar och tornedalingar", "mal": ["SH-5-03.3"], "status": "utkast" },
+      { "id": "SH-5-03-07", "typ": "teori", "titel": "Judar i Sverige", "mal": ["SH-5-03.3"], "status": "utkast" },
+      { "id": "SH-5-03-08", "typ": "teori", "titel": "Romer i Sverige", "mal": ["SH-5-03.3"], "status": "utkast" },
+      { "id": "SH-5-03-09", "typ": "ovning", "titel": "Fyra minoriteter", "mal": ["SH-5-03.3"], "status": "utkast" },
+      { "id": "SH-5-03-10", "typ": "teori", "titel": "Rätten till språk och kultur", "mal": ["SH-5-03.4"], "status": "utkast" },
+      { "id": "SH-5-03-11", "typ": "ovning", "titel": "Rättigheter i vardagen", "mal": ["SH-5-03.4"], "status": "utkast" },
+      { "id": "SH-5-03-12", "typ": "sammanfattning", "titel": "Sammanfattning: Sveriges nationella minoriteter", "mal": ["SH-5-03.1", "SH-5-03.2", "SH-5-03.3", "SH-5-03.4"], "status": "utkast" },
+      { "id": "SH-5-03-13", "typ": "diagnos", "titel": "Diagnos: Sveriges nationella minoriteter", "mal": ["SH-5-03.1", "SH-5-03.2", "SH-5-03.3", "SH-5-03.4"], "status": "utkast" },
+      { "id": "SH-5-03-14", "typ": "repetition", "titel": "En gång till: nationella minoriteter", "mal": ["SH-5-03.1", "SH-5-03.2", "SH-5-03.3", "SH-5-03.4"], "status": "utkast" },
+      { "id": "SH-5-03-15", "typ": "utmaning", "titel": "Utmaning: Skylten på två språk", "mal": ["SH-5-03.1", "SH-5-03.2", "SH-5-03.3", "SH-5-03.4"], "status": "utkast" }
      ]
     }
    ]
