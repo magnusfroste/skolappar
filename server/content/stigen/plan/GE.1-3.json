@@ -149,19 +149,19 @@
       "Solen står i norr mitt på dagen."
      ],
      "blad": [
-      { "id": "GE-2-01-01", "typ": "teori", "titel": "Norr, öster, söder, väster", "mal": ["GE-2-01.1"], "status": "planerad" },
-      { "id": "GE-2-01-02", "typ": "ovning", "titel": "Väderstrecken på kartan", "mal": ["GE-2-01.1"], "status": "planerad" },
-      { "id": "GE-2-01-03", "typ": "teori", "titel": "Hitta norr utan karta", "mal": ["GE-2-01.2"], "status": "planerad" },
-      { "id": "GE-2-01-04", "typ": "laboration", "titel": "Solen, skuggan och kompassen", "mal": ["GE-2-01.2"], "status": "planerad" },
-      { "id": "GE-2-01-05", "typ": "ovning", "titel": "Var står solen?", "mal": ["GE-2-01.2"], "status": "planerad" },
-      { "id": "GE-2-01-06", "typ": "teori", "titel": "Gå efter väderstreck", "mal": ["GE-2-01.3"], "status": "planerad" },
-      { "id": "GE-2-01-07", "typ": "ovning", "titel": "Vägen på rutkartan", "mal": ["GE-2-01.3"], "status": "planerad" },
-      { "id": "GE-2-01-08", "typ": "teori", "titel": "Kartans färger", "mal": ["GE-2-01.4"], "status": "planerad" },
-      { "id": "GE-2-01-09", "typ": "ovning", "titel": "Blått, grönt, gult och brunt", "mal": ["GE-2-01.4"], "status": "planerad" },
-      { "id": "GE-2-01-10", "typ": "sammanfattning", "titel": "Sammanfattning: Väderstrecken", "mal": ["GE-2-01.1", "GE-2-01.2", "GE-2-01.3", "GE-2-01.4"], "status": "planerad" },
-      { "id": "GE-2-01-11", "typ": "diagnos", "titel": "Diagnos: Väderstrecken", "mal": ["GE-2-01.1", "GE-2-01.2", "GE-2-01.3", "GE-2-01.4"], "status": "planerad" },
-      { "id": "GE-2-01-12", "typ": "repetition", "titel": "En gång till: väderstreck och färger", "mal": ["GE-2-01.1", "GE-2-01.2", "GE-2-01.3", "GE-2-01.4"], "status": "planerad" },
-      { "id": "GE-2-01-13", "typ": "utmaning", "titel": "Utmaning: Skattjakt med väderstreck", "mal": ["GE-2-01.1", "GE-2-01.2", "GE-2-01.3", "GE-2-01.4"], "status": "planerad" }
+      { "id": "GE-2-01-01", "typ": "teori", "titel": "Norr, öster, söder, väster", "mal": ["GE-2-01.1"], "status": "utkast" },
+      { "id": "GE-2-01-02", "typ": "ovning", "titel": "Väderstrecken på kartan", "mal": ["GE-2-01.1"], "status": "utkast" },
+      { "id": "GE-2-01-03", "typ": "teori", "titel": "Hitta norr utan karta", "mal": ["GE-2-01.2"], "status": "utkast" },
+      { "id": "GE-2-01-04", "typ": "laboration", "titel": "Solen, skuggan och kompassen", "mal": ["GE-2-01.2"], "status": "utkast" },
+      { "id": "GE-2-01-05", "typ": "ovning", "titel": "Var står solen?", "mal": ["GE-2-01.2"], "status": "utkast" },
+      { "id": "GE-2-01-06", "typ": "teori", "titel": "Gå efter väderstreck", "mal": ["GE-2-01.3"], "status": "utkast" },
+      { "id": "GE-2-01-07", "typ": "ovning", "titel": "Vägen på rutkartan", "mal": ["GE-2-01.3"], "status": "utkast" },
+      { "id": "GE-2-01-08", "typ": "teori", "titel": "Kartans färger", "mal": ["GE-2-01.4"], "status": "utkast" },
+      { "id": "GE-2-01-09", "typ": "ovning", "titel": "Blått, grönt, gult och brunt", "mal": ["GE-2-01.4"], "status": "utkast" },
+      { "id": "GE-2-01-10", "typ": "sammanfattning", "titel": "Sammanfattning: Väderstrecken", "mal": ["GE-2-01.1", "GE-2-01.2", "GE-2-01.3", "GE-2-01.4"], "status": "utkast" },
+      { "id": "GE-2-01-11", "typ": "diagnos", "titel": "Diagnos: Väderstrecken", "mal": ["GE-2-01.1", "GE-2-01.2", "GE-2-01.3", "GE-2-01.4"], "status": "utkast" },
+      { "id": "GE-2-01-12", "typ": "repetition", "titel": "En gång till: väderstreck och färger", "mal": ["GE-2-01.1", "GE-2-01.2", "GE-2-01.3", "GE-2-01.4"], "status": "utkast" },
+      { "id": "GE-2-01-13", "typ": "utmaning", "titel": "Utmaning: Skattjakt med väderstreck", "mal": ["GE-2-01.1", "GE-2-01.2", "GE-2-01.3", "GE-2-01.4"], "status": "utkast" }
      ]
     },
     {
