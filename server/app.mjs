@@ -315,6 +315,8 @@ export function createApp(config, { fetchImpl = globalThis.fetch, fetchOutside, 
     ages: csv(query.get('ages')),
     types: csv(query.get('types')),
     curriculumArea: query.get('lgr')?.trim() || undefined,
+    // ?klass=1: only apps a teacher can pick in class mode
+    classOnly: query.get('klass') === '1',
     sort: query.get('sort') || 'newest',
   }));
   route('GET', '/api/apps/top', () => store.topApps(5));

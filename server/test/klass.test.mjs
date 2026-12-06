@@ -61,6 +61,16 @@ describe('class mode', () => {
     assert.equal((await pub('POST', '/api/lessons', { app_ids: [APP1], email: 'x@example.com' })).status, 201, 'nothing else is read');
   });
 
+  test('the teacher picks among apps that report rounds: /api/apps?klass=1', async () => {
+    s.app.db.prepare('UPDATE apps SET check_result = ? WHERE id = ?').run(JSON.stringify({ class_mode: true }), APP1);
+    const all = (await pub('GET', '/api/apps')).json;
+    const ready = (await pub('GET', '/api/apps?klass=1')).json;
+    assert.ok(ready.some((a) => a.id === APP1));
+    assert.ok(ready.every((a) => a.class_mode === true));
+    assert.ok(ready.length < all.length, 'apps without it are left out');
+    assert.equal(all.find((a) => a.id === APP1).class_mode, true);
+  });
+
   test('a pupil sees the apps only; the teacher\'s view needs the key', async () => {
     const { code, key } = (await start([APP2])).json;
     const pupil = await pub('GET', `/api/lessons/${code.toLowerCase()}`);
