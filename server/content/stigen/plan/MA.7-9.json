@@ -947,21 +947,21 @@
             "En svår uppgift är en uppgift med svåra tal."
           ],
           "blad": [
-            {"id":"MA-9-10-01","typ":"teori","titel":"Så bedöms en lösning: E, C och A","mal":["MA-9-10.1","MA-9-10.4"],"status":"planerad"},
-            {"id":"MA-9-10-02","typ":"ovning","titel":"En uppgift – tre nivåer","mal":["MA-9-10.1"],"status":"planerad"},
-            {"id":"MA-9-10-03","typ":"teori","titel":"Från verklighet till modell","mal":["MA-9-10.2"],"status":"planerad"},
-            {"id":"MA-9-10-04","typ":"ovning","titel":"Modellera och värdera","mal":["MA-9-10.2"],"status":"planerad"},
-            {"id":"MA-9-10-05","typ":"teori","titel":"Alltid, ibland eller aldrig?","mal":["MA-9-10.3"],"status":"planerad"},
-            {"id":"MA-9-10-06","typ":"ovning","titel":"Resonera och bemöt","mal":["MA-9-10.3"],"status":"planerad"},
-            {"id":"MA-9-10-07","typ":"ovning","titel":"Repetition: tal","mal":["MA-9-10.4"],"status":"planerad"},
-            {"id":"MA-9-10-08","typ":"ovning","titel":"Repetition: algebra","mal":["MA-9-10.4"],"status":"planerad"},
-            {"id":"MA-9-10-09","typ":"ovning","titel":"Repetition: geometri","mal":["MA-9-10.4"],"status":"planerad"},
-            {"id":"MA-9-10-10","typ":"ovning","titel":"Repetition: sannolikhet och statistik","mal":["MA-9-10.4"],"status":"planerad"},
-            {"id":"MA-9-10-11","typ":"ovning","titel":"Repetition: samband och förändring","mal":["MA-9-10.4"],"status":"planerad"},
-            {"id":"MA-9-10-12","typ":"sammanfattning","titel":"Sammanfattning: hela högstadiets matematik","mal":["MA-9-10.1","MA-9-10.2","MA-9-10.3","MA-9-10.4"],"status":"planerad"},
-            {"id":"MA-9-10-13","typ":"diagnos","titel":"Diagnos: är du redo?","mal":["MA-9-10.1","MA-9-10.2","MA-9-10.3","MA-9-10.4"],"status":"planerad"},
-            {"id":"MA-9-10-14","typ":"repetition","titel":"Repetition: det diagnosen visade","mal":["MA-9-10.1","MA-9-10.2","MA-9-10.3","MA-9-10.4"],"status":"planerad"},
-            {"id":"MA-9-10-15","typ":"utmaning","titel":"Utmaning: problem för den som vill längre","mal":["MA-9-10.1","MA-9-10.2","MA-9-10.3","MA-9-10.4"],"status":"planerad"}
+            {"id":"MA-9-10-01","typ":"teori","titel":"Så bedöms en lösning: E, C och A","mal":["MA-9-10.1","MA-9-10.4"],"status":"utkast"},
+            {"id":"MA-9-10-02","typ":"ovning","titel":"En uppgift – tre nivåer","mal":["MA-9-10.1"],"status":"utkast"},
+            {"id":"MA-9-10-03","typ":"teori","titel":"Från verklighet till modell","mal":["MA-9-10.2"],"status":"utkast"},
+            {"id":"MA-9-10-04","typ":"ovning","titel":"Modellera och värdera","mal":["MA-9-10.2"],"status":"utkast"},
+            {"id":"MA-9-10-05","typ":"teori","titel":"Alltid, ibland eller aldrig?","mal":["MA-9-10.3"],"status":"utkast"},
+            {"id":"MA-9-10-06","typ":"ovning","titel":"Resonera och bemöt","mal":["MA-9-10.3"],"status":"utkast"},
+            {"id":"MA-9-10-07","typ":"ovning","titel":"Repetition: tal","mal":["MA-9-10.4"],"status":"utkast"},
+            {"id":"MA-9-10-08","typ":"ovning","titel":"Repetition: algebra","mal":["MA-9-10.4"],"status":"utkast"},
+            {"id":"MA-9-10-09","typ":"ovning","titel":"Repetition: geometri","mal":["MA-9-10.4"],"status":"utkast"},
+            {"id":"MA-9-10-10","typ":"ovning","titel":"Repetition: sannolikhet och statistik","mal":["MA-9-10.4"],"status":"utkast"},
+            {"id":"MA-9-10-11","typ":"ovning","titel":"Repetition: samband och förändring","mal":["MA-9-10.4"],"status":"utkast"},
+            {"id":"MA-9-10-12","typ":"sammanfattning","titel":"Sammanfattning: hela högstadiets matematik","mal":["MA-9-10.1","MA-9-10.2","MA-9-10.3","MA-9-10.4"],"status":"utkast"},
+            {"id":"MA-9-10-13","typ":"diagnos","titel":"Diagnos: är du redo?","mal":["MA-9-10.1","MA-9-10.2","MA-9-10.3","MA-9-10.4"],"status":"utkast"},
+            {"id":"MA-9-10-14","typ":"repetition","titel":"Repetition: det diagnosen visade","mal":["MA-9-10.1","MA-9-10.2","MA-9-10.3","MA-9-10.4"],"status":"utkast"},
+            {"id":"MA-9-10-15","typ":"utmaning","titel":"Utmaning: problem för den som vill längre","mal":["MA-9-10.1","MA-9-10.2","MA-9-10.3","MA-9-10.4"],"status":"utkast"}
           ] }
       ] }
   ]
