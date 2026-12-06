@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import { Hammer, Sparkles, Menu, BookOpen, TestTube2, Lightbulb, Home, Printer, Route } from 'lucide-react';
+import { Hammer, Sparkles, Menu, BookOpen, Lightbulb, Home, Printer, Route } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Sheet, SheetContent, SheetHeader, SheetTitle, SheetTrigger } from '@/components/ui/sheet';
 import { cn } from '@/lib/utils';
@@ -67,9 +67,6 @@ export function PublicNav({ variant = 'transparent' }: PublicNavProps) {
             </Button>
             <Button variant="ghost" size="sm" asChild className={cn("hidden xl:inline-flex", isActive('/stigen') && "bg-muted text-foreground")}>
               <Link to="/stigen">Stigen</Link>
-            </Button>
-            <Button variant="ghost" size="sm" asChild className={cn(isActive('/testa-din-app') && "bg-muted text-foreground")}>
-              <Link to="/testa-din-app">Testa app</Link>
             </Button>
             <Button size="sm" asChild className="gap-1.5">
               <Link to="/tipsa">
@@ -147,18 +144,6 @@ export function PublicNav({ variant = 'transparent' }: PublicNavProps) {
                   >
                     <BookOpen className="w-5 h-5" />
                     <span className="font-medium">Resurser</span>
-                  </Link>
-
-                  <Link 
-                    to="/testa-din-app" 
-                    onClick={closeMobileMenu}
-                    className={cn(
-                      "flex items-center gap-3 px-3 py-3 rounded-xl transition-colors",
-                      isActive('/testa-din-app') ? "bg-primary/10 text-primary" : "text-foreground hover:bg-muted"
-                    )}
-                  >
-                    <TestTube2 className="w-5 h-5" />
-                    <span className="font-medium">Testa app</span>
                   </Link>
 
                   <Link 

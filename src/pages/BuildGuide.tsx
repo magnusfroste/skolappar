@@ -81,6 +81,7 @@ export default function BuildGuide() {
             ))}
 
             <div className="flex flex-wrap gap-3 pt-4">
+              <Button asChild variant="outline"><Link to="/testa-din-app">När appen är klar: testa den</Link></Button>
               <Button asChild><Link to="/tipsa">Skicka in din app</Link></Button>
               <Button asChild variant="outline"><Link to="/ideer">Hitta en idé</Link></Button>
             </div>
