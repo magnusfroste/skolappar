@@ -47,17 +47,17 @@
           ],
           "missuppfattningar": ["Tråden håller utan knut.","Ju längre tråd i nålen, desto bättre."],
           "blad": [
-            { "id": "SL-2-01-01", "typ": "teori", "titel": "Tvinna ett snöre", "mal": ["SL-2-01.1"], "status": "planerad" },
-            { "id": "SL-2-01-02", "typ": "teori", "titel": "Fläta med tre", "mal": ["SL-2-01.1"], "status": "planerad" },
-            { "id": "SL-2-01-03", "typ": "ovning", "titel": "Rätt ordning: tvinna och fläta", "mal": ["SL-2-01.1","SL-2-01.4"], "status": "planerad" },
-            { "id": "SL-2-01-04", "typ": "teori", "titel": "Trä nålen och gör en knut", "mal": ["SL-2-01.2"], "status": "planerad" },
-            { "id": "SL-2-01-05", "typ": "teori", "titel": "Förstygn – upp och ner", "mal": ["SL-2-01.3"], "status": "planerad" },
-            { "id": "SL-2-01-06", "typ": "ovning", "titel": "Följ stygnen", "mal": ["SL-2-01.3"], "status": "planerad" },
-            { "id": "SL-2-01-07", "typ": "projekt", "titel": "Mitt bokmärke i filt", "mal": ["SL-2-01.2","SL-2-01.3","SL-2-01.4"], "status": "planerad" },
-            { "id": "SL-2-01-08", "typ": "sammanfattning", "titel": "Sammanfattning: Tråd och garn: tvinna, fläta, sy", "mal": ["SL-2-01.1","SL-2-01.2","SL-2-01.3","SL-2-01.4"], "status": "planerad" },
-            { "id": "SL-2-01-09", "typ": "diagnos", "titel": "Diagnos: Tråd och garn: tvinna, fläta, sy", "mal": ["SL-2-01.1","SL-2-01.2","SL-2-01.3","SL-2-01.4"], "status": "planerad" },
-            { "id": "SL-2-01-10", "typ": "repetition", "titel": "En gång till: Tråd och garn: tvinna, fläta, sy", "mal": ["SL-2-01.1","SL-2-01.2","SL-2-01.3","SL-2-01.4"], "status": "planerad" },
-            { "id": "SL-2-01-11", "typ": "utmaning", "titel": "Utmaning: Tråd och garn: tvinna, fläta, sy", "mal": ["SL-2-01.1","SL-2-01.2","SL-2-01.3","SL-2-01.4"], "status": "planerad" }
+            { "id": "SL-2-01-01", "typ": "teori", "titel": "Tvinna ett snöre", "mal": ["SL-2-01.1"], "status": "utkast" },
+            { "id": "SL-2-01-02", "typ": "teori", "titel": "Fläta med tre", "mal": ["SL-2-01.1"], "status": "utkast" },
+            { "id": "SL-2-01-03", "typ": "ovning", "titel": "Rätt ordning: tvinna och fläta", "mal": ["SL-2-01.1","SL-2-01.4"], "status": "utkast" },
+            { "id": "SL-2-01-04", "typ": "teori", "titel": "Trä nålen och gör en knut", "mal": ["SL-2-01.2"], "status": "utkast" },
+            { "id": "SL-2-01-05", "typ": "teori", "titel": "Förstygn – upp och ner", "mal": ["SL-2-01.3"], "status": "utkast" },
+            { "id": "SL-2-01-06", "typ": "ovning", "titel": "Följ stygnen", "mal": ["SL-2-01.3"], "status": "utkast" },
+            { "id": "SL-2-01-07", "typ": "projekt", "titel": "Mitt bokmärke i filt", "mal": ["SL-2-01.2","SL-2-01.3","SL-2-01.4"], "status": "utkast" },
+            { "id": "SL-2-01-08", "typ": "sammanfattning", "titel": "Sammanfattning: Tråd och garn: tvinna, fläta, sy", "mal": ["SL-2-01.1","SL-2-01.2","SL-2-01.3","SL-2-01.4"], "status": "utkast" },
+            { "id": "SL-2-01-09", "typ": "diagnos", "titel": "Diagnos: Tråd och garn: tvinna, fläta, sy", "mal": ["SL-2-01.1","SL-2-01.2","SL-2-01.3","SL-2-01.4"], "status": "utkast" },
+            { "id": "SL-2-01-10", "typ": "repetition", "titel": "En gång till: Tråd och garn: tvinna, fläta, sy", "mal": ["SL-2-01.1","SL-2-01.2","SL-2-01.3","SL-2-01.4"], "status": "utkast" },
+            { "id": "SL-2-01-11", "typ": "utmaning", "titel": "Utmaning: Tråd och garn: tvinna, fläta, sy", "mal": ["SL-2-01.1","SL-2-01.2","SL-2-01.3","SL-2-01.4"], "status": "utkast" }
           ] }
       ] },
     { "ak": "3",
