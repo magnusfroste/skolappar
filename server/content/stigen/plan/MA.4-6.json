@@ -784,20 +784,20 @@
           "I \"upprepa 4 gånger: gå fram, sväng\" upprepas bara det första steget."
         ],
         "blad": [
-          {"id":"MA-5-12-01","typ":"teori","titel":"Från figur till regel","mal":["MA-5-12.1"],"status":"planerad"},
-          {"id":"MA-5-12-02","typ":"ovning","titel":"Mönster med regel","mal":["MA-5-12.1"],"status":"planerad"},
-          {"id":"MA-5-12-03","typ":"teori","titel":"Variabel – ett tal som kan variera","mal":["MA-5-12.2"],"status":"planerad"},
-          {"id":"MA-5-12-04","typ":"ovning","titel":"Skriv uttryck","mal":["MA-5-12.2"],"status":"planerad"},
-          {"id":"MA-5-12-05","typ":"ovning","titel":"Räkna ut uttryckets värde","mal":["MA-5-12.2"],"status":"planerad"},
-          {"id":"MA-5-12-06","typ":"teori","titel":"Ekvationer: vilket tal gömmer sig?","mal":["MA-5-12.3"],"status":"planerad"},
-          {"id":"MA-5-12-07","typ":"ovning","titel":"Lös ekvationer","mal":["MA-5-12.3"],"status":"planerad"},
-          {"id":"MA-5-12-08","typ":"teori","titel":"Upprepa – loopar i program","mal":["MA-5-12.4"],"status":"planerad"},
-          {"id":"MA-5-12-09","typ":"ovning","titel":"Vad ritar programmet?","mal":["MA-5-12.4"],"status":"planerad"},
-          {"id":"MA-5-12-10","typ":"laboration","titel":"Programmera mönster på rutpapper","mal":["MA-5-12.4","MA-5-12.1"],"status":"planerad"},
-          {"id":"MA-5-12-11","typ":"sammanfattning","titel":"Mönster, uttryck och programmering på en sida","mal":["MA-5-12.1","MA-5-12.2","MA-5-12.3","MA-5-12.4"],"status":"planerad"},
-          {"id":"MA-5-12-12","typ":"diagnos","titel":"Diagnos: mönster, uttryck och programmering","mal":["MA-5-12.1","MA-5-12.2","MA-5-12.3","MA-5-12.4"],"status":"planerad"},
-          {"id":"MA-5-12-13","typ":"repetition","titel":"Repetition: mönster, uttryck och programmering","mal":["MA-5-12.1","MA-5-12.2","MA-5-12.3","MA-5-12.4"],"status":"planerad"},
-          {"id":"MA-5-12-14","typ":"utmaning","titel":"Utmaning: kodknäckaren","mal":["MA-5-12.1","MA-5-12.2","MA-5-12.3","MA-5-12.4"],"status":"planerad"}
+          {"id":"MA-5-12-01","typ":"teori","titel":"Från figur till regel","mal":["MA-5-12.1"],"status":"utkast"},
+          {"id":"MA-5-12-02","typ":"ovning","titel":"Mönster med regel","mal":["MA-5-12.1"],"status":"utkast"},
+          {"id":"MA-5-12-03","typ":"teori","titel":"Variabel – ett tal som kan variera","mal":["MA-5-12.2"],"status":"utkast"},
+          {"id":"MA-5-12-04","typ":"ovning","titel":"Skriv uttryck","mal":["MA-5-12.2"],"status":"utkast"},
+          {"id":"MA-5-12-05","typ":"ovning","titel":"Räkna ut uttryckets värde","mal":["MA-5-12.2"],"status":"utkast"},
+          {"id":"MA-5-12-06","typ":"teori","titel":"Ekvationer: vilket tal gömmer sig?","mal":["MA-5-12.3"],"status":"utkast"},
+          {"id":"MA-5-12-07","typ":"ovning","titel":"Lös ekvationer","mal":["MA-5-12.3"],"status":"utkast"},
+          {"id":"MA-5-12-08","typ":"teori","titel":"Upprepa – loopar i program","mal":["MA-5-12.4"],"status":"utkast"},
+          {"id":"MA-5-12-09","typ":"ovning","titel":"Vad ritar programmet?","mal":["MA-5-12.4"],"status":"utkast"},
+          {"id":"MA-5-12-10","typ":"laboration","titel":"Programmera mönster på rutpapper","mal":["MA-5-12.4","MA-5-12.1"],"status":"utkast"},
+          {"id":"MA-5-12-11","typ":"sammanfattning","titel":"Mönster, uttryck och programmering på en sida","mal":["MA-5-12.1","MA-5-12.2","MA-5-12.3","MA-5-12.4"],"status":"utkast"},
+          {"id":"MA-5-12-12","typ":"diagnos","titel":"Diagnos: mönster, uttryck och programmering","mal":["MA-5-12.1","MA-5-12.2","MA-5-12.3","MA-5-12.4"],"status":"utkast"},
+          {"id":"MA-5-12-13","typ":"repetition","titel":"Repetition: mönster, uttryck och programmering","mal":["MA-5-12.1","MA-5-12.2","MA-5-12.3","MA-5-12.4"],"status":"utkast"},
+          {"id":"MA-5-12-14","typ":"utmaning","titel":"Utmaning: kodknäckaren","mal":["MA-5-12.1","MA-5-12.2","MA-5-12.3","MA-5-12.4"],"status":"utkast"}
         ]
       }
     ]
