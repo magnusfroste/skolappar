@@ -107,16 +107,16 @@
       "Polisen bestämmer straffet."
      ],
      "blad": [
-      { "id": "SH-4-03-01", "typ": "teori", "titel": "Varför behövs lagar?", "mal": ["SH-4-03.1"], "status": "planerad" },
-      { "id": "SH-4-03-02", "typ": "ovning", "titel": "Regel eller lag?", "mal": ["SH-4-03.1"], "status": "planerad" },
-      { "id": "SH-4-03-03", "typ": "teori", "titel": "Från brott till dom", "mal": ["SH-4-03.2"], "status": "planerad" },
-      { "id": "SH-4-03-04", "typ": "ovning", "titel": "Vem gör vad?", "mal": ["SH-4-03.2"], "status": "planerad" },
-      { "id": "SH-4-03-05", "typ": "teori", "titel": "Femton år – straffmyndig", "mal": ["SH-4-03.3"], "status": "planerad" },
-      { "id": "SH-4-03-06", "typ": "ovning", "titel": "Vad händer sen?", "mal": ["SH-4-03.3"], "status": "planerad" },
-      { "id": "SH-4-03-07", "typ": "sammanfattning", "titel": "Sammanfattning: Lagar och regler", "mal": ["SH-4-03.1", "SH-4-03.2", "SH-4-03.3"], "status": "planerad" },
-      { "id": "SH-4-03-08", "typ": "diagnos", "titel": "Diagnos: Lagar och regler", "mal": ["SH-4-03.1", "SH-4-03.2", "SH-4-03.3"], "status": "planerad" },
-      { "id": "SH-4-03-09", "typ": "repetition", "titel": "En gång till: lagar och regler", "mal": ["SH-4-03.1", "SH-4-03.2", "SH-4-03.3"], "status": "planerad" },
-      { "id": "SH-4-03-10", "typ": "utmaning", "titel": "Utmaning: Landet utan lagar", "mal": ["SH-4-03.1", "SH-4-03.2", "SH-4-03.3"], "status": "planerad" }
+      { "id": "SH-4-03-01", "typ": "teori", "titel": "Varför behövs lagar?", "mal": ["SH-4-03.1"], "status": "utkast" },
+      { "id": "SH-4-03-02", "typ": "ovning", "titel": "Regel eller lag?", "mal": ["SH-4-03.1"], "status": "utkast" },
+      { "id": "SH-4-03-03", "typ": "teori", "titel": "Från brott till dom", "mal": ["SH-4-03.2"], "status": "utkast" },
+      { "id": "SH-4-03-04", "typ": "ovning", "titel": "Vem gör vad?", "mal": ["SH-4-03.2"], "status": "utkast" },
+      { "id": "SH-4-03-05", "typ": "teori", "titel": "Femton år – straffmyndig", "mal": ["SH-4-03.3"], "status": "utkast" },
+      { "id": "SH-4-03-06", "typ": "ovning", "titel": "Vad händer sen?", "mal": ["SH-4-03.3"], "status": "utkast" },
+      { "id": "SH-4-03-07", "typ": "sammanfattning", "titel": "Sammanfattning: Lagar och regler", "mal": ["SH-4-03.1", "SH-4-03.2", "SH-4-03.3"], "status": "utkast" },
+      { "id": "SH-4-03-08", "typ": "diagnos", "titel": "Diagnos: Lagar och regler", "mal": ["SH-4-03.1", "SH-4-03.2", "SH-4-03.3"], "status": "utkast" },
+      { "id": "SH-4-03-09", "typ": "repetition", "titel": "En gång till: lagar och regler", "mal": ["SH-4-03.1", "SH-4-03.2", "SH-4-03.3"], "status": "utkast" },
+      { "id": "SH-4-03-10", "typ": "utmaning", "titel": "Utmaning: Landet utan lagar", "mal": ["SH-4-03.1", "SH-4-03.2", "SH-4-03.3"], "status": "utkast" }
      ]
     },
     {
