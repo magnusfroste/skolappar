@@ -40,17 +40,17 @@
           ],
           "missuppfattningar": ["Ljus ton betyder stark ton, mörk ton betyder svag."],
           "blad": [
-            { "id": "MU-F-02-01", "typ": "teori", "titel": "Starkt som lejon, svagt som mus", "mal": ["MU-F-02.1"], "status": "planerad" },
-            { "id": "MU-F-02-02", "typ": "ovning", "titel": "Rita stort för starkt", "mal": ["MU-F-02.1"], "status": "planerad" },
-            { "id": "MU-F-02-03", "typ": "teori", "titel": "Ljusa och mörka toner", "mal": ["MU-F-02.2"], "status": "planerad" },
-            { "id": "MU-F-02-04", "typ": "ovning", "titel": "Fågel eller björn?", "mal": ["MU-F-02.2"], "status": "planerad" },
-            { "id": "MU-F-02-05", "typ": "teori", "titel": "Snabbt och långsamt", "mal": ["MU-F-02.3"], "status": "planerad" },
-            { "id": "MU-F-02-06", "typ": "ovning", "titel": "Snigel eller hare?", "mal": ["MU-F-02.3"], "status": "planerad" },
-            { "id": "MU-F-02-07", "typ": "laboration", "titel": "Ljudpromenad: lyssna runt dig", "mal": ["MU-F-02.1","MU-F-02.2"], "status": "planerad" },
-            { "id": "MU-F-02-08", "typ": "sammanfattning", "titel": "Sammanfattning: Lyssna: starkt, svagt, ljust och mörkt", "mal": ["MU-F-02.1","MU-F-02.2","MU-F-02.3"], "status": "planerad" },
-            { "id": "MU-F-02-09", "typ": "diagnos", "titel": "Diagnos: Lyssna: starkt, svagt, ljust och mörkt", "mal": ["MU-F-02.1","MU-F-02.2","MU-F-02.3"], "status": "planerad" },
-            { "id": "MU-F-02-10", "typ": "repetition", "titel": "En gång till: Lyssna: starkt, svagt, ljust och mörkt", "mal": ["MU-F-02.1","MU-F-02.2","MU-F-02.3"], "status": "planerad" },
-            { "id": "MU-F-02-11", "typ": "utmaning", "titel": "Utmaning: Lyssna: starkt, svagt, ljust och mörkt", "mal": ["MU-F-02.1","MU-F-02.2","MU-F-02.3"], "status": "planerad" }
+            { "id": "MU-F-02-01", "typ": "teori", "titel": "Starkt som lejon, svagt som mus", "mal": ["MU-F-02.1"], "status": "utkast" },
+            { "id": "MU-F-02-02", "typ": "ovning", "titel": "Rita stort för starkt", "mal": ["MU-F-02.1"], "status": "utkast" },
+            { "id": "MU-F-02-03", "typ": "teori", "titel": "Ljusa och mörka toner", "mal": ["MU-F-02.2"], "status": "utkast" },
+            { "id": "MU-F-02-04", "typ": "ovning", "titel": "Fågel eller björn?", "mal": ["MU-F-02.2"], "status": "utkast" },
+            { "id": "MU-F-02-05", "typ": "teori", "titel": "Snabbt och långsamt", "mal": ["MU-F-02.3"], "status": "utkast" },
+            { "id": "MU-F-02-06", "typ": "ovning", "titel": "Snigel eller hare?", "mal": ["MU-F-02.3"], "status": "utkast" },
+            { "id": "MU-F-02-07", "typ": "laboration", "titel": "Ljudpromenad: lyssna runt dig", "mal": ["MU-F-02.1","MU-F-02.2"], "status": "utkast" },
+            { "id": "MU-F-02-08", "typ": "sammanfattning", "titel": "Sammanfattning: Lyssna: starkt, svagt, ljust och mörkt", "mal": ["MU-F-02.1","MU-F-02.2","MU-F-02.3"], "status": "utkast" },
+            { "id": "MU-F-02-09", "typ": "diagnos", "titel": "Diagnos: Lyssna: starkt, svagt, ljust och mörkt", "mal": ["MU-F-02.1","MU-F-02.2","MU-F-02.3"], "status": "utkast" },
+            { "id": "MU-F-02-10", "typ": "repetition", "titel": "En gång till: Lyssna: starkt, svagt, ljust och mörkt", "mal": ["MU-F-02.1","MU-F-02.2","MU-F-02.3"], "status": "utkast" },
+            { "id": "MU-F-02-11", "typ": "utmaning", "titel": "Utmaning: Lyssna: starkt, svagt, ljust och mörkt", "mal": ["MU-F-02.1","MU-F-02.2","MU-F-02.3"], "status": "utkast" }
           ] }
       ] },
     { "ak": "1",
