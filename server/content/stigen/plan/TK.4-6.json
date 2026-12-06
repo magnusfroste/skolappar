@@ -87,18 +87,18 @@
             "Skala 1:2 betyder dubbelt så stor."
           ],
           "blad": [
-            { "id": "TK-4-03-01", "typ": "teori", "titel": "Tre vyer", "mal": ["TK-4-03.1"], "status": "planerad" },
-            { "id": "TK-4-03-02", "typ": "ovning", "titel": "Vilken vy?", "mal": ["TK-4-03.1"], "status": "planerad" },
-            { "id": "TK-4-03-03", "typ": "ovning", "titel": "Rita klossbygget från tre håll", "mal": ["TK-4-03.1"], "status": "planerad" },
-            { "id": "TK-4-03-04", "typ": "teori", "titel": "Måttsättning", "mal": ["TK-4-03.2"], "status": "planerad" },
-            { "id": "TK-4-03-05", "typ": "ovning", "titel": "Sätt ut måtten", "mal": ["TK-4-03.2"], "status": "planerad" },
-            { "id": "TK-4-03-06", "typ": "teori", "titel": "Skala", "mal": ["TK-4-03.3"], "status": "planerad" },
-            { "id": "TK-4-03-07", "typ": "ovning", "titel": "Rita i skala", "mal": ["TK-4-03.3"], "status": "planerad" },
-            { "id": "TK-4-03-08", "typ": "laboration", "titel": "Bygg efter en kompis ritning", "mal": ["TK-4-03.4"], "status": "planerad" },
-            { "id": "TK-4-03-09", "typ": "sammanfattning", "titel": "Sammanfattning: skiss och ritning", "mal": ["TK-4-03.1","TK-4-03.2","TK-4-03.3","TK-4-03.4"], "status": "planerad" },
-            { "id": "TK-4-03-10", "typ": "diagnos", "titel": "Diagnos: skiss och ritning", "mal": ["TK-4-03.1","TK-4-03.2","TK-4-03.3","TK-4-03.4"], "status": "planerad" },
-            { "id": "TK-4-03-11", "typ": "repetition", "titel": "En gång till: vyer, mått och skala", "mal": ["TK-4-03.1","TK-4-03.2","TK-4-03.3","TK-4-03.4"], "status": "planerad" },
-            { "id": "TK-4-03-12", "typ": "utmaning", "titel": "Utmaning: ritningen med ett fel", "mal": ["TK-4-03.1","TK-4-03.2","TK-4-03.3","TK-4-03.4"], "status": "planerad" }
+            { "id": "TK-4-03-01", "typ": "teori", "titel": "Tre vyer", "mal": ["TK-4-03.1"], "status": "utkast" },
+            { "id": "TK-4-03-02", "typ": "ovning", "titel": "Vilken vy?", "mal": ["TK-4-03.1"], "status": "utkast" },
+            { "id": "TK-4-03-03", "typ": "ovning", "titel": "Rita klossbygget från tre håll", "mal": ["TK-4-03.1"], "status": "utkast" },
+            { "id": "TK-4-03-04", "typ": "teori", "titel": "Måttsättning", "mal": ["TK-4-03.2"], "status": "utkast" },
+            { "id": "TK-4-03-05", "typ": "ovning", "titel": "Sätt ut måtten", "mal": ["TK-4-03.2"], "status": "utkast" },
+            { "id": "TK-4-03-06", "typ": "teori", "titel": "Skala", "mal": ["TK-4-03.3"], "status": "utkast" },
+            { "id": "TK-4-03-07", "typ": "ovning", "titel": "Rita i skala", "mal": ["TK-4-03.3"], "status": "utkast" },
+            { "id": "TK-4-03-08", "typ": "laboration", "titel": "Bygg efter en kompis ritning", "mal": ["TK-4-03.4"], "status": "utkast" },
+            { "id": "TK-4-03-09", "typ": "sammanfattning", "titel": "Sammanfattning: skiss och ritning", "mal": ["TK-4-03.1","TK-4-03.2","TK-4-03.3","TK-4-03.4"], "status": "utkast" },
+            { "id": "TK-4-03-10", "typ": "diagnos", "titel": "Diagnos: skiss och ritning", "mal": ["TK-4-03.1","TK-4-03.2","TK-4-03.3","TK-4-03.4"], "status": "utkast" },
+            { "id": "TK-4-03-11", "typ": "repetition", "titel": "En gång till: vyer, mått och skala", "mal": ["TK-4-03.1","TK-4-03.2","TK-4-03.3","TK-4-03.4"], "status": "utkast" },
+            { "id": "TK-4-03-12", "typ": "utmaning", "titel": "Utmaning: ritningen med ett fel", "mal": ["TK-4-03.1","TK-4-03.2","TK-4-03.3","TK-4-03.4"], "status": "utkast" }
           ] }
       ] },
     { "ak": "5",
