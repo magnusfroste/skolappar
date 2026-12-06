@@ -38,21 +38,21 @@
       "Grönt på kartan betyder alltid skog."
      ],
      "blad": [
-      { "id": "GE-4-01-01", "typ": "teori", "titel": "Vad är en karta?", "mal": ["GE-4-01.1"], "status": "planerad" },
-      { "id": "GE-4-01-02", "typ": "teori", "titel": "Färger och symboler", "mal": ["GE-4-01.1"], "status": "planerad" },
-      { "id": "GE-4-01-03", "typ": "ovning", "titel": "Läs teckenförklaringen", "mal": ["GE-4-01.1"], "status": "planerad" },
-      { "id": "GE-4-01-04", "typ": "teori", "titel": "Åtta väderstreck", "mal": ["GE-4-01.2"], "status": "planerad" },
-      { "id": "GE-4-01-05", "typ": "ovning", "titel": "Var ligger det?", "mal": ["GE-4-01.2"], "status": "planerad" },
-      { "id": "GE-4-01-06", "typ": "teori", "titel": "Skala – hur långt är det på riktigt?", "mal": ["GE-4-01.3"], "status": "planerad" },
-      { "id": "GE-4-01-07", "typ": "ovning", "titel": "Räkna med skala", "mal": ["GE-4-01.3"], "status": "planerad" },
-      { "id": "GE-4-01-08", "typ": "ovning", "titel": "Mät med skalstocken", "mal": ["GE-4-01.3"], "status": "planerad" },
-      { "id": "GE-4-01-09", "typ": "teori", "titel": "Topografiska och tematiska kartor", "mal": ["GE-4-01.4"], "status": "planerad" },
-      { "id": "GE-4-01-10", "typ": "ovning", "titel": "Vilken karta behöver du?", "mal": ["GE-4-01.4"], "status": "planerad" },
-      { "id": "GE-4-01-11", "typ": "laboration", "titel": "Kartlägg skolgården i skala", "mal": ["GE-4-01.1", "GE-4-01.3"], "status": "planerad" },
-      { "id": "GE-4-01-12", "typ": "sammanfattning", "titel": "Sammanfattning: Kartan – så läser du den", "mal": ["GE-4-01.1", "GE-4-01.2", "GE-4-01.3", "GE-4-01.4"], "status": "planerad" },
-      { "id": "GE-4-01-13", "typ": "diagnos", "titel": "Diagnos: Kartan – så läser du den", "mal": ["GE-4-01.1", "GE-4-01.2", "GE-4-01.3", "GE-4-01.4"], "status": "planerad" },
-      { "id": "GE-4-01-14", "typ": "repetition", "titel": "En gång till: kartans språk", "mal": ["GE-4-01.1", "GE-4-01.2", "GE-4-01.3", "GE-4-01.4"], "status": "planerad" },
-      { "id": "GE-4-01-15", "typ": "utmaning", "titel": "Utmaning: Ön som inte finns", "mal": ["GE-4-01.1", "GE-4-01.2", "GE-4-01.3", "GE-4-01.4"], "status": "planerad" }
+      { "id": "GE-4-01-01", "typ": "teori", "titel": "Vad är en karta?", "mal": ["GE-4-01.1"], "status": "utkast" },
+      { "id": "GE-4-01-02", "typ": "teori", "titel": "Färger och symboler", "mal": ["GE-4-01.1"], "status": "utkast" },
+      { "id": "GE-4-01-03", "typ": "ovning", "titel": "Läs teckenförklaringen", "mal": ["GE-4-01.1"], "status": "utkast" },
+      { "id": "GE-4-01-04", "typ": "teori", "titel": "Åtta väderstreck", "mal": ["GE-4-01.2"], "status": "utkast" },
+      { "id": "GE-4-01-05", "typ": "ovning", "titel": "Var ligger det?", "mal": ["GE-4-01.2"], "status": "utkast" },
+      { "id": "GE-4-01-06", "typ": "teori", "titel": "Skala – hur långt är det på riktigt?", "mal": ["GE-4-01.3"], "status": "utkast" },
+      { "id": "GE-4-01-07", "typ": "ovning", "titel": "Räkna med skala", "mal": ["GE-4-01.3"], "status": "utkast" },
+      { "id": "GE-4-01-08", "typ": "ovning", "titel": "Mät med skalstocken", "mal": ["GE-4-01.3"], "status": "utkast" },
+      { "id": "GE-4-01-09", "typ": "teori", "titel": "Topografiska och tematiska kartor", "mal": ["GE-4-01.4"], "status": "utkast" },
+      { "id": "GE-4-01-10", "typ": "ovning", "titel": "Vilken karta behöver du?", "mal": ["GE-4-01.4"], "status": "utkast" },
+      { "id": "GE-4-01-11", "typ": "laboration", "titel": "Kartlägg skolgården i skala", "mal": ["GE-4-01.1", "GE-4-01.3"], "status": "utkast" },
+      { "id": "GE-4-01-12", "typ": "sammanfattning", "titel": "Sammanfattning: Kartan – så läser du den", "mal": ["GE-4-01.1", "GE-4-01.2", "GE-4-01.3", "GE-4-01.4"], "status": "utkast" },
+      { "id": "GE-4-01-13", "typ": "diagnos", "titel": "Diagnos: Kartan – så läser du den", "mal": ["GE-4-01.1", "GE-4-01.2", "GE-4-01.3", "GE-4-01.4"], "status": "utkast" },
+      { "id": "GE-4-01-14", "typ": "repetition", "titel": "En gång till: kartans språk", "mal": ["GE-4-01.1", "GE-4-01.2", "GE-4-01.3", "GE-4-01.4"], "status": "utkast" },
+      { "id": "GE-4-01-15", "typ": "utmaning", "titel": "Utmaning: Ön som inte finns", "mal": ["GE-4-01.1", "GE-4-01.2", "GE-4-01.3", "GE-4-01.4"], "status": "utkast" }
      ]
     },
     {
