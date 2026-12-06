@@ -607,18 +607,18 @@
             "Budskapet är samma sak som det som händer."
           ],
           "blad": [
-            { "id": "SVA-3-08-01", "typ": "teori", "titel": "När orden tar slut: fyra knep", "mal": ["SVA-3-08.1","SVA-3-08.2"], "status": "planerad" },
-            { "id": "SVA-3-08-02", "typ": "ovning", "titel": "Vad säger du? Be om en förklaring", "mal": ["SVA-3-08.1"], "status": "planerad" },
-            { "id": "SVA-3-08-03", "typ": "ovning", "titel": "Förklara utan att säga ordet", "mal": ["SVA-3-08.2"], "status": "planerad" },
-            { "id": "SVA-3-08-04", "typ": "las", "titel": "Den nya i klassen", "mal": ["SVA-3-08.3"], "status": "planerad" },
-            { "id": "SVA-3-08-05", "typ": "teori", "titel": "Vad vill texten säga?", "mal": ["SVA-3-08.3"], "status": "planerad" },
-            { "id": "SVA-3-08-06", "typ": "ovning", "titel": "Hitta budskapet", "mal": ["SVA-3-08.3"], "status": "planerad" },
-            { "id": "SVA-3-08-07", "typ": "las", "titel": "Lyssna: Bussen som körde fel", "mal": ["SVA-3-08.4"], "status": "planerad" },
-            { "id": "SVA-3-08-08", "typ": "ovning", "titel": "Återberätta med stödord", "mal": ["SVA-3-08.4"], "status": "planerad" },
-            { "id": "SVA-3-08-09", "typ": "sammanfattning", "titel": "Det här kan jag: förstå och bli förstådd", "mal": ["SVA-3-08.1","SVA-3-08.2","SVA-3-08.3","SVA-3-08.4"], "status": "planerad" },
-            { "id": "SVA-3-08-10", "typ": "diagnos", "titel": "Diagnos: förstå och bli förstådd", "mal": ["SVA-3-08.1","SVA-3-08.2","SVA-3-08.3","SVA-3-08.4"], "status": "planerad" },
-            { "id": "SVA-3-08-11", "typ": "repetition", "titel": "Träna mer: förstå och bli förstådd", "mal": ["SVA-3-08.1","SVA-3-08.2","SVA-3-08.3","SVA-3-08.4"], "status": "planerad" },
-            { "id": "SVA-3-08-12", "typ": "utmaning", "titel": "Utmaning: tolken", "mal": ["SVA-3-08.1","SVA-3-08.2","SVA-3-08.3","SVA-3-08.4"], "status": "planerad" }
+            { "id": "SVA-3-08-01", "typ": "teori", "titel": "När orden tar slut: fyra knep", "mal": ["SVA-3-08.1","SVA-3-08.2"], "status": "utkast" },
+            { "id": "SVA-3-08-02", "typ": "ovning", "titel": "Vad säger du? Be om en förklaring", "mal": ["SVA-3-08.1"], "status": "utkast" },
+            { "id": "SVA-3-08-03", "typ": "ovning", "titel": "Förklara utan att säga ordet", "mal": ["SVA-3-08.2"], "status": "utkast" },
+            { "id": "SVA-3-08-04", "typ": "las", "titel": "Den nya i klassen", "mal": ["SVA-3-08.3"], "status": "utkast" },
+            { "id": "SVA-3-08-05", "typ": "teori", "titel": "Vad vill texten säga?", "mal": ["SVA-3-08.3"], "status": "utkast" },
+            { "id": "SVA-3-08-06", "typ": "ovning", "titel": "Hitta budskapet", "mal": ["SVA-3-08.3"], "status": "utkast" },
+            { "id": "SVA-3-08-07", "typ": "las", "titel": "Lyssna: Bussen som körde fel", "mal": ["SVA-3-08.4"], "status": "utkast" },
+            { "id": "SVA-3-08-08", "typ": "ovning", "titel": "Återberätta med stödord", "mal": ["SVA-3-08.4"], "status": "utkast" },
+            { "id": "SVA-3-08-09", "typ": "sammanfattning", "titel": "Det här kan jag: förstå och bli förstådd", "mal": ["SVA-3-08.1","SVA-3-08.2","SVA-3-08.3","SVA-3-08.4"], "status": "utkast" },
+            { "id": "SVA-3-08-10", "typ": "diagnos", "titel": "Diagnos: förstå och bli förstådd", "mal": ["SVA-3-08.1","SVA-3-08.2","SVA-3-08.3","SVA-3-08.4"], "status": "utkast" },
+            { "id": "SVA-3-08-11", "typ": "repetition", "titel": "Träna mer: förstå och bli förstådd", "mal": ["SVA-3-08.1","SVA-3-08.2","SVA-3-08.3","SVA-3-08.4"], "status": "utkast" },
+            { "id": "SVA-3-08-12", "typ": "utmaning", "titel": "Utmaning: tolken", "mal": ["SVA-3-08.1","SVA-3-08.2","SVA-3-08.3","SVA-3-08.4"], "status": "utkast" }
           ] }
       ] }
   ]
