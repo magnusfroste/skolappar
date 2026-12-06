@@ -260,20 +260,20 @@
       "Förr hade kungen alltid all makt."
      ],
      "blad": [
-      { "id": "HI-5-03-01", "typ": "teori", "titel": "Makten flyttar till riksdagen", "mal": ["HI-5-03.1"], "status": "planerad" },
-      { "id": "HI-5-03-02", "typ": "ovning", "titel": "Kung eller riksdag?", "mal": ["HI-5-03.1"], "status": "planerad" },
-      { "id": "HI-5-03-03", "typ": "teori", "titel": "Rätten att trycka och tycka", "mal": ["HI-5-03.1"], "status": "planerad" },
-      { "id": "HI-5-03-04", "typ": "teori", "titel": "Linné och vetenskapens tid", "mal": ["HI-5-03.2"], "status": "planerad" },
-      { "id": "HI-5-03-05", "typ": "ovning", "titel": "Upptäckter på 1700-talet", "mal": ["HI-5-03.2"], "status": "planerad" },
-      { "id": "HI-5-03-06", "typ": "teori", "titel": "Gustav III tar makten", "mal": ["HI-5-03.3"], "status": "planerad" },
-      { "id": "HI-5-03-07", "typ": "ovning", "titel": "Från kupp till maskerad", "mal": ["HI-5-03.3"], "status": "planerad" },
-      { "id": "HI-5-03-08", "typ": "teori", "titel": "Historia runt hörnet", "mal": ["HI-5-03.4"], "status": "planerad" },
-      { "id": "HI-5-03-09", "typ": "laboration", "titel": "Historiejakt på hemorten", "mal": ["HI-5-03.4"], "status": "planerad" },
-      { "id": "HI-5-03-10", "typ": "ovning", "titel": "Vem får en staty?", "mal": ["HI-5-03.4"], "status": "planerad" },
-      { "id": "HI-5-03-11", "typ": "sammanfattning", "titel": "Sammanfattning: Frihetstiden och Gustav III", "mal": ["HI-5-03.1", "HI-5-03.2", "HI-5-03.3", "HI-5-03.4"], "status": "planerad" },
-      { "id": "HI-5-03-12", "typ": "diagnos", "titel": "Diagnos: Frihetstiden och Gustav III", "mal": ["HI-5-03.1", "HI-5-03.2", "HI-5-03.3", "HI-5-03.4"], "status": "planerad" },
-      { "id": "HI-5-03-13", "typ": "repetition", "titel": "En gång till: 1700-talet", "mal": ["HI-5-03.1", "HI-5-03.2", "HI-5-03.3", "HI-5-03.4"], "status": "planerad" },
-      { "id": "HI-5-03-14", "typ": "utmaning", "titel": "Utmaning: Tidningen från 1766", "mal": ["HI-5-03.1", "HI-5-03.2", "HI-5-03.3", "HI-5-03.4"], "status": "planerad" }
+      { "id": "HI-5-03-01", "typ": "teori", "titel": "Makten flyttar till riksdagen", "mal": ["HI-5-03.1"], "status": "utkast" },
+      { "id": "HI-5-03-02", "typ": "ovning", "titel": "Kung eller riksdag?", "mal": ["HI-5-03.1"], "status": "utkast" },
+      { "id": "HI-5-03-03", "typ": "teori", "titel": "Rätten att trycka och tycka", "mal": ["HI-5-03.1"], "status": "utkast" },
+      { "id": "HI-5-03-04", "typ": "teori", "titel": "Linné och vetenskapens tid", "mal": ["HI-5-03.2"], "status": "utkast" },
+      { "id": "HI-5-03-05", "typ": "ovning", "titel": "Upptäckter på 1700-talet", "mal": ["HI-5-03.2"], "status": "utkast" },
+      { "id": "HI-5-03-06", "typ": "teori", "titel": "Gustav III tar makten", "mal": ["HI-5-03.3"], "status": "utkast" },
+      { "id": "HI-5-03-07", "typ": "ovning", "titel": "Från kupp till maskerad", "mal": ["HI-5-03.3"], "status": "utkast" },
+      { "id": "HI-5-03-08", "typ": "teori", "titel": "Historia runt hörnet", "mal": ["HI-5-03.4"], "status": "utkast" },
+      { "id": "HI-5-03-09", "typ": "laboration", "titel": "Historiejakt på hemorten", "mal": ["HI-5-03.4"], "status": "utkast" },
+      { "id": "HI-5-03-10", "typ": "ovning", "titel": "Vem får en staty?", "mal": ["HI-5-03.4"], "status": "utkast" },
+      { "id": "HI-5-03-11", "typ": "sammanfattning", "titel": "Sammanfattning: Frihetstiden och Gustav III", "mal": ["HI-5-03.1", "HI-5-03.2", "HI-5-03.3", "HI-5-03.4"], "status": "utkast" },
+      { "id": "HI-5-03-12", "typ": "diagnos", "titel": "Diagnos: Frihetstiden och Gustav III", "mal": ["HI-5-03.1", "HI-5-03.2", "HI-5-03.3", "HI-5-03.4"], "status": "utkast" },
+      { "id": "HI-5-03-13", "typ": "repetition", "titel": "En gång till: 1700-talet", "mal": ["HI-5-03.1", "HI-5-03.2", "HI-5-03.3", "HI-5-03.4"], "status": "utkast" },
+      { "id": "HI-5-03-14", "typ": "utmaning", "titel": "Utmaning: Tidningen från 1766", "mal": ["HI-5-03.1", "HI-5-03.2", "HI-5-03.3", "HI-5-03.4"], "status": "utkast" }
      ]
     }
    ]
