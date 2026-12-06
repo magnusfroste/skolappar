@@ -37,20 +37,20 @@
             "En myt är en lögn."
           ],
           "blad": [
-            { "id": "RE-7-01-01", "typ": "teori", "titel": "Varför tror människor?", "mal": ["RE-7-01.1", "RE-7-01.2"], "status": "planerad" },
-            { "id": "RE-7-01-02", "typ": "teori", "titel": "Religion eller livsåskådning?", "mal": ["RE-7-01.1"], "status": "planerad" },
-            { "id": "RE-7-01-03", "typ": "ovning", "titel": "Tro, veta, tycka", "mal": ["RE-7-01.1"], "status": "planerad" },
-            { "id": "RE-7-01-04", "typ": "teori", "titel": "Fyra behov: mening, gemenskap, identitet och förståelse", "mal": ["RE-7-01.2"], "status": "planerad" },
-            { "id": "RE-7-01-05", "typ": "ovning", "titel": "Vad betyder tron för dem?", "mal": ["RE-7-01.2"], "status": "planerad" },
-            { "id": "RE-7-01-06", "typ": "teori", "titel": "Religionens byggstenar", "mal": ["RE-7-01.3"], "status": "planerad" },
-            { "id": "RE-7-01-07", "typ": "ovning", "titel": "Begrepp som öppnar dörrar", "mal": ["RE-7-01.3"], "status": "planerad" },
-            { "id": "RE-7-01-08", "typ": "teori", "titel": "Religionernas karta: uppkomst och utbredning", "mal": ["RE-7-01.4"], "status": "planerad" },
-            { "id": "RE-7-01-09", "typ": "ovning", "titel": "Världsreligionerna på kartan", "mal": ["RE-7-01.4"], "status": "planerad" },
-            { "id": "RE-7-01-10", "typ": "skriv", "titel": "Vad kan en livsåskådning betyda? Resonera på E-, C- och A-nivå", "mal": ["RE-7-01.1", "RE-7-01.2"], "status": "planerad" },
-            { "id": "RE-7-01-11", "typ": "sammanfattning", "titel": "Sammanfattning: religion och livsåskådning", "mal": ["RE-7-01.1", "RE-7-01.2", "RE-7-01.3", "RE-7-01.4"], "status": "planerad" },
-            { "id": "RE-7-01-12", "typ": "diagnos", "titel": "Diagnos: religion och livsåskådning", "mal": ["RE-7-01.1", "RE-7-01.2", "RE-7-01.3", "RE-7-01.4"], "status": "planerad" },
-            { "id": "RE-7-01-13", "typ": "repetition", "titel": "En gång till: religionens ord och karta", "mal": ["RE-7-01.1", "RE-7-01.2", "RE-7-01.3", "RE-7-01.4"], "status": "planerad" },
-            { "id": "RE-7-01-14", "typ": "utmaning", "titel": "Besökaren från en annan planet", "mal": ["RE-7-01.1", "RE-7-01.2", "RE-7-01.3", "RE-7-01.4"], "status": "planerad" }
+            { "id": "RE-7-01-01", "typ": "teori", "titel": "Varför tror människor?", "mal": ["RE-7-01.1", "RE-7-01.2"], "status": "utkast" },
+            { "id": "RE-7-01-02", "typ": "teori", "titel": "Religion eller livsåskådning?", "mal": ["RE-7-01.1"], "status": "utkast" },
+            { "id": "RE-7-01-03", "typ": "ovning", "titel": "Tro, veta, tycka", "mal": ["RE-7-01.1"], "status": "utkast" },
+            { "id": "RE-7-01-04", "typ": "teori", "titel": "Fyra behov: mening, gemenskap, identitet och förståelse", "mal": ["RE-7-01.2"], "status": "utkast" },
+            { "id": "RE-7-01-05", "typ": "ovning", "titel": "Vad betyder tron för dem?", "mal": ["RE-7-01.2"], "status": "utkast" },
+            { "id": "RE-7-01-06", "typ": "teori", "titel": "Religionens byggstenar", "mal": ["RE-7-01.3"], "status": "utkast" },
+            { "id": "RE-7-01-07", "typ": "ovning", "titel": "Begrepp som öppnar dörrar", "mal": ["RE-7-01.3"], "status": "utkast" },
+            { "id": "RE-7-01-08", "typ": "teori", "titel": "Religionernas karta: uppkomst och utbredning", "mal": ["RE-7-01.4"], "status": "utkast" },
+            { "id": "RE-7-01-09", "typ": "ovning", "titel": "Världsreligionerna på kartan", "mal": ["RE-7-01.4"], "status": "utkast" },
+            { "id": "RE-7-01-10", "typ": "skriv", "titel": "Vad kan en livsåskådning betyda? Resonera på E-, C- och A-nivå", "mal": ["RE-7-01.1", "RE-7-01.2"], "status": "utkast" },
+            { "id": "RE-7-01-11", "typ": "sammanfattning", "titel": "Sammanfattning: religion och livsåskådning", "mal": ["RE-7-01.1", "RE-7-01.2", "RE-7-01.3", "RE-7-01.4"], "status": "utkast" },
+            { "id": "RE-7-01-12", "typ": "diagnos", "titel": "Diagnos: religion och livsåskådning", "mal": ["RE-7-01.1", "RE-7-01.2", "RE-7-01.3", "RE-7-01.4"], "status": "utkast" },
+            { "id": "RE-7-01-13", "typ": "repetition", "titel": "En gång till: religionens ord och karta", "mal": ["RE-7-01.1", "RE-7-01.2", "RE-7-01.3", "RE-7-01.4"], "status": "utkast" },
+            { "id": "RE-7-01-14", "typ": "utmaning", "titel": "Besökaren från en annan planet", "mal": ["RE-7-01.1", "RE-7-01.2", "RE-7-01.3", "RE-7-01.4"], "status": "utkast" }
           ]
         },
         {
