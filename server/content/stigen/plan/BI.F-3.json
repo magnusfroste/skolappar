@@ -24,16 +24,16 @@
             "Löven faller bara för att det blåser."
           ],
           "blad": [
-            { "id": "BI-F-01-01", "typ": "teori", "titel": "Varför faller löven?", "mal": ["BI-F-01.1"], "status": "planerad" },
-            { "id": "BI-F-01-02", "typ": "ovning", "titel": "Höstens färger", "mal": ["BI-F-01.1"], "status": "planerad" },
-            { "id": "BI-F-01-03", "typ": "laboration", "titel": "Lövjakt på skolgården", "mal": ["BI-F-01.2","BI-F-01.3"], "status": "planerad" },
-            { "id": "BI-F-01-04", "typ": "teori", "titel": "Fyra träd och deras löv", "mal": ["BI-F-01.2"], "status": "planerad" },
-            { "id": "BI-F-01-05", "typ": "ovning", "titel": "Vilket löv är det?", "mal": ["BI-F-01.2"], "status": "planerad" },
-            { "id": "BI-F-01-06", "typ": "ovning", "titel": "Sortera höstens skatter", "mal": ["BI-F-01.3"], "status": "planerad" },
-            { "id": "BI-F-01-07", "typ": "sammanfattning", "titel": "Det här har jag lärt mig om hösten", "mal": ["BI-F-01.1","BI-F-01.2","BI-F-01.3"], "status": "planerad" },
-            { "id": "BI-F-01-08", "typ": "diagnos", "titel": "Visa vad du kan: hösten", "mal": ["BI-F-01.1","BI-F-01.2","BI-F-01.3"], "status": "planerad" },
-            { "id": "BI-F-01-09", "typ": "repetition", "titel": "En gång till: löv och träd", "mal": ["BI-F-01.1","BI-F-01.2","BI-F-01.3"], "status": "planerad" },
-            { "id": "BI-F-01-10", "typ": "utmaning", "titel": "Kluring: barr eller löv?", "mal": ["BI-F-01.1","BI-F-01.2","BI-F-01.3"], "status": "planerad" }
+            { "id": "BI-F-01-01", "typ": "teori", "titel": "Varför faller löven?", "mal": ["BI-F-01.1"], "status": "utkast" },
+            { "id": "BI-F-01-02", "typ": "ovning", "titel": "Höstens färger", "mal": ["BI-F-01.1"], "status": "utkast" },
+            { "id": "BI-F-01-03", "typ": "laboration", "titel": "Lövjakt på skolgården", "mal": ["BI-F-01.2","BI-F-01.3"], "status": "utkast" },
+            { "id": "BI-F-01-04", "typ": "teori", "titel": "Fyra träd och deras löv", "mal": ["BI-F-01.2"], "status": "utkast" },
+            { "id": "BI-F-01-05", "typ": "ovning", "titel": "Vilket löv är det?", "mal": ["BI-F-01.2"], "status": "utkast" },
+            { "id": "BI-F-01-06", "typ": "ovning", "titel": "Sortera höstens skatter", "mal": ["BI-F-01.3"], "status": "utkast" },
+            { "id": "BI-F-01-07", "typ": "sammanfattning", "titel": "Det här har jag lärt mig om hösten", "mal": ["BI-F-01.1","BI-F-01.2","BI-F-01.3"], "status": "utkast" },
+            { "id": "BI-F-01-08", "typ": "diagnos", "titel": "Visa vad du kan: hösten", "mal": ["BI-F-01.1","BI-F-01.2","BI-F-01.3"], "status": "utkast" },
+            { "id": "BI-F-01-09", "typ": "repetition", "titel": "En gång till: löv och träd", "mal": ["BI-F-01.1","BI-F-01.2","BI-F-01.3"], "status": "utkast" },
+            { "id": "BI-F-01-10", "typ": "utmaning", "titel": "Kluring: barr eller löv?", "mal": ["BI-F-01.1","BI-F-01.2","BI-F-01.3"], "status": "utkast" }
           ] },
         { "id": "BI-F-02", "titel": "Djur nära oss", "termin": "ht", "veckor": 4, "del": "forskoleklassen",
           "laroplan": [],
