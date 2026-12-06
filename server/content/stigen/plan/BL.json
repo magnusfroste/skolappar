@@ -116,15 +116,15 @@
           ],
           "missuppfattningar": ["Alla ser samma sak i en bild."],
           "blad": [
-            { "id": "BL-1-03-01", "typ": "teori", "titel": "Jag ser – jag tror – jag undrar", "mal": ["BL-1-03.1","BL-1-03.2"], "status": "planerad" },
-            { "id": "BL-1-03-02", "typ": "ovning", "titel": "Bilddetektiven", "mal": ["BL-1-03.1"], "status": "planerad" },
-            { "id": "BL-1-03-03", "typ": "ovning", "titel": "Vad tänker du på?", "mal": ["BL-1-03.2"], "status": "planerad" },
-            { "id": "BL-1-03-04", "typ": "teori", "titel": "Foto, teckning, målning", "mal": ["BL-1-03.3"], "status": "planerad" },
-            { "id": "BL-1-03-05", "typ": "ovning", "titel": "Sortera bilderna", "mal": ["BL-1-03.3"], "status": "planerad" },
-            { "id": "BL-1-03-06", "typ": "sammanfattning", "titel": "Sammanfattning: Titta på bilder", "mal": ["BL-1-03.1","BL-1-03.2","BL-1-03.3"], "status": "planerad" },
-            { "id": "BL-1-03-07", "typ": "diagnos", "titel": "Diagnos: Titta på bilder", "mal": ["BL-1-03.1","BL-1-03.2","BL-1-03.3"], "status": "planerad" },
-            { "id": "BL-1-03-08", "typ": "repetition", "titel": "En gång till: Titta på bilder", "mal": ["BL-1-03.1","BL-1-03.2","BL-1-03.3"], "status": "planerad" },
-            { "id": "BL-1-03-09", "typ": "utmaning", "titel": "Utmaning: Titta på bilder", "mal": ["BL-1-03.1","BL-1-03.2","BL-1-03.3"], "status": "planerad" }
+            { "id": "BL-1-03-01", "typ": "teori", "titel": "Jag ser – jag tror – jag undrar", "mal": ["BL-1-03.1","BL-1-03.2"], "status": "utkast" },
+            { "id": "BL-1-03-02", "typ": "ovning", "titel": "Bilddetektiven", "mal": ["BL-1-03.1"], "status": "utkast" },
+            { "id": "BL-1-03-03", "typ": "ovning", "titel": "Vad tänker du på?", "mal": ["BL-1-03.2"], "status": "utkast" },
+            { "id": "BL-1-03-04", "typ": "teori", "titel": "Foto, teckning, målning", "mal": ["BL-1-03.3"], "status": "utkast" },
+            { "id": "BL-1-03-05", "typ": "ovning", "titel": "Sortera bilderna", "mal": ["BL-1-03.3"], "status": "utkast" },
+            { "id": "BL-1-03-06", "typ": "sammanfattning", "titel": "Sammanfattning: Titta på bilder", "mal": ["BL-1-03.1","BL-1-03.2","BL-1-03.3"], "status": "utkast" },
+            { "id": "BL-1-03-07", "typ": "diagnos", "titel": "Diagnos: Titta på bilder", "mal": ["BL-1-03.1","BL-1-03.2","BL-1-03.3"], "status": "utkast" },
+            { "id": "BL-1-03-08", "typ": "repetition", "titel": "En gång till: Titta på bilder", "mal": ["BL-1-03.1","BL-1-03.2","BL-1-03.3"], "status": "utkast" },
+            { "id": "BL-1-03-09", "typ": "utmaning", "titel": "Utmaning: Titta på bilder", "mal": ["BL-1-03.1","BL-1-03.2","BL-1-03.3"], "status": "utkast" }
           ] }
       ] },
     { "ak": "2",
