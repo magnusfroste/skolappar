@@ -307,18 +307,18 @@
             "\"In Monday\" eller \"at Monday\" i stället för \"on Monday\"."
           ],
           "blad": [
-            { "id": "EN-2-06-01", "typ": "teori", "titel": "Monday to Sunday", "mal": ["EN-2-06.1"], "status": "planerad" },
-            { "id": "EN-2-06-02", "typ": "ovning", "titel": "Veckans dagar – ordna och skriv", "mal": ["EN-2-06.1"], "status": "planerad" },
-            { "id": "EN-2-06-03", "typ": "las", "titel": "Ramsa: Seven days", "mal": ["EN-2-06.1"], "status": "planerad" },
-            { "id": "EN-2-06-04", "typ": "teori", "titel": "What's the weather like?", "mal": ["EN-2-06.2"], "status": "planerad" },
-            { "id": "EN-2-06-05", "typ": "ovning", "titel": "Väderkartan – läs och rita", "mal": ["EN-2-06.2"], "status": "planerad" },
-            { "id": "EN-2-06-06", "typ": "teori", "titel": "On Monday I …", "mal": ["EN-2-06.3"], "status": "planerad" },
-            { "id": "EN-2-06-07", "typ": "ovning", "titel": "En vecka för Kotten", "mal": ["EN-2-06.3"], "status": "planerad" },
-            { "id": "EN-2-06-08", "typ": "las", "titel": "Läs: Kim's week", "mal": ["EN-2-06.1","EN-2-06.3"], "status": "planerad" },
-            { "id": "EN-2-06-09", "typ": "sammanfattning", "titel": "Sammanfattning: Days and weather", "mal": ["EN-2-06.1","EN-2-06.2","EN-2-06.3"], "status": "planerad" },
-            { "id": "EN-2-06-10", "typ": "diagnos", "titel": "Diagnos: Days and weather", "mal": ["EN-2-06.1","EN-2-06.2","EN-2-06.3"], "status": "planerad" },
-            { "id": "EN-2-06-11", "typ": "repetition", "titel": "En gång till: dagar och väder", "mal": ["EN-2-06.1","EN-2-06.2","EN-2-06.3"], "status": "planerad" },
-            { "id": "EN-2-06-12", "typ": "utmaning", "titel": "Utmaning: väderdagbok i en vecka", "mal": ["EN-2-06.1","EN-2-06.2","EN-2-06.3"], "status": "planerad" }
+            { "id": "EN-2-06-01", "typ": "teori", "titel": "Monday to Sunday", "mal": ["EN-2-06.1"], "status": "utkast" },
+            { "id": "EN-2-06-02", "typ": "ovning", "titel": "Veckans dagar – ordna och skriv", "mal": ["EN-2-06.1"], "status": "utkast" },
+            { "id": "EN-2-06-03", "typ": "las", "titel": "Ramsa: Seven days", "mal": ["EN-2-06.1"], "status": "utkast" },
+            { "id": "EN-2-06-04", "typ": "teori", "titel": "What's the weather like?", "mal": ["EN-2-06.2"], "status": "utkast" },
+            { "id": "EN-2-06-05", "typ": "ovning", "titel": "Väderkartan – läs och rita", "mal": ["EN-2-06.2"], "status": "utkast" },
+            { "id": "EN-2-06-06", "typ": "teori", "titel": "On Monday I …", "mal": ["EN-2-06.3"], "status": "utkast" },
+            { "id": "EN-2-06-07", "typ": "ovning", "titel": "En vecka för Kotten", "mal": ["EN-2-06.3"], "status": "utkast" },
+            { "id": "EN-2-06-08", "typ": "las", "titel": "Läs: Kim's week", "mal": ["EN-2-06.1","EN-2-06.3"], "status": "utkast" },
+            { "id": "EN-2-06-09", "typ": "sammanfattning", "titel": "Sammanfattning: Days and weather", "mal": ["EN-2-06.1","EN-2-06.2","EN-2-06.3"], "status": "utkast" },
+            { "id": "EN-2-06-10", "typ": "diagnos", "titel": "Diagnos: Days and weather", "mal": ["EN-2-06.1","EN-2-06.2","EN-2-06.3"], "status": "utkast" },
+            { "id": "EN-2-06-11", "typ": "repetition", "titel": "En gång till: dagar och väder", "mal": ["EN-2-06.1","EN-2-06.2","EN-2-06.3"], "status": "utkast" },
+            { "id": "EN-2-06-12", "typ": "utmaning", "titel": "Utmaning: väderdagbok i en vecka", "mal": ["EN-2-06.1","EN-2-06.2","EN-2-06.3"], "status": "utkast" }
           ] }
       ] },
     { "ak": "3",
