@@ -33,18 +33,18 @@
       "Allt som finns på en plats har alltid funnits där."
      ],
      "blad": [
-      { "id": "GE-1-01-01", "typ": "teori", "titel": "Vägen till skolan", "mal": ["GE-1-01.1"], "status": "planerad" },
-      { "id": "GE-1-01-02", "typ": "ovning", "titel": "Höger, vänster, förbi", "mal": ["GE-1-01.1"], "status": "planerad" },
-      { "id": "GE-1-01-03", "typ": "teori", "titel": "Kartan i huvudet", "mal": ["GE-1-01.2"], "status": "planerad" },
-      { "id": "GE-1-01-04", "typ": "laboration", "titel": "Rita din skolväg", "mal": ["GE-1-01.2"], "status": "planerad" },
-      { "id": "GE-1-01-05", "typ": "ovning", "titel": "Vad kommer först på vägen?", "mal": ["GE-1-01.2"], "status": "planerad" },
-      { "id": "GE-1-01-06", "typ": "teori", "titel": "Natur eller byggt?", "mal": ["GE-1-01.3"], "status": "planerad" },
-      { "id": "GE-1-01-07", "typ": "ovning", "titel": "Sortera: natur och byggt", "mal": ["GE-1-01.3"], "status": "planerad" },
-      { "id": "GE-1-01-08", "typ": "laboration", "titel": "Skolgårdsspaning", "mal": ["GE-1-01.3"], "status": "planerad" },
-      { "id": "GE-1-01-09", "typ": "sammanfattning", "titel": "Sammanfattning: Min skolväg", "mal": ["GE-1-01.1", "GE-1-01.2", "GE-1-01.3"], "status": "planerad" },
-      { "id": "GE-1-01-10", "typ": "diagnos", "titel": "Diagnos: Min skolväg", "mal": ["GE-1-01.1", "GE-1-01.2", "GE-1-01.3"], "status": "planerad" },
-      { "id": "GE-1-01-11", "typ": "repetition", "titel": "En gång till: vägen och kartan i huvudet", "mal": ["GE-1-01.1", "GE-1-01.2", "GE-1-01.3"], "status": "planerad" },
-      { "id": "GE-1-01-12", "typ": "utmaning", "titel": "Utmaning: Vägbeskrivning till en hemlig plats", "mal": ["GE-1-01.1", "GE-1-01.2", "GE-1-01.3"], "status": "planerad" }
+      { "id": "GE-1-01-01", "typ": "teori", "titel": "Vägen till skolan", "mal": ["GE-1-01.1"], "status": "utkast" },
+      { "id": "GE-1-01-02", "typ": "ovning", "titel": "Höger, vänster, förbi", "mal": ["GE-1-01.1"], "status": "utkast" },
+      { "id": "GE-1-01-03", "typ": "teori", "titel": "Kartan i huvudet", "mal": ["GE-1-01.2"], "status": "utkast" },
+      { "id": "GE-1-01-04", "typ": "laboration", "titel": "Rita din skolväg", "mal": ["GE-1-01.2"], "status": "utkast" },
+      { "id": "GE-1-01-05", "typ": "ovning", "titel": "Vad kommer först på vägen?", "mal": ["GE-1-01.2"], "status": "utkast" },
+      { "id": "GE-1-01-06", "typ": "teori", "titel": "Natur eller byggt?", "mal": ["GE-1-01.3"], "status": "utkast" },
+      { "id": "GE-1-01-07", "typ": "ovning", "titel": "Sortera: natur och byggt", "mal": ["GE-1-01.3"], "status": "utkast" },
+      { "id": "GE-1-01-08", "typ": "laboration", "titel": "Skolgårdsspaning", "mal": ["GE-1-01.3"], "status": "utkast" },
+      { "id": "GE-1-01-09", "typ": "sammanfattning", "titel": "Sammanfattning: Min skolväg", "mal": ["GE-1-01.1", "GE-1-01.2", "GE-1-01.3"], "status": "utkast" },
+      { "id": "GE-1-01-10", "typ": "diagnos", "titel": "Diagnos: Min skolväg", "mal": ["GE-1-01.1", "GE-1-01.2", "GE-1-01.3"], "status": "utkast" },
+      { "id": "GE-1-01-11", "typ": "repetition", "titel": "En gång till: vägen och kartan i huvudet", "mal": ["GE-1-01.1", "GE-1-01.2", "GE-1-01.3"], "status": "utkast" },
+      { "id": "GE-1-01-12", "typ": "utmaning", "titel": "Utmaning: Vägbeskrivning till en hemlig plats", "mal": ["GE-1-01.1", "GE-1-01.2", "GE-1-01.3"], "status": "utkast" }
      ]
     },
     {
