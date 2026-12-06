@@ -1,0 +1,968 @@
+{
+  "amne": "MA", "namn": "Matematik", "laroplan": "LGR22",
+  "ide": "Åk 7–9 bygger tre spår som återkommer varje år, djupare för varje varv: talen (decimaltal, negativa tal och bråk i åk 7, potenser i åk 8, reella tal i åk 9), algebran (uttryck och ekvationer i åk 7, parenteser och formler i åk 8, räta linjen, enkla andragradsekvationer och bevis i åk 9) och sambanden (proportionalitet och procent i åk 7, förändringsfaktor och funktioner i åk 8, räta linjens ekvation och upprepad förändring i åk 9). Geometri, sannolikhet, statistik, programmering och problemlösning har ett eget arbetsområde varje år. Varje arbetsområde går från en fråga som väcker tanken, via teori och övning på E-, C- och A-nivå, till diagnos, repetition och utmaning.",
+  "arskurser": [
+    { "ak": "7",
+      "oversikt": "Åk 7 gör räknandet säkert och öppnar algebran: prioriteringsregler, decimaltal, negativa tal och bråk, sedan uttryck och ekvationer med balansmetoden. Geometrin handlar om vinklar och area, och året ger grunderna i procent, statistik, sannolikhet, proportionalitet och algoritmer.",
+      "milstolpar": [
+        "Efter åk 7 kan eleven räkna med de fyra räknesätten med decimaltal, negativa tal och bråk och använda prioriteringsreglerna.",
+        "Efter åk 7 kan eleven teckna och förenkla enkla uttryck och lösa ekvationer i två steg med balansmetoden.",
+        "Efter åk 7 kan eleven beräkna vinklar i trianglar och arean av rektanglar, parallellogrammer och trianglar, och byta areaenhet.",
+        "Efter åk 7 kan eleven beräkna delen, andelen och det hela i procenträkning.",
+        "Efter åk 7 kan eleven beräkna medelvärde, median och typvärde, och sannolikheten för en händelse med lika troliga utfall.",
+        "Efter åk 7 kan eleven avgöra om ett samband är proportionellt och räkna med hastighet och jämförpris.",
+        "Efter åk 7 kan eleven lösa enkla problem med en vald strategi och redovisa lösningen så att andra kan följa den."
+      ],
+      "enheter": [
+        { "id": "MA-7-01", "titel": "Räkna säkert: prioritering, decimaltal och rimlighet", "termin": "ht", "veckor": 4,
+          "laroplan": ["MA.7-9.1.4","MA.7-9.1.5","MA.7-9.1.6"], "forkunskaper": [],
+          "mal": [
+            {"id":"MA-7-01.1","text":"Jag kan använda prioriteringsreglerna när ett uttryck har flera räknesätt och parenteser."},
+            {"id":"MA-7-01.2","text":"Jag kan multiplicera och dividera med 10, 100 och 1 000 och med 0,1 och 0,01 i huvudet."},
+            {"id":"MA-7-01.3","text":"Jag kan multiplicera och dividera decimaltal skriftligt och förklara varför en division kan ge ett större tal."},
+            {"id":"MA-7-01.4","text":"Jag kan göra överslag och avgöra om ett svar är rimligt."}
+          ],
+          "missuppfattningar": [
+            "Man räknar alltid från vänster till höger.",
+            "Multiplikation gör alltid talet större och division gör det alltid mindre.",
+            "När man multiplicerar med 10 lägger man till en nolla: 2,5 · 10 = 2,50.",
+            "0,25 är större än 0,3 eftersom 25 är större än 3."
+          ],
+          "blad": [
+            {"id":"MA-7-01-01","typ":"teori","titel":"Vilket räknesätt går först?","mal":["MA-7-01.1"],"status":"planerad"},
+            {"id":"MA-7-01-02","typ":"ovning","titel":"Prioriteringsregler","mal":["MA-7-01.1"],"status":"planerad"},
+            {"id":"MA-7-01-03","typ":"teori","titel":"Gånger och delat med 10, 100 och 0,1","mal":["MA-7-01.2"],"status":"planerad"},
+            {"id":"MA-7-01-04","typ":"ovning","titel":"Huvudräkning med tiotal och tiondelar","mal":["MA-7-01.2"],"status":"planerad"},
+            {"id":"MA-7-01-05","typ":"teori","titel":"Multiplicera decimaltal","mal":["MA-7-01.3"],"status":"planerad"},
+            {"id":"MA-7-01-06","typ":"teori","titel":"Dela med ett tal som är mindre än 1","mal":["MA-7-01.3"],"status":"planerad"},
+            {"id":"MA-7-01-07","typ":"ovning","titel":"Multiplikation och division med decimaltal","mal":["MA-7-01.3"],"status":"planerad"},
+            {"id":"MA-7-01-08","typ":"teori","titel":"Överslag: kan svaret stämma?","mal":["MA-7-01.4"],"status":"planerad"},
+            {"id":"MA-7-01-09","typ":"ovning","titel":"Överslag och rimlighet","mal":["MA-7-01.4"],"status":"planerad"},
+            {"id":"MA-7-01-10","typ":"ovning","titel":"Hemlig kod: räkna rätt och knäck ordet","mal":["MA-7-01.1","MA-7-01.2","MA-7-01.3"],"status":"planerad"},
+            {"id":"MA-7-01-11","typ":"sammanfattning","titel":"Sammanfattning: räkna säkert","mal":["MA-7-01.1","MA-7-01.2","MA-7-01.3","MA-7-01.4"],"status":"planerad"},
+            {"id":"MA-7-01-12","typ":"diagnos","titel":"Diagnos: räkna säkert","mal":["MA-7-01.1","MA-7-01.2","MA-7-01.3","MA-7-01.4"],"status":"planerad"},
+            {"id":"MA-7-01-13","typ":"repetition","titel":"Repetition: räkna säkert","mal":["MA-7-01.1","MA-7-01.2","MA-7-01.3","MA-7-01.4"],"status":"planerad"},
+            {"id":"MA-7-01-14","typ":"utmaning","titel":"Utmaning: räkna säkert","mal":["MA-7-01.1","MA-7-01.2","MA-7-01.3","MA-7-01.4"],"status":"planerad"}
+          ] },
+        { "id": "MA-7-02", "titel": "Negativa tal", "termin": "ht", "veckor": 3,
+          "laroplan": ["MA.7-9.1.1","MA.7-9.1.4"], "forkunskaper": ["MA-7-01"],
+          "mal": [
+            {"id":"MA-7-02.1","text":"Jag kan placera och jämföra negativa tal på tallinjen."},
+            {"id":"MA-7-02.2","text":"Jag kan addera och subtrahera med negativa tal."},
+            {"id":"MA-7-02.3","text":"Jag kan multiplicera och dividera med negativa tal."},
+            {"id":"MA-7-02.4","text":"Jag kan använda negativa tal för temperatur, skuld och höjd över havet."}
+          ],
+          "missuppfattningar": [
+            "−8 är större än −3 eftersom 8 är större än 3.",
+            "Två minustecken blir alltid plus, också i −3 − 5.",
+            "Man kan inte dra ett större tal från ett mindre."
+          ],
+          "blad": [
+            {"id":"MA-7-02-01","typ":"teori","titel":"Tal under noll","mal":["MA-7-02.1","MA-7-02.4"],"status":"planerad"},
+            {"id":"MA-7-02-02","typ":"ovning","titel":"Tallinjen och termometern","mal":["MA-7-02.1","MA-7-02.4"],"status":"planerad"},
+            {"id":"MA-7-02-03","typ":"teori","titel":"Addera och subtrahera med negativa tal","mal":["MA-7-02.2"],"status":"planerad"},
+            {"id":"MA-7-02-04","typ":"ovning","titel":"Plus och minus med negativa tal","mal":["MA-7-02.2"],"status":"planerad"},
+            {"id":"MA-7-02-05","typ":"laboration","titel":"Kortspelet Skuld och tillgång","mal":["MA-7-02.2"],"status":"planerad"},
+            {"id":"MA-7-02-06","typ":"teori","titel":"Minus gånger minus","mal":["MA-7-02.3"],"status":"planerad"},
+            {"id":"MA-7-02-07","typ":"ovning","titel":"Multiplikation och division med negativa tal","mal":["MA-7-02.3"],"status":"planerad"},
+            {"id":"MA-7-02-08","typ":"sammanfattning","titel":"Sammanfattning: negativa tal","mal":["MA-7-02.1","MA-7-02.2","MA-7-02.3","MA-7-02.4"],"status":"planerad"},
+            {"id":"MA-7-02-09","typ":"diagnos","titel":"Diagnos: negativa tal","mal":["MA-7-02.1","MA-7-02.2","MA-7-02.3","MA-7-02.4"],"status":"planerad"},
+            {"id":"MA-7-02-10","typ":"repetition","titel":"Repetition: negativa tal","mal":["MA-7-02.1","MA-7-02.2","MA-7-02.3","MA-7-02.4"],"status":"planerad"},
+            {"id":"MA-7-02-11","typ":"utmaning","titel":"Utmaning: negativa tal","mal":["MA-7-02.1","MA-7-02.2","MA-7-02.3","MA-7-02.4"],"status":"planerad"}
+          ] },
+        { "id": "MA-7-03", "titel": "Bråk", "termin": "ht", "veckor": 3,
+          "laroplan": ["MA.7-9.1.4","MA.7-9.1.5"], "forkunskaper": ["MA-7-01"],
+          "mal": [
+            {"id":"MA-7-03.1","text":"Jag kan förlänga och förkorta bråk och skriva dem i enklaste form."},
+            {"id":"MA-7-03.2","text":"Jag kan addera och subtrahera bråk med olika nämnare."},
+            {"id":"MA-7-03.3","text":"Jag kan växla mellan bråkform, blandad form och decimalform."},
+            {"id":"MA-7-03.4","text":"Jag kan beräkna ett bråk av ett antal och multiplicera ett bråk med ett heltal."}
+          ],
+          "missuppfattningar": [
+            "1/2 + 1/3 = 2/5: man adderar täljarna för sig och nämnarna för sig.",
+            "Ett bråk med större nämnare är alltid större.",
+            "När man förlänger ett bråk blir det större."
+          ],
+          "blad": [
+            {"id":"MA-7-03-01","typ":"teori","titel":"Samma tal i ny dräkt: förlänga och förkorta","mal":["MA-7-03.1"],"status":"planerad"},
+            {"id":"MA-7-03-02","typ":"ovning","titel":"Förläng och förkorta","mal":["MA-7-03.1"],"status":"planerad"},
+            {"id":"MA-7-03-03","typ":"laboration","titel":"Vik bråken: remsor som bevisar","mal":["MA-7-03.1","MA-7-03.2"],"status":"planerad"},
+            {"id":"MA-7-03-04","typ":"teori","titel":"Gemensam nämnare","mal":["MA-7-03.2"],"status":"planerad"},
+            {"id":"MA-7-03-05","typ":"ovning","titel":"Addera och subtrahera bråk","mal":["MA-7-03.2"],"status":"planerad"},
+            {"id":"MA-7-03-06","typ":"teori","titel":"Blandad form och decimalform","mal":["MA-7-03.3"],"status":"planerad"},
+            {"id":"MA-7-03-07","typ":"ovning","titel":"Växla form","mal":["MA-7-03.3"],"status":"planerad"},
+            {"id":"MA-7-03-08","typ":"teori","titel":"Bråk av ett antal","mal":["MA-7-03.4"],"status":"planerad"},
+            {"id":"MA-7-03-09","typ":"ovning","titel":"Bråk gånger heltal","mal":["MA-7-03.4"],"status":"planerad"},
+            {"id":"MA-7-03-10","typ":"sammanfattning","titel":"Sammanfattning: bråk","mal":["MA-7-03.1","MA-7-03.2","MA-7-03.3","MA-7-03.4"],"status":"planerad"},
+            {"id":"MA-7-03-11","typ":"diagnos","titel":"Diagnos: bråk","mal":["MA-7-03.1","MA-7-03.2","MA-7-03.3","MA-7-03.4"],"status":"planerad"},
+            {"id":"MA-7-03-12","typ":"repetition","titel":"Repetition: bråk","mal":["MA-7-03.1","MA-7-03.2","MA-7-03.3","MA-7-03.4"],"status":"planerad"},
+            {"id":"MA-7-03-13","typ":"utmaning","titel":"Utmaning: bråk","mal":["MA-7-03.1","MA-7-03.2","MA-7-03.3","MA-7-03.4"],"status":"planerad"}
+          ] },
+        { "id": "MA-7-04", "titel": "Uttryck och ekvationer", "termin": "ht", "veckor": 5,
+          "laroplan": ["MA.7-9.2.1","MA.7-9.2.2","MA.7-9.2.3"], "forkunskaper": ["MA-7-02","MA-7-03"],
+          "mal": [
+            {"id":"MA-7-04.1","text":"Jag kan teckna och tolka algebraiska uttryck och beräkna deras värde."},
+            {"id":"MA-7-04.2","text":"Jag kan förenkla uttryck genom att samla lika termer."},
+            {"id":"MA-7-04.3","text":"Jag kan förklara vad likhetstecknet betyder och pröva om ett tal är en lösning till en ekvation."},
+            {"id":"MA-7-04.4","text":"Jag kan lösa ekvationer i ett och två steg med balansmetoden."},
+            {"id":"MA-7-04.5","text":"Jag kan ställa upp en ekvation för ett problem och lösa den."}
+          ],
+          "missuppfattningar": [
+            "3x betyder trettio-någonting: om x = 4 är 3x = 34.",
+            "Likhetstecknet betyder \"nu kommer svaret\".",
+            "2x + 3 går att slå ihop till 5x.",
+            "x står för samma tal i alla uppgifter.",
+            "Man \"flyttar över och byter tecken\" utan att veta varför."
+          ],
+          "blad": [
+            {"id":"MA-7-04-01","typ":"teori","titel":"Bokstäver som står för tal","mal":["MA-7-04.1"],"status":"planerad"},
+            {"id":"MA-7-04-02","typ":"ovning","titel":"Teckna och beräkna uttryck","mal":["MA-7-04.1"],"status":"planerad"},
+            {"id":"MA-7-04-03","typ":"teori","titel":"Samla lika termer","mal":["MA-7-04.2"],"status":"planerad"},
+            {"id":"MA-7-04-04","typ":"ovning","titel":"Förenkla uttryck","mal":["MA-7-04.2"],"status":"planerad"},
+            {"id":"MA-7-04-05","typ":"teori","titel":"Likhetstecknet är en våg","mal":["MA-7-04.3"],"status":"planerad"},
+            {"id":"MA-7-04-06","typ":"ovning","titel":"Stämmer likheten? Pröva lösningar","mal":["MA-7-04.3"],"status":"planerad"},
+            {"id":"MA-7-04-07","typ":"teori","titel":"Balansmetoden","mal":["MA-7-04.4"],"status":"planerad"},
+            {"id":"MA-7-04-08","typ":"ovning","titel":"Ekvationer i ett steg","mal":["MA-7-04.4"],"status":"planerad"},
+            {"id":"MA-7-04-09","typ":"teori","titel":"Ekvationer i två steg","mal":["MA-7-04.4"],"status":"planerad"},
+            {"id":"MA-7-04-10","typ":"ovning","titel":"Lös ekvationer i två steg","mal":["MA-7-04.4"],"status":"planerad"},
+            {"id":"MA-7-04-11","typ":"ovning","titel":"Hemlig kod: ekvationslåset","mal":["MA-7-04.4"],"status":"planerad"},
+            {"id":"MA-7-04-12","typ":"teori","titel":"Från text till ekvation","mal":["MA-7-04.5"],"status":"planerad"},
+            {"id":"MA-7-04-13","typ":"ovning","titel":"Problemlösning med ekvationer","mal":["MA-7-04.5"],"status":"planerad"},
+            {"id":"MA-7-04-14","typ":"sammanfattning","titel":"Sammanfattning: uttryck och ekvationer","mal":["MA-7-04.1","MA-7-04.2","MA-7-04.3","MA-7-04.4","MA-7-04.5"],"status":"planerad"},
+            {"id":"MA-7-04-15","typ":"diagnos","titel":"Diagnos: uttryck och ekvationer","mal":["MA-7-04.1","MA-7-04.2","MA-7-04.3","MA-7-04.4","MA-7-04.5"],"status":"planerad"},
+            {"id":"MA-7-04-16","typ":"repetition","titel":"Repetition: uttryck och ekvationer","mal":["MA-7-04.1","MA-7-04.2","MA-7-04.3","MA-7-04.4","MA-7-04.5"],"status":"planerad"},
+            {"id":"MA-7-04-17","typ":"utmaning","titel":"Utmaning: uttryck och ekvationer","mal":["MA-7-04.1","MA-7-04.2","MA-7-04.3","MA-7-04.4","MA-7-04.5"],"status":"planerad"}
+          ] },
+        { "id": "MA-7-05", "titel": "Vinklar, trianglar och area", "termin": "vt", "veckor": 5,
+          "laroplan": ["MA.7-9.3.1","MA.7-9.3.2","MA.7-9.3.3"], "forkunskaper": ["MA-7-01"],
+          "mal": [
+            {"id":"MA-7-05.1","text":"Jag kan mäta, rita och namnge vinklar och använda sidovinklar och vertikalvinklar."},
+            {"id":"MA-7-05.2","text":"Jag kan förklara varför vinkelsumman i en triangel är 180° och använda det i beräkningar."},
+            {"id":"MA-7-05.3","text":"Jag kan beräkna omkrets och area av rektanglar, parallellogrammer och trianglar."},
+            {"id":"MA-7-05.4","text":"Jag kan byta mellan areaenheterna mm², cm², dm² och m²."},
+            {"id":"MA-7-05.5","text":"Jag kan konstruera trianglar och dela en vinkel med passare, linjal och gradskiva."}
+          ],
+          "missuppfattningar": [
+            "En vinkel med långa vinkelben är större.",
+            "1 m² är 100 cm².",
+            "Höjden i en triangel är alltid en av sidorna.",
+            "När omkretsen blir större blir alltid arean större."
+          ],
+          "blad": [
+            {"id":"MA-7-05-01","typ":"teori","titel":"Vinklar: spetsiga, räta och trubbiga","mal":["MA-7-05.1"],"status":"planerad"},
+            {"id":"MA-7-05-02","typ":"ovning","titel":"Mät och rita vinklar","mal":["MA-7-05.1"],"status":"planerad"},
+            {"id":"MA-7-05-03","typ":"teori","titel":"Sidovinklar och vertikalvinklar","mal":["MA-7-05.1"],"status":"planerad"},
+            {"id":"MA-7-05-04","typ":"laboration","titel":"Riv hörnen av en triangel","mal":["MA-7-05.2"],"status":"planerad"},
+            {"id":"MA-7-05-05","typ":"teori","titel":"Triangelns vinkelsumma – och varför den alltid stämmer","mal":["MA-7-05.2"],"status":"planerad"},
+            {"id":"MA-7-05-06","typ":"ovning","titel":"Räkna ut vinkeln","mal":["MA-7-05.1","MA-7-05.2"],"status":"planerad"},
+            {"id":"MA-7-05-07","typ":"teori","titel":"Area: från rektangel till parallellogram och triangel","mal":["MA-7-05.3"],"status":"planerad"},
+            {"id":"MA-7-05-08","typ":"ovning","titel":"Area och omkrets","mal":["MA-7-05.3"],"status":"planerad"},
+            {"id":"MA-7-05-09","typ":"teori","titel":"Areaenheter: varför 1 m² är 10 000 cm²","mal":["MA-7-05.4"],"status":"planerad"},
+            {"id":"MA-7-05-10","typ":"ovning","titel":"Byt areaenhet","mal":["MA-7-05.4"],"status":"planerad"},
+            {"id":"MA-7-05-11","typ":"ovning","titel":"Sammansatta figurer","mal":["MA-7-05.3","MA-7-05.4"],"status":"planerad"},
+            {"id":"MA-7-05-12","typ":"teori","titel":"Konstruera med passare och linjal","mal":["MA-7-05.5"],"status":"planerad"},
+            {"id":"MA-7-05-13","typ":"laboration","titel":"Konstruktionsverkstad","mal":["MA-7-05.5"],"status":"planerad"},
+            {"id":"MA-7-05-14","typ":"sammanfattning","titel":"Sammanfattning: vinklar, trianglar och area","mal":["MA-7-05.1","MA-7-05.2","MA-7-05.3","MA-7-05.4","MA-7-05.5"],"status":"planerad"},
+            {"id":"MA-7-05-15","typ":"diagnos","titel":"Diagnos: vinklar, trianglar och area","mal":["MA-7-05.1","MA-7-05.2","MA-7-05.3","MA-7-05.4","MA-7-05.5"],"status":"planerad"},
+            {"id":"MA-7-05-16","typ":"repetition","titel":"Repetition: vinklar, trianglar och area","mal":["MA-7-05.1","MA-7-05.2","MA-7-05.3","MA-7-05.4","MA-7-05.5"],"status":"planerad"},
+            {"id":"MA-7-05-17","typ":"utmaning","titel":"Utmaning: vinklar, trianglar och area","mal":["MA-7-05.1","MA-7-05.2","MA-7-05.3","MA-7-05.4","MA-7-05.5"],"status":"planerad"}
+          ] },
+        { "id": "MA-7-06", "titel": "Procent", "termin": "vt", "veckor": 4,
+          "laroplan": ["MA.7-9.5.3","MA.7-9.1.5"], "forkunskaper": ["MA-7-01","MA-7-03"],
+          "mal": [
+            {"id":"MA-7-06.1","text":"Jag kan växla mellan procentform, bråkform och decimalform."},
+            {"id":"MA-7-06.2","text":"Jag kan beräkna delen när jag vet procentsatsen och det hela."},
+            {"id":"MA-7-06.3","text":"Jag kan beräkna hur många procent en del är av det hela."},
+            {"id":"MA-7-06.4","text":"Jag kan beräkna det hela när jag vet delen och procentsatsen."},
+            {"id":"MA-7-06.5","text":"Jag kan räkna med rabatt och prishöjning i vardagen."}
+          ],
+          "missuppfattningar": [
+            "5 % skrivs 0,5 i decimalform.",
+            "10 % är alltid lika mycket, oavsett vad man tar 10 % av.",
+            "Om priset höjs med 10 % och sedan sänks med 10 % är det tillbaka där det började.",
+            "Det kan inte finnas mer än 100 %."
+          ],
+          "blad": [
+            {"id":"MA-7-06-01","typ":"ovning","titel":"Värm upp: procent du redan kan","mal":["MA-7-06.1"],"status":"planerad"},
+            {"id":"MA-7-06-02","typ":"teori","titel":"Procent betyder hundradel","mal":["MA-7-06.1"],"status":"planerad"},
+            {"id":"MA-7-06-03","typ":"ovning","titel":"Tre former av samma tal","mal":["MA-7-06.1"],"status":"planerad"},
+            {"id":"MA-7-06-04","typ":"teori","titel":"Räkna ut delen","mal":["MA-7-06.2"],"status":"planerad"},
+            {"id":"MA-7-06-05","typ":"ovning","titel":"Hur mycket är 35 %?","mal":["MA-7-06.2"],"status":"planerad"},
+            {"id":"MA-7-06-06","typ":"teori","titel":"Hur många procent är det?","mal":["MA-7-06.3"],"status":"planerad"},
+            {"id":"MA-7-06-07","typ":"ovning","titel":"Beräkna andelen","mal":["MA-7-06.3"],"status":"planerad"},
+            {"id":"MA-7-06-08","typ":"teori","titel":"Hitta det hela","mal":["MA-7-06.4"],"status":"planerad"},
+            {"id":"MA-7-06-09","typ":"ovning","titel":"Från delen till det hela","mal":["MA-7-06.4"],"status":"planerad"},
+            {"id":"MA-7-06-10","typ":"teori","titel":"Rabatt och höjning","mal":["MA-7-06.5"],"status":"planerad"},
+            {"id":"MA-7-06-11","typ":"ovning","titel":"Rea, moms och nya priser","mal":["MA-7-06.5"],"status":"planerad"},
+            {"id":"MA-7-06-12","typ":"sammanfattning","titel":"Sammanfattning: procent","mal":["MA-7-06.1","MA-7-06.2","MA-7-06.3","MA-7-06.4","MA-7-06.5"],"status":"planerad"},
+            {"id":"MA-7-06-13","typ":"diagnos","titel":"Diagnos: procent","mal":["MA-7-06.1","MA-7-06.2","MA-7-06.3","MA-7-06.4","MA-7-06.5"],"status":"planerad"},
+            {"id":"MA-7-06-14","typ":"repetition","titel":"Repetition: procent","mal":["MA-7-06.1","MA-7-06.2","MA-7-06.3","MA-7-06.4","MA-7-06.5"],"status":"planerad"},
+            {"id":"MA-7-06-15","typ":"utmaning","titel":"Utmaning: procent","mal":["MA-7-06.1","MA-7-06.2","MA-7-06.3","MA-7-06.4","MA-7-06.5"],"status":"planerad"}
+          ] },
+        { "id": "MA-7-07", "titel": "Statistik: diagram och lägesmått", "termin": "vt", "veckor": 3,
+          "laroplan": ["MA.7-9.4.3","MA.7-9.4.4"], "forkunskaper": ["MA-7-06"],
+          "mal": [
+            {"id":"MA-7-07.1","text":"Jag kan avläsa och rita tabeller, stapeldiagram, linjediagram och cirkeldiagram."},
+            {"id":"MA-7-07.2","text":"Jag kan beräkna medelvärde, median och typvärde."},
+            {"id":"MA-7-07.3","text":"Jag kan välja det lägesmått som beskriver ett material bäst och förklara varför."},
+            {"id":"MA-7-07.4","text":"Jag kan göra en egen undersökning och redovisa resultatet."}
+          ],
+          "missuppfattningar": [
+            "Medelvärdet är alltid ett av talen i materialet.",
+            "Medianen är talet i mitten av listan, också när listan inte är sorterad.",
+            "Typvärdet är hur många gånger det vanligaste värdet förekommer."
+          ],
+          "blad": [
+            {"id":"MA-7-07-01","typ":"teori","titel":"Tabell och diagram: vilket passar när?","mal":["MA-7-07.1"],"status":"planerad"},
+            {"id":"MA-7-07-02","typ":"ovning","titel":"Läs av och rita diagram","mal":["MA-7-07.1"],"status":"planerad"},
+            {"id":"MA-7-07-03","typ":"teori","titel":"Cirkeldiagram: från procent till grader","mal":["MA-7-07.1"],"status":"planerad"},
+            {"id":"MA-7-07-04","typ":"teori","titel":"Medelvärde, median och typvärde","mal":["MA-7-07.2"],"status":"planerad"},
+            {"id":"MA-7-07-05","typ":"ovning","titel":"Beräkna lägesmått","mal":["MA-7-07.2"],"status":"planerad"},
+            {"id":"MA-7-07-06","typ":"teori","titel":"Vilket mått säger mest?","mal":["MA-7-07.3"],"status":"planerad"},
+            {"id":"MA-7-07-07","typ":"ovning","titel":"Välj lägesmått","mal":["MA-7-07.3"],"status":"planerad"},
+            {"id":"MA-7-07-08","typ":"laboration","titel":"Klassens undersökning: hur lång är en minut?","mal":["MA-7-07.4"],"status":"planerad"},
+            {"id":"MA-7-07-09","typ":"sammanfattning","titel":"Sammanfattning: statistik","mal":["MA-7-07.1","MA-7-07.2","MA-7-07.3","MA-7-07.4"],"status":"planerad"},
+            {"id":"MA-7-07-10","typ":"diagnos","titel":"Diagnos: statistik","mal":["MA-7-07.1","MA-7-07.2","MA-7-07.3","MA-7-07.4"],"status":"planerad"},
+            {"id":"MA-7-07-11","typ":"repetition","titel":"Repetition: statistik","mal":["MA-7-07.1","MA-7-07.2","MA-7-07.3","MA-7-07.4"],"status":"planerad"},
+            {"id":"MA-7-07-12","typ":"utmaning","titel":"Utmaning: statistik","mal":["MA-7-07.1","MA-7-07.2","MA-7-07.3","MA-7-07.4"],"status":"planerad"}
+          ] },
+        { "id": "MA-7-08", "titel": "Sannolikhet", "termin": "vt", "veckor": 2,
+          "laroplan": ["MA.7-9.4.1"], "forkunskaper": ["MA-7-03","MA-7-06"],
+          "mal": [
+            {"id":"MA-7-08.1","text":"Jag kan beskriva hur trolig en händelse är med ett tal mellan 0 och 1, som bråk, decimaltal och procent."},
+            {"id":"MA-7-08.2","text":"Jag kan beräkna sannolikheten för en händelse när alla utfall är lika troliga."},
+            {"id":"MA-7-08.3","text":"Jag kan uppskatta en sannolikhet ur ett försök och förklara varför många försök ger ett säkrare värde."}
+          ],
+          "missuppfattningar": [
+            "Efter fem krona i rad måste det snart bli klave.",
+            "Det finns två utfall, alltså är chansen 50 %.",
+            "En sexa är svårare att slå än en trea."
+          ],
+          "blad": [
+            {"id":"MA-7-08-01","typ":"teori","titel":"Hur troligt är det?","mal":["MA-7-08.1"],"status":"planerad"},
+            {"id":"MA-7-08-02","typ":"teori","titel":"Räkna ut sannolikheten","mal":["MA-7-08.2"],"status":"planerad"},
+            {"id":"MA-7-08-03","typ":"ovning","titel":"Tärningar, kulor och lyckohjul","mal":["MA-7-08.1","MA-7-08.2"],"status":"planerad"},
+            {"id":"MA-7-08-04","typ":"laboration","titel":"Häftstiftet: en sannolikhet ingen kan räkna ut","mal":["MA-7-08.3"],"status":"planerad"},
+            {"id":"MA-7-08-05","typ":"teori","titel":"Slumpen har inget minne","mal":["MA-7-08.3"],"status":"planerad"},
+            {"id":"MA-7-08-06","typ":"ovning","titel":"Från försök till sannolikhet","mal":["MA-7-08.3"],"status":"planerad"},
+            {"id":"MA-7-08-07","typ":"sammanfattning","titel":"Sammanfattning: sannolikhet","mal":["MA-7-08.1","MA-7-08.2","MA-7-08.3"],"status":"planerad"},
+            {"id":"MA-7-08-08","typ":"diagnos","titel":"Diagnos: sannolikhet","mal":["MA-7-08.1","MA-7-08.2","MA-7-08.3"],"status":"planerad"},
+            {"id":"MA-7-08-09","typ":"repetition","titel":"Repetition: sannolikhet","mal":["MA-7-08.1","MA-7-08.2","MA-7-08.3"],"status":"planerad"},
+            {"id":"MA-7-08-10","typ":"utmaning","titel":"Utmaning: sannolikhet","mal":["MA-7-08.1","MA-7-08.2","MA-7-08.3"],"status":"planerad"}
+          ] },
+        { "id": "MA-7-09", "titel": "Samband: proportionalitet, hastighet och jämförpris", "termin": "vt", "veckor": 3,
+          "laroplan": ["MA.7-9.5.1","MA.7-9.5.2","MA.7-9.5.5"], "forkunskaper": ["MA-7-01"],
+          "mal": [
+            {"id":"MA-7-09.1","text":"Jag kan läsa av och rita punkter och grafer i ett koordinatsystem."},
+            {"id":"MA-7-09.2","text":"Jag kan avgöra om ett samband är proportionellt med hjälp av en tabell och en graf."},
+            {"id":"MA-7-09.3","text":"Jag kan räkna med hastighet, sträcka och tid."},
+            {"id":"MA-7-09.4","text":"Jag kan räkna med jämförpris och andra enheter som km/h och kr/kg."}
+          ],
+          "missuppfattningar": [
+            "Alla räta linjer visar ett proportionellt samband.",
+            "1,5 timmar är 1 timme och 50 minuter.",
+            "Grafen är en bild av vägen: går grafen uppåt går vägen uppför.",
+            "En dubbelt så stor förpackning kostar alltid dubbelt så mycket."
+          ],
+          "blad": [
+            {"id":"MA-7-09-01","typ":"teori","titel":"Koordinatsystemet","mal":["MA-7-09.1"],"status":"planerad"},
+            {"id":"MA-7-09-02","typ":"ovning","titel":"Punkter och grafer","mal":["MA-7-09.1"],"status":"planerad"},
+            {"id":"MA-7-09-03","typ":"teori","titel":"Proportionella samband","mal":["MA-7-09.2"],"status":"planerad"},
+            {"id":"MA-7-09-04","typ":"ovning","titel":"Proportionellt eller inte?","mal":["MA-7-09.2"],"status":"planerad"},
+            {"id":"MA-7-09-05","typ":"teori","titel":"Hastighet: sträcka, tid och km/h","mal":["MA-7-09.3"],"status":"planerad"},
+            {"id":"MA-7-09-06","typ":"ovning","titel":"Räkna med hastighet","mal":["MA-7-09.3"],"status":"planerad"},
+            {"id":"MA-7-09-07","typ":"teori","titel":"Jämförpris och andra enheter med snedstreck","mal":["MA-7-09.4"],"status":"planerad"},
+            {"id":"MA-7-09-08","typ":"ovning","titel":"Vilket är billigast?","mal":["MA-7-09.4"],"status":"planerad"},
+            {"id":"MA-7-09-09","typ":"teori","titel":"Grafen berättar en historia","mal":["MA-7-09.1","MA-7-09.3"],"status":"planerad"},
+            {"id":"MA-7-09-10","typ":"ovning","titel":"Tolka grafer","mal":["MA-7-09.1","MA-7-09.3"],"status":"planerad"},
+            {"id":"MA-7-09-11","typ":"sammanfattning","titel":"Sammanfattning: samband","mal":["MA-7-09.1","MA-7-09.2","MA-7-09.3","MA-7-09.4"],"status":"planerad"},
+            {"id":"MA-7-09-12","typ":"diagnos","titel":"Diagnos: samband","mal":["MA-7-09.1","MA-7-09.2","MA-7-09.3","MA-7-09.4"],"status":"planerad"},
+            {"id":"MA-7-09-13","typ":"repetition","titel":"Repetition: samband","mal":["MA-7-09.1","MA-7-09.2","MA-7-09.3","MA-7-09.4"],"status":"planerad"},
+            {"id":"MA-7-09-14","typ":"utmaning","titel":"Utmaning: samband","mal":["MA-7-09.1","MA-7-09.2","MA-7-09.3","MA-7-09.4"],"status":"planerad"}
+          ] },
+        { "id": "MA-7-10", "titel": "Mönster och algoritmer", "termin": "vt", "veckor": 2,
+          "laroplan": ["MA.7-9.2.4","MA.7-9.2.5"], "forkunskaper": ["MA-7-04"],
+          "mal": [
+            {"id":"MA-7-10.1","text":"Jag kan fortsätta talföljder och geometriska mönster och beskriva regeln med ord."},
+            {"id":"MA-7-10.2","text":"Jag kan skriva en formel för figur nummer n i ett enkelt mönster."},
+            {"id":"MA-7-10.3","text":"Jag kan följa och skriva en algoritm med steg, upprepning och villkor."}
+          ],
+          "missuppfattningar": [
+            "När talen ökar med 3 är formeln n + 3.",
+            "Datorn förstår vad jag menar, också när instruktionen är otydlig."
+          ],
+          "blad": [
+            {"id":"MA-7-10-01","typ":"teori","titel":"Mönster som växer","mal":["MA-7-10.1"],"status":"planerad"},
+            {"id":"MA-7-10-02","typ":"ovning","titel":"Talföljder och figurer","mal":["MA-7-10.1"],"status":"planerad"},
+            {"id":"MA-7-10-03","typ":"teori","titel":"Formeln för figur n","mal":["MA-7-10.2"],"status":"planerad"},
+            {"id":"MA-7-10-04","typ":"ovning","titel":"Hitta formeln","mal":["MA-7-10.2"],"status":"planerad"},
+            {"id":"MA-7-10-05","typ":"teori","titel":"Algoritmer: recept som en dator kan följa","mal":["MA-7-10.3"],"status":"planerad"},
+            {"id":"MA-7-10-06","typ":"ovning","titel":"Var datorn: följ programmet","mal":["MA-7-10.3"],"status":"planerad"},
+            {"id":"MA-7-10-07","typ":"laboration","titel":"Programmera en kompis","mal":["MA-7-10.3"],"status":"planerad"},
+            {"id":"MA-7-10-08","typ":"sammanfattning","titel":"Sammanfattning: mönster och algoritmer","mal":["MA-7-10.1","MA-7-10.2","MA-7-10.3"],"status":"planerad"},
+            {"id":"MA-7-10-09","typ":"diagnos","titel":"Diagnos: mönster och algoritmer","mal":["MA-7-10.1","MA-7-10.2","MA-7-10.3"],"status":"planerad"},
+            {"id":"MA-7-10-10","typ":"repetition","titel":"Repetition: mönster och algoritmer","mal":["MA-7-10.1","MA-7-10.2","MA-7-10.3"],"status":"planerad"},
+            {"id":"MA-7-10-11","typ":"utmaning","titel":"Utmaning: mönster och algoritmer","mal":["MA-7-10.1","MA-7-10.2","MA-7-10.3"],"status":"planerad"}
+          ] },
+        { "id": "MA-7-11", "titel": "Problemlösarens verktygslåda", "termin": "vt", "veckor": 2,
+          "laroplan": ["MA.7-9.6.1","MA.7-9.6.2","MA.7-9.1.6"], "forkunskaper": ["MA-7-04","MA-7-09"],
+          "mal": [
+            {"id":"MA-7-11.1","text":"Jag kan använda strategierna rita en bild, göra en tabell, pröva systematiskt och börja bakifrån."},
+            {"id":"MA-7-11.2","text":"Jag kan redovisa en lösning så att andra kan följa den, och jämföra två sätt att lösa samma problem."},
+            {"id":"MA-7-11.3","text":"Jag kan formulera egna matematiska frågor till en situation."}
+          ],
+          "missuppfattningar": [
+            "Ett problem har bara ett rätt sätt att lösas.",
+            "Svaret räcker – uträkningen behöver inte synas.",
+            "Alla tal i texten ska användas."
+          ],
+          "blad": [
+            {"id":"MA-7-11-01","typ":"teori","titel":"Fyra steg genom ett problem","mal":["MA-7-11.1"],"status":"planerad"},
+            {"id":"MA-7-11-02","typ":"ovning","titel":"Rita en bild, gör en tabell","mal":["MA-7-11.1"],"status":"planerad"},
+            {"id":"MA-7-11-03","typ":"teori","titel":"Pröva systematiskt och börja bakifrån","mal":["MA-7-11.1"],"status":"planerad"},
+            {"id":"MA-7-11-04","typ":"ovning","titel":"Välj strategi","mal":["MA-7-11.1"],"status":"planerad"},
+            {"id":"MA-7-11-05","typ":"teori","titel":"En lösning som går att följa","mal":["MA-7-11.2"],"status":"planerad"},
+            {"id":"MA-7-11-06","typ":"ovning","titel":"Rätta och jämför lösningar","mal":["MA-7-11.2"],"status":"planerad"},
+            {"id":"MA-7-11-07","typ":"teori","titel":"Från situation till fråga","mal":["MA-7-11.3"],"status":"planerad"},
+            {"id":"MA-7-11-08","typ":"ovning","titel":"Skriv frågorna själv","mal":["MA-7-11.3"],"status":"planerad"},
+            {"id":"MA-7-11-09","typ":"sammanfattning","titel":"Sammanfattning: problemlösning","mal":["MA-7-11.1","MA-7-11.2","MA-7-11.3"],"status":"planerad"},
+            {"id":"MA-7-11-10","typ":"diagnos","titel":"Diagnos: problemlösning","mal":["MA-7-11.1","MA-7-11.2","MA-7-11.3"],"status":"planerad"},
+            {"id":"MA-7-11-11","typ":"repetition","titel":"Repetition: problemlösning","mal":["MA-7-11.1","MA-7-11.2","MA-7-11.3"],"status":"planerad"},
+            {"id":"MA-7-11-12","typ":"utmaning","titel":"Utmaning: problemlösning","mal":["MA-7-11.1","MA-7-11.2","MA-7-11.3"],"status":"planerad"}
+          ] }
+      ] },
+    { "ak": "8",
+      "oversikt": "Åk 8 vidgar talen med potenser, grundpotensform och kvadratrötter och gör algebran till ett verktyg: parenteser, ekvationer med x i båda leden och formler. Förändringsfaktor, cirkeln och volym, skala och likformighet, funktioner och grafer, sannolikhet i flera steg och statistik som kan luras gör matematiken användbar utanför klassrummet.",
+      "milstolpar": [
+        "Efter åk 8 kan eleven räkna med potenser, skriva tal i grundpotensform och använda prefix.",
+        "Efter åk 8 kan eleven multiplicera och dividera bråk och räkna med bråk, decimaltal och negativa tal i samma uttryck.",
+        "Efter åk 8 kan eleven multiplicera in i parenteser och lösa ekvationer med x i båda leden, med parenteser och med nämnare.",
+        "Efter åk 8 kan eleven använda förändringsfaktor, beräkna förändring i procent och skilja på procent och procentenheter.",
+        "Efter åk 8 kan eleven beräkna cirkelns omkrets och area och volymen av rätblock, prismor och cylindrar, och byta volymenhet.",
+        "Efter åk 8 kan eleven räkna med skala och likformighet.",
+        "Efter åk 8 kan eleven visa en linjär funktion med tabell, graf och formel och förklara vad k och m betyder.",
+        "Efter åk 8 kan eleven beräkna sannolikheten för två händelser i rad med träddiagram och granska vilseledande diagram.",
+        "Efter åk 8 kan eleven följa och rätta ett program med variabler, upprepning och villkor, och göra en enkel matematisk modell."
+      ],
+      "enheter": [
+        { "id": "MA-8-01", "titel": "Potenser och grundpotensform", "termin": "ht", "veckor": 4,
+          "laroplan": ["MA.7-9.1.3","MA.7-9.1.4"], "forkunskaper": ["MA-7-01","MA-7-02"],
+          "mal": [
+            {"id":"MA-8-01.1","text":"Jag kan skriva upprepad multiplikation som en potens och beräkna potenser."},
+            {"id":"MA-8-01.2","text":"Jag kan använda potenslagarna för multiplikation och division av potenser med samma bas."},
+            {"id":"MA-8-01.3","text":"Jag kan skriva stora och små tal i grundpotensform och tillbaka."},
+            {"id":"MA-8-01.4","text":"Jag kan använda prefix från nano till giga."},
+            {"id":"MA-8-01.5","text":"Jag kan beräkna kvadrater och kvadratrötter."}
+          ],
+          "missuppfattningar": [
+            "2³ = 6: man multiplicerar basen med exponenten.",
+            "10⁰ = 0.",
+            "10⁻³ är ett negativt tal.",
+            "2³ · 2⁴ = 4⁷ eller 2¹²: man multiplicerar baserna eller exponenterna.",
+            "Roten ur 16 är 8: man tar hälften."
+          ],
+          "blad": [
+            {"id":"MA-8-01-01","typ":"teori","titel":"Potenser: multiplikation på snabbspolning","mal":["MA-8-01.1"],"status":"planerad"},
+            {"id":"MA-8-01-02","typ":"ovning","titel":"Beräkna potenser","mal":["MA-8-01.1"],"status":"planerad"},
+            {"id":"MA-8-01-03","typ":"laboration","titel":"Vik ett papper – hur tjockt blir det?","mal":["MA-8-01.1"],"status":"planerad"},
+            {"id":"MA-8-01-04","typ":"teori","titel":"Potenslagarna","mal":["MA-8-01.2"],"status":"planerad"},
+            {"id":"MA-8-01-05","typ":"ovning","titel":"Räkna med potenslagar","mal":["MA-8-01.2"],"status":"planerad"},
+            {"id":"MA-8-01-06","typ":"teori","titel":"Tiopotenser: också under ett","mal":["MA-8-01.3"],"status":"planerad"},
+            {"id":"MA-8-01-07","typ":"teori","titel":"Grundpotensform","mal":["MA-8-01.3"],"status":"planerad"},
+            {"id":"MA-8-01-08","typ":"ovning","titel":"Stora och små tal i grundpotensform","mal":["MA-8-01.3"],"status":"planerad"},
+            {"id":"MA-8-01-09","typ":"teori","titel":"Prefix: från nano till giga","mal":["MA-8-01.4"],"status":"planerad"},
+            {"id":"MA-8-01-10","typ":"ovning","titel":"Byt prefix","mal":["MA-8-01.4"],"status":"planerad"},
+            {"id":"MA-8-01-11","typ":"teori","titel":"Kvadrat och kvadratrot","mal":["MA-8-01.5"],"status":"planerad"},
+            {"id":"MA-8-01-12","typ":"ovning","titel":"Kvadratrötter","mal":["MA-8-01.5"],"status":"planerad"},
+            {"id":"MA-8-01-13","typ":"sammanfattning","titel":"Sammanfattning: potenser","mal":["MA-8-01.1","MA-8-01.2","MA-8-01.3","MA-8-01.4","MA-8-01.5"],"status":"planerad"},
+            {"id":"MA-8-01-14","typ":"diagnos","titel":"Diagnos: potenser","mal":["MA-8-01.1","MA-8-01.2","MA-8-01.3","MA-8-01.4","MA-8-01.5"],"status":"planerad"},
+            {"id":"MA-8-01-15","typ":"repetition","titel":"Repetition: potenser","mal":["MA-8-01.1","MA-8-01.2","MA-8-01.3","MA-8-01.4","MA-8-01.5"],"status":"planerad"},
+            {"id":"MA-8-01-16","typ":"utmaning","titel":"Utmaning: potenser","mal":["MA-8-01.1","MA-8-01.2","MA-8-01.3","MA-8-01.4","MA-8-01.5"],"status":"planerad"}
+          ] },
+        { "id": "MA-8-02", "titel": "Bråk och räknelagar", "termin": "ht", "veckor": 3,
+          "laroplan": ["MA.7-9.1.4","MA.7-9.1.5","MA.7-9.1.6"], "forkunskaper": ["MA-7-02","MA-7-03"],
+          "mal": [
+            {"id":"MA-8-02.1","text":"Jag kan multiplicera bråk med bråk och förkorta svaret."},
+            {"id":"MA-8-02.2","text":"Jag kan dividera med ett bråk och förklara varför man multiplicerar med det inverterade talet."},
+            {"id":"MA-8-02.3","text":"Jag kan räkna med bråk, decimaltal och negativa tal i samma uttryck med rätt prioritering."},
+            {"id":"MA-8-02.4","text":"Jag kan använda räknelagarna för att räkna smart i huvudet och bedöma om svaret är rimligt."}
+          ],
+          "missuppfattningar": [
+            "När man dividerar blir svaret alltid mindre.",
+            "Man måste ha samma nämnare när man multiplicerar bråk.",
+            "(−3)² och −3² är samma sak."
+          ],
+          "blad": [
+            {"id":"MA-8-02-01","typ":"teori","titel":"Bråk gånger bråk","mal":["MA-8-02.1"],"status":"planerad"},
+            {"id":"MA-8-02-02","typ":"ovning","titel":"Multiplicera bråk","mal":["MA-8-02.1"],"status":"planerad"},
+            {"id":"MA-8-02-03","typ":"teori","titel":"Dela med ett bråk","mal":["MA-8-02.2"],"status":"planerad"},
+            {"id":"MA-8-02-04","typ":"ovning","titel":"Dividera bråk","mal":["MA-8-02.2"],"status":"planerad"},
+            {"id":"MA-8-02-05","typ":"teori","titel":"Allt på en gång: bråk, decimaltal och negativa tal","mal":["MA-8-02.3"],"status":"planerad"},
+            {"id":"MA-8-02-06","typ":"ovning","titel":"Blandade tal","mal":["MA-8-02.3"],"status":"planerad"},
+            {"id":"MA-8-02-07","typ":"teori","titel":"Räknelagarna: smarta genvägar","mal":["MA-8-02.4"],"status":"planerad"},
+            {"id":"MA-8-02-08","typ":"ovning","titel":"Räkna smart","mal":["MA-8-02.4"],"status":"planerad"},
+            {"id":"MA-8-02-09","typ":"sammanfattning","titel":"Sammanfattning: bråk och räknelagar","mal":["MA-8-02.1","MA-8-02.2","MA-8-02.3","MA-8-02.4"],"status":"planerad"},
+            {"id":"MA-8-02-10","typ":"diagnos","titel":"Diagnos: bråk och räknelagar","mal":["MA-8-02.1","MA-8-02.2","MA-8-02.3","MA-8-02.4"],"status":"planerad"},
+            {"id":"MA-8-02-11","typ":"repetition","titel":"Repetition: bråk och räknelagar","mal":["MA-8-02.1","MA-8-02.2","MA-8-02.3","MA-8-02.4"],"status":"planerad"},
+            {"id":"MA-8-02-12","typ":"utmaning","titel":"Utmaning: bråk och räknelagar","mal":["MA-8-02.1","MA-8-02.2","MA-8-02.3","MA-8-02.4"],"status":"planerad"}
+          ] },
+        { "id": "MA-8-03", "titel": "Algebra: parenteser och ekvationer", "termin": "ht", "veckor": 4,
+          "laroplan": ["MA.7-9.2.1","MA.7-9.2.2","MA.7-9.2.3"], "forkunskaper": ["MA-7-04","MA-8-02"],
+          "mal": [
+            {"id":"MA-8-03.1","text":"Jag kan multiplicera in i en parentes och ta bort parenteser med plus eller minus framför."},
+            {"id":"MA-8-03.2","text":"Jag kan lösa ekvationer med x i båda leden."},
+            {"id":"MA-8-03.3","text":"Jag kan lösa ekvationer med parenteser och nämnare."},
+            {"id":"MA-8-03.4","text":"Jag kan använda formler och beräkna en okänd storhet ur en formel."},
+            {"id":"MA-8-03.5","text":"Jag kan lösa problem med en ekvation och kontrollera svaret."}
+          ],
+          "missuppfattningar": [
+            "3(x + 2) = 3x + 2.",
+            "−(x − 4) = −x − 4.",
+            "x/3 = 6 ger x = 2.",
+            "Lösningen till en ekvation är alltid ett positivt heltal."
+          ],
+          "blad": [
+            {"id":"MA-8-03-01","typ":"teori","titel":"Multiplicera in i parentesen","mal":["MA-8-03.1"],"status":"planerad"},
+            {"id":"MA-8-03-02","typ":"ovning","titel":"Parenteser","mal":["MA-8-03.1"],"status":"planerad"},
+            {"id":"MA-8-03-03","typ":"teori","titel":"Minus framför parentesen","mal":["MA-8-03.1"],"status":"planerad"},
+            {"id":"MA-8-03-04","typ":"ovning","titel":"Ta bort parenteser","mal":["MA-8-03.1"],"status":"planerad"},
+            {"id":"MA-8-03-05","typ":"teori","titel":"x på båda sidor","mal":["MA-8-03.2"],"status":"planerad"},
+            {"id":"MA-8-03-06","typ":"ovning","titel":"Ekvationer med x i båda leden","mal":["MA-8-03.2"],"status":"planerad"},
+            {"id":"MA-8-03-07","typ":"teori","titel":"Ekvationer med parenteser och nämnare","mal":["MA-8-03.3"],"status":"planerad"},
+            {"id":"MA-8-03-08","typ":"ovning","titel":"Svårare ekvationer","mal":["MA-8-03.3"],"status":"planerad"},
+            {"id":"MA-8-03-09","typ":"ovning","titel":"Hemlig kod: kassaskåpet","mal":["MA-8-03.2","MA-8-03.3"],"status":"planerad"},
+            {"id":"MA-8-03-10","typ":"teori","titel":"Formler: ekvationer med flera bokstäver","mal":["MA-8-03.4"],"status":"planerad"},
+            {"id":"MA-8-03-11","typ":"ovning","titel":"Använd formler","mal":["MA-8-03.4"],"status":"planerad"},
+            {"id":"MA-8-03-12","typ":"teori","titel":"Problem, ekvation, svar, kontroll","mal":["MA-8-03.5"],"status":"planerad"},
+            {"id":"MA-8-03-13","typ":"ovning","titel":"Problemlösning med ekvationer","mal":["MA-8-03.5"],"status":"planerad"},
+            {"id":"MA-8-03-14","typ":"sammanfattning","titel":"Sammanfattning: algebra","mal":["MA-8-03.1","MA-8-03.2","MA-8-03.3","MA-8-03.4","MA-8-03.5"],"status":"planerad"},
+            {"id":"MA-8-03-15","typ":"diagnos","titel":"Diagnos: algebra","mal":["MA-8-03.1","MA-8-03.2","MA-8-03.3","MA-8-03.4","MA-8-03.5"],"status":"planerad"},
+            {"id":"MA-8-03-16","typ":"repetition","titel":"Repetition: algebra","mal":["MA-8-03.1","MA-8-03.2","MA-8-03.3","MA-8-03.4","MA-8-03.5"],"status":"planerad"},
+            {"id":"MA-8-03-17","typ":"utmaning","titel":"Utmaning: algebra","mal":["MA-8-03.1","MA-8-03.2","MA-8-03.3","MA-8-03.4","MA-8-03.5"],"status":"planerad"}
+          ] },
+        { "id": "MA-8-04", "titel": "Procent och förändringsfaktor", "termin": "vt", "veckor": 4,
+          "laroplan": ["MA.7-9.5.3"], "forkunskaper": ["MA-7-06"],
+          "mal": [
+            {"id":"MA-8-04.1","text":"Jag kan använda förändringsfaktor för att beräkna ökningar och minskningar."},
+            {"id":"MA-8-04.2","text":"Jag kan beräkna förändringen i procent mellan två värden."},
+            {"id":"MA-8-04.3","text":"Jag kan beräkna det ursprungliga värdet när jag vet det nya värdet och förändringen."},
+            {"id":"MA-8-04.4","text":"Jag kan skilja mellan procent och procentenheter."},
+            {"id":"MA-8-04.5","text":"Jag kan räkna med ränta på sparande och lån under ett år."}
+          ],
+          "missuppfattningar": [
+            "En höjning med 20 % följd av en sänkning med 20 % ger samma pris som från början.",
+            "Förändringsfaktorn 1,5 betyder en ökning med 5 %.",
+            "Från 10 % till 15 % är en ökning med 5 %.",
+            "Förändringen i procent räknas på det nya värdet."
+          ],
+          "blad": [
+            {"id":"MA-8-04-01","typ":"teori","titel":"Förändringsfaktorn","mal":["MA-8-04.1"],"status":"planerad"},
+            {"id":"MA-8-04-02","typ":"ovning","titel":"Öka och minska med förändringsfaktor","mal":["MA-8-04.1"],"status":"planerad"},
+            {"id":"MA-8-04-03","typ":"teori","titel":"Hur stor var förändringen?","mal":["MA-8-04.2"],"status":"planerad"},
+            {"id":"MA-8-04-04","typ":"ovning","titel":"Förändring i procent","mal":["MA-8-04.2"],"status":"planerad"},
+            {"id":"MA-8-04-05","typ":"teori","titel":"Tillbaka till startvärdet","mal":["MA-8-04.3"],"status":"planerad"},
+            {"id":"MA-8-04-06","typ":"ovning","titel":"Vad kostade den från början?","mal":["MA-8-04.3"],"status":"planerad"},
+            {"id":"MA-8-04-07","typ":"teori","titel":"Procent eller procentenheter?","mal":["MA-8-04.4"],"status":"planerad"},
+            {"id":"MA-8-04-08","typ":"ovning","titel":"Procentenheter","mal":["MA-8-04.4"],"status":"planerad"},
+            {"id":"MA-8-04-09","typ":"ovning","titel":"Nyhetsgranskaren: procent i rubrikerna","mal":["MA-8-04.2","MA-8-04.4"],"status":"planerad"},
+            {"id":"MA-8-04-10","typ":"teori","titel":"Ränta: priset på pengar","mal":["MA-8-04.5"],"status":"planerad"},
+            {"id":"MA-8-04-11","typ":"ovning","titel":"Ränta på sparande och lån","mal":["MA-8-04.5"],"status":"planerad"},
+            {"id":"MA-8-04-12","typ":"sammanfattning","titel":"Sammanfattning: procent och förändring","mal":["MA-8-04.1","MA-8-04.2","MA-8-04.3","MA-8-04.4","MA-8-04.5"],"status":"planerad"},
+            {"id":"MA-8-04-13","typ":"diagnos","titel":"Diagnos: procent och förändring","mal":["MA-8-04.1","MA-8-04.2","MA-8-04.3","MA-8-04.4","MA-8-04.5"],"status":"planerad"},
+            {"id":"MA-8-04-14","typ":"repetition","titel":"Repetition: procent och förändring","mal":["MA-8-04.1","MA-8-04.2","MA-8-04.3","MA-8-04.4","MA-8-04.5"],"status":"planerad"},
+            {"id":"MA-8-04-15","typ":"utmaning","titel":"Utmaning: procent och förändring","mal":["MA-8-04.1","MA-8-04.2","MA-8-04.3","MA-8-04.4","MA-8-04.5"],"status":"planerad"}
+          ] },
+        { "id": "MA-8-05", "titel": "Cirkeln och volym", "termin": "vt", "veckor": 5,
+          "laroplan": ["MA.7-9.3.1","MA.7-9.3.2","MA.7-9.3.3"], "forkunskaper": ["MA-7-05","MA-8-01"],
+          "mal": [
+            {"id":"MA-8-05.1","text":"Jag kan förklara vad π är och beräkna cirkelns omkrets."},
+            {"id":"MA-8-05.2","text":"Jag kan beräkna cirkelns area och arean av sammansatta figurer."},
+            {"id":"MA-8-05.3","text":"Jag kan beräkna volymen av rätblock, prismor och cylindrar."},
+            {"id":"MA-8-05.4","text":"Jag kan byta mellan volymenheterna cm³, dm³, m³ och liter."},
+            {"id":"MA-8-05.5","text":"Jag kan beräkna begränsningsarean av rätblock och cylindrar."}
+          ],
+          "missuppfattningar": [
+            "π är exakt 3,14.",
+            "Radie och diameter förväxlas i formlerna.",
+            "1 m³ är 100 dm³.",
+            "Dubbelt så stor radie ger dubbelt så stor area."
+          ],
+          "blad": [
+            {"id":"MA-8-05-01","typ":"laboration","titel":"Jakten på pi","mal":["MA-8-05.1"],"status":"planerad"},
+            {"id":"MA-8-05-02","typ":"teori","titel":"Cirkelns omkrets","mal":["MA-8-05.1"],"status":"planerad"},
+            {"id":"MA-8-05-03","typ":"ovning","titel":"Omkrets, diameter och radie","mal":["MA-8-05.1"],"status":"planerad"},
+            {"id":"MA-8-05-04","typ":"teori","titel":"Cirkelns area: varför π · r · r?","mal":["MA-8-05.2"],"status":"planerad"},
+            {"id":"MA-8-05-05","typ":"ovning","titel":"Cirkelns area","mal":["MA-8-05.2"],"status":"planerad"},
+            {"id":"MA-8-05-06","typ":"ovning","titel":"Sammansatta figurer med cirklar","mal":["MA-8-05.2"],"status":"planerad"},
+            {"id":"MA-8-05-07","typ":"teori","titel":"Volym: basytan gånger höjden","mal":["MA-8-05.3"],"status":"planerad"},
+            {"id":"MA-8-05-08","typ":"ovning","titel":"Rätblock, prismor och cylindrar","mal":["MA-8-05.3"],"status":"planerad"},
+            {"id":"MA-8-05-09","typ":"teori","titel":"Volymenheter och liter","mal":["MA-8-05.4"],"status":"planerad"},
+            {"id":"MA-8-05-10","typ":"ovning","titel":"Byt volymenhet","mal":["MA-8-05.4"],"status":"planerad"},
+            {"id":"MA-8-05-11","typ":"laboration","titel":"Bygg en liter","mal":["MA-8-05.3","MA-8-05.4"],"status":"planerad"},
+            {"id":"MA-8-05-12","typ":"teori","titel":"Begränsningsarea: vik upp kroppen","mal":["MA-8-05.5"],"status":"planerad"},
+            {"id":"MA-8-05-13","typ":"ovning","titel":"Begränsningsarea","mal":["MA-8-05.5"],"status":"planerad"},
+            {"id":"MA-8-05-14","typ":"sammanfattning","titel":"Sammanfattning: cirkeln och volym","mal":["MA-8-05.1","MA-8-05.2","MA-8-05.3","MA-8-05.4","MA-8-05.5"],"status":"planerad"},
+            {"id":"MA-8-05-15","typ":"diagnos","titel":"Diagnos: cirkeln och volym","mal":["MA-8-05.1","MA-8-05.2","MA-8-05.3","MA-8-05.4","MA-8-05.5"],"status":"planerad"},
+            {"id":"MA-8-05-16","typ":"repetition","titel":"Repetition: cirkeln och volym","mal":["MA-8-05.1","MA-8-05.2","MA-8-05.3","MA-8-05.4","MA-8-05.5"],"status":"planerad"},
+            {"id":"MA-8-05-17","typ":"utmaning","titel":"Utmaning: cirkeln och volym","mal":["MA-8-05.1","MA-8-05.2","MA-8-05.3","MA-8-05.4","MA-8-05.5"],"status":"planerad"}
+          ] },
+        { "id": "MA-8-06", "titel": "Skala och likformighet", "termin": "vt", "veckor": 3,
+          "laroplan": ["MA.7-9.3.4","MA.7-9.3.5","MA.7-9.5.1"], "forkunskaper": ["MA-7-09","MA-7-05"],
+          "mal": [
+            {"id":"MA-8-06.1","text":"Jag kan räkna med skala vid förminskning och förstoring."},
+            {"id":"MA-8-06.2","text":"Jag kan avgöra om två figurer är likformiga eller kongruenta."},
+            {"id":"MA-8-06.3","text":"Jag kan beräkna okända sidor i likformiga figurer."}
+          ],
+          "missuppfattningar": [
+            "Skala 1:100 betyder att bilden är 100 gånger större än verkligheten.",
+            "Likformiga figurer har lika långa sidor.",
+            "När man förstorar lägger man till lika mycket på alla sidor."
+          ],
+          "blad": [
+            {"id":"MA-8-06-01","typ":"teori","titel":"Skala: 1:50 och 5:1","mal":["MA-8-06.1"],"status":"planerad"},
+            {"id":"MA-8-06-02","typ":"ovning","titel":"Kartor och ritningar","mal":["MA-8-06.1"],"status":"planerad"},
+            {"id":"MA-8-06-03","typ":"laboration","titel":"Rita ett rum i skala","mal":["MA-8-06.1"],"status":"planerad"},
+            {"id":"MA-8-06-04","typ":"teori","titel":"Likformig eller kongruent?","mal":["MA-8-06.2"],"status":"planerad"},
+            {"id":"MA-8-06-05","typ":"ovning","titel":"Jämför figurer","mal":["MA-8-06.2"],"status":"planerad"},
+            {"id":"MA-8-06-06","typ":"teori","titel":"Okända sidor i likformiga trianglar","mal":["MA-8-06.3"],"status":"planerad"},
+            {"id":"MA-8-06-07","typ":"ovning","titel":"Räkna med likformighet","mal":["MA-8-06.3"],"status":"planerad"},
+            {"id":"MA-8-06-08","typ":"laboration","titel":"Mät ett träd med skuggan","mal":["MA-8-06.3"],"status":"planerad"},
+            {"id":"MA-8-06-09","typ":"sammanfattning","titel":"Sammanfattning: skala och likformighet","mal":["MA-8-06.1","MA-8-06.2","MA-8-06.3"],"status":"planerad"},
+            {"id":"MA-8-06-10","typ":"diagnos","titel":"Diagnos: skala och likformighet","mal":["MA-8-06.1","MA-8-06.2","MA-8-06.3"],"status":"planerad"},
+            {"id":"MA-8-06-11","typ":"repetition","titel":"Repetition: skala och likformighet","mal":["MA-8-06.1","MA-8-06.2","MA-8-06.3"],"status":"planerad"},
+            {"id":"MA-8-06-12","typ":"utmaning","titel":"Utmaning: skala och likformighet","mal":["MA-8-06.1","MA-8-06.2","MA-8-06.3"],"status":"planerad"}
+          ] },
+        { "id": "MA-8-07", "titel": "Funktioner och grafer", "termin": "vt", "veckor": 4,
+          "laroplan": ["MA.7-9.5.4","MA.7-9.5.5","MA.7-9.5.1","MA.7-9.5.2","MA.7-9.2.1"], "forkunskaper": ["MA-7-09","MA-8-03"],
+          "mal": [
+            {"id":"MA-8-07.1","text":"Jag kan beskriva en funktion som en regel och visa den med tabell, graf och formel."},
+            {"id":"MA-8-07.2","text":"Jag kan rita grafen till en linjär funktion med hjälp av en värdetabell."},
+            {"id":"MA-8-07.3","text":"Jag kan förklara vad k och m betyder i y = kx + m i en vardagssituation."},
+            {"id":"MA-8-07.4","text":"Jag kan tolka grafer: avläsa värden och jämföra hur snabbt något förändras."}
+          ],
+          "missuppfattningar": [
+            "En funktion är alltid en rät linje.",
+            "k är talet där linjen skär y-axeln.",
+            "I punkten (2, 5) är y = 2 och x = 5.",
+            "En brantare linje betyder alltid ett högre värde."
+          ],
+          "blad": [
+            {"id":"MA-8-07-01","typ":"teori","titel":"Funktionsmaskinen","mal":["MA-8-07.1"],"status":"planerad"},
+            {"id":"MA-8-07-02","typ":"ovning","titel":"Regel, tabell och formel","mal":["MA-8-07.1"],"status":"planerad"},
+            {"id":"MA-8-07-03","typ":"teori","titel":"Från värdetabell till graf","mal":["MA-8-07.2"],"status":"planerad"},
+            {"id":"MA-8-07-04","typ":"ovning","titel":"Rita grafer","mal":["MA-8-07.2"],"status":"planerad"},
+            {"id":"MA-8-07-05","typ":"laboration","titel":"Ljuset som brinner ner","mal":["MA-8-07.1","MA-8-07.2"],"status":"planerad"},
+            {"id":"MA-8-07-06","typ":"teori","titel":"y = kx + m i vardagen","mal":["MA-8-07.3"],"status":"planerad"},
+            {"id":"MA-8-07-07","typ":"ovning","titel":"Vad betyder k och m?","mal":["MA-8-07.3"],"status":"planerad"},
+            {"id":"MA-8-07-08","typ":"teori","titel":"Läs grafen: brant, flack eller vågrät","mal":["MA-8-07.4"],"status":"planerad"},
+            {"id":"MA-8-07-09","typ":"ovning","titel":"Tolka grafer","mal":["MA-8-07.4"],"status":"planerad"},
+            {"id":"MA-8-07-10","typ":"sammanfattning","titel":"Sammanfattning: funktioner och grafer","mal":["MA-8-07.1","MA-8-07.2","MA-8-07.3","MA-8-07.4"],"status":"planerad"},
+            {"id":"MA-8-07-11","typ":"diagnos","titel":"Diagnos: funktioner och grafer","mal":["MA-8-07.1","MA-8-07.2","MA-8-07.3","MA-8-07.4"],"status":"planerad"},
+            {"id":"MA-8-07-12","typ":"repetition","titel":"Repetition: funktioner och grafer","mal":["MA-8-07.1","MA-8-07.2","MA-8-07.3","MA-8-07.4"],"status":"planerad"},
+            {"id":"MA-8-07-13","typ":"utmaning","titel":"Utmaning: funktioner och grafer","mal":["MA-8-07.1","MA-8-07.2","MA-8-07.3","MA-8-07.4"],"status":"planerad"}
+          ] },
+        { "id": "MA-8-08", "titel": "Sannolikhet i flera steg och kombinatorik", "termin": "vt", "veckor": 3,
+          "laroplan": ["MA.7-9.4.1","MA.7-9.4.2"], "forkunskaper": ["MA-7-08","MA-8-02"],
+          "mal": [
+            {"id":"MA-8-08.1","text":"Jag kan använda multiplikationsprincipen för att räkna ut antalet kombinationer."},
+            {"id":"MA-8-08.2","text":"Jag kan rita träddiagram och beräkna sannolikheten för två händelser i rad."},
+            {"id":"MA-8-08.3","text":"Jag kan använda komplementhändelsen för att beräkna en sannolikhet."},
+            {"id":"MA-8-08.4","text":"Jag kan bedöma risker och chanser utifrån en simulering eller statistik."}
+          ],
+          "missuppfattningar": [
+            "Med två tärningar är summan 2 och summan 7 lika troliga.",
+            "Sannolikheten för två sexor är 1/6 + 1/6.",
+            "En risk på 1 av 1 000 betyder att det händer den tusende gången."
+          ],
+          "blad": [
+            {"id":"MA-8-08-01","typ":"teori","titel":"Hur många sätt? Multiplikationsprincipen","mal":["MA-8-08.1"],"status":"planerad"},
+            {"id":"MA-8-08-02","typ":"ovning","titel":"Kombinatorik","mal":["MA-8-08.1"],"status":"planerad"},
+            {"id":"MA-8-08-03","typ":"teori","titel":"Träddiagram","mal":["MA-8-08.2"],"status":"planerad"},
+            {"id":"MA-8-08-04","typ":"ovning","titel":"Två händelser i rad","mal":["MA-8-08.2"],"status":"planerad"},
+            {"id":"MA-8-08-05","typ":"laboration","titel":"Två tärningar: vilken summa vinner?","mal":["MA-8-08.2","MA-8-08.4"],"status":"planerad"},
+            {"id":"MA-8-08-06","typ":"teori","titel":"Motsatsen är ofta lättare: komplementhändelse","mal":["MA-8-08.3"],"status":"planerad"},
+            {"id":"MA-8-08-07","typ":"ovning","titel":"Räkna med komplementhändelse","mal":["MA-8-08.3"],"status":"planerad"},
+            {"id":"MA-8-08-08","typ":"teori","titel":"Risk och chans i verkligheten","mal":["MA-8-08.4"],"status":"planerad"},
+            {"id":"MA-8-08-09","typ":"ovning","titel":"Simulering och risk","mal":["MA-8-08.4"],"status":"planerad"},
+            {"id":"MA-8-08-10","typ":"sammanfattning","titel":"Sammanfattning: sannolikhet och kombinatorik","mal":["MA-8-08.1","MA-8-08.2","MA-8-08.3","MA-8-08.4"],"status":"planerad"},
+            {"id":"MA-8-08-11","typ":"diagnos","titel":"Diagnos: sannolikhet och kombinatorik","mal":["MA-8-08.1","MA-8-08.2","MA-8-08.3","MA-8-08.4"],"status":"planerad"},
+            {"id":"MA-8-08-12","typ":"repetition","titel":"Repetition: sannolikhet och kombinatorik","mal":["MA-8-08.1","MA-8-08.2","MA-8-08.3","MA-8-08.4"],"status":"planerad"},
+            {"id":"MA-8-08-13","typ":"utmaning","titel":"Utmaning: sannolikhet och kombinatorik","mal":["MA-8-08.1","MA-8-08.2","MA-8-08.3","MA-8-08.4"],"status":"planerad"}
+          ] },
+        { "id": "MA-8-09", "titel": "Statistik som kan luras", "termin": "vt", "veckor": 2,
+          "laroplan": ["MA.7-9.4.3","MA.7-9.4.4"], "forkunskaper": ["MA-7-07"],
+          "mal": [
+            {"id":"MA-8-09.1","text":"Jag kan upptäcka vilseledande diagram och förklara vad som är fel."},
+            {"id":"MA-8-09.2","text":"Jag kan beskriva spridning med variationsbredd och jämföra två material med lägesmått och spridning."},
+            {"id":"MA-8-09.3","text":"Jag kan granska hur en undersökning är gjord: vilka som tillfrågades och hur frågan ställdes."}
+          ],
+          "missuppfattningar": [
+            "Ett diagram visar alltid sanningen.",
+            "Två grupper med samma medelvärde är likadana.",
+            "Ju fler som svarar, desto bättre – oavsett vilka de är."
+          ],
+          "blad": [
+            {"id":"MA-8-09-01","typ":"teori","titel":"Diagram som luras","mal":["MA-8-09.1"],"status":"planerad"},
+            {"id":"MA-8-09-02","typ":"ovning","titel":"Avslöja diagrammet","mal":["MA-8-09.1"],"status":"planerad"},
+            {"id":"MA-8-09-03","typ":"teori","titel":"Spridning: mer än medelvärdet","mal":["MA-8-09.2"],"status":"planerad"},
+            {"id":"MA-8-09-04","typ":"ovning","titel":"Jämför två grupper","mal":["MA-8-09.2"],"status":"planerad"},
+            {"id":"MA-8-09-05","typ":"teori","titel":"Vem frågade man? Urval och ledande frågor","mal":["MA-8-09.3"],"status":"planerad"},
+            {"id":"MA-8-09-06","typ":"ovning","titel":"Granska undersökningen","mal":["MA-8-09.3"],"status":"planerad"},
+            {"id":"MA-8-09-07","typ":"sammanfattning","titel":"Sammanfattning: statistik som kan luras","mal":["MA-8-09.1","MA-8-09.2","MA-8-09.3"],"status":"planerad"},
+            {"id":"MA-8-09-08","typ":"diagnos","titel":"Diagnos: statistik som kan luras","mal":["MA-8-09.1","MA-8-09.2","MA-8-09.3"],"status":"planerad"},
+            {"id":"MA-8-09-09","typ":"repetition","titel":"Repetition: statistik som kan luras","mal":["MA-8-09.1","MA-8-09.2","MA-8-09.3"],"status":"planerad"},
+            {"id":"MA-8-09-10","typ":"utmaning","titel":"Utmaning: statistik som kan luras","mal":["MA-8-09.1","MA-8-09.2","MA-8-09.3"],"status":"planerad"}
+          ] },
+        { "id": "MA-8-10", "titel": "Programmering: algoritmer som räknar", "termin": "vt", "veckor": 2,
+          "laroplan": ["MA.7-9.2.5","MA.7-9.2.4"], "forkunskaper": ["MA-7-10"],
+          "mal": [
+            {"id":"MA-8-10.1","text":"Jag kan följa ett program med variabler och säga vad det skriver ut."},
+            {"id":"MA-8-10.2","text":"Jag kan använda upprepning och villkor i en algoritm."},
+            {"id":"MA-8-10.3","text":"Jag kan hitta och rätta fel i ett program och förbättra det."}
+          ],
+          "missuppfattningar": [
+            "x = x + 1 är en ekvation utan lösning.",
+            "Programmet gör det jag tänkte, inte det jag skrev.",
+            "Ett program som ger rätt svar en gång är rätt."
+          ],
+          "blad": [
+            {"id":"MA-8-10-01","typ":"teori","titel":"Variabler: lådor med namn","mal":["MA-8-10.1"],"status":"planerad"},
+            {"id":"MA-8-10-02","typ":"ovning","titel":"Vad skriver programmet ut?","mal":["MA-8-10.1"],"status":"planerad"},
+            {"id":"MA-8-10-03","typ":"teori","titel":"Upprepning och villkor","mal":["MA-8-10.2"],"status":"planerad"},
+            {"id":"MA-8-10-04","typ":"ovning","titel":"Loopar som bygger talföljder","mal":["MA-8-10.2"],"status":"planerad"},
+            {"id":"MA-8-10-05","typ":"teori","titel":"Buggjakt: testa och förbättra","mal":["MA-8-10.3"],"status":"planerad"},
+            {"id":"MA-8-10-06","typ":"ovning","titel":"Hitta felet","mal":["MA-8-10.3"],"status":"planerad"},
+            {"id":"MA-8-10-07","typ":"sammanfattning","titel":"Sammanfattning: programmering","mal":["MA-8-10.1","MA-8-10.2","MA-8-10.3"],"status":"planerad"},
+            {"id":"MA-8-10-08","typ":"diagnos","titel":"Diagnos: programmering","mal":["MA-8-10.1","MA-8-10.2","MA-8-10.3"],"status":"planerad"},
+            {"id":"MA-8-10-09","typ":"repetition","titel":"Repetition: programmering","mal":["MA-8-10.1","MA-8-10.2","MA-8-10.3"],"status":"planerad"},
+            {"id":"MA-8-10-10","typ":"utmaning","titel":"Utmaning: programmering","mal":["MA-8-10.1","MA-8-10.2","MA-8-10.3"],"status":"planerad"}
+          ] },
+        { "id": "MA-8-11", "titel": "Problemlösning och modeller", "termin": "vt", "veckor": 2,
+          "laroplan": ["MA.7-9.6.1","MA.7-9.6.2","MA.7-9.6.3"], "forkunskaper": ["MA-7-11","MA-8-07"],
+          "mal": [
+            {"id":"MA-8-11.1","text":"Jag kan välja strategi och lösa problem i flera steg."},
+            {"id":"MA-8-11.2","text":"Jag kan göra en enkel matematisk modell av en situation och säga vad den förenklar."},
+            {"id":"MA-8-11.3","text":"Jag kan värdera en lösning och föreslå ett annat sätt att lösa problemet."}
+          ],
+          "missuppfattningar": [
+            "En modell är samma sak som verkligheten.",
+            "En uppskattning är en gissning och kan inte vara mer eller mindre bra."
+          ],
+          "blad": [
+            {"id":"MA-8-11-01","typ":"teori","titel":"Vad är en matematisk modell?","mal":["MA-8-11.2"],"status":"planerad"},
+            {"id":"MA-8-11-02","typ":"ovning","titel":"Bygg modellen","mal":["MA-8-11.2"],"status":"planerad"},
+            {"id":"MA-8-11-03","typ":"teori","titel":"Uppskatta det omöjliga: hur många …?","mal":["MA-8-11.1","MA-8-11.2"],"status":"planerad"},
+            {"id":"MA-8-11-04","typ":"ovning","titel":"Uppskattningsproblem","mal":["MA-8-11.1","MA-8-11.2"],"status":"planerad"},
+            {"id":"MA-8-11-05","typ":"teori","titel":"Lös ett enklare problem först","mal":["MA-8-11.1"],"status":"planerad"},
+            {"id":"MA-8-11-06","typ":"ovning","titel":"Problem i flera steg","mal":["MA-8-11.1"],"status":"planerad"},
+            {"id":"MA-8-11-07","typ":"teori","titel":"Håller lösningen? Värdera och förbättra","mal":["MA-8-11.3"],"status":"planerad"},
+            {"id":"MA-8-11-08","typ":"ovning","titel":"Granska och förbättra","mal":["MA-8-11.3"],"status":"planerad"},
+            {"id":"MA-8-11-09","typ":"sammanfattning","titel":"Sammanfattning: problemlösning och modeller","mal":["MA-8-11.1","MA-8-11.2","MA-8-11.3"],"status":"planerad"},
+            {"id":"MA-8-11-10","typ":"diagnos","titel":"Diagnos: problemlösning och modeller","mal":["MA-8-11.1","MA-8-11.2","MA-8-11.3"],"status":"planerad"},
+            {"id":"MA-8-11-11","typ":"repetition","titel":"Repetition: problemlösning och modeller","mal":["MA-8-11.1","MA-8-11.2","MA-8-11.3"],"status":"planerad"},
+            {"id":"MA-8-11-12","typ":"utmaning","titel":"Utmaning: problemlösning och modeller","mal":["MA-8-11.1","MA-8-11.2","MA-8-11.3"],"status":"planerad"}
+          ] }
+      ] },
+    { "ak": "9",
+      "oversikt": "Åk 9 knyter ihop grundskolans matematik: reella tal, algebra med bevis och enkla andragradsekvationer, räta linjens ekvation, Pythagoras sats, volym och skala i tre dimensioner, upprepad förändring, sannolikhet, spridningsmått och algoritmer. Året slutar med en slutspurt i problemlösning och resonemang mot betygskriterierna.",
+      "milstolpar": [
+        "Begrepp (bedöms i slutet av åk 9): eleven använder och beskriver begrepp och samband mellan begrepp inom taluppfattning, algebra, geometri, sannolikhet och statistik samt samband och förändring – till exempel reella tal, potens, ekvation, funktion, förändringsfaktor, likformighet och spridningsmått. För E med grundläggande kunskaper och tillfredsställande säkerhet, för C med goda kunskaper och god säkerhet, för A med mycket goda kunskaper och mycket god säkerhet.",
+        "Metoder (bedöms i slutet av åk 9): eleven väljer och använder matematiska metoder för att göra beräkningar och lösa rutinuppgifter inom alla fem områdena – till exempel räkna med tal i bråk-, decimal- och potensform, lösa linjära ekvationer och enkla andragradsekvationer, använda Pythagoras sats, beräkna volym, sannolikhet och upprepad procentuell förändring. För E i huvudsak fungerande metoder, för C ändamålsenliga, för A ändamålsenliga och effektiva.",
+        "Problemlösning (bedöms i slutet av åk 9): eleven löser problem (E enkla, C relativt komplexa, A komplexa), ger förslag på alternativa tillvägagångssätt, formulerar enkla matematiska modeller som kan tillämpas i sammanhanget och värderar strategier och resultatens rimlighet (E på ett enkelt sätt, C utvecklat, A välutvecklat).",
+        "Resonemang (bedöms i slutet av åk 9): eleven för och följer matematiska resonemang genom att framföra och bemöta påståenden med matematiska argument – för E enkla, för C relativt väl underbyggda, för A väl underbyggda.",
+        "Kommunikation (bedöms i slutet av åk 9): eleven redogör för och samtalar om tillvägagångssätt och använder då symboler och andra matematiska uttrycksformer – för E i huvudsak fungerande, för C ändamålsenligt, för A ändamålsenligt och effektivt."
+      ],
+      "enheter": [
+        { "id": "MA-9-01", "titel": "Reella tal", "termin": "ht", "veckor": 4,
+          "laroplan": ["MA.7-9.1.1","MA.7-9.1.2","MA.7-9.1.3","MA.7-9.1.4"], "forkunskaper": ["MA-8-01","MA-8-02"],
+          "mal": [
+            {"id":"MA-9-01.1","text":"Jag kan sortera tal som naturliga, hela, rationella och irrationella och berätta hur talsystemet har vuxit fram."},
+            {"id":"MA-9-01.2","text":"Jag kan förklara vad ett irrationellt tal är och uppskatta kvadratrötter utan räknare."},
+            {"id":"MA-9-01.3","text":"Jag kan använda potenslagarna, också med exponenten noll och negativa exponenter."},
+            {"id":"MA-9-01.4","text":"Jag kan räkna med tal i grundpotensform."}
+          ],
+          "missuppfattningar": [
+            "Roten ur 2 är exakt 1,41.",
+            "Alla tal med oändligt många decimaler är irrationella, också 1/3.",
+            "(2³)² = 2⁵.",
+            "2⁻³ = −8.",
+            "Roten ur (9 + 16) är 3 + 4."
+          ],
+          "blad": [
+            {"id":"MA-9-01-01","typ":"teori","titel":"Talens familjer","mal":["MA-9-01.1"],"status":"planerad"},
+            {"id":"MA-9-01-02","typ":"teori","titel":"Från räknestenar till reella tal","mal":["MA-9-01.1"],"status":"planerad"},
+            {"id":"MA-9-01-03","typ":"ovning","titel":"Sortera talen","mal":["MA-9-01.1"],"status":"planerad"},
+            {"id":"MA-9-01-04","typ":"laboration","titel":"Dubbla kvadraten: ett tal som inte går att skriva","mal":["MA-9-01.2"],"status":"planerad"},
+            {"id":"MA-9-01-05","typ":"teori","titel":"Irrationella tal: decimaler utan slut och utan mönster","mal":["MA-9-01.2"],"status":"planerad"},
+            {"id":"MA-9-01-06","typ":"ovning","titel":"Kvadratrötter på tallinjen","mal":["MA-9-01.2"],"status":"planerad"},
+            {"id":"MA-9-01-07","typ":"teori","titel":"Potenslagarna – hela samlingen","mal":["MA-9-01.3"],"status":"planerad"},
+            {"id":"MA-9-01-08","typ":"ovning","titel":"Potenslagar","mal":["MA-9-01.3"],"status":"planerad"},
+            {"id":"MA-9-01-09","typ":"teori","titel":"Räkna med grundpotensform","mal":["MA-9-01.4"],"status":"planerad"},
+            {"id":"MA-9-01-10","typ":"ovning","titel":"Från atomer till galaxer","mal":["MA-9-01.4"],"status":"planerad"},
+            {"id":"MA-9-01-11","typ":"sammanfattning","titel":"Sammanfattning: reella tal","mal":["MA-9-01.1","MA-9-01.2","MA-9-01.3","MA-9-01.4"],"status":"planerad"},
+            {"id":"MA-9-01-12","typ":"diagnos","titel":"Diagnos: reella tal","mal":["MA-9-01.1","MA-9-01.2","MA-9-01.3","MA-9-01.4"],"status":"planerad"},
+            {"id":"MA-9-01-13","typ":"repetition","titel":"Repetition: reella tal","mal":["MA-9-01.1","MA-9-01.2","MA-9-01.3","MA-9-01.4"],"status":"planerad"},
+            {"id":"MA-9-01-14","typ":"utmaning","titel":"Utmaning: reella tal","mal":["MA-9-01.1","MA-9-01.2","MA-9-01.3","MA-9-01.4"],"status":"planerad"}
+          ] },
+        { "id": "MA-9-02", "titel": "Algebra och ekvationer", "termin": "ht", "veckor": 5,
+          "laroplan": ["MA.7-9.2.1","MA.7-9.2.2","MA.7-9.2.3"], "forkunskaper": ["MA-8-03","MA-9-01"],
+          "mal": [
+            {"id":"MA-9-02.1","text":"Jag kan förenkla uttryck med parenteser, också multiplicera två parenteser med varandra."},
+            {"id":"MA-9-02.2","text":"Jag kan lösa linjära ekvationer säkert, också när de innehåller bråk."},
+            {"id":"MA-9-02.3","text":"Jag kan lösa enkla andragradsekvationer av typen x² = a."},
+            {"id":"MA-9-02.4","text":"Jag kan lösa ut en variabel ur en formel."},
+            {"id":"MA-9-02.5","text":"Jag kan ställa upp ekvationer i problemlösning och visa med algebra att ett påstående alltid gäller."}
+          ],
+          "missuppfattningar": [
+            "x² = 25 har bara lösningen x = 5.",
+            "(x + 3)² = x² + 9.",
+            "x² är samma sak som 2x.",
+            "Några exempel som stämmer är ett bevis."
+          ],
+          "blad": [
+            {"id":"MA-9-02-01","typ":"teori","titel":"Parentes gånger parentes","mal":["MA-9-02.1"],"status":"planerad"},
+            {"id":"MA-9-02-02","typ":"ovning","titel":"Multiplicera parenteser","mal":["MA-9-02.1"],"status":"planerad"},
+            {"id":"MA-9-02-03","typ":"teori","titel":"Ekvationer med bråk: bli av med nämnarna","mal":["MA-9-02.2"],"status":"planerad"},
+            {"id":"MA-9-02-04","typ":"ovning","titel":"Linjära ekvationer","mal":["MA-9-02.2"],"status":"planerad"},
+            {"id":"MA-9-02-05","typ":"teori","titel":"x² = a: två lösningar","mal":["MA-9-02.3"],"status":"planerad"},
+            {"id":"MA-9-02-06","typ":"ovning","titel":"Enkla andragradsekvationer","mal":["MA-9-02.3"],"status":"planerad"},
+            {"id":"MA-9-02-07","typ":"teori","titel":"Lös ut ur formeln","mal":["MA-9-02.4"],"status":"planerad"},
+            {"id":"MA-9-02-08","typ":"ovning","titel":"Formler åt andra hållet","mal":["MA-9-02.4"],"status":"planerad"},
+            {"id":"MA-9-02-09","typ":"teori","titel":"Gäller det alltid? Bevisa med algebra","mal":["MA-9-02.5"],"status":"planerad"},
+            {"id":"MA-9-02-10","typ":"ovning","titel":"Visa att …","mal":["MA-9-02.5"],"status":"planerad"},
+            {"id":"MA-9-02-11","typ":"ovning","titel":"Problemlösning med ekvationer","mal":["MA-9-02.5"],"status":"planerad"},
+            {"id":"MA-9-02-12","typ":"sammanfattning","titel":"Sammanfattning: algebra och ekvationer","mal":["MA-9-02.1","MA-9-02.2","MA-9-02.3","MA-9-02.4","MA-9-02.5"],"status":"planerad"},
+            {"id":"MA-9-02-13","typ":"diagnos","titel":"Diagnos: algebra och ekvationer","mal":["MA-9-02.1","MA-9-02.2","MA-9-02.3","MA-9-02.4","MA-9-02.5"],"status":"planerad"},
+            {"id":"MA-9-02-14","typ":"repetition","titel":"Repetition: algebra och ekvationer","mal":["MA-9-02.1","MA-9-02.2","MA-9-02.3","MA-9-02.4","MA-9-02.5"],"status":"planerad"},
+            {"id":"MA-9-02-15","typ":"utmaning","titel":"Utmaning: algebra och ekvationer","mal":["MA-9-02.1","MA-9-02.2","MA-9-02.3","MA-9-02.4","MA-9-02.5"],"status":"planerad"}
+          ] },
+        { "id": "MA-9-03", "titel": "Räta linjen och funktioner", "termin": "ht", "veckor": 5,
+          "laroplan": ["MA.7-9.5.4","MA.7-9.5.5","MA.7-9.2.1","MA.7-9.6.3"], "forkunskaper": ["MA-8-07","MA-9-02"],
+          "mal": [
+            {"id":"MA-9-03.1","text":"Jag kan bestämma k och m ur en graf och skriva linjens ekvation."},
+            {"id":"MA-9-03.2","text":"Jag kan beräkna k ur två punkter och förklara k som förändringstakt."},
+            {"id":"MA-9-03.3","text":"Jag kan rita en linje direkt ur ekvationen y = kx + m."},
+            {"id":"MA-9-03.4","text":"Jag kan avgöra om en punkt ligger på en linje och om två linjer är parallella."},
+            {"id":"MA-9-03.5","text":"Jag kan använda linjära funktioner som modell och känna igen samband som inte är linjära."}
+          ],
+          "missuppfattningar": [
+            "k är steget i x delat med steget i y.",
+            "Linjen y = 2x + 3 går genom punkten (2, 3).",
+            "Ett negativt k betyder att y-värdena är negativa.",
+            "Alla samband blir räta linjer."
+          ],
+          "blad": [
+            {"id":"MA-9-03-01","typ":"teori","titel":"k och m: lutning och start","mal":["MA-9-03.1"],"status":"planerad"},
+            {"id":"MA-9-03-02","typ":"ovning","titel":"Läs av linjens ekvation","mal":["MA-9-03.1"],"status":"planerad"},
+            {"id":"MA-9-03-03","typ":"teori","titel":"Räkna ut k ur två punkter","mal":["MA-9-03.2"],"status":"planerad"},
+            {"id":"MA-9-03-04","typ":"ovning","titel":"Förändringstakt","mal":["MA-9-03.2"],"status":"planerad"},
+            {"id":"MA-9-03-05","typ":"teori","titel":"Rita linjen utan värdetabell","mal":["MA-9-03.3"],"status":"planerad"},
+            {"id":"MA-9-03-06","typ":"ovning","titel":"Rita räta linjer","mal":["MA-9-03.3"],"status":"planerad"},
+            {"id":"MA-9-03-07","typ":"teori","titel":"Ligger punkten på linjen? Parallella linjer","mal":["MA-9-03.4"],"status":"planerad"},
+            {"id":"MA-9-03-08","typ":"ovning","titel":"Punkter och parallella linjer","mal":["MA-9-03.4"],"status":"planerad"},
+            {"id":"MA-9-03-09","typ":"teori","titel":"Linjära modeller","mal":["MA-9-03.5"],"status":"planerad"},
+            {"id":"MA-9-03-10","typ":"ovning","titel":"Abonnemang, taxi och hyrcyklar","mal":["MA-9-03.5"],"status":"planerad"},
+            {"id":"MA-9-03-11","typ":"teori","titel":"Kurvor som inte är räta","mal":["MA-9-03.5"],"status":"planerad"},
+            {"id":"MA-9-03-12","typ":"ovning","titel":"Linjär eller inte?","mal":["MA-9-03.5"],"status":"planerad"},
+            {"id":"MA-9-03-13","typ":"sammanfattning","titel":"Sammanfattning: räta linjen och funktioner","mal":["MA-9-03.1","MA-9-03.2","MA-9-03.3","MA-9-03.4","MA-9-03.5"],"status":"planerad"},
+            {"id":"MA-9-03-14","typ":"diagnos","titel":"Diagnos: räta linjen och funktioner","mal":["MA-9-03.1","MA-9-03.2","MA-9-03.3","MA-9-03.4","MA-9-03.5"],"status":"planerad"},
+            {"id":"MA-9-03-15","typ":"repetition","titel":"Repetition: räta linjen och funktioner","mal":["MA-9-03.1","MA-9-03.2","MA-9-03.3","MA-9-03.4","MA-9-03.5"],"status":"planerad"},
+            {"id":"MA-9-03-16","typ":"utmaning","titel":"Utmaning: när möts linjerna?","mal":["MA-9-03.1","MA-9-03.2","MA-9-03.3","MA-9-03.4","MA-9-03.5"],"status":"planerad"}
+          ] },
+        { "id": "MA-9-04", "titel": "Pythagoras sats och geometriska bevis", "termin": "ht", "veckor": 4,
+          "laroplan": ["MA.7-9.3.3","MA.7-9.3.1"], "forkunskaper": ["MA-8-01","MA-7-05","MA-9-02"],
+          "mal": [
+            {"id":"MA-9-04.1","text":"Jag kan beräkna hypotenusan i en rätvinklig triangel med Pythagoras sats."},
+            {"id":"MA-9-04.2","text":"Jag kan beräkna en katet med Pythagoras sats."},
+            {"id":"MA-9-04.3","text":"Jag kan förklara ett bevis för Pythagoras sats och avgöra om en triangel är rätvinklig."},
+            {"id":"MA-9-04.4","text":"Jag kan använda vinkelsatser, till exempel yttervinkelsatsen, och argumentera för att de gäller."}
+          ],
+          "missuppfattningar": [
+            "Pythagoras sats gäller i alla trianglar.",
+            "Hypotenusan är a + b.",
+            "Den längsta sidan kan vara en katet.",
+            "Att mäta i en figur är ett bevis."
+          ],
+          "blad": [
+            {"id":"MA-9-04-01","typ":"laboration","titel":"Kvadraterna på sidorna: ett pussel","mal":["MA-9-04.3"],"status":"planerad"},
+            {"id":"MA-9-04-02","typ":"teori","titel":"Pythagoras sats","mal":["MA-9-04.1"],"status":"planerad"},
+            {"id":"MA-9-04-03","typ":"ovning","titel":"Beräkna hypotenusan","mal":["MA-9-04.1"],"status":"planerad"},
+            {"id":"MA-9-04-04","typ":"teori","titel":"Beräkna en katet","mal":["MA-9-04.2"],"status":"planerad"},
+            {"id":"MA-9-04-05","typ":"ovning","titel":"Hitta kateten","mal":["MA-9-04.2"],"status":"planerad"},
+            {"id":"MA-9-04-06","typ":"teori","titel":"Varför stämmer satsen? Ett bevis","mal":["MA-9-04.3"],"status":"planerad"},
+            {"id":"MA-9-04-07","typ":"ovning","titel":"Rätvinklig eller inte?","mal":["MA-9-04.3"],"status":"planerad"},
+            {"id":"MA-9-04-08","typ":"ovning","titel":"Pythagoras i verkligheten: stegar, skärmar och avstånd","mal":["MA-9-04.1","MA-9-04.2"],"status":"planerad"},
+            {"id":"MA-9-04-09","typ":"teori","titel":"Yttervinkelsatsen och andra vinkelsatser","mal":["MA-9-04.4"],"status":"planerad"},
+            {"id":"MA-9-04-10","typ":"ovning","titel":"Argumentera med vinklar","mal":["MA-9-04.4"],"status":"planerad"},
+            {"id":"MA-9-04-11","typ":"sammanfattning","titel":"Sammanfattning: Pythagoras sats","mal":["MA-9-04.1","MA-9-04.2","MA-9-04.3","MA-9-04.4"],"status":"planerad"},
+            {"id":"MA-9-04-12","typ":"diagnos","titel":"Diagnos: Pythagoras sats","mal":["MA-9-04.1","MA-9-04.2","MA-9-04.3","MA-9-04.4"],"status":"planerad"},
+            {"id":"MA-9-04-13","typ":"repetition","titel":"Repetition: Pythagoras sats","mal":["MA-9-04.1","MA-9-04.2","MA-9-04.3","MA-9-04.4"],"status":"planerad"},
+            {"id":"MA-9-04-14","typ":"utmaning","titel":"Utmaning: Pythagoras sats","mal":["MA-9-04.1","MA-9-04.2","MA-9-04.3","MA-9-04.4"],"status":"planerad"}
+          ] },
+        { "id": "MA-9-05", "titel": "Volym och skala i tre dimensioner", "termin": "vt", "veckor": 4,
+          "laroplan": ["MA.7-9.3.1","MA.7-9.3.2","MA.7-9.3.4","MA.7-9.3.5","MA.7-9.5.1"], "forkunskaper": ["MA-8-05","MA-8-06","MA-9-04"],
+          "mal": [
+            {"id":"MA-9-05.1","text":"Jag kan beräkna volymen av pyramider, koner och klot."},
+            {"id":"MA-9-05.2","text":"Jag kan beräkna begränsningsarean av cylindrar och klot."},
+            {"id":"MA-9-05.3","text":"Jag kan använda längdskala, areaskala och volymskala."},
+            {"id":"MA-9-05.4","text":"Jag kan lösa problem med likformighet och kongruens."}
+          ],
+          "missuppfattningar": [
+            "En pyramid har halva volymen av ett prisma med samma bas och höjd.",
+            "Dubbelt så lång betyder dubbelt så stor volym.",
+            "I skala 1:10 är arean en tiondel."
+          ],
+          "blad": [
+            {"id":"MA-9-05-01","typ":"laboration","titel":"Tre pyramider fyller ett prisma","mal":["MA-9-05.1"],"status":"planerad"},
+            {"id":"MA-9-05-02","typ":"teori","titel":"Pyramid och kon: en tredjedel","mal":["MA-9-05.1"],"status":"planerad"},
+            {"id":"MA-9-05-03","typ":"ovning","titel":"Spetsiga kroppar","mal":["MA-9-05.1"],"status":"planerad"},
+            {"id":"MA-9-05-04","typ":"teori","titel":"Klotet","mal":["MA-9-05.1","MA-9-05.2"],"status":"planerad"},
+            {"id":"MA-9-05-05","typ":"ovning","titel":"Klot och cylindrar","mal":["MA-9-05.1","MA-9-05.2"],"status":"planerad"},
+            {"id":"MA-9-05-06","typ":"laboration","titel":"Dubbla kuben","mal":["MA-9-05.3"],"status":"planerad"},
+            {"id":"MA-9-05-07","typ":"teori","titel":"Längdskala, areaskala och volymskala","mal":["MA-9-05.3"],"status":"planerad"},
+            {"id":"MA-9-05-08","typ":"ovning","titel":"Skala i två och tre dimensioner","mal":["MA-9-05.3"],"status":"planerad"},
+            {"id":"MA-9-05-09","typ":"teori","titel":"Likformighet löser problem","mal":["MA-9-05.4"],"status":"planerad"},
+            {"id":"MA-9-05-10","typ":"ovning","titel":"Likformighet och kongruens","mal":["MA-9-05.4"],"status":"planerad"},
+            {"id":"MA-9-05-11","typ":"sammanfattning","titel":"Sammanfattning: volym och skala","mal":["MA-9-05.1","MA-9-05.2","MA-9-05.3","MA-9-05.4"],"status":"planerad"},
+            {"id":"MA-9-05-12","typ":"diagnos","titel":"Diagnos: volym och skala","mal":["MA-9-05.1","MA-9-05.2","MA-9-05.3","MA-9-05.4"],"status":"planerad"},
+            {"id":"MA-9-05-13","typ":"repetition","titel":"Repetition: volym och skala","mal":["MA-9-05.1","MA-9-05.2","MA-9-05.3","MA-9-05.4"],"status":"planerad"},
+            {"id":"MA-9-05-14","typ":"utmaning","titel":"Utmaning: volym och skala","mal":["MA-9-05.1","MA-9-05.2","MA-9-05.3","MA-9-05.4"],"status":"planerad"}
+          ] },
+        { "id": "MA-9-06", "titel": "Upprepad procentuell förändring", "termin": "vt", "veckor": 3,
+          "laroplan": ["MA.7-9.5.3","MA.7-9.5.5"], "forkunskaper": ["MA-8-04","MA-9-01"],
+          "mal": [
+            {"id":"MA-9-06.1","text":"Jag kan beräkna upprepad förändring med förändringsfaktor och potenser."},
+            {"id":"MA-9-06.2","text":"Jag kan jämföra linjär och exponentiell tillväxt i tabell och graf."},
+            {"id":"MA-9-06.3","text":"Jag kan beräkna den totala förändringen när flera förändringar följer på varandra."},
+            {"id":"MA-9-06.4","text":"Jag kan använda promille och ppm."}
+          ],
+          "missuppfattningar": [
+            "10 % ökning per år i tre år är 30 % ökning.",
+            "Exponentiell betyder bara \"väldigt snabbt\".",
+            "En promille är en tusendels procent."
+          ],
+          "blad": [
+            {"id":"MA-9-06-01","typ":"teori","titel":"Ränta på ränta","mal":["MA-9-06.1"],"status":"planerad"},
+            {"id":"MA-9-06-02","typ":"ovning","titel":"Upprepad förändring","mal":["MA-9-06.1"],"status":"planerad"},
+            {"id":"MA-9-06-03","typ":"laboration","titel":"Riskornen på schackbrädet","mal":["MA-9-06.2"],"status":"planerad"},
+            {"id":"MA-9-06-04","typ":"teori","titel":"Rak väg eller raket? Linjär och exponentiell tillväxt","mal":["MA-9-06.2"],"status":"planerad"},
+            {"id":"MA-9-06-05","typ":"ovning","titel":"Jämför tillväxt","mal":["MA-9-06.2"],"status":"planerad"},
+            {"id":"MA-9-06-06","typ":"teori","titel":"Flera förändringar efter varandra","mal":["MA-9-06.3"],"status":"planerad"},
+            {"id":"MA-9-06-07","typ":"ovning","titel":"Total förändringsfaktor","mal":["MA-9-06.3"],"status":"planerad"},
+            {"id":"MA-9-06-08","typ":"teori","titel":"Promille och ppm","mal":["MA-9-06.4"],"status":"planerad"},
+            {"id":"MA-9-06-09","typ":"ovning","titel":"Små andelar","mal":["MA-9-06.4"],"status":"planerad"},
+            {"id":"MA-9-06-10","typ":"sammanfattning","titel":"Sammanfattning: upprepad förändring","mal":["MA-9-06.1","MA-9-06.2","MA-9-06.3","MA-9-06.4"],"status":"planerad"},
+            {"id":"MA-9-06-11","typ":"diagnos","titel":"Diagnos: upprepad förändring","mal":["MA-9-06.1","MA-9-06.2","MA-9-06.3","MA-9-06.4"],"status":"planerad"},
+            {"id":"MA-9-06-12","typ":"repetition","titel":"Repetition: upprepad förändring","mal":["MA-9-06.1","MA-9-06.2","MA-9-06.3","MA-9-06.4"],"status":"planerad"},
+            {"id":"MA-9-06-13","typ":"utmaning","titel":"Utmaning: upprepad förändring","mal":["MA-9-06.1","MA-9-06.2","MA-9-06.3","MA-9-06.4"],"status":"planerad"}
+          ] },
+        { "id": "MA-9-07", "titel": "Sannolikhet, kombinatorik och risk", "termin": "vt", "veckor": 3,
+          "laroplan": ["MA.7-9.4.1","MA.7-9.4.2"], "forkunskaper": ["MA-8-08"],
+          "mal": [
+            {"id":"MA-9-07.1","text":"Jag kan beräkna sannolikheten vid dragning utan återläggning."},
+            {"id":"MA-9-07.2","text":"Jag kan beräkna sannolikheten för \"minst en\" med komplementhändelsen."},
+            {"id":"MA-9-07.3","text":"Jag kan räkna antalet ordningar och antalet urval i enkla fall."},
+            {"id":"MA-9-07.4","text":"Jag kan tolka risker som anges i statistik och skilja på absolut och relativ risk."}
+          ],
+          "missuppfattningar": [
+            "Sannolikheten är densamma i andra dragningen, också när man inte lägger tillbaka.",
+            "Minst en sexa på två kast är 2/6.",
+            "\"Dubbelt så stor risk\" betyder att risken är stor."
+          ],
+          "blad": [
+            {"id":"MA-9-07-01","typ":"teori","titel":"Utan återläggning: när chansen ändras","mal":["MA-9-07.1"],"status":"planerad"},
+            {"id":"MA-9-07-02","typ":"ovning","titel":"Dra utan att lägga tillbaka","mal":["MA-9-07.1"],"status":"planerad"},
+            {"id":"MA-9-07-03","typ":"teori","titel":"Minst en","mal":["MA-9-07.2"],"status":"planerad"},
+            {"id":"MA-9-07-04","typ":"ovning","titel":"Minst en gång","mal":["MA-9-07.2"],"status":"planerad"},
+            {"id":"MA-9-07-05","typ":"laboration","titel":"Samma nummer två gånger? En simulering","mal":["MA-9-07.2","MA-9-07.4"],"status":"planerad"},
+            {"id":"MA-9-07-06","typ":"teori","titel":"Ordningar och urval","mal":["MA-9-07.3"],"status":"planerad"},
+            {"id":"MA-9-07-07","typ":"ovning","titel":"Hur många sätt?","mal":["MA-9-07.3"],"status":"planerad"},
+            {"id":"MA-9-07-08","typ":"teori","titel":"Risk: absolut och relativ","mal":["MA-9-07.4"],"status":"planerad"},
+            {"id":"MA-9-07-09","typ":"ovning","titel":"Tolka risker","mal":["MA-9-07.4"],"status":"planerad"},
+            {"id":"MA-9-07-10","typ":"sammanfattning","titel":"Sammanfattning: sannolikhet, kombinatorik och risk","mal":["MA-9-07.1","MA-9-07.2","MA-9-07.3","MA-9-07.4"],"status":"planerad"},
+            {"id":"MA-9-07-11","typ":"diagnos","titel":"Diagnos: sannolikhet, kombinatorik och risk","mal":["MA-9-07.1","MA-9-07.2","MA-9-07.3","MA-9-07.4"],"status":"planerad"},
+            {"id":"MA-9-07-12","typ":"repetition","titel":"Repetition: sannolikhet, kombinatorik och risk","mal":["MA-9-07.1","MA-9-07.2","MA-9-07.3","MA-9-07.4"],"status":"planerad"},
+            {"id":"MA-9-07-13","typ":"utmaning","titel":"Utmaning: sannolikhet, kombinatorik och risk","mal":["MA-9-07.1","MA-9-07.2","MA-9-07.3","MA-9-07.4"],"status":"planerad"}
+          ] },
+        { "id": "MA-9-08", "titel": "Statistik: spridning och granskning", "termin": "vt", "veckor": 3,
+          "laroplan": ["MA.7-9.4.3","MA.7-9.4.4"], "forkunskaper": ["MA-8-09"],
+          "mal": [
+            {"id":"MA-9-08.1","text":"Jag kan bestämma kvartiler och kvartilavstånd och rita ett lådagram."},
+            {"id":"MA-9-08.2","text":"Jag kan jämföra två material med lägesmått och spridningsmått."},
+            {"id":"MA-9-08.3","text":"Jag kan granska en undersökning: urval, bortfall och skillnaden mellan samband och orsak."},
+            {"id":"MA-9-08.4","text":"Jag kan planera, genomföra och redovisa en egen statistisk undersökning."}
+          ],
+          "missuppfattningar": [
+            "Lådan i ett lådagram är längre där det finns fler värden.",
+            "Om två saker ökar samtidigt orsakar den ena den andra.",
+            "Bortfallet spelar ingen roll om många har svarat."
+          ],
+          "blad": [
+            {"id":"MA-9-08-01","typ":"teori","titel":"Kvartiler och lådagram","mal":["MA-9-08.1"],"status":"planerad"},
+            {"id":"MA-9-08-02","typ":"ovning","titel":"Rita och läs lådagram","mal":["MA-9-08.1"],"status":"planerad"},
+            {"id":"MA-9-08-03","typ":"teori","titel":"Jämför fördelningar","mal":["MA-9-08.2"],"status":"planerad"},
+            {"id":"MA-9-08-04","typ":"ovning","titel":"Vilken grupp är jämnast?","mal":["MA-9-08.2"],"status":"planerad"},
+            {"id":"MA-9-08-05","typ":"teori","titel":"Samband är inte orsak","mal":["MA-9-08.3"],"status":"planerad"},
+            {"id":"MA-9-08-06","typ":"ovning","titel":"Granska statistiken","mal":["MA-9-08.3"],"status":"planerad"},
+            {"id":"MA-9-08-07","typ":"projekt","titel":"Egen undersökning: från fråga till rapport","mal":["MA-9-08.4"],"status":"planerad"},
+            {"id":"MA-9-08-08","typ":"sammanfattning","titel":"Sammanfattning: statistik","mal":["MA-9-08.1","MA-9-08.2","MA-9-08.3","MA-9-08.4"],"status":"planerad"},
+            {"id":"MA-9-08-09","typ":"diagnos","titel":"Diagnos: statistik","mal":["MA-9-08.1","MA-9-08.2","MA-9-08.3","MA-9-08.4"],"status":"planerad"},
+            {"id":"MA-9-08-10","typ":"repetition","titel":"Repetition: statistik","mal":["MA-9-08.1","MA-9-08.2","MA-9-08.3","MA-9-08.4"],"status":"planerad"},
+            {"id":"MA-9-08-11","typ":"utmaning","titel":"Utmaning: statistik","mal":["MA-9-08.1","MA-9-08.2","MA-9-08.3","MA-9-08.4"],"status":"planerad"}
+          ] },
+        { "id": "MA-9-09", "titel": "Talföljder och algoritmer", "termin": "vt", "veckor": 2,
+          "laroplan": ["MA.7-9.2.4","MA.7-9.2.5"], "forkunskaper": ["MA-8-10","MA-9-03"],
+          "mal": [
+            {"id":"MA-9-09.1","text":"Jag kan beskriva aritmetiska och geometriska talföljder med en formel."},
+            {"id":"MA-9-09.2","text":"Jag kan skriva en algoritm som löser ett matematiskt problem genom att pröva systematiskt."},
+            {"id":"MA-9-09.3","text":"Jag kan testa, felsöka och göra en algoritm effektivare."}
+          ],
+          "missuppfattningar": [
+            "Alla talföljder ökar med lika mycket varje gång.",
+            "Ett program som fungerar går inte att göra bättre."
+          ],
+          "blad": [
+            {"id":"MA-9-09-01","typ":"teori","titel":"Talföljder med formel","mal":["MA-9-09.1"],"status":"planerad"},
+            {"id":"MA-9-09-02","typ":"ovning","titel":"Aritmetisk eller geometrisk?","mal":["MA-9-09.1"],"status":"planerad"},
+            {"id":"MA-9-09-03","typ":"teori","titel":"Algoritmer som söker svaret","mal":["MA-9-09.2"],"status":"planerad"},
+            {"id":"MA-9-09-04","typ":"ovning","titel":"Pröva med program","mal":["MA-9-09.2"],"status":"planerad"},
+            {"id":"MA-9-09-05","typ":"teori","titel":"Snabbare! Förbättra algoritmen","mal":["MA-9-09.3"],"status":"planerad"},
+            {"id":"MA-9-09-06","typ":"ovning","titel":"Testa och förbättra","mal":["MA-9-09.3"],"status":"planerad"},
+            {"id":"MA-9-09-07","typ":"sammanfattning","titel":"Sammanfattning: talföljder och algoritmer","mal":["MA-9-09.1","MA-9-09.2","MA-9-09.3"],"status":"planerad"},
+            {"id":"MA-9-09-08","typ":"diagnos","titel":"Diagnos: talföljder och algoritmer","mal":["MA-9-09.1","MA-9-09.2","MA-9-09.3"],"status":"planerad"},
+            {"id":"MA-9-09-09","typ":"repetition","titel":"Repetition: talföljder och algoritmer","mal":["MA-9-09.1","MA-9-09.2","MA-9-09.3"],"status":"planerad"},
+            {"id":"MA-9-09-10","typ":"utmaning","titel":"Utmaning: talföljder och algoritmer","mal":["MA-9-09.1","MA-9-09.2","MA-9-09.3"],"status":"planerad"}
+          ] },
+        { "id": "MA-9-10", "titel": "Slutspurten: problemlösning, resonemang och repetition", "termin": "vt", "veckor": 3,
+          "laroplan": ["MA.7-9.6.1","MA.7-9.6.2","MA.7-9.6.3","MA.7-9.1.5","MA.7-9.1.6"], "forkunskaper": ["MA-8-11","MA-9-03"],
+          "mal": [
+            {"id":"MA-9-10.1","text":"Jag kan lösa problem i flera steg och redovisa lösningen tydligt."},
+            {"id":"MA-9-10.2","text":"Jag kan formulera en enkel matematisk modell och värdera hur väl den passar."},
+            {"id":"MA-9-10.3","text":"Jag kan föra ett resonemang: framföra och bemöta påståenden med matematiska argument."},
+            {"id":"MA-9-10.4","text":"Jag vet vad som bedöms i slutet av åk 9 och har repeterat de fem kunskapsområdena."}
+          ],
+          "missuppfattningar": [
+            "Ett rätt svar ger alltid full poäng, också utan redovisning.",
+            "Ett exempel räcker för att visa att något alltid gäller.",
+            "En svår uppgift är en uppgift med svåra tal."
+          ],
+          "blad": [
+            {"id":"MA-9-10-01","typ":"teori","titel":"Så bedöms en lösning: E, C och A","mal":["MA-9-10.1","MA-9-10.4"],"status":"planerad"},
+            {"id":"MA-9-10-02","typ":"ovning","titel":"En uppgift – tre nivåer","mal":["MA-9-10.1"],"status":"planerad"},
+            {"id":"MA-9-10-03","typ":"teori","titel":"Från verklighet till modell","mal":["MA-9-10.2"],"status":"planerad"},
+            {"id":"MA-9-10-04","typ":"ovning","titel":"Modellera och värdera","mal":["MA-9-10.2"],"status":"planerad"},
+            {"id":"MA-9-10-05","typ":"teori","titel":"Alltid, ibland eller aldrig?","mal":["MA-9-10.3"],"status":"planerad"},
+            {"id":"MA-9-10-06","typ":"ovning","titel":"Resonera och bemöt","mal":["MA-9-10.3"],"status":"planerad"},
+            {"id":"MA-9-10-07","typ":"ovning","titel":"Repetition: tal","mal":["MA-9-10.4"],"status":"planerad"},
+            {"id":"MA-9-10-08","typ":"ovning","titel":"Repetition: algebra","mal":["MA-9-10.4"],"status":"planerad"},
+            {"id":"MA-9-10-09","typ":"ovning","titel":"Repetition: geometri","mal":["MA-9-10.4"],"status":"planerad"},
+            {"id":"MA-9-10-10","typ":"ovning","titel":"Repetition: sannolikhet och statistik","mal":["MA-9-10.4"],"status":"planerad"},
+            {"id":"MA-9-10-11","typ":"ovning","titel":"Repetition: samband och förändring","mal":["MA-9-10.4"],"status":"planerad"},
+            {"id":"MA-9-10-12","typ":"sammanfattning","titel":"Sammanfattning: hela högstadiets matematik","mal":["MA-9-10.1","MA-9-10.2","MA-9-10.3","MA-9-10.4"],"status":"planerad"},
+            {"id":"MA-9-10-13","typ":"diagnos","titel":"Diagnos: är du redo?","mal":["MA-9-10.1","MA-9-10.2","MA-9-10.3","MA-9-10.4"],"status":"planerad"},
+            {"id":"MA-9-10-14","typ":"repetition","titel":"Repetition: det diagnosen visade","mal":["MA-9-10.1","MA-9-10.2","MA-9-10.3","MA-9-10.4"],"status":"planerad"},
+            {"id":"MA-9-10-15","typ":"utmaning","titel":"Utmaning: problem för den som vill längre","mal":["MA-9-10.1","MA-9-10.2","MA-9-10.3","MA-9-10.4"],"status":"planerad"}
+          ] }
+      ] }
+  ]
+}
