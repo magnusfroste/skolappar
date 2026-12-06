@@ -67,18 +67,18 @@
       "Barn förr hade aldrig roligt."
      ],
      "blad": [
-      { "id": "HI-1-02-01", "typ": "las", "titel": "Ingrids skolväg", "mal": ["HI-1-02.1"], "status": "planerad" },
-      { "id": "HI-1-02-02", "typ": "teori", "titel": "Skolan förr och nu", "mal": ["HI-1-02.1"], "status": "planerad" },
-      { "id": "HI-1-02-03", "typ": "ovning", "titel": "Förr eller nu?", "mal": ["HI-1-02.1"], "status": "planerad" },
-      { "id": "HI-1-02-04", "typ": "teori", "titel": "Gamla saker berättar", "mal": ["HI-1-02.2"], "status": "planerad" },
-      { "id": "HI-1-02-05", "typ": "ovning", "titel": "Vad är det för sak?", "mal": ["HI-1-02.2"], "status": "planerad" },
-      { "id": "HI-1-02-06", "typ": "teori", "titel": "Fråga någon som var med", "mal": ["HI-1-02.3"], "status": "planerad" },
-      { "id": "HI-1-02-07", "typ": "skriv", "titel": "Mina frågor om förr", "mal": ["HI-1-02.3"], "status": "planerad" },
-      { "id": "HI-1-02-08", "typ": "ovning", "titel": "Bra frågor om förr", "mal": ["HI-1-02.3"], "status": "planerad" },
-      { "id": "HI-1-02-09", "typ": "sammanfattning", "titel": "Sammanfattning: När farmor var liten", "mal": ["HI-1-02.1", "HI-1-02.2", "HI-1-02.3"], "status": "planerad" },
-      { "id": "HI-1-02-10", "typ": "diagnos", "titel": "Diagnos: När farmor var liten", "mal": ["HI-1-02.1", "HI-1-02.2", "HI-1-02.3"], "status": "planerad" },
-      { "id": "HI-1-02-11", "typ": "repetition", "titel": "En gång till: förr och nu", "mal": ["HI-1-02.1", "HI-1-02.2", "HI-1-02.3"], "status": "planerad" },
-      { "id": "HI-1-02-12", "typ": "utmaning", "titel": "Utmaning: Museet i en skokartong", "mal": ["HI-1-02.1", "HI-1-02.2", "HI-1-02.3"], "status": "planerad" }
+      { "id": "HI-1-02-01", "typ": "las", "titel": "Ingrids skolväg", "mal": ["HI-1-02.1"], "status": "utkast" },
+      { "id": "HI-1-02-02", "typ": "teori", "titel": "Skolan förr och nu", "mal": ["HI-1-02.1"], "status": "utkast" },
+      { "id": "HI-1-02-03", "typ": "ovning", "titel": "Förr eller nu?", "mal": ["HI-1-02.1"], "status": "utkast" },
+      { "id": "HI-1-02-04", "typ": "teori", "titel": "Gamla saker berättar", "mal": ["HI-1-02.2"], "status": "utkast" },
+      { "id": "HI-1-02-05", "typ": "ovning", "titel": "Vad är det för sak?", "mal": ["HI-1-02.2"], "status": "utkast" },
+      { "id": "HI-1-02-06", "typ": "teori", "titel": "Fråga någon som var med", "mal": ["HI-1-02.3"], "status": "utkast" },
+      { "id": "HI-1-02-07", "typ": "skriv", "titel": "Mina frågor om förr", "mal": ["HI-1-02.3"], "status": "utkast" },
+      { "id": "HI-1-02-08", "typ": "ovning", "titel": "Bra frågor om förr", "mal": ["HI-1-02.3"], "status": "utkast" },
+      { "id": "HI-1-02-09", "typ": "sammanfattning", "titel": "Sammanfattning: När farmor var liten", "mal": ["HI-1-02.1", "HI-1-02.2", "HI-1-02.3"], "status": "utkast" },
+      { "id": "HI-1-02-10", "typ": "diagnos", "titel": "Diagnos: När farmor var liten", "mal": ["HI-1-02.1", "HI-1-02.2", "HI-1-02.3"], "status": "utkast" },
+      { "id": "HI-1-02-11", "typ": "repetition", "titel": "En gång till: förr och nu", "mal": ["HI-1-02.1", "HI-1-02.2", "HI-1-02.3"], "status": "utkast" },
+      { "id": "HI-1-02-12", "typ": "utmaning", "titel": "Utmaning: Museet i en skokartong", "mal": ["HI-1-02.1", "HI-1-02.2", "HI-1-02.3"], "status": "utkast" }
      ]
     }
    ]
