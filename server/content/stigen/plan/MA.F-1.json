@@ -1085,7 +1085,7 @@
               "mal": [
                 "MA-F-07.1"
               ],
-              "status": "planerad"
+              "status": "utkast"
             },
             {
               "id": "MA-F-07-02",
@@ -1094,7 +1094,7 @@
               "mal": [
                 "MA-F-07.1"
               ],
-              "status": "planerad"
+              "status": "utkast"
             },
             {
               "id": "MA-F-07-03",
@@ -1103,7 +1103,7 @@
               "mal": [
                 "MA-F-07.2"
               ],
-              "status": "planerad"
+              "status": "utkast"
             },
             {
               "id": "MA-F-07-04",
@@ -1112,7 +1112,7 @@
               "mal": [
                 "MA-F-07.2"
               ],
-              "status": "planerad"
+              "status": "utkast"
             },
             {
               "id": "MA-F-07-05",
@@ -1121,7 +1121,7 @@
               "mal": [
                 "MA-F-07.3"
               ],
-              "status": "planerad"
+              "status": "utkast"
             },
             {
               "id": "MA-F-07-06",
@@ -1130,7 +1130,7 @@
               "mal": [
                 "MA-F-07.3"
               ],
-              "status": "planerad"
+              "status": "utkast"
             },
             {
               "id": "MA-F-07-07",
@@ -1139,7 +1139,7 @@
               "mal": [
                 "MA-F-07.3"
               ],
-              "status": "planerad"
+              "status": "utkast"
             },
             {
               "id": "MA-F-07-08",
@@ -1149,7 +1149,7 @@
                 "MA-F-07.2",
                 "MA-F-07.3"
               ],
-              "status": "planerad"
+              "status": "utkast"
             },
             {
               "id": "MA-F-07-09",
@@ -1160,7 +1160,7 @@
                 "MA-F-07.2",
                 "MA-F-07.3"
               ],
-              "status": "planerad"
+              "status": "utkast"
             },
             {
               "id": "MA-F-07-10",
@@ -1171,7 +1171,7 @@
                 "MA-F-07.2",
                 "MA-F-07.3"
               ],
-              "status": "planerad"
+              "status": "utkast"
             },
             {
               "id": "MA-F-07-11",
@@ -1182,7 +1182,7 @@
                 "MA-F-07.2",
                 "MA-F-07.3"
               ],
-              "status": "planerad"
+              "status": "utkast"
             },
             {
               "id": "MA-F-07-12",
@@ -1193,7 +1193,7 @@
                 "MA-F-07.2",
                 "MA-F-07.3"
               ],
-              "status": "planerad"
+              "status": "utkast"
             }
           ]
         },
@@ -1239,7 +1239,7 @@
               "mal": [
                 "MA-F-08.1"
               ],
-              "status": "planerad"
+              "status": "utkast"
             },
             {
               "id": "MA-F-08-02",
@@ -1248,7 +1248,7 @@
               "mal": [
                 "MA-F-08.1"
               ],
-              "status": "planerad"
+              "status": "utkast"
             },
             {
               "id": "MA-F-08-03",
@@ -1257,7 +1257,7 @@
               "mal": [
                 "MA-F-08.2"
               ],
-              "status": "planerad"
+              "status": "utkast"
             },
             {
               "id": "MA-F-08-04",
@@ -1266,7 +1266,7 @@
               "mal": [
                 "MA-F-08.2"
               ],
-              "status": "planerad"
+              "status": "utkast"
             },
             {
               "id": "MA-F-08-05",
@@ -1275,7 +1275,7 @@
               "mal": [
                 "MA-F-08.2"
               ],
-              "status": "planerad"
+              "status": "utkast"
             },
             {
               "id": "MA-F-08-06",
@@ -1284,7 +1284,7 @@
               "mal": [
                 "MA-F-08.1"
               ],
-              "status": "planerad"
+              "status": "utkast"
             },
             {
               "id": "MA-F-08-07",
@@ -1293,7 +1293,7 @@
               "mal": [
                 "MA-F-08.1"
               ],
-              "status": "planerad"
+              "status": "utkast"
             },
             {
               "id": "MA-F-08-08",
@@ -1302,7 +1302,7 @@
               "mal": [
                 "MA-F-08.1"
               ],
-              "status": "planerad"
+              "status": "utkast"
             },
             {
               "id": "MA-F-08-09",
@@ -1311,7 +1311,7 @@
               "mal": [
                 "MA-F-08.1"
               ],
-              "status": "planerad"
+              "status": "utkast"
             },
             {
               "id": "MA-F-08-10",
@@ -1320,7 +1320,7 @@
               "mal": [
                 "MA-F-08.3"
               ],
-              "status": "planerad"
+              "status": "utkast"
             },
             {
               "id": "MA-F-08-11",
@@ -1329,7 +1329,7 @@
               "mal": [
                 "MA-F-08.3"
               ],
-              "status": "planerad"
+              "status": "utkast"
             },
             {
               "id": "MA-F-08-12",
@@ -1338,7 +1338,7 @@
               "mal": [
                 "MA-F-08.4"
               ],
-              "status": "planerad"
+              "status": "utkast"
             },
             {
               "id": "MA-F-08-13",
@@ -1347,7 +1347,7 @@
               "mal": [
                 "MA-F-08.4"
               ],
-              "status": "planerad"
+              "status": "utkast"
             },
             {
               "id": "MA-F-08-14",
@@ -1359,7 +1359,7 @@
                 "MA-F-08.3",
                 "MA-F-08.4"
               ],
-              "status": "planerad"
+              "status": "utkast"
             },
             {
               "id": "MA-F-08-15",
@@ -1371,7 +1371,7 @@
                 "MA-F-08.3",
                 "MA-F-08.4"
               ],
-              "status": "planerad"
+              "status": "utkast"
             },
             {
               "id": "MA-F-08-16",
@@ -1383,7 +1383,7 @@
                 "MA-F-08.3",
                 "MA-F-08.4"
               ],
-              "status": "planerad"
+              "status": "utkast"
             },
             {
               "id": "MA-F-08-17",
@@ -1395,7 +1395,7 @@
                 "MA-F-08.3",
                 "MA-F-08.4"
               ],
-              "status": "planerad"
+              "status": "utkast"
             }
           ]
         },
@@ -1437,7 +1437,7 @@
                 "MA-F-09.1",
                 "MA-F-09.2"
               ],
-              "status": "planerad"
+              "status": "utkast"
             },
             {
               "id": "MA-F-09-02",
@@ -1447,7 +1447,7 @@
                 "MA-F-09.1",
                 "MA-F-09.2"
               ],
-              "status": "planerad"
+              "status": "utkast"
             },
             {
               "id": "MA-F-09-03",
@@ -1457,7 +1457,7 @@
                 "MA-F-09.1",
                 "MA-F-09.2"
               ],
-              "status": "planerad"
+              "status": "utkast"
             },
             {
               "id": "MA-F-09-04",
@@ -1466,7 +1466,7 @@
               "mal": [
                 "MA-F-09.3"
               ],
-              "status": "planerad"
+              "status": "utkast"
             },
             {
               "id": "MA-F-09-05",
@@ -1475,7 +1475,7 @@
               "mal": [
                 "MA-F-09.3"
               ],
-              "status": "planerad"
+              "status": "utkast"
             },
             {
               "id": "MA-F-09-06",
@@ -1484,7 +1484,7 @@
               "mal": [
                 "MA-F-09.3"
               ],
-              "status": "planerad"
+              "status": "utkast"
             },
             {
               "id": "MA-F-09-07",
@@ -1495,7 +1495,7 @@
                 "MA-F-09.2",
                 "MA-F-09.3"
               ],
-              "status": "planerad"
+              "status": "utkast"
             },
             {
               "id": "MA-F-09-08",
@@ -1506,7 +1506,7 @@
                 "MA-F-09.2",
                 "MA-F-09.3"
               ],
-              "status": "planerad"
+              "status": "utkast"
             },
             {
               "id": "MA-F-09-09",
@@ -1517,7 +1517,7 @@
                 "MA-F-09.2",
                 "MA-F-09.3"
               ],
-              "status": "planerad"
+              "status": "utkast"
             },
             {
               "id": "MA-F-09-10",
@@ -1528,7 +1528,7 @@
                 "MA-F-09.2",
                 "MA-F-09.3"
               ],
-              "status": "planerad"
+              "status": "utkast"
             }
           ]
         }
@@ -2773,7 +2773,7 @@
               "mal": [
                 "MA-1-07.1"
               ],
-              "status": "planerad"
+              "status": "utkast"
             },
             {
               "id": "MA-1-07-02",
@@ -2782,7 +2782,7 @@
               "mal": [
                 "MA-1-07.1"
               ],
-              "status": "planerad"
+              "status": "utkast"
             },
             {
               "id": "MA-1-07-03",
@@ -2791,7 +2791,7 @@
               "mal": [
                 "MA-1-07.2"
               ],
-              "status": "planerad"
+              "status": "utkast"
             },
             {
               "id": "MA-1-07-04",
@@ -2800,7 +2800,7 @@
               "mal": [
                 "MA-1-07.2"
               ],
-              "status": "planerad"
+              "status": "utkast"
             },
             {
               "id": "MA-1-07-05",
@@ -2809,7 +2809,7 @@
               "mal": [
                 "MA-1-07.3"
               ],
-              "status": "planerad"
+              "status": "utkast"
             },
             {
               "id": "MA-1-07-06",
@@ -2818,7 +2818,7 @@
               "mal": [
                 "MA-1-07.3"
               ],
-              "status": "planerad"
+              "status": "utkast"
             },
             {
               "id": "MA-1-07-07",
@@ -2827,7 +2827,7 @@
               "mal": [
                 "MA-1-07.3"
               ],
-              "status": "planerad"
+              "status": "utkast"
             },
             {
               "id": "MA-1-07-08",
@@ -2836,7 +2836,7 @@
               "mal": [
                 "MA-1-07.5"
               ],
-              "status": "planerad"
+              "status": "utkast"
             },
             {
               "id": "MA-1-07-09",
@@ -2845,7 +2845,7 @@
               "mal": [
                 "MA-1-07.5"
               ],
-              "status": "planerad"
+              "status": "utkast"
             },
             {
               "id": "MA-1-07-10",
@@ -2854,7 +2854,7 @@
               "mal": [
                 "MA-1-07.4"
               ],
-              "status": "planerad"
+              "status": "utkast"
             },
             {
               "id": "MA-1-07-11",
@@ -2863,7 +2863,7 @@
               "mal": [
                 "MA-1-07.4"
               ],
-              "status": "planerad"
+              "status": "utkast"
             },
             {
               "id": "MA-1-07-12",
@@ -2873,7 +2873,7 @@
                 "MA-1-07.3",
                 "MA-1-07.4"
               ],
-              "status": "planerad"
+              "status": "utkast"
             },
             {
               "id": "MA-1-07-13",
@@ -2883,7 +2883,7 @@
                 "MA-1-07.2",
                 "MA-1-07.3"
               ],
-              "status": "planerad"
+              "status": "utkast"
             },
             {
               "id": "MA-1-07-14",
@@ -2893,7 +2893,7 @@
                 "MA-1-07.3",
                 "MA-1-07.4"
               ],
-              "status": "planerad"
+              "status": "utkast"
             },
             {
               "id": "MA-1-07-15",
@@ -2906,7 +2906,7 @@
                 "MA-1-07.4",
                 "MA-1-07.5"
               ],
-              "status": "planerad"
+              "status": "utkast"
             },
             {
               "id": "MA-1-07-16",
@@ -2919,7 +2919,7 @@
                 "MA-1-07.4",
                 "MA-1-07.5"
               ],
-              "status": "planerad"
+              "status": "utkast"
             },
             {
               "id": "MA-1-07-17",
@@ -2932,7 +2932,7 @@
                 "MA-1-07.4",
                 "MA-1-07.5"
               ],
-              "status": "planerad"
+              "status": "utkast"
             },
             {
               "id": "MA-1-07-18",
@@ -2945,7 +2945,7 @@
                 "MA-1-07.4",
                 "MA-1-07.5"
               ],
-              "status": "planerad"
+              "status": "utkast"
             }
           ]
         },
@@ -2990,7 +2990,7 @@
               "mal": [
                 "MA-1-08.1"
               ],
-              "status": "planerad"
+              "status": "utkast"
             },
             {
               "id": "MA-1-08-02",
@@ -3000,7 +3000,7 @@
                 "MA-1-08.1",
                 "MA-1-08.2"
               ],
-              "status": "planerad"
+              "status": "utkast"
             },
             {
               "id": "MA-1-08-03",
@@ -3009,7 +3009,7 @@
               "mal": [
                 "MA-1-08.1"
               ],
-              "status": "planerad"
+              "status": "utkast"
             },
             {
               "id": "MA-1-08-04",
@@ -3018,7 +3018,7 @@
               "mal": [
                 "MA-1-08.2"
               ],
-              "status": "planerad"
+              "status": "utkast"
             },
             {
               "id": "MA-1-08-05",
@@ -3027,7 +3027,7 @@
               "mal": [
                 "MA-1-08.2"
               ],
-              "status": "planerad"
+              "status": "utkast"
             },
             {
               "id": "MA-1-08-06",
@@ -3036,7 +3036,7 @@
               "mal": [
                 "MA-1-08.3"
               ],
-              "status": "planerad"
+              "status": "utkast"
             },
             {
               "id": "MA-1-08-07",
@@ -3045,7 +3045,7 @@
               "mal": [
                 "MA-1-08.3"
               ],
-              "status": "planerad"
+              "status": "utkast"
             },
             {
               "id": "MA-1-08-08",
@@ -3055,7 +3055,7 @@
                 "MA-1-08.1",
                 "MA-1-08.3"
               ],
-              "status": "planerad"
+              "status": "utkast"
             },
             {
               "id": "MA-1-08-09",
@@ -3066,7 +3066,7 @@
                 "MA-1-08.2",
                 "MA-1-08.3"
               ],
-              "status": "planerad"
+              "status": "utkast"
             },
             {
               "id": "MA-1-08-10",
@@ -3077,7 +3077,7 @@
                 "MA-1-08.2",
                 "MA-1-08.3"
               ],
-              "status": "planerad"
+              "status": "utkast"
             },
             {
               "id": "MA-1-08-11",
@@ -3088,7 +3088,7 @@
                 "MA-1-08.2",
                 "MA-1-08.3"
               ],
-              "status": "planerad"
+              "status": "utkast"
             },
             {
               "id": "MA-1-08-12",
@@ -3099,7 +3099,7 @@
                 "MA-1-08.2",
                 "MA-1-08.3"
               ],
-              "status": "planerad"
+              "status": "utkast"
             }
           ]
         },
