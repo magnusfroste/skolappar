@@ -112,18 +112,18 @@
       "Berättelserna i Bibeln är bara viktiga för kristna."
      ],
      "blad": [
-      { "id": "RE-2-01-01", "typ": "teori", "titel": "Bibeln – ett helt bibliotek", "mal": ["RE-2-01.1"], "status": "planerad" },
-      { "id": "RE-2-01-02", "typ": "ovning", "titel": "Två delar, många böcker", "mal": ["RE-2-01.1"], "status": "planerad" },
-      { "id": "RE-2-01-03", "typ": "las", "titel": "Skapelsen", "mal": ["RE-2-01.2"], "status": "planerad" },
-      { "id": "RE-2-01-04", "typ": "las", "titel": "Noa och arken", "mal": ["RE-2-01.2"], "status": "planerad" },
-      { "id": "RE-2-01-05", "typ": "ovning", "titel": "Återberätta med bilder", "mal": ["RE-2-01.2"], "status": "planerad" },
-      { "id": "RE-2-01-06", "typ": "las", "titel": "David och Goliat", "mal": ["RE-2-01.3"], "status": "planerad" },
-      { "id": "RE-2-01-07", "typ": "las", "titel": "Den barmhärtige samariern", "mal": ["RE-2-01.3"], "status": "planerad" },
-      { "id": "RE-2-01-08", "typ": "ovning", "titel": "Vad vill berättelsen säga?", "mal": ["RE-2-01.3"], "status": "planerad" },
-      { "id": "RE-2-01-09", "typ": "sammanfattning", "titel": "Sammanfattning: Berättelser ur Bibeln", "mal": ["RE-2-01.1", "RE-2-01.2", "RE-2-01.3"], "status": "planerad" },
-      { "id": "RE-2-01-10", "typ": "diagnos", "titel": "Diagnos: Berättelser ur Bibeln", "mal": ["RE-2-01.1", "RE-2-01.2", "RE-2-01.3"], "status": "planerad" },
-      { "id": "RE-2-01-11", "typ": "repetition", "titel": "En gång till: berättelser ur Bibeln", "mal": ["RE-2-01.1", "RE-2-01.2", "RE-2-01.3"], "status": "planerad" },
-      { "id": "RE-2-01-12", "typ": "utmaning", "titel": "Utmaning: Berättelsen i sex rutor", "mal": ["RE-2-01.1", "RE-2-01.2", "RE-2-01.3"], "status": "planerad" }
+      { "id": "RE-2-01-01", "typ": "teori", "titel": "Bibeln – ett helt bibliotek", "mal": ["RE-2-01.1"], "status": "utkast" },
+      { "id": "RE-2-01-02", "typ": "ovning", "titel": "Två delar, många böcker", "mal": ["RE-2-01.1"], "status": "utkast" },
+      { "id": "RE-2-01-03", "typ": "las", "titel": "Skapelsen", "mal": ["RE-2-01.2"], "status": "utkast" },
+      { "id": "RE-2-01-04", "typ": "las", "titel": "Noa och arken", "mal": ["RE-2-01.2"], "status": "utkast" },
+      { "id": "RE-2-01-05", "typ": "ovning", "titel": "Återberätta med bilder", "mal": ["RE-2-01.2"], "status": "utkast" },
+      { "id": "RE-2-01-06", "typ": "las", "titel": "David och Goliat", "mal": ["RE-2-01.3"], "status": "utkast" },
+      { "id": "RE-2-01-07", "typ": "las", "titel": "Den barmhärtige samariern", "mal": ["RE-2-01.3"], "status": "utkast" },
+      { "id": "RE-2-01-08", "typ": "ovning", "titel": "Vad vill berättelsen säga?", "mal": ["RE-2-01.3"], "status": "utkast" },
+      { "id": "RE-2-01-09", "typ": "sammanfattning", "titel": "Sammanfattning: Berättelser ur Bibeln", "mal": ["RE-2-01.1", "RE-2-01.2", "RE-2-01.3"], "status": "utkast" },
+      { "id": "RE-2-01-10", "typ": "diagnos", "titel": "Diagnos: Berättelser ur Bibeln", "mal": ["RE-2-01.1", "RE-2-01.2", "RE-2-01.3"], "status": "utkast" },
+      { "id": "RE-2-01-11", "typ": "repetition", "titel": "En gång till: berättelser ur Bibeln", "mal": ["RE-2-01.1", "RE-2-01.2", "RE-2-01.3"], "status": "utkast" },
+      { "id": "RE-2-01-12", "typ": "utmaning", "titel": "Utmaning: Berättelsen i sex rutor", "mal": ["RE-2-01.1", "RE-2-01.2", "RE-2-01.3"], "status": "utkast" }
      ]
     },
     {
