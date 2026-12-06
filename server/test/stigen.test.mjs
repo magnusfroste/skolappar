@@ -576,7 +576,7 @@ describe('Stigen: on the server', () => {
     assert.equal(booklet.status, 200);
     assert.match(booklet.text, /<meta name="robots" content="noindex, follow" \/>/);
     assert.doesNotMatch(booklet.text, /rel="canonical"/);
-    assert.doesNotMatch((await pub('GET', '/sitemap.xml')).text, /hafte/);
+    assert.doesNotMatch((await pub('GET', '/sitemap.xml')).text, /\/stigen\/[^<]*\/hafte/); // Bladverket's /bladverket/haften is a page of its own
     const planned = stigen.sheetIds({ written: false }).find((id) => !stigen.sheet(id));
     if (planned) {
       const r = await pub('GET', `/stigen/blad/${planned}`);

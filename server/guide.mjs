@@ -260,7 +260,7 @@ Exempel: Gentekniken (gentekniken.skolappar.org). Båda startmallarna har upplä
 - **Lång beskrivning** (valfri): hur appen fungerar, för vilken ålder, och vad i Lgr22 den tränar.
 - **Kategorier**: exakt ett ämne, en årskurs och en typ, gärna även enhet. Utan dem syns appen inte i filtren.
 - **Kortbild**: ${IMAGE_HINT.replace(/^Bild som visas på app-korten: /, '')}
-- **Källkod** (valfri, rekommenderas): lägg appens kod i ett publikt repo (GitHub, GitLab, Codeberg …) med en öppen licens, gärna MIT, och skicka länken som \`source_url\` med \`submit_app\`. Appens sida visar då "Öppen källkod" – föräldrar och lärare kan se vad appen gör.
+- **Källkod** (valfri, rekommenderas): lägg appens kod i ett publikt repo (GitHub, GitLab, Codeberg …) med en öppen licens, gärna MIT (startmallen har en färdig \`LICENSE\` – skriv år och ditt förnamn i den), och skicka länken som \`source_url\` med \`submit_app\`. Appens sida visar då "Öppen källkod" – föräldrar och lärare kan se vad appen gör.
 - Skaparen visas med **förnamn**. Skriv inte barnets fullständiga namn någonstans i appen eller beskrivningen.`,
   },
   {

@@ -1,4 +1,5 @@
-// The search line: "åk 3 matte procent nivå 1" -> grade 3, template procent, level 1.
+// The search line: "åk 3 matte procent nivå 1" -> grade 3, template procent, level 1;
+// "häfte bråk åk 4" -> a booklet (a whole work area), "… 8 blad" or "… tre veckor" its length.
 import { SHEET_TEMPLATES } from '../../../server/content/bladverket.mjs';
 import { THEMES } from './themes.ts';
 
@@ -8,6 +9,9 @@ export interface Query {
   template: string | null;
   theme: string | null;
   color: boolean | null;
+  /** a booklet is asked for ("häfte", "arbetsområde", "tre veckor") – and how many sheets, when it says */
+  booklet: boolean;
+  length: 4 | 6 | 8 | null;
   /** words that matched nothing (shown as "Hittade inget för …") */
   unknown: string[];
 }
@@ -23,7 +27,7 @@ const IGNORE = new Set(['matte', 'matematik', 'ma', 'åk', 'ak', 'årskurs', 'kl
 const lower = (s: string) => s.toLocaleLowerCase('sv');
 
 export function parseQuery(text: string): Query {
-  const q: Query = { grade: null, level: null, template: null, theme: null, color: null, unknown: [] };
+  const q: Query = { grade: null, level: null, template: null, theme: null, color: null, booklet: false, length: null, unknown: [] };
   let s = ` ${lower(text || '')} `.replace(/[,.;!?]/g, ' ');
 
   const take = (re: RegExp, fn: (m: RegExpExecArray) => void) => {
@@ -31,6 +35,11 @@ export function parseQuery(text: string): Query {
     if (m) { fn(m); s = s.replace(m[0], ' '); }
   };
   take(/(?:åk|ak|årskurs|klass|år)\s*([1-9])\b/, (m) => { q.grade = Number(m[1]); });
+  // a booklet: the word itself, a number of sheets or a number of weeks (two sheets a week)
+  const WEEKS: Record<string, 4 | 6 | 8> = { 1: 4, 2: 4, 3: 6, 4: 8, en: 4, två: 4, tre: 6, fyra: 8, ett: 4, par: 4 };
+  take(/\s([1-4]|en|ett|två|tre|fyra|par)\s+veckor?(?=\s)/, (m) => { q.booklet = true; q.length = WEEKS[m[1]]; });
+  take(/\s(4|6|8|fyra|sex|åtta)\s+blad(?=\s)/, (m) => { q.length = ({ 4: 4, 6: 6, 8: 8, fyra: 4, sex: 6, åtta: 8 } as Record<string, 4 | 6 | 8>)[m[1]]; q.booklet = true; });
+  take(/\s(?:häften?|häftet|arbetshäften?|arbetsområden?|arbetsområdet|kapitel|kapitlet|planering)(?=\s)/, () => { q.booklet = true; });
   take(/(?:nivå|niva|level)\s*([1-3])\b/, (m) => { q.level = Number(m[1]) as 1 | 2 | 3; });
   take(/\b([1-3])\s*stjärn\w*/, (m) => { q.level = Number(m[1]) as 1 | 2 | 3; });
   take(/★{1,3}/, (m) => { q.level = m[0].length as 1 | 2 | 3; });
