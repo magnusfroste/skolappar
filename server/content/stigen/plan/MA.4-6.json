@@ -1133,19 +1133,19 @@
           "Om chansen är 1 på 10 vinner man säkert på tio försök."
         ],
         "blad": [
-          {"id":"MA-6-10-01","typ":"teori","titel":"Sannolikhet från 0 till 1","mal":["MA-6-10.1"],"status":"planerad"},
-          {"id":"MA-6-10-02","typ":"ovning","titel":"Räkna ut sannolikheten","mal":["MA-6-10.1"],"status":"planerad"},
-          {"id":"MA-6-10-03","typ":"laboration","titel":"Två tärningar – vilken summa vinner?","mal":["MA-6-10.2","MA-6-10.1"],"status":"planerad"},
-          {"id":"MA-6-10-04","typ":"teori","titel":"Teori möter verklighet","mal":["MA-6-10.2"],"status":"planerad"},
-          {"id":"MA-6-10-05","typ":"ovning","titel":"Försök och förväntan","mal":["MA-6-10.2"],"status":"planerad"},
-          {"id":"MA-6-10-06","typ":"teori","titel":"Träddiagram och multiplikation","mal":["MA-6-10.3"],"status":"planerad"},
-          {"id":"MA-6-10-07","typ":"ovning","titel":"Hur många kombinationer?","mal":["MA-6-10.3"],"status":"planerad"},
-          {"id":"MA-6-10-08","typ":"teori","titel":"Chans, risk och lotterier","mal":["MA-6-10.4"],"status":"planerad"},
-          {"id":"MA-6-10-09","typ":"ovning","titel":"Lönar det sig?","mal":["MA-6-10.4"],"status":"planerad"},
-          {"id":"MA-6-10-10","typ":"sammanfattning","titel":"Sannolikhet och kombinatorik på en sida","mal":["MA-6-10.1","MA-6-10.2","MA-6-10.3","MA-6-10.4"],"status":"planerad"},
-          {"id":"MA-6-10-11","typ":"diagnos","titel":"Diagnos: sannolikhet och kombinatorik","mal":["MA-6-10.1","MA-6-10.2","MA-6-10.3","MA-6-10.4"],"status":"planerad"},
-          {"id":"MA-6-10-12","typ":"repetition","titel":"Repetition: sannolikhet och kombinatorik","mal":["MA-6-10.1","MA-6-10.2","MA-6-10.3"],"status":"planerad"},
-          {"id":"MA-6-10-13","typ":"utmaning","titel":"Utmaning: spelkonstruktören","mal":["MA-6-10.1","MA-6-10.2","MA-6-10.3","MA-6-10.4"],"status":"planerad"}
+          {"id":"MA-6-10-01","typ":"teori","titel":"Sannolikhet från 0 till 1","mal":["MA-6-10.1"],"status":"utkast"},
+          {"id":"MA-6-10-02","typ":"ovning","titel":"Räkna ut sannolikheten","mal":["MA-6-10.1"],"status":"utkast"},
+          {"id":"MA-6-10-03","typ":"laboration","titel":"Två tärningar – vilken summa vinner?","mal":["MA-6-10.2","MA-6-10.1"],"status":"utkast"},
+          {"id":"MA-6-10-04","typ":"teori","titel":"Teori möter verklighet","mal":["MA-6-10.2"],"status":"utkast"},
+          {"id":"MA-6-10-05","typ":"ovning","titel":"Försök och förväntan","mal":["MA-6-10.2"],"status":"utkast"},
+          {"id":"MA-6-10-06","typ":"teori","titel":"Träddiagram och multiplikation","mal":["MA-6-10.3"],"status":"utkast"},
+          {"id":"MA-6-10-07","typ":"ovning","titel":"Hur många kombinationer?","mal":["MA-6-10.3"],"status":"utkast"},
+          {"id":"MA-6-10-08","typ":"teori","titel":"Chans, risk och lotterier","mal":["MA-6-10.4"],"status":"utkast"},
+          {"id":"MA-6-10-09","typ":"ovning","titel":"Lönar det sig?","mal":["MA-6-10.4"],"status":"utkast"},
+          {"id":"MA-6-10-10","typ":"sammanfattning","titel":"Sannolikhet och kombinatorik på en sida","mal":["MA-6-10.1","MA-6-10.2","MA-6-10.3","MA-6-10.4"],"status":"utkast"},
+          {"id":"MA-6-10-11","typ":"diagnos","titel":"Diagnos: sannolikhet och kombinatorik","mal":["MA-6-10.1","MA-6-10.2","MA-6-10.3","MA-6-10.4"],"status":"utkast"},
+          {"id":"MA-6-10-12","typ":"repetition","titel":"Repetition: sannolikhet och kombinatorik","mal":["MA-6-10.1","MA-6-10.2","MA-6-10.3"],"status":"utkast"},
+          {"id":"MA-6-10-13","typ":"utmaning","titel":"Utmaning: spelkonstruktören","mal":["MA-6-10.1","MA-6-10.2","MA-6-10.3","MA-6-10.4"],"status":"utkast"}
         ]
       },
       { "id": "MA-6-11", "titel": "Programmering: villkor, variabler och algoritmer", "termin": "vt", "veckor": 2,
