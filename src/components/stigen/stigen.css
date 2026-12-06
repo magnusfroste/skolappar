@@ -237,3 +237,6 @@ article.st-sheet.sg-sheet.sg-cover { padding: 16mm 16mm 8mm; gap: 6mm; }
 .sg-next-head > span:not(.st-grow):not(.st-line) { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .sg-next-head > span:not(.st-grow) { flex: none; }
 .sg-next-head > span:nth-of-type(1) { flex: 0 1 auto; }
+/* a list the author wrote under a task */
+.sg-task-list { list-style: disc; padding-left: 5.5mm; font-weight: 600; }
+.sg-task-list li + li { margin-top: 0.4mm; }

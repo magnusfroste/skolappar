@@ -239,7 +239,7 @@ function SheetRow({ b, n, goals }: { b: SheetLine; n: number; goals: UnitModel['
           ? <Link to={b.path} className="block font-semibold leading-snug underline-offset-4 hover:underline">{b.titel}</Link>
           : <span className="block font-medium leading-snug text-muted-foreground">{b.titel}</span>}
         <span className="block text-xs text-muted-foreground">
-          {b.typ_namn}{trains.length ? ` · mål ${trains.join(', ')}` : ''}{b.written && b.sidor ? ` · ${b.sidor} ${b.sidor === 1 ? 'sida' : 'sidor'}` : ''} · {b.id}
+          {b.typ_namn}{trains.length ? ` · mål ${trains.join(', ')}` : ''} · {b.id}
         </span>
       </span>
       <StatusBadge status={b.status} name={b.written ? b.status_namn : 'Planerat – inte skrivet'} />

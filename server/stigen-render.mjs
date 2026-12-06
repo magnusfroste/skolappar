@@ -29,12 +29,24 @@ export function inline(text, { math = false } = {}) {
   return mapText(s, (t) => { const b = blanks(t); return math ? stack(b) : b; });
 }
 
+/**
+ * A line of a sheet is a line: the authors never wrap a paragraph by hand, so a single line break inside a paragraph
+ * or a quote is a turn of a dialogue, a line of a poem, a step of an example – kept (marked here, a <br> after the
+ * converter, which would join the lines). Lists, tables and headings are left to the converter.
+ */
+function keepLines(md) {
+  const lines = md.split('\n');
+  const kind = (l) => (!l.trim() || /^(#{1,6}\s|```|\s*([-*+]|\d+[.)])\s|\s*\|)/.test(l) ? null
+    : /^>\s?/.test(l) ? (/^>\s?(\s*$|#{1,6}\s|\s*([-*+]|\d+[.)])\s|\s*\|)/.test(l) ? null : 'quote') : /^\s{2,}/.test(l) ? null : 'para');
+  return lines.map((l, i) => (kind(l) && kind(l) === kind(lines[i + 1] ?? '') ? `${l.replace(/\s+$/, '')}\u0003` : l)).join('\n');
+}
+
 /** Markdown of a sheet (prose, a fact box, an example): the site's converter, plus tick boxes, blanks and fractions. */
 function markdown(md, { math = false } = {}) {
   // blanks first, or the converter takes "__a b __" for bold
-  const src = String(md || '').replace(/^(\s*[-*+]\s+)\[ \]\s*/gm, '$1☐ ').replace(/_{3,}/g, '\u0001').replace(/_{2}/g, '\u0002');
+  const src = keepLines(String(md || '').replace(/^(\s*[-*+]\s+)\[ \]\s*/gm, '$1☐ ').replace(/_{3,}/g, '\u0001').replace(/_{2}/g, '\u0002'));
   // a quote of the sheet's own is marked as such: a bare <blockquote> on the site holds the curriculum's words
-  const html = markdownToHtml(src, { headingOffset: 0 }).replace(/<blockquote>/g, '<blockquote class="sg-quote">');
+  const html = markdownToHtml(src, { headingOffset: 0 }).replace(/<blockquote>/g, '<blockquote class="sg-quote">').replace(/\u0003 ?/g, '<br>');
   return mapText(html, (t) => { const b = blanks(t).replace(/☐ ?/g, '<span class="sg-check"></span>'); return math ? stack(b) : b; });
 }
 
@@ -66,6 +78,26 @@ function answerArea(t, { young }) {
   const svar = String(t.svar || '').replace(/^\(exempel\)\s*/i, '');
   if (t.kontroll !== undefined || svar.length <= 18) return answerLine(young ? 44 : 38);
   return lines(svar.length <= 70 ? 1 : 2);
+}
+
+/**
+ * Lines of a task written as a list under it ("   - Vad du behöver."): the format's reader folds them into the
+ * task's text; on paper they stay a list. { [n]: { text, items } } for the tasks that have such lines.
+ */
+function taskBullets(lines) {
+  const out = {};
+  let cur = null;
+  for (const line of lines) {
+    const head = /^\s*(\d+)\.\s+(.*)$/.exec(line);
+    if (head && !/^\s{3,}/.test(line)) { cur = { n: Number(head[1]), text: head[2], items: [], done: false }; out[cur.n] = cur; continue; }
+    if (!cur) continue;
+    if (/^\s+(svar|kontroll|val|rader):/.test(line)) { cur.done = true; continue; }
+    const item = /^\s+[-*•]\s+(.*)$/.exec(line);
+    if (item && !cur.done) cur.items.push(item[1].trim());
+    else if (line.trim() && !cur.done) { if (cur.items.length) cur.items[cur.items.length - 1] += ` ${line.trim()}`; else cur.text += ` ${line.trim()}`; }
+  }
+  for (const n of Object.keys(out)) if (!out[n].items.length) delete out[n];
+  return out;
 }
 
 /**
@@ -190,19 +222,21 @@ export function renderSheet(sheet, ctx) {
       }
       case 'uppgifter': {
         const tasks = parseTasks(part.lines);
+        const bullets = taskBullets(part.lines);
         const head = `<h3 class="sg-tasks-head">${tag(title || 'Uppgifter')}</h3>`;
         // two short tasks share a row, the way a workbook sets them: half the paper for twice the tasks
         const made = tasks.map((t) => {
-          const sub = Boolean(subParts(t.text));
+          const own = bullets[t.n]?.text ?? t.text;   // the task's text without its list
+          const sub = Boolean(subParts(own));
           let area = answerArea(t, { young });
           // parts with one short answer each: a line after every part instead of one "Svar:" for them all
           const keyParts = subParts(String(t.svar || ''));
           const each = sub && !t.rader && (area.startsWith('<div class="st-word-answer"') || (keyParts && keyParts.items.every((x) => x.length <= 18)));
           if (each) area = '';
-          const short = !sub && area.startsWith('<div class="st-word-answer"');
+          const short = !sub && !bullets[t.n] && area.startsWith('<div class="st-word-answer"');
           const options = t.val ? t.val.replace(/\s*\|\s*/g, ' ') : '';
-          const half = !sub && String(t.text).length <= (young ? PAIR_MAX_YOUNG : PAIR_MAX) && (short || (Boolean(t.val) && options.length <= PAIR_MAX_OPTIONS));
-          const row = (inPair) => `<div class="sg-task${short ? ' sg-task-short' : ''}"><span class="st-num">${t.n}</span><div class="sg-task-body">${taskText(t.text, { math, write: each })}${inPair && short ? '<span class="sg-fill"></span>' : area}</div></div>`;
+          const half = !sub && !bullets[t.n] && String(t.text).length <= (young ? PAIR_MAX_YOUNG : PAIR_MAX) && (short || (Boolean(t.val) && options.length <= PAIR_MAX_OPTIONS));
+          const row = (inPair) => `<div class="sg-task${short ? ' sg-task-short' : ''}"><span class="st-num">${t.n}</span><div class="sg-task-body">${taskText(own, { math, write: each })}${bullets[t.n] ? `<ul class="sg-task-list">${bullets[t.n].items.map((x) => `<li>${inline(x, { math })}</li>`).join('')}</ul>` : ''}${inPair && short ? '<span class="sg-fill"></span>' : area}</div></div>`;
           return { area, half, row };
         });
         for (let i = 0; i < made.length; i++) {
@@ -283,7 +317,7 @@ export function renderSheet(sheet, ctx) {
         push(part.name, `<section class="sg-box"><h3>${inline(title || part.name)}</h3><div class="sg-md">${markdown(body, { math })}</div></section>`);
     }
   }
-  return { parts: beside(parts), facit, figures, unknown, removed, generators, tasks: taskCount };
+  return { parts: keepWithTasks(beside(parts)), facit, figures, unknown, removed, generators, tasks: taskCount };
 }
 
 const FIGURE_MAX_HEIGHT = 280;   // px: 74 mm
@@ -313,6 +347,19 @@ function beside(parts) {
       html: `<div class="sg-beside" style="grid-template-columns:minmax(0, 1fr) min(46%, ${p.figure.width}px)"><div class="sg-beside-text">${text.map((t) => t.html).join('')}</div>${p.html}</div>` });
   }
   return out;
+}
+
+/**
+ * A table or a figure right before tasks is what the tasks ask about ("Titta på tabellen", "bild A"): it is kept on
+ * the page of the first of them (`keep`: the page may not break after it).
+ */
+function keepWithTasks(parts) {
+  return parts.map((p, i) => {
+    const next = parts[i + 1];
+    const asked = next && (next.block === 'uppgifter' || next.kind === 'generator');
+    const shown = p.kind === 'html' && (p.block === 'figur' || (p.block === 'prose' && /<table|<blockquote/.test(p.html)) || (p.block === 'prose' && /:<\/p><\/div>$/.test(p.html)));
+    return asked && shown ? { ...p, keep: true } : p;
+  });
 }
 
 /** The pupil's text of a sheet without markup (for search engines and descriptions). */

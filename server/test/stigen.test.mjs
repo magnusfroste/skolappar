@@ -409,6 +409,27 @@ describe('Stigen: tasks the way the authors write them', () => {
     assert.match(headed, /<b>A\)<\/b>.*<p class="sg-match-head">Fysik:<\/p>.*<b>1\)<\/b> <span>tröghet<\/span>/);
   });
 
+  test('a line is a line: dialogue in a quote, steps of an example, a poem; lists and tables stay lists and tables', () => {
+    const r = renderSheet({ parts: [
+      { kind: 'prose', text: '> – Hej!\n> – Hej då!\n\nEn rad\nen rad till\n\n- a\n- b' },
+      { kind: 'block', name: 'exempel', title: '', lines: ['F = m · a', '= 1 200 · 2 = 2 400 N'] },
+    ] }, { id: 'X', subject: 'FY' });
+    const html = r.parts.map((p) => p.html).join('\n');
+    assert.match(html, /<blockquote class="sg-quote"><p>– Hej!<br>– Hej då!<\/p><\/blockquote>/);
+    assert.match(html, /<p>En rad<br>en rad till<\/p>/);
+    assert.match(html, /<ul><li>a<\/li><li>b<\/li><\/ul>/);
+    assert.match(html, /<p>F = m · a<br>= 1 200 · 2 = 2 400 N<\/p>/);
+  });
+
+  test('a list under a task stays a list; a table before the tasks keeps to their page', () => {
+    const r = renderSheet({ parts: [
+      { kind: 'prose', text: '| Djur | Ben |\n|---|---|\n| myra | 6 |' },
+      { kind: 'block', name: 'uppgifter', title: '', lines: ['1. Skriv reglerna med tre delar:', '   - Vad du behöver.', '   - Så spelar ni:', '     minst fem steg.', '   rader: 4', '   svar: x'] },
+    ] }, { id: 'X', subject: 'SV' });
+    assert.equal(r.parts[0].keep, true);
+    assert.match(r.parts[1].html, /<p>Skriv reglerna med tre delar:<\/p><ul class="sg-task-list"><li>Vad du behöver\.<\/li><li>Så spelar ni: minst fem steg\.<\/li><\/ul><div class="sg-lines" data-n="4"/);
+  });
+
   test('two short tasks share a row; a quote of the sheet is not the curriculum\'s', () => {
     const html = tasks(['1. 3 + 4', '   svar: 7', '   kontroll: 3+4', '2. 5 + 2', '   svar: 7', '   kontroll: 5+2', '3. Förklara hur du tänkte när du räknade.', '   svar: (exempel) x'], 'MA');
     assert.equal((html.match(/class="sg-pair"/g) || []).length, 1);

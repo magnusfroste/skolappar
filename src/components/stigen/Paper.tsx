@@ -40,8 +40,8 @@ export function PageFrame({ children, className }: { children: ReactNode; classN
 
 // ---------- laying parts out on pages ----------
 
-/** Something that stays together on a page. `tight` puts it right under the one before (rows of a list), `follow` a little closer (the next task of a block). */
-export interface Unit { key: string; block: string; html?: string; node?: ReactNode; grow?: boolean; tight?: boolean; follow?: boolean; growBy?: number }
+/** Something that stays together on a page. `tight` puts it right under the one before (rows of a list), `follow` a little closer (the next task of a block), `keep` on the page of the one after it (a table the tasks ask about). */
+export interface Unit { key: string; block: string; html?: string; node?: ReactNode; grow?: boolean; tight?: boolean; follow?: boolean; keep?: boolean; growBy?: number }
 
 interface Layout { fit: number; pages: number[][]; grown: Record<number, number>; over: boolean; tall: boolean; grids: number[] }
 const FITS = [0, 1, 2, 3];
@@ -124,7 +124,13 @@ export function Paged({ units, max, sheetClass, attrs, head, foot, onPages, labe
       const used = (list: number[]) => (list.length ? top[list[list.length - 1]] + height[list[list.length - 1]] - top[list[0]] : 0);
       for (let i = 0; i < els.length; i++) {
         const room = cap[pages.length ? 1 : 0];
-        if (cur.length && top[i] + height[i] - top[cur[0]] > room + 0.5) { pages.push(cur); cur = []; }
+        if (cur.length && top[i] + height[i] - top[cur[0]] > room + 0.5) {
+          // what must stay with this part goes to the new page with it (never the whole page)
+          const carry: number[] = [];
+          while (cur.length > 1 && units[cur[cur.length - 1]]?.keep) carry.unshift(cur.pop()!);
+          if (carry.length && top[i] + height[i] - top[carry[0]] > cap[1] + 0.5) cur.push(...carry.splice(0));   // together they would not fit either
+          pages.push(cur); cur = carry;
+        }
         cur.push(i);
         if (cur.length === 1 && height[i] > cap[pages.length ? 1 : 0] + 0.5) over = true;   // one part taller than a page
       }
@@ -289,7 +295,7 @@ export function SheetPages({ sheet, opts = {}, onPages }: { sheet: SheetModel; o
   const units = useMemo(() => {
     const out: Unit[] = [];
     sheet.parts.forEach((p: Part, i) => {
-      if (p.kind === 'html') { out.push({ key: `${sheet.id}:${i}:${p.html.length}`, block: p.block, html: p.html, grow: p.grow, follow: p.follow }); return; }
+      if (p.kind === 'html') { out.push({ key: `${sheet.id}:${i}:${p.html.length}`, block: p.block, html: p.html, grow: p.grow, follow: p.follow, keep: p.keep }); return; }
       const g = generated.find((x) => x.part.n === p.n);
       if (!g || !g.made) { out.push({ key: `${sheet.id}:${i}:none`, block: 'generator', node: <p className="sg-gen-missing">Uppgifterna i blocket ”{p.mall}” kan inte skapas: mallen finns inte i Bladverket.</p> }); return; }
       g.blocks.forEach((b, j) => out.push({
