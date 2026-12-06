@@ -74,17 +74,17 @@
             "Små ord som en, i och på räknas inte som ord."
           ],
           "blad": [
-            { "id": "SV-F-03-01", "typ": "teori", "titel": "En mening är gjord av ord", "mal": ["SV-F-03.1"], "status": "planerad" },
-            { "id": "SV-F-03-02", "typ": "ovning", "titel": "Räkna orden – en kloss för varje ord", "mal": ["SV-F-03.1"], "status": "planerad" },
-            { "id": "SV-F-03-03", "typ": "teori", "titel": "Långa ord och korta ord", "mal": ["SV-F-03.2"], "status": "planerad" },
-            { "id": "SV-F-03-04", "typ": "ovning", "titel": "Vilket ord är längst?", "mal": ["SV-F-03.2"], "status": "planerad" },
-            { "id": "SV-F-03-05", "typ": "teori", "titel": "Två ord blir ett: sol + ros", "mal": ["SV-F-03.3"], "status": "planerad" },
-            { "id": "SV-F-03-06", "typ": "ovning", "titel": "Bygg nya ord av två bilder", "mal": ["SV-F-03.3"], "status": "planerad" },
-            { "id": "SV-F-03-07", "typ": "laboration", "titel": "Ordtåget – en lek med klossar", "mal": ["SV-F-03.1","SV-F-03.3"], "status": "planerad" },
-            { "id": "SV-F-03-08", "typ": "sammanfattning", "titel": "Det här kan jag: meningar och ord", "mal": ["SV-F-03.1","SV-F-03.2","SV-F-03.3"], "status": "planerad" },
-            { "id": "SV-F-03-09", "typ": "diagnos", "titel": "Diagnos: meningar och ord", "mal": ["SV-F-03.1","SV-F-03.2","SV-F-03.3"], "status": "planerad" },
-            { "id": "SV-F-03-10", "typ": "repetition", "titel": "Träna mer: meningar och ord", "mal": ["SV-F-03.1","SV-F-03.2","SV-F-03.3"], "status": "planerad" },
-            { "id": "SV-F-03-11", "typ": "utmaning", "titel": "Utmaning: ta bort en del av ordet", "mal": ["SV-F-03.1","SV-F-03.2","SV-F-03.3"], "status": "planerad" }
+            { "id": "SV-F-03-01", "typ": "teori", "titel": "En mening är gjord av ord", "mal": ["SV-F-03.1"], "status": "utkast" },
+            { "id": "SV-F-03-02", "typ": "ovning", "titel": "Räkna orden – en kloss för varje ord", "mal": ["SV-F-03.1"], "status": "utkast" },
+            { "id": "SV-F-03-03", "typ": "teori", "titel": "Långa ord och korta ord", "mal": ["SV-F-03.2"], "status": "utkast" },
+            { "id": "SV-F-03-04", "typ": "ovning", "titel": "Vilket ord är längst?", "mal": ["SV-F-03.2"], "status": "utkast" },
+            { "id": "SV-F-03-05", "typ": "teori", "titel": "Två ord blir ett: sol + ros", "mal": ["SV-F-03.3"], "status": "utkast" },
+            { "id": "SV-F-03-06", "typ": "ovning", "titel": "Bygg nya ord av två bilder", "mal": ["SV-F-03.3"], "status": "utkast" },
+            { "id": "SV-F-03-07", "typ": "laboration", "titel": "Ordtåget – en lek med klossar", "mal": ["SV-F-03.1","SV-F-03.3"], "status": "utkast" },
+            { "id": "SV-F-03-08", "typ": "sammanfattning", "titel": "Det här kan jag: meningar och ord", "mal": ["SV-F-03.1","SV-F-03.2","SV-F-03.3"], "status": "utkast" },
+            { "id": "SV-F-03-09", "typ": "diagnos", "titel": "Diagnos: meningar och ord", "mal": ["SV-F-03.1","SV-F-03.2","SV-F-03.3"], "status": "utkast" },
+            { "id": "SV-F-03-10", "typ": "repetition", "titel": "Träna mer: meningar och ord", "mal": ["SV-F-03.1","SV-F-03.2","SV-F-03.3"], "status": "utkast" },
+            { "id": "SV-F-03-11", "typ": "utmaning", "titel": "Utmaning: ta bort en del av ordet", "mal": ["SV-F-03.1","SV-F-03.2","SV-F-03.3"], "status": "utkast" }
           ] },
         { "id": "SV-F-04", "titel": "Stavelser – klappa ord", "termin": "ht", "veckor": 3,
           "del": "forskoleklassen", "laroplan": [], "forkunskaper": ["SV-F-03"],
