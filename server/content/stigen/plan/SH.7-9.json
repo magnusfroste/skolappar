@@ -166,21 +166,21 @@
             "Normer är regler som någon har bestämt."
           ],
           "blad": [
-            { "id": "SH-7-04-01", "typ": "teori", "titel": "Vem formar dig? Socialisation och grupper", "mal": ["SH-7-04.1"], "status": "planerad" },
-            { "id": "SH-7-04-02", "typ": "ovning", "titel": "Normer omkring oss", "mal": ["SH-7-04.1"], "status": "planerad" },
-            { "id": "SH-7-04-03", "typ": "teori", "titel": "Makt: vem bestämmer och varför?", "mal": ["SH-7-04.2"], "status": "planerad" },
-            { "id": "SH-7-04-04", "typ": "teori", "titel": "Rättvisa, jämlikhet och jämställdhet", "mal": ["SH-7-04.2"], "status": "planerad" },
-            { "id": "SH-7-04-05", "typ": "ovning", "titel": "Fyra begrepp i vardagen", "mal": ["SH-7-04.2"], "status": "planerad" },
-            { "id": "SH-7-04-06", "typ": "teori", "titel": "Olika startlinjer: bakgrund och möjligheter", "mal": ["SH-7-04.3"], "status": "planerad" },
-            { "id": "SH-7-04-07", "typ": "teori", "titel": "Kön, ålder och etnicitet", "mal": ["SH-7-04.3"], "status": "planerad" },
-            { "id": "SH-7-04-08", "typ": "ovning", "titel": "Läs statistiken", "mal": ["SH-7-04.3"], "status": "planerad" },
-            { "id": "SH-7-04-09", "typ": "teori", "titel": "Diskriminering: de sju grunderna", "mal": ["SH-7-04.4"], "status": "planerad" },
-            { "id": "SH-7-04-10", "typ": "ovning", "titel": "Diskriminering eller inte?", "mal": ["SH-7-04.4"], "status": "planerad" },
-            { "id": "SH-7-04-11", "typ": "skriv", "titel": "Har alla samma möjligheter? Resonera på E-, C- och A-nivå", "mal": ["SH-7-04.2", "SH-7-04.3"], "status": "planerad" },
-            { "id": "SH-7-04-12", "typ": "sammanfattning", "titel": "Sammanfattning: identitet och makt", "mal": ["SH-7-04.1", "SH-7-04.2", "SH-7-04.3", "SH-7-04.4"], "status": "planerad" },
-            { "id": "SH-7-04-13", "typ": "diagnos", "titel": "Diagnos: identitet och makt", "mal": ["SH-7-04.1", "SH-7-04.2", "SH-7-04.3", "SH-7-04.4"], "status": "planerad" },
-            { "id": "SH-7-04-14", "typ": "repetition", "titel": "En gång till: makt och jämlikhet", "mal": ["SH-7-04.1", "SH-7-04.2", "SH-7-04.3", "SH-7-04.4"], "status": "planerad" },
-            { "id": "SH-7-04-15", "typ": "utmaning", "titel": "Startlinjen: ett tankeexperiment", "mal": ["SH-7-04.1", "SH-7-04.2", "SH-7-04.3", "SH-7-04.4"], "status": "planerad" }
+            { "id": "SH-7-04-01", "typ": "teori", "titel": "Vem formar dig? Socialisation och grupper", "mal": ["SH-7-04.1"], "status": "utkast" },
+            { "id": "SH-7-04-02", "typ": "ovning", "titel": "Normer omkring oss", "mal": ["SH-7-04.1"], "status": "utkast" },
+            { "id": "SH-7-04-03", "typ": "teori", "titel": "Makt: vem bestämmer och varför?", "mal": ["SH-7-04.2"], "status": "utkast" },
+            { "id": "SH-7-04-04", "typ": "teori", "titel": "Rättvisa, jämlikhet och jämställdhet", "mal": ["SH-7-04.2"], "status": "utkast" },
+            { "id": "SH-7-04-05", "typ": "ovning", "titel": "Fyra begrepp i vardagen", "mal": ["SH-7-04.2"], "status": "utkast" },
+            { "id": "SH-7-04-06", "typ": "teori", "titel": "Olika startlinjer: bakgrund och möjligheter", "mal": ["SH-7-04.3"], "status": "utkast" },
+            { "id": "SH-7-04-07", "typ": "teori", "titel": "Kön, ålder och etnicitet", "mal": ["SH-7-04.3"], "status": "utkast" },
+            { "id": "SH-7-04-08", "typ": "ovning", "titel": "Läs statistiken", "mal": ["SH-7-04.3"], "status": "utkast" },
+            { "id": "SH-7-04-09", "typ": "teori", "titel": "Diskriminering: de sju grunderna", "mal": ["SH-7-04.4"], "status": "utkast" },
+            { "id": "SH-7-04-10", "typ": "ovning", "titel": "Diskriminering eller inte?", "mal": ["SH-7-04.4"], "status": "utkast" },
+            { "id": "SH-7-04-11", "typ": "skriv", "titel": "Har alla samma möjligheter? Resonera på E-, C- och A-nivå", "mal": ["SH-7-04.2", "SH-7-04.3"], "status": "utkast" },
+            { "id": "SH-7-04-12", "typ": "sammanfattning", "titel": "Sammanfattning: identitet och makt", "mal": ["SH-7-04.1", "SH-7-04.2", "SH-7-04.3", "SH-7-04.4"], "status": "utkast" },
+            { "id": "SH-7-04-13", "typ": "diagnos", "titel": "Diagnos: identitet och makt", "mal": ["SH-7-04.1", "SH-7-04.2", "SH-7-04.3", "SH-7-04.4"], "status": "utkast" },
+            { "id": "SH-7-04-14", "typ": "repetition", "titel": "En gång till: makt och jämlikhet", "mal": ["SH-7-04.1", "SH-7-04.2", "SH-7-04.3", "SH-7-04.4"], "status": "utkast" },
+            { "id": "SH-7-04-15", "typ": "utmaning", "titel": "Startlinjen: ett tankeexperiment", "mal": ["SH-7-04.1", "SH-7-04.2", "SH-7-04.3", "SH-7-04.4"], "status": "utkast" }
           ]
         }
       ]
