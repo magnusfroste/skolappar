@@ -274,17 +274,17 @@
           ],
           "missuppfattningar": ["Rörelse måste vara jobbig för att göra nytta.","En lek är bäst när de som är snabbast vinner."],
           "blad": [
-            { "id": "IDH-3-03-01", "typ": "teori", "titel": "Hjärta, lungor och muskler jobbar", "mal": ["IDH-3-03.1"], "status": "planerad" },
-            { "id": "IDH-3-03-02", "typ": "laboration", "titel": "Puls före och efter", "mal": ["IDH-3-03.1"], "status": "planerad" },
-            { "id": "IDH-3-03-03", "typ": "teori", "titel": "Platser att röra sig på", "mal": ["IDH-3-03.2"], "status": "planerad" },
-            { "id": "IDH-3-03-04", "typ": "laboration", "titel": "Rörelsekartan: undersök närmiljön", "mal": ["IDH-3-03.2"], "status": "planerad" },
-            { "id": "IDH-3-03-05", "typ": "teori", "titel": "Lekledaren", "mal": ["IDH-3-03.3"], "status": "planerad" },
-            { "id": "IDH-3-03-06", "typ": "ovning", "titel": "Ändra leken så att alla är med", "mal": ["IDH-3-03.3"], "status": "planerad" },
-            { "id": "IDH-3-03-07", "typ": "ovning", "titel": "Samtalskort: hur kändes det?", "mal": ["IDH-3-03.4"], "status": "planerad" },
-            { "id": "IDH-3-03-08", "typ": "sammanfattning", "titel": "Sammanfattning: Rörelse varje dag", "mal": ["IDH-3-03.1","IDH-3-03.2","IDH-3-03.3","IDH-3-03.4"], "status": "planerad" },
-            { "id": "IDH-3-03-09", "typ": "diagnos", "titel": "Diagnos: Rörelse varje dag", "mal": ["IDH-3-03.1","IDH-3-03.2","IDH-3-03.3","IDH-3-03.4"], "status": "planerad" },
-            { "id": "IDH-3-03-10", "typ": "repetition", "titel": "En gång till: Rörelse varje dag", "mal": ["IDH-3-03.1","IDH-3-03.2","IDH-3-03.3","IDH-3-03.4"], "status": "planerad" },
-            { "id": "IDH-3-03-11", "typ": "utmaning", "titel": "Utmaning: Rörelse varje dag", "mal": ["IDH-3-03.1","IDH-3-03.2","IDH-3-03.3","IDH-3-03.4"], "status": "planerad" }
+            { "id": "IDH-3-03-01", "typ": "teori", "titel": "Hjärta, lungor och muskler jobbar", "mal": ["IDH-3-03.1"], "status": "utkast" },
+            { "id": "IDH-3-03-02", "typ": "laboration", "titel": "Puls före och efter", "mal": ["IDH-3-03.1"], "status": "utkast" },
+            { "id": "IDH-3-03-03", "typ": "teori", "titel": "Platser att röra sig på", "mal": ["IDH-3-03.2"], "status": "utkast" },
+            { "id": "IDH-3-03-04", "typ": "laboration", "titel": "Rörelsekartan: undersök närmiljön", "mal": ["IDH-3-03.2"], "status": "utkast" },
+            { "id": "IDH-3-03-05", "typ": "teori", "titel": "Lekledaren", "mal": ["IDH-3-03.3"], "status": "utkast" },
+            { "id": "IDH-3-03-06", "typ": "ovning", "titel": "Ändra leken så att alla är med", "mal": ["IDH-3-03.3"], "status": "utkast" },
+            { "id": "IDH-3-03-07", "typ": "ovning", "titel": "Samtalskort: hur kändes det?", "mal": ["IDH-3-03.4"], "status": "utkast" },
+            { "id": "IDH-3-03-08", "typ": "sammanfattning", "titel": "Sammanfattning: Rörelse varje dag", "mal": ["IDH-3-03.1","IDH-3-03.2","IDH-3-03.3","IDH-3-03.4"], "status": "utkast" },
+            { "id": "IDH-3-03-09", "typ": "diagnos", "titel": "Diagnos: Rörelse varje dag", "mal": ["IDH-3-03.1","IDH-3-03.2","IDH-3-03.3","IDH-3-03.4"], "status": "utkast" },
+            { "id": "IDH-3-03-10", "typ": "repetition", "titel": "En gång till: Rörelse varje dag", "mal": ["IDH-3-03.1","IDH-3-03.2","IDH-3-03.3","IDH-3-03.4"], "status": "utkast" },
+            { "id": "IDH-3-03-11", "typ": "utmaning", "titel": "Utmaning: Rörelse varje dag", "mal": ["IDH-3-03.1","IDH-3-03.2","IDH-3-03.3","IDH-3-03.4"], "status": "utkast" }
           ] }
       ] },
     { "ak": "4",
