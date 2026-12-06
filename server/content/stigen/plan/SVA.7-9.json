@@ -236,16 +236,16 @@
             "En källa på mitt modersmål räknas inte."
           ],
           "blad": [
-            {"id":"SVA-7-08-01","typ":"teori","titel":"Från fråga till sökord","mal":["SVA-7-08.1"],"status":"planerad"},
-            {"id":"SVA-7-08-02","typ":"ovning","titel":"Hitta sökorden","mal":["SVA-7-08.1"],"status":"planerad"},
-            {"id":"SVA-7-08-03","typ":"teori","titel":"Fråga källan: vem, vad, när, varför?","mal":["SVA-7-08.2"],"status":"planerad"},
-            {"id":"SVA-7-08-04","typ":"ovning","titel":"Granska tre källor","mal":["SVA-7-08.2"],"status":"planerad"},
-            {"id":"SVA-7-08-05","typ":"teori","titel":"Egna ord – inte kopiera","mal":["SVA-7-08.3"],"status":"planerad"},
-            {"id":"SVA-7-08-06","typ":"ovning","titel":"Skriv om och ange källa","mal":["SVA-7-08.3"],"status":"planerad"},
-            {"id":"SVA-7-08-07","typ":"sammanfattning","titel":"Sök och granska på en sida","mal":["SVA-7-08.1","SVA-7-08.2","SVA-7-08.3"],"status":"planerad"},
-            {"id":"SVA-7-08-08","typ":"diagnos","titel":"Diagnos: sök och granska","mal":["SVA-7-08.1","SVA-7-08.2","SVA-7-08.3"],"status":"planerad"},
-            {"id":"SVA-7-08-09","typ":"repetition","titel":"En gång till: källans fyra frågor","mal":["SVA-7-08.2"],"status":"planerad"},
-            {"id":"SVA-7-08-10","typ":"utmaning","titel":"Samma nyhet på två språk","mal":["SVA-7-08.2","SVA-7-08.3"],"status":"planerad"}
+            {"id":"SVA-7-08-01","typ":"teori","titel":"Från fråga till sökord","mal":["SVA-7-08.1"],"status":"utkast"},
+            {"id":"SVA-7-08-02","typ":"ovning","titel":"Hitta sökorden","mal":["SVA-7-08.1"],"status":"utkast"},
+            {"id":"SVA-7-08-03","typ":"teori","titel":"Fråga källan: vem, vad, när, varför?","mal":["SVA-7-08.2"],"status":"utkast"},
+            {"id":"SVA-7-08-04","typ":"ovning","titel":"Granska tre källor","mal":["SVA-7-08.2"],"status":"utkast"},
+            {"id":"SVA-7-08-05","typ":"teori","titel":"Egna ord – inte kopiera","mal":["SVA-7-08.3"],"status":"utkast"},
+            {"id":"SVA-7-08-06","typ":"ovning","titel":"Skriv om och ange källa","mal":["SVA-7-08.3"],"status":"utkast"},
+            {"id":"SVA-7-08-07","typ":"sammanfattning","titel":"Sök och granska på en sida","mal":["SVA-7-08.1","SVA-7-08.2","SVA-7-08.3"],"status":"utkast"},
+            {"id":"SVA-7-08-08","typ":"diagnos","titel":"Diagnos: sök och granska","mal":["SVA-7-08.1","SVA-7-08.2","SVA-7-08.3"],"status":"utkast"},
+            {"id":"SVA-7-08-09","typ":"repetition","titel":"En gång till: källans fyra frågor","mal":["SVA-7-08.2"],"status":"utkast"},
+            {"id":"SVA-7-08-10","typ":"utmaning","titel":"Samma nyhet på två språk","mal":["SVA-7-08.2","SVA-7-08.3"],"status":"utkast"}
           ] }
       ] },
     { "ak": "8",
