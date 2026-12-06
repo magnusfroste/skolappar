@@ -300,16 +300,16 @@
       "Den som bråkar förlorar sina rättigheter."
      ],
      "blad": [
-      { "id": "SH-1-03-01", "typ": "teori", "titel": "Barnkonventionen – löften till alla barn", "mal": ["SH-1-03.1"], "status": "planerad" },
-      { "id": "SH-1-03-02", "typ": "ovning", "titel": "Vad är barnkonventionen?", "mal": ["SH-1-03.1"], "status": "planerad" },
-      { "id": "SH-1-03-03", "typ": "teori", "titel": "Namn, hem, skola och lek", "mal": ["SH-1-03.2"], "status": "planerad" },
-      { "id": "SH-1-03-04", "typ": "ovning", "titel": "Rättigheter i vardagen", "mal": ["SH-1-03.2"], "status": "planerad" },
-      { "id": "SH-1-03-05", "typ": "teori", "titel": "Lika mycket värda", "mal": ["SH-1-03.3"], "status": "planerad" },
-      { "id": "SH-1-03-06", "typ": "ovning", "titel": "Rättvist eller orättvist?", "mal": ["SH-1-03.3"], "status": "planerad" },
-      { "id": "SH-1-03-07", "typ": "sammanfattning", "titel": "Sammanfattning: Alla barns rättigheter", "mal": ["SH-1-03.1", "SH-1-03.2", "SH-1-03.3"], "status": "planerad" },
-      { "id": "SH-1-03-08", "typ": "diagnos", "titel": "Diagnos: Alla barns rättigheter", "mal": ["SH-1-03.1", "SH-1-03.2", "SH-1-03.3"], "status": "planerad" },
-      { "id": "SH-1-03-09", "typ": "repetition", "titel": "En gång till: barnets rättigheter", "mal": ["SH-1-03.1", "SH-1-03.2", "SH-1-03.3"], "status": "planerad" },
-      { "id": "SH-1-03-10", "typ": "utmaning", "titel": "Utmaning: Rita en rättighet", "mal": ["SH-1-03.1", "SH-1-03.2", "SH-1-03.3"], "status": "planerad" }
+      { "id": "SH-1-03-01", "typ": "teori", "titel": "Barnkonventionen – löften till alla barn", "mal": ["SH-1-03.1"], "status": "utkast" },
+      { "id": "SH-1-03-02", "typ": "ovning", "titel": "Vad är barnkonventionen?", "mal": ["SH-1-03.1"], "status": "utkast" },
+      { "id": "SH-1-03-03", "typ": "teori", "titel": "Namn, hem, skola och lek", "mal": ["SH-1-03.2"], "status": "utkast" },
+      { "id": "SH-1-03-04", "typ": "ovning", "titel": "Rättigheter i vardagen", "mal": ["SH-1-03.2"], "status": "utkast" },
+      { "id": "SH-1-03-05", "typ": "teori", "titel": "Lika mycket värda", "mal": ["SH-1-03.3"], "status": "utkast" },
+      { "id": "SH-1-03-06", "typ": "ovning", "titel": "Rättvist eller orättvist?", "mal": ["SH-1-03.3"], "status": "utkast" },
+      { "id": "SH-1-03-07", "typ": "sammanfattning", "titel": "Sammanfattning: Alla barns rättigheter", "mal": ["SH-1-03.1", "SH-1-03.2", "SH-1-03.3"], "status": "utkast" },
+      { "id": "SH-1-03-08", "typ": "diagnos", "titel": "Diagnos: Alla barns rättigheter", "mal": ["SH-1-03.1", "SH-1-03.2", "SH-1-03.3"], "status": "utkast" },
+      { "id": "SH-1-03-09", "typ": "repetition", "titel": "En gång till: barnets rättigheter", "mal": ["SH-1-03.1", "SH-1-03.2", "SH-1-03.3"], "status": "utkast" },
+      { "id": "SH-1-03-10", "typ": "utmaning", "titel": "Utmaning: Rita en rättighet", "mal": ["SH-1-03.1", "SH-1-03.2", "SH-1-03.3"], "status": "utkast" }
      ]
     }
    ]
