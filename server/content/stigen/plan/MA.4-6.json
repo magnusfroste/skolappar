@@ -330,18 +330,18 @@
           "Staplarna kan vara olika breda och axeln behöver inte börja på noll."
         ],
         "blad": [
-          {"id":"MA-4-10-01","typ":"teori","titel":"Läs diagrammet rätt","mal":["MA-4-10.1"],"status":"planerad"},
-          {"id":"MA-4-10-02","typ":"ovning","titel":"Stapeldiagram","mal":["MA-4-10.1"],"status":"planerad"},
-          {"id":"MA-4-10-03","typ":"ovning","titel":"Tabeller: läs och jämför","mal":["MA-4-10.1"],"status":"planerad"},
-          {"id":"MA-4-10-04","typ":"teori","titel":"Från fråga till diagram","mal":["MA-4-10.2"],"status":"planerad"},
-          {"id":"MA-4-10-05","typ":"laboration","titel":"Klassens undersökning","mal":["MA-4-10.2"],"status":"planerad"},
-          {"id":"MA-4-10-06","typ":"ovning","titel":"Rita ett stapeldiagram","mal":["MA-4-10.2"],"status":"planerad"},
-          {"id":"MA-4-10-07","typ":"teori","titel":"Under noll – termometern","mal":["MA-4-10.3"],"status":"planerad"},
-          {"id":"MA-4-10-08","typ":"ovning","titel":"Plusgrader och minusgrader","mal":["MA-4-10.3"],"status":"planerad"},
-          {"id":"MA-4-10-09","typ":"sammanfattning","titel":"Tabeller, diagram och temperatur på en sida","mal":["MA-4-10.1","MA-4-10.2","MA-4-10.3"],"status":"planerad"},
-          {"id":"MA-4-10-10","typ":"diagnos","titel":"Diagnos: tabeller, diagram och temperatur","mal":["MA-4-10.1","MA-4-10.2","MA-4-10.3"],"status":"planerad"},
-          {"id":"MA-4-10-11","typ":"repetition","titel":"Repetition: diagram och temperatur","mal":["MA-4-10.1","MA-4-10.3"],"status":"planerad"},
-          {"id":"MA-4-10-12","typ":"utmaning","titel":"Utmaning: väderstationen","mal":["MA-4-10.1","MA-4-10.2","MA-4-10.3"],"status":"planerad"}
+          {"id":"MA-4-10-01","typ":"teori","titel":"Läs diagrammet rätt","mal":["MA-4-10.1"],"status":"utkast"},
+          {"id":"MA-4-10-02","typ":"ovning","titel":"Stapeldiagram","mal":["MA-4-10.1"],"status":"utkast"},
+          {"id":"MA-4-10-03","typ":"ovning","titel":"Tabeller: läs och jämför","mal":["MA-4-10.1"],"status":"utkast"},
+          {"id":"MA-4-10-04","typ":"teori","titel":"Från fråga till diagram","mal":["MA-4-10.2"],"status":"utkast"},
+          {"id":"MA-4-10-05","typ":"laboration","titel":"Klassens undersökning","mal":["MA-4-10.2"],"status":"utkast"},
+          {"id":"MA-4-10-06","typ":"ovning","titel":"Rita ett stapeldiagram","mal":["MA-4-10.2"],"status":"utkast"},
+          {"id":"MA-4-10-07","typ":"teori","titel":"Under noll – termometern","mal":["MA-4-10.3"],"status":"utkast"},
+          {"id":"MA-4-10-08","typ":"ovning","titel":"Plusgrader och minusgrader","mal":["MA-4-10.3"],"status":"utkast"},
+          {"id":"MA-4-10-09","typ":"sammanfattning","titel":"Tabeller, diagram och temperatur på en sida","mal":["MA-4-10.1","MA-4-10.2","MA-4-10.3"],"status":"utkast"},
+          {"id":"MA-4-10-10","typ":"diagnos","titel":"Diagnos: tabeller, diagram och temperatur","mal":["MA-4-10.1","MA-4-10.2","MA-4-10.3"],"status":"utkast"},
+          {"id":"MA-4-10-11","typ":"repetition","titel":"Repetition: diagram och temperatur","mal":["MA-4-10.1","MA-4-10.3"],"status":"utkast"},
+          {"id":"MA-4-10-12","typ":"utmaning","titel":"Utmaning: väderstationen","mal":["MA-4-10.1","MA-4-10.2","MA-4-10.3"],"status":"utkast"}
         ]
       },
       { "id": "MA-4-11", "titel": "Mönster och likheter", "termin": "vt", "veckor": 2,
@@ -358,17 +358,17 @@
           "Figur 10 har dubbelt så många delar som figur 5."
         ],
         "blad": [
-          {"id":"MA-4-11-01","typ":"teori","titel":"Vad är regeln?","mal":["MA-4-11.1"],"status":"planerad"},
-          {"id":"MA-4-11-02","typ":"ovning","titel":"Talföljder","mal":["MA-4-11.1"],"status":"planerad"},
-          {"id":"MA-4-11-03","typ":"teori","titel":"Mönster som växer","mal":["MA-4-11.2"],"status":"planerad"},
-          {"id":"MA-4-11-04","typ":"ovning","titel":"Rita nästa figur – och räkna ut figur 10","mal":["MA-4-11.2"],"status":"planerad"},
-          {"id":"MA-4-11-05","typ":"teori","titel":"Likhetstecknet är en våg","mal":["MA-4-11.3"],"status":"planerad"},
-          {"id":"MA-4-11-06","typ":"ovning","titel":"Lika mycket på båda sidor","mal":["MA-4-11.3"],"status":"planerad"},
-          {"id":"MA-4-11-07","typ":"ovning","titel":"Hitta det okända talet","mal":["MA-4-11.3"],"status":"planerad"},
-          {"id":"MA-4-11-08","typ":"sammanfattning","titel":"Mönster och likheter på en sida","mal":["MA-4-11.1","MA-4-11.2","MA-4-11.3"],"status":"planerad"},
-          {"id":"MA-4-11-09","typ":"diagnos","titel":"Diagnos: mönster och likheter","mal":["MA-4-11.1","MA-4-11.2","MA-4-11.3"],"status":"planerad"},
-          {"id":"MA-4-11-10","typ":"repetition","titel":"Repetition: mönster och likheter","mal":["MA-4-11.1","MA-4-11.2","MA-4-11.3"],"status":"planerad"},
-          {"id":"MA-4-11-11","typ":"utmaning","titel":"Utmaning: mönsterdetektiven","mal":["MA-4-11.1","MA-4-11.2","MA-4-11.3"],"status":"planerad"}
+          {"id":"MA-4-11-01","typ":"teori","titel":"Vad är regeln?","mal":["MA-4-11.1"],"status":"utkast"},
+          {"id":"MA-4-11-02","typ":"ovning","titel":"Talföljder","mal":["MA-4-11.1"],"status":"utkast"},
+          {"id":"MA-4-11-03","typ":"teori","titel":"Mönster som växer","mal":["MA-4-11.2"],"status":"utkast"},
+          {"id":"MA-4-11-04","typ":"ovning","titel":"Rita nästa figur – och räkna ut figur 10","mal":["MA-4-11.2"],"status":"utkast"},
+          {"id":"MA-4-11-05","typ":"teori","titel":"Likhetstecknet är en våg","mal":["MA-4-11.3"],"status":"utkast"},
+          {"id":"MA-4-11-06","typ":"ovning","titel":"Lika mycket på båda sidor","mal":["MA-4-11.3"],"status":"utkast"},
+          {"id":"MA-4-11-07","typ":"ovning","titel":"Hitta det okända talet","mal":["MA-4-11.3"],"status":"utkast"},
+          {"id":"MA-4-11-08","typ":"sammanfattning","titel":"Mönster och likheter på en sida","mal":["MA-4-11.1","MA-4-11.2","MA-4-11.3"],"status":"utkast"},
+          {"id":"MA-4-11-09","typ":"diagnos","titel":"Diagnos: mönster och likheter","mal":["MA-4-11.1","MA-4-11.2","MA-4-11.3"],"status":"utkast"},
+          {"id":"MA-4-11-10","typ":"repetition","titel":"Repetition: mönster och likheter","mal":["MA-4-11.1","MA-4-11.2","MA-4-11.3"],"status":"utkast"},
+          {"id":"MA-4-11-11","typ":"utmaning","titel":"Utmaning: mönsterdetektiven","mal":["MA-4-11.1","MA-4-11.2","MA-4-11.3"],"status":"utkast"}
         ]
       },
       { "id": "MA-4-12", "titel": "Problemlösning och programmering", "termin": "vt", "veckor": 2,
@@ -387,20 +387,20 @@
           "Ordningen på stegen i en instruktion spelar ingen roll."
         ],
         "blad": [
-          {"id":"MA-4-12-01","typ":"teori","titel":"Fyra steg till lösningen","mal":["MA-4-12.1"],"status":"planerad"},
-          {"id":"MA-4-12-02","typ":"ovning","titel":"Lös i fyra steg","mal":["MA-4-12.1"],"status":"planerad"},
-          {"id":"MA-4-12-03","typ":"teori","titel":"Rita, pröva eller gör en tabell","mal":["MA-4-12.2"],"status":"planerad"},
-          {"id":"MA-4-12-04","typ":"ovning","titel":"Välj din strategi","mal":["MA-4-12.2"],"status":"planerad"},
-          {"id":"MA-4-12-05","typ":"teori","titel":"Vad är en bra mattefråga?","mal":["MA-4-12.3"],"status":"planerad"},
-          {"id":"MA-4-12-06","typ":"ovning","titel":"Skriv egna räknehändelser","mal":["MA-4-12.3"],"status":"planerad"},
-          {"id":"MA-4-12-07","typ":"teori","titel":"Algoritmer – instruktioner steg för steg","mal":["MA-4-12.4"],"status":"planerad"},
-          {"id":"MA-4-12-08","typ":"ovning","titel":"Styr roboten på rutnätet","mal":["MA-4-12.4"],"status":"planerad"},
-          {"id":"MA-4-12-09","typ":"ovning","titel":"Hitta buggen","mal":["MA-4-12.4"],"status":"planerad"},
-          {"id":"MA-4-12-10","typ":"laboration","titel":"Programmera en kompis","mal":["MA-4-12.4"],"status":"planerad"},
-          {"id":"MA-4-12-11","typ":"sammanfattning","titel":"Problemlösning och programmering på en sida","mal":["MA-4-12.1","MA-4-12.2","MA-4-12.3","MA-4-12.4"],"status":"planerad"},
-          {"id":"MA-4-12-12","typ":"diagnos","titel":"Diagnos: problemlösning och programmering","mal":["MA-4-12.1","MA-4-12.2","MA-4-12.3","MA-4-12.4"],"status":"planerad"},
-          {"id":"MA-4-12-13","typ":"repetition","titel":"Repetition: problemlösning och programmering","mal":["MA-4-12.1","MA-4-12.2","MA-4-12.4"],"status":"planerad"},
-          {"id":"MA-4-12-14","typ":"utmaning","titel":"Utmaning: kluringar och robotbanor","mal":["MA-4-12.1","MA-4-12.2","MA-4-12.4"],"status":"planerad"}
+          {"id":"MA-4-12-01","typ":"teori","titel":"Fyra steg till lösningen","mal":["MA-4-12.1"],"status":"utkast"},
+          {"id":"MA-4-12-02","typ":"ovning","titel":"Lös i fyra steg","mal":["MA-4-12.1"],"status":"utkast"},
+          {"id":"MA-4-12-03","typ":"teori","titel":"Rita, pröva eller gör en tabell","mal":["MA-4-12.2"],"status":"utkast"},
+          {"id":"MA-4-12-04","typ":"ovning","titel":"Välj din strategi","mal":["MA-4-12.2"],"status":"utkast"},
+          {"id":"MA-4-12-05","typ":"teori","titel":"Vad är en bra mattefråga?","mal":["MA-4-12.3"],"status":"utkast"},
+          {"id":"MA-4-12-06","typ":"ovning","titel":"Skriv egna räknehändelser","mal":["MA-4-12.3"],"status":"utkast"},
+          {"id":"MA-4-12-07","typ":"teori","titel":"Algoritmer – instruktioner steg för steg","mal":["MA-4-12.4"],"status":"utkast"},
+          {"id":"MA-4-12-08","typ":"ovning","titel":"Styr roboten på rutnätet","mal":["MA-4-12.4"],"status":"utkast"},
+          {"id":"MA-4-12-09","typ":"ovning","titel":"Hitta buggen","mal":["MA-4-12.4"],"status":"utkast"},
+          {"id":"MA-4-12-10","typ":"laboration","titel":"Programmera en kompis","mal":["MA-4-12.4"],"status":"utkast"},
+          {"id":"MA-4-12-11","typ":"sammanfattning","titel":"Problemlösning och programmering på en sida","mal":["MA-4-12.1","MA-4-12.2","MA-4-12.3","MA-4-12.4"],"status":"utkast"},
+          {"id":"MA-4-12-12","typ":"diagnos","titel":"Diagnos: problemlösning och programmering","mal":["MA-4-12.1","MA-4-12.2","MA-4-12.3","MA-4-12.4"],"status":"utkast"},
+          {"id":"MA-4-12-13","typ":"repetition","titel":"Repetition: problemlösning och programmering","mal":["MA-4-12.1","MA-4-12.2","MA-4-12.4"],"status":"utkast"},
+          {"id":"MA-4-12-14","typ":"utmaning","titel":"Utmaning: kluringar och robotbanor","mal":["MA-4-12.1","MA-4-12.2","MA-4-12.4"],"status":"utkast"}
         ]
       }
     ]
@@ -727,17 +727,17 @@
           "Medelvärdet beskriver alltid en grupp bäst, även när ett värde sticker ut."
         ],
         "blad": [
-          {"id":"MA-5-10-01","typ":"teori","titel":"Medelvärde – om alla fick lika","mal":["MA-5-10.1"],"status":"planerad"},
-          {"id":"MA-5-10-02","typ":"ovning","titel":"Räkna ut medelvärdet","mal":["MA-5-10.1"],"status":"planerad"},
-          {"id":"MA-5-10-03","typ":"teori","titel":"Typvärde och median","mal":["MA-5-10.2"],"status":"planerad"},
-          {"id":"MA-5-10-04","typ":"ovning","titel":"Vanligast och i mitten","mal":["MA-5-10.2"],"status":"planerad"},
-          {"id":"MA-5-10-05","typ":"teori","titel":"Vilket mått passar bäst?","mal":["MA-5-10.3"],"status":"planerad"},
-          {"id":"MA-5-10-06","typ":"ovning","titel":"Tre mått – en undersökning","mal":["MA-5-10.3"],"status":"planerad"},
-          {"id":"MA-5-10-07","typ":"laboration","titel":"Hur långt hoppar klassen?","mal":["MA-5-10.1","MA-5-10.2","MA-5-10.3"],"status":"planerad"},
-          {"id":"MA-5-10-08","typ":"sammanfattning","titel":"Lägesmått på en sida","mal":["MA-5-10.1","MA-5-10.2","MA-5-10.3"],"status":"planerad"},
-          {"id":"MA-5-10-09","typ":"diagnos","titel":"Diagnos: lägesmått","mal":["MA-5-10.1","MA-5-10.2","MA-5-10.3"],"status":"planerad"},
-          {"id":"MA-5-10-10","typ":"repetition","titel":"Repetition: lägesmått","mal":["MA-5-10.1","MA-5-10.2","MA-5-10.3"],"status":"planerad"},
-          {"id":"MA-5-10-11","typ":"utmaning","titel":"Utmaning: det hemliga talet","mal":["MA-5-10.1","MA-5-10.2","MA-5-10.3"],"status":"planerad"}
+          {"id":"MA-5-10-01","typ":"teori","titel":"Medelvärde – om alla fick lika","mal":["MA-5-10.1"],"status":"utkast"},
+          {"id":"MA-5-10-02","typ":"ovning","titel":"Räkna ut medelvärdet","mal":["MA-5-10.1"],"status":"utkast"},
+          {"id":"MA-5-10-03","typ":"teori","titel":"Typvärde och median","mal":["MA-5-10.2"],"status":"utkast"},
+          {"id":"MA-5-10-04","typ":"ovning","titel":"Vanligast och i mitten","mal":["MA-5-10.2"],"status":"utkast"},
+          {"id":"MA-5-10-05","typ":"teori","titel":"Vilket mått passar bäst?","mal":["MA-5-10.3"],"status":"utkast"},
+          {"id":"MA-5-10-06","typ":"ovning","titel":"Tre mått – en undersökning","mal":["MA-5-10.3"],"status":"utkast"},
+          {"id":"MA-5-10-07","typ":"laboration","titel":"Hur långt hoppar klassen?","mal":["MA-5-10.1","MA-5-10.2","MA-5-10.3"],"status":"utkast"},
+          {"id":"MA-5-10-08","typ":"sammanfattning","titel":"Lägesmått på en sida","mal":["MA-5-10.1","MA-5-10.2","MA-5-10.3"],"status":"utkast"},
+          {"id":"MA-5-10-09","typ":"diagnos","titel":"Diagnos: lägesmått","mal":["MA-5-10.1","MA-5-10.2","MA-5-10.3"],"status":"utkast"},
+          {"id":"MA-5-10-10","typ":"repetition","titel":"Repetition: lägesmått","mal":["MA-5-10.1","MA-5-10.2","MA-5-10.3"],"status":"utkast"},
+          {"id":"MA-5-10-11","typ":"utmaning","titel":"Utmaning: det hemliga talet","mal":["MA-5-10.1","MA-5-10.2","MA-5-10.3"],"status":"utkast"}
         ]
       },
       { "id": "MA-5-11", "titel": "Sannolikhet och kombinatorik", "termin": "vt", "veckor": 2,
@@ -755,17 +755,17 @@
           "3 tröjor och 4 byxor ger 3 + 4 = 7 kombinationer."
         ],
         "blad": [
-          {"id":"MA-5-11-01","typ":"teori","titel":"Slump och chans","mal":["MA-5-11.1"],"status":"planerad"},
-          {"id":"MA-5-11-02","typ":"ovning","titel":"Hur stor är chansen?","mal":["MA-5-11.1"],"status":"planerad"},
-          {"id":"MA-5-11-03","typ":"laboration","titel":"Kasta tärning 60 gånger","mal":["MA-5-11.1","MA-5-11.2"],"status":"planerad"},
-          {"id":"MA-5-11-04","typ":"teori","titel":"Jämför chanser","mal":["MA-5-11.2"],"status":"planerad"},
-          {"id":"MA-5-11-05","typ":"ovning","titel":"Vilket lyckohjul väljer du?","mal":["MA-5-11.2"],"status":"planerad"},
-          {"id":"MA-5-11-06","typ":"teori","titel":"Hur många sätt finns det?","mal":["MA-5-11.3"],"status":"planerad"},
-          {"id":"MA-5-11-07","typ":"ovning","titel":"Glassar, tröjor och koder","mal":["MA-5-11.3"],"status":"planerad"},
-          {"id":"MA-5-11-08","typ":"sammanfattning","titel":"Sannolikhet och kombinatorik på en sida","mal":["MA-5-11.1","MA-5-11.2","MA-5-11.3"],"status":"planerad"},
-          {"id":"MA-5-11-09","typ":"diagnos","titel":"Diagnos: sannolikhet och kombinatorik","mal":["MA-5-11.1","MA-5-11.2","MA-5-11.3"],"status":"planerad"},
-          {"id":"MA-5-11-10","typ":"repetition","titel":"Repetition: sannolikhet och kombinatorik","mal":["MA-5-11.1","MA-5-11.2","MA-5-11.3"],"status":"planerad"},
-          {"id":"MA-5-11-11","typ":"utmaning","titel":"Utmaning: rättvist spel?","mal":["MA-5-11.1","MA-5-11.2","MA-5-11.3"],"status":"planerad"}
+          {"id":"MA-5-11-01","typ":"teori","titel":"Slump och chans","mal":["MA-5-11.1"],"status":"utkast"},
+          {"id":"MA-5-11-02","typ":"ovning","titel":"Hur stor är chansen?","mal":["MA-5-11.1"],"status":"utkast"},
+          {"id":"MA-5-11-03","typ":"laboration","titel":"Kasta tärning 60 gånger","mal":["MA-5-11.1","MA-5-11.2"],"status":"utkast"},
+          {"id":"MA-5-11-04","typ":"teori","titel":"Jämför chanser","mal":["MA-5-11.2"],"status":"utkast"},
+          {"id":"MA-5-11-05","typ":"ovning","titel":"Vilket lyckohjul väljer du?","mal":["MA-5-11.2"],"status":"utkast"},
+          {"id":"MA-5-11-06","typ":"teori","titel":"Hur många sätt finns det?","mal":["MA-5-11.3"],"status":"utkast"},
+          {"id":"MA-5-11-07","typ":"ovning","titel":"Glassar, tröjor och koder","mal":["MA-5-11.3"],"status":"utkast"},
+          {"id":"MA-5-11-08","typ":"sammanfattning","titel":"Sannolikhet och kombinatorik på en sida","mal":["MA-5-11.1","MA-5-11.2","MA-5-11.3"],"status":"utkast"},
+          {"id":"MA-5-11-09","typ":"diagnos","titel":"Diagnos: sannolikhet och kombinatorik","mal":["MA-5-11.1","MA-5-11.2","MA-5-11.3"],"status":"utkast"},
+          {"id":"MA-5-11-10","typ":"repetition","titel":"Repetition: sannolikhet och kombinatorik","mal":["MA-5-11.1","MA-5-11.2","MA-5-11.3"],"status":"utkast"},
+          {"id":"MA-5-11-11","typ":"utmaning","titel":"Utmaning: rättvist spel?","mal":["MA-5-11.1","MA-5-11.2","MA-5-11.3"],"status":"utkast"}
         ]
       },
       { "id": "MA-5-12", "titel": "Mönster, uttryck och programmering", "termin": "vt", "veckor": 3,
@@ -784,20 +784,20 @@
           "I \"upprepa 4 gånger: gå fram, sväng\" upprepas bara det första steget."
         ],
         "blad": [
-          {"id":"MA-5-12-01","typ":"teori","titel":"Från figur till regel","mal":["MA-5-12.1"],"status":"planerad"},
-          {"id":"MA-5-12-02","typ":"ovning","titel":"Mönster med regel","mal":["MA-5-12.1"],"status":"planerad"},
-          {"id":"MA-5-12-03","typ":"teori","titel":"Variabel – ett tal som kan variera","mal":["MA-5-12.2"],"status":"planerad"},
-          {"id":"MA-5-12-04","typ":"ovning","titel":"Skriv uttryck","mal":["MA-5-12.2"],"status":"planerad"},
-          {"id":"MA-5-12-05","typ":"ovning","titel":"Räkna ut uttryckets värde","mal":["MA-5-12.2"],"status":"planerad"},
-          {"id":"MA-5-12-06","typ":"teori","titel":"Ekvationer: vilket tal gömmer sig?","mal":["MA-5-12.3"],"status":"planerad"},
-          {"id":"MA-5-12-07","typ":"ovning","titel":"Lös ekvationer","mal":["MA-5-12.3"],"status":"planerad"},
-          {"id":"MA-5-12-08","typ":"teori","titel":"Upprepa – loopar i program","mal":["MA-5-12.4"],"status":"planerad"},
-          {"id":"MA-5-12-09","typ":"ovning","titel":"Vad ritar programmet?","mal":["MA-5-12.4"],"status":"planerad"},
-          {"id":"MA-5-12-10","typ":"laboration","titel":"Programmera mönster på rutpapper","mal":["MA-5-12.4","MA-5-12.1"],"status":"planerad"},
-          {"id":"MA-5-12-11","typ":"sammanfattning","titel":"Mönster, uttryck och programmering på en sida","mal":["MA-5-12.1","MA-5-12.2","MA-5-12.3","MA-5-12.4"],"status":"planerad"},
-          {"id":"MA-5-12-12","typ":"diagnos","titel":"Diagnos: mönster, uttryck och programmering","mal":["MA-5-12.1","MA-5-12.2","MA-5-12.3","MA-5-12.4"],"status":"planerad"},
-          {"id":"MA-5-12-13","typ":"repetition","titel":"Repetition: mönster, uttryck och programmering","mal":["MA-5-12.1","MA-5-12.2","MA-5-12.3","MA-5-12.4"],"status":"planerad"},
-          {"id":"MA-5-12-14","typ":"utmaning","titel":"Utmaning: kodknäckaren","mal":["MA-5-12.1","MA-5-12.2","MA-5-12.3","MA-5-12.4"],"status":"planerad"}
+          {"id":"MA-5-12-01","typ":"teori","titel":"Från figur till regel","mal":["MA-5-12.1"],"status":"utkast"},
+          {"id":"MA-5-12-02","typ":"ovning","titel":"Mönster med regel","mal":["MA-5-12.1"],"status":"utkast"},
+          {"id":"MA-5-12-03","typ":"teori","titel":"Variabel – ett tal som kan variera","mal":["MA-5-12.2"],"status":"utkast"},
+          {"id":"MA-5-12-04","typ":"ovning","titel":"Skriv uttryck","mal":["MA-5-12.2"],"status":"utkast"},
+          {"id":"MA-5-12-05","typ":"ovning","titel":"Räkna ut uttryckets värde","mal":["MA-5-12.2"],"status":"utkast"},
+          {"id":"MA-5-12-06","typ":"teori","titel":"Ekvationer: vilket tal gömmer sig?","mal":["MA-5-12.3"],"status":"utkast"},
+          {"id":"MA-5-12-07","typ":"ovning","titel":"Lös ekvationer","mal":["MA-5-12.3"],"status":"utkast"},
+          {"id":"MA-5-12-08","typ":"teori","titel":"Upprepa – loopar i program","mal":["MA-5-12.4"],"status":"utkast"},
+          {"id":"MA-5-12-09","typ":"ovning","titel":"Vad ritar programmet?","mal":["MA-5-12.4"],"status":"utkast"},
+          {"id":"MA-5-12-10","typ":"laboration","titel":"Programmera mönster på rutpapper","mal":["MA-5-12.4","MA-5-12.1"],"status":"utkast"},
+          {"id":"MA-5-12-11","typ":"sammanfattning","titel":"Mönster, uttryck och programmering på en sida","mal":["MA-5-12.1","MA-5-12.2","MA-5-12.3","MA-5-12.4"],"status":"utkast"},
+          {"id":"MA-5-12-12","typ":"diagnos","titel":"Diagnos: mönster, uttryck och programmering","mal":["MA-5-12.1","MA-5-12.2","MA-5-12.3","MA-5-12.4"],"status":"utkast"},
+          {"id":"MA-5-12-13","typ":"repetition","titel":"Repetition: mönster, uttryck och programmering","mal":["MA-5-12.1","MA-5-12.2","MA-5-12.3","MA-5-12.4"],"status":"utkast"},
+          {"id":"MA-5-12-14","typ":"utmaning","titel":"Utmaning: kodknäckaren","mal":["MA-5-12.1","MA-5-12.2","MA-5-12.3","MA-5-12.4"],"status":"utkast"}
         ]
       }
     ]
@@ -1133,19 +1133,19 @@
           "Om chansen är 1 på 10 vinner man säkert på tio försök."
         ],
         "blad": [
-          {"id":"MA-6-10-01","typ":"teori","titel":"Sannolikhet från 0 till 1","mal":["MA-6-10.1"],"status":"planerad"},
-          {"id":"MA-6-10-02","typ":"ovning","titel":"Räkna ut sannolikheten","mal":["MA-6-10.1"],"status":"planerad"},
-          {"id":"MA-6-10-03","typ":"laboration","titel":"Två tärningar – vilken summa vinner?","mal":["MA-6-10.2","MA-6-10.1"],"status":"planerad"},
-          {"id":"MA-6-10-04","typ":"teori","titel":"Teori möter verklighet","mal":["MA-6-10.2"],"status":"planerad"},
-          {"id":"MA-6-10-05","typ":"ovning","titel":"Försök och förväntan","mal":["MA-6-10.2"],"status":"planerad"},
-          {"id":"MA-6-10-06","typ":"teori","titel":"Träddiagram och multiplikation","mal":["MA-6-10.3"],"status":"planerad"},
-          {"id":"MA-6-10-07","typ":"ovning","titel":"Hur många kombinationer?","mal":["MA-6-10.3"],"status":"planerad"},
-          {"id":"MA-6-10-08","typ":"teori","titel":"Chans, risk och lotterier","mal":["MA-6-10.4"],"status":"planerad"},
-          {"id":"MA-6-10-09","typ":"ovning","titel":"Lönar det sig?","mal":["MA-6-10.4"],"status":"planerad"},
-          {"id":"MA-6-10-10","typ":"sammanfattning","titel":"Sannolikhet och kombinatorik på en sida","mal":["MA-6-10.1","MA-6-10.2","MA-6-10.3","MA-6-10.4"],"status":"planerad"},
-          {"id":"MA-6-10-11","typ":"diagnos","titel":"Diagnos: sannolikhet och kombinatorik","mal":["MA-6-10.1","MA-6-10.2","MA-6-10.3","MA-6-10.4"],"status":"planerad"},
-          {"id":"MA-6-10-12","typ":"repetition","titel":"Repetition: sannolikhet och kombinatorik","mal":["MA-6-10.1","MA-6-10.2","MA-6-10.3"],"status":"planerad"},
-          {"id":"MA-6-10-13","typ":"utmaning","titel":"Utmaning: spelkonstruktören","mal":["MA-6-10.1","MA-6-10.2","MA-6-10.3","MA-6-10.4"],"status":"planerad"}
+          {"id":"MA-6-10-01","typ":"teori","titel":"Sannolikhet från 0 till 1","mal":["MA-6-10.1"],"status":"utkast"},
+          {"id":"MA-6-10-02","typ":"ovning","titel":"Räkna ut sannolikheten","mal":["MA-6-10.1"],"status":"utkast"},
+          {"id":"MA-6-10-03","typ":"laboration","titel":"Två tärningar – vilken summa vinner?","mal":["MA-6-10.2","MA-6-10.1"],"status":"utkast"},
+          {"id":"MA-6-10-04","typ":"teori","titel":"Teori möter verklighet","mal":["MA-6-10.2"],"status":"utkast"},
+          {"id":"MA-6-10-05","typ":"ovning","titel":"Försök och förväntan","mal":["MA-6-10.2"],"status":"utkast"},
+          {"id":"MA-6-10-06","typ":"teori","titel":"Träddiagram och multiplikation","mal":["MA-6-10.3"],"status":"utkast"},
+          {"id":"MA-6-10-07","typ":"ovning","titel":"Hur många kombinationer?","mal":["MA-6-10.3"],"status":"utkast"},
+          {"id":"MA-6-10-08","typ":"teori","titel":"Chans, risk och lotterier","mal":["MA-6-10.4"],"status":"utkast"},
+          {"id":"MA-6-10-09","typ":"ovning","titel":"Lönar det sig?","mal":["MA-6-10.4"],"status":"utkast"},
+          {"id":"MA-6-10-10","typ":"sammanfattning","titel":"Sannolikhet och kombinatorik på en sida","mal":["MA-6-10.1","MA-6-10.2","MA-6-10.3","MA-6-10.4"],"status":"utkast"},
+          {"id":"MA-6-10-11","typ":"diagnos","titel":"Diagnos: sannolikhet och kombinatorik","mal":["MA-6-10.1","MA-6-10.2","MA-6-10.3","MA-6-10.4"],"status":"utkast"},
+          {"id":"MA-6-10-12","typ":"repetition","titel":"Repetition: sannolikhet och kombinatorik","mal":["MA-6-10.1","MA-6-10.2","MA-6-10.3"],"status":"utkast"},
+          {"id":"MA-6-10-13","typ":"utmaning","titel":"Utmaning: spelkonstruktören","mal":["MA-6-10.1","MA-6-10.2","MA-6-10.3","MA-6-10.4"],"status":"utkast"}
         ]
       },
       { "id": "MA-6-11", "titel": "Programmering: villkor, variabler och algoritmer", "termin": "vt", "veckor": 2,
@@ -1162,17 +1162,17 @@
           "En loop som räknar från 1 till 5 körs fyra gånger – eller sex."
         ],
         "blad": [
-          {"id":"MA-6-11-01","typ":"teori","titel":"Om … annars – program som väljer","mal":["MA-6-11.1"],"status":"planerad"},
-          {"id":"MA-6-11-02","typ":"ovning","titel":"Följ villkoren","mal":["MA-6-11.1"],"status":"planerad"},
-          {"id":"MA-6-11-03","typ":"teori","titel":"Variabler som ändras i en loop","mal":["MA-6-11.2"],"status":"planerad"},
-          {"id":"MA-6-11-04","typ":"ovning","titel":"Spåra programmet","mal":["MA-6-11.2"],"status":"planerad"},
-          {"id":"MA-6-11-05","typ":"teori","titel":"Från problem till algoritm","mal":["MA-6-11.3"],"status":"planerad"},
-          {"id":"MA-6-11-06","typ":"ovning","titel":"Skriv och felsök algoritmer","mal":["MA-6-11.3"],"status":"planerad"},
-          {"id":"MA-6-11-07","typ":"laboration","titel":"Gissa talet – halveringsmetoden","mal":["MA-6-11.3","MA-6-11.1"],"status":"planerad"},
-          {"id":"MA-6-11-08","typ":"sammanfattning","titel":"Programmering på en sida","mal":["MA-6-11.1","MA-6-11.2","MA-6-11.3"],"status":"planerad"},
-          {"id":"MA-6-11-09","typ":"diagnos","titel":"Diagnos: programmering","mal":["MA-6-11.1","MA-6-11.2","MA-6-11.3"],"status":"planerad"},
-          {"id":"MA-6-11-10","typ":"repetition","titel":"Repetition: programmering","mal":["MA-6-11.1","MA-6-11.2","MA-6-11.3"],"status":"planerad"},
-          {"id":"MA-6-11-11","typ":"utmaning","titel":"Utmaning: algoritmbyggaren","mal":["MA-6-11.1","MA-6-11.2","MA-6-11.3"],"status":"planerad"}
+          {"id":"MA-6-11-01","typ":"teori","titel":"Om … annars – program som väljer","mal":["MA-6-11.1"],"status":"utkast"},
+          {"id":"MA-6-11-02","typ":"ovning","titel":"Följ villkoren","mal":["MA-6-11.1"],"status":"utkast"},
+          {"id":"MA-6-11-03","typ":"teori","titel":"Variabler som ändras i en loop","mal":["MA-6-11.2"],"status":"utkast"},
+          {"id":"MA-6-11-04","typ":"ovning","titel":"Spåra programmet","mal":["MA-6-11.2"],"status":"utkast"},
+          {"id":"MA-6-11-05","typ":"teori","titel":"Från problem till algoritm","mal":["MA-6-11.3"],"status":"utkast"},
+          {"id":"MA-6-11-06","typ":"ovning","titel":"Skriv och felsök algoritmer","mal":["MA-6-11.3"],"status":"utkast"},
+          {"id":"MA-6-11-07","typ":"laboration","titel":"Gissa talet – halveringsmetoden","mal":["MA-6-11.3","MA-6-11.1"],"status":"utkast"},
+          {"id":"MA-6-11-08","typ":"sammanfattning","titel":"Programmering på en sida","mal":["MA-6-11.1","MA-6-11.2","MA-6-11.3"],"status":"utkast"},
+          {"id":"MA-6-11-09","typ":"diagnos","titel":"Diagnos: programmering","mal":["MA-6-11.1","MA-6-11.2","MA-6-11.3"],"status":"utkast"},
+          {"id":"MA-6-11-10","typ":"repetition","titel":"Repetition: programmering","mal":["MA-6-11.1","MA-6-11.2","MA-6-11.3"],"status":"utkast"},
+          {"id":"MA-6-11-11","typ":"utmaning","titel":"Utmaning: algoritmbyggaren","mal":["MA-6-11.1","MA-6-11.2","MA-6-11.3"],"status":"utkast"}
         ]
       },
       { "id": "MA-6-12", "titel": "Problemlösning, resonemang och stora repetitionen", "termin": "vt", "veckor": 3,
