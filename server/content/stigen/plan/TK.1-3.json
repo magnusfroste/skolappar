@@ -263,17 +263,17 @@
             "Det jag lägger ut på nätet kan jag alltid ta bort."
           ],
           "blad": [
-            { "id": "TK-3-03-01", "typ": "las", "titel": "Från röksignal till mobil", "mal": ["TK-3-03.1"], "status": "planerad" },
-            { "id": "TK-3-03-02", "typ": "teori", "titel": "Hjulet, lampan och telefonen", "mal": ["TK-3-03.1"], "status": "planerad" },
-            { "id": "TK-3-03-03", "typ": "ovning", "titel": "Varför ändrades saken?", "mal": ["TK-3-03.1"], "status": "planerad" },
-            { "id": "TK-3-03-04", "typ": "ovning", "titel": "Klipp och sortera: tidslinjen", "mal": ["TK-3-03.2"], "status": "planerad" },
-            { "id": "TK-3-03-05", "typ": "teori", "titel": "Lösenord är hemliga", "mal": ["TK-3-03.3"], "status": "planerad" },
-            { "id": "TK-3-03-06", "typ": "teori", "titel": "Bilder och meddelanden", "mal": ["TK-3-03.3"], "status": "planerad" },
-            { "id": "TK-3-03-07", "typ": "ovning", "titel": "Tryggt eller inte?", "mal": ["TK-3-03.3"], "status": "planerad" },
-            { "id": "TK-3-03-08", "typ": "sammanfattning", "titel": "Sammanfattning: teknik förr och nu", "mal": ["TK-3-03.1","TK-3-03.2","TK-3-03.3"], "status": "planerad" },
-            { "id": "TK-3-03-09", "typ": "diagnos", "titel": "Diagnos: teknik förr och nu", "mal": ["TK-3-03.1","TK-3-03.2","TK-3-03.3"], "status": "planerad" },
-            { "id": "TK-3-03-10", "typ": "repetition", "titel": "En gång till: förr, nu och på nätet", "mal": ["TK-3-03.1","TK-3-03.2","TK-3-03.3"], "status": "planerad" },
-            { "id": "TK-3-03-11", "typ": "utmaning", "titel": "Utmaning: tidskapseln", "mal": ["TK-3-03.1","TK-3-03.2","TK-3-03.3"], "status": "planerad" }
+            { "id": "TK-3-03-01", "typ": "las", "titel": "Från röksignal till mobil", "mal": ["TK-3-03.1"], "status": "utkast" },
+            { "id": "TK-3-03-02", "typ": "teori", "titel": "Hjulet, lampan och telefonen", "mal": ["TK-3-03.1"], "status": "utkast" },
+            { "id": "TK-3-03-03", "typ": "ovning", "titel": "Varför ändrades saken?", "mal": ["TK-3-03.1"], "status": "utkast" },
+            { "id": "TK-3-03-04", "typ": "ovning", "titel": "Klipp och sortera: tidslinjen", "mal": ["TK-3-03.2"], "status": "utkast" },
+            { "id": "TK-3-03-05", "typ": "teori", "titel": "Lösenord är hemliga", "mal": ["TK-3-03.3"], "status": "utkast" },
+            { "id": "TK-3-03-06", "typ": "teori", "titel": "Bilder och meddelanden", "mal": ["TK-3-03.3"], "status": "utkast" },
+            { "id": "TK-3-03-07", "typ": "ovning", "titel": "Tryggt eller inte?", "mal": ["TK-3-03.3"], "status": "utkast" },
+            { "id": "TK-3-03-08", "typ": "sammanfattning", "titel": "Sammanfattning: teknik förr och nu", "mal": ["TK-3-03.1","TK-3-03.2","TK-3-03.3"], "status": "utkast" },
+            { "id": "TK-3-03-09", "typ": "diagnos", "titel": "Diagnos: teknik förr och nu", "mal": ["TK-3-03.1","TK-3-03.2","TK-3-03.3"], "status": "utkast" },
+            { "id": "TK-3-03-10", "typ": "repetition", "titel": "En gång till: förr, nu och på nätet", "mal": ["TK-3-03.1","TK-3-03.2","TK-3-03.3"], "status": "utkast" },
+            { "id": "TK-3-03-11", "typ": "utmaning", "titel": "Utmaning: tidskapseln", "mal": ["TK-3-03.1","TK-3-03.2","TK-3-03.3"], "status": "utkast" }
           ] }
       ] }
   ]
