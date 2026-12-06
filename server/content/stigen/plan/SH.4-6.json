@@ -233,20 +233,20 @@
       "Den första träffen i en sökning är den bästa källan."
      ],
      "blad": [
-      { "id": "SH-5-02-01", "typ": "teori", "titel": "Vad gör medierna?", "mal": ["SH-5-02.1"], "status": "planerad" },
-      { "id": "SH-5-02-02", "typ": "ovning", "titel": "Fyra uppgifter", "mal": ["SH-5-02.1"], "status": "planerad" },
-      { "id": "SH-5-02-03", "typ": "teori", "titel": "Nyhet, åsikt eller reklam?", "mal": ["SH-5-02.2"], "status": "planerad" },
-      { "id": "SH-5-02-04", "typ": "ovning", "titel": "Sortera texterna", "mal": ["SH-5-02.2"], "status": "planerad" },
-      { "id": "SH-5-02-05", "typ": "teori", "titel": "Källkritikens frågor", "mal": ["SH-5-02.3"], "status": "planerad" },
-      { "id": "SH-5-02-06", "typ": "ovning", "titel": "Källuppgift: två inlägg om samma händelse", "mal": ["SH-5-02.3"], "status": "planerad" },
-      { "id": "SH-5-02-07", "typ": "teori", "titel": "Bilder som luras", "mal": ["SH-5-02.3"], "status": "planerad" },
-      { "id": "SH-5-02-08", "typ": "teori", "titel": "Lagen gäller på nätet också", "mal": ["SH-5-02.4"], "status": "planerad" },
-      { "id": "SH-5-02-09", "typ": "ovning", "titel": "Får man göra så?", "mal": ["SH-5-02.4"], "status": "planerad" },
-      { "id": "SH-5-02-10", "typ": "skriv", "titel": "Skriv en nyhetsartikel", "mal": ["SH-5-02.1", "SH-5-02.2"], "status": "planerad" },
-      { "id": "SH-5-02-11", "typ": "sammanfattning", "titel": "Sammanfattning: Medier och källkritik", "mal": ["SH-5-02.1", "SH-5-02.2", "SH-5-02.3", "SH-5-02.4"], "status": "planerad" },
-      { "id": "SH-5-02-12", "typ": "diagnos", "titel": "Diagnos: Medier och källkritik", "mal": ["SH-5-02.1", "SH-5-02.2", "SH-5-02.3", "SH-5-02.4"], "status": "planerad" },
-      { "id": "SH-5-02-13", "typ": "repetition", "titel": "En gång till: medier och källkritik", "mal": ["SH-5-02.1", "SH-5-02.2", "SH-5-02.3", "SH-5-02.4"], "status": "planerad" },
-      { "id": "SH-5-02-14", "typ": "utmaning", "titel": "Utmaning: Ryktet på skolan", "mal": ["SH-5-02.1", "SH-5-02.2", "SH-5-02.3", "SH-5-02.4"], "status": "planerad" }
+      { "id": "SH-5-02-01", "typ": "teori", "titel": "Vad gör medierna?", "mal": ["SH-5-02.1"], "status": "utkast" },
+      { "id": "SH-5-02-02", "typ": "ovning", "titel": "Fyra uppgifter", "mal": ["SH-5-02.1"], "status": "utkast" },
+      { "id": "SH-5-02-03", "typ": "teori", "titel": "Nyhet, åsikt eller reklam?", "mal": ["SH-5-02.2"], "status": "utkast" },
+      { "id": "SH-5-02-04", "typ": "ovning", "titel": "Sortera texterna", "mal": ["SH-5-02.2"], "status": "utkast" },
+      { "id": "SH-5-02-05", "typ": "teori", "titel": "Källkritikens frågor", "mal": ["SH-5-02.3"], "status": "utkast" },
+      { "id": "SH-5-02-06", "typ": "ovning", "titel": "Källuppgift: två inlägg om samma händelse", "mal": ["SH-5-02.3"], "status": "utkast" },
+      { "id": "SH-5-02-07", "typ": "teori", "titel": "Bilder som luras", "mal": ["SH-5-02.3"], "status": "utkast" },
+      { "id": "SH-5-02-08", "typ": "teori", "titel": "Lagen gäller på nätet också", "mal": ["SH-5-02.4"], "status": "utkast" },
+      { "id": "SH-5-02-09", "typ": "ovning", "titel": "Får man göra så?", "mal": ["SH-5-02.4"], "status": "utkast" },
+      { "id": "SH-5-02-10", "typ": "skriv", "titel": "Skriv en nyhetsartikel", "mal": ["SH-5-02.1", "SH-5-02.2"], "status": "utkast" },
+      { "id": "SH-5-02-11", "typ": "sammanfattning", "titel": "Sammanfattning: Medier och källkritik", "mal": ["SH-5-02.1", "SH-5-02.2", "SH-5-02.3", "SH-5-02.4"], "status": "utkast" },
+      { "id": "SH-5-02-12", "typ": "diagnos", "titel": "Diagnos: Medier och källkritik", "mal": ["SH-5-02.1", "SH-5-02.2", "SH-5-02.3", "SH-5-02.4"], "status": "utkast" },
+      { "id": "SH-5-02-13", "typ": "repetition", "titel": "En gång till: medier och källkritik", "mal": ["SH-5-02.1", "SH-5-02.2", "SH-5-02.3", "SH-5-02.4"], "status": "utkast" },
+      { "id": "SH-5-02-14", "typ": "utmaning", "titel": "Utmaning: Ryktet på skolan", "mal": ["SH-5-02.1", "SH-5-02.2", "SH-5-02.3", "SH-5-02.4"], "status": "utkast" }
      ]
     },
     {
