@@ -33,6 +33,8 @@ const SubjectApps = lazy(() => import("./pages/SubjectApps"));
 const ClassStart = lazy(() => import("./pages/ClassStart"));
 const ClassTeacher = lazy(() => import("./pages/ClassTeacher"));
 const ClassJoin = lazy(() => import("./pages/ClassJoin"));
+const Bladverket = lazy(() => import("./pages/Bladverket"));
+const BladverketSheet = lazy(() => import("./pages/BladverketSheet"));
 
 
 const queryClient = new QueryClient({
@@ -76,6 +78,10 @@ const App = () => (
             <Route path="/klass/:code" element={<ClassTeacher />} />
             <Route path="/k" element={<ClassJoin />} />
             <Route path="/k/:code" element={<ClassJoin />} />
+            <Route path="/bladverket" element={<Bladverket />} />
+            <Route path="/bladverket/:template" element={<BladverketSheet />} />
+            <Route path="/stenciler" element={<Navigate to="/bladverket" replace />} />
+            <Route path="/stenciler/*" element={<Navigate to="/bladverket" replace />} />
 
             {/* Old account pages (there are no accounts any more) */}
             <Route path="/min-sida/ny" element={<Navigate to="/tipsa" replace />} />

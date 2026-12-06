@@ -1,6 +1,7 @@
 // /llms.txt and /sitemap.xml. The meta tags and text of each page: prerender.mjs.
 import { resourcePath } from './prerender.mjs';
 import { landingPages, landingPath } from './landing.mjs';
+import { SHEET_TEMPLATES } from './content/bladverket.mjs';
 
 const xml = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const day = (iso) => (iso ? new Date(iso).toISOString().slice(0, 10) : new Date().toISOString().slice(0, 10));
@@ -47,6 +48,7 @@ export function buildLlmsTxt(store, siteUrl) {
     `(for people: ${siteUrl}/bygg). It says what an app must do to work for the children and to be listed.\n\n` +
     `A starter template with the hard parts solved: ${siteUrl}/starter/ (files: get_starter over MCP). ` +
     `Agent skills (SKILL.md): ${siteUrl}/skills\n\n` +
+    `Teachers: printable maths worksheets for grades 1–6 with answer keys, made by code from the curriculum: ${siteUrl}/bladverket\n\n` +
     `Submit the finished app over MCP at ${siteUrl}/mcp (streamable HTTP, no key): ` +
     'get_guide, list_categories, submit_app (needs the parent\'s first name and e-mail address), then app_status and app_stats.\n\n';
   if (extra) out += `${extra}\n\n`;
@@ -64,6 +66,8 @@ const STATIC_PAGES = [
   ['/startmall', 'monthly', '0.6'],
   ['/testa-din-app', 'monthly', '0.5'],
   ['/klass', 'monthly', '0.7'],
+  ['/bladverket', 'monthly', '0.8'],
+  ...SHEET_TEMPLATES.map((t) => [`/bladverket/${t.id}`, 'monthly', '0.6']),
   ['/for-skolor', 'monthly', '0.6'],
   ['/villkor', 'yearly', '0.3'],
   ['/integritet', 'yearly', '0.3'],
