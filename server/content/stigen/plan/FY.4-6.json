@@ -191,16 +191,16 @@
             "En elektromagnet är magnetisk även när strömmen är av."
           ],
           "blad": [
-            { "id": "FY-5-02-01", "typ": "teori", "titel": "Magneter och magnetfält", "mal": ["FY-5-02.1"], "status": "planerad" },
-            { "id": "FY-5-02-02", "typ": "laboration", "titel": "Gör magnetfältet synligt", "mal": ["FY-5-02.1"], "status": "planerad" },
-            { "id": "FY-5-02-03", "typ": "teori", "titel": "Jorden är en magnet", "mal": ["FY-5-02.2"], "status": "planerad" },
-            { "id": "FY-5-02-04", "typ": "ovning", "titel": "Poler, fält och kompass", "mal": ["FY-5-02.1","FY-5-02.2"], "status": "planerad" },
-            { "id": "FY-5-02-05", "typ": "teori", "titel": "Elektromagneten", "mal": ["FY-5-02.3"], "status": "planerad" },
-            { "id": "FY-5-02-06", "typ": "laboration", "titel": "Spikmagneten", "mal": ["FY-5-02.3"], "status": "planerad" },
-            { "id": "FY-5-02-07", "typ": "sammanfattning", "titel": "Sammanfattning: magnetism", "mal": ["FY-5-02.1","FY-5-02.2","FY-5-02.3"], "status": "planerad" },
-            { "id": "FY-5-02-08", "typ": "diagnos", "titel": "Diagnos: magnetism", "mal": ["FY-5-02.1","FY-5-02.2","FY-5-02.3"], "status": "planerad" },
-            { "id": "FY-5-02-09", "typ": "repetition", "titel": "En gång till: poler och fält", "mal": ["FY-5-02.1","FY-5-02.2","FY-5-02.3"], "status": "planerad" },
-            { "id": "FY-5-02-10", "typ": "utmaning", "titel": "Utmaning: skrotgårdens kran", "mal": ["FY-5-02.1","FY-5-02.2","FY-5-02.3"], "status": "planerad" }
+            { "id": "FY-5-02-01", "typ": "teori", "titel": "Magneter och magnetfält", "mal": ["FY-5-02.1"], "status": "utkast" },
+            { "id": "FY-5-02-02", "typ": "laboration", "titel": "Gör magnetfältet synligt", "mal": ["FY-5-02.1"], "status": "utkast" },
+            { "id": "FY-5-02-03", "typ": "teori", "titel": "Jorden är en magnet", "mal": ["FY-5-02.2"], "status": "utkast" },
+            { "id": "FY-5-02-04", "typ": "ovning", "titel": "Poler, fält och kompass", "mal": ["FY-5-02.1","FY-5-02.2"], "status": "utkast" },
+            { "id": "FY-5-02-05", "typ": "teori", "titel": "Elektromagneten", "mal": ["FY-5-02.3"], "status": "utkast" },
+            { "id": "FY-5-02-06", "typ": "laboration", "titel": "Spikmagneten", "mal": ["FY-5-02.3"], "status": "utkast" },
+            { "id": "FY-5-02-07", "typ": "sammanfattning", "titel": "Sammanfattning: magnetism", "mal": ["FY-5-02.1","FY-5-02.2","FY-5-02.3"], "status": "utkast" },
+            { "id": "FY-5-02-08", "typ": "diagnos", "titel": "Diagnos: magnetism", "mal": ["FY-5-02.1","FY-5-02.2","FY-5-02.3"], "status": "utkast" },
+            { "id": "FY-5-02-09", "typ": "repetition", "titel": "En gång till: poler och fält", "mal": ["FY-5-02.1","FY-5-02.2","FY-5-02.3"], "status": "utkast" },
+            { "id": "FY-5-02-10", "typ": "utmaning", "titel": "Utmaning: skrotgårdens kran", "mal": ["FY-5-02.1","FY-5-02.2","FY-5-02.3"], "status": "utkast" }
           ] },
         { "id": "FY-5-03", "titel": "Ljus", "termin": "vt", "veckor": 3,
           "laroplan": ["FY.4-6.1.5","FY.4-6.2.1"],
