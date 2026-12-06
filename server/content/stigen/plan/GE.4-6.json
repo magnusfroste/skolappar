@@ -400,22 +400,22 @@
       "Det spelar ingen roll vad en enskild människa gör."
      ],
      "blad": [
-      { "id": "GE-6-03-01", "typ": "teori", "titel": "Världen på kartan", "mal": ["GE-6-03.1"], "status": "planerad" },
-      { "id": "GE-6-03-02", "typ": "ovning", "titel": "Blindkartan: världen", "mal": ["GE-6-03.1"], "status": "planerad" },
-      { "id": "GE-6-03-03", "typ": "teori", "titel": "Vad är hållbar utveckling?", "mal": ["GE-6-03.2"], "status": "planerad" },
-      { "id": "GE-6-03-04", "typ": "ovning", "titel": "Tre delar som hänger ihop", "mal": ["GE-6-03.2"], "status": "planerad" },
-      { "id": "GE-6-03-05", "typ": "teori", "titel": "Rent vatten – inte för alla", "mal": ["GE-6-03.3"], "status": "planerad" },
-      { "id": "GE-6-03-06", "typ": "teori", "titel": "Skola och hälsa", "mal": ["GE-6-03.3"], "status": "planerad" },
-      { "id": "GE-6-03-07", "typ": "ovning", "titel": "Orsak och följd", "mal": ["GE-6-03.3"], "status": "planerad" },
-      { "id": "GE-6-03-08", "typ": "teori", "titel": "FN och de globala målen", "mal": ["GE-6-03.4"], "status": "planerad" },
-      { "id": "GE-6-03-09", "typ": "ovning", "titel": "Vilket mål handlar det om?", "mal": ["GE-6-03.4"], "status": "planerad" },
-      { "id": "GE-6-03-10", "typ": "teori", "titel": "Dina val och samhällets val", "mal": ["GE-6-03.5"], "status": "planerad" },
-      { "id": "GE-6-03-11", "typ": "ovning", "titel": "Vem kan göra vad?", "mal": ["GE-6-03.5"], "status": "planerad" },
-      { "id": "GE-6-03-12", "typ": "laboration", "titel": "Rollkort: byn får en miljon", "mal": ["GE-6-03.3", "GE-6-03.5"], "status": "planerad" },
-      { "id": "GE-6-03-13", "typ": "sammanfattning", "titel": "Sammanfattning: En hållbar värld", "mal": ["GE-6-03.1", "GE-6-03.2", "GE-6-03.3", "GE-6-03.4", "GE-6-03.5"], "status": "planerad" },
-      { "id": "GE-6-03-14", "typ": "diagnos", "titel": "Diagnos: En hållbar värld", "mal": ["GE-6-03.1", "GE-6-03.2", "GE-6-03.3", "GE-6-03.4", "GE-6-03.5"], "status": "planerad" },
-      { "id": "GE-6-03-15", "typ": "repetition", "titel": "En gång till: en hållbar värld", "mal": ["GE-6-03.1", "GE-6-03.2", "GE-6-03.3", "GE-6-03.4", "GE-6-03.5"], "status": "planerad" },
-      { "id": "GE-6-03-16", "typ": "utmaning", "titel": "Utmaning: Världen 2050", "mal": ["GE-6-03.1", "GE-6-03.2", "GE-6-03.3", "GE-6-03.4", "GE-6-03.5"], "status": "planerad" }
+      { "id": "GE-6-03-01", "typ": "teori", "titel": "Världen på kartan", "mal": ["GE-6-03.1"], "status": "utkast" },
+      { "id": "GE-6-03-02", "typ": "ovning", "titel": "Blindkartan: världen", "mal": ["GE-6-03.1"], "status": "utkast" },
+      { "id": "GE-6-03-03", "typ": "teori", "titel": "Vad är hållbar utveckling?", "mal": ["GE-6-03.2"], "status": "utkast" },
+      { "id": "GE-6-03-04", "typ": "ovning", "titel": "Tre delar som hänger ihop", "mal": ["GE-6-03.2"], "status": "utkast" },
+      { "id": "GE-6-03-05", "typ": "teori", "titel": "Rent vatten – inte för alla", "mal": ["GE-6-03.3"], "status": "utkast" },
+      { "id": "GE-6-03-06", "typ": "teori", "titel": "Skola och hälsa", "mal": ["GE-6-03.3"], "status": "utkast" },
+      { "id": "GE-6-03-07", "typ": "ovning", "titel": "Orsak och följd", "mal": ["GE-6-03.3"], "status": "utkast" },
+      { "id": "GE-6-03-08", "typ": "teori", "titel": "FN och de globala målen", "mal": ["GE-6-03.4"], "status": "utkast" },
+      { "id": "GE-6-03-09", "typ": "ovning", "titel": "Vilket mål handlar det om?", "mal": ["GE-6-03.4"], "status": "utkast" },
+      { "id": "GE-6-03-10", "typ": "teori", "titel": "Dina val och samhällets val", "mal": ["GE-6-03.5"], "status": "utkast" },
+      { "id": "GE-6-03-11", "typ": "ovning", "titel": "Vem kan göra vad?", "mal": ["GE-6-03.5"], "status": "utkast" },
+      { "id": "GE-6-03-12", "typ": "laboration", "titel": "Rollkort: byn får en miljon", "mal": ["GE-6-03.3", "GE-6-03.5"], "status": "utkast" },
+      { "id": "GE-6-03-13", "typ": "sammanfattning", "titel": "Sammanfattning: En hållbar värld", "mal": ["GE-6-03.1", "GE-6-03.2", "GE-6-03.3", "GE-6-03.4", "GE-6-03.5"], "status": "utkast" },
+      { "id": "GE-6-03-14", "typ": "diagnos", "titel": "Diagnos: En hållbar värld", "mal": ["GE-6-03.1", "GE-6-03.2", "GE-6-03.3", "GE-6-03.4", "GE-6-03.5"], "status": "utkast" },
+      { "id": "GE-6-03-15", "typ": "repetition", "titel": "En gång till: en hållbar värld", "mal": ["GE-6-03.1", "GE-6-03.2", "GE-6-03.3", "GE-6-03.4", "GE-6-03.5"], "status": "utkast" },
+      { "id": "GE-6-03-16", "typ": "utmaning", "titel": "Utmaning: Världen 2050", "mal": ["GE-6-03.1", "GE-6-03.2", "GE-6-03.3", "GE-6-03.4", "GE-6-03.5"], "status": "utkast" }
      ]
     }
    ]
