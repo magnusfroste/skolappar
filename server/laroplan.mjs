@@ -33,7 +33,7 @@ const TALK = [
 const lc = (s) => s.toLocaleLowerCase('sv');
 const list = (items) => (items.length < 2 ? items.join('') : `${items.slice(0, -1).join(', ')} och ${items[items.length - 1]}`);
 
-export function createLaroplan({ curriculum, store }) {
+export function createLaroplan({ curriculum, store, stigen = null }) {
   const meta = curriculum.meta;
   const change = curriculum.change;
   const subjects = curriculum.subjects().map((s) => ({ ...s, casual: CASUAL[s.code] || lc(s.name) }));
@@ -125,7 +125,8 @@ export function createLaroplan({ curriculum, store }) {
     if (!stage) return null;
     const c = curriculum.content(s.code, stage);
     const apps = listed();
-    const areas = c.areas.map((a) => ({ ...a, points: a.points.map((p) => ({ ...p })), ...appsFor(apps, a.id), sheets: sheetsFor(a, stage, grade) }));
+    // Stigen's units that take up the area, anywhere in the stage (which grade a unit sits in is Stigen's choice)
+    const areas = c.areas.map((a) => ({ ...a, points: a.points.map((p) => ({ ...p })), ...appsFor(apps, a.id), sheets: sheetsFor(a, stage, grade), units: stigen?.unitsForArea(a.id) || [] }));
     explain(s, areas);
     const span = stageLabel(stage, 'åk');
     const a = assessed(s, grade, stage);
@@ -273,6 +274,7 @@ export function laroplanHtml(m) {
     for (const a of m.content.areas) {
       out += `<h3>${esc(a.name)}</h3>${a.points.map((p) => quote(p.text) + (p.explain || []).map((e) => `<p>Det betyder: ${esc(e.text)}</p>`).join('')).join('')}`;
       if (a.apps.length) out += `<p>Öva med en app: ${a.apps.map((x) => link(`/app/${x.id}`, x.title)).join(' · ')}</p>`;
+      if (a.units?.length) out += `<p>Arbetsområden i Stigen: ${a.units.map((x) => link(x.path, `${x.titel} (${lc(x.ak_namn)})`)).join(' · ')}</p>`;
       if (a.sheets.length) out += `<p>Skriv ut ett blad: ${a.sheets.map((x) => link(x.path, `${x.title} (${x.subtitle})`)).join(' · ')}</p>`;
     }
     out += `<h2 id="bedoms">${esc(m.assessed.heading)}</h2>`;

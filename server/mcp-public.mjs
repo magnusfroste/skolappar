@@ -111,10 +111,11 @@ export const PUBLIC_INSTRUCTIONS =
   'Ändringar av en publicerad app (update_my_app, set_my_app_image) granskas innan de syns. Själva appen ändrar du på sin adress: ligger den på Shipholm bygger en push den av sig själv – ' +
   'samla ändringarna i en push och anropa inte rebuild_app. Fler kan arbeta i samma repo (en annan agent, föräldern): kör git pull --rebase före varje ändring och igen före push, ' +
   'och använd aldrig git push --force. Startskärmen följer guidens avsnitt startskarm (namn, en mening, Spela, \"För dig som är vuxen\" hopfälld med Lgr22, vad appen tränar, källor och credits). Varje app visar sin version på startskärmen ("Version 2 · uppdaterad 2026-12-02") och har skolappar:version och skolappar:updated i <head> – höj båda vid varje ändring som går ut. Inget får ligga kvar bara hos dig: committa och pusha allt till main innan du säger att du är klar, och visa git status (rent) och git log -1 origin/main. Tappad app_key: recover_app_keys. ' +
-  'Saknas en idé? list_ideas visar vad lärare och föräldrar önskar sig.';
+  'Saknas en idé? list_ideas visar vad lärare och föräldrar önskar sig. ' +
+  'Stigen – studieplanen F–9 med arbetsblad på papper – läser du med get_stigen (ämne, årskurs, enhet) och get_blad (ett blads källtext).';
 
 /** Tools open to everyone. `fail` throws the caller's ToolFailure; ctx carries the request's rate limit. */
-export function createPublicTools({ store, images, checkApp, content, curriculum, siteUrl, fail, imageHint, categoryHint }) {
+export function createPublicTools({ store, images, checkApp, content, curriculum, stigen, siteUrl, fail, imageHint, categoryHint }) {
   const curriculumIds = { type: 'array', items: { type: 'string', pattern: POINT_ID }, maxItems: 8, description: 'Vad i läroplanen (Lgr22) appen tränar: id för en till tre punkter i det centrala innehållet, från get_curriculum. Välj bara det appen faktiskt övar.' };
   const linkCurriculum = (id, ids) => {
     const unknown = store.setCurriculum(id, ids);
@@ -325,6 +326,49 @@ export function createPublicTools({ store, images, checkApp, content, curriculum
           ...(quotes.length ? {} : { hint: 'Inget i texten har de orden – läroplanen skriver allmänt. Pröva ett bredare ord, eller hämta ämnets områden med get_curriculum.' }),
           pages: `${siteUrl}/vad-ska-man-kunna`,
         };
+      },
+    },
+    {
+      name: 'get_stigen',
+      title: 'Stigen: studieplanen från förskoleklass till åk 9',
+      description:
+        'Stigen är Skolappars studieplan för grundskolan: per ämne en tidslinje från F till åk 9 med arbetsområden (enheter), mål i elevens ord ("Jag kan …"), ' +
+        'milstolpar och de arbetsblad som leder till målen. Utan argument: ämnena och hur mycket som är planerat och skrivet. Med subject: ämnets plan – årskurser, enheter i ordning med mål, ' +
+        'läroplanspunkter (id som i get_curriculum), förkunskaper, vanliga missuppfattningar och bladen med typ och status. Med grade: bara den årskursen. Med unit: en enhet. ' +
+        'Status: planerad (ingen fil än), utkast (skrivet, inte granskat av en lärare), granskad, utprovad. Vilken årskurs en enhet ligger i är Stigens val – läroplanen anger innehåll per stadium. ' +
+        'Ett blad läser du med get_blad. Formatet för planer och blad står i repots server/content/stigen/README.md.',
+      inputSchema: obj({
+        subject: { type: 'string', maxLength: 40, description: 'Ämnets kod eller namn, t.ex. MA, Matematik eller matte.' },
+        grade: { type: ['string', 'integer'], maxLength: 4, description: 'En årskurs: F eller 1–9. Kräver subject.' },
+        unit: { type: 'string', pattern: '^[A-Za-zÅÄÖåäö]{2,4}-[Ff\\d]-\\d{2}$', description: 'En enhets id, t.ex. MA-4-03.' },
+      }),
+      annotations: RO,
+      handler: ({ subject, grade, unit }) => {
+        if (!stigen) fail('Stigen är inte tillgänglig just nu.');
+        if (grade !== undefined && grade !== '' && !subject) fail('grade kräver subject, t.ex. subject: "MA", grade: 4.');
+        const g = grade === undefined || grade === '' ? undefined : String(grade).trim().toUpperCase().replace(/^(ÅK|AK)\s*/, '');
+        if (g !== undefined && !/^[F1-9]$/.test(g)) fail(`Okänd årskurs "${grade}". Ange F eller 1–9.`);
+        const out = stigen.plan({ subject, grade: g, unit });
+        if (!out) fail(unit ? `Ingen enhet med id ${unit}. Enheternas id står i ämnets plan: get_stigen med subject.` : `Okänt ämne "${subject}". Ämnena: ${stigen.subjects().map((s) => `${s.kod} (${s.namn})`).join(', ')}.`);
+        return {
+          ...out, pages: `${siteUrl}/stigen`, coverage: `${siteUrl}/stigen/tackning`,
+          ...(out.subject && !out.subject.planerat ? { hint: 'Ämnet har ingen plan än.' } : {}),
+        };
+      },
+    },
+    {
+      name: 'get_blad',
+      title: 'Stigen: ett arbetsblad med källtext och metadata',
+      description:
+        'Ett blad i Stigen efter id (t.ex. BI-5-02-01): var filen ligger i repot, vad planen säger (enhet, mål, ordning), status och – när bladet är skrivet – hela källtexten ' +
+        '(huvud + Markdown med block som :::uppgifter och :::figur) och det som återstår på det (figurer som bara är beskrivna med rita:, faktakoll som inte är gjord). ' +
+        'För ett planerat blad: var filen ska skapas och vilka mål den ska leda till. Ett blad ändras i en pull request: ändra filen, höj version, sätt andrat – adressen är densamma. ' +
+        'Kör node scripts/stigen-check.mjs före varje commit. Agenter sätter bara status planerad eller utkast.',
+      inputSchema: obj({ id: { type: 'string', pattern: '^[A-Za-zÅÄÖåäö]{2,4}-[Ff\\d]-\\d{2}-\\d{2}$', description: 'Bladets id, t.ex. MA-4-03-02.' } }, ['id']),
+      annotations: RO,
+      handler: ({ id }) => {
+        if (!stigen) fail('Stigen är inte tillgänglig just nu.');
+        return stigen.blad(id) ?? fail(`Inget blad med id ${id} i planerna. Enhetens blad står i get_stigen med unit: "${String(id).toUpperCase().slice(0, -3)}".`);
       },
     },
     {

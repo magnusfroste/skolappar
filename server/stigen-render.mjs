@@ -1,0 +1,211 @@
+// One sheet of Stigen as pieces of a page. The file's body (prose and :::blocks, in the order written) becomes
+// a list of parts for the pupil's page and a list for the answer page. A part is a piece of HTML that must
+// stay together on a page ({ kind: 'html', block, html }) or a place where Bladverket's generator draws tasks
+// in the browser ({ kind: 'generator', … }). The page in the browser lays the parts out on A4 pages; nothing
+// here knows about millimetres left on a page.
+//
+// What goes where is the format's rule (README): every `svar`, `visar` and `larare` is on the answer page only.
+// The class names starting with st- are Bladverket's (src/components/bladverket/sheet.css); sg- are Stigen's.
+import { escapeHtml as esc } from './http.mjs';
+import { markdownToHtml } from './markdown.mjs';
+import { parseTasks, parseFields, GENERATOR_TEMPLATES } from './stigen-format.mjs';
+import { sanitizeSvg } from './stigen-svg.mjs';
+
+export const KNOWN_BLOCKS = ['fakta', 'exempel', 'begrepp', 'figur', 'uppgifter', 'vemharratt', 'diskutera', 'laboration', 'generator', 'larare', 'nasta'];
+
+/** Run `fn` over the text between the tags of a piece of HTML. */
+const mapText = (html, fn) => html.split(/(<[^>]+>)/).map((x, i) => (i % 2 ? x : fn(x))).join('');
+// 3/4 as a stacked fraction (maths sheets): digits/digits that are not part of a longer number or a date
+const stack = (text) => text.replace(/(^|[^\d/,.\wåäöÅÄÖ])(\d{1,3})\/(\d{1,3})(?![\d/]|[,.]\d)/g, '$1<span class="st-frac"><span>$2</span><span>$3</span></span>');
+const blanks = (text) => text.replace(/_{3,}/g, '<span class="sg-blank"></span>');
+
+/** Text on one line: **bold**, *italic*, ___ a blank to write in; fractions stacked when `math`. */
+export function inline(text, { math = false } = {}) {
+  let s = esc(String(text ?? '').trim());
+  s = s.replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>').replace(/(^|[\s(])\*([^*\s][^*]*)\*/g, '$1<em>$2</em>');
+  return mapText(s, (t) => { const b = blanks(t); return math ? stack(b) : b; });
+}
+
+/** Markdown of a sheet (prose, a fact box, an example): the site's converter, plus tick boxes, blanks and fractions. */
+function markdown(md, { math = false } = {}) {
+  const src = String(md || '').replace(/^(\s*[-*+]\s+)\[ \]\s*/gm, '$1☐ ');
+  const html = markdownToHtml(src, { headingOffset: 0 });
+  return mapText(html, (t) => { const b = blanks(t).replace(/☐ ?/g, '<span class="sg-check"></span>'); return math ? stack(b) : b; });
+}
+
+const tag = (text, soft = false) => `<span class="st-stage-tag${soft ? ' st-tag-soft' : ''}">${esc(text)}</span>`;
+const lines = (n) => `<div class="sg-lines" data-n="${n}">${'<span></span>'.repeat(n)}</div>`;
+const answerLine = (w = 34) => `<div class="st-word-answer">Svar: <span class="st-answer"><span class="st-line" style="width:${w}mm"></span></span></div>`;
+const example = (svar) => { const m = /^\(exempel\)\s*/i.exec(svar); return m ? `<em>Till exempel:</em> ${svar.slice(m[0].length)}` : svar; };
+
+/** Where the pupil answers a task: choices, lines, a frame to draw in, a short line – or nothing when the text has blanks. */
+function answerArea(t, { young }) {
+  if (t.val) {
+    const options = t.val.split('|').map((o) => o.trim()).filter(Boolean);
+    return `<ul class="sg-val">${options.map((o) => `<li><span class="sg-ring"></span><span>${inline(o)}</span></li>`).join('')}</ul>`;
+  }
+  if (/_{3,}/.test(t.text)) return '';
+  const draws = /\b(rita|måla|skissa|teckna|färglägg|draw)\b/i.test(t.text);
+  if (t.rader !== undefined) {
+    const n = Math.max(0, Math.min(12, Number.parseInt(t.rader, 10) || 0));
+    if (n === 0) return draws ? '<div class="sg-draw"></div>' : '';
+    return (draws ? '<div class="sg-draw sg-draw-small"></div>' : '') + lines(n);
+  }
+  if (draws) return '<div class="sg-draw"></div>';
+  const svar = String(t.svar || '').replace(/^\(exempel\)\s*/i, '');
+  if (t.kontroll !== undefined || svar.length <= 18) return answerLine(young ? 44 : 38);
+  return lines(svar.length <= 70 ? 1 : 2);
+}
+
+/** `key: value` fields as an object of lists (a key may come back). */
+const fieldMap = (rows) => rows.reduce((o, f) => { (o[f.key] ||= []).push(f.value); return o; }, {});
+const sentenceCase = (s) => s.charAt(0).toLocaleUpperCase('sv') + s.slice(1);
+const LAB_NAMES = { material: 'Du behöver', gor: 'Gör så här', skriv: 'Protokoll', sakerhet: 'Tänk på säkerheten', hypotes: 'Vad tror du?', fraga: 'Frågan', tid: 'Tid', plats: 'Plats', resultat: 'Resultat', slutsats: 'Slutsats' };
+// "1. a 2. b 3. c" -> [a, b, c]; a text without numbers stays one step
+const steps = (text) => { const parts = String(text).split(/(?:^|\s)\d{1,2}[.)]\s+/).map((x) => x.trim()).filter(Boolean); return parts.length ? parts : [String(text).trim()]; };
+// "a, b (c, d), e" -> [a, b (c, d), e]
+const commaList = (text) => String(text).split(/,(?![^(]*\))/).map((x) => x.trim().replace(/\.$/, '')).filter(Boolean);
+const questions = (text) => String(text).match(/[^?]+\?|[^?]+$/g)?.map((x) => x.trim()).filter(Boolean) || [];
+
+/**
+ * A parsed sheet (parseSheet's `parts`) as { parts, facit, figures, unknown, removed, generators, tasks }.
+ * ctx: { id, subject (code), young, sheetTitle(id) -> { title, type, written } | null }.
+ */
+export function renderSheet(sheet, ctx) {
+  const math = ctx.subject === 'MA';
+  const young = Boolean(ctx.young);
+  const parts = []; const facit = [];
+  const figures = []; const unknown = []; const removed = []; const generators = [];
+  let taskCount = 0; let fig = 0;
+  const push = (block, html, extra = {}) => parts.push({ kind: 'html', block, html, ...extra });
+  const key = (block, html, extra = {}) => facit.push({ kind: 'html', block, html, ...extra });
+
+  for (const part of sheet.parts) {
+    if (part.kind === 'prose') {
+      // one part per paragraph, list or table; a heading stays with what follows it
+      const chunks = part.text.split(/\n{2,}/).map((c) => c.trim()).filter(Boolean);
+      for (let i = 0; i < chunks.length; i++) {
+        let chunk = chunks[i];
+        while (/^#{1,6}\s/.test(chunk.split('\n').at(-1)) && i + 1 < chunks.length) chunk += `\n\n${chunks[++i]}`;
+        push('prose', `<div class="sg-prose">${markdown(chunk, { math })}</div>`);
+      }
+      continue;
+    }
+    const body = part.lines.join('\n').trim();
+    const title = part.title;
+    switch (part.name) {
+      case 'fakta':
+        push('fakta', `<aside class="sg-box sg-fakta"><h3>${inline(title || 'Fakta')}</h3><div class="sg-md">${markdown(body, { math })}</div></aside>`);
+        break;
+      case 'exempel':
+        push('exempel', `<section class="st-howto sg-exempel"><h2>${inline(title || 'Exempel')}</h2><div class="sg-md">${markdown(body, { math })}</div></section>`);
+        break;
+      case 'begrepp': {
+        const rows = part.lines.map((l) => /^\s*([^:]+):\s*(.+)$/.exec(l)).filter(Boolean);
+        push('begrepp', `<section class="sg-begrepp"><h3>${tag(title || 'Begrepp', true)}</h3><dl>${rows.map((r) => `<div><dt>${inline(r[1])}</dt><dd>${inline(r[2], { math })}</dd></div>`).join('')}</dl></section>`);
+        break;
+      }
+      case 'figur': {
+        fig += 1;
+        const caption = title ? `<figcaption>${inline(title)}</figcaption>` : '';
+        const rita = /^rita:\s*([\s\S]+)$/.exec(body);
+        if (rita) {
+          figures.push({ n: fig, caption: title, rita: rita[1].replace(/\s+/g, ' ').trim() });
+          push('figur', `<figure class="sg-figur sg-rita"><div class="sg-rita-box"><p class="sg-screen"><b>Bilden är inte ritad än.</b> Den ska visa: ${esc(rita[1].replace(/\s+/g, ' ').trim())}</p></div>${caption}</figure>`);
+          break;
+        }
+        const safe = sanitizeSvg(body, { prefix: `${ctx.id}-f${fig}`, label: title });
+        for (const r of safe.removed) removed.push({ figure: fig, what: r });
+        if (!safe.svg) {
+          figures.push({ n: fig, caption: title, error: safe.error });
+          push('figur', `<figure class="sg-figur sg-rita"><div class="sg-rita-box"><p class="sg-screen"><b>Bilden kan inte visas</b> (${esc(safe.error || 'okänt fel')}).</p></div>${caption}</figure>`);
+          break;
+        }
+        figures.push({ n: fig, caption: title });
+        const [, , w, h] = safe.viewBox.split(' ').map(Number);
+        // drawn at about the size it was written for: a viewBox unit is a pixel and a quarter (one and a half for the youngest)
+        push('figur', `<figure class="sg-figur"><div class="sg-svg" style="width:min(100%, ${Math.round(w * (young ? 1.5 : 1.25))}px); aspect-ratio:${w} / ${h}">${safe.svg}</div>${caption}</figure>`);
+        break;
+      }
+      case 'uppgifter': {
+        const tasks = parseTasks(part.lines);
+        const head = `<h3 class="sg-tasks-head">${tag(title || 'Uppgifter')}</h3>`;
+        tasks.forEach((t, i) => {
+          taskCount += 1;
+          const area = answerArea(t, { young });
+          const short = area.startsWith('<div class="st-word-answer"');
+          push('uppgifter', `${i === 0 ? head : ''}<div class="sg-task${short ? ' sg-task-short' : ''}"><span class="st-num">${t.n}</span><div class="sg-task-body"><p>${inline(t.text, { math })}</p>${area}</div></div>`,
+            { grow: /sg-lines|sg-draw/.test(area) });
+        });
+        key('uppgifter', `<section class="sg-key"><h3>${tag(title || 'Uppgifter')}</h3><ol class="sg-key-list">${tasks.map((t) => `<li><span class="st-num">${t.n}</span><span>${t.svar ? example(inline(t.svar, { math })) : '<em>svar saknas</em>'}</span></li>`).join('')}</ol></section>`);
+        break;
+      }
+      case 'vemharratt': {
+        taskCount += 1;
+        const f = parseFields(part.lines);
+        const claims = f.filter((x) => /^[a-d]$/.test(x.key)).map((x) => { const m = /^([^:]{1,24}):\s*(.+)$/.exec(x.value); return { key: x.key, who: m ? m[1].trim() : x.key.toUpperCase(), says: m ? m[2] : x.value }; });
+        const got = fieldMap(f);
+        push('vemharratt', `<section class="st-who sg-who"><h3>${tag('Vem har rätt?')}<span class="st-who-ask">${inline(title || 'Förklara hur du tänker.')}</span></h3>` +
+          `<div class="st-who-body">${claims.map((c) => `<div class="st-claim"><span class="st-claim-who">${esc(c.who)}</span><p class="st-claim-says">${inline(c.says, { math })}</p></div>`).join('')}</div>` +
+          `<div class="st-explain"><span>Jag tycker att</span><span class="st-line" style="width:26mm"></span><span>har rätt, för att</span><span class="st-line st-grow"></span></div>${lines(1)}</section>`, { grow: true });
+        const right = claims.find((c) => c.key === String(got.svar?.[0] || '').trim().toLowerCase());
+        key('vemharratt', `<section class="sg-key sg-key-who"><h3>${tag('Vem har rätt?')}</h3><div class="st-key-row"><span class="st-key-label">Svar</span><span><b>${right ? esc(right.who) : inline(got.svar?.[0] || '–')}</b>${right ? `: ${inline(right.says, { math })}` : ''}</span></div>` +
+          (got.visar?.length ? `<p class="st-typical"><b>Det visar felet.</b> ${inline(got.visar.join(' '), { math })}</p>` : '') + '</section>');
+        break;
+      }
+      case 'diskutera': {
+        const items = part.lines.map((l) => l.replace(/^\s*[-*+]\s+/, '').trim()).filter(Boolean);
+        push('diskutera', `<section class="sg-box sg-diskutera"><h3>${tag('Diskutera', true)}${title ? `<span>${inline(title)}</span>` : ''}</h3><ul>${items.map((x) => `<li>${inline(x, { math })}</li>`).join('')}</ul></section>`);
+        break;
+      }
+      case 'laboration': {
+        const f = parseFields(part.lines);
+        const got = fieldMap(f);
+        const other = f.filter((x) => !['material', 'gor', 'skriv'].includes(x.key));
+        push('laboration', `<section class="sg-lab"><h3>${tag('Laboration')}<span>${inline(title)}</span></h3>` +
+          other.map((x) => `<p class="sg-lab-note"><b>${esc(LAB_NAMES[x.key] || sentenceCase(x.key))}:</b> ${inline(x.value, { math })}</p>`).join('') +
+          `<div class="sg-lab-grid">${got.material ? `<div class="sg-lab-material"><h4>${LAB_NAMES.material}</h4><ul>${commaList(got.material.join(', ')).map((x) => `<li><span class="sg-check"></span><span>${inline(x)}</span></li>`).join('')}</ul></div>` : ''}` +
+          `${got.gor ? `<div class="sg-lab-steps"><h4>${LAB_NAMES.gor}</h4><ol>${steps(got.gor.join(' ')).map((x) => `<li>${inline(x, { math })}</li>`).join('')}</ol></div>` : ''}</div></section>`);
+        const asks = questions((got.skriv || []).join(' '));
+        if (asks.length) {
+          push('laboration', `<section class="sg-protocol"><h4>${LAB_NAMES.skriv}</h4>${asks.map((q) => `<div class="sg-protocol-row"><p>${inline(q, { math })}</p>${lines(2)}</div>`).join('')}</section>`, { grow: true });
+        }
+        break;
+      }
+      case 'generator': {
+        taskCount += 1;
+        const got = fieldMap(parseFields(part.lines));
+        const mall = String(got.mall?.[0] || '').trim();
+        const g = { kind: 'generator', block: 'generator', n: generators.length + 1, mall, template: GENERATOR_TEMPLATES[mall] || null,
+          niva: Math.max(1, Math.min(3, Number.parseInt(got.niva?.[0], 10) || 1)), ak: Number.parseInt(got.ak?.[0], 10) || null, title, grow: true };
+        generators.push(g);
+        parts.push(g);
+        facit.push({ ...g, grow: false });
+        break;
+      }
+      case 'larare':
+        key('larare', `<section class="st-facit-block st-teacher sg-key-teacher"><h3>${inline(title || 'Till läraren')}</h3><div class="sg-md">${markdown(body, { math })}</div></section>`);
+        break;
+      case 'nasta': {
+        const rows = part.lines.map((l) => /^\s*(.+?):\s*([A-ZÅÄÖ]{2,4}-[F\d]-\d{2}-\d{2})\s*$/.exec(l) || (l.trim() ? [l, l.trim(), ''] : null)).filter(Boolean);
+        const row = (r, link) => {
+          const to = r[2] ? ctx.sheetTitle?.(r[2]) : null;
+          const label = r[2] ? `${esc(r[2])}${to ? ` · ${esc(to.title)}` : ''}` : '';
+          return `<li><span class="sg-check"></span><b>${inline(r[1])}</b>${r[2] ? `<span class="sg-arrow" aria-hidden="true">→</span>${link && to?.written ? `<a href="/stigen/blad/${esc(r[2])}">${label}</a>` : `<span>${label}</span>`}` : ''}</li>`;
+        };
+        push('nasta', `<section class="sg-box sg-nasta"><h3>${tag(title || 'Vad gör jag sen?', true)}</h3><ul>${rows.map((r) => row(r, true)).join('')}</ul></section>`);
+        key('nasta', `<section class="sg-key sg-nasta"><h3>${tag('Nästa blad', true)}</h3><ul>${rows.map((r) => row(r, false)).join('')}</ul></section>`);
+        break;
+      }
+      default:
+        // a block the format does not know: shown as written, so nothing a writer wrote disappears
+        unknown.push(part.name);
+        push(part.name, `<section class="sg-box"><h3>${inline(title || part.name)}</h3><div class="sg-md">${markdown(body, { math })}</div></section>`);
+    }
+  }
+  return { parts, facit, figures, unknown, removed, generators, tasks: taskCount };
+}
+
+/** The pupil's text of a sheet without markup (for search engines and descriptions). */
+export const partsText = (parts) => parts.filter((p) => p.kind === 'html').map((p) => p.html.replace(/<p class="sg-screen">.*?<\/p>/g, '').replace(/<svg[\s\S]*?<\/svg>/g, ' ')
+  .replace(/<[^>]+>/g, ' ')).join(' ').replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/\s+/g, ' ').trim();

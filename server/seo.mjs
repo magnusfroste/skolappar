@@ -49,6 +49,8 @@ export function buildLlmsTxt(store, siteUrl) {
     `A starter template with the hard parts solved: ${siteUrl}/starter/ (files: get_starter over MCP). ` +
     `Agent skills (SKILL.md): ${siteUrl}/skills\n\n` +
     `Teachers: printable maths worksheets for grades 1–6 with answer keys, made by code from the curriculum: ${siteUrl}/bladverket\n\n` +
+    `Teachers: Stigen, a study plan from förskoleklass to grade 9 per subject (units, goals, milestones) with printable sheets – theory, exercises, labs, diagnoses, answers: ${siteUrl}/stigen ` +
+    '(agents: get_stigen and get_blad over MCP; a sheet marked Utkast has not been reviewed by a teacher yet)\n\n' +
     `Parents and teachers: what the Swedish curriculum says per subject and grade, quoted with its source: ${siteUrl}/vad-ska-man-kunna ` +
     '(agents: get_curriculum and quote_curriculum over MCP)\n\n' +
     `Submit the finished app over MCP at ${siteUrl}/mcp (streamable HTTP, no key): ` +
@@ -75,7 +77,7 @@ const STATIC_PAGES = [
   ['/integritet', 'yearly', '0.3'],
 ];
 
-export function buildSitemap(store, siteUrl, laroplan = null) {
+export function buildSitemap(store, siteUrl, laroplan = null, stigen = null) {
   const today = day();
   const urls = STATIC_PAGES.map(([path, freq, prio]) =>
     `  <url>\n    <loc>${xml(siteUrl + path)}</loc>\n    <lastmod>${today}</lastmod>\n    <changefreq>${freq}</changefreq>\n    <priority>${prio}</priority>\n  </url>`
@@ -93,6 +95,11 @@ export function buildSitemap(store, siteUrl, laroplan = null) {
   for (const path of laroplan?.paths() || []) {
     const depth = path.split('/').length;
     urls.push(`  <url>\n    <loc>${xml(siteUrl + path)}</loc>\n    <lastmod>${today}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>${depth <= 3 ? '0.8' : '0.7'}</priority>\n  </url>`);
+  }
+  // Stigen: the path, each subject and grade with a plan, each unit and each written sheet
+  for (const path of stigen?.paths() || []) {
+    const depth = path.split('/').length;
+    urls.push(`  <url>\n    <loc>${xml(siteUrl + path)}</loc>\n    <lastmod>${today}</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>${depth <= 3 ? '0.8' : '0.6'}</priority>\n  </url>`);
   }
   return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.join('\n')}\n</urlset>\n`;
 }
