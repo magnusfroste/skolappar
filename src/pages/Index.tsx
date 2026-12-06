@@ -132,6 +132,12 @@ export default function Index() {
               <Link to="/klass" className="font-medium text-primary underline-offset-4 hover:underline">Ge klassen en app och följ hur det går – klassläget</Link>
               {" · "}
               <Link to="/bladverket" className="font-medium text-primary underline-offset-4 hover:underline">Arbetsblad med facit – Bladverket</Link>
+              {" · "}
+              <Link to="/stigen" className="font-medium text-primary underline-offset-4 hover:underline">Studieplan F–9 med blad att skriva ut – Stigen</Link>
+            </p>
+            <p className="mt-1 text-center text-sm text-muted-foreground md:text-left">
+              Förälder?{" "}
+              <Link to="/vad-ska-man-kunna" className="font-medium text-primary underline-offset-4 hover:underline">Vad ska man kunna i varje årskurs? Läroplanen, förklarad</Link>
             </p>
             <p className="mt-1 text-center text-sm text-muted-foreground md:text-left">
               Förälder?{" "}

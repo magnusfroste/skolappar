@@ -1,0 +1,751 @@
+{
+  "amne": "SVA", "namn": "Svenska som andraspråk", "laroplan": "LGR22",
+  "ide": "Svenska som andraspråk åk 7–9 har samma mål i läsning, skrivande, tal och källor som svenska, men vägen dit går genom språket självt: ordföljd, bisatser, tempus och kongruens, skolspråk, ordbildning, idiom, uttal och strategier för att förstå och bli förstådd. Varje år varvar språkenheter med text- och genreenheter där modelltexter, fraser och sambandsord ges som stöd, och eleven jämför hela tiden svenskan med de andra språk hon eller han kan. I åk 9 möts allt i debattartikel, utredande text, novellanalys, tal och samtal.",
+  "arskurser": [
+    { "ak": "7",
+      "oversikt": "Året bygger verktygen: strategier och ordböcker, verbet på plats två, lässtrategier, skolspråkets ord, tempus och kongruens i berättande, uttal och betoning. Eleven skriver berättelse och förklarande text med modell och stöd.",
+      "milstolpar": [
+        "Efter åk 7 kan eleven göra sig förstådd med omformuleringar och använda ordböcker och sina andra språk som stöd.",
+        "Efter åk 7 kan eleven skriva huvudsatser med verbet på plats två, också när meningen börjar med tid eller plats, och bilda frågor.",
+        "Efter åk 7 kan eleven läsa en berättelse, svara på frågor på och mellan raderna och sammanfatta den.",
+        "Efter åk 7 kan eleven skriva en berättelse i ett genomfört tempus och en förklarande text med stycken och sambandsord för orsak.",
+        "Efter åk 7 kan eleven betona så att lyssnaren förstår och återge huvuddragen i något den lyssnat på."
+      ],
+      "enheter": [
+        { "id": "SVA-7-01", "titel": "Förstå och bli förstådd: dina strategier", "termin": "ht", "veckor": 3,
+          "laroplan": ["SVA.7-9.2.1","SVA.7-9.1.7","SVA.7-9.4.1"],
+          "forkunskaper": [],
+          "mal": [
+            {"id":"SVA-7-01.1","text":"Jag kan förklara med andra ord när jag saknar ett ord."},
+            {"id":"SVA-7-01.2","text":"Jag kan använda alla mina språk som hjälp när jag lär mig."},
+            {"id":"SVA-7-01.3","text":"Jag kan använda ordböcker och digitala verktyg för att förstå och lära mig nya ord."},
+            {"id":"SVA-7-01.4","text":"Jag kan samla nya ord med nyckelord, anteckningar och tankekartor."}
+          ],
+          "missuppfattningar": [
+            "Jag måste kunna alla ord innan jag kan säga något.",
+            "Att använda mitt modersmål stör svenskan.",
+            "Ett översättningsverktyg ger alltid rätt ord.",
+            "Den som frågar vad ett ord betyder visar att den är dålig på svenska."
+          ],
+          "blad": [
+            {"id":"SVA-7-01-01","typ":"teori","titel":"När ordet saknas: säg det på ett annat sätt","mal":["SVA-7-01.1"],"status":"utkast"},
+            {"id":"SVA-7-01-02","typ":"ovning","titel":"Förklara utan ordet","mal":["SVA-7-01.1"],"status":"utkast"},
+            {"id":"SVA-7-01-03","typ":"teori","titel":"Dina språk är en resurs","mal":["SVA-7-01.2"],"status":"utkast"},
+            {"id":"SVA-7-01-04","typ":"ovning","titel":"Jämför språken","mal":["SVA-7-01.2"],"status":"utkast"},
+            {"id":"SVA-7-01-05","typ":"teori","titel":"Ordboken, lexikonet och översättaren","mal":["SVA-7-01.3"],"status":"utkast"},
+            {"id":"SVA-7-01-06","typ":"ovning","titel":"Slå upp och välj rätt betydelse","mal":["SVA-7-01.3"],"status":"utkast"},
+            {"id":"SVA-7-01-07","typ":"teori","titel":"Samla ord: nyckelord, anteckningar och tankekarta","mal":["SVA-7-01.4"],"status":"utkast"},
+            {"id":"SVA-7-01-08","typ":"ovning","titel":"Bygg en tankekarta","mal":["SVA-7-01.4"],"status":"utkast"},
+            {"id":"SVA-7-01-09","typ":"sammanfattning","titel":"Mina strategier på en sida","mal":["SVA-7-01.1","SVA-7-01.2","SVA-7-01.3","SVA-7-01.4"],"status":"utkast"},
+            {"id":"SVA-7-01-10","typ":"diagnos","titel":"Diagnos: strategier","mal":["SVA-7-01.1","SVA-7-01.2","SVA-7-01.3","SVA-7-01.4"],"status":"utkast"},
+            {"id":"SVA-7-01-11","typ":"repetition","titel":"En gång till: förklara och slå upp","mal":["SVA-7-01.1","SVA-7-01.3"],"status":"utkast"},
+            {"id":"SVA-7-01-12","typ":"utmaning","titel":"Ordet som inte går att översätta","mal":["SVA-7-01.2","SVA-7-01.3"],"status":"utkast"}
+          ] },
+        { "id": "SVA-7-02", "titel": "Ordföljd: verbet på plats två", "termin": "ht", "veckor": 4,
+          "laroplan": ["SVA.7-9.1.6"],
+          "forkunskaper": [],
+          "mal": [
+            {"id":"SVA-7-02.1","text":"Jag kan sätta verbet på plats två i ett påstående."},
+            {"id":"SVA-7-02.2","text":"Jag kan börja en mening med tid eller plats och ändå få ordföljden rätt."},
+            {"id":"SVA-7-02.3","text":"Jag kan bilda frågor med och utan frågeord."},
+            {"id":"SVA-7-02.4","text":"Jag kan placera ”inte” rätt i en huvudsats."}
+          ],
+          "missuppfattningar": [
+            "Subjektet kommer alltid före verbet.",
+            "Plats två betyder det andra ordet i meningen.",
+            "En fråga bildas bara genom att ändra tonen.",
+            "”Inte” står alltid före verbet."
+          ],
+          "blad": [
+            {"id":"SVA-7-02-01","typ":"teori","titel":"Svenskans viktigaste regel: verbet tvåa","mal":["SVA-7-02.1"],"status":"utkast"},
+            {"id":"SVA-7-02-02","typ":"ovning","titel":"Sätt verbet på plats","mal":["SVA-7-02.1"],"status":"utkast"},
+            {"id":"SVA-7-02-03","typ":"teori","titel":"Börja med tid eller plats","mal":["SVA-7-02.2"],"status":"utkast"},
+            {"id":"SVA-7-02-04","typ":"ovning","titel":"I går, i skolan, sedan …","mal":["SVA-7-02.2"],"status":"utkast"},
+            {"id":"SVA-7-02-05","typ":"laboration","titel":"Meningspussel: klipp och flytta","mal":["SVA-7-02.1","SVA-7-02.2"],"status":"utkast"},
+            {"id":"SVA-7-02-06","typ":"teori","titel":"Frågor: ja/nej-frågor och frågeordsfrågor","mal":["SVA-7-02.3"],"status":"utkast"},
+            {"id":"SVA-7-02-07","typ":"ovning","titel":"Fråga rätt","mal":["SVA-7-02.3"],"status":"utkast"},
+            {"id":"SVA-7-02-08","typ":"teori","titel":"Var står ”inte”?","mal":["SVA-7-02.4"],"status":"utkast"},
+            {"id":"SVA-7-02-09","typ":"ovning","titel":"Säg nej på svenska","mal":["SVA-7-02.4"],"status":"utkast"},
+            {"id":"SVA-7-02-10","typ":"teori","titel":"Jämför: ordföljd i dina språk","mal":["SVA-7-02.1","SVA-7-02.2"],"status":"utkast"},
+            {"id":"SVA-7-02-11","typ":"sammanfattning","titel":"Ordföljd på en sida","mal":["SVA-7-02.1","SVA-7-02.2","SVA-7-02.3","SVA-7-02.4"],"status":"utkast"},
+            {"id":"SVA-7-02-12","typ":"diagnos","titel":"Diagnos: ordföljd","mal":["SVA-7-02.1","SVA-7-02.2","SVA-7-02.3","SVA-7-02.4"],"status":"utkast"},
+            {"id":"SVA-7-02-13","typ":"repetition","titel":"En gång till: verbet tvåa","mal":["SVA-7-02.1","SVA-7-02.2"],"status":"utkast"},
+            {"id":"SVA-7-02-14","typ":"utmaning","titel":"Hur många sätt kan meningen börja på?","mal":["SVA-7-02.1","SVA-7-02.2"],"status":"utkast"}
+          ] },
+        { "id": "SVA-7-03", "titel": "Läsa berättelser: förstå, tolka, sammanfatta", "termin": "ht", "veckor": 5,
+          "laroplan": ["SVA.7-9.1.1","SVA.7-9.1.2","SVA.7-9.3.1","SVA.7-9.3.2"],
+          "forkunskaper": ["SVA-7-01"],
+          "mal": [
+            {"id":"SVA-7-03.1","text":"Jag kan använda strategier före, under och efter läsningen."},
+            {"id":"SVA-7-03.2","text":"Jag kan förstå nya ord med hjälp av sammanhanget."},
+            {"id":"SVA-7-03.3","text":"Jag kan svara på frågor på, mellan och bortom raderna."},
+            {"id":"SVA-7-03.4","text":"Jag kan sammanfatta en berättelse med egna ord."}
+          ],
+          "missuppfattningar": [
+            "Jag måste slå upp varje ord jag inte kan.",
+            "Svaret står alltid ordagrant i texten.",
+            "Att sammanfatta är att skriva av början.",
+            "Den som läser fort läser bra."
+          ],
+          "blad": [
+            {"id":"SVA-7-03-01","typ":"las","titel":"Första dagen","mal":["SVA-7-03.1","SVA-7-03.3"],"status":"utkast"},
+            {"id":"SVA-7-03-02","typ":"teori","titel":"Före, under och efter läsningen","mal":["SVA-7-03.1"],"status":"utkast"},
+            {"id":"SVA-7-03-03","typ":"ovning","titel":"Förbered läsningen","mal":["SVA-7-03.1"],"status":"utkast"},
+            {"id":"SVA-7-03-04","typ":"teori","titel":"Gissa ordet av sammanhanget","mal":["SVA-7-03.2"],"status":"utkast"},
+            {"id":"SVA-7-03-05","typ":"ovning","titel":"Ordledtrådar","mal":["SVA-7-03.2"],"status":"utkast"},
+            {"id":"SVA-7-03-06","typ":"teori","titel":"På, mellan och bortom raderna","mal":["SVA-7-03.3"],"status":"utkast"},
+            {"id":"SVA-7-03-07","typ":"las","titel":"Cykeln","mal":["SVA-7-03.3"],"status":"utkast"},
+            {"id":"SVA-7-03-08","typ":"ovning","titel":"Tre sorters frågor","mal":["SVA-7-03.3"],"status":"utkast"},
+            {"id":"SVA-7-03-09","typ":"teori","titel":"Sammanfatta: vem, vad, var, när, varför","mal":["SVA-7-03.4"],"status":"utkast"},
+            {"id":"SVA-7-03-10","typ":"ovning","titel":"Sammanfatta berättelsen","mal":["SVA-7-03.4"],"status":"utkast"},
+            {"id":"SVA-7-03-11","typ":"sammanfattning","titel":"Läsa berättelser på en sida","mal":["SVA-7-03.1","SVA-7-03.2","SVA-7-03.3","SVA-7-03.4"],"status":"utkast"},
+            {"id":"SVA-7-03-12","typ":"diagnos","titel":"Diagnos: läsa berättelser","mal":["SVA-7-03.1","SVA-7-03.2","SVA-7-03.3","SVA-7-03.4"],"status":"utkast"},
+            {"id":"SVA-7-03-13","typ":"repetition","titel":"En gång till: frågor och sammanfattning","mal":["SVA-7-03.3","SVA-7-03.4"],"status":"utkast"},
+            {"id":"SVA-7-03-14","typ":"utmaning","titel":"Vad hände sedan?","mal":["SVA-7-03.1","SVA-7-03.3"],"status":"utkast"}
+          ] },
+        { "id": "SVA-7-04", "titel": "Skolspråk och vardagsspråk", "termin": "vt", "veckor": 4,
+          "laroplan": ["SVA.7-9.4.3","SVA.7-9.4.2","SVA.7-9.1.7"],
+          "forkunskaper": ["SVA-7-01"],
+          "mal": [
+            {"id":"SVA-7-04.1","text":"Jag kan skilja på vardagsord och skolspråkets ord och byta mellan dem."},
+            {"id":"SVA-7-04.2","text":"Jag kan förklara ett flertydigt ord med hjälp av sammanhanget."},
+            {"id":"SVA-7-04.3","text":"Jag kan ordna ord i överordnade och underordnade begrepp."},
+            {"id":"SVA-7-04.4","text":"Jag kan välja mellan synonymer med olika nyans."}
+          ],
+          "missuppfattningar": [
+            "Skolspråk är bara svåra ord för samma sak.",
+            "Ett ord har en enda betydelse.",
+            "Synonymer betyder exakt samma sak.",
+            "Kan jag prata svenska med kompisar så kan jag skolans språk."
+          ],
+          "blad": [
+            {"id":"SVA-7-04-01","typ":"teori","titel":"Två sorters svenska: på rasten och i läroboken","mal":["SVA-7-04.1"],"status":"utkast"},
+            {"id":"SVA-7-04-02","typ":"ovning","titel":"Säg det på skolspråk","mal":["SVA-7-04.1"],"status":"utkast"},
+            {"id":"SVA-7-04-03","typ":"teori","titel":"Ett ord, flera betydelser","mal":["SVA-7-04.2"],"status":"utkast"},
+            {"id":"SVA-7-04-04","typ":"ovning","titel":"Vilken betydelse?","mal":["SVA-7-04.2"],"status":"utkast"},
+            {"id":"SVA-7-04-05","typ":"teori","titel":"Ordtrappor: överordnat och underordnat","mal":["SVA-7-04.3"],"status":"utkast"},
+            {"id":"SVA-7-04-06","typ":"ovning","titel":"Sortera begreppen","mal":["SVA-7-04.3"],"status":"utkast"},
+            {"id":"SVA-7-04-07","typ":"teori","titel":"Synonymer är inte tvillingar","mal":["SVA-7-04.4"],"status":"utkast"},
+            {"id":"SVA-7-04-08","typ":"ovning","titel":"Välj rätt nyans","mal":["SVA-7-04.4"],"status":"utkast"},
+            {"id":"SVA-7-04-09","typ":"las","titel":"En lärobokstext – så knäcker du den","mal":["SVA-7-04.1","SVA-7-04.2"],"status":"utkast"},
+            {"id":"SVA-7-04-10","typ":"sammanfattning","titel":"Skolspråk på en sida","mal":["SVA-7-04.1","SVA-7-04.2","SVA-7-04.3","SVA-7-04.4"],"status":"utkast"},
+            {"id":"SVA-7-04-11","typ":"diagnos","titel":"Diagnos: skolspråk och vardagsspråk","mal":["SVA-7-04.1","SVA-7-04.2","SVA-7-04.3","SVA-7-04.4"],"status":"utkast"},
+            {"id":"SVA-7-04-12","typ":"repetition","titel":"En gång till: betydelser och begrepp","mal":["SVA-7-04.2","SVA-7-04.3"],"status":"utkast"},
+            {"id":"SVA-7-04-13","typ":"utmaning","titel":"Skriv om läroboken till vardagsspråk – och tillbaka","mal":["SVA-7-04.1","SVA-7-04.4"],"status":"utkast"}
+          ] },
+        { "id": "SVA-7-05", "titel": "Berätta och beskriv: tempus, genus och kongruens", "termin": "vt", "veckor": 5,
+          "laroplan": ["SVA.7-9.1.4","SVA.7-9.1.5","SVA.7-9.1.6","SVA.7-9.3.2"],
+          "forkunskaper": ["SVA-7-02","SVA-7-03"],
+          "mal": [
+            {"id":"SVA-7-05.1","text":"Jag kan hålla samma tempus genom en berättelse."},
+            {"id":"SVA-7-05.2","text":"Jag kan välja en eller ett och böja substantivet i bestämd form och plural."},
+            {"id":"SVA-7-05.3","text":"Jag kan böja adjektivet så att det passar substantivet."},
+            {"id":"SVA-7-05.4","text":"Jag kan skriva en berättelse med person- och miljöbeskrivning och bearbeta den efter respons."}
+          ],
+          "missuppfattningar": [
+            "Det finns en regel som alltid säger om ett ord är en eller ett.",
+            "Adjektivet ser likadant ut hur substantivet än ser ut.",
+            "Man kan byta tempus fritt i en berättelse.",
+            "Perfekt och preteritum betyder samma sak."
+          ],
+          "blad": [
+            {"id":"SVA-7-05-01","typ":"teori","titel":"Tempus: när händer det?","mal":["SVA-7-05.1"],"status":"utkast"},
+            {"id":"SVA-7-05-02","typ":"ovning","titel":"Håll tiden","mal":["SVA-7-05.1"],"status":"utkast"},
+            {"id":"SVA-7-05-03","typ":"teori","titel":"Preteritum eller perfekt?","mal":["SVA-7-05.1"],"status":"utkast"},
+            {"id":"SVA-7-05-04","typ":"teori","titel":"En eller ett – och bestämd form","mal":["SVA-7-05.2"],"status":"utkast"},
+            {"id":"SVA-7-05-05","typ":"ovning","titel":"Böj substantiven","mal":["SVA-7-05.2"],"status":"utkast"},
+            {"id":"SVA-7-05-06","typ":"teori","titel":"Kongruens: en röd bil, ett rött hus, röda bilar","mal":["SVA-7-05.3"],"status":"utkast"},
+            {"id":"SVA-7-05-07","typ":"ovning","titel":"Få orden att passa ihop","mal":["SVA-7-05.3"],"status":"utkast"},
+            {"id":"SVA-7-05-08","typ":"las","titel":"Modellberättelse: Regnet","mal":["SVA-7-05.4"],"status":"utkast"},
+            {"id":"SVA-7-05-09","typ":"skriv","titel":"Skriv en berättelse","mal":["SVA-7-05.4"],"status":"utkast"},
+            {"id":"SVA-7-05-10","typ":"ovning","titel":"Respons: två stjärnor och en önskan","mal":["SVA-7-05.4"],"status":"utkast"},
+            {"id":"SVA-7-05-11","typ":"sammanfattning","titel":"Tempus, genus och kongruens på en sida","mal":["SVA-7-05.1","SVA-7-05.2","SVA-7-05.3","SVA-7-05.4"],"status":"utkast"},
+            {"id":"SVA-7-05-12","typ":"diagnos","titel":"Diagnos: tempus, genus och kongruens","mal":["SVA-7-05.1","SVA-7-05.2","SVA-7-05.3","SVA-7-05.4"],"status":"utkast"},
+            {"id":"SVA-7-05-13","typ":"repetition","titel":"En gång till: böj och håll tiden","mal":["SVA-7-05.1","SVA-7-05.2","SVA-7-05.3"],"status":"utkast"},
+            {"id":"SVA-7-05-14","typ":"utmaning","titel":"Felsökaren: tjugo fel i en berättelse","mal":["SVA-7-05.1","SVA-7-05.2","SVA-7-05.3"],"status":"utkast"}
+          ] },
+        { "id": "SVA-7-06", "titel": "Så låter svenska: uttal och betoning", "termin": "vt", "veckor": 3,
+          "laroplan": ["SVA.7-9.2.5","SVA.7-9.2.4","SVA.7-9.3.6"],
+          "forkunskaper": [],
+          "mal": [
+            {"id":"SVA-7-06.1","text":"Jag kan höra och markera betoning i ord och fraser."},
+            {"id":"SVA-7-06.2","text":"Jag kan skilja på långa och korta vokaler."},
+            {"id":"SVA-7-06.3","text":"Jag kan lyssna på en inläst text eller ett radioprogram och återge huvuddragen."},
+            {"id":"SVA-7-06.4","text":"Jag kan berätta muntligt så att lyssnaren följer med."}
+          ],
+          "missuppfattningar": [
+            "Bra uttal är att låta som en infödd.",
+            "Varje ljud måste bli perfekt för att man ska bli förstådd.",
+            "Alla ord i en mening ska uttalas lika starkt.",
+            "Brytning betyder att man kan lite svenska."
+          ],
+          "blad": [
+            {"id":"SVA-7-06-01","typ":"teori","titel":"Betoning: det starka ordet","mal":["SVA-7-06.1"],"status":"utkast"},
+            {"id":"SVA-7-06-02","typ":"ovning","titel":"Markera betoningen","mal":["SVA-7-06.1"],"status":"utkast"},
+            {"id":"SVA-7-06-03","typ":"teori","titel":"Lång eller kort vokal: glas eller glass?","mal":["SVA-7-06.2"],"status":"utkast"},
+            {"id":"SVA-7-06-04","typ":"ovning","titel":"Ordpar som nästan låter lika","mal":["SVA-7-06.2"],"status":"utkast"},
+            {"id":"SVA-7-06-05","typ":"teori","titel":"Satsmelodi och pauser","mal":["SVA-7-06.1","SVA-7-06.4"],"status":"utkast"},
+            {"id":"SVA-7-06-06","typ":"laboration","titel":"Läs högt, spela in, lyssna","mal":["SVA-7-06.1","SVA-7-06.2"],"status":"utkast"},
+            {"id":"SVA-7-06-07","typ":"teori","titel":"Lyssna med en plan","mal":["SVA-7-06.3"],"status":"utkast"},
+            {"id":"SVA-7-06-08","typ":"ovning","titel":"Lyssna och anteckna","mal":["SVA-7-06.3"],"status":"utkast"},
+            {"id":"SVA-7-06-09","typ":"ovning","titel":"Berätta muntligt: min minut","mal":["SVA-7-06.4"],"status":"utkast"},
+            {"id":"SVA-7-06-10","typ":"sammanfattning","titel":"Uttal och betoning på en sida","mal":["SVA-7-06.1","SVA-7-06.2","SVA-7-06.3","SVA-7-06.4"],"status":"utkast"},
+            {"id":"SVA-7-06-11","typ":"diagnos","titel":"Diagnos: uttal och lyssnande","mal":["SVA-7-06.1","SVA-7-06.2","SVA-7-06.3","SVA-7-06.4"],"status":"utkast"},
+            {"id":"SVA-7-06-12","typ":"repetition","titel":"En gång till: betoning och vokallängd","mal":["SVA-7-06.1","SVA-7-06.2"],"status":"utkast"},
+            {"id":"SVA-7-06-13","typ":"utmaning","titel":"Tungvrickare","mal":["SVA-7-06.1","SVA-7-06.2"],"status":"utkast"}
+          ] },
+        { "id": "SVA-7-07", "titel": "Förklara och instruera", "termin": "vt", "veckor": 4,
+          "laroplan": ["SVA.7-9.3.5","SVA.7-9.1.4","SVA.7-9.1.6"],
+          "forkunskaper": ["SVA-7-04"],
+          "mal": [
+            {"id":"SVA-7-07.1","text":"Jag kan känna igen en förklarande text och dess delar."},
+            {"id":"SVA-7-07.2","text":"Jag kan uttrycka orsak och följd med sambandsord."},
+            {"id":"SVA-7-07.3","text":"Jag kan skriva en instruktion med verb i imperativ."},
+            {"id":"SVA-7-07.4","text":"Jag kan skriva en förklarande text med stycken."}
+          ],
+          "missuppfattningar": [
+            "”Därför” och ”eftersom” betyder samma sak och används på samma sätt.",
+            "Ett stycke är ett visst antal rader.",
+            "En instruktion ska skrivas som en berättelse."
+          ],
+          "blad": [
+            {"id":"SVA-7-07-01","typ":"las","titel":"Varför har vi skottdag?","mal":["SVA-7-07.1"],"status":"utkast"},
+            {"id":"SVA-7-07-02","typ":"teori","titel":"Den förklarande textens delar","mal":["SVA-7-07.1"],"status":"utkast"},
+            {"id":"SVA-7-07-03","typ":"teori","titel":"Orsak och följd: eftersom, därför, så att","mal":["SVA-7-07.2"],"status":"utkast"},
+            {"id":"SVA-7-07-04","typ":"ovning","titel":"Bind ihop orsak och följd","mal":["SVA-7-07.2"],"status":"utkast"},
+            {"id":"SVA-7-07-05","typ":"teori","titel":"Imperativ: gör så här","mal":["SVA-7-07.3"],"status":"utkast"},
+            {"id":"SVA-7-07-06","typ":"ovning","titel":"Skriv instruktionen","mal":["SVA-7-07.3"],"status":"utkast"},
+            {"id":"SVA-7-07-07","typ":"teori","titel":"Stycken och kärnmeningar","mal":["SVA-7-07.4"],"status":"utkast"},
+            {"id":"SVA-7-07-08","typ":"skriv","titel":"Skriv en förklarande text","mal":["SVA-7-07.1","SVA-7-07.4"],"status":"utkast"},
+            {"id":"SVA-7-07-09","typ":"sammanfattning","titel":"Förklara och instruera på en sida","mal":["SVA-7-07.1","SVA-7-07.2","SVA-7-07.3","SVA-7-07.4"],"status":"utkast"},
+            {"id":"SVA-7-07-10","typ":"diagnos","titel":"Diagnos: förklara och instruera","mal":["SVA-7-07.1","SVA-7-07.2","SVA-7-07.3","SVA-7-07.4"],"status":"utkast"},
+            {"id":"SVA-7-07-11","typ":"repetition","titel":"En gång till: orsak och följd","mal":["SVA-7-07.2"],"status":"utkast"},
+            {"id":"SVA-7-07-12","typ":"utmaning","titel":"Förklara för en sjuåring – och för en expert","mal":["SVA-7-07.1","SVA-7-07.4"],"status":"utkast"}
+          ] },
+        { "id": "SVA-7-08", "titel": "Sök och granska", "termin": "vt", "veckor": 3,
+          "laroplan": ["SVA.7-9.5.1","SVA.7-9.5.3","SVA.7-9.5.2"],
+          "forkunskaper": ["SVA-7-04"],
+          "mal": [
+            {"id":"SVA-7-08.1","text":"Jag kan välja sökord och söka information på svenska."},
+            {"id":"SVA-7-08.2","text":"Jag kan granska en källa med frågorna vem, vad, när och varför."},
+            {"id":"SVA-7-08.3","text":"Jag kan skriva med egna ord och ange källa."}
+          ],
+          "missuppfattningar": [
+            "Det som kommer först bland träffarna är mest sant.",
+            "Att byta några ord är att skriva med egna ord.",
+            "En källa på mitt modersmål räknas inte."
+          ],
+          "blad": [
+            {"id":"SVA-7-08-01","typ":"teori","titel":"Från fråga till sökord","mal":["SVA-7-08.1"],"status":"utkast"},
+            {"id":"SVA-7-08-02","typ":"ovning","titel":"Hitta sökorden","mal":["SVA-7-08.1"],"status":"utkast"},
+            {"id":"SVA-7-08-03","typ":"teori","titel":"Fråga källan: vem, vad, när, varför?","mal":["SVA-7-08.2"],"status":"utkast"},
+            {"id":"SVA-7-08-04","typ":"ovning","titel":"Granska tre källor","mal":["SVA-7-08.2"],"status":"utkast"},
+            {"id":"SVA-7-08-05","typ":"teori","titel":"Egna ord – inte kopiera","mal":["SVA-7-08.3"],"status":"utkast"},
+            {"id":"SVA-7-08-06","typ":"ovning","titel":"Skriv om och ange källa","mal":["SVA-7-08.3"],"status":"utkast"},
+            {"id":"SVA-7-08-07","typ":"sammanfattning","titel":"Sök och granska på en sida","mal":["SVA-7-08.1","SVA-7-08.2","SVA-7-08.3"],"status":"utkast"},
+            {"id":"SVA-7-08-08","typ":"diagnos","titel":"Diagnos: sök och granska","mal":["SVA-7-08.1","SVA-7-08.2","SVA-7-08.3"],"status":"utkast"},
+            {"id":"SVA-7-08-09","typ":"repetition","titel":"En gång till: källans fyra frågor","mal":["SVA-7-08.2"],"status":"utkast"},
+            {"id":"SVA-7-08-10","typ":"utmaning","titel":"Samma nyhet på två språk","mal":["SVA-7-08.2","SVA-7-08.3"],"status":"utkast"}
+          ] }
+      ] },
+    { "ak": "8",
+      "oversikt": "Året fördjupar: bisatser för orsak, följd och villkor, ordbildning och idiom, analys av berättelser, argumentation med sambandsord, presentation, referat och textbindning samt texter i medier.",
+      "milstolpar": [
+        "Efter åk 8 kan eleven uttrycka orsak, följd och villkor med bisatser och få ordföljden rätt i dem.",
+        "Efter åk 8 kan eleven analysera tema, berättare och bildspråk i en berättelse och koppla den till egna erfarenheter.",
+        "Efter åk 8 kan eleven förstå nya ord genom sammansättning, prefix och suffix och känna igen vanliga idiom och partikelverb.",
+        "Efter åk 8 kan eleven skriva en insändare och ett referat med sambandsord, referatmarkörer och källhänvisning.",
+        "Efter åk 8 kan eleven hålla en presentation med stödord, leda ett kort samtal och sammanfatta vad som sagts."
+      ],
+      "enheter": [
+        { "id": "SVA-8-01", "titel": "Bisatser: orsak, följd och villkor", "termin": "ht", "veckor": 4,
+          "laroplan": ["SVA.7-9.1.6"],
+          "forkunskaper": ["SVA-7-02"],
+          "mal": [
+            {"id":"SVA-8-01.1","text":"Jag kan skilja på huvudsats och bisats."},
+            {"id":"SVA-8-01.2","text":"Jag kan uttrycka orsak, följd och villkor med bisatser."},
+            {"id":"SVA-8-01.3","text":"Jag kan placera ”inte” före verbet i en bisats."},
+            {"id":"SVA-8-01.4","text":"Jag kan börja en mening med en bisats och få ordföljden rätt efteråt."}
+          ],
+          "missuppfattningar": [
+            "Ordföljden är likadan i alla satser.",
+            "”Eftersom” och ”därför” går att byta mot varandra utan att ändra något.",
+            "En bisats kan stå ensam som mening."
+          ],
+          "blad": [
+            {"id":"SVA-8-01-01","typ":"teori","titel":"Huvudsats och bisats","mal":["SVA-8-01.1"],"status":"utkast"},
+            {"id":"SVA-8-01-02","typ":"ovning","titel":"Hitta bisatsen","mal":["SVA-8-01.1"],"status":"utkast"},
+            {"id":"SVA-8-01-03","typ":"teori","titel":"Orsak: eftersom och därför att","mal":["SVA-8-01.2"],"status":"utkast"},
+            {"id":"SVA-8-01-04","typ":"teori","titel":"Följd och villkor: så att, om, ifall","mal":["SVA-8-01.2"],"status":"utkast"},
+            {"id":"SVA-8-01-05","typ":"ovning","titel":"Varför? Vad händer då? På vilket villkor?","mal":["SVA-8-01.2"],"status":"utkast"},
+            {"id":"SVA-8-01-06","typ":"teori","titel":"”Inte” i bisatsen","mal":["SVA-8-01.3"],"status":"utkast"},
+            {"id":"SVA-8-01-07","typ":"ovning","titel":"Flytta ”inte”","mal":["SVA-8-01.3"],"status":"utkast"},
+            {"id":"SVA-8-01-08","typ":"teori","titel":"Bisatsen först – sedan verbet","mal":["SVA-8-01.4"],"status":"utkast"},
+            {"id":"SVA-8-01-09","typ":"ovning","titel":"Vänd på meningen","mal":["SVA-8-01.4"],"status":"utkast"},
+            {"id":"SVA-8-01-10","typ":"sammanfattning","titel":"Bisatser på en sida","mal":["SVA-8-01.1","SVA-8-01.2","SVA-8-01.3","SVA-8-01.4"],"status":"utkast"},
+            {"id":"SVA-8-01-11","typ":"diagnos","titel":"Diagnos: bisatser","mal":["SVA-8-01.1","SVA-8-01.2","SVA-8-01.3","SVA-8-01.4"],"status":"utkast"},
+            {"id":"SVA-8-01-12","typ":"repetition","titel":"En gång till: bisatsens ordföljd","mal":["SVA-8-01.3","SVA-8-01.4"],"status":"utkast"},
+            {"id":"SVA-8-01-13","typ":"utmaning","titel":"Bygg den längsta meningen som håller","mal":["SVA-8-01.2","SVA-8-01.4"],"status":"utkast"}
+          ] },
+        { "id": "SVA-8-02", "titel": "Läsa på djupet: tema, berättare och genrer", "termin": "ht", "veckor": 5,
+          "laroplan": ["SVA.7-9.1.1","SVA.7-9.1.3","SVA.7-9.3.1","SVA.7-9.3.2","SVA.7-9.3.3"],
+          "forkunskaper": ["SVA-7-03"],
+          "mal": [
+            {"id":"SVA-8-02.1","text":"Jag kan skilja på handling, tema och budskap."},
+            {"id":"SVA-8-02.2","text":"Jag kan säga vem som berättar och hur det påverkar texten."},
+            {"id":"SVA-8-02.3","text":"Jag kan hitta bildspråk och tillbakablickar i en berättelse."},
+            {"id":"SVA-8-02.4","text":"Jag kan koppla en text till egna erfarenheter och till andra berättelser jag känner till."},
+            {"id":"SVA-8-02.5","text":"Jag kan känna igen några genrer och säga vad som är typiskt för dem."}
+          ],
+          "missuppfattningar": [
+            "Tema är samma sak som handling.",
+            "Berättaren är författaren.",
+            "Bildspråk ska förstås ordagrant.",
+            "Berättelser från mitt eller andras hemland passar inte i en analys."
+          ],
+          "blad": [
+            {"id":"SVA-8-02-01","typ":"las","titel":"Tröjan","mal":["SVA-8-02.1","SVA-8-02.2"],"status":"utkast"},
+            {"id":"SVA-8-02-02","typ":"teori","titel":"Handling, tema, budskap","mal":["SVA-8-02.1"],"status":"utkast"},
+            {"id":"SVA-8-02-03","typ":"ovning","titel":"Vad handlar den om – egentligen?","mal":["SVA-8-02.1"],"status":"utkast"},
+            {"id":"SVA-8-02-04","typ":"teori","titel":"Vem berättar?","mal":["SVA-8-02.2"],"status":"utkast"},
+            {"id":"SVA-8-02-05","typ":"ovning","titel":"Jag eller hon?","mal":["SVA-8-02.2"],"status":"utkast"},
+            {"id":"SVA-8-02-06","typ":"teori","titel":"Bildspråk och tillbakablickar","mal":["SVA-8-02.3"],"status":"utkast"},
+            {"id":"SVA-8-02-07","typ":"ovning","titel":"Hitta bilderna och hoppen i tiden","mal":["SVA-8-02.3"],"status":"utkast"},
+            {"id":"SVA-8-02-08","typ":"teori","titel":"Genrer: saga, deckare, fantasy och realism","mal":["SVA-8-02.5"],"status":"utkast"},
+            {"id":"SVA-8-02-09","typ":"ovning","titel":"Vilken genre?","mal":["SVA-8-02.5"],"status":"utkast"},
+            {"id":"SVA-8-02-10","typ":"teori","titel":"Texten och du: koppla till det du vet","mal":["SVA-8-02.4"],"status":"utkast"},
+            {"id":"SVA-8-02-11","typ":"skriv","titel":"Skriv om en text du har läst","mal":["SVA-8-02.4"],"status":"utkast"},
+            {"id":"SVA-8-02-12","typ":"sammanfattning","titel":"Läsa på djupet på en sida","mal":["SVA-8-02.1","SVA-8-02.2","SVA-8-02.3","SVA-8-02.4","SVA-8-02.5"],"status":"utkast"},
+            {"id":"SVA-8-02-13","typ":"diagnos","titel":"Diagnos: läsa på djupet","mal":["SVA-8-02.1","SVA-8-02.2","SVA-8-02.3","SVA-8-02.4","SVA-8-02.5"],"status":"utkast"},
+            {"id":"SVA-8-02-14","typ":"repetition","titel":"En gång till: tema och berättare","mal":["SVA-8-02.1","SVA-8-02.2"],"status":"utkast"},
+            {"id":"SVA-8-02-15","typ":"utmaning","titel":"En saga, två länder","mal":["SVA-8-02.4","SVA-8-02.5"],"status":"utkast"}
+          ] },
+        { "id": "SVA-8-03", "titel": "Ordbildning: sätt ihop och bygg ut", "termin": "ht", "veckor": 3,
+          "laroplan": ["SVA.7-9.4.4","SVA.7-9.4.3"],
+          "forkunskaper": ["SVA-7-04"],
+          "mal": [
+            {"id":"SVA-8-03.1","text":"Jag kan dela upp ett sammansatt ord och förstå det med hjälp av delarna."},
+            {"id":"SVA-8-03.2","text":"Jag kan förstå och använda vanliga prefix som o-, miss-, be- och för-."},
+            {"id":"SVA-8-03.3","text":"Jag kan förstå och använda vanliga suffix som -het, -ning, -lig, -bar och -lös."},
+            {"id":"SVA-8-03.4","text":"Jag kan bilda en ordfamilj av ett grundord."}
+          ],
+          "missuppfattningar": [
+            "Det första ledet i en sammansättning är det viktigaste.",
+            "Sammansatta ord skrivs isär, som på engelska.",
+            "Varje nytt ord måste läras in från början."
+          ],
+          "blad": [
+            {"id":"SVA-8-03-01","typ":"teori","titel":"Sammansatta ord: sista ledet bestämmer","mal":["SVA-8-03.1"],"status":"utkast"},
+            {"id":"SVA-8-03-02","typ":"ovning","titel":"Dela upp de långa orden","mal":["SVA-8-03.1"],"status":"utkast"},
+            {"id":"SVA-8-03-03","typ":"teori","titel":"Prefix: små förled som ändrar allt","mal":["SVA-8-03.2"],"status":"utkast"},
+            {"id":"SVA-8-03-04","typ":"ovning","titel":"Bygg med prefix","mal":["SVA-8-03.2"],"status":"utkast"},
+            {"id":"SVA-8-03-05","typ":"teori","titel":"Suffix: ändelser som byter ordklass","mal":["SVA-8-03.3"],"status":"utkast"},
+            {"id":"SVA-8-03-06","typ":"ovning","titel":"Bygg med suffix","mal":["SVA-8-03.3"],"status":"utkast"},
+            {"id":"SVA-8-03-07","typ":"teori","titel":"Ordfamiljer","mal":["SVA-8-03.4"],"status":"utkast"},
+            {"id":"SVA-8-03-08","typ":"ovning","titel":"Ett ord blir tio","mal":["SVA-8-03.4"],"status":"utkast"},
+            {"id":"SVA-8-03-09","typ":"sammanfattning","titel":"Ordbildning på en sida","mal":["SVA-8-03.1","SVA-8-03.2","SVA-8-03.3","SVA-8-03.4"],"status":"utkast"},
+            {"id":"SVA-8-03-10","typ":"diagnos","titel":"Diagnos: ordbildning","mal":["SVA-8-03.1","SVA-8-03.2","SVA-8-03.3","SVA-8-03.4"],"status":"utkast"},
+            {"id":"SVA-8-03-11","typ":"repetition","titel":"En gång till: dela och bygg","mal":["SVA-8-03.1","SVA-8-03.2","SVA-8-03.3"],"status":"utkast"},
+            {"id":"SVA-8-03-12","typ":"utmaning","titel":"Uppfinn ett ord som borde finnas","mal":["SVA-8-03.1","SVA-8-03.4"],"status":"utkast"}
+          ] },
+        { "id": "SVA-8-04", "titel": "Tyck och argumentera", "termin": "vt", "veckor": 5,
+          "laroplan": ["SVA.7-9.3.5","SVA.7-9.1.4","SVA.7-9.1.5","SVA.7-9.2.2","SVA.7-9.4.5"],
+          "forkunskaper": ["SVA-8-01"],
+          "mal": [
+            {"id":"SVA-8-04.1","text":"Jag kan hitta tes och argument i en text."},
+            {"id":"SVA-8-04.2","text":"Jag kan använda sambandsord för att jämföra, motivera, ge exempel och problematisera."},
+            {"id":"SVA-8-04.3","text":"Jag kan skriva en insändare med tes, argument och motargument."},
+            {"id":"SVA-8-04.4","text":"Jag kan delta i en diskussion och bemöta andras argument på ett artigt sätt."}
+          ],
+          "missuppfattningar": [
+            "Ett argument är samma sak som en åsikt.",
+            "Att säga emot är oartigt.",
+            "Den som talar mest vinner.",
+            "Sambandsord är pynt – texten går lika bra utan."
+          ],
+          "blad": [
+            {"id":"SVA-8-04-01","typ":"las","titel":"Två insändare om läxor","mal":["SVA-8-04.1"],"status":"utkast"},
+            {"id":"SVA-8-04-02","typ":"teori","titel":"Tes och argument","mal":["SVA-8-04.1"],"status":"utkast"},
+            {"id":"SVA-8-04-03","typ":"ovning","titel":"Hitta tesen och argumenten","mal":["SVA-8-04.1"],"status":"utkast"},
+            {"id":"SVA-8-04-04","typ":"teori","titel":"Sambandsord som jämför, motiverar och ger exempel","mal":["SVA-8-04.2"],"status":"utkast"},
+            {"id":"SVA-8-04-05","typ":"ovning","titel":"Välj sambandsord","mal":["SVA-8-04.2"],"status":"utkast"},
+            {"id":"SVA-8-04-06","typ":"teori","titel":"Å ena sidan, å andra sidan: problematisera","mal":["SVA-8-04.2"],"status":"utkast"},
+            {"id":"SVA-8-04-07","typ":"teori","titel":"Insändarens delar","mal":["SVA-8-04.3"],"status":"utkast"},
+            {"id":"SVA-8-04-08","typ":"skriv","titel":"Skriv en insändare","mal":["SVA-8-04.3"],"status":"utkast"},
+            {"id":"SVA-8-04-09","typ":"teori","titel":"Säga emot med respekt","mal":["SVA-8-04.4"],"status":"utkast"},
+            {"id":"SVA-8-04-10","typ":"ovning","titel":"Fraser för diskussion","mal":["SVA-8-04.4"],"status":"utkast"},
+            {"id":"SVA-8-04-11","typ":"laboration","titel":"Fyra hörn","mal":["SVA-8-04.4"],"status":"utkast"},
+            {"id":"SVA-8-04-12","typ":"sammanfattning","titel":"Argumentera på en sida","mal":["SVA-8-04.1","SVA-8-04.2","SVA-8-04.3","SVA-8-04.4"],"status":"utkast"},
+            {"id":"SVA-8-04-13","typ":"diagnos","titel":"Diagnos: tyck och argumentera","mal":["SVA-8-04.1","SVA-8-04.2","SVA-8-04.3","SVA-8-04.4"],"status":"utkast"},
+            {"id":"SVA-8-04-14","typ":"repetition","titel":"En gång till: tes, argument, sambandsord","mal":["SVA-8-04.1","SVA-8-04.2"],"status":"utkast"},
+            {"id":"SVA-8-04-15","typ":"utmaning","titel":"Byt sida","mal":["SVA-8-04.2","SVA-8-04.3"],"status":"utkast"}
+          ] },
+        { "id": "SVA-8-05", "titel": "Idiom, fasta fraser och bildspråk", "termin": "vt", "veckor": 3,
+          "laroplan": ["SVA.7-9.4.4","SVA.7-9.4.2"],
+          "forkunskaper": ["SVA-8-03"],
+          "mal": [
+            {"id":"SVA-8-05.1","text":"Jag kan förstå vanliga svenska idiom och använda några av dem."},
+            {"id":"SVA-8-05.2","text":"Jag kan använda partikelverb och andra fasta fraser."},
+            {"id":"SVA-8-05.3","text":"Jag kan förklara liknelser och metaforer i vardagsspråk och texter."},
+            {"id":"SVA-8-05.4","text":"Jag kan jämföra uttryck på svenska med uttryck på andra språk jag kan."}
+          ],
+          "missuppfattningar": [
+            "Ett idiom går att förstå ord för ord.",
+            "Ett idiom kan översättas direkt till ett annat språk.",
+            "I ”tycka om” är ”om” oviktigt och kan tas bort."
+          ],
+          "blad": [
+            {"id":"SVA-8-05-01","typ":"teori","titel":"Idiom: när orden betyder något annat","mal":["SVA-8-05.1","SVA-8-05.4"],"status":"utkast"},
+            {"id":"SVA-8-05-02","typ":"ovning","titel":"Ugglor i mossen","mal":["SVA-8-05.1"],"status":"utkast"},
+            {"id":"SVA-8-05-03","typ":"teori","titel":"Partikelverb: tycka om, hälsa på, känna igen","mal":["SVA-8-05.2"],"status":"utkast"},
+            {"id":"SVA-8-05-04","typ":"ovning","titel":"Verb + litet ord","mal":["SVA-8-05.2"],"status":"utkast"},
+            {"id":"SVA-8-05-05","typ":"teori","titel":"Fasta fraser man bara måste kunna","mal":["SVA-8-05.2"],"status":"utkast"},
+            {"id":"SVA-8-05-06","typ":"teori","titel":"Bildspråk i vardagen","mal":["SVA-8-05.3"],"status":"utkast"},
+            {"id":"SVA-8-05-07","typ":"ovning","titel":"Bokstavligt eller bildligt?","mal":["SVA-8-05.3"],"status":"utkast"},
+            {"id":"SVA-8-05-08","typ":"ovning","titel":"Samma tanke, olika bild: jämför språken","mal":["SVA-8-05.4"],"status":"utkast"},
+            {"id":"SVA-8-05-09","typ":"sammanfattning","titel":"Idiom och fraser på en sida","mal":["SVA-8-05.1","SVA-8-05.2","SVA-8-05.3","SVA-8-05.4"],"status":"utkast"},
+            {"id":"SVA-8-05-10","typ":"diagnos","titel":"Diagnos: idiom och fasta fraser","mal":["SVA-8-05.1","SVA-8-05.2","SVA-8-05.3","SVA-8-05.4"],"status":"utkast"},
+            {"id":"SVA-8-05-11","typ":"repetition","titel":"En gång till: idiom och partikelverb","mal":["SVA-8-05.1","SVA-8-05.2"],"status":"utkast"},
+            {"id":"SVA-8-05-12","typ":"utmaning","titel":"Rita idiomet","mal":["SVA-8-05.1","SVA-8-05.3"],"status":"utkast"}
+          ] },
+        { "id": "SVA-8-06", "titel": "Tala inför andra och lyssna", "termin": "vt", "veckor": 4,
+          "laroplan": ["SVA.7-9.2.4","SVA.7-9.2.5","SVA.7-9.3.6","SVA.7-9.2.3"],
+          "forkunskaper": ["SVA-7-06"],
+          "mal": [
+            {"id":"SVA-8-06.1","text":"Jag kan planera en presentation med inledning, huvuddel och avslutning och tala med stödord."},
+            {"id":"SVA-8-06.2","text":"Jag kan använda betoning, tempo och pauser så att publiken förstår."},
+            {"id":"SVA-8-06.3","text":"Jag kan lyssna på ett radioprogram eller en inläst text och sammanfatta det viktigaste."},
+            {"id":"SVA-8-06.4","text":"Jag kan leda ett kort samtal och sammanfatta vad som har sagts."}
+          ],
+          "missuppfattningar": [
+            "Jag måste lära mig talet utantill.",
+            "Att tala fort låter mer flytande.",
+            "Den som leder samtalet ska prata mest."
+          ],
+          "blad": [
+            {"id":"SVA-8-06-01","typ":"teori","titel":"Planera: tre delar och stödord","mal":["SVA-8-06.1"],"status":"utkast"},
+            {"id":"SVA-8-06-02","typ":"ovning","titel":"Från text till stödord","mal":["SVA-8-06.1"],"status":"utkast"},
+            {"id":"SVA-8-06-03","typ":"teori","titel":"Fraser som bär en presentation","mal":["SVA-8-06.1"],"status":"utkast"},
+            {"id":"SVA-8-06-04","typ":"teori","titel":"Tempo, pauser och betoning","mal":["SVA-8-06.2"],"status":"utkast"},
+            {"id":"SVA-8-06-05","typ":"laboration","titel":"Träna i par: en minut","mal":["SVA-8-06.1","SVA-8-06.2"],"status":"utkast"},
+            {"id":"SVA-8-06-06","typ":"teori","titel":"Lyssna på radio och poddar: före, under, efter","mal":["SVA-8-06.3"],"status":"utkast"},
+            {"id":"SVA-8-06-07","typ":"ovning","titel":"Lyssna och sammanfatta","mal":["SVA-8-06.3"],"status":"utkast"},
+            {"id":"SVA-8-06-08","typ":"teori","titel":"Leda ett samtal","mal":["SVA-8-06.4"],"status":"utkast"},
+            {"id":"SVA-8-06-09","typ":"ovning","titel":"Samtalsledarens fraser","mal":["SVA-8-06.4"],"status":"utkast"},
+            {"id":"SVA-8-06-10","typ":"skriv","titel":"Planera din presentation","mal":["SVA-8-06.1"],"status":"utkast"},
+            {"id":"SVA-8-06-11","typ":"sammanfattning","titel":"Tala och lyssna på en sida","mal":["SVA-8-06.1","SVA-8-06.2","SVA-8-06.3","SVA-8-06.4"],"status":"utkast"},
+            {"id":"SVA-8-06-12","typ":"diagnos","titel":"Diagnos: tala och lyssna","mal":["SVA-8-06.1","SVA-8-06.2","SVA-8-06.3","SVA-8-06.4"],"status":"utkast"},
+            {"id":"SVA-8-06-13","typ":"repetition","titel":"En gång till: stödord och pauser","mal":["SVA-8-06.1","SVA-8-06.2"],"status":"utkast"},
+            {"id":"SVA-8-06-14","typ":"utmaning","titel":"Berätta samma sak för tre olika lyssnare","mal":["SVA-8-06.1","SVA-8-06.2"],"status":"utkast"}
+          ] },
+        { "id": "SVA-8-07", "titel": "Referera, citera och binda ihop text", "termin": "vt", "veckor": 4,
+          "laroplan": ["SVA.7-9.1.2","SVA.7-9.5.2","SVA.7-9.5.1","SVA.7-9.1.6"],
+          "forkunskaper": ["SVA-7-08","SVA-8-01"],
+          "mal": [
+            {"id":"SVA-8-07.1","text":"Jag kan skriva ett referat med referatmarkörer."},
+            {"id":"SVA-8-07.2","text":"Jag kan citera och göra en källhänvisning."},
+            {"id":"SVA-8-07.3","text":"Jag kan binda ihop en text med sambandsord, pronomen och synonymer."},
+            {"id":"SVA-8-07.4","text":"Jag kan förbereda och göra en intervju."}
+          ],
+          "missuppfattningar": [
+            "I ett referat får jag säga vad jag tycker.",
+            "Byter jag några ord är det mina egna ord.",
+            "Det är bäst att upprepa samma ord hela tiden så blir det tydligt."
+          ],
+          "blad": [
+            {"id":"SVA-8-07-01","typ":"las","titel":"Reportage: Kvällsöppet på fritidsgården","mal":["SVA-8-07.1"],"status":"utkast"},
+            {"id":"SVA-8-07-02","typ":"teori","titel":"Referat: kort, neutralt, egna ord","mal":["SVA-8-07.1"],"status":"utkast"},
+            {"id":"SVA-8-07-03","typ":"teori","titel":"Referatmarkörer: hon menar, enligt artikeln","mal":["SVA-8-07.1"],"status":"utkast"},
+            {"id":"SVA-8-07-04","typ":"ovning","titel":"Skriv om med referatmarkörer","mal":["SVA-8-07.1"],"status":"utkast"},
+            {"id":"SVA-8-07-05","typ":"teori","titel":"Citat och källhänvisning","mal":["SVA-8-07.2"],"status":"utkast"},
+            {"id":"SVA-8-07-06","typ":"ovning","titel":"Citat eller referat?","mal":["SVA-8-07.2"],"status":"utkast"},
+            {"id":"SVA-8-07-07","typ":"teori","titel":"Textbindning: han, den, detta och andra trådar","mal":["SVA-8-07.3"],"status":"utkast"},
+            {"id":"SVA-8-07-08","typ":"ovning","titel":"Bind ihop meningarna","mal":["SVA-8-07.3"],"status":"utkast"},
+            {"id":"SVA-8-07-09","typ":"teori","titel":"Intervjua: öppna och slutna frågor","mal":["SVA-8-07.4"],"status":"utkast"},
+            {"id":"SVA-8-07-10","typ":"laboration","titel":"Gör en intervju","mal":["SVA-8-07.4"],"status":"utkast"},
+            {"id":"SVA-8-07-11","typ":"skriv","titel":"Skriv ett referat","mal":["SVA-8-07.1","SVA-8-07.2","SVA-8-07.3"],"status":"utkast"},
+            {"id":"SVA-8-07-12","typ":"sammanfattning","titel":"Referat och textbindning på en sida","mal":["SVA-8-07.1","SVA-8-07.2","SVA-8-07.3","SVA-8-07.4"],"status":"utkast"},
+            {"id":"SVA-8-07-13","typ":"diagnos","titel":"Diagnos: referat, citat och textbindning","mal":["SVA-8-07.1","SVA-8-07.2","SVA-8-07.3","SVA-8-07.4"],"status":"utkast"},
+            {"id":"SVA-8-07-14","typ":"repetition","titel":"En gång till: referatmarkörer och pronomen","mal":["SVA-8-07.1","SVA-8-07.3"],"status":"utkast"},
+            {"id":"SVA-8-07-15","typ":"utmaning","titel":"Referera en intervju","mal":["SVA-8-07.1","SVA-8-07.4"],"status":"utkast"}
+          ] },
+        { "id": "SVA-8-08", "titel": "Texter på nätet, i film och i radio", "termin": "vt", "veckor": 3,
+          "laroplan": ["SVA.7-9.3.7","SVA.7-9.3.6","SVA.7-9.4.6","SVA.7-9.1.4"],
+          "forkunskaper": ["SVA-7-08"],
+          "mal": [
+            {"id":"SVA-8-08.1","text":"Jag kan beskriva hur en film berättar med bild och ljud."},
+            {"id":"SVA-8-08.2","text":"Jag kan förklara hur ord och bild samspelar i reklam och på webbsidor."},
+            {"id":"SVA-8-08.3","text":"Jag kan förklara vad yttrandefrihet är, var gränserna går och hur jag skyddar min integritet."},
+            {"id":"SVA-8-08.4","text":"Jag kan planera en egen text där ord, bild och ljud samspelar."}
+          ],
+          "missuppfattningar": [
+            "Yttrandefrihet betyder att man får säga vad som helst utan följder.",
+            "En bild visar alltid sanningen.",
+            "Det jag lagt ut kan jag alltid ta bort."
+          ],
+          "blad": [
+            {"id":"SVA-8-08-01","typ":"teori","titel":"Film berättar med bild och ljud","mal":["SVA-8-08.1"],"status":"utkast"},
+            {"id":"SVA-8-08-02","typ":"ovning","titel":"Beskriv en scen","mal":["SVA-8-08.1"],"status":"utkast"},
+            {"id":"SVA-8-08-03","typ":"teori","titel":"Ord + bild i reklam och på webben","mal":["SVA-8-08.2","SVA-8-08.4"],"status":"utkast"},
+            {"id":"SVA-8-08-04","typ":"ovning","titel":"Granska en annons","mal":["SVA-8-08.2"],"status":"utkast"},
+            {"id":"SVA-8-08-05","typ":"teori","titel":"Yttrandefrihet och dess gränser","mal":["SVA-8-08.3"],"status":"utkast"},
+            {"id":"SVA-8-08-06","typ":"teori","titel":"Din integritet på nätet","mal":["SVA-8-08.3"],"status":"utkast"},
+            {"id":"SVA-8-08-07","typ":"ovning","titel":"Får man skriva så?","mal":["SVA-8-08.3"],"status":"utkast"},
+            {"id":"SVA-8-08-08","typ":"projekt","titel":"Gör ett ljudreportage","mal":["SVA-8-08.4"],"status":"utkast"},
+            {"id":"SVA-8-08-09","typ":"sammanfattning","titel":"Medier på en sida","mal":["SVA-8-08.1","SVA-8-08.2","SVA-8-08.3","SVA-8-08.4"],"status":"utkast"},
+            {"id":"SVA-8-08-10","typ":"diagnos","titel":"Diagnos: texter i medier","mal":["SVA-8-08.1","SVA-8-08.2","SVA-8-08.3","SVA-8-08.4"],"status":"utkast"},
+            {"id":"SVA-8-08-11","typ":"repetition","titel":"En gång till: yttrandefrihet och bildspråk","mal":["SVA-8-08.1","SVA-8-08.3"],"status":"utkast"},
+            {"id":"SVA-8-08-12","typ":"utmaning","titel":"Samma nyhet i tre medier","mal":["SVA-8-08.2","SVA-8-08.4"],"status":"utkast"}
+          ] }
+      ] },
+    { "ak": "9",
+      "oversikt": "Året knyter ihop mot betygskriterierna: författare och epoker, kunskapsspråk, debattartikel, utredande text, novellanalys, stil och sammanhang, tal och samtal. Sista enheterna finslipar språket inför slutbetyget.",
+      "milstolpar": [
+        "Eleven samtalar om och diskuterar varierande ämnen så att samtalet utvecklas, framför åsikter med underbyggda argument och genomför muntliga framställningar med fungerande struktur; talet kan innehålla andraspråksdrag (bedöms i slutet av åk 9).",
+        "Eleven skriver olika slags texter med språklig variation, fungerande struktur och innehåll och anpassning till texttyp, syfte, mottagare och sammanhang, och följer språkliga normer; texterna kan innehålla andraspråksdrag (bedöms i slutet av åk 9).",
+        "Eleven läser skönlitteratur och sakprosa med flyt och god förståelse, sammanfattar texter och för resonemang om innehållet (bedöms i slutet av åk 9).",
+        "Eleven visar kunskaper om skönlitteratur och de sammanhang som olika verk har kommit till i (bedöms i slutet av åk 9).",
+        "Eleven söker och väljer information från olika källor, presenterar den med egna formuleringar, ämnesrelaterat språk, citat och källhänvisningar och resonerar om källornas trovärdighet och relevans (bedöms i slutet av åk 9)."
+      ],
+      "enheter": [
+        { "id": "SVA-9-01", "titel": "Författare och deras tid", "termin": "ht", "veckor": 6,
+          "laroplan": ["SVA.7-9.3.4","SVA.7-9.3.1","SVA.7-9.1.3"],
+          "forkunskaper": ["SVA-8-02"],
+          "mal": [
+            {"id":"SVA-9-01.1","text":"Jag kan placera några epoker i litteraturen på en tidslinje."},
+            {"id":"SVA-9-01.2","text":"Jag kan berätta om några betydelsefulla författare och deras verk."},
+            {"id":"SVA-9-01.3","text":"Jag kan förklara hur ett verk hänger ihop med tiden det skrevs i."},
+            {"id":"SVA-9-01.4","text":"Jag kan jämföra en text med berättelser jag känner till från andra delar av världen."}
+          ],
+          "missuppfattningar": [
+            "Gamla texter har inget med oss att göra.",
+            "Realism betyder att berättelsen har hänt.",
+            "Litteraturhistoria är bara europeisk – andra delar av världen har inga gamla berättelser."
+          ],
+          "blad": [
+            {"id":"SVA-9-01-01","typ":"teori","titel":"Litteraturens tidslinje","mal":["SVA-9-01.1"],"status":"utkast"},
+            {"id":"SVA-9-01-02","typ":"teori","titel":"Antiken och medeltiden: muntliga berättelser blir böcker","mal":["SVA-9-01.1","SVA-9-01.2"],"status":"utkast"},
+            {"id":"SVA-9-01-03","typ":"las","titel":"Scheherazade berättar för livet","mal":["SVA-9-01.2","SVA-9-01.4"],"status":"utkast"},
+            {"id":"SVA-9-01-04","typ":"ovning","titel":"Berättelser som reser","mal":["SVA-9-01.4"],"status":"utkast"},
+            {"id":"SVA-9-01-05","typ":"teori","titel":"Renässans och upplysning","mal":["SVA-9-01.1","SVA-9-01.2"],"status":"utkast"},
+            {"id":"SVA-9-01-06","typ":"teori","titel":"Romantik och realism","mal":["SVA-9-01.1","SVA-9-01.2"],"status":"utkast"},
+            {"id":"SVA-9-01-07","typ":"las","titel":"Strindberg: en höstmorgon i Stockholm","mal":["SVA-9-01.2","SVA-9-01.3"],"status":"utkast"},
+            {"id":"SVA-9-01-08","typ":"teori","titel":"1900-talet: modernism och arbetarlitteratur","mal":["SVA-9-01.1","SVA-9-01.2"],"status":"utkast"},
+            {"id":"SVA-9-01-09","typ":"las","titel":"Lagerlöf: en berättare för hela världen","mal":["SVA-9-01.2","SVA-9-01.3"],"status":"utkast"},
+            {"id":"SVA-9-01-10","typ":"ovning","titel":"Vem skrev vad – och när?","mal":["SVA-9-01.1","SVA-9-01.2"],"status":"utkast"},
+            {"id":"SVA-9-01-11","typ":"ovning","titel":"Koppla texten till tiden","mal":["SVA-9-01.3"],"status":"utkast"},
+            {"id":"SVA-9-01-12","typ":"skriv","titel":"Skriv ett författarporträtt","mal":["SVA-9-01.2","SVA-9-01.3"],"status":"utkast"},
+            {"id":"SVA-9-01-13","typ":"sammanfattning","titel":"Författare och epoker på en sida","mal":["SVA-9-01.1","SVA-9-01.2","SVA-9-01.3","SVA-9-01.4"],"status":"utkast"},
+            {"id":"SVA-9-01-14","typ":"diagnos","titel":"Diagnos: författare och deras tid","mal":["SVA-9-01.1","SVA-9-01.2","SVA-9-01.3","SVA-9-01.4"],"status":"utkast"},
+            {"id":"SVA-9-01-15","typ":"repetition","titel":"En gång till: epokerna i ordning","mal":["SVA-9-01.1","SVA-9-01.2"],"status":"utkast"},
+            {"id":"SVA-9-01-16","typ":"utmaning","titel":"Samma berättelse i tre kulturer","mal":["SVA-9-01.3","SVA-9-01.4"],"status":"utkast"}
+          ] },
+        { "id": "SVA-9-02", "titel": "Kunskapsspråk: nominaliseringar och passiv", "termin": "ht", "veckor": 3,
+          "laroplan": ["SVA.7-9.4.4","SVA.7-9.1.6","SVA.7-9.4.3"],
+          "forkunskaper": ["SVA-8-03","SVA-7-04"],
+          "mal": [
+            {"id":"SVA-9-02.1","text":"Jag kan förstå och bilda nominaliseringar."},
+            {"id":"SVA-9-02.2","text":"Jag kan förstå och använda passiv form med -s."},
+            {"id":"SVA-9-02.3","text":"Jag kan packa upp en tät lärobokstext till enklare meningar."},
+            {"id":"SVA-9-02.4","text":"Jag kan skriva sakligt med ämnesord."}
+          ],
+          "missuppfattningar": [
+            "Passiv form är samma sak som preteritum.",
+            "En text blir bättre ju fler nominaliseringar den har.",
+            "Verb som slutar på -s är alltid passiva."
+          ],
+          "blad": [
+            {"id":"SVA-9-02-01","typ":"teori","titel":"Nominalisering: när verbet blir ett substantiv","mal":["SVA-9-02.1"],"status":"utkast"},
+            {"id":"SVA-9-02-02","typ":"ovning","titel":"Packa ihop och packa upp","mal":["SVA-9-02.1"],"status":"utkast"},
+            {"id":"SVA-9-02-03","typ":"teori","titel":"Passiv: när det inte spelar någon roll vem som gör det","mal":["SVA-9-02.2"],"status":"utkast"},
+            {"id":"SVA-9-02-04","typ":"ovning","titel":"Aktiv eller passiv?","mal":["SVA-9-02.2"],"status":"utkast"},
+            {"id":"SVA-9-02-05","typ":"las","titel":"En tät text – packa upp den","mal":["SVA-9-02.3"],"status":"utkast"},
+            {"id":"SVA-9-02-06","typ":"ovning","titel":"Från lärobok till egna ord","mal":["SVA-9-02.3"],"status":"utkast"},
+            {"id":"SVA-9-02-07","typ":"teori","titel":"Sakligt språk i skolans texter","mal":["SVA-9-02.4"],"status":"utkast"},
+            {"id":"SVA-9-02-08","typ":"ovning","titel":"Gör texten saklig","mal":["SVA-9-02.4"],"status":"utkast"},
+            {"id":"SVA-9-02-09","typ":"sammanfattning","titel":"Kunskapsspråk på en sida","mal":["SVA-9-02.1","SVA-9-02.2","SVA-9-02.3","SVA-9-02.4"],"status":"utkast"},
+            {"id":"SVA-9-02-10","typ":"diagnos","titel":"Diagnos: nominaliseringar och passiv","mal":["SVA-9-02.1","SVA-9-02.2","SVA-9-02.3","SVA-9-02.4"],"status":"utkast"},
+            {"id":"SVA-9-02-11","typ":"repetition","titel":"En gång till: packa upp texten","mal":["SVA-9-02.1","SVA-9-02.2","SVA-9-02.3"],"status":"utkast"},
+            {"id":"SVA-9-02-12","typ":"utmaning","titel":"Myndighetsbrevet: skriv om det så att alla förstår","mal":["SVA-9-02.3","SVA-9-02.4"],"status":"utkast"}
+          ] },
+        { "id": "SVA-9-03", "titel": "Argumentera och debattera", "termin": "ht", "veckor": 5,
+          "laroplan": ["SVA.7-9.1.4","SVA.7-9.1.5","SVA.7-9.3.5","SVA.7-9.2.2","SVA.7-9.4.5"],
+          "forkunskaper": ["SVA-8-04"],
+          "mal": [
+            {"id":"SVA-9-03.1","text":"Jag kan analysera en debattartikel: tes, argument och motargument."},
+            {"id":"SVA-9-03.2","text":"Jag kan underbygga argument med fakta, exempel och resonemang."},
+            {"id":"SVA-9-03.3","text":"Jag kan skriva en debattartikel med tydlig disposition och sambandsord."},
+            {"id":"SVA-9-03.4","text":"Jag kan delta i en debatt och bemöta motargument."}
+          ],
+          "missuppfattningar": [
+            "Starka ord är starka argument.",
+            "Ett motargument gör min text svagare.",
+            "Formellt språk är krångligt språk."
+          ],
+          "blad": [
+            {"id":"SVA-9-03-01","typ":"las","titel":"Debattartikel: Ge alla elever en praktikvecka","mal":["SVA-9-03.1"],"status":"utkast"},
+            {"id":"SVA-9-03-02","typ":"teori","titel":"Debattartikelns delar","mal":["SVA-9-03.1"],"status":"utkast"},
+            {"id":"SVA-9-03-03","typ":"ovning","titel":"Plocka isär artikeln","mal":["SVA-9-03.1"],"status":"utkast"},
+            {"id":"SVA-9-03-04","typ":"teori","titel":"Underbygg argumentet","mal":["SVA-9-03.2"],"status":"utkast"},
+            {"id":"SVA-9-03-05","typ":"ovning","titel":"Från påstående till underbyggt argument","mal":["SVA-9-03.2"],"status":"utkast"},
+            {"id":"SVA-9-03-06","typ":"teori","titel":"Bemöt motargument: visserligen … men","mal":["SVA-9-03.2","SVA-9-03.4"],"status":"utkast"},
+            {"id":"SVA-9-03-07","typ":"teori","titel":"Disposition och sambandsord","mal":["SVA-9-03.3"],"status":"utkast"},
+            {"id":"SVA-9-03-08","typ":"ovning","titel":"Bind ihop resonemanget","mal":["SVA-9-03.3"],"status":"utkast"},
+            {"id":"SVA-9-03-09","typ":"skriv","titel":"Skriv en debattartikel","mal":["SVA-9-03.3"],"status":"utkast"},
+            {"id":"SVA-9-03-10","typ":"ovning","titel":"Respons och bearbetning","mal":["SVA-9-03.3"],"status":"utkast"},
+            {"id":"SVA-9-03-11","typ":"laboration","titel":"Debatt med förberedda roller","mal":["SVA-9-03.4"],"status":"utkast"},
+            {"id":"SVA-9-03-12","typ":"sammanfattning","titel":"Debattartikeln på en sida","mal":["SVA-9-03.1","SVA-9-03.2","SVA-9-03.3","SVA-9-03.4"],"status":"utkast"},
+            {"id":"SVA-9-03-13","typ":"diagnos","titel":"Diagnos: argumentera och debattera","mal":["SVA-9-03.1","SVA-9-03.2","SVA-9-03.3","SVA-9-03.4"],"status":"utkast"},
+            {"id":"SVA-9-03-14","typ":"repetition","titel":"En gång till: underbygg och bemöt","mal":["SVA-9-03.2"],"status":"utkast"},
+            {"id":"SVA-9-03-15","typ":"utmaning","titel":"Djävulens advokat","mal":["SVA-9-03.2","SVA-9-03.4"],"status":"utkast"}
+          ] },
+        { "id": "SVA-9-04", "titel": "Utred en fråga: källor, referat och slutsats", "termin": "vt", "veckor": 5,
+          "laroplan": ["SVA.7-9.5.1","SVA.7-9.5.2","SVA.7-9.5.3","SVA.7-9.1.2","SVA.7-9.1.4","SVA.7-9.3.5"],
+          "forkunskaper": ["SVA-8-07"],
+          "mal": [
+            {"id":"SVA-9-04.1","text":"Jag kan formulera en fråga som går att undersöka."},
+            {"id":"SVA-9-04.2","text":"Jag kan välja och värdera källor med de källkritiska kriterierna."},
+            {"id":"SVA-9-04.3","text":"Jag kan sammanfatta och jämföra källor med referat, citat och källhänvisningar."},
+            {"id":"SVA-9-04.4","text":"Jag kan skriva en utredande text med inledning, utredning och slutsats."}
+          ],
+          "missuppfattningar": [
+            "En utredande text är en argumenterande text.",
+            "En slutsats är en sammanfattning.",
+            "Jag får kopiera om jag anger källan."
+          ],
+          "blad": [
+            {"id":"SVA-9-04-01","typ":"teori","titel":"Utreda är inte att tycka","mal":["SVA-9-04.4"],"status":"utkast"},
+            {"id":"SVA-9-04-02","typ":"teori","titel":"En fråga som går att undersöka","mal":["SVA-9-04.1"],"status":"utkast"},
+            {"id":"SVA-9-04-03","typ":"ovning","titel":"Vässa frågan","mal":["SVA-9-04.1"],"status":"utkast"},
+            {"id":"SVA-9-04-04","typ":"teori","titel":"Fyra källkritiska kriterier","mal":["SVA-9-04.2"],"status":"utkast"},
+            {"id":"SVA-9-04-05","typ":"ovning","titel":"Pröva källorna","mal":["SVA-9-04.2"],"status":"utkast"},
+            {"id":"SVA-9-04-06","typ":"las","titel":"Tre källor om skolstart på morgonen","mal":["SVA-9-04.3"],"status":"utkast"},
+            {"id":"SVA-9-04-07","typ":"teori","titel":"Jämför källor: båda, däremot, till skillnad från","mal":["SVA-9-04.3"],"status":"utkast"},
+            {"id":"SVA-9-04-08","typ":"ovning","titel":"Jämför och referera","mal":["SVA-9-04.3"],"status":"utkast"},
+            {"id":"SVA-9-04-09","typ":"teori","titel":"Den utredande textens delar","mal":["SVA-9-04.4"],"status":"utkast"},
+            {"id":"SVA-9-04-10","typ":"skriv","titel":"Skriv en utredande text","mal":["SVA-9-04.4"],"status":"utkast"},
+            {"id":"SVA-9-04-11","typ":"sammanfattning","titel":"Utredande text på en sida","mal":["SVA-9-04.1","SVA-9-04.2","SVA-9-04.3","SVA-9-04.4"],"status":"utkast"},
+            {"id":"SVA-9-04-12","typ":"diagnos","titel":"Diagnos: utred en fråga","mal":["SVA-9-04.1","SVA-9-04.2","SVA-9-04.3","SVA-9-04.4"],"status":"utkast"},
+            {"id":"SVA-9-04-13","typ":"repetition","titel":"En gång till: källor och slutsats","mal":["SVA-9-04.2","SVA-9-04.4"],"status":"utkast"},
+            {"id":"SVA-9-04-14","typ":"utmaning","titel":"När källorna säger emot varandra","mal":["SVA-9-04.2","SVA-9-04.3"],"status":"utkast"}
+          ] },
+        { "id": "SVA-9-05", "titel": "Språk, stil och sammanhang", "termin": "vt", "veckor": 3,
+          "laroplan": ["SVA.7-9.4.5","SVA.7-9.4.6","SVA.7-9.2.5","SVA.7-9.4.2"],
+          "forkunskaper": ["SVA-7-04","SVA-7-06"],
+          "mal": [
+            {"id":"SVA-9-05.1","text":"Jag kan välja mellan formellt och informellt språk efter mottagare och situation."},
+            {"id":"SVA-9-05.2","text":"Jag kan ge exempel på dialekter och sociolekter och förstå talad svenska som varierar."},
+            {"id":"SVA-9-05.3","text":"Jag kan förklara hur värdeladdade ord påverkar."},
+            {"id":"SVA-9-05.4","text":"Jag kan resonera om språkbruk, yttrandefrihet och integritet i olika medier."}
+          ],
+          "missuppfattningar": [
+            "Det finns en svenska som är rätt i alla situationer.",
+            "Dialekt är felaktig svenska.",
+            "Formellt språk är alltid artigare och bättre."
+          ],
+          "blad": [
+            {"id":"SVA-9-05-01","typ":"teori","titel":"Formellt och informellt: tre stilnivåer","mal":["SVA-9-05.1"],"status":"utkast"},
+            {"id":"SVA-9-05-02","typ":"ovning","titel":"Samma ärende, tre mottagare","mal":["SVA-9-05.1"],"status":"utkast"},
+            {"id":"SVA-9-05-03","typ":"teori","titel":"Svenska låter olika: dialekter och sociolekter","mal":["SVA-9-05.2"],"status":"utkast"},
+            {"id":"SVA-9-05-04","typ":"ovning","titel":"Lyssna efter skillnaderna","mal":["SVA-9-05.2"],"status":"utkast"},
+            {"id":"SVA-9-05-05","typ":"teori","titel":"Ord med laddning","mal":["SVA-9-05.3"],"status":"utkast"},
+            {"id":"SVA-9-05-06","typ":"ovning","titel":"Plus, minus eller neutralt?","mal":["SVA-9-05.3"],"status":"utkast"},
+            {"id":"SVA-9-05-07","typ":"teori","titel":"Språket, makten och nätet","mal":["SVA-9-05.4"],"status":"utkast"},
+            {"id":"SVA-9-05-08","typ":"ovning","titel":"Resonera om språkbruk","mal":["SVA-9-05.4"],"status":"utkast"},
+            {"id":"SVA-9-05-09","typ":"sammanfattning","titel":"Språk och stil på en sida","mal":["SVA-9-05.1","SVA-9-05.2","SVA-9-05.3","SVA-9-05.4"],"status":"utkast"},
+            {"id":"SVA-9-05-10","typ":"diagnos","titel":"Diagnos: språk, stil och sammanhang","mal":["SVA-9-05.1","SVA-9-05.2","SVA-9-05.3","SVA-9-05.4"],"status":"utkast"},
+            {"id":"SVA-9-05-11","typ":"repetition","titel":"En gång till: stilnivåer","mal":["SVA-9-05.1","SVA-9-05.3"],"status":"utkast"},
+            {"id":"SVA-9-05-12","typ":"utmaning","titel":"Skriv samma mejl till rektorn och till en vän","mal":["SVA-9-05.1","SVA-9-05.3"],"status":"utkast"}
+          ] },
+        { "id": "SVA-9-06", "titel": "Analysera och skriv en novell", "termin": "vt", "veckor": 4,
+          "laroplan": ["SVA.7-9.1.1","SVA.7-9.1.3","SVA.7-9.3.2","SVA.7-9.3.3","SVA.7-9.1.4"],
+          "forkunskaper": ["SVA-8-02"],
+          "mal": [
+            {"id":"SVA-9-06.1","text":"Jag kan analysera en novell: tema, berättare, personer och miljö."},
+            {"id":"SVA-9-06.2","text":"Jag kan tolka det som står mellan raderna och stödja tolkningen med citat."},
+            {"id":"SVA-9-06.3","text":"Jag kan koppla en text till mina egna erfarenheter och referensramar."},
+            {"id":"SVA-9-06.4","text":"Jag kan skriva en novell med gestaltning och dialog."}
+          ],
+          "missuppfattningar": [
+            "Det finns bara en rätt tolkning.",
+            "Ett citat behöver ingen kommentar.",
+            "Gestalta är att använda många adjektiv."
+          ],
+          "blad": [
+            {"id":"SVA-9-06-01","typ":"las","titel":"Nycklarna","mal":["SVA-9-06.1","SVA-9-06.2"],"status":"utkast"},
+            {"id":"SVA-9-06-02","typ":"teori","titel":"Novellens kännetecken","mal":["SVA-9-06.1"],"status":"utkast"},
+            {"id":"SVA-9-06-03","typ":"teori","titel":"Mellan raderna: undertext","mal":["SVA-9-06.2"],"status":"utkast"},
+            {"id":"SVA-9-06-04","typ":"ovning","titel":"Tolka med stöd i texten","mal":["SVA-9-06.2"],"status":"utkast"},
+            {"id":"SVA-9-06-05","typ":"teori","titel":"Citat i analysen","mal":["SVA-9-06.2"],"status":"utkast"},
+            {"id":"SVA-9-06-06","typ":"teori","titel":"Texten och dina referensramar","mal":["SVA-9-06.3"],"status":"utkast"},
+            {"id":"SVA-9-06-07","typ":"skriv","titel":"Skriv en novellanalys","mal":["SVA-9-06.1","SVA-9-06.2","SVA-9-06.3"],"status":"utkast"},
+            {"id":"SVA-9-06-08","typ":"teori","titel":"Gestalta: visa i stället för att berätta","mal":["SVA-9-06.4"],"status":"utkast"},
+            {"id":"SVA-9-06-09","typ":"ovning","titel":"Gestalta och skriv dialog","mal":["SVA-9-06.4"],"status":"utkast"},
+            {"id":"SVA-9-06-10","typ":"skriv","titel":"Skriv en novell","mal":["SVA-9-06.4"],"status":"utkast"},
+            {"id":"SVA-9-06-11","typ":"sammanfattning","titel":"Novellen på en sida","mal":["SVA-9-06.1","SVA-9-06.2","SVA-9-06.3","SVA-9-06.4"],"status":"utkast"},
+            {"id":"SVA-9-06-12","typ":"diagnos","titel":"Diagnos: novellen","mal":["SVA-9-06.1","SVA-9-06.2","SVA-9-06.3","SVA-9-06.4"],"status":"utkast"},
+            {"id":"SVA-9-06-13","typ":"repetition","titel":"En gång till: tolka med citat","mal":["SVA-9-06.1","SVA-9-06.2"],"status":"utkast"},
+            {"id":"SVA-9-06-14","typ":"utmaning","titel":"Byt berättare","mal":["SVA-9-06.1","SVA-9-06.4"],"status":"utkast"}
+          ] },
+        { "id": "SVA-9-07", "titel": "Tal, samtal och slutspurt", "termin": "vt", "veckor": 4,
+          "laroplan": ["SVA.7-9.2.4","SVA.7-9.2.3","SVA.7-9.2.2","SVA.7-9.2.1","SVA.7-9.4.1"],
+          "forkunskaper": ["SVA-8-06"],
+          "mal": [
+            {"id":"SVA-9-07.1","text":"Jag kan hålla ett förberett tal som är anpassat till mottagare och sammanhang."},
+            {"id":"SVA-9-07.2","text":"Jag kan utveckla ett samtal med frågor och sambandsord, och leda och sammanfatta det."},
+            {"id":"SVA-9-07.3","text":"Jag kan använda strategier när språket inte räcker till i ett samtal eller ett prov."},
+            {"id":"SVA-9-07.4","text":"Jag kan anteckna med nyckelord och grafiska modeller och planera min repetition."}
+          ],
+          "missuppfattningar": [
+            "Att utveckla ett samtal är att prata mycket.",
+            "Andraspråksdrag i talet sänker alltid betyget.",
+            "Det går inte att förbereda sig för ett prov i svenska."
+          ],
+          "blad": [
+            {"id":"SVA-9-07-01","typ":"teori","titel":"Tre sorters tal","mal":["SVA-9-07.1"],"status":"utkast"},
+            {"id":"SVA-9-07-02","typ":"skriv","titel":"Skriv ett tal","mal":["SVA-9-07.1"],"status":"utkast"},
+            {"id":"SVA-9-07-03","typ":"teori","titel":"Samtal som växer: fråga, bygg vidare, bemöt","mal":["SVA-9-07.2"],"status":"utkast"},
+            {"id":"SVA-9-07-04","typ":"ovning","titel":"Bygg vidare på repliken","mal":["SVA-9-07.2"],"status":"utkast"},
+            {"id":"SVA-9-07-05","typ":"laboration","titel":"Gruppsamtal med roller","mal":["SVA-9-07.2"],"status":"utkast"},
+            {"id":"SVA-9-07-06","typ":"teori","titel":"När ordet tar slut mitt i samtalet","mal":["SVA-9-07.3"],"status":"utkast"},
+            {"id":"SVA-9-07-07","typ":"ovning","titel":"Rädda samtalet","mal":["SVA-9-07.3"],"status":"utkast"},
+            {"id":"SVA-9-07-08","typ":"teori","titel":"Anteckna med modeller: tankekarta, tidslinje, tabell","mal":["SVA-9-07.4"],"status":"utkast"},
+            {"id":"SVA-9-07-09","typ":"ovning","titel":"Min repetitionsplan","mal":["SVA-9-07.4"],"status":"utkast"},
+            {"id":"SVA-9-07-10","typ":"teori","titel":"Så bedöms det: E, C och A","mal":["SVA-9-07.1","SVA-9-07.2"],"status":"utkast"},
+            {"id":"SVA-9-07-11","typ":"sammanfattning","titel":"Tal och samtal på en sida","mal":["SVA-9-07.1","SVA-9-07.2","SVA-9-07.3","SVA-9-07.4"],"status":"utkast"},
+            {"id":"SVA-9-07-12","typ":"diagnos","titel":"Slutdiagnos: tala, läsa, skriva","mal":["SVA-9-07.1","SVA-9-07.2","SVA-9-07.3","SVA-9-07.4"],"status":"utkast"},
+            {"id":"SVA-9-07-13","typ":"repetition","titel":"En gång till: det viktigaste från åk 7–9","mal":["SVA-9-07.2","SVA-9-07.3"],"status":"utkast"},
+            {"id":"SVA-9-07-14","typ":"utmaning","titel":"Talet utan manus","mal":["SVA-9-07.1","SVA-9-07.3"],"status":"utkast"}
+          ] },
+        { "id": "SVA-9-08", "titel": "Finslipa språket", "termin": "vt", "veckor": 3,
+          "laroplan": ["SVA.7-9.1.6","SVA.7-9.1.7","SVA.7-9.1.5"],
+          "forkunskaper": ["SVA-8-01","SVA-7-05"],
+          "mal": [
+            {"id":"SVA-9-08.1","text":"Jag kan kontrollera ordföljden i huvudsatser och bisatser i min egen text."},
+            {"id":"SVA-9-08.2","text":"Jag kan kontrollera tempus, genus och kongruens i min egen text."},
+            {"id":"SVA-9-08.3","text":"Jag kan använda skiljetecken och stavningsregler, till exempel dubbelteckning."},
+            {"id":"SVA-9-08.4","text":"Jag kan använda ordböcker och digitala verktyg för att bearbeta en text."}
+          ],
+          "missuppfattningar": [
+            "Stavningskontrollen hittar alla fel.",
+            "Dubbelteckning går inte att höra.",
+            "Bearbeta är att rätta stavfel."
+          ],
+          "blad": [
+            {"id":"SVA-9-08-01","typ":"teori","titel":"Ordföljdskollen","mal":["SVA-9-08.1"],"status":"utkast"},
+            {"id":"SVA-9-08-02","typ":"ovning","titel":"Hitta ordföljdsfelen","mal":["SVA-9-08.1"],"status":"utkast"},
+            {"id":"SVA-9-08-03","typ":"teori","titel":"Böjningskollen: tempus, genus, kongruens","mal":["SVA-9-08.2"],"status":"utkast"},
+            {"id":"SVA-9-08-04","typ":"ovning","titel":"Hitta böjningsfelen","mal":["SVA-9-08.2"],"status":"utkast"},
+            {"id":"SVA-9-08-05","typ":"teori","titel":"Dubbelteckning: hör skillnaden, skriv skillnaden","mal":["SVA-9-08.3"],"status":"utkast"},
+            {"id":"SVA-9-08-06","typ":"teori","titel":"Punkt, komma och stor bokstav","mal":["SVA-9-08.3"],"status":"utkast"},
+            {"id":"SVA-9-08-07","typ":"ovning","titel":"Korrekturläsaren","mal":["SVA-9-08.3"],"status":"utkast"},
+            {"id":"SVA-9-08-08","typ":"teori","titel":"Verktygen: ordbok, stavningskontroll och uppläsning","mal":["SVA-9-08.4"],"status":"utkast"},
+            {"id":"SVA-9-08-09","typ":"ovning","titel":"Bearbeta en text i tre varv","mal":["SVA-9-08.4"],"status":"utkast"},
+            {"id":"SVA-9-08-10","typ":"sammanfattning","titel":"Finslipa språket på en sida","mal":["SVA-9-08.1","SVA-9-08.2","SVA-9-08.3","SVA-9-08.4"],"status":"utkast"},
+            {"id":"SVA-9-08-11","typ":"diagnos","titel":"Diagnos: finslipa språket","mal":["SVA-9-08.1","SVA-9-08.2","SVA-9-08.3","SVA-9-08.4"],"status":"utkast"},
+            {"id":"SVA-9-08-12","typ":"repetition","titel":"En gång till: ordföljd och böjning","mal":["SVA-9-08.1","SVA-9-08.2"],"status":"utkast"},
+            {"id":"SVA-9-08-13","typ":"utmaning","titel":"Felsökaren: hitta alla tjugo","mal":["SVA-9-08.1","SVA-9-08.2","SVA-9-08.3"],"status":"utkast"}
+          ] }
+      ] }
+  ]
+}

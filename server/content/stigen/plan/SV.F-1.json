@@ -1,0 +1,3310 @@
+{
+ "amne": "SV",
+ "namn": "Svenska",
+ "laroplan": "LGR22",
+ "ide": "Svenskan byggs från örat till pennan: i förskoleklass leker vi med rim, stavelser och ljud, i åk 1 lär vi en bokstav i taget i en bestämd ordning och läser bara ord av bokstäver vi redan kan, och i åk 2–3 växer läsningen till flyt och förståelse medan skrivandet går från mening till berättelse och faktatext. Stavningens mönster (dubbelteckning, ng-, sj- och tj-ljud), ordklasser, samtal och källor kommer tillbaka varje år, lite djupare. Alla lästexter är skrivna för Stigen.",
+ "arskurser": [
+  {
+   "ak": "F",
+   "oversikt": "Förskoleklassen tränar örat: lyssna, rimma, klappa stavelser och höra ljuden i ord – grunden för att knäcka läskoden. Vi möter också bokstäver, skyltar, sagor och fakta, och ord för känslor och tankar.",
+   "milstolpar": [
+    "Efter förskoleklassen kan eleven höra rim, klappa stavelser och säga första och sista ljudet i korta ord.",
+    "Efter förskoleklassen kan eleven dela upp ett kort ord i ljud och sätta ihop tre ljud till ett ord.",
+    "Efter förskoleklassen känner eleven igen och skriver sitt namn och vet att bokstäver har namn och ljud.",
+    "Efter förskoleklassen kan eleven lyssna på en saga och berätta vad som hände först, sedan och sist.",
+    "Efter förskoleklassen kan eleven säga vad hon eller han känner och tycker, och lyssna på andra."
+   ],
+   "enheter": [
+    {
+     "id": "SV-F-01",
+     "titel": "Lyssna på ljud",
+     "termin": "ht",
+     "veckor": 3,
+     "del": "forskoleklassen",
+     "laroplan": [],
+     "forkunskaper": [],
+     "mal": [
+      {
+       "id": "SV-F-01.1",
+       "text": "Jag kan lyssna och säga vilket ljud jag hör."
+      },
+      {
+       "id": "SV-F-01.2",
+       "text": "Jag kan lyssna på en kort instruktion och göra det den säger."
+      },
+      {
+       "id": "SV-F-01.3",
+       "text": "Jag kan vänta på min tur och lyssna när en kompis berättar."
+      }
+     ],
+     "missuppfattningar": [
+      "Att lyssna är samma sak som att vara tyst – man kan vara tyst utan att lyssna.",
+      "Den som pratar högst har rätt att prata först."
+     ],
+     "blad": [
+      {
+       "id": "SV-F-01-01",
+       "typ": "teori",
+       "titel": "Öronen på skaft – vad hör du?",
+       "mal": [
+        "SV-F-01.1"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-F-01-02",
+       "typ": "laboration",
+       "titel": "Ljudjakten: lyssna ute och inne",
+       "mal": [
+        "SV-F-01.1"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-F-01-03",
+       "typ": "ovning",
+       "titel": "Vilket ljud hör ihop med bilden?",
+       "mal": [
+        "SV-F-01.1"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-F-01-04",
+       "typ": "teori",
+       "titel": "Lyssna och gör",
+       "mal": [
+        "SV-F-01.2"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-F-01-05",
+       "typ": "ovning",
+       "titel": "Rita det du hör",
+       "mal": [
+        "SV-F-01.2"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-F-01-06",
+       "typ": "teori",
+       "titel": "Prata och lyssna – vi turas om",
+       "mal": [
+        "SV-F-01.3"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-F-01-07",
+       "typ": "ovning",
+       "titel": "Berätta för en kompis",
+       "mal": [
+        "SV-F-01.3"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-F-01-08",
+       "typ": "sammanfattning",
+       "titel": "Det här kan jag: lyssna",
+       "mal": [
+        "SV-F-01.1",
+        "SV-F-01.2",
+        "SV-F-01.3"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-F-01-09",
+       "typ": "diagnos",
+       "titel": "Diagnos: lyssna",
+       "mal": [
+        "SV-F-01.1",
+        "SV-F-01.2",
+        "SV-F-01.3"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-F-01-10",
+       "typ": "repetition",
+       "titel": "Träna mer: lyssna",
+       "mal": [
+        "SV-F-01.1",
+        "SV-F-01.2",
+        "SV-F-01.3"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-F-01-11",
+       "typ": "utmaning",
+       "titel": "Utmaning: ljudgåtor",
+       "mal": [
+        "SV-F-01.1",
+        "SV-F-01.2",
+        "SV-F-01.3"
+       ],
+       "status": "utkast"
+      }
+     ]
+    },
+    {
+     "id": "SV-F-02",
+     "titel": "Rim och ramsor",
+     "termin": "ht",
+     "veckor": 4,
+     "del": "forskoleklassen",
+     "laroplan": [],
+     "forkunskaper": [
+      "SV-F-01"
+     ],
+     "mal": [
+      {
+       "id": "SV-F-02.1",
+       "text": "Jag kan höra om två ord rimmar."
+      },
+      {
+       "id": "SV-F-02.2",
+       "text": "Jag kan hitta ett ord som rimmar på ett annat ord."
+      },
+      {
+       "id": "SV-F-02.3",
+       "text": "Jag kan säga en ramsa tillsammans med andra."
+      }
+     ],
+     "missuppfattningar": [
+      "Två ord rimmar om de börjar likadant (sol – sil).",
+      "Två ord rimmar om sakerna hör ihop (katt – hund)."
+     ],
+     "blad": [
+      {
+       "id": "SV-F-02-01",
+       "typ": "teori",
+       "titel": "Vad är ett rim?",
+       "mal": [
+        "SV-F-02.1"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-F-02-02",
+       "typ": "ovning",
+       "titel": "Rimmar de?",
+       "mal": [
+        "SV-F-02.1"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-F-02-03",
+       "typ": "ovning",
+       "titel": "Dra streck mellan rimmen",
+       "mal": [
+        "SV-F-02.1"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-F-02-04",
+       "typ": "teori",
+       "titel": "Hitta på egna rim",
+       "mal": [
+        "SV-F-02.2"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-F-02-05",
+       "typ": "ovning",
+       "titel": "Vilken bild rimmar inte?",
+       "mal": [
+        "SV-F-02.1",
+        "SV-F-02.2"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-F-02-06",
+       "typ": "las",
+       "titel": "Ramsan om katten på mattan",
+       "mal": [
+        "SV-F-02.3"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-F-02-07",
+       "typ": "laboration",
+       "titel": "Rimlådan – en lek med saker som rimmar",
+       "mal": [
+        "SV-F-02.2"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-F-02-08",
+       "typ": "ovning",
+       "titel": "Rita ett rim",
+       "mal": [
+        "SV-F-02.2"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-F-02-09",
+       "typ": "sammanfattning",
+       "titel": "Det här kan jag: rim",
+       "mal": [
+        "SV-F-02.1",
+        "SV-F-02.2",
+        "SV-F-02.3"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-F-02-10",
+       "typ": "diagnos",
+       "titel": "Diagnos: rim",
+       "mal": [
+        "SV-F-02.1",
+        "SV-F-02.2",
+        "SV-F-02.3"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-F-02-11",
+       "typ": "repetition",
+       "titel": "Träna mer: rim",
+       "mal": [
+        "SV-F-02.1",
+        "SV-F-02.2",
+        "SV-F-02.3"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-F-02-12",
+       "typ": "utmaning",
+       "titel": "Utmaning: rimgåtor och tokrim",
+       "mal": [
+        "SV-F-02.1",
+        "SV-F-02.2",
+        "SV-F-02.3"
+       ],
+       "status": "utkast"
+      }
+     ]
+    },
+    {
+     "id": "SV-F-03",
+     "titel": "Meningar och ord",
+     "termin": "ht",
+     "veckor": 3,
+     "del": "forskoleklassen",
+     "laroplan": [],
+     "forkunskaper": [
+      "SV-F-01"
+     ],
+     "mal": [
+      {
+       "id": "SV-F-03.1",
+       "text": "Jag vet att en mening är gjord av ord och kan räkna orden."
+      },
+      {
+       "id": "SV-F-03.2",
+       "text": "Jag kan höra om ett ord är långt eller kort."
+      },
+      {
+       "id": "SV-F-03.3",
+       "text": "Jag kan sätta ihop två ord till ett nytt ord."
+      }
+     ],
+     "missuppfattningar": [
+      "Ordet tåg är långt eftersom ett tåg är långt (tänker på saken, inte på ordet).",
+      "En mening är ett enda långt ord.",
+      "Små ord som en, i och på räknas inte som ord."
+     ],
+     "blad": [
+      {
+       "id": "SV-F-03-01",
+       "typ": "teori",
+       "titel": "En mening är gjord av ord",
+       "mal": [
+        "SV-F-03.1"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-F-03-02",
+       "typ": "ovning",
+       "titel": "Räkna orden – en kloss för varje ord",
+       "mal": [
+        "SV-F-03.1"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-F-03-03",
+       "typ": "teori",
+       "titel": "Långa ord och korta ord",
+       "mal": [
+        "SV-F-03.2"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-F-03-04",
+       "typ": "ovning",
+       "titel": "Vilket ord är längst?",
+       "mal": [
+        "SV-F-03.2"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-F-03-05",
+       "typ": "teori",
+       "titel": "Två ord blir ett: sol + ros",
+       "mal": [
+        "SV-F-03.3"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-F-03-06",
+       "typ": "ovning",
+       "titel": "Bygg nya ord av två bilder",
+       "mal": [
+        "SV-F-03.3"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-F-03-07",
+       "typ": "laboration",
+       "titel": "Ordtåget – en lek med klossar",
+       "mal": [
+        "SV-F-03.1",
+        "SV-F-03.3"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-F-03-08",
+       "typ": "sammanfattning",
+       "titel": "Det här kan jag: meningar och ord",
+       "mal": [
+        "SV-F-03.1",
+        "SV-F-03.2",
+        "SV-F-03.3"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-F-03-09",
+       "typ": "diagnos",
+       "titel": "Diagnos: meningar och ord",
+       "mal": [
+        "SV-F-03.1",
+        "SV-F-03.2",
+        "SV-F-03.3"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-F-03-10",
+       "typ": "repetition",
+       "titel": "Träna mer: meningar och ord",
+       "mal": [
+        "SV-F-03.1",
+        "SV-F-03.2",
+        "SV-F-03.3"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-F-03-11",
+       "typ": "utmaning",
+       "titel": "Utmaning: ta bort en del av ordet",
+       "mal": [
+        "SV-F-03.1",
+        "SV-F-03.2",
+        "SV-F-03.3"
+       ],
+       "status": "utkast"
+      }
+     ]
+    },
+    {
+     "id": "SV-F-04",
+     "titel": "Stavelser – klappa ord",
+     "termin": "ht",
+     "veckor": 3,
+     "del": "forskoleklassen",
+     "laroplan": [],
+     "forkunskaper": [
+      "SV-F-03"
+     ],
+     "mal": [
+      {
+       "id": "SV-F-04.1",
+       "text": "Jag kan klappa stavelserna i ett ord."
+      },
+      {
+       "id": "SV-F-04.2",
+       "text": "Jag kan säga hur många stavelser ett ord har."
+      },
+      {
+       "id": "SV-F-04.3",
+       "text": "Jag kan sätta ihop stavelser till ett ord."
+      }
+     ],
+     "missuppfattningar": [
+      "En stavelse är samma sak som ett ljud eller en bokstav.",
+      "Stora saker har ord med många stavelser."
+     ],
+     "blad": [
+      {
+       "id": "SV-F-04-01",
+       "typ": "teori",
+       "titel": "Klappa ditt namn",
+       "mal": [
+        "SV-F-04.1"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-F-04-02",
+       "typ": "ovning",
+       "titel": "Klappa och rita prickar",
+       "mal": [
+        "SV-F-04.1",
+        "SV-F-04.2"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-F-04-03",
+       "typ": "teori",
+       "titel": "Hur många klapp har ordet?",
+       "mal": [
+        "SV-F-04.2"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-F-04-04",
+       "typ": "ovning",
+       "titel": "Sortera bilderna: ett, två eller tre klapp",
+       "mal": [
+        "SV-F-04.2"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-F-04-05",
+       "typ": "teori",
+       "titel": "Robotprat: sätt ihop ordet",
+       "mal": [
+        "SV-F-04.3"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-F-04-06",
+       "typ": "ovning",
+       "titel": "Vad säger roboten?",
+       "mal": [
+        "SV-F-04.3"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-F-04-07",
+       "typ": "laboration",
+       "titel": "Hoppa stavelser",
+       "mal": [
+        "SV-F-04.1",
+        "SV-F-04.2"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-F-04-08",
+       "typ": "sammanfattning",
+       "titel": "Det här kan jag: stavelser",
+       "mal": [
+        "SV-F-04.1",
+        "SV-F-04.2",
+        "SV-F-04.3"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-F-04-09",
+       "typ": "diagnos",
+       "titel": "Diagnos: stavelser",
+       "mal": [
+        "SV-F-04.1",
+        "SV-F-04.2",
+        "SV-F-04.3"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-F-04-10",
+       "typ": "repetition",
+       "titel": "Träna mer: stavelser",
+       "mal": [
+        "SV-F-04.1",
+        "SV-F-04.2",
+        "SV-F-04.3"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-F-04-11",
+       "typ": "utmaning",
+       "titel": "Utmaning: ta bort en stavelse",
+       "mal": [
+        "SV-F-04.1",
+        "SV-F-04.2",
+        "SV-F-04.3"
+       ],
+       "status": "utkast"
+      }
+     ]
+    },
+    {
+     "id": "SV-F-05",
+     "titel": "Första ljudet",
+     "termin": "ht",
+     "veckor": 4,
+     "del": "forskoleklassen",
+     "laroplan": [],
+     "forkunskaper": [
+      "SV-F-04"
+     ],
+     "mal": [
+      {
+       "id": "SV-F-05.1",
+       "text": "Jag kan höra vilket ljud ett ord börjar på."
+      },
+      {
+       "id": "SV-F-05.2",
+       "text": "Jag kan hitta ord som börjar på samma ljud."
+      },
+      {
+       "id": "SV-F-05.3",
+       "text": "Jag kan säga vad som blir kvar när första ljudet tas bort."
+      }
+     ],
+     "missuppfattningar": [
+      "Första ljudet är hela första stavelsen (ba i banan).",
+      "Bokstavens namn är ljudet (ess i stället för sss)."
+     ],
+     "blad": [
+      {
+       "id": "SV-F-05-01",
+       "typ": "teori",
+       "titel": "Vad hör du först?",
+       "mal": [
+        "SV-F-05.1"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-F-05-02",
+       "typ": "ovning",
+       "titel": "Första ljudet: s eller m?",
+       "mal": [
+        "SV-F-05.1"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-F-05-03",
+       "typ": "ovning",
+       "titel": "Första ljudet: a, o eller i?",
+       "mal": [
+        "SV-F-05.1"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-F-05-04",
+       "typ": "teori",
+       "titel": "Ord som börjar likadant",
+       "mal": [
+        "SV-F-05.2"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-F-05-05",
+       "typ": "ovning",
+       "titel": "Vilken bild börjar inte som de andra?",
+       "mal": [
+        "SV-F-05.2"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-F-05-06",
+       "typ": "laboration",
+       "titel": "Ljudpåsen – samla saker på samma ljud",
+       "mal": [
+        "SV-F-05.2"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-F-05-07",
+       "typ": "teori",
+       "titel": "Trolla bort första ljudet",
+       "mal": [
+        "SV-F-05.3"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-F-05-08",
+       "typ": "ovning",
+       "titel": "Vad blir kvar?",
+       "mal": [
+        "SV-F-05.3"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-F-05-09",
+       "typ": "sammanfattning",
+       "titel": "Det här kan jag: första ljudet",
+       "mal": [
+        "SV-F-05.1",
+        "SV-F-05.2",
+        "SV-F-05.3"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-F-05-10",
+       "typ": "diagnos",
+       "titel": "Diagnos: första ljudet",
+       "mal": [
+        "SV-F-05.1",
+        "SV-F-05.2",
+        "SV-F-05.3"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-F-05-11",
+       "typ": "repetition",
+       "titel": "Träna mer: första ljudet",
+       "mal": [
+        "SV-F-05.1",
+        "SV-F-05.2",
+        "SV-F-05.3"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-F-05-12",
+       "typ": "utmaning",
+       "titel": "Utmaning: byt första ljudet",
+       "mal": [
+        "SV-F-05.1",
+        "SV-F-05.2",
+        "SV-F-05.3"
+       ],
+       "status": "utkast"
+      }
+     ]
+    },
+    {
+     "id": "SV-F-06",
+     "titel": "Alla ljud i ordet",
+     "termin": "vt",
+     "veckor": 4,
+     "del": "forskoleklassen",
+     "laroplan": [],
+     "forkunskaper": [
+      "SV-F-05"
+     ],
+     "mal": [
+      {
+       "id": "SV-F-06.1",
+       "text": "Jag kan höra vilket ljud ett ord slutar på."
+      },
+      {
+       "id": "SV-F-06.2",
+       "text": "Jag kan dela upp ett kort ord i ljud."
+      },
+      {
+       "id": "SV-F-06.3",
+       "text": "Jag kan sätta ihop ljud till ett ord."
+      }
+     ],
+     "missuppfattningar": [
+      "Sista ljudet är hela sista stavelsen.",
+      "Ordet sol har bara ett ljud eftersom det bara har ett klapp.",
+      "Man får gissa ordet på första ljudet."
+     ],
+     "blad": [
+      {
+       "id": "SV-F-06-01",
+       "typ": "teori",
+       "titel": "Vad hör du sist?",
+       "mal": [
+        "SV-F-06.1"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-F-06-02",
+       "typ": "ovning",
+       "titel": "Sista ljudet",
+       "mal": [
+        "SV-F-06.1"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-F-06-03",
+       "typ": "teori",
+       "titel": "Ljudrutor: ett ljud i varje ruta",
+       "mal": [
+        "SV-F-06.2"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-F-06-04",
+       "typ": "ovning",
+       "titel": "Hur många ljud? En knapp för varje ljud",
+       "mal": [
+        "SV-F-06.2"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-F-06-05",
+       "typ": "teori",
+       "titel": "Ljudroboten: s–o–l blir sol",
+       "mal": [
+        "SV-F-06.3"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-F-06-06",
+       "typ": "ovning",
+       "titel": "Sätt ihop ljuden",
+       "mal": [
+        "SV-F-06.3"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-F-06-07",
+       "typ": "ovning",
+       "titel": "Först, inuti eller sist?",
+       "mal": [
+        "SV-F-06.1",
+        "SV-F-06.2"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-F-06-08",
+       "typ": "laboration",
+       "titel": "Ljudormen – sista ljudet blir första",
+       "mal": [
+        "SV-F-06.1"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-F-06-09",
+       "typ": "sammanfattning",
+       "titel": "Det här kan jag: alla ljud i ordet",
+       "mal": [
+        "SV-F-06.1",
+        "SV-F-06.2",
+        "SV-F-06.3"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-F-06-10",
+       "typ": "diagnos",
+       "titel": "Diagnos: alla ljud i ordet",
+       "mal": [
+        "SV-F-06.1",
+        "SV-F-06.2",
+        "SV-F-06.3"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-F-06-11",
+       "typ": "repetition",
+       "titel": "Träna mer: alla ljud i ordet",
+       "mal": [
+        "SV-F-06.1",
+        "SV-F-06.2",
+        "SV-F-06.3"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-F-06-12",
+       "typ": "utmaning",
+       "titel": "Utmaning: byt ett ljud – ett nytt ord",
+       "mal": [
+        "SV-F-06.1",
+        "SV-F-06.2",
+        "SV-F-06.3"
+       ],
+       "status": "utkast"
+      }
+     ]
+    },
+    {
+     "id": "SV-F-07",
+     "titel": "Bokstäver, namn och skyltar",
+     "termin": "vt",
+     "veckor": 5,
+     "del": "forskoleklassen",
+     "laroplan": [],
+     "forkunskaper": [
+      "SV-F-05"
+     ],
+     "mal": [
+      {
+       "id": "SV-F-07.1",
+       "text": "Jag kan känna igen mitt namn och skriva det."
+      },
+      {
+       "id": "SV-F-07.2",
+       "text": "Jag vet att en bokstav har ett namn och ett ljud."
+      },
+      {
+       "id": "SV-F-07.3",
+       "text": "Jag kan berätta vad några skyltar och symboler betyder."
+      },
+      {
+       "id": "SV-F-07.4",
+       "text": "Jag kan hålla pennan och rita streck, bågar och ringar."
+      }
+     ],
+     "missuppfattningar": [
+      "Stor och liten bokstav är två olika bokstäver.",
+      "Man kan skriva och läsa åt vilket håll som helst.",
+      "Siffror och bokstäver är samma sorts tecken."
+     ],
+     "blad": [
+      {
+       "id": "SV-F-07-01",
+       "typ": "teori",
+       "titel": "Mitt namn börjar på …",
+       "mal": [
+        "SV-F-07.1"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-F-07-02",
+       "typ": "ovning",
+       "titel": "Bokstäverna i mitt namn",
+       "mal": [
+        "SV-F-07.1"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-F-07-03",
+       "typ": "teori",
+       "titel": "Bokstäver har namn och ljud",
+       "mal": [
+        "SV-F-07.2"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-F-07-04",
+       "typ": "ovning",
+       "titel": "Para ihop stor och liten bokstav",
+       "mal": [
+        "SV-F-07.2"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-F-07-05",
+       "typ": "ovning",
+       "titel": "Bokstav, siffra eller bild?",
+       "mal": [
+        "SV-F-07.2",
+        "SV-F-07.3"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-F-07-06",
+       "typ": "teori",
+       "titel": "Skyltar som pratar utan ord",
+       "mal": [
+        "SV-F-07.3"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-F-07-07",
+       "typ": "laboration",
+       "titel": "Skyltjakt på skolan",
+       "mal": [
+        "SV-F-07.3"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-F-07-08",
+       "typ": "teori",
+       "titel": "Pennan dansar: streck, bågar och ringar",
+       "mal": [
+        "SV-F-07.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-F-07-09",
+       "typ": "ovning",
+       "titel": "Följ vägen med pennan",
+       "mal": [
+        "SV-F-07.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-F-07-10",
+       "typ": "ovning",
+       "titel": "Vi läser från vänster till höger",
+       "mal": [
+        "SV-F-07.1",
+        "SV-F-07.2"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-F-07-11",
+       "typ": "skriv",
+       "titel": "Skriv ett kort till någon du tycker om",
+       "mal": [
+        "SV-F-07.1",
+        "SV-F-07.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-F-07-12",
+       "typ": "sammanfattning",
+       "titel": "Det här kan jag: bokstäver och skyltar",
+       "mal": [
+        "SV-F-07.1",
+        "SV-F-07.2",
+        "SV-F-07.3",
+        "SV-F-07.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-F-07-13",
+       "typ": "diagnos",
+       "titel": "Diagnos: bokstäver och skyltar",
+       "mal": [
+        "SV-F-07.1",
+        "SV-F-07.2",
+        "SV-F-07.3",
+        "SV-F-07.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-F-07-14",
+       "typ": "repetition",
+       "titel": "Träna mer: bokstäver och skyltar",
+       "mal": [
+        "SV-F-07.1",
+        "SV-F-07.2",
+        "SV-F-07.3",
+        "SV-F-07.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-F-07-15",
+       "typ": "utmaning",
+       "titel": "Utmaning: hemlig skrift med egna tecken",
+       "mal": [
+        "SV-F-07.1",
+        "SV-F-07.2",
+        "SV-F-07.3",
+        "SV-F-07.4"
+       ],
+       "status": "utkast"
+      }
+     ]
+    },
+    {
+     "id": "SV-F-08",
+     "titel": "Sagor och fakta",
+     "termin": "vt",
+     "veckor": 4,
+     "del": "forskoleklassen",
+     "laroplan": [],
+     "forkunskaper": [
+      "SV-F-01"
+     ],
+     "mal": [
+      {
+       "id": "SV-F-08.1",
+       "text": "Jag kan lyssna på en saga och berätta vad den handlar om."
+      },
+      {
+       "id": "SV-F-08.2",
+       "text": "Jag kan säga vad som händer först, sedan och sist."
+      },
+      {
+       "id": "SV-F-08.3",
+       "text": "Jag kan säga om en text är en saga eller fakta."
+      },
+      {
+       "id": "SV-F-08.4",
+       "text": "Jag kan berätta något till en bild."
+      }
+     ],
+     "missuppfattningar": [
+      "Allt som står i en bok har hänt på riktigt.",
+      "En saga måste handla om prinsessor och troll.",
+      "Att berätta en saga är att säga allt man minns i vilken ordning som helst."
+     ],
+     "blad": [
+      {
+       "id": "SV-F-08-01",
+       "typ": "las",
+       "titel": "Kotten och den borttappade vanten",
+       "mal": [
+        "SV-F-08.1",
+        "SV-F-08.2"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-F-08-02",
+       "typ": "ovning",
+       "titel": "Vad hände i sagan?",
+       "mal": [
+        "SV-F-08.1"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-F-08-03",
+       "typ": "teori",
+       "titel": "Först, sedan, sist",
+       "mal": [
+        "SV-F-08.2"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-F-08-04",
+       "typ": "ovning",
+       "titel": "Sätt bilderna i ordning",
+       "mal": [
+        "SV-F-08.2"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-F-08-05",
+       "typ": "las",
+       "titel": "Igelkotten – en faktatext",
+       "mal": [
+        "SV-F-08.3"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-F-08-06",
+       "typ": "teori",
+       "titel": "Saga eller fakta?",
+       "mal": [
+        "SV-F-08.3"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-F-08-07",
+       "typ": "ovning",
+       "titel": "På riktigt eller på låtsas?",
+       "mal": [
+        "SV-F-08.3"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-F-08-08",
+       "typ": "ovning",
+       "titel": "Berätta till bilden",
+       "mal": [
+        "SV-F-08.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-F-08-09",
+       "typ": "skriv",
+       "titel": "Min egen saga i tre bilder",
+       "mal": [
+        "SV-F-08.2",
+        "SV-F-08.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-F-08-10",
+       "typ": "sammanfattning",
+       "titel": "Det här kan jag: sagor och fakta",
+       "mal": [
+        "SV-F-08.1",
+        "SV-F-08.2",
+        "SV-F-08.3",
+        "SV-F-08.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-F-08-11",
+       "typ": "diagnos",
+       "titel": "Diagnos: sagor och fakta",
+       "mal": [
+        "SV-F-08.1",
+        "SV-F-08.2",
+        "SV-F-08.3",
+        "SV-F-08.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-F-08-12",
+       "typ": "repetition",
+       "titel": "Träna mer: sagor och fakta",
+       "mal": [
+        "SV-F-08.1",
+        "SV-F-08.2",
+        "SV-F-08.3",
+        "SV-F-08.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-F-08-13",
+       "typ": "utmaning",
+       "titel": "Utmaning: hitta på ett nytt slut",
+       "mal": [
+        "SV-F-08.1",
+        "SV-F-08.2",
+        "SV-F-08.3",
+        "SV-F-08.4"
+       ],
+       "status": "utkast"
+      }
+     ]
+    },
+    {
+     "id": "SV-F-09",
+     "titel": "Ord för känslor och tankar",
+     "termin": "vt",
+     "veckor": 3,
+     "del": "forskoleklassen",
+     "laroplan": [],
+     "forkunskaper": [
+      "SV-F-01"
+     ],
+     "mal": [
+      {
+       "id": "SV-F-09.1",
+       "text": "Jag kan säga hur jag känner mig med ord."
+      },
+      {
+       "id": "SV-F-09.2",
+       "text": "Jag kan säga vad jag tycker och varför."
+      },
+      {
+       "id": "SV-F-09.3",
+       "text": "Jag vet att ord kan göra någon glad eller ledsen."
+      },
+      {
+       "id": "SV-F-09.4",
+       "text": "Jag vet vad jag gör om något känns fel när jag använder en skärm."
+      }
+     ],
+     "missuppfattningar": [
+      "Alla tycker och känner likadant som jag.",
+      "Det någon skriver eller säger på en skärm är inte på riktigt.",
+      "Arg och ledsen är samma känsla."
+     ],
+     "blad": [
+      {
+       "id": "SV-F-09-01",
+       "typ": "teori",
+       "titel": "Glad, ledsen, arg, rädd",
+       "mal": [
+        "SV-F-09.1"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-F-09-02",
+       "typ": "ovning",
+       "titel": "Hur känner sig Kotten?",
+       "mal": [
+        "SV-F-09.1"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-F-09-03",
+       "typ": "teori",
+       "titel": "Jag tycker … för att …",
+       "mal": [
+        "SV-F-09.2"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-F-09-04",
+       "typ": "ovning",
+       "titel": "Vad tycker du? Välj och berätta",
+       "mal": [
+        "SV-F-09.2"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-F-09-05",
+       "typ": "teori",
+       "titel": "Ord som värmer och ord som sticks",
+       "mal": [
+        "SV-F-09.3"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-F-09-06",
+       "typ": "ovning",
+       "titel": "Säg det på ett snällt sätt",
+       "mal": [
+        "SV-F-09.3"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-F-09-07",
+       "typ": "teori",
+       "titel": "Säg till en vuxen – också om skärmen",
+       "mal": [
+        "SV-F-09.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-F-09-08",
+       "typ": "ovning",
+       "titel": "Stopp eller okej?",
+       "mal": [
+        "SV-F-09.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-F-09-09",
+       "typ": "sammanfattning",
+       "titel": "Det här kan jag: känslor och tankar",
+       "mal": [
+        "SV-F-09.1",
+        "SV-F-09.2",
+        "SV-F-09.3",
+        "SV-F-09.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-F-09-10",
+       "typ": "diagnos",
+       "titel": "Diagnos: känslor och tankar",
+       "mal": [
+        "SV-F-09.1",
+        "SV-F-09.2",
+        "SV-F-09.3",
+        "SV-F-09.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-F-09-11",
+       "typ": "repetition",
+       "titel": "Träna mer: känslor och tankar",
+       "mal": [
+        "SV-F-09.1",
+        "SV-F-09.2",
+        "SV-F-09.3",
+        "SV-F-09.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-F-09-12",
+       "typ": "utmaning",
+       "titel": "Utmaning: känslornas detektiv",
+       "mal": [
+        "SV-F-09.1",
+        "SV-F-09.2",
+        "SV-F-09.3",
+        "SV-F-09.4"
+       ],
+       "status": "utkast"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ak": "1",
+   "oversikt": "I åk 1 knäcker vi läskoden: en bokstav och ett ljud i taget, och texter som bara har ord av de bokstäver vi lärt oss. Mot slutet skriver vi egna meningar och läser små berättelser för att förstå.",
+   "milstolpar": [
+    "Eleven kan alla bokstävers namn och ljud och formar dem läsligt.",
+    "Eleven läser meningar i enkla, bekanta texter genom att ljuda och känna igen hela ord (bedöms i slutet av åk 1).",
+    "Eleven återger och kommenterar någon del av det lästa och visar begynnande läsförståelse (bedöms i slutet av åk 1).",
+    "Eleven märker, med stöd av bilder eller frågor, när läsningen blir fel och prövar att läsa om och rätta sig själv (bedöms i slutet av åk 1).",
+    "Eleven samtalar om texter som den har lyssnat till och jämför med egna erfarenheter (bedöms i slutet av åk 1).",
+    "Eleven skriver enkla meningar med mellanrum, stor bokstav och punkt."
+   ],
+   "enheter": [
+    {
+     "id": "SV-1-01",
+     "titel": "Nu börjar vi: ljud, penna och prat",
+     "termin": "ht",
+     "veckor": 3,
+     "laroplan": [
+      "SV.1-3.1.1",
+      "SV.1-3.1.5",
+      "SV.1-3.2.1"
+     ],
+     "forkunskaper": [
+      "SV-F-06",
+      "SV-F-07"
+     ],
+     "mal": [
+      {
+       "id": "SV-1-01.1",
+       "text": "Jag kan höra första och sista ljudet i ett ord."
+      },
+      {
+       "id": "SV-1-01.2",
+       "text": "Jag kan dela upp ett kort ord i ljud och sätta ihop ljud till ett ord."
+      },
+      {
+       "id": "SV-1-01.3",
+       "text": "Jag kan hålla pennan rätt och skriva mitt namn med stor bokstav först."
+      },
+      {
+       "id": "SV-1-01.4",
+       "text": "Jag kan berätta något och lyssna när andra berättar."
+      }
+     ],
+     "missuppfattningar": [
+      "Bokstavens namn och bokstavens ljud är samma sak.",
+      "Första ljudet är hela första stavelsen.",
+      "Man kan läsa och skriva åt vilket håll som helst."
+     ],
+     "blad": [
+      {
+       "id": "SV-1-01-01",
+       "typ": "teori",
+       "titel": "Ord är gjorda av ljud",
+       "mal": [
+        "SV-1-01.1",
+        "SV-1-01.2"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-01-02",
+       "typ": "ovning",
+       "titel": "Första ljudet",
+       "mal": [
+        "SV-1-01.1"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-01-03",
+       "typ": "ovning",
+       "titel": "Sista ljudet",
+       "mal": [
+        "SV-1-01.1"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-01-04",
+       "typ": "teori",
+       "titel": "Ljuda ihop: m–a–t blir mat",
+       "mal": [
+        "SV-1-01.2"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-01-05",
+       "typ": "ovning",
+       "titel": "Hur många ljud hör du?",
+       "mal": [
+        "SV-1-01.2"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-01-06",
+       "typ": "teori",
+       "titel": "Så håller du pennan",
+       "mal": [
+        "SV-1-01.3"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-01-07",
+       "typ": "ovning",
+       "titel": "Pennans väg: streck, bågar och ringar",
+       "mal": [
+        "SV-1-01.3"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-01-08",
+       "typ": "ovning",
+       "titel": "Mitt namn med stor bokstav",
+       "mal": [
+        "SV-1-01.3"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-01-09",
+       "typ": "teori",
+       "titel": "Vi berättar och lyssnar",
+       "mal": [
+        "SV-1-01.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-01-10",
+       "typ": "ovning",
+       "titel": "Berätta om bilden",
+       "mal": [
+        "SV-1-01.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-01-11",
+       "typ": "sammanfattning",
+       "titel": "Det här kan jag: ljud, penna och prat",
+       "mal": [
+        "SV-1-01.1",
+        "SV-1-01.2",
+        "SV-1-01.3",
+        "SV-1-01.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-01-12",
+       "typ": "diagnos",
+       "titel": "Diagnos: ljud, penna och prat",
+       "mal": [
+        "SV-1-01.1",
+        "SV-1-01.2",
+        "SV-1-01.3",
+        "SV-1-01.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-01-13",
+       "typ": "repetition",
+       "titel": "Träna mer: ljud, penna och prat",
+       "mal": [
+        "SV-1-01.1",
+        "SV-1-01.2",
+        "SV-1-01.3",
+        "SV-1-01.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-01-14",
+       "typ": "utmaning",
+       "titel": "Utmaning: ljudtrollaren",
+       "mal": [
+        "SV-1-01.1",
+        "SV-1-01.2",
+        "SV-1-01.3",
+        "SV-1-01.4"
+       ],
+       "status": "utkast"
+      }
+     ]
+    },
+    {
+     "id": "SV-1-02",
+     "titel": "Bokstäverna s, o, l och a",
+     "termin": "ht",
+     "veckor": 4,
+     "laroplan": [
+      "SV.1-3.1.1",
+      "SV.1-3.1.3",
+      "SV.1-3.1.5",
+      "SV.1-3.1.6"
+     ],
+     "forkunskaper": [
+      "SV-1-01"
+     ],
+     "mal": [
+      {
+       "id": "SV-1-02.1",
+       "text": "Jag kan känna igen bokstäverna s, o, l och a och vet hur de låter."
+      },
+      {
+       "id": "SV-1-02.2",
+       "text": "Jag kan höra om ljudet finns först, inuti eller sist i ett ord."
+      },
+      {
+       "id": "SV-1-02.3",
+       "text": "Jag kan skriva bokstäverna, både stora och små."
+      },
+      {
+       "id": "SV-1-02.4",
+       "text": "Jag kan ljuda ihop bokstäver till ord och läsa dem och känna igen en och och som hela ord."
+      }
+     ],
+     "missuppfattningar": [
+      "Bokstavens namn är samma sak som dess ljud (säger \"ess\" i stället för sss).",
+      "Eleven ljudar rätt men gissar sedan ett annat ord på första bokstaven.",
+      "s och andra bokstäver skrivs spegelvänt."
+     ],
+     "blad": [
+      {
+       "id": "SV-1-02-01",
+       "typ": "teori",
+       "titel": "S s – ormens ljud",
+       "mal": [
+        "SV-1-02.1",
+        "SV-1-02.2"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-02-02",
+       "typ": "ovning",
+       "titel": "S s – skriv och läs",
+       "mal": [
+        "SV-1-02.3",
+        "SV-1-02.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-02-03",
+       "typ": "teori",
+       "titel": "O o – ropa o!",
+       "mal": [
+        "SV-1-02.1",
+        "SV-1-02.2"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-02-04",
+       "typ": "ovning",
+       "titel": "O o – skriv och läs",
+       "mal": [
+        "SV-1-02.3",
+        "SV-1-02.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-02-05",
+       "typ": "teori",
+       "titel": "L l – tungan sjunger",
+       "mal": [
+        "SV-1-02.1",
+        "SV-1-02.2"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-02-06",
+       "typ": "ovning",
+       "titel": "L l – skriv och läs",
+       "mal": [
+        "SV-1-02.3",
+        "SV-1-02.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-02-07",
+       "typ": "teori",
+       "titel": "A a – gapa stort",
+       "mal": [
+        "SV-1-02.1",
+        "SV-1-02.2"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-02-08",
+       "typ": "ovning",
+       "titel": "A a – skriv och läs",
+       "mal": [
+        "SV-1-02.3",
+        "SV-1-02.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-02-09",
+       "typ": "ovning",
+       "titel": "Bygg ord med s, o, l och a",
+       "mal": [
+        "SV-1-02.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-02-10",
+       "typ": "las",
+       "titel": "Lo och Ola",
+       "mal": [
+        "SV-1-02.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-02-11",
+       "typ": "ovning",
+       "titel": "Skriv ord till bilderna: s o l a",
+       "mal": [
+        "SV-1-02.3",
+        "SV-1-02.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-02-12",
+       "typ": "sammanfattning",
+       "titel": "Det här kan jag: bokstäverna s o l a",
+       "mal": [
+        "SV-1-02.1",
+        "SV-1-02.2",
+        "SV-1-02.3",
+        "SV-1-02.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-02-13",
+       "typ": "diagnos",
+       "titel": "Diagnos: bokstäverna s o l a",
+       "mal": [
+        "SV-1-02.1",
+        "SV-1-02.2",
+        "SV-1-02.3",
+        "SV-1-02.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-02-14",
+       "typ": "repetition",
+       "titel": "Träna mer: bokstäverna s o l a",
+       "mal": [
+        "SV-1-02.1",
+        "SV-1-02.2",
+        "SV-1-02.3",
+        "SV-1-02.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-02-15",
+       "typ": "utmaning",
+       "titel": "Utmaning: ordmästare med s o l a",
+       "mal": [
+        "SV-1-02.1",
+        "SV-1-02.2",
+        "SV-1-02.3",
+        "SV-1-02.4"
+       ],
+       "status": "utkast"
+      }
+     ]
+    },
+    {
+     "id": "SV-1-03",
+     "titel": "Bokstäverna r, e, m och i",
+     "termin": "ht",
+     "veckor": 4,
+     "laroplan": [
+      "SV.1-3.1.1",
+      "SV.1-3.1.3",
+      "SV.1-3.1.5",
+      "SV.1-3.1.6"
+     ],
+     "forkunskaper": [
+      "SV-1-02"
+     ],
+     "mal": [
+      {
+       "id": "SV-1-03.1",
+       "text": "Jag kan känna igen bokstäverna r, e, m och i och vet hur de låter."
+      },
+      {
+       "id": "SV-1-03.2",
+       "text": "Jag kan höra om ljudet finns först, inuti eller sist i ett ord."
+      },
+      {
+       "id": "SV-1-03.3",
+       "text": "Jag kan skriva bokstäverna, både stora och små."
+      },
+      {
+       "id": "SV-1-03.4",
+       "text": "Jag kan ljuda ihop bokstäver till ord och läsa dem och känna igen jag och är som hela ord."
+      }
+     ],
+     "missuppfattningar": [
+      "Bokstavens namn är samma sak som dess ljud (säger \"ess\" i stället för sss).",
+      "Eleven ljudar rätt men gissar sedan ett annat ord på första bokstaven.",
+      "m och n blandas ihop, liksom e och i när man lyssnar."
+     ],
+     "blad": [
+      {
+       "id": "SV-1-03-01",
+       "typ": "teori",
+       "titel": "R r – motorn rullar",
+       "mal": [
+        "SV-1-03.1",
+        "SV-1-03.2"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-03-02",
+       "typ": "ovning",
+       "titel": "R r – skriv och läs",
+       "mal": [
+        "SV-1-03.3",
+        "SV-1-03.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-03-03",
+       "typ": "teori",
+       "titel": "E e – ett litet leende",
+       "mal": [
+        "SV-1-03.1",
+        "SV-1-03.2"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-03-04",
+       "typ": "ovning",
+       "titel": "E e – skriv och läs",
+       "mal": [
+        "SV-1-03.3",
+        "SV-1-03.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-03-05",
+       "typ": "teori",
+       "titel": "M m – mums!",
+       "mal": [
+        "SV-1-03.1",
+        "SV-1-03.2"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-03-06",
+       "typ": "ovning",
+       "titel": "M m – skriv och läs",
+       "mal": [
+        "SV-1-03.3",
+        "SV-1-03.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-03-07",
+       "typ": "teori",
+       "titel": "I i – pricken över i",
+       "mal": [
+        "SV-1-03.1",
+        "SV-1-03.2"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-03-08",
+       "typ": "ovning",
+       "titel": "I i – skriv och läs",
+       "mal": [
+        "SV-1-03.3",
+        "SV-1-03.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-03-09",
+       "typ": "ovning",
+       "titel": "Bygg ord med r, e, m och i",
+       "mal": [
+        "SV-1-03.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-03-10",
+       "typ": "las",
+       "titel": "Mia ser en orm",
+       "mal": [
+        "SV-1-03.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-03-11",
+       "typ": "ovning",
+       "titel": "Skriv ord till bilderna: r e m i",
+       "mal": [
+        "SV-1-03.3",
+        "SV-1-03.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-03-12",
+       "typ": "sammanfattning",
+       "titel": "Det här kan jag: bokstäverna r e m i",
+       "mal": [
+        "SV-1-03.1",
+        "SV-1-03.2",
+        "SV-1-03.3",
+        "SV-1-03.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-03-13",
+       "typ": "diagnos",
+       "titel": "Diagnos: bokstäverna r e m i",
+       "mal": [
+        "SV-1-03.1",
+        "SV-1-03.2",
+        "SV-1-03.3",
+        "SV-1-03.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-03-14",
+       "typ": "repetition",
+       "titel": "Träna mer: bokstäverna r e m i",
+       "mal": [
+        "SV-1-03.1",
+        "SV-1-03.2",
+        "SV-1-03.3",
+        "SV-1-03.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-03-15",
+       "typ": "utmaning",
+       "titel": "Utmaning: ordmästare med r e m i",
+       "mal": [
+        "SV-1-03.1",
+        "SV-1-03.2",
+        "SV-1-03.3",
+        "SV-1-03.4"
+       ],
+       "status": "utkast"
+      }
+     ]
+    },
+    {
+     "id": "SV-1-04",
+     "titel": "Bokstäverna n, t, å och v",
+     "termin": "ht",
+     "veckor": 4,
+     "laroplan": [
+      "SV.1-3.1.1",
+      "SV.1-3.1.3",
+      "SV.1-3.1.5",
+      "SV.1-3.1.6"
+     ],
+     "forkunskaper": [
+      "SV-1-03"
+     ],
+     "mal": [
+      {
+       "id": "SV-1-04.1",
+       "text": "Jag kan känna igen bokstäverna n, t, å och v och vet hur de låter."
+      },
+      {
+       "id": "SV-1-04.2",
+       "text": "Jag kan höra om ljudet finns först, inuti eller sist i ett ord."
+      },
+      {
+       "id": "SV-1-04.3",
+       "text": "Jag kan skriva bokstäverna, både stora och små."
+      },
+      {
+       "id": "SV-1-04.4",
+       "text": "Jag kan ljuda ihop bokstäver till ord och läsa dem och känna igen det och har som hela ord."
+      }
+     ],
+     "missuppfattningar": [
+      "Bokstavens namn är samma sak som dess ljud (säger \"ess\" i stället för sss).",
+      "Eleven ljudar rätt men gissar sedan ett annat ord på första bokstaven.",
+      "å är ett a med en prick – inte en egen bokstav.",
+      "v och f låter likadant."
+     ],
+     "blad": [
+      {
+       "id": "SV-1-04-01",
+       "typ": "teori",
+       "titel": "N n – näsans ljud",
+       "mal": [
+        "SV-1-04.1",
+        "SV-1-04.2"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-04-02",
+       "typ": "ovning",
+       "titel": "N n – skriv och läs",
+       "mal": [
+        "SV-1-04.3",
+        "SV-1-04.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-04-03",
+       "typ": "teori",
+       "titel": "T t – tungan tickar",
+       "mal": [
+        "SV-1-04.1",
+        "SV-1-04.2"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-04-04",
+       "typ": "ovning",
+       "titel": "T t – skriv och läs",
+       "mal": [
+        "SV-1-04.3",
+        "SV-1-04.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-04-05",
+       "typ": "teori",
+       "titel": "Å å – ringen på a",
+       "mal": [
+        "SV-1-04.1",
+        "SV-1-04.2"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-04-06",
+       "typ": "ovning",
+       "titel": "Å å – skriv och läs",
+       "mal": [
+        "SV-1-04.3",
+        "SV-1-04.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-04-07",
+       "typ": "teori",
+       "titel": "V v – vinden viner",
+       "mal": [
+        "SV-1-04.1",
+        "SV-1-04.2"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-04-08",
+       "typ": "ovning",
+       "titel": "V v – skriv och läs",
+       "mal": [
+        "SV-1-04.3",
+        "SV-1-04.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-04-09",
+       "typ": "ovning",
+       "titel": "Bygg ord med n, t, å och v",
+       "mal": [
+        "SV-1-04.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-04-10",
+       "typ": "las",
+       "titel": "Måsen tar maten",
+       "mal": [
+        "SV-1-04.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-04-11",
+       "typ": "ovning",
+       "titel": "Skriv ord till bilderna: n t å v",
+       "mal": [
+        "SV-1-04.3",
+        "SV-1-04.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-04-12",
+       "typ": "sammanfattning",
+       "titel": "Det här kan jag: bokstäverna n t å v",
+       "mal": [
+        "SV-1-04.1",
+        "SV-1-04.2",
+        "SV-1-04.3",
+        "SV-1-04.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-04-13",
+       "typ": "diagnos",
+       "titel": "Diagnos: bokstäverna n t å v",
+       "mal": [
+        "SV-1-04.1",
+        "SV-1-04.2",
+        "SV-1-04.3",
+        "SV-1-04.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-04-14",
+       "typ": "repetition",
+       "titel": "Träna mer: bokstäverna n t å v",
+       "mal": [
+        "SV-1-04.1",
+        "SV-1-04.2",
+        "SV-1-04.3",
+        "SV-1-04.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-04-15",
+       "typ": "utmaning",
+       "titel": "Utmaning: ordmästare med n t å v",
+       "mal": [
+        "SV-1-04.1",
+        "SV-1-04.2",
+        "SV-1-04.3",
+        "SV-1-04.4"
+       ],
+       "status": "utkast"
+      }
+     ]
+    },
+    {
+     "id": "SV-1-05",
+     "titel": "Bokstäverna ö, f, ä och k",
+     "termin": "vt",
+     "veckor": 4,
+     "laroplan": [
+      "SV.1-3.1.1",
+      "SV.1-3.1.3",
+      "SV.1-3.1.5",
+      "SV.1-3.1.6"
+     ],
+     "forkunskaper": [
+      "SV-1-04"
+     ],
+     "mal": [
+      {
+       "id": "SV-1-05.1",
+       "text": "Jag kan känna igen bokstäverna ö, f, ä och k och vet hur de låter."
+      },
+      {
+       "id": "SV-1-05.2",
+       "text": "Jag kan höra om ljudet finns först, inuti eller sist i ett ord."
+      },
+      {
+       "id": "SV-1-05.3",
+       "text": "Jag kan skriva bokstäverna, både stora och små."
+      },
+      {
+       "id": "SV-1-05.4",
+       "text": "Jag kan ljuda ihop bokstäver till ord och läsa dem och känna igen han och hon som hela ord."
+      }
+     ],
+     "missuppfattningar": [
+      "Bokstavens namn är samma sak som dess ljud (säger \"ess\" i stället för sss).",
+      "Eleven ljudar rätt men gissar sedan ett annat ord på första bokstaven.",
+      "ä och e är samma ljud och kan bytas fritt.",
+      "ö är ett o med prickar – inte en egen bokstav."
+     ],
+     "blad": [
+      {
+       "id": "SV-1-05-01",
+       "typ": "teori",
+       "titel": "Ö ö – två prickar på o",
+       "mal": [
+        "SV-1-05.1",
+        "SV-1-05.2"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-05-02",
+       "typ": "ovning",
+       "titel": "Ö ö – skriv och läs",
+       "mal": [
+        "SV-1-05.3",
+        "SV-1-05.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-05-03",
+       "typ": "teori",
+       "titel": "F f – blås som en fläkt",
+       "mal": [
+        "SV-1-05.1",
+        "SV-1-05.2"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-05-04",
+       "typ": "ovning",
+       "titel": "F f – skriv och läs",
+       "mal": [
+        "SV-1-05.3",
+        "SV-1-05.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-05-05",
+       "typ": "teori",
+       "titel": "Ä ä – två prickar på a",
+       "mal": [
+        "SV-1-05.1",
+        "SV-1-05.2"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-05-06",
+       "typ": "ovning",
+       "titel": "Ä ä – skriv och läs",
+       "mal": [
+        "SV-1-05.3",
+        "SV-1-05.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-05-07",
+       "typ": "teori",
+       "titel": "K k – knack, knack",
+       "mal": [
+        "SV-1-05.1",
+        "SV-1-05.2"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-05-08",
+       "typ": "ovning",
+       "titel": "K k – skriv och läs",
+       "mal": [
+        "SV-1-05.3",
+        "SV-1-05.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-05-09",
+       "typ": "ovning",
+       "titel": "Bygg ord med ö, f, ä och k",
+       "mal": [
+        "SV-1-05.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-05-10",
+       "typ": "las",
+       "titel": "Räven i fönstret",
+       "mal": [
+        "SV-1-05.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-05-11",
+       "typ": "ovning",
+       "titel": "Skriv ord till bilderna: ö f ä k",
+       "mal": [
+        "SV-1-05.3",
+        "SV-1-05.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-05-12",
+       "typ": "sammanfattning",
+       "titel": "Det här kan jag: bokstäverna ö f ä k",
+       "mal": [
+        "SV-1-05.1",
+        "SV-1-05.2",
+        "SV-1-05.3",
+        "SV-1-05.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-05-13",
+       "typ": "diagnos",
+       "titel": "Diagnos: bokstäverna ö f ä k",
+       "mal": [
+        "SV-1-05.1",
+        "SV-1-05.2",
+        "SV-1-05.3",
+        "SV-1-05.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-05-14",
+       "typ": "repetition",
+       "titel": "Träna mer: bokstäverna ö f ä k",
+       "mal": [
+        "SV-1-05.1",
+        "SV-1-05.2",
+        "SV-1-05.3",
+        "SV-1-05.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-05-15",
+       "typ": "utmaning",
+       "titel": "Utmaning: ordmästare med ö f ä k",
+       "mal": [
+        "SV-1-05.1",
+        "SV-1-05.2",
+        "SV-1-05.3",
+        "SV-1-05.4"
+       ],
+       "status": "utkast"
+      }
+     ]
+    },
+    {
+     "id": "SV-1-06",
+     "titel": "Bokstäverna u, b, h och d",
+     "termin": "vt",
+     "veckor": 4,
+     "laroplan": [
+      "SV.1-3.1.1",
+      "SV.1-3.1.3",
+      "SV.1-3.1.5",
+      "SV.1-3.1.6"
+     ],
+     "forkunskaper": [
+      "SV-1-05"
+     ],
+     "mal": [
+      {
+       "id": "SV-1-06.1",
+       "text": "Jag kan känna igen bokstäverna u, b, h och d och vet hur de låter."
+      },
+      {
+       "id": "SV-1-06.2",
+       "text": "Jag kan höra om ljudet finns först, inuti eller sist i ett ord."
+      },
+      {
+       "id": "SV-1-06.3",
+       "text": "Jag kan skriva bokstäverna, både stora och små."
+      },
+      {
+       "id": "SV-1-06.4",
+       "text": "Jag kan ljuda ihop bokstäver till ord och läsa dem och känna igen de, mig och dig som hela ord."
+      }
+     ],
+     "missuppfattningar": [
+      "Bokstavens namn är samma sak som dess ljud (säger \"ess\" i stället för sss).",
+      "Eleven ljudar rätt men gissar sedan ett annat ord på första bokstaven.",
+      "b och d är samma bokstav åt olika håll.",
+      "u och y låter likadant."
+     ],
+     "blad": [
+      {
+       "id": "SV-1-06-01",
+       "typ": "teori",
+       "titel": "U u – ugglans ljud",
+       "mal": [
+        "SV-1-06.1",
+        "SV-1-06.2"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-06-02",
+       "typ": "ovning",
+       "titel": "U u – skriv och läs",
+       "mal": [
+        "SV-1-06.3",
+        "SV-1-06.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-06-03",
+       "typ": "teori",
+       "titel": "B b – bubblan brister",
+       "mal": [
+        "SV-1-06.1",
+        "SV-1-06.2"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-06-04",
+       "typ": "ovning",
+       "titel": "B b – skriv och läs",
+       "mal": [
+        "SV-1-06.3",
+        "SV-1-06.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-06-05",
+       "typ": "teori",
+       "titel": "H h – andas på glaset",
+       "mal": [
+        "SV-1-06.1",
+        "SV-1-06.2"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-06-06",
+       "typ": "ovning",
+       "titel": "H h – skriv och läs",
+       "mal": [
+        "SV-1-06.3",
+        "SV-1-06.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-06-07",
+       "typ": "teori",
+       "titel": "D d – trumman dunkar",
+       "mal": [
+        "SV-1-06.1",
+        "SV-1-06.2"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-06-08",
+       "typ": "ovning",
+       "titel": "D d – skriv och läs",
+       "mal": [
+        "SV-1-06.3",
+        "SV-1-06.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-06-09",
+       "typ": "ovning",
+       "titel": "Bygg ord med u, b, h och d",
+       "mal": [
+        "SV-1-06.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-06-10",
+       "typ": "las",
+       "titel": "Hunden Bus badar",
+       "mal": [
+        "SV-1-06.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-06-11",
+       "typ": "ovning",
+       "titel": "Skriv ord till bilderna: u b h d",
+       "mal": [
+        "SV-1-06.3",
+        "SV-1-06.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-06-12",
+       "typ": "sammanfattning",
+       "titel": "Det här kan jag: bokstäverna u b h d",
+       "mal": [
+        "SV-1-06.1",
+        "SV-1-06.2",
+        "SV-1-06.3",
+        "SV-1-06.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-06-13",
+       "typ": "diagnos",
+       "titel": "Diagnos: bokstäverna u b h d",
+       "mal": [
+        "SV-1-06.1",
+        "SV-1-06.2",
+        "SV-1-06.3",
+        "SV-1-06.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-06-14",
+       "typ": "repetition",
+       "titel": "Träna mer: bokstäverna u b h d",
+       "mal": [
+        "SV-1-06.1",
+        "SV-1-06.2",
+        "SV-1-06.3",
+        "SV-1-06.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-06-15",
+       "typ": "utmaning",
+       "titel": "Utmaning: ordmästare med u b h d",
+       "mal": [
+        "SV-1-06.1",
+        "SV-1-06.2",
+        "SV-1-06.3",
+        "SV-1-06.4"
+       ],
+       "status": "utkast"
+      }
+     ]
+    },
+    {
+     "id": "SV-1-07",
+     "titel": "Bokstäverna y, g, p och j",
+     "termin": "vt",
+     "veckor": 4,
+     "laroplan": [
+      "SV.1-3.1.1",
+      "SV.1-3.1.3",
+      "SV.1-3.1.5",
+      "SV.1-3.1.6"
+     ],
+     "forkunskaper": [
+      "SV-1-06"
+     ],
+     "mal": [
+      {
+       "id": "SV-1-07.1",
+       "text": "Jag kan känna igen bokstäverna y, g, p och j och vet hur de låter."
+      },
+      {
+       "id": "SV-1-07.2",
+       "text": "Jag kan höra om ljudet finns först, inuti eller sist i ett ord."
+      },
+      {
+       "id": "SV-1-07.3",
+       "text": "Jag kan skriva bokstäverna, både stora och små."
+      },
+      {
+       "id": "SV-1-07.4",
+       "text": "Jag kan ljuda ihop bokstäver till ord och läsa dem och känna igen sig och säger som hela ord."
+      }
+     ],
+     "missuppfattningar": [
+      "Bokstavens namn är samma sak som dess ljud (säger \"ess\" i stället för sss).",
+      "Eleven ljudar rätt men gissar sedan ett annat ord på första bokstaven.",
+      "p, b, d och g är samma form – man vänder dem som man vill.",
+      "g låter alltid likadant (men ibland låter g som j)."
+     ],
+     "blad": [
+      {
+       "id": "SV-1-07-01",
+       "typ": "teori",
+       "titel": "Y y – pussmunnen",
+       "mal": [
+        "SV-1-07.1",
+        "SV-1-07.2"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-07-02",
+       "typ": "ovning",
+       "titel": "Y y – skriv och läs",
+       "mal": [
+        "SV-1-07.3",
+        "SV-1-07.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-07-03",
+       "typ": "teori",
+       "titel": "G g – grodans ljud",
+       "mal": [
+        "SV-1-07.1",
+        "SV-1-07.2"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-07-04",
+       "typ": "ovning",
+       "titel": "G g – skriv och läs",
+       "mal": [
+        "SV-1-07.3",
+        "SV-1-07.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-07-05",
+       "typ": "teori",
+       "titel": "P p – popcornet poppar",
+       "mal": [
+        "SV-1-07.1",
+        "SV-1-07.2"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-07-06",
+       "typ": "ovning",
+       "titel": "P p – skriv och läs",
+       "mal": [
+        "SV-1-07.3",
+        "SV-1-07.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-07-07",
+       "typ": "teori",
+       "titel": "J j – ja, ja, ja!",
+       "mal": [
+        "SV-1-07.1",
+        "SV-1-07.2"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-07-08",
+       "typ": "ovning",
+       "titel": "J j – skriv och läs",
+       "mal": [
+        "SV-1-07.3",
+        "SV-1-07.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-07-09",
+       "typ": "ovning",
+       "titel": "Bygg ord med y, g, p och j",
+       "mal": [
+        "SV-1-07.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-07-10",
+       "typ": "las",
+       "titel": "Grisen Pyret på tåget",
+       "mal": [
+        "SV-1-07.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-07-11",
+       "typ": "ovning",
+       "titel": "Skriv ord till bilderna: y g p j",
+       "mal": [
+        "SV-1-07.3",
+        "SV-1-07.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-07-12",
+       "typ": "sammanfattning",
+       "titel": "Det här kan jag: bokstäverna y g p j",
+       "mal": [
+        "SV-1-07.1",
+        "SV-1-07.2",
+        "SV-1-07.3",
+        "SV-1-07.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-07-13",
+       "typ": "diagnos",
+       "titel": "Diagnos: bokstäverna y g p j",
+       "mal": [
+        "SV-1-07.1",
+        "SV-1-07.2",
+        "SV-1-07.3",
+        "SV-1-07.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-07-14",
+       "typ": "repetition",
+       "titel": "Träna mer: bokstäverna y g p j",
+       "mal": [
+        "SV-1-07.1",
+        "SV-1-07.2",
+        "SV-1-07.3",
+        "SV-1-07.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-07-15",
+       "typ": "utmaning",
+       "titel": "Utmaning: ordmästare med y g p j",
+       "mal": [
+        "SV-1-07.1",
+        "SV-1-07.2",
+        "SV-1-07.3",
+        "SV-1-07.4"
+       ],
+       "status": "utkast"
+      }
+     ]
+    },
+    {
+     "id": "SV-1-08",
+     "titel": "Hela alfabetet",
+     "termin": "vt",
+     "veckor": 3,
+     "laroplan": [
+      "SV.1-3.1.1",
+      "SV.1-3.1.6",
+      "SV.1-3.1.7"
+     ],
+     "forkunskaper": [
+      "SV-1-07"
+     ],
+     "mal": [
+      {
+       "id": "SV-1-08.1",
+       "text": "Jag kan känna igen c, x, z, q och w och vet hur de brukar låta."
+      },
+      {
+       "id": "SV-1-08.2",
+       "text": "Jag kan säga alfabetet i ordning."
+      },
+      {
+       "id": "SV-1-08.3",
+       "text": "Jag vet vilka bokstäver som är vokaler."
+      },
+      {
+       "id": "SV-1-08.4",
+       "text": "Jag kan para ihop stor och liten bokstav i hela alfabetet."
+      }
+     ],
+     "missuppfattningar": [
+      "Alfabetet slutar på z – å, ä och ö hör inte dit.",
+      "c låter alltid som k.",
+      "x är ett enda ljud."
+     ],
+     "blad": [
+      {
+       "id": "SV-1-08-01",
+       "typ": "teori",
+       "titel": "C c – en bokstav med två ljud",
+       "mal": [
+        "SV-1-08.1"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-08-02",
+       "typ": "teori",
+       "titel": "X x och Z z",
+       "mal": [
+        "SV-1-08.1"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-08-03",
+       "typ": "teori",
+       "titel": "Q q och W w – gästerna i alfabetet",
+       "mal": [
+        "SV-1-08.1"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-08-04",
+       "typ": "ovning",
+       "titel": "Läs och skriv med c, x och z",
+       "mal": [
+        "SV-1-08.1"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-08-05",
+       "typ": "teori",
+       "titel": "Alfabetet har 29 bokstäver",
+       "mal": [
+        "SV-1-08.2"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-08-06",
+       "typ": "ovning",
+       "titel": "Vilken bokstav kommer sedan?",
+       "mal": [
+        "SV-1-08.2"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-08-07",
+       "typ": "ovning",
+       "titel": "Prick till prick genom alfabetet",
+       "mal": [
+        "SV-1-08.2"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-08-08",
+       "typ": "teori",
+       "titel": "Vokalerna – de nio som sjunger",
+       "mal": [
+        "SV-1-08.3"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-08-09",
+       "typ": "ovning",
+       "titel": "Hitta vokalerna",
+       "mal": [
+        "SV-1-08.3"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-08-10",
+       "typ": "ovning",
+       "titel": "Stor och liten hör ihop",
+       "mal": [
+        "SV-1-08.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-08-11",
+       "typ": "las",
+       "titel": "Zebran Zacke i taxin",
+       "mal": [
+        "SV-1-08.1"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-08-12",
+       "typ": "sammanfattning",
+       "titel": "Det här kan jag: hela alfabetet",
+       "mal": [
+        "SV-1-08.1",
+        "SV-1-08.2",
+        "SV-1-08.3",
+        "SV-1-08.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-08-13",
+       "typ": "diagnos",
+       "titel": "Diagnos: hela alfabetet",
+       "mal": [
+        "SV-1-08.1",
+        "SV-1-08.2",
+        "SV-1-08.3",
+        "SV-1-08.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-08-14",
+       "typ": "repetition",
+       "titel": "Träna mer: hela alfabetet",
+       "mal": [
+        "SV-1-08.1",
+        "SV-1-08.2",
+        "SV-1-08.3",
+        "SV-1-08.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-08-15",
+       "typ": "utmaning",
+       "titel": "Utmaning: alfabetets hemligheter",
+       "mal": [
+        "SV-1-08.1",
+        "SV-1-08.2",
+        "SV-1-08.3",
+        "SV-1-08.4"
+       ],
+       "status": "utkast"
+      }
+     ]
+    },
+    {
+     "id": "SV-1-09",
+     "titel": "Meningen: stor bokstav och punkt",
+     "termin": "vt",
+     "veckor": 3,
+     "laroplan": [
+      "SV.1-3.1.3",
+      "SV.1-3.1.5",
+      "SV.1-3.1.6"
+     ],
+     "forkunskaper": [
+      "SV-1-07"
+     ],
+     "mal": [
+      {
+       "id": "SV-1-09.1",
+       "text": "Jag vet att en mening börjar med stor bokstav och slutar med punkt."
+      },
+      {
+       "id": "SV-1-09.2",
+       "text": "Jag kan lämna mellanrum mellan orden."
+      },
+      {
+       "id": "SV-1-09.3",
+       "text": "Jag kan skriva en mening till en bild."
+      },
+      {
+       "id": "SV-1-09.4",
+       "text": "Jag vet att namn börjar med stor bokstav."
+      }
+     ],
+     "missuppfattningar": [
+      "Punkten sätts i slutet av varje rad.",
+      "En mening är samma sak som en rad.",
+      "Stor bokstav kan man ha var som helst för att det ser fint ut."
+     ],
+     "blad": [
+      {
+       "id": "SV-1-09-01",
+       "typ": "teori",
+       "titel": "Vad är en mening?",
+       "mal": [
+        "SV-1-09.1"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-09-02",
+       "typ": "ovning",
+       "titel": "Hitta meningarna",
+       "mal": [
+        "SV-1-09.1"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-09-03",
+       "typ": "ovning",
+       "titel": "Laga meningarna: stor bokstav och punkt",
+       "mal": [
+        "SV-1-09.1"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-09-04",
+       "typ": "teori",
+       "titel": "Luft mellan orden",
+       "mal": [
+        "SV-1-09.2"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-09-05",
+       "typ": "ovning",
+       "titel": "Klipp isär ordormen",
+       "mal": [
+        "SV-1-09.2"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-09-06",
+       "typ": "teori",
+       "titel": "Namn har stor bokstav",
+       "mal": [
+        "SV-1-09.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-09-07",
+       "typ": "ovning",
+       "titel": "Namn eller inte namn?",
+       "mal": [
+        "SV-1-09.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-09-08",
+       "typ": "ovning",
+       "titel": "Bygg meningar av ordkort",
+       "mal": [
+        "SV-1-09.3"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-09-09",
+       "typ": "skriv",
+       "titel": "Skriv en mening till bilden",
+       "mal": [
+        "SV-1-09.3"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-09-10",
+       "typ": "skriv",
+       "titel": "Min lilla bok: tre meningar om ett djur",
+       "mal": [
+        "SV-1-09.3"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-09-11",
+       "typ": "sammanfattning",
+       "titel": "Det här kan jag: meningen",
+       "mal": [
+        "SV-1-09.1",
+        "SV-1-09.2",
+        "SV-1-09.3",
+        "SV-1-09.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-09-12",
+       "typ": "diagnos",
+       "titel": "Diagnos: meningen",
+       "mal": [
+        "SV-1-09.1",
+        "SV-1-09.2",
+        "SV-1-09.3",
+        "SV-1-09.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-09-13",
+       "typ": "repetition",
+       "titel": "Träna mer: meningen",
+       "mal": [
+        "SV-1-09.1",
+        "SV-1-09.2",
+        "SV-1-09.3",
+        "SV-1-09.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-09-14",
+       "typ": "utmaning",
+       "titel": "Utmaning: meningsbyggaren",
+       "mal": [
+        "SV-1-09.1",
+        "SV-1-09.2",
+        "SV-1-09.3",
+        "SV-1-09.4"
+       ],
+       "status": "utkast"
+      }
+     ]
+    },
+    {
+     "id": "SV-1-10",
+     "titel": "Läsa och förstå små berättelser",
+     "termin": "vt",
+     "veckor": 3,
+     "laroplan": [
+      "SV.1-3.1.1",
+      "SV.1-3.1.2",
+      "SV.1-3.2.2",
+      "SV.1-3.3.1",
+      "SV.1-3.3.4"
+     ],
+     "forkunskaper": [
+      "SV-1-08",
+      "SV-1-09"
+     ],
+     "mal": [
+      {
+       "id": "SV-1-10.1",
+       "text": "Jag kan läsa en kort text och berätta vad den handlar om."
+      },
+      {
+       "id": "SV-1-10.2",
+       "text": "Jag kan märka när det jag läser blir konstigt, och läser då om."
+      },
+      {
+       "id": "SV-1-10.3",
+       "text": "Jag kan svara på frågor om en text och säga vad jag tycker om den."
+      },
+      {
+       "id": "SV-1-10.4",
+       "text": "Jag kan lyssna på en berättelse och jämföra med något jag själv har varit med om."
+      }
+     ],
+     "missuppfattningar": [
+      "Att läsa bra är att läsa fort.",
+      "Har jag läst alla ord så har jag förstått.",
+      "Att titta på bilden är fusk."
+     ],
+     "blad": [
+      {
+       "id": "SV-1-10-01",
+       "typ": "teori",
+       "titel": "Läsa är att förstå",
+       "mal": [
+        "SV-1-10.1"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-10-02",
+       "typ": "las",
+       "titel": "Mus i hus",
+       "mal": [
+        "SV-1-10.1",
+        "SV-1-10.3"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-10-03",
+       "typ": "las",
+       "titel": "Katten Sotis och den röda bollen",
+       "mal": [
+        "SV-1-10.1",
+        "SV-1-10.3"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-10-04",
+       "typ": "teori",
+       "titel": "Stopp! Det blev konstigt – läs om",
+       "mal": [
+        "SV-1-10.2"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-10-05",
+       "typ": "ovning",
+       "titel": "Vilket ord blev fel?",
+       "mal": [
+        "SV-1-10.2"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-10-06",
+       "typ": "las",
+       "titel": "En dag vid sjön",
+       "mal": [
+        "SV-1-10.1",
+        "SV-1-10.3"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-10-07",
+       "typ": "teori",
+       "titel": "Fråga texten: vem, var, vad?",
+       "mal": [
+        "SV-1-10.3"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-10-08",
+       "typ": "las",
+       "titel": "Igelkotten sover hela vintern",
+       "mal": [
+        "SV-1-10.1",
+        "SV-1-10.3"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-10-09",
+       "typ": "las",
+       "titel": "Lyssna: Nora och den nya cykeln",
+       "mal": [
+        "SV-1-10.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-10-10",
+       "typ": "ovning",
+       "titel": "Har du varit med om något liknande?",
+       "mal": [
+        "SV-1-10.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-10-11",
+       "typ": "sammanfattning",
+       "titel": "Det här kan jag: läsa och förstå",
+       "mal": [
+        "SV-1-10.1",
+        "SV-1-10.2",
+        "SV-1-10.3",
+        "SV-1-10.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-10-12",
+       "typ": "diagnos",
+       "titel": "Diagnos: läsa och förstå",
+       "mal": [
+        "SV-1-10.1",
+        "SV-1-10.2",
+        "SV-1-10.3",
+        "SV-1-10.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-10-13",
+       "typ": "repetition",
+       "titel": "Träna mer: läsa och förstå",
+       "mal": [
+        "SV-1-10.1",
+        "SV-1-10.2",
+        "SV-1-10.3",
+        "SV-1-10.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-1-10-14",
+       "typ": "utmaning",
+       "titel": "Utmaning: läsdetektiven",
+       "mal": [
+        "SV-1-10.1",
+        "SV-1-10.2",
+        "SV-1-10.3",
+        "SV-1-10.4"
+       ],
+       "status": "utkast"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

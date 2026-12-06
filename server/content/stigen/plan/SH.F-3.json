@@ -1,0 +1,661 @@
+{
+ "amne": "SH",
+ "namn": "Samhällskunskap",
+ "laroplan": "LGR22",
+ "ide": "Samhällskunskapen börjar i barnets egen grupp: kompisar, regler, rättvisa och att bestämma tillsammans (F–1). Den vidgas sedan till närsamhället – trafiken, yrken, pengar, de som hjälper oss – och till rättigheter, demokrati, nyheter och källor (åk 2–3). I åk 1–3 delar SO-ämnena ett centralt innehåll; här ligger normer och regler, trafik, samhällsfunktioner, yrken, rättigheter, demokrati, pengar, medier och att söka information. Samma trådar tas upp igen i åk 4–6, då med begrepp och samband.",
+ "arskurser": [
+  {
+   "ak": "F",
+   "oversikt": "Förskoleklassens samhälle är gruppen: vi lär oss vara tillsammans, förstå varför regler finns, rösta och lösa bråk. Vi möter barnets rättigheter, platsen där vi bor och hur vi tar hand om den.",
+   "milstolpar": [
+    "Efter förskoleklassen kan eleven berätta hur en bra kompis gör och känna igen några känslor hos sig själv och andra.",
+    "Efter förskoleklassen kan eleven förklara varför en lek behöver regler och vara med i en omröstning.",
+    "Efter förskoleklassen kan eleven ge exempel på några av barnets rättigheter.",
+    "Efter förskoleklassen kan eleven berätta om platser nära skolan och ge ett exempel på hur man är rädd om naturen."
+   ],
+   "enheter": [
+    {
+     "id": "SH-F-01",
+     "titel": "Vi i klassen",
+     "termin": "ht",
+     "veckor": 3,
+     "del": "forskoleklassen",
+     "laroplan": [],
+     "forkunskaper": [],
+     "mal": [
+      { "id": "SH-F-01.1", "text": "Jag kan berätta något som är lika och något som är olika hos mig och en kompis." },
+      { "id": "SH-F-01.2", "text": "Jag kan visa hur en bra kompis gör." },
+      { "id": "SH-F-01.3", "text": "Jag kan känna igen glad, ledsen, arg och rädd." }
+     ],
+     "missuppfattningar": [
+      "Man kan bara ha en enda kompis åt gången.",
+      "Det syns alltid utanpå hur någon känner sig."
+     ],
+     "blad": [
+      { "id": "SH-F-01-01", "typ": "teori", "titel": "Lika och olika – och lika mycket värda", "mal": ["SH-F-01.1"], "status": "utkast" },
+      { "id": "SH-F-01-02", "typ": "ovning", "titel": "Lika och olika", "mal": ["SH-F-01.1"], "status": "utkast" },
+      { "id": "SH-F-01-03", "typ": "teori", "titel": "Så gör en bra kompis", "mal": ["SH-F-01.2"], "status": "utkast" },
+      { "id": "SH-F-01-04", "typ": "ovning", "titel": "Bra kompis eller inte?", "mal": ["SH-F-01.2"], "status": "utkast" },
+      { "id": "SH-F-01-05", "typ": "teori", "titel": "Hur känns det?", "mal": ["SH-F-01.3"], "status": "utkast" },
+      { "id": "SH-F-01-06", "typ": "ovning", "titel": "Känslornas ansikten", "mal": ["SH-F-01.3"], "status": "utkast" },
+      { "id": "SH-F-01-07", "typ": "sammanfattning", "titel": "Sammanfattning: Vi i klassen", "mal": ["SH-F-01.1", "SH-F-01.2", "SH-F-01.3"], "status": "utkast" },
+      { "id": "SH-F-01-08", "typ": "diagnos", "titel": "Diagnos: Vi i klassen", "mal": ["SH-F-01.1", "SH-F-01.2", "SH-F-01.3"], "status": "utkast" },
+      { "id": "SH-F-01-09", "typ": "repetition", "titel": "En gång till: kompisar och känslor", "mal": ["SH-F-01.1", "SH-F-01.2", "SH-F-01.3"], "status": "utkast" },
+      { "id": "SH-F-01-10", "typ": "utmaning", "titel": "Utmaning: Kompissolen", "mal": ["SH-F-01.1", "SH-F-01.2", "SH-F-01.3"], "status": "utkast" }
+     ]
+    },
+    {
+     "id": "SH-F-02",
+     "titel": "Regler – varför då?",
+     "termin": "ht",
+     "veckor": 3,
+     "del": "forskoleklassen",
+     "laroplan": [],
+     "forkunskaper": [
+      "SH-F-01"
+     ],
+     "mal": [
+      { "id": "SH-F-02.1", "text": "Jag kan berätta varför en lek behöver regler." },
+      { "id": "SH-F-02.2", "text": "Jag kan säga en regel vi har i klassen och varför vi har den." },
+      { "id": "SH-F-02.3", "text": "Jag vet vad jag kan göra när någon bryter mot en regel." }
+     ],
+     "missuppfattningar": [
+      "Regler finns för att vuxna vill bestämma.",
+      "Den som vinner får ändra reglerna."
+     ],
+     "blad": [
+      { "id": "SH-F-02-01", "typ": "laboration", "titel": "Leken utan regler", "mal": ["SH-F-02.1"], "status": "utkast" },
+      { "id": "SH-F-02-02", "typ": "teori", "titel": "Varför finns regler?", "mal": ["SH-F-02.1"], "status": "utkast" },
+      { "id": "SH-F-02-03", "typ": "ovning", "titel": "Vad händer utan regeln?", "mal": ["SH-F-02.1"], "status": "utkast" },
+      { "id": "SH-F-02-04", "typ": "teori", "titel": "Våra regler i klassen", "mal": ["SH-F-02.2"], "status": "utkast" },
+      { "id": "SH-F-02-05", "typ": "ovning", "titel": "Regeln och dess varför", "mal": ["SH-F-02.2"], "status": "utkast" },
+      { "id": "SH-F-02-06", "typ": "teori", "titel": "Stopp! När något blir fel", "mal": ["SH-F-02.3"], "status": "utkast" },
+      { "id": "SH-F-02-07", "typ": "ovning", "titel": "Vad gör du då?", "mal": ["SH-F-02.3"], "status": "utkast" },
+      { "id": "SH-F-02-08", "typ": "sammanfattning", "titel": "Sammanfattning: Regler – varför då?", "mal": ["SH-F-02.1", "SH-F-02.2", "SH-F-02.3"], "status": "utkast" },
+      { "id": "SH-F-02-09", "typ": "diagnos", "titel": "Diagnos: Regler – varför då?", "mal": ["SH-F-02.1", "SH-F-02.2", "SH-F-02.3"], "status": "utkast" },
+      { "id": "SH-F-02-10", "typ": "repetition", "titel": "En gång till: regler som hjälper oss", "mal": ["SH-F-02.1", "SH-F-02.2", "SH-F-02.3"], "status": "utkast" },
+      { "id": "SH-F-02-11", "typ": "utmaning", "titel": "Utmaning: Hitta på ett eget spel", "mal": ["SH-F-02.1", "SH-F-02.2", "SH-F-02.3"], "status": "utkast" }
+     ]
+    },
+    {
+     "id": "SH-F-03",
+     "titel": "Vi bestämmer tillsammans",
+     "termin": "vt",
+     "veckor": 3,
+     "del": "forskoleklassen",
+     "laroplan": [],
+     "forkunskaper": [
+      "SH-F-02"
+     ],
+     "mal": [
+      { "id": "SH-F-03.1", "text": "Jag kan säga vad jag tycker och lyssna på vad andra tycker." },
+      { "id": "SH-F-03.2", "text": "Jag kan rösta och räkna vilket förslag som fick flest röster." },
+      { "id": "SH-F-03.3", "text": "Jag kan lösa ett bråk genom att berätta, lyssna och hitta en lösning." }
+     ],
+     "missuppfattningar": [
+      "Den som säger till högst får bestämma.",
+      "Om mitt förslag förlorar var omröstningen orättvis."
+     ],
+     "blad": [
+      { "id": "SH-F-03-01", "typ": "teori", "titel": "Vem ska bestämma?", "mal": ["SH-F-03.1"], "status": "utkast" },
+      { "id": "SH-F-03-02", "typ": "ovning", "titel": "Jag tycker – du tycker", "mal": ["SH-F-03.1"], "status": "utkast" },
+      { "id": "SH-F-03-03", "typ": "teori", "titel": "Vi röstar", "mal": ["SH-F-03.2"], "status": "utkast" },
+      { "id": "SH-F-03-04", "typ": "laboration", "titel": "Klassen röstar", "mal": ["SH-F-03.2"], "status": "utkast" },
+      { "id": "SH-F-03-05", "typ": "ovning", "titel": "Räkna rösterna", "mal": ["SH-F-03.2"], "status": "utkast" },
+      { "id": "SH-F-03-06", "typ": "teori", "titel": "När vi blir osams", "mal": ["SH-F-03.3"], "status": "utkast" },
+      { "id": "SH-F-03-07", "typ": "ovning", "titel": "Lös bråket", "mal": ["SH-F-03.3"], "status": "utkast" },
+      { "id": "SH-F-03-08", "typ": "sammanfattning", "titel": "Sammanfattning: Vi bestämmer tillsammans", "mal": ["SH-F-03.1", "SH-F-03.2", "SH-F-03.3"], "status": "utkast" },
+      { "id": "SH-F-03-09", "typ": "diagnos", "titel": "Diagnos: Vi bestämmer tillsammans", "mal": ["SH-F-03.1", "SH-F-03.2", "SH-F-03.3"], "status": "utkast" },
+      { "id": "SH-F-03-10", "typ": "repetition", "titel": "En gång till: rösta och bli sams", "mal": ["SH-F-03.1", "SH-F-03.2", "SH-F-03.3"], "status": "utkast" },
+      { "id": "SH-F-03-11", "typ": "utmaning", "titel": "Utmaning: Tre förslag och en klass", "mal": ["SH-F-03.1", "SH-F-03.2", "SH-F-03.3"], "status": "utkast" }
+     ]
+    },
+    {
+     "id": "SH-F-04",
+     "titel": "Barn har rättigheter",
+     "termin": "vt",
+     "veckor": 3,
+     "del": "forskoleklassen",
+     "laroplan": [],
+     "forkunskaper": [
+      "SH-F-01"
+     ],
+     "mal": [
+      { "id": "SH-F-04.1", "text": "Jag vet att alla barn har samma rättigheter." },
+      { "id": "SH-F-04.2", "text": "Jag kan berätta om tre saker som alla barn har rätt till." },
+      { "id": "SH-F-04.3", "text": "Jag kan skilja på det jag behöver och det jag vill ha." }
+     ],
+     "missuppfattningar": [
+      "En rättighet är att få allt man vill ha.",
+      "Rättigheterna gäller bara barn i Sverige."
+     ],
+     "blad": [
+      { "id": "SH-F-04-01", "typ": "teori", "titel": "Alla barn – samma rättigheter", "mal": ["SH-F-04.1"], "status": "utkast" },
+      { "id": "SH-F-04-02", "typ": "ovning", "titel": "Vilka barn gäller det?", "mal": ["SH-F-04.1"], "status": "utkast" },
+      { "id": "SH-F-04-03", "typ": "teori", "titel": "Rätt att leka, lära och vara trygg", "mal": ["SH-F-04.2"], "status": "utkast" },
+      { "id": "SH-F-04-04", "typ": "ovning", "titel": "Vilken rättighet ser du?", "mal": ["SH-F-04.2"], "status": "utkast" },
+      { "id": "SH-F-04-05", "typ": "teori", "titel": "Behöver eller vill ha?", "mal": ["SH-F-04.3"], "status": "utkast" },
+      { "id": "SH-F-04-06", "typ": "ovning", "titel": "Sortera: behöver och vill ha", "mal": ["SH-F-04.3"], "status": "utkast" },
+      { "id": "SH-F-04-07", "typ": "sammanfattning", "titel": "Sammanfattning: Barn har rättigheter", "mal": ["SH-F-04.1", "SH-F-04.2", "SH-F-04.3"], "status": "utkast" },
+      { "id": "SH-F-04-08", "typ": "diagnos", "titel": "Diagnos: Barn har rättigheter", "mal": ["SH-F-04.1", "SH-F-04.2", "SH-F-04.3"], "status": "utkast" },
+      { "id": "SH-F-04-09", "typ": "repetition", "titel": "En gång till: barnets rättigheter", "mal": ["SH-F-04.1", "SH-F-04.2", "SH-F-04.3"], "status": "utkast" },
+      { "id": "SH-F-04-10", "typ": "utmaning", "titel": "Utmaning: Rättighetsdetektiven", "mal": ["SH-F-04.1", "SH-F-04.2", "SH-F-04.3"], "status": "utkast" }
+     ]
+    },
+    {
+     "id": "SH-F-05",
+     "titel": "Där jag bor – förr och nu",
+     "termin": "vt",
+     "veckor": 3,
+     "del": "forskoleklassen",
+     "laroplan": [],
+     "forkunskaper": [],
+     "mal": [
+      { "id": "SH-F-05.1", "text": "Jag kan berätta om några platser nära skolan och vad man gör där." },
+      { "id": "SH-F-05.2", "text": "Jag kan säga något som var annorlunda när de gamla var barn." },
+      { "id": "SH-F-05.3", "text": "Jag kan berätta vad som är olika i en stad och på landet." }
+     ],
+     "missuppfattningar": [
+      "Där jag bor har det alltid sett ut som nu.",
+      "Förr i tiden fanns inga barn som lekte."
+     ],
+     "blad": [
+      { "id": "SH-F-05-01", "typ": "teori", "titel": "Platser där jag bor", "mal": ["SH-F-05.1"], "status": "utkast" },
+      { "id": "SH-F-05-02", "typ": "laboration", "titel": "Promenaden: vad finns runt skolan?", "mal": ["SH-F-05.1"], "status": "utkast" },
+      { "id": "SH-F-05-03", "typ": "ovning", "titel": "Vad gör man där?", "mal": ["SH-F-05.1"], "status": "utkast" },
+      { "id": "SH-F-05-04", "typ": "teori", "titel": "När mormors mormor var liten", "mal": ["SH-F-05.2"], "status": "utkast" },
+      { "id": "SH-F-05-05", "typ": "ovning", "titel": "Förr eller nu?", "mal": ["SH-F-05.2"], "status": "utkast" },
+      { "id": "SH-F-05-06", "typ": "teori", "titel": "Stad och land", "mal": ["SH-F-05.3"], "status": "utkast" },
+      { "id": "SH-F-05-07", "typ": "ovning", "titel": "Var hör det hemma?", "mal": ["SH-F-05.3"], "status": "utkast" },
+      { "id": "SH-F-05-08", "typ": "sammanfattning", "titel": "Sammanfattning: Där jag bor – förr och nu", "mal": ["SH-F-05.1", "SH-F-05.2", "SH-F-05.3"], "status": "utkast" },
+      { "id": "SH-F-05-09", "typ": "diagnos", "titel": "Diagnos: Där jag bor – förr och nu", "mal": ["SH-F-05.1", "SH-F-05.2", "SH-F-05.3"], "status": "utkast" },
+      { "id": "SH-F-05-10", "typ": "repetition", "titel": "En gång till: platser förr och nu", "mal": ["SH-F-05.1", "SH-F-05.2", "SH-F-05.3"], "status": "utkast" },
+      { "id": "SH-F-05-11", "typ": "utmaning", "titel": "Utmaning: Bygg din egen plats", "mal": ["SH-F-05.1", "SH-F-05.2", "SH-F-05.3"], "status": "utkast" }
+     ]
+    },
+    {
+     "id": "SH-F-06",
+     "titel": "Vi tar hand om vår jord",
+     "termin": "vt",
+     "veckor": 2,
+     "del": "forskoleklassen",
+     "laroplan": [],
+     "forkunskaper": [],
+     "mal": [
+      { "id": "SH-F-06.1", "text": "Jag kan sortera skräp i rätt låda." },
+      { "id": "SH-F-06.2", "text": "Jag kan ge exempel på hur jag sparar på vatten, el och saker." }
+     ],
+     "missuppfattningar": [
+      "Skräp försvinner när man har slängt det.",
+      "Det spelar ingen roll vad ett enda barn gör."
+     ],
+     "blad": [
+      { "id": "SH-F-06-01", "typ": "teori", "titel": "Skräp – vart tar det vägen?", "mal": ["SH-F-06.1"], "status": "utkast" },
+      { "id": "SH-F-06-02", "typ": "ovning", "titel": "Sortera rätt", "mal": ["SH-F-06.1"], "status": "utkast" },
+      { "id": "SH-F-06-03", "typ": "laboration", "titel": "Skräpjakten", "mal": ["SH-F-06.1"], "status": "utkast" },
+      { "id": "SH-F-06-04", "typ": "teori", "titel": "Spara på det vi har", "mal": ["SH-F-06.2"], "status": "utkast" },
+      { "id": "SH-F-06-05", "typ": "ovning", "titel": "Slösa eller spara?", "mal": ["SH-F-06.2"], "status": "utkast" },
+      { "id": "SH-F-06-06", "typ": "sammanfattning", "titel": "Sammanfattning: Vi tar hand om vår jord", "mal": ["SH-F-06.1", "SH-F-06.2"], "status": "utkast" },
+      { "id": "SH-F-06-07", "typ": "diagnos", "titel": "Diagnos: Vi tar hand om vår jord", "mal": ["SH-F-06.1", "SH-F-06.2"], "status": "utkast" },
+      { "id": "SH-F-06-08", "typ": "repetition", "titel": "En gång till: sortera och spara", "mal": ["SH-F-06.1", "SH-F-06.2"], "status": "utkast" },
+      { "id": "SH-F-06-09", "typ": "utmaning", "titel": "Utmaning: Av gammalt blir nytt", "mal": ["SH-F-06.1", "SH-F-06.2"], "status": "utkast" }
+     ]
+    }
+   ]
+  },
+  {
+   "ak": "1",
+   "oversikt": "I åk 1 handlar samhället om skolan och vägen dit: regler vi gör och följer, hur man rör sig säkert i trafiken och vilka rättigheter alla barn har.",
+   "milstolpar": [
+    "Efter åk 1 kan eleven förklara varför regler behövs och vara med och bestämma en klassregel.",
+    "Efter åk 1 kan eleven gå över en gata på ett säkert sätt och känner igen några vanliga vägmärken.",
+    "Efter åk 1 kan eleven ge exempel på barnets rättigheter och förklara att alla människor är lika mycket värda."
+   ],
+   "enheter": [
+    {
+     "id": "SH-1-01",
+     "titel": "Regler i skolan",
+     "termin": "ht",
+     "veckor": 3,
+     "laroplan": [
+      "SH.1-3.1.4"
+     ],
+     "forkunskaper": [
+      "SH-F-02"
+     ],
+     "mal": [
+      { "id": "SH-1-01.1", "text": "Jag kan förklara varför vi har regler i skolan." },
+      { "id": "SH-1-01.2", "text": "Jag kan skilja på en regel och en vana." },
+      { "id": "SH-1-01.3", "text": "Jag kan vara med och bestämma en klassregel och följa den." }
+     ],
+     "missuppfattningar": [
+      "Regler finns för att man ska kunna straffa barn.",
+      "Om ingen vuxen ser gäller inte regeln."
+     ],
+     "blad": [
+      { "id": "SH-1-01-01", "typ": "teori", "titel": "Regler som hjälper oss", "mal": ["SH-1-01.1"], "status": "utkast" },
+      { "id": "SH-1-01-02", "typ": "ovning", "titel": "Varför har vi den regeln?", "mal": ["SH-1-01.1"], "status": "utkast" },
+      { "id": "SH-1-01-03", "typ": "teori", "titel": "Regel eller vana?", "mal": ["SH-1-01.2"], "status": "utkast" },
+      { "id": "SH-1-01-04", "typ": "ovning", "titel": "Sortera regler och vanor", "mal": ["SH-1-01.2"], "status": "utkast" },
+      { "id": "SH-1-01-05", "typ": "teori", "titel": "Så gör vi en klassregel", "mal": ["SH-1-01.3"], "status": "utkast" },
+      { "id": "SH-1-01-06", "typ": "skriv", "titel": "Vår klassregel", "mal": ["SH-1-01.3"], "status": "utkast" },
+      { "id": "SH-1-01-07", "typ": "ovning", "titel": "Följa regeln – också när ingen ser", "mal": ["SH-1-01.3"], "status": "utkast" },
+      { "id": "SH-1-01-08", "typ": "sammanfattning", "titel": "Sammanfattning: Regler i skolan", "mal": ["SH-1-01.1", "SH-1-01.2", "SH-1-01.3"], "status": "utkast" },
+      { "id": "SH-1-01-09", "typ": "diagnos", "titel": "Diagnos: Regler i skolan", "mal": ["SH-1-01.1", "SH-1-01.2", "SH-1-01.3"], "status": "utkast" },
+      { "id": "SH-1-01-10", "typ": "repetition", "titel": "En gång till: regler i skolan", "mal": ["SH-1-01.1", "SH-1-01.2", "SH-1-01.3"], "status": "utkast" },
+      { "id": "SH-1-01-11", "typ": "utmaning", "titel": "Utmaning: Regler på en ny planet", "mal": ["SH-1-01.1", "SH-1-01.2", "SH-1-01.3"], "status": "utkast" }
+     ]
+    },
+    {
+     "id": "SH-1-02",
+     "titel": "I trafiken",
+     "termin": "ht",
+     "veckor": 3,
+     "laroplan": [
+      "SH.1-3.1.5"
+     ],
+     "forkunskaper": [],
+     "mal": [
+      { "id": "SH-1-02.1", "text": "Jag kan gå över en gata på ett säkert sätt." },
+      { "id": "SH-1-02.2", "text": "Jag kan känna igen några vanliga vägmärken och vet vad röd och grön gubbe betyder." },
+      { "id": "SH-1-02.3", "text": "Jag vet varför jag ska synas i mörker och ha hjälm och bälte." }
+     ],
+     "missuppfattningar": [
+      "Om jag ser bilen så ser föraren mig.",
+      "Vid ett övergångsställe stannar bilarna alltid."
+     ],
+     "blad": [
+      { "id": "SH-1-02-01", "typ": "teori", "titel": "Trafiken runt skolan", "mal": ["SH-1-02.1"], "status": "utkast" },
+      { "id": "SH-1-02-02", "typ": "teori", "titel": "Stanna, titta, lyssna", "mal": ["SH-1-02.1"], "status": "utkast" },
+      { "id": "SH-1-02-03", "typ": "ovning", "titel": "Gå över gatan", "mal": ["SH-1-02.1"], "status": "utkast" },
+      { "id": "SH-1-02-04", "typ": "teori", "titel": "Vägmärken och trafikljus", "mal": ["SH-1-02.2"], "status": "utkast" },
+      { "id": "SH-1-02-05", "typ": "ovning", "titel": "Vad betyder märket?", "mal": ["SH-1-02.2"], "status": "utkast" },
+      { "id": "SH-1-02-06", "typ": "teori", "titel": "Syns du i mörkret?", "mal": ["SH-1-02.3"], "status": "utkast" },
+      { "id": "SH-1-02-07", "typ": "laboration", "titel": "Reflextestet", "mal": ["SH-1-02.3"], "status": "utkast" },
+      { "id": "SH-1-02-08", "typ": "ovning", "titel": "Hjälm, bälte och reflex", "mal": ["SH-1-02.3"], "status": "utkast" },
+      { "id": "SH-1-02-09", "typ": "sammanfattning", "titel": "Sammanfattning: I trafiken", "mal": ["SH-1-02.1", "SH-1-02.2", "SH-1-02.3"], "status": "utkast" },
+      { "id": "SH-1-02-10", "typ": "diagnos", "titel": "Diagnos: I trafiken", "mal": ["SH-1-02.1", "SH-1-02.2", "SH-1-02.3"], "status": "utkast" },
+      { "id": "SH-1-02-11", "typ": "repetition", "titel": "En gång till: säker i trafiken", "mal": ["SH-1-02.1", "SH-1-02.2", "SH-1-02.3"], "status": "utkast" },
+      { "id": "SH-1-02-12", "typ": "utmaning", "titel": "Utmaning: Trafikdetektiven", "mal": ["SH-1-02.1", "SH-1-02.2", "SH-1-02.3"], "status": "utkast" }
+     ]
+    },
+    {
+     "id": "SH-1-03",
+     "titel": "Alla barns rättigheter",
+     "termin": "vt",
+     "veckor": 3,
+     "laroplan": [
+      "SH.1-3.3.8"
+     ],
+     "forkunskaper": [
+      "SH-F-04"
+     ],
+     "mal": [
+      { "id": "SH-1-03.1", "text": "Jag vet vad barnkonventionen är." },
+      { "id": "SH-1-03.2", "text": "Jag kan ge exempel på rättigheter som alla barn har." },
+      { "id": "SH-1-03.3", "text": "Jag kan förklara att alla människor är lika mycket värda." }
+     ],
+     "missuppfattningar": [
+      "Rättigheter är något man måste förtjäna.",
+      "Den som bråkar förlorar sina rättigheter."
+     ],
+     "blad": [
+      { "id": "SH-1-03-01", "typ": "teori", "titel": "Barnkonventionen – löften till alla barn", "mal": ["SH-1-03.1"], "status": "utkast" },
+      { "id": "SH-1-03-02", "typ": "ovning", "titel": "Vad är barnkonventionen?", "mal": ["SH-1-03.1"], "status": "utkast" },
+      { "id": "SH-1-03-03", "typ": "teori", "titel": "Namn, hem, skola och lek", "mal": ["SH-1-03.2"], "status": "utkast" },
+      { "id": "SH-1-03-04", "typ": "ovning", "titel": "Rättigheter i vardagen", "mal": ["SH-1-03.2"], "status": "utkast" },
+      { "id": "SH-1-03-05", "typ": "teori", "titel": "Lika mycket värda", "mal": ["SH-1-03.3"], "status": "utkast" },
+      { "id": "SH-1-03-06", "typ": "ovning", "titel": "Rättvist eller orättvist?", "mal": ["SH-1-03.3"], "status": "utkast" },
+      { "id": "SH-1-03-07", "typ": "sammanfattning", "titel": "Sammanfattning: Alla barns rättigheter", "mal": ["SH-1-03.1", "SH-1-03.2", "SH-1-03.3"], "status": "utkast" },
+      { "id": "SH-1-03-08", "typ": "diagnos", "titel": "Diagnos: Alla barns rättigheter", "mal": ["SH-1-03.1", "SH-1-03.2", "SH-1-03.3"], "status": "utkast" },
+      { "id": "SH-1-03-09", "typ": "repetition", "titel": "En gång till: barnets rättigheter", "mal": ["SH-1-03.1", "SH-1-03.2", "SH-1-03.3"], "status": "utkast" },
+      { "id": "SH-1-03-10", "typ": "utmaning", "titel": "Utmaning: Rita en rättighet", "mal": ["SH-1-03.1", "SH-1-03.2", "SH-1-03.3"], "status": "utkast" }
+     ]
+    }
+   ]
+  },
+  {
+   "ak": "2",
+   "oversikt": "I åk 2 går vi från klassrummet ut i närsamhället: hur man bestämmer demokratiskt, vilka yrken som finns och vem som hjälper oss, hur pengar fungerar och hur man är schysst på nätet.",
+   "milstolpar": [
+    "Efter åk 2 kan eleven förklara vad det betyder att rösta och att flest röster vinner, och delta i ett klassråd.",
+    "Efter åk 2 kan eleven berätta om några yrken och samhällets hjälpare och vet när man ringer 112.",
+    "Efter åk 2 kan eleven känna igen svenska mynt och sedlar, nämna olika sätt att betala och jämföra priser.",
+    "Efter åk 2 kan eleven säga hur man är en bra kompis på nätet och vad man gör när något känns fel."
+   ],
+   "enheter": [
+    {
+     "id": "SH-2-01",
+     "titel": "Vi bestämmer – demokrati i klassen",
+     "termin": "ht",
+     "veckor": 3,
+     "laroplan": [
+      "SH.1-3.3.9"
+     ],
+     "forkunskaper": [
+      "SH-F-03"
+     ],
+     "mal": [
+      { "id": "SH-2-01.1", "text": "Jag kan förklara vad det betyder att rösta och att flest röster vinner." },
+      { "id": "SH-2-01.2", "text": "Jag kan berätta hur ett klassråd går till." },
+      { "id": "SH-2-01.3", "text": "Jag kan säga min åsikt, ge ett skäl och lyssna på den som tycker annorlunda." }
+     ],
+     "missuppfattningar": [
+      "De som är flest har alltid rätt.",
+      "Yttrandefrihet betyder att man får säga vad som helst till vem som helst."
+     ],
+     "blad": [
+      { "id": "SH-2-01-01", "typ": "teori", "titel": "Vad är demokrati?", "mal": ["SH-2-01.1"], "status": "utkast" },
+      { "id": "SH-2-01-02", "typ": "teori", "titel": "Rösta – flest röster vinner", "mal": ["SH-2-01.1"], "status": "utkast" },
+      { "id": "SH-2-01-03", "typ": "ovning", "titel": "Räkna röster", "mal": ["SH-2-01.1"], "status": "utkast" },
+      { "id": "SH-2-01-04", "typ": "teori", "titel": "Klassrådet", "mal": ["SH-2-01.2"], "status": "utkast" },
+      { "id": "SH-2-01-05", "typ": "laboration", "titel": "Vi håller klassråd", "mal": ["SH-2-01.2"], "status": "utkast" },
+      { "id": "SH-2-01-06", "typ": "ovning", "titel": "Vem gör vad på klassrådet?", "mal": ["SH-2-01.2"], "status": "utkast" },
+      { "id": "SH-2-01-07", "typ": "teori", "titel": "Jag får tycka – du får tycka", "mal": ["SH-2-01.3"], "status": "utkast" },
+      { "id": "SH-2-01-08", "typ": "ovning", "titel": "Åsikt och skäl", "mal": ["SH-2-01.3"], "status": "utkast" },
+      { "id": "SH-2-01-09", "typ": "sammanfattning", "titel": "Sammanfattning: Vi bestämmer – demokrati i klassen", "mal": ["SH-2-01.1", "SH-2-01.2", "SH-2-01.3"], "status": "utkast" },
+      { "id": "SH-2-01-10", "typ": "diagnos", "titel": "Diagnos: Vi bestämmer – demokrati i klassen", "mal": ["SH-2-01.1", "SH-2-01.2", "SH-2-01.3"], "status": "utkast" },
+      { "id": "SH-2-01-11", "typ": "repetition", "titel": "En gång till: rösta och klassråd", "mal": ["SH-2-01.1", "SH-2-01.2", "SH-2-01.3"], "status": "utkast" },
+      { "id": "SH-2-01-12", "typ": "utmaning", "titel": "Utmaning: Rösta på tre sätt", "mal": ["SH-2-01.1", "SH-2-01.2", "SH-2-01.3"], "status": "utkast" }
+     ]
+    },
+    {
+     "id": "SH-2-02",
+     "titel": "Yrken och de som hjälper oss",
+     "termin": "ht",
+     "veckor": 3,
+     "laroplan": [
+      "SH.1-3.2.5",
+      "SH.1-3.2.4",
+      "SH.1-3.4.1"
+     ],
+     "forkunskaper": [],
+     "mal": [
+      { "id": "SH-2-02.1", "text": "Jag kan berätta om några yrken nära mig och vad man gör där." },
+      { "id": "SH-2-02.2", "text": "Jag vet vad polis, ambulans och räddningstjänst gör och när man ringer 112." },
+      { "id": "SH-2-02.3", "text": "Jag kan förklara skillnaden mellan en vara och en tjänst." },
+      { "id": "SH-2-02.4", "text": "Jag kan ställa frågor i en intervju och berätta vad jag fick veta." }
+     ],
+     "missuppfattningar": [
+      "Vissa yrken är bara för män och andra bara för kvinnor.",
+      "Man ringer 112 för alla sorters frågor."
+     ],
+     "blad": [
+      { "id": "SH-2-02-01", "typ": "teori", "titel": "Alla jobb behövs", "mal": ["SH-2-02.1"], "status": "utkast" },
+      { "id": "SH-2-02-02", "typ": "ovning", "titel": "Vem gör vad?", "mal": ["SH-2-02.1"], "status": "utkast" },
+      { "id": "SH-2-02-03", "typ": "las", "titel": "En natt på brandstationen", "mal": ["SH-2-02.2"], "status": "utkast" },
+      { "id": "SH-2-02-04", "typ": "teori", "titel": "112 – när det är bråttom", "mal": ["SH-2-02.2"], "status": "utkast" },
+      { "id": "SH-2-02-05", "typ": "ovning", "titel": "Ringa 112 eller inte?", "mal": ["SH-2-02.2"], "status": "utkast" },
+      { "id": "SH-2-02-06", "typ": "teori", "titel": "Varor och tjänster", "mal": ["SH-2-02.3"], "status": "utkast" },
+      { "id": "SH-2-02-07", "typ": "ovning", "titel": "Vara eller tjänst?", "mal": ["SH-2-02.3"], "status": "utkast" },
+      { "id": "SH-2-02-08", "typ": "teori", "titel": "Så gör du en intervju", "mal": ["SH-2-02.4"], "status": "utkast" },
+      { "id": "SH-2-02-09", "typ": "skriv", "titel": "Intervjua en vuxen om jobbet", "mal": ["SH-2-02.4"], "status": "utkast" },
+      { "id": "SH-2-02-10", "typ": "ovning", "titel": "Bra frågor", "mal": ["SH-2-02.4"], "status": "utkast" },
+      { "id": "SH-2-02-11", "typ": "sammanfattning", "titel": "Sammanfattning: Yrken och de som hjälper oss", "mal": ["SH-2-02.1", "SH-2-02.2", "SH-2-02.3", "SH-2-02.4"], "status": "utkast" },
+      { "id": "SH-2-02-12", "typ": "diagnos", "titel": "Diagnos: Yrken och de som hjälper oss", "mal": ["SH-2-02.1", "SH-2-02.2", "SH-2-02.3", "SH-2-02.4"], "status": "utkast" },
+      { "id": "SH-2-02-13", "typ": "repetition", "titel": "En gång till: yrken och hjälpare", "mal": ["SH-2-02.1", "SH-2-02.2", "SH-2-02.3", "SH-2-02.4"], "status": "utkast" },
+      { "id": "SH-2-02-14", "typ": "utmaning", "titel": "Utmaning: Yrkesgåtor", "mal": ["SH-2-02.1", "SH-2-02.2", "SH-2-02.3", "SH-2-02.4"], "status": "utkast" }
+     ]
+    },
+    {
+     "id": "SH-2-03",
+     "titel": "Pengar",
+     "termin": "vt",
+     "veckor": 3,
+     "laroplan": [
+      "SH.1-3.3.10"
+     ],
+     "forkunskaper": [],
+     "mal": [
+      { "id": "SH-2-03.1", "text": "Jag kan känna igen svenska mynt och sedlar och vet vad de är värda." },
+      { "id": "SH-2-03.2", "text": "Jag kan berätta om olika sätt att betala." },
+      { "id": "SH-2-03.3", "text": "Jag kan jämföra priser och vet ungefär vad några vanliga saker kostar." },
+      { "id": "SH-2-03.4", "text": "Jag kan förklara varför man sparar." }
+     ],
+     "missuppfattningar": [
+      "Med ett kort tar pengarna aldrig slut.",
+      "Det största myntet är alltid värt mest."
+     ],
+     "blad": [
+      { "id": "SH-2-03-01", "typ": "teori", "titel": "Varför finns pengar?", "mal": ["SH-2-03.1"], "status": "utkast" },
+      { "id": "SH-2-03-02", "typ": "teori", "titel": "Mynt och sedlar", "mal": ["SH-2-03.1"], "status": "utkast" },
+      { "id": "SH-2-03-03", "typ": "ovning", "titel": "Räkna mynt och sedlar", "mal": ["SH-2-03.1"], "status": "utkast" },
+      { "id": "SH-2-03-04", "typ": "teori", "titel": "Betala på olika sätt", "mal": ["SH-2-03.2"], "status": "utkast" },
+      { "id": "SH-2-03-05", "typ": "ovning", "titel": "Kontanter, kort eller mobil?", "mal": ["SH-2-03.2"], "status": "utkast" },
+      { "id": "SH-2-03-06", "typ": "teori", "titel": "Vad kostar det?", "mal": ["SH-2-03.3"], "status": "utkast" },
+      { "id": "SH-2-03-07", "typ": "ovning", "titel": "Billigast och dyrast", "mal": ["SH-2-03.3"], "status": "utkast" },
+      { "id": "SH-2-03-08", "typ": "laboration", "titel": "Klassens affär", "mal": ["SH-2-03.3"], "status": "utkast" },
+      { "id": "SH-2-03-09", "typ": "teori", "titel": "Spara till något", "mal": ["SH-2-03.4"], "status": "utkast" },
+      { "id": "SH-2-03-10", "typ": "ovning", "titel": "Sparplanen", "mal": ["SH-2-03.4"], "status": "utkast" },
+      { "id": "SH-2-03-11", "typ": "sammanfattning", "titel": "Sammanfattning: Pengar", "mal": ["SH-2-03.1", "SH-2-03.2", "SH-2-03.3", "SH-2-03.4"], "status": "utkast" },
+      { "id": "SH-2-03-12", "typ": "diagnos", "titel": "Diagnos: Pengar", "mal": ["SH-2-03.1", "SH-2-03.2", "SH-2-03.3", "SH-2-03.4"], "status": "utkast" },
+      { "id": "SH-2-03-13", "typ": "repetition", "titel": "En gång till: pengar", "mal": ["SH-2-03.1", "SH-2-03.2", "SH-2-03.3", "SH-2-03.4"], "status": "utkast" },
+      { "id": "SH-2-03-14", "typ": "utmaning", "titel": "Utmaning: Loppisen", "mal": ["SH-2-03.1", "SH-2-03.2", "SH-2-03.3", "SH-2-03.4"], "status": "utkast" }
+     ]
+    },
+    {
+     "id": "SH-2-04",
+     "titel": "Schysst på nätet",
+     "termin": "vt",
+     "veckor": 2,
+     "laroplan": [
+      "SH.1-3.1.4"
+     ],
+     "forkunskaper": [
+      "SH-1-01"
+     ],
+     "mal": [
+      { "id": "SH-2-04.1", "text": "Jag kan säga vilka regler som gäller när man skriver till andra på nätet." },
+      { "id": "SH-2-04.2", "text": "Jag kan förklara varför jag frågar innan jag delar en bild på någon." },
+      { "id": "SH-2-04.3", "text": "Jag vet vad jag gör när något på nätet känns fel." }
+     ],
+     "missuppfattningar": [
+      "Det man skriver på nätet försvinner när man stänger av.",
+      "På nätet gäller inga regler."
+     ],
+     "blad": [
+      { "id": "SH-2-04-01", "typ": "teori", "titel": "Samma regler på skärmen", "mal": ["SH-2-04.1"], "status": "utkast" },
+      { "id": "SH-2-04-02", "typ": "ovning", "titel": "Schysst eller inte schysst?", "mal": ["SH-2-04.1"], "status": "utkast" },
+      { "id": "SH-2-04-03", "typ": "teori", "titel": "Fråga först – bilder på andra", "mal": ["SH-2-04.2"], "status": "utkast" },
+      { "id": "SH-2-04-04", "typ": "ovning", "titel": "Får jag dela den?", "mal": ["SH-2-04.2"], "status": "utkast" },
+      { "id": "SH-2-04-05", "typ": "teori", "titel": "När något känns fel", "mal": ["SH-2-04.3"], "status": "utkast" },
+      { "id": "SH-2-04-06", "typ": "ovning", "titel": "Vad gör du?", "mal": ["SH-2-04.3"], "status": "utkast" },
+      { "id": "SH-2-04-07", "typ": "sammanfattning", "titel": "Sammanfattning: Schysst på nätet", "mal": ["SH-2-04.1", "SH-2-04.2", "SH-2-04.3"], "status": "utkast" },
+      { "id": "SH-2-04-08", "typ": "diagnos", "titel": "Diagnos: Schysst på nätet", "mal": ["SH-2-04.1", "SH-2-04.2", "SH-2-04.3"], "status": "utkast" },
+      { "id": "SH-2-04-09", "typ": "repetition", "titel": "En gång till: schysst på nätet", "mal": ["SH-2-04.1", "SH-2-04.2", "SH-2-04.3"], "status": "utkast" },
+      { "id": "SH-2-04-10", "typ": "utmaning", "titel": "Utmaning: Klassens nätlöften", "mal": ["SH-2-04.1", "SH-2-04.2", "SH-2-04.3"], "status": "utkast" }
+     ]
+    }
+   ]
+  },
+  {
+   "ak": "3",
+   "oversikt": "I åk 3 knyts trådarna ihop: samhällets funktioner och vad kommunen gör, mänskliga rättigheter och demokratins principer, nyheter och källor, pengar i vardagen och cykeln i trafiken.",
+   "milstolpar": [
+    "Efter åk 3 har eleven grundläggande kunskaper om samhällsförhållanden: centrala samhällsfunktioner, yrken, pengar och trafikregler (bedöms i slutet av åk 3).",
+    "Efter åk 3 kan eleven beskriva vad mänskliga rättigheter, barnets rättigheter, yttrandefrihet och majoritetsprincipen innebär i skolan och i samhället (bedöms i slutet av åk 3).",
+    "Efter åk 3 kan eleven samtala om en aktuell samhällsfråga ur olika perspektiv och ge exempel på orsaker och konsekvenser (bedöms i slutet av åk 3).",
+    "Efter åk 3 kan eleven söka information genom att läsa, intervjua och observera och samtala om hur pålitlig en källa är (bedöms i slutet av åk 3)."
+   ],
+   "enheter": [
+    {
+     "id": "SH-3-01",
+     "titel": "Samhället omkring oss",
+     "termin": "ht",
+     "veckor": 2,
+     "laroplan": [
+      "SH.1-3.2.4",
+      "SH.1-3.2.5"
+     ],
+     "forkunskaper": [
+      "SH-2-02"
+     ],
+     "mal": [
+      { "id": "SH-3-01.1", "text": "Jag kan ge exempel på vad kommunen ordnar åt oss." },
+      { "id": "SH-3-01.2", "text": "Jag kan berätta vad sjukvård, räddningstjänst, polis och skola gör för samhället." },
+      { "id": "SH-3-01.3", "text": "Jag kan förklara att vi betalar det gemensamma med skatt." }
+     ],
+     "missuppfattningar": [
+      "Skolan och biblioteket kostar ingenting.",
+      "Polisen bestämmer vilka lagar som gäller."
+     ],
+     "blad": [
+      { "id": "SH-3-01-01", "typ": "las", "titel": "Medan staden sover", "mal": ["SH-3-01.2"], "status": "utkast" },
+      { "id": "SH-3-01-02", "typ": "teori", "titel": "Det vi gör tillsammans", "mal": ["SH-3-01.2"], "status": "utkast" },
+      { "id": "SH-3-01-03", "typ": "ovning", "titel": "Vem tar hand om det?", "mal": ["SH-3-01.2"], "status": "utkast" },
+      { "id": "SH-3-01-04", "typ": "teori", "titel": "Kommunen", "mal": ["SH-3-01.1"], "status": "utkast" },
+      { "id": "SH-3-01-05", "typ": "ovning", "titel": "Kommunens uppgifter", "mal": ["SH-3-01.1"], "status": "utkast" },
+      { "id": "SH-3-01-06", "typ": "teori", "titel": "Skatt – vi betalar ihop", "mal": ["SH-3-01.3"], "status": "utkast" },
+      { "id": "SH-3-01-07", "typ": "ovning", "titel": "Vad räcker skatten till?", "mal": ["SH-3-01.3"], "status": "utkast" },
+      { "id": "SH-3-01-08", "typ": "laboration", "titel": "Samhällsspaning nära skolan", "mal": ["SH-3-01.1"], "status": "utkast" },
+      { "id": "SH-3-01-09", "typ": "sammanfattning", "titel": "Sammanfattning: Samhället omkring oss", "mal": ["SH-3-01.1", "SH-3-01.2", "SH-3-01.3"], "status": "utkast" },
+      { "id": "SH-3-01-10", "typ": "diagnos", "titel": "Diagnos: Samhället omkring oss", "mal": ["SH-3-01.1", "SH-3-01.2", "SH-3-01.3"], "status": "utkast" },
+      { "id": "SH-3-01-11", "typ": "repetition", "titel": "En gång till: samhället omkring oss", "mal": ["SH-3-01.1", "SH-3-01.2", "SH-3-01.3"], "status": "utkast" },
+      { "id": "SH-3-01-12", "typ": "utmaning", "titel": "Utmaning: Om kommunen stängde en dag", "mal": ["SH-3-01.1", "SH-3-01.2", "SH-3-01.3"], "status": "utkast" }
+     ]
+    },
+    {
+     "id": "SH-3-02",
+     "titel": "Rättigheter och demokrati",
+     "termin": "ht",
+     "veckor": 3,
+     "laroplan": [
+      "SH.1-3.3.8",
+      "SH.1-3.3.9"
+     ],
+     "forkunskaper": [
+      "SH-1-03",
+      "SH-2-01"
+     ],
+     "mal": [
+      { "id": "SH-3-02.1", "text": "Jag kan berätta om några mänskliga rättigheter och att de gäller alla människor." },
+      { "id": "SH-3-02.2", "text": "Jag kan ge exempel på vad barnkonventionen säger om barnets bästa och rätten att bli lyssnad på." },
+      { "id": "SH-3-02.3", "text": "Jag kan förklara majoritetsprincipen och varför de som förlorar en omröstning ändå ska respekteras." },
+      { "id": "SH-3-02.4", "text": "Jag kan förklara vad yttrandefrihet är och att den har gränser." }
+     ],
+     "missuppfattningar": [
+      "Mänskliga rättigheter gäller bara vuxna.",
+      "När majoriteten har bestämt behöver ingen lyssna på de andra."
+     ],
+     "blad": [
+      { "id": "SH-3-02-01", "typ": "teori", "titel": "Mänskliga rättigheter – för alla", "mal": ["SH-3-02.1"], "status": "utkast" },
+      { "id": "SH-3-02-02", "typ": "ovning", "titel": "Vilken rättighet handlar det om?", "mal": ["SH-3-02.1"], "status": "utkast" },
+      { "id": "SH-3-02-03", "typ": "teori", "titel": "Barnkonventionen är lag", "mal": ["SH-3-02.2"], "status": "utkast" },
+      { "id": "SH-3-02-04", "typ": "ovning", "titel": "Barnets bästa", "mal": ["SH-3-02.2"], "status": "utkast" },
+      { "id": "SH-3-02-05", "typ": "teori", "titel": "Majoriteten bestämmer – men alla räknas", "mal": ["SH-3-02.3"], "status": "utkast" },
+      { "id": "SH-3-02-06", "typ": "ovning", "titel": "Rättvis omröstning?", "mal": ["SH-3-02.3"], "status": "utkast" },
+      { "id": "SH-3-02-07", "typ": "teori", "titel": "Yttrandefrihet", "mal": ["SH-3-02.4"], "status": "utkast" },
+      { "id": "SH-3-02-08", "typ": "ovning", "titel": "Säga sin mening – var går gränsen?", "mal": ["SH-3-02.4"], "status": "utkast" },
+      { "id": "SH-3-02-09", "typ": "laboration", "titel": "Rollkort: skolgårdens nya regel", "mal": ["SH-3-02.3", "SH-3-02.4"], "status": "utkast" },
+      { "id": "SH-3-02-10", "typ": "sammanfattning", "titel": "Sammanfattning: Rättigheter och demokrati", "mal": ["SH-3-02.1", "SH-3-02.2", "SH-3-02.3", "SH-3-02.4"], "status": "utkast" },
+      { "id": "SH-3-02-11", "typ": "diagnos", "titel": "Diagnos: Rättigheter och demokrati", "mal": ["SH-3-02.1", "SH-3-02.2", "SH-3-02.3", "SH-3-02.4"], "status": "utkast" },
+      { "id": "SH-3-02-12", "typ": "repetition", "titel": "En gång till: rättigheter och demokrati", "mal": ["SH-3-02.1", "SH-3-02.2", "SH-3-02.3", "SH-3-02.4"], "status": "utkast" },
+      { "id": "SH-3-02-13", "typ": "utmaning", "titel": "Utmaning: Landet utan rättigheter", "mal": ["SH-3-02.1", "SH-3-02.2", "SH-3-02.3", "SH-3-02.4"], "status": "utkast" }
+     ]
+    },
+    {
+     "id": "SH-3-03",
+     "titel": "Nyheter och källor",
+     "termin": "vt",
+     "veckor": 2,
+     "laroplan": [
+      "SH.1-3.3.11",
+      "SH.1-3.4.1"
+     ],
+     "forkunskaper": [],
+     "mal": [
+      { "id": "SH-3-03.1", "text": "Jag kan berätta vad en nyhet är och var man kan få nyheter." },
+      { "id": "SH-3-03.2", "text": "Jag kan fråga vem som säger något och varför." },
+      { "id": "SH-3-03.3", "text": "Jag kan skilja på fakta och åsikt." },
+      { "id": "SH-3-03.4", "text": "Jag kan ta reda på något genom att läsa, intervjua eller observera." }
+     ],
+     "missuppfattningar": [
+      "Allt som står på nätet är sant.",
+      "En bild kan inte ljuga."
+     ],
+     "blad": [
+      { "id": "SH-3-03-01", "typ": "teori", "titel": "Vad är en nyhet?", "mal": ["SH-3-03.1"], "status": "utkast" },
+      { "id": "SH-3-03-02", "typ": "ovning", "titel": "Nyhet eller inte?", "mal": ["SH-3-03.1"], "status": "utkast" },
+      { "id": "SH-3-03-03", "typ": "teori", "titel": "Vem säger det – och varför?", "mal": ["SH-3-03.2"], "status": "utkast" },
+      { "id": "SH-3-03-04", "typ": "ovning", "titel": "Granska källan", "mal": ["SH-3-03.2"], "status": "utkast" },
+      { "id": "SH-3-03-05", "typ": "teori", "titel": "Fakta eller åsikt?", "mal": ["SH-3-03.3"], "status": "utkast" },
+      { "id": "SH-3-03-06", "typ": "ovning", "titel": "Sortera fakta och åsikter", "mal": ["SH-3-03.3"], "status": "utkast" },
+      { "id": "SH-3-03-07", "typ": "teori", "titel": "Tre sätt att ta reda på saker", "mal": ["SH-3-03.4"], "status": "utkast" },
+      { "id": "SH-3-03-08", "typ": "laboration", "titel": "Vi undersöker: hur tar sig klassen till skolan?", "mal": ["SH-3-03.4"], "status": "utkast" },
+      { "id": "SH-3-03-09", "typ": "ovning", "titel": "Vilken metod passar?", "mal": ["SH-3-03.4"], "status": "utkast" },
+      { "id": "SH-3-03-10", "typ": "sammanfattning", "titel": "Sammanfattning: Nyheter och källor", "mal": ["SH-3-03.1", "SH-3-03.2", "SH-3-03.3", "SH-3-03.4"], "status": "utkast" },
+      { "id": "SH-3-03-11", "typ": "diagnos", "titel": "Diagnos: Nyheter och källor", "mal": ["SH-3-03.1", "SH-3-03.2", "SH-3-03.3", "SH-3-03.4"], "status": "utkast" },
+      { "id": "SH-3-03-12", "typ": "repetition", "titel": "En gång till: nyheter och källor", "mal": ["SH-3-03.1", "SH-3-03.2", "SH-3-03.3", "SH-3-03.4"], "status": "utkast" },
+      { "id": "SH-3-03-13", "typ": "utmaning", "titel": "Utmaning: Nyhetsredaktionen", "mal": ["SH-3-03.1", "SH-3-03.2", "SH-3-03.3", "SH-3-03.4"], "status": "utkast" }
+     ]
+    },
+    {
+     "id": "SH-3-04",
+     "titel": "Pengar i vardagen",
+     "termin": "vt",
+     "veckor": 2,
+     "laroplan": [
+      "SH.1-3.3.10"
+     ],
+     "forkunskaper": [
+      "SH-2-03"
+     ],
+     "mal": [
+      { "id": "SH-3-04.1", "text": "Jag kan förklara att lön är pengar man får för arbete." },
+      { "id": "SH-3-04.2", "text": "Jag kan räkna ut vad några varor och tjänster kostar tillsammans och jämföra priser." },
+      { "id": "SH-3-04.3", "text": "Jag kan berätta om för- och nackdelar med kontanter, kort och mobilbetalning." }
+     ],
+     "missuppfattningar": [
+      "Pengar kommer från bankomaten.",
+      "Det som är dyrast är alltid bäst."
+     ],
+     "blad": [
+      { "id": "SH-3-04-01", "typ": "teori", "titel": "Lön – pengar för arbete", "mal": ["SH-3-04.1"], "status": "utkast" },
+      { "id": "SH-3-04-02", "typ": "ovning", "titel": "Från arbete till matkasse", "mal": ["SH-3-04.1"], "status": "utkast" },
+      { "id": "SH-3-04-03", "typ": "teori", "titel": "Vad kostar en vanlig vecka?", "mal": ["SH-3-04.2"], "status": "utkast" },
+      { "id": "SH-3-04-04", "typ": "ovning", "titel": "Räkna och jämför", "mal": ["SH-3-04.2"], "status": "utkast" },
+      { "id": "SH-3-04-05", "typ": "teori", "titel": "Kontanter, kort eller mobil?", "mal": ["SH-3-04.3"], "status": "utkast" },
+      { "id": "SH-3-04-06", "typ": "ovning", "titel": "Välj sätt att betala", "mal": ["SH-3-04.3"], "status": "utkast" },
+      { "id": "SH-3-04-07", "typ": "sammanfattning", "titel": "Sammanfattning: Pengar i vardagen", "mal": ["SH-3-04.1", "SH-3-04.2", "SH-3-04.3"], "status": "utkast" },
+      { "id": "SH-3-04-08", "typ": "diagnos", "titel": "Diagnos: Pengar i vardagen", "mal": ["SH-3-04.1", "SH-3-04.2", "SH-3-04.3"], "status": "utkast" },
+      { "id": "SH-3-04-09", "typ": "repetition", "titel": "En gång till: pengar i vardagen", "mal": ["SH-3-04.1", "SH-3-04.2", "SH-3-04.3"], "status": "utkast" },
+      { "id": "SH-3-04-10", "typ": "utmaning", "titel": "Utmaning: Klassfesten för 300 kronor", "mal": ["SH-3-04.1", "SH-3-04.2", "SH-3-04.3"], "status": "utkast" }
+     ]
+    },
+    {
+     "id": "SH-3-05",
+     "titel": "Cykla säkert",
+     "termin": "vt",
+     "veckor": 2,
+     "laroplan": [
+      "SH.1-3.1.5"
+     ],
+     "forkunskaper": [
+      "SH-1-02"
+     ],
+     "mal": [
+      { "id": "SH-3-05.1", "text": "Jag vet vad en cykel ska ha för att få användas i trafiken." },
+      { "id": "SH-3-05.2", "text": "Jag kan några regler och vägmärken som gäller den som cyklar." },
+      { "id": "SH-3-05.3", "text": "Jag kan planera en säker väg och förklara mina val." }
+     ],
+     "missuppfattningar": [
+      "Den som cyklar på cykelbanan behöver inte se sig om.",
+      "Hjälm behövs bara när man cyklar fort."
+     ],
+     "blad": [
+      { "id": "SH-3-05-01", "typ": "teori", "titel": "Är cykeln hel?", "mal": ["SH-3-05.1"], "status": "utkast" },
+      { "id": "SH-3-05-02", "typ": "ovning", "titel": "Kolla cykeln", "mal": ["SH-3-05.1"], "status": "utkast" },
+      { "id": "SH-3-05-03", "typ": "teori", "titel": "Regler för dig som cyklar", "mal": ["SH-3-05.2"], "status": "utkast" },
+      { "id": "SH-3-05-04", "typ": "ovning", "titel": "Vem kör först?", "mal": ["SH-3-05.2"], "status": "utkast" },
+      { "id": "SH-3-05-05", "typ": "teori", "titel": "Välj den säkra vägen", "mal": ["SH-3-05.3"], "status": "utkast" },
+      { "id": "SH-3-05-06", "typ": "ovning", "titel": "Planera vägen", "mal": ["SH-3-05.3"], "status": "utkast" },
+      { "id": "SH-3-05-07", "typ": "sammanfattning", "titel": "Sammanfattning: Cykla säkert", "mal": ["SH-3-05.1", "SH-3-05.2", "SH-3-05.3"], "status": "utkast" },
+      { "id": "SH-3-05-08", "typ": "diagnos", "titel": "Diagnos: Cykla säkert", "mal": ["SH-3-05.1", "SH-3-05.2", "SH-3-05.3"], "status": "utkast" },
+      { "id": "SH-3-05-09", "typ": "repetition", "titel": "En gång till: cykla säkert", "mal": ["SH-3-05.1", "SH-3-05.2", "SH-3-05.3"], "status": "utkast" },
+      { "id": "SH-3-05-10", "typ": "utmaning", "titel": "Utmaning: Cykelkörkortet", "mal": ["SH-3-05.1", "SH-3-05.2", "SH-3-05.3"], "status": "utkast" }
+     ]
+    }
+   ]
+  }
+ ]
+}

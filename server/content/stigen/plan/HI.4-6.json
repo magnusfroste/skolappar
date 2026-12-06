@@ -1,0 +1,441 @@
+{
+ "amne": "HI",
+ "namn": "Historia",
+ "laroplan": "LGR22",
+ "ide": "I åk 4–6 berättar vi Nordens historia i tidsordning, så som kursplanen delar den: vikingatid och medeltid, cirka 800–1500 (åk 4), Vasatiden, stormaktstiden och 1700-talet, cirka 1500–1800 (åk 5) och 1800-talet med folkökning, industrier och utvandring (åk 6). Tre trådar löper genom alla år: makten (vem bestämmer och varför ändras det?), människorna (hur levde barn, kvinnor och män i olika grupper?) och historikerns arbete – varje enhet har källuppgifter där eleven frågar vem som gjorde källan, när och varför, och en sida om hur historien används i dag.",
+ "arskurser": [
+  {
+   "ak": "4",
+   "oversikt": "Åk 4 börjar där forntiden slutar. Vikingarna reser i öst och väst, Norden blir kristet och får kungar, och under medeltiden växer städer, kloster och borgar fram – tills digerdöden och Kalmarunionen förändrar allt.",
+   "milstolpar": [
+    "Efter åk 4 kan eleven placera vikingatid och medeltid på en tidslinje och berätta om viktiga händelser och förändringar under perioden.",
+    "Efter åk 4 kan eleven beskriva likheter och skillnader i hur barn, kvinnor och män i olika grupper levde.",
+    "Efter åk 4 kan eleven ge exempel på vad arkeologiska fynd, runstenar och texter kan berätta och ställa frågor till en källa.",
+    "Efter åk 4 kan eleven ge exempel på hur vikingar framställs i dag och jämföra det med vad källorna visar."
+   ],
+   "enheter": [
+    {
+     "id": "HI-4-01",
+     "titel": "Vikingatiden",
+     "termin": "ht",
+     "veckor": 4,
+     "laroplan": [
+      "HI.4-6.1.1",
+      "HI.4-6.1.3",
+      "HI.4-6.1.4",
+      "HI.4-6.1.5"
+     ],
+     "forkunskaper": [
+      "HI-3-03"
+     ],
+     "mal": [
+      { "id": "HI-4-01.1", "text": "Jag kan placera vikingatiden på en tidslinje och berätta vilka vikingarna var." },
+      { "id": "HI-4-01.2", "text": "Jag kan beskriva vikingarnas resor i väst och öst och förklara varför de reste." },
+      { "id": "HI-4-01.3", "text": "Jag kan jämföra hur barn, kvinnor, män och trälar levde." },
+      { "id": "HI-4-01.4", "text": "Jag kan förklara vad fynd, runstenar och texter kan berätta om vikingatiden." },
+      { "id": "HI-4-01.5", "text": "Jag kan ge exempel på hur vikingar framställs i dag och granska bilden." }
+     ],
+     "missuppfattningar": [
+      "Vikingarna hade horn på hjälmarna.",
+      "Alla som levde i Norden på den tiden var vikingar."
+     ],
+     "blad": [
+      { "id": "HI-4-01-01", "typ": "teori", "titel": "Vilka var vikingarna?", "mal": ["HI-4-01.1"], "status": "utkast" },
+      { "id": "HI-4-01-02", "typ": "ovning", "titel": "Vikingatiden på tidslinjen", "mal": ["HI-4-01.1"], "status": "utkast" },
+      { "id": "HI-4-01-03", "typ": "teori", "titel": "Skeppen och resorna västerut", "mal": ["HI-4-01.2"], "status": "utkast" },
+      { "id": "HI-4-01-04", "typ": "teori", "titel": "I österled – floderna till Miklagård", "mal": ["HI-4-01.2"], "status": "utkast" },
+      { "id": "HI-4-01-05", "typ": "ovning", "titel": "Kartan över vikingarnas resor", "mal": ["HI-4-01.2"], "status": "utkast" },
+      { "id": "HI-4-01-06", "typ": "teori", "titel": "Gården – där de flesta levde", "mal": ["HI-4-01.3"], "status": "utkast" },
+      { "id": "HI-4-01-07", "typ": "teori", "titel": "Fria och ofria", "mal": ["HI-4-01.3"], "status": "utkast" },
+      { "id": "HI-4-01-08", "typ": "ovning", "titel": "Vem gjorde vad på gården?", "mal": ["HI-4-01.3"], "status": "utkast" },
+      { "id": "HI-4-01-09", "typ": "teori", "titel": "Birka – en stad för handel", "mal": ["HI-4-01.2"], "status": "utkast" },
+      { "id": "HI-4-01-10", "typ": "teori", "titel": "Så vet vi: fynd, runstenar och texter", "mal": ["HI-4-01.4"], "status": "utkast" },
+      { "id": "HI-4-01-11", "typ": "ovning", "titel": "Källuppgift: runstenen berättar", "mal": ["HI-4-01.4"], "status": "utkast" },
+      { "id": "HI-4-01-12", "typ": "teori", "titel": "Viking på låtsas", "mal": ["HI-4-01.5"], "status": "utkast" },
+      { "id": "HI-4-01-13", "typ": "ovning", "titel": "Granska bilden av vikingen", "mal": ["HI-4-01.5"], "status": "utkast" },
+      { "id": "HI-4-01-14", "typ": "sammanfattning", "titel": "Sammanfattning: Vikingatiden", "mal": ["HI-4-01.1", "HI-4-01.2", "HI-4-01.3", "HI-4-01.4", "HI-4-01.5"], "status": "utkast" },
+      { "id": "HI-4-01-15", "typ": "diagnos", "titel": "Diagnos: Vikingatiden", "mal": ["HI-4-01.1", "HI-4-01.2", "HI-4-01.3", "HI-4-01.4", "HI-4-01.5"], "status": "utkast" },
+      { "id": "HI-4-01-16", "typ": "repetition", "titel": "En gång till: vikingatiden", "mal": ["HI-4-01.1", "HI-4-01.2", "HI-4-01.3", "HI-4-01.4", "HI-4-01.5"], "status": "utkast" },
+      { "id": "HI-4-01-17", "typ": "utmaning", "titel": "Utmaning: Mysteriet i graven", "mal": ["HI-4-01.1", "HI-4-01.2", "HI-4-01.3", "HI-4-01.4", "HI-4-01.5"], "status": "utkast" }
+     ]
+    },
+    {
+     "id": "HI-4-02",
+     "titel": "Norden blir kristet och får kungar",
+     "termin": "ht",
+     "veckor": 2,
+     "laroplan": [
+      "HI.4-6.1.2"
+     ],
+     "forkunskaper": [
+      "HI-4-01"
+     ],
+     "mal": [
+      { "id": "HI-4-02.1", "text": "Jag kan berätta hur kristendomen kom till Norden och varför det tog lång tid." },
+      { "id": "HI-4-02.2", "text": "Jag kan förklara hur riken med kungar växte fram." },
+      { "id": "HI-4-02.3", "text": "Jag kan ge exempel på vad som förändrades när Norden blev kristet." }
+     ],
+     "missuppfattningar": [
+      "Sverige blev kristet på en gång.",
+      "Sverige grundades ett bestämt år av en bestämd kung."
+     ],
+     "blad": [
+      { "id": "HI-4-02-01", "typ": "teori", "titel": "Munken som kom till Birka", "mal": ["HI-4-02.1"], "status": "utkast" },
+      { "id": "HI-4-02-02", "typ": "teori", "titel": "Från asatro till kristen tro", "mal": ["HI-4-02.1"], "status": "utkast" },
+      { "id": "HI-4-02-03", "typ": "ovning", "titel": "Två sorters tro sida vid sida", "mal": ["HI-4-02.1"], "status": "utkast" },
+      { "id": "HI-4-02-04", "typ": "teori", "titel": "Ett rike växer fram", "mal": ["HI-4-02.2"], "status": "utkast" },
+      { "id": "HI-4-02-05", "typ": "ovning", "titel": "Kung, ting och lag", "mal": ["HI-4-02.2"], "status": "utkast" },
+      { "id": "HI-4-02-06", "typ": "teori", "titel": "Kyrkor, kloster och bokstäver", "mal": ["HI-4-02.3"], "status": "utkast" },
+      { "id": "HI-4-02-07", "typ": "ovning", "titel": "Vad förändrades?", "mal": ["HI-4-02.3"], "status": "utkast" },
+      { "id": "HI-4-02-08", "typ": "sammanfattning", "titel": "Sammanfattning: Norden blir kristet och får kungar", "mal": ["HI-4-02.1", "HI-4-02.2", "HI-4-02.3"], "status": "utkast" },
+      { "id": "HI-4-02-09", "typ": "diagnos", "titel": "Diagnos: Norden blir kristet och får kungar", "mal": ["HI-4-02.1", "HI-4-02.2", "HI-4-02.3"], "status": "utkast" },
+      { "id": "HI-4-02-10", "typ": "repetition", "titel": "En gång till: kristnandet och riket", "mal": ["HI-4-02.1", "HI-4-02.2", "HI-4-02.3"], "status": "utkast" },
+      { "id": "HI-4-02-11", "typ": "utmaning", "titel": "Utmaning: Kungens val", "mal": ["HI-4-02.1", "HI-4-02.2", "HI-4-02.3"], "status": "utkast" }
+     ]
+    },
+    {
+     "id": "HI-4-03",
+     "titel": "Medeltiden",
+     "termin": "vt",
+     "veckor": 4,
+     "laroplan": [
+      "HI.4-6.1.1",
+      "HI.4-6.1.2",
+      "HI.4-6.1.3",
+      "HI.4-6.1.4"
+     ],
+     "forkunskaper": [
+      "HI-4-02"
+     ],
+     "mal": [
+      { "id": "HI-4-03.1", "text": "Jag kan beskriva medeltidens samhälle med adel, präster, borgare och bönder." },
+      { "id": "HI-4-03.2", "text": "Jag kan berätta om livet i byn, staden, klostret och borgen." },
+      { "id": "HI-4-03.3", "text": "Jag kan förklara hur handeln band ihop Norden med resten av Europa." },
+      { "id": "HI-4-03.4", "text": "Jag kan berätta om digerdöden och vad den ledde till." },
+      { "id": "HI-4-03.5", "text": "Jag kan berätta vad Kalmarunionen var och ställa frågor till en källa från medeltiden." }
+     ],
+     "missuppfattningar": [
+      "Medeltiden var en mörk tid då ingenting utvecklades.",
+      "De flesta på medeltiden var riddare eller bodde i borgar."
+     ],
+     "blad": [
+      { "id": "HI-4-03-01", "typ": "teori", "titel": "Medeltiden – femhundra år", "mal": ["HI-4-03.1"], "status": "utkast" },
+      { "id": "HI-4-03-02", "typ": "teori", "titel": "Bönderna och byn", "mal": ["HI-4-03.2"], "status": "utkast" },
+      { "id": "HI-4-03-03", "typ": "ovning", "titel": "Året i byn", "mal": ["HI-4-03.2"], "status": "utkast" },
+      { "id": "HI-4-03-04", "typ": "teori", "titel": "Staden innanför muren", "mal": ["HI-4-03.2"], "status": "utkast" },
+      { "id": "HI-4-03-05", "typ": "teori", "titel": "Hansan – köpmännens förbund", "mal": ["HI-4-03.3"], "status": "utkast" },
+      { "id": "HI-4-03-06", "typ": "ovning", "titel": "Varorna över Östersjön", "mal": ["HI-4-03.3"], "status": "utkast" },
+      { "id": "HI-4-03-07", "typ": "teori", "titel": "Klostret", "mal": ["HI-4-03.2"], "status": "utkast" },
+      { "id": "HI-4-03-08", "typ": "teori", "titel": "Borgen, riddaren och adeln", "mal": ["HI-4-03.1"], "status": "utkast" },
+      { "id": "HI-4-03-09", "typ": "ovning", "titel": "Fyra grupper i samhället", "mal": ["HI-4-03.1"], "status": "utkast" },
+      { "id": "HI-4-03-10", "typ": "teori", "titel": "Digerdöden", "mal": ["HI-4-03.4"], "status": "utkast" },
+      { "id": "HI-4-03-11", "typ": "ovning", "titel": "Källuppgift: när pesten kom", "mal": ["HI-4-03.4"], "status": "utkast" },
+      { "id": "HI-4-03-12", "typ": "teori", "titel": "Kalmarunionen", "mal": ["HI-4-03.5"], "status": "utkast" },
+      { "id": "HI-4-03-13", "typ": "ovning", "titel": "Tre riken, en drottning", "mal": ["HI-4-03.5"], "status": "utkast" },
+      { "id": "HI-4-03-14", "typ": "laboration", "titel": "Rollkort: marknadsdag i staden", "mal": ["HI-4-03.1", "HI-4-03.3"], "status": "utkast" },
+      { "id": "HI-4-03-15", "typ": "sammanfattning", "titel": "Sammanfattning: Medeltiden", "mal": ["HI-4-03.1", "HI-4-03.2", "HI-4-03.3", "HI-4-03.4", "HI-4-03.5"], "status": "utkast" },
+      { "id": "HI-4-03-16", "typ": "diagnos", "titel": "Diagnos: Medeltiden", "mal": ["HI-4-03.1", "HI-4-03.2", "HI-4-03.3", "HI-4-03.4", "HI-4-03.5"], "status": "utkast" },
+      { "id": "HI-4-03-17", "typ": "repetition", "titel": "En gång till: medeltiden", "mal": ["HI-4-03.1", "HI-4-03.2", "HI-4-03.3", "HI-4-03.4", "HI-4-03.5"], "status": "utkast" },
+      { "id": "HI-4-03-18", "typ": "utmaning", "titel": "Utmaning: Köpmannens räkenskaper", "mal": ["HI-4-03.1", "HI-4-03.2", "HI-4-03.3", "HI-4-03.4", "HI-4-03.5"], "status": "utkast" }
+     ]
+    }
+   ]
+  },
+  {
+   "ak": "5",
+   "oversikt": "Åk 5 handlar om makt: Gustav Vasa tar kronan och bryter med påven, Sverige blir en stormakt runt Östersjön och förlorar väldet igen, och på 1700-talet flyttar makten mellan kung och riksdag medan vetenskapen blomstrar.",
+   "milstolpar": [
+    "Efter åk 5 kan eleven berätta om Gustav Vasa, reformationen, stormaktstiden och frihetstiden och placera dem på en tidslinje.",
+    "Efter åk 5 kan eleven ge exempel på orsaker till och följder av att Sverige blev en stormakt och förlorade sitt välde.",
+    "Efter åk 5 kan eleven jämföra hur människor i olika stånd levde.",
+    "Efter åk 5 kan eleven ställa frågor till brev, kartor och föremål från tiden och ge exempel på historiebruk i gatunamn och minnesmärken."
+   ],
+   "enheter": [
+    {
+     "id": "HI-5-01",
+     "titel": "Gustav Vasa och reformationen",
+     "termin": "ht",
+     "veckor": 3,
+     "laroplan": [
+      "HI.4-6.2.1",
+      "HI.4-6.2.4",
+      "HI.4-6.2.5"
+     ],
+     "forkunskaper": [
+      "HI-4-03"
+     ],
+     "mal": [
+      { "id": "HI-5-01.1", "text": "Jag kan berätta hur Gustav Vasa blev kung." },
+      { "id": "HI-5-01.2", "text": "Jag kan förklara vad reformationen innebar i Sverige och varför kungen ville ha den." },
+      { "id": "HI-5-01.3", "text": "Jag kan förklara hur kungen fick mer makt och varför många gjorde uppror." },
+      { "id": "HI-5-01.4", "text": "Jag kan granska en källa om Gustav Vasa och ge exempel på hur han används i dag." }
+     ],
+     "missuppfattningar": [
+      "Alla i Sverige ville ha Gustav Vasa som kung.",
+      "Reformationen handlade bara om tro."
+     ],
+     "blad": [
+      { "id": "HI-5-01-01", "typ": "teori", "titel": "Stockholms blodbad", "mal": ["HI-5-01.1"], "status": "utkast" },
+      { "id": "HI-5-01-02", "typ": "teori", "titel": "Upproret – från Dalarna till tronen", "mal": ["HI-5-01.1"], "status": "utkast" },
+      { "id": "HI-5-01-03", "typ": "ovning", "titel": "Vägen till makten", "mal": ["HI-5-01.1"], "status": "utkast" },
+      { "id": "HI-5-01-04", "typ": "teori", "titel": "Reformationen: kungen och kyrkan", "mal": ["HI-5-01.2"], "status": "utkast" },
+      { "id": "HI-5-01-05", "typ": "ovning", "titel": "Före och efter reformationen", "mal": ["HI-5-01.2"], "status": "utkast" },
+      { "id": "HI-5-01-06", "typ": "teori", "titel": "En kung med fast hand", "mal": ["HI-5-01.3"], "status": "utkast" },
+      { "id": "HI-5-01-07", "typ": "teori", "titel": "Dackefejden – bönderna gör uppror", "mal": ["HI-5-01.3"], "status": "utkast" },
+      { "id": "HI-5-01-08", "typ": "ovning", "titel": "Kungen och bönderna", "mal": ["HI-5-01.3"], "status": "utkast" },
+      { "id": "HI-5-01-09", "typ": "teori", "titel": "Vem berättar om Gustav?", "mal": ["HI-5-01.4"], "status": "utkast" },
+      { "id": "HI-5-01-10", "typ": "ovning", "titel": "Källuppgift: krönikan och brevet", "mal": ["HI-5-01.4"], "status": "utkast" },
+      { "id": "HI-5-01-11", "typ": "teori", "titel": "Gustav Vasa i dag", "mal": ["HI-5-01.4"], "status": "utkast" },
+      { "id": "HI-5-01-12", "typ": "sammanfattning", "titel": "Sammanfattning: Gustav Vasa och reformationen", "mal": ["HI-5-01.1", "HI-5-01.2", "HI-5-01.3", "HI-5-01.4"], "status": "utkast" },
+      { "id": "HI-5-01-13", "typ": "diagnos", "titel": "Diagnos: Gustav Vasa och reformationen", "mal": ["HI-5-01.1", "HI-5-01.2", "HI-5-01.3", "HI-5-01.4"], "status": "utkast" },
+      { "id": "HI-5-01-14", "typ": "repetition", "titel": "En gång till: Gustav Vasa och reformationen", "mal": ["HI-5-01.1", "HI-5-01.2", "HI-5-01.3", "HI-5-01.4"], "status": "utkast" },
+      { "id": "HI-5-01-15", "typ": "utmaning", "titel": "Utmaning: Dackes försvarstal", "mal": ["HI-5-01.1", "HI-5-01.2", "HI-5-01.3", "HI-5-01.4"], "status": "utkast" }
+     ]
+    },
+    {
+     "id": "HI-5-02",
+     "titel": "Stormaktstiden",
+     "termin": "vt",
+     "veckor": 4,
+     "laroplan": [
+      "HI.4-6.2.2",
+      "HI.4-6.2.3",
+      "HI.4-6.2.4"
+     ],
+     "forkunskaper": [
+      "HI-5-01"
+     ],
+     "mal": [
+      { "id": "HI-5-02.1", "text": "Jag kan förklara hur Sverige kunde bli en stormakt." },
+      { "id": "HI-5-02.2", "text": "Jag kan beskriva de fyra stånden och de som stod utanför." },
+      { "id": "HI-5-02.3", "text": "Jag kan berätta hur krigen påverkade vanliga människor." },
+      { "id": "HI-5-02.4", "text": "Jag kan förklara varför Sverige förlorade sitt Östersjövälde." },
+      { "id": "HI-5-02.5", "text": "Jag kan berätta vad ett föremål, ett brev eller en karta från tiden kan visa." }
+     ],
+     "missuppfattningar": [
+      "Under stormaktstiden var svenskarna rika.",
+      "En stormakt är ett land med väldigt många invånare."
+     ],
+     "blad": [
+      { "id": "HI-5-02-01", "typ": "teori", "titel": "Sverige växer runt Östersjön", "mal": ["HI-5-02.1"], "status": "utkast" },
+      { "id": "HI-5-02-02", "typ": "ovning", "titel": "Kartan över stormakten", "mal": ["HI-5-02.1"], "status": "utkast" },
+      { "id": "HI-5-02-03", "typ": "teori", "titel": "Gustav II Adolf och trettioåriga kriget", "mal": ["HI-5-02.1"], "status": "utkast" },
+      { "id": "HI-5-02-04", "typ": "teori", "titel": "Knekten och gården därhemma", "mal": ["HI-5-02.3"], "status": "utkast" },
+      { "id": "HI-5-02-05", "typ": "ovning", "titel": "Krigets pris", "mal": ["HI-5-02.3"], "status": "utkast" },
+      { "id": "HI-5-02-06", "typ": "teori", "titel": "De fyra stånden", "mal": ["HI-5-02.2"], "status": "utkast" },
+      { "id": "HI-5-02-07", "typ": "ovning", "titel": "Rollkort: fyra stånd och de utanför", "mal": ["HI-5-02.2"], "status": "utkast" },
+      { "id": "HI-5-02-08", "typ": "teori", "titel": "Regalskeppet som sjönk", "mal": ["HI-5-02.5"], "status": "utkast" },
+      { "id": "HI-5-02-09", "typ": "ovning", "titel": "Källuppgift: vad berättar skeppet?", "mal": ["HI-5-02.5"], "status": "utkast" },
+      { "id": "HI-5-02-10", "typ": "teori", "titel": "Drottning Kristina", "mal": ["HI-5-02.1"], "status": "utkast" },
+      { "id": "HI-5-02-11", "typ": "teori", "titel": "Häxprocesserna", "mal": ["HI-5-02.3"], "status": "utkast" },
+      { "id": "HI-5-02-12", "typ": "teori", "titel": "Karl XII och stormaktens fall", "mal": ["HI-5-02.4"], "status": "utkast" },
+      { "id": "HI-5-02-13", "typ": "ovning", "titel": "Varför föll stormakten?", "mal": ["HI-5-02.4"], "status": "utkast" },
+      { "id": "HI-5-02-14", "typ": "sammanfattning", "titel": "Sammanfattning: Stormaktstiden", "mal": ["HI-5-02.1", "HI-5-02.2", "HI-5-02.3", "HI-5-02.4", "HI-5-02.5"], "status": "utkast" },
+      { "id": "HI-5-02-15", "typ": "diagnos", "titel": "Diagnos: Stormaktstiden", "mal": ["HI-5-02.1", "HI-5-02.2", "HI-5-02.3", "HI-5-02.4", "HI-5-02.5"], "status": "utkast" },
+      { "id": "HI-5-02-16", "typ": "repetition", "titel": "En gång till: stormaktstiden", "mal": ["HI-5-02.1", "HI-5-02.2", "HI-5-02.3", "HI-5-02.4", "HI-5-02.5"], "status": "utkast" },
+      { "id": "HI-5-02-17", "typ": "utmaning", "titel": "Utmaning: Fredsförhandlingen", "mal": ["HI-5-02.1", "HI-5-02.2", "HI-5-02.3", "HI-5-02.4", "HI-5-02.5"], "status": "utkast" }
+     ]
+    },
+    {
+     "id": "HI-5-03",
+     "titel": "Frihetstiden och Gustav III",
+     "termin": "vt",
+     "veckor": 3,
+     "laroplan": [
+      "HI.4-6.2.1",
+      "HI.4-6.2.3",
+      "HI.4-6.2.5"
+     ],
+     "forkunskaper": [
+      "HI-5-02"
+     ],
+     "mal": [
+      { "id": "HI-5-03.1", "text": "Jag kan förklara hur makten flyttade från kungen till riksdagen under frihetstiden." },
+      { "id": "HI-5-03.2", "text": "Jag kan berätta om vetenskap och nya idéer på 1700-talet." },
+      { "id": "HI-5-03.3", "text": "Jag kan berätta om Gustav III och hur han tog tillbaka makten." },
+      { "id": "HI-5-03.4", "text": "Jag kan ge exempel på hur historia används i gatunamn, minnesmärken och reklam." }
+     ],
+     "missuppfattningar": [
+      "Frihetstiden betydde frihet för alla människor.",
+      "Förr hade kungen alltid all makt."
+     ],
+     "blad": [
+      { "id": "HI-5-03-01", "typ": "teori", "titel": "Makten flyttar till riksdagen", "mal": ["HI-5-03.1"], "status": "utkast" },
+      { "id": "HI-5-03-02", "typ": "ovning", "titel": "Kung eller riksdag?", "mal": ["HI-5-03.1"], "status": "utkast" },
+      { "id": "HI-5-03-03", "typ": "teori", "titel": "Rätten att trycka och tycka", "mal": ["HI-5-03.1"], "status": "utkast" },
+      { "id": "HI-5-03-04", "typ": "teori", "titel": "Linné och vetenskapens tid", "mal": ["HI-5-03.2"], "status": "utkast" },
+      { "id": "HI-5-03-05", "typ": "ovning", "titel": "Upptäckter på 1700-talet", "mal": ["HI-5-03.2"], "status": "utkast" },
+      { "id": "HI-5-03-06", "typ": "teori", "titel": "Gustav III tar makten", "mal": ["HI-5-03.3"], "status": "utkast" },
+      { "id": "HI-5-03-07", "typ": "ovning", "titel": "Från kupp till maskerad", "mal": ["HI-5-03.3"], "status": "utkast" },
+      { "id": "HI-5-03-08", "typ": "teori", "titel": "Historia runt hörnet", "mal": ["HI-5-03.4"], "status": "utkast" },
+      { "id": "HI-5-03-09", "typ": "laboration", "titel": "Historiejakt på hemorten", "mal": ["HI-5-03.4"], "status": "utkast" },
+      { "id": "HI-5-03-10", "typ": "ovning", "titel": "Vem får en staty?", "mal": ["HI-5-03.4"], "status": "utkast" },
+      { "id": "HI-5-03-11", "typ": "sammanfattning", "titel": "Sammanfattning: Frihetstiden och Gustav III", "mal": ["HI-5-03.1", "HI-5-03.2", "HI-5-03.3", "HI-5-03.4"], "status": "utkast" },
+      { "id": "HI-5-03-12", "typ": "diagnos", "titel": "Diagnos: Frihetstiden och Gustav III", "mal": ["HI-5-03.1", "HI-5-03.2", "HI-5-03.3", "HI-5-03.4"], "status": "utkast" },
+      { "id": "HI-5-03-13", "typ": "repetition", "titel": "En gång till: 1700-talet", "mal": ["HI-5-03.1", "HI-5-03.2", "HI-5-03.3", "HI-5-03.4"], "status": "utkast" },
+      { "id": "HI-5-03-14", "typ": "utmaning", "titel": "Utmaning: Tidningen från 1766", "mal": ["HI-5-03.1", "HI-5-03.2", "HI-5-03.3", "HI-5-03.4"], "status": "utkast" }
+     ]
+    }
+   ]
+  },
+  {
+   "ak": "6",
+   "oversikt": "Åk 6 är 1800-talet: Sverige förlorar Finland och får en ny grundlag, folkmängden fördubblas, byarna skiftas, fabriker och järnvägar byggs – och över en miljon svenskar reser till Amerika.",
+   "milstolpar": [
+    "Efter åk 6 visar eleven grundläggande kunskaper om händelser, aktörer och förändringsprocesser under olika tidsperioder och om historiska begrepp (bedöms i slutet av åk 6).",
+    "Efter åk 6 för eleven enkla resonemang om orsaker till och konsekvenser av samhällsförändringar och människors handlingar, och om likheter och skillnader i levnadsvillkor under olika tider (bedöms i slutet av åk 6).",
+    "Efter åk 6 ställer eleven frågor till historiska källor, beskriver vad som kan vara en källa och ger exempel på vad källorna kan berätta (bedöms i slutet av åk 6).",
+    "Efter åk 6 ger eleven exempel på hur historia kan brukas i något sammanhang (bedöms i slutet av åk 6)."
+   ],
+   "enheter": [
+    {
+     "id": "HI-6-01",
+     "titel": "1809 – ett nytt Sverige",
+     "termin": "ht",
+     "veckor": 2,
+     "laroplan": [
+      "HI.4-6.3.1"
+     ],
+     "forkunskaper": [
+      "HI-5-03"
+     ],
+     "mal": [
+      { "id": "HI-6-01.1", "text": "Jag kan berätta hur Sverige förlorade Finland och vad det betydde." },
+      { "id": "HI-6-01.2", "text": "Jag kan förklara vad som var nytt med 1809 års regeringsform." },
+      { "id": "HI-6-01.3", "text": "Jag kan berätta om unionen mellan Sverige och Norge." }
+     ],
+     "missuppfattningar": [
+      "Finland har alltid varit ett eget land.",
+      "Norge var en del av Sverige på 1800-talet."
+     ],
+     "blad": [
+      { "id": "HI-6-01-01", "typ": "teori", "titel": "Kriget som delade riket", "mal": ["HI-6-01.1"], "status": "utkast" },
+      { "id": "HI-6-01-02", "typ": "ovning", "titel": "Före och efter 1809", "mal": ["HI-6-01.1"], "status": "utkast" },
+      { "id": "HI-6-01-03", "typ": "teori", "titel": "En ny grundlag och en fransk kung", "mal": ["HI-6-01.2"], "status": "utkast" },
+      { "id": "HI-6-01-04", "typ": "ovning", "titel": "Makten delas", "mal": ["HI-6-01.2"], "status": "utkast" },
+      { "id": "HI-6-01-05", "typ": "teori", "titel": "Unionen med Norge", "mal": ["HI-6-01.3"], "status": "utkast" },
+      { "id": "HI-6-01-06", "typ": "ovning", "titel": "Två länder, en kung", "mal": ["HI-6-01.3"], "status": "utkast" },
+      { "id": "HI-6-01-07", "typ": "sammanfattning", "titel": "Sammanfattning: 1809 – ett nytt Sverige", "mal": ["HI-6-01.1", "HI-6-01.2", "HI-6-01.3"], "status": "utkast" },
+      { "id": "HI-6-01-08", "typ": "diagnos", "titel": "Diagnos: 1809 – ett nytt Sverige", "mal": ["HI-6-01.1", "HI-6-01.2", "HI-6-01.3"], "status": "utkast" },
+      { "id": "HI-6-01-09", "typ": "repetition", "titel": "En gång till: 1809 och unionen", "mal": ["HI-6-01.1", "HI-6-01.2", "HI-6-01.3"], "status": "utkast" },
+      { "id": "HI-6-01-10", "typ": "utmaning", "titel": "Utmaning: Tre länder, tre berättelser", "mal": ["HI-6-01.1", "HI-6-01.2", "HI-6-01.3"], "status": "utkast" }
+     ]
+    },
+    {
+     "id": "HI-6-02",
+     "titel": "Folkökningen och det nya jordbruket",
+     "termin": "ht",
+     "veckor": 3,
+     "laroplan": [
+      "HI.4-6.3.2",
+      "HI.4-6.3.4"
+     ],
+     "forkunskaper": [
+      "HI-6-01"
+     ],
+     "mal": [
+      { "id": "HI-6-02.1", "text": "Jag kan förklara varför Sveriges befolkning växte så snabbt på 1800-talet." },
+      { "id": "HI-6-02.2", "text": "Jag kan förklara vad skiftet var och hur det förändrade byarna." },
+      { "id": "HI-6-02.3", "text": "Jag kan beskriva hur livet skilde sig mellan bönder och jordlösa och hur barnens vardag såg ut." },
+      { "id": "HI-6-02.4", "text": "Jag kan berätta vad kyrkböcker kan visa om människor förr." }
+     ],
+     "missuppfattningar": [
+      "Befolkningen växte för att det föddes många fler barn.",
+      "Alla på landet fick det bättre av det nya jordbruket."
+     ],
+     "blad": [
+      { "id": "HI-6-02-01", "typ": "teori", "titel": "Freden, vaccinet och potäterna", "mal": ["HI-6-02.1"], "status": "utkast" },
+      { "id": "HI-6-02-02", "typ": "ovning", "titel": "Läs befolkningsdiagrammet", "mal": ["HI-6-02.1"], "status": "utkast" },
+      { "id": "HI-6-02-03", "typ": "teori", "titel": "Byn sprängs – skiftet", "mal": ["HI-6-02.2"], "status": "utkast" },
+      { "id": "HI-6-02-04", "typ": "ovning", "titel": "Kartan före och efter skiftet", "mal": ["HI-6-02.2"], "status": "utkast" },
+      { "id": "HI-6-02-05", "typ": "teori", "titel": "Torpare, statare och backstugusittare", "mal": ["HI-6-02.3"], "status": "utkast" },
+      { "id": "HI-6-02-06", "typ": "teori", "titel": "Barn i arbete – och i skolan", "mal": ["HI-6-02.3"], "status": "utkast" },
+      { "id": "HI-6-02-07", "typ": "ovning", "titel": "Fyra liv på landet", "mal": ["HI-6-02.3"], "status": "utkast" },
+      { "id": "HI-6-02-08", "typ": "teori", "titel": "Kyrkböckerna – prästens anteckningar", "mal": ["HI-6-02.4"], "status": "utkast" },
+      { "id": "HI-6-02-09", "typ": "ovning", "titel": "Källuppgift: husförhörslängden", "mal": ["HI-6-02.4"], "status": "utkast" },
+      { "id": "HI-6-02-10", "typ": "sammanfattning", "titel": "Sammanfattning: Folkökningen och det nya jordbruket", "mal": ["HI-6-02.1", "HI-6-02.2", "HI-6-02.3", "HI-6-02.4"], "status": "utkast" },
+      { "id": "HI-6-02-11", "typ": "diagnos", "titel": "Diagnos: Folkökningen och det nya jordbruket", "mal": ["HI-6-02.1", "HI-6-02.2", "HI-6-02.3", "HI-6-02.4"], "status": "utkast" },
+      { "id": "HI-6-02-12", "typ": "repetition", "titel": "En gång till: folkökning och skifte", "mal": ["HI-6-02.1", "HI-6-02.2", "HI-6-02.3", "HI-6-02.4"], "status": "utkast" },
+      { "id": "HI-6-02-13", "typ": "utmaning", "titel": "Utmaning: Släktdetektiven", "mal": ["HI-6-02.1", "HI-6-02.2", "HI-6-02.3", "HI-6-02.4"], "status": "utkast" }
+     ]
+    },
+    {
+     "id": "HI-6-03",
+     "titel": "Fabriker och järnvägar",
+     "termin": "vt",
+     "veckor": 2,
+     "laroplan": [
+      "HI.4-6.3.2"
+     ],
+     "forkunskaper": [
+      "HI-6-02"
+     ],
+     "mal": [
+      { "id": "HI-6-03.1", "text": "Jag kan förklara vad industrialiseringen var och varför den började." },
+      { "id": "HI-6-03.2", "text": "Jag kan berätta hur järnvägen förändrade Sverige." },
+      { "id": "HI-6-03.3", "text": "Jag kan jämföra livet för barn, kvinnor och män i fabriken och på landet." }
+     ],
+     "missuppfattningar": [
+      "Industrialiseringen gick fort och förändrade allt på några år.",
+      "Barn började arbeta först när fabrikerna kom."
+     ],
+     "blad": [
+      { "id": "HI-6-03-01", "typ": "teori", "titel": "Ångan sätter fart", "mal": ["HI-6-03.1"], "status": "utkast" },
+      { "id": "HI-6-03-02", "typ": "ovning", "titel": "Från hantverk till fabrik", "mal": ["HI-6-03.1"], "status": "utkast" },
+      { "id": "HI-6-03-03", "typ": "teori", "titel": "Järnvägen krymper Sverige", "mal": ["HI-6-03.2"], "status": "utkast" },
+      { "id": "HI-6-03-04", "typ": "ovning", "titel": "Före och efter järnvägen", "mal": ["HI-6-03.2"], "status": "utkast" },
+      { "id": "HI-6-03-05", "typ": "teori", "titel": "Livet i fabriken", "mal": ["HI-6-03.3"], "status": "utkast" },
+      { "id": "HI-6-03-06", "typ": "ovning", "titel": "Källuppgift: fotografiet från sågverket", "mal": ["HI-6-03.3"], "status": "utkast" },
+      { "id": "HI-6-03-07", "typ": "sammanfattning", "titel": "Sammanfattning: Fabriker och järnvägar", "mal": ["HI-6-03.1", "HI-6-03.2", "HI-6-03.3"], "status": "utkast" },
+      { "id": "HI-6-03-08", "typ": "diagnos", "titel": "Diagnos: Fabriker och järnvägar", "mal": ["HI-6-03.1", "HI-6-03.2", "HI-6-03.3"], "status": "utkast" },
+      { "id": "HI-6-03-09", "typ": "repetition", "titel": "En gång till: fabriker och järnvägar", "mal": ["HI-6-03.1", "HI-6-03.2", "HI-6-03.3"], "status": "utkast" },
+      { "id": "HI-6-03-10", "typ": "utmaning", "titel": "Utmaning: Brukspatronens och arbetarens dagbok", "mal": ["HI-6-03.1", "HI-6-03.2", "HI-6-03.3"], "status": "utkast" }
+     ]
+    },
+    {
+     "id": "HI-6-04",
+     "titel": "Utvandringen till Amerika",
+     "termin": "vt",
+     "veckor": 3,
+     "laroplan": [
+      "HI.4-6.3.3",
+      "HI.4-6.3.4",
+      "HI.4-6.3.5"
+     ],
+     "forkunskaper": [
+      "HI-6-02"
+     ],
+     "mal": [
+      { "id": "HI-6-04.1", "text": "Jag kan förklara varför många lämnade Sverige och varför de valde Amerika." },
+      { "id": "HI-6-04.2", "text": "Jag kan berätta om resan och om livet i det nya landet." },
+      { "id": "HI-6-04.3", "text": "Jag kan ge exempel på vad utvandringen betydde för Sverige." },
+      { "id": "HI-6-04.4", "text": "Jag kan granska ett brev eller ett fotografi från en utvandrare som källa." },
+      { "id": "HI-6-04.5", "text": "Jag kan ge exempel på hur utvandringen skildras i böcker och på museer." }
+     ],
+     "missuppfattningar": [
+      "Alla som utvandrade blev rika i Amerika.",
+      "Människor utvandrade bara för att de svalt."
+     ],
+     "blad": [
+      { "id": "HI-6-04-01", "typ": "teori", "titel": "Varför lämnade de Sverige?", "mal": ["HI-6-04.1"], "status": "utkast" },
+      { "id": "HI-6-04-02", "typ": "ovning", "titel": "Det som stötte bort och det som lockade", "mal": ["HI-6-04.1"], "status": "utkast" },
+      { "id": "HI-6-04-03", "typ": "teori", "titel": "Resan över Atlanten", "mal": ["HI-6-04.2"], "status": "utkast" },
+      { "id": "HI-6-04-04", "typ": "teori", "titel": "Ett nytt liv", "mal": ["HI-6-04.2"], "status": "utkast" },
+      { "id": "HI-6-04-05", "typ": "ovning", "titel": "Från Småland till Minnesota", "mal": ["HI-6-04.2"], "status": "utkast" },
+      { "id": "HI-6-04-06", "typ": "las", "titel": "Brev hem", "mal": ["HI-6-04.4"], "status": "utkast" },
+      { "id": "HI-6-04-07", "typ": "ovning", "titel": "Källuppgift: Amerikabrevet", "mal": ["HI-6-04.4"], "status": "utkast" },
+      { "id": "HI-6-04-08", "typ": "teori", "titel": "Vad hände med Sverige?", "mal": ["HI-6-04.3"], "status": "utkast" },
+      { "id": "HI-6-04-09", "typ": "ovning", "titel": "Följder av utvandringen", "mal": ["HI-6-04.3"], "status": "utkast" },
+      { "id": "HI-6-04-10", "typ": "teori", "titel": "Utvandringen i böcker och på museer", "mal": ["HI-6-04.5"], "status": "utkast" },
+      { "id": "HI-6-04-11", "typ": "ovning", "titel": "Samma historia – olika berättelser", "mal": ["HI-6-04.5"], "status": "utkast" },
+      { "id": "HI-6-04-12", "typ": "laboration", "titel": "Rollkort: stanna eller resa?", "mal": ["HI-6-04.1", "HI-6-04.3"], "status": "utkast" },
+      { "id": "HI-6-04-13", "typ": "sammanfattning", "titel": "Sammanfattning: Utvandringen till Amerika", "mal": ["HI-6-04.1", "HI-6-04.2", "HI-6-04.3", "HI-6-04.4", "HI-6-04.5"], "status": "utkast" },
+      { "id": "HI-6-04-14", "typ": "diagnos", "titel": "Diagnos: Utvandringen till Amerika", "mal": ["HI-6-04.1", "HI-6-04.2", "HI-6-04.3", "HI-6-04.4", "HI-6-04.5"], "status": "utkast" },
+      { "id": "HI-6-04-15", "typ": "repetition", "titel": "En gång till: utvandringen", "mal": ["HI-6-04.1", "HI-6-04.2", "HI-6-04.3", "HI-6-04.4", "HI-6-04.5"], "status": "utkast" },
+      { "id": "HI-6-04-16", "typ": "utmaning", "titel": "Utmaning: Då och nu – människor som flyttar", "mal": ["HI-6-04.1", "HI-6-04.2", "HI-6-04.3", "HI-6-04.4", "HI-6-04.5"], "status": "utkast" }
+     ]
+    }
+   ]
+  }
+ ]
+}

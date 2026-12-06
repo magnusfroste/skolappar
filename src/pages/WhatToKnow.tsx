@@ -1,7 +1,7 @@
 import { useEffect, useState, type ReactNode } from "react";
 import { Link, Navigate, useLocation, useNavigate } from "react-router-dom";
 import { useQuery } from "@tanstack/react-query";
-import { ArrowRight, BookOpenText, CalendarClock, ClipboardCheck, ExternalLink, HelpCircle, Lightbulb, Printer, Quote } from "lucide-react";
+import { ArrowRight, BookOpenText, CalendarClock, ClipboardCheck, ExternalLink, HelpCircle, Lightbulb, Printer, Quote, Route } from "lucide-react";
 import { api } from "@/lib/api";
 import { cn } from "@/lib/utils";
 import { SEO } from "@/components/SEO";
@@ -28,6 +28,8 @@ interface Area {
   id: string; name: string; points: Point[]; count?: number; more?: string;
   apps?: { id: string; title: string; description: string; image_url: string | null; categories?: ThumbnailCategory[] }[];
   sheets?: { id: string; title: string; subtitle: string; path: string }[];
+  /** Stigen's units that take up a point of this area (server/stigen.mjs) */
+  units?: { id: string; titel: string; ak_namn: string; path: string }[];
 }
 interface Level { step: string; heading: string; text: string[]; emphasis: string[] }
 interface Block {
@@ -205,7 +207,7 @@ const SectionTitle = ({ id, n, icon, children }: { id: string; n?: number; icon:
 // ---------- a grade ----------
 
 function AreaCard({ area }: { area: Area }) {
-  const hasToDo = (area.apps?.length || 0) > 0 || (area.sheets?.length || 0) > 0;
+  const hasToDo = (area.apps?.length || 0) > 0 || (area.sheets?.length || 0) > 0 || (area.units?.length || 0) > 0;
   return (
     <section aria-labelledby={`omrade-${area.id}`} className="rounded-2xl border border-border bg-card p-4 shadow-sm print:break-inside-avoid print:shadow-none md:p-6">
       <h3 id={`omrade-${area.id}`} className="text-lg font-heading font-bold text-foreground md:text-xl">{area.name}</h3>
@@ -231,6 +233,16 @@ function AreaCard({ area }: { area: Area }) {
                 </li>
               ))}
             </ul>
+          )}
+          {area.units && area.units.length > 0 && (
+            <div data-stigen className="mt-3 flex flex-wrap items-center gap-2">
+              <span className="text-sm text-emerald-950">Arbetsområden i Stigen:</span>
+              {area.units.map((u) => (
+                <Link key={u.id} to={u.path} className="inline-flex min-h-10 items-center gap-1.5 rounded-full border border-emerald-300 bg-white px-3.5 py-1.5 text-sm font-semibold text-emerald-950 hover:bg-emerald-100">
+                  <Route className="h-4 w-4 flex-none" aria-hidden="true" /> {u.titel} <span className="font-normal text-emerald-900/80">· {u.ak_namn.toLocaleLowerCase("sv")}</span>
+                </Link>
+              ))}
+            </div>
           )}
           <div className="mt-3 flex flex-wrap gap-2">
             {area.sheets?.map((s) => (

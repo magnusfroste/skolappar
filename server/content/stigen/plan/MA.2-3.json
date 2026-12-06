@@ -1,0 +1,5081 @@
+{
+  "amne": "MA",
+  "namn": "Matematik",
+  "laroplan": "LGR22",
+  "ide": "Från förskoleklass till åk 3 byggs matematiken på tre ben: taluppfattning (antal → tiotal och ental → tal till 1000 och enkla bråk), räkning med förståelse (dela upp tal → tiokamrater → över tian → huvudräkning och uppställning, gånger och delat) och att se matematik i världen (former, mönster, mätning, tid, pengar, diagram). Varje område kommer tillbaka varje år, lite djupare, och varje blad börjar i bilden – tiorutan, tallinjen, tiostaven, klockan – innan det blir siffror. Matematiken lärs genom uppgifterna: korta visa-sidor, sedan mycket övning, alltid med en uppgift som får eleven att förklara hur hen tänker.",
+  "arskurser": [
+    {
+      "ak": "2",
+      "oversikt": "I åk 2 växer talområdet till 100 och positionssystemet blir verktyget: tiotal och ental, hundrarutan och den tomma tallinjen. Eleven räknar över tian med flyt, möter gånger och delat som lika stora grupper, de första bråken, klockans kvartar och femminuter, meter, kilo och liter, kroppar och symmetri – och skriver sina första program med pilar.",
+      "milstolpar": [
+        "Efter åk 2 kan eleven läsa, skriva, jämföra och dela upp talen 0–100 i tiotal och ental.",
+        "Efter åk 2 kan eleven räkna plus och minus inom 0–20 med flyt, också över tian.",
+        "Efter åk 2 kan eleven räkna plus och minus inom 0–100 i huvudet med en strategi som fungerar, och göra ett överslag.",
+        "Efter åk 2 kan eleven förklara gånger som lika stora grupper och kan tabellerna 2, 5 och 10.",
+        "Efter åk 2 kan eleven dela lika och använda gånger för att räkna division.",
+        "Efter åk 2 kan eleven visa och namnge en halv, en tredjedel och en fjärdedel av en hel och av ett antal.",
+        "Efter åk 2 kan eleven läsa klockan på fem minuter när och vet hur minut, timme och dygn hör ihop.",
+        "Efter åk 2 kan eleven mäta i meter och centimeter, väga i kilogram och mäta volym i liter och deciliter.",
+        "Efter åk 2 kan eleven beskriva klot, kon, cylinder, kub och rätblock och hitta symmetrilinjer.",
+        "Efter åk 2 kan eleven fortsätta talföljder, lösa likheter med ett okänt tal och följa stegvisa instruktioner.",
+        "Efter åk 2 kan eleven göra en enkel undersökning och visa resultatet i tabell och stapeldiagram."
+      ],
+      "enheter": [
+        {
+          "id": "MA-2-01",
+          "titel": "Talen till 100",
+          "termin": "ht",
+          "veckor": 3,
+          "laroplan": [
+            "MA.1-3.1.1",
+            "MA.1-3.1.2"
+          ],
+          "forkunskaper": [
+            "MA-1-11"
+          ],
+          "mal": [
+            {
+              "id": "MA-2-01.1",
+              "text": "Jag kan dela upp ett tvåsiffrigt tal i tiotal och ental."
+            },
+            {
+              "id": "MA-2-01.2",
+              "text": "Jag kan jämföra och storleksordna tal upp till 100."
+            },
+            {
+              "id": "MA-2-01.3",
+              "text": "Jag kan hitta tal på tallinjen och i hundrarutan."
+            },
+            {
+              "id": "MA-2-01.4",
+              "text": "Jag kan räkna 1 och 10 mer eller mindre än ett tal."
+            }
+          ],
+          "missuppfattningar": [
+            "Låter siffrorna byta plats: läser 36 som 63.",
+            "Tror att 37 är större än 41 eftersom 7 är större än 1.",
+            "Ändrar entalet när det ska bli 10 mer.",
+            "Tror att nollan i 40 betyder \"ingenting\" och kan tas bort."
+          ],
+          "blad": [
+            {
+              "id": "MA-2-01-01",
+              "typ": "teori",
+              "titel": "Tiotal och ental",
+              "mal": [
+                "MA-2-01.1"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-01-02",
+              "typ": "ovning",
+              "titel": "Bygg och skriv tal",
+              "mal": [
+                "MA-2-01.1"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-01-03",
+              "typ": "ovning",
+              "titel": "Dela upp tal: 47 = 40 + 7",
+              "mal": [
+                "MA-2-01.1"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-01-04",
+              "typ": "teori",
+              "titel": "Hundrarutan",
+              "mal": [
+                "MA-2-01.3"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-01-05",
+              "typ": "ovning",
+              "titel": "Gömda tal i hundrarutan",
+              "mal": [
+                "MA-2-01.3",
+                "MA-2-01.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-01-06",
+              "typ": "teori",
+              "titel": "Tallinjen till 100",
+              "mal": [
+                "MA-2-01.3"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-01-07",
+              "typ": "ovning",
+              "titel": "Vilket tal pekar pilen på?",
+              "mal": [
+                "MA-2-01.3"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-01-08",
+              "typ": "teori",
+              "titel": "Jämför: titta på tiotalen först",
+              "mal": [
+                "MA-2-01.2"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-01-09",
+              "typ": "ovning",
+              "titel": "Störst, minst och i ordning",
+              "mal": [
+                "MA-2-01.2"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-01-10",
+              "typ": "teori",
+              "titel": "10 mer och 10 mindre",
+              "mal": [
+                "MA-2-01.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-01-11",
+              "typ": "ovning",
+              "titel": "1 mer, 1 mindre, 10 mer, 10 mindre",
+              "mal": [
+                "MA-2-01.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-01-12",
+              "typ": "laboration",
+              "titel": "Störst tal vinner – ett tärningsspel",
+              "mal": [
+                "MA-2-01.1",
+                "MA-2-01.2"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-01-13",
+              "typ": "sammanfattning",
+              "titel": "Det här kan jag nu: talen till 100",
+              "mal": [
+                "MA-2-01.1",
+                "MA-2-01.2",
+                "MA-2-01.3",
+                "MA-2-01.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-01-14",
+              "typ": "diagnos",
+              "titel": "Diagnos: talen till 100",
+              "mal": [
+                "MA-2-01.1",
+                "MA-2-01.2",
+                "MA-2-01.3",
+                "MA-2-01.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-01-15",
+              "typ": "repetition",
+              "titel": "Träna mer: talen till 100",
+              "mal": [
+                "MA-2-01.1",
+                "MA-2-01.2",
+                "MA-2-01.3",
+                "MA-2-01.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-01-16",
+              "typ": "utmaning",
+              "titel": "Utmaning: talen till 100",
+              "mal": [
+                "MA-2-01.1",
+                "MA-2-01.2",
+                "MA-2-01.3",
+                "MA-2-01.4"
+              ],
+              "status": "utkast"
+            }
+          ]
+        },
+        {
+          "id": "MA-2-02",
+          "titel": "Plus och minus över tian",
+          "termin": "ht",
+          "veckor": 3,
+          "laroplan": [
+            "MA.1-3.1.6",
+            "MA.1-3.1.7"
+          ],
+          "forkunskaper": [
+            "MA-1-07"
+          ],
+          "mal": [
+            {
+              "id": "MA-2-02.1",
+              "text": "Jag kan tiokamraterna och plus upp till 10 utantill."
+            },
+            {
+              "id": "MA-2-02.2",
+              "text": "Jag kan räkna plus över tian och förklara hur jag tänker."
+            },
+            {
+              "id": "MA-2-02.3",
+              "text": "Jag kan räkna minus över tian och förklara hur jag tänker."
+            },
+            {
+              "id": "MA-2-02.4",
+              "text": "Jag kan kontrollera en uträkning med det motsatta räknesättet."
+            }
+          ],
+          "missuppfattningar": [
+            "Räknar ett steg i taget på fingrarna i stället för att gå via tian.",
+            "Räknar 15 − 7 som 7 − 5 = 2 och svarar 12.",
+            "Fyller tian vid 8 + 6 men lägger sedan till hela 6 och får 16.",
+            "Tror att minus inte går att kontrollera."
+          ],
+          "blad": [
+            {
+              "id": "MA-2-02-01",
+              "typ": "teori",
+              "titel": "Varm upp: tiokamrater och dubblor",
+              "mal": [
+                "MA-2-02.1"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-02-02",
+              "typ": "ovning",
+              "titel": "Snabba tankar till 10",
+              "mal": [
+                "MA-2-02.1"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-02-03",
+              "typ": "teori",
+              "titel": "Plus över tian: fyll tian först",
+              "mal": [
+                "MA-2-02.2"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-02-04",
+              "typ": "ovning",
+              "titel": "Plus över tian",
+              "mal": [
+                "MA-2-02.2"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-02-05",
+              "typ": "teori",
+              "titel": "Minus över tian: två sätt",
+              "mal": [
+                "MA-2-02.3"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-02-06",
+              "typ": "ovning",
+              "titel": "Minus över tian",
+              "mal": [
+                "MA-2-02.3"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-02-07",
+              "typ": "ovning",
+              "titel": "Räkna upp från det lilla talet",
+              "mal": [
+                "MA-2-02.3"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-02-08",
+              "typ": "teori",
+              "titel": "Kontrollera med det motsatta räknesättet",
+              "mal": [
+                "MA-2-02.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-02-09",
+              "typ": "ovning",
+              "titel": "Talfamiljer till 20",
+              "mal": [
+                "MA-2-02.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-02-10",
+              "typ": "laboration",
+              "titel": "Tärningsspelet Över tian",
+              "mal": [
+                "MA-2-02.2",
+                "MA-2-02.3"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-02-11",
+              "typ": "ovning",
+              "titel": "Hemlig kod: över tian",
+              "mal": [
+                "MA-2-02.2",
+                "MA-2-02.3"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-02-12",
+              "typ": "sammanfattning",
+              "titel": "Det här kan jag nu: plus och minus över tian",
+              "mal": [
+                "MA-2-02.1",
+                "MA-2-02.2",
+                "MA-2-02.3",
+                "MA-2-02.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-02-13",
+              "typ": "diagnos",
+              "titel": "Diagnos: plus och minus över tian",
+              "mal": [
+                "MA-2-02.1",
+                "MA-2-02.2",
+                "MA-2-02.3",
+                "MA-2-02.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-02-14",
+              "typ": "repetition",
+              "titel": "Träna mer: plus och minus över tian",
+              "mal": [
+                "MA-2-02.1",
+                "MA-2-02.2",
+                "MA-2-02.3",
+                "MA-2-02.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-02-15",
+              "typ": "utmaning",
+              "titel": "Utmaning: plus och minus över tian",
+              "mal": [
+                "MA-2-02.1",
+                "MA-2-02.2",
+                "MA-2-02.3",
+                "MA-2-02.4"
+              ],
+              "status": "utkast"
+            }
+          ]
+        },
+        {
+          "id": "MA-2-03",
+          "titel": "Plus och minus till 100",
+          "termin": "ht",
+          "veckor": 5,
+          "laroplan": [
+            "MA.1-3.1.6",
+            "MA.1-3.1.7",
+            "MA.1-3.1.8",
+            "MA.1-3.6.1"
+          ],
+          "forkunskaper": [
+            "MA-2-01",
+            "MA-2-02"
+          ],
+          "mal": [
+            {
+              "id": "MA-2-03.1",
+              "text": "Jag kan räkna med hela tiotal: 30 + 40 och 90 − 20."
+            },
+            {
+              "id": "MA-2-03.2",
+              "text": "Jag kan lägga till och ta bort ental, också över ett tiotal: 34 + 5, 47 + 8, 52 − 7."
+            },
+            {
+              "id": "MA-2-03.3",
+              "text": "Jag kan räkna plus med två tvåsiffriga tal i huvudet."
+            },
+            {
+              "id": "MA-2-03.4",
+              "text": "Jag kan räkna minus med två tvåsiffriga tal i huvudet."
+            },
+            {
+              "id": "MA-2-03.5",
+              "text": "Jag kan göra ett överslag och säga om ett svar är rimligt."
+            }
+          ],
+          "missuppfattningar": [
+            "Räknar 30 + 40 som 7 och glömmer att det är tiotal.",
+            "Skriver 47 + 8 som 415.",
+            "Räknar 52 − 7 som 7 − 2 = 5 och svarar 55.",
+            "Räknar 82 − 47 som 80 − 40 = 40 och 7 − 2 = 5 och svarar 45.",
+            "Tror att ett överslag är en gissning."
+          ],
+          "blad": [
+            {
+              "id": "MA-2-03-01",
+              "typ": "teori",
+              "titel": "Räkna med tior som med ettor",
+              "mal": [
+                "MA-2-03.1"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-03-02",
+              "typ": "ovning",
+              "titel": "Hela tiotal: plus och minus",
+              "mal": [
+                "MA-2-03.1"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-03-03",
+              "typ": "teori",
+              "titel": "Lägg till ental: 34 + 5",
+              "mal": [
+                "MA-2-03.2"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-03-04",
+              "typ": "ovning",
+              "titel": "Ental till och från",
+              "mal": [
+                "MA-2-03.2"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-03-05",
+              "typ": "teori",
+              "titel": "Över tiotalet: 47 + 8",
+              "mal": [
+                "MA-2-03.2"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-03-06",
+              "typ": "ovning",
+              "titel": "Plus och minus över ett tiotal",
+              "mal": [
+                "MA-2-03.2"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-03-07",
+              "typ": "teori",
+              "titel": "Den tomma tallinjen",
+              "mal": [
+                "MA-2-03.3",
+                "MA-2-03.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-03-08",
+              "typ": "ovning",
+              "titel": "Hoppa på den tomma tallinjen",
+              "mal": [
+                "MA-2-03.3"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-03-09",
+              "typ": "teori",
+              "titel": "Tiotal för sig, ental för sig",
+              "mal": [
+                "MA-2-03.3"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-03-10",
+              "typ": "ovning",
+              "titel": "Tvåsiffrigt plus tvåsiffrigt",
+              "mal": [
+                "MA-2-03.3"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-03-11",
+              "typ": "teori",
+              "titel": "Minus: hoppa bakåt eller fyll upp",
+              "mal": [
+                "MA-2-03.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-03-12",
+              "typ": "ovning",
+              "titel": "Tvåsiffrigt minus tvåsiffrigt",
+              "mal": [
+                "MA-2-03.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-03-13",
+              "typ": "teori",
+              "titel": "Ungefär – att göra ett överslag",
+              "mal": [
+                "MA-2-03.5"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-03-14",
+              "typ": "ovning",
+              "titel": "Rimligt eller orimligt?",
+              "mal": [
+                "MA-2-03.5"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-03-15",
+              "typ": "ovning",
+              "titel": "Räknehändelser till 100",
+              "mal": [
+                "MA-2-03.3",
+                "MA-2-03.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-03-16",
+              "typ": "laboration",
+              "titel": "Spelet Först till 100",
+              "mal": [
+                "MA-2-03.3"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-03-17",
+              "typ": "ovning",
+              "titel": "Hemlig kod: till 100",
+              "mal": [
+                "MA-2-03.2",
+                "MA-2-03.3",
+                "MA-2-03.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-03-18",
+              "typ": "sammanfattning",
+              "titel": "Det här kan jag nu: plus och minus till 100",
+              "mal": [
+                "MA-2-03.1",
+                "MA-2-03.2",
+                "MA-2-03.3",
+                "MA-2-03.4",
+                "MA-2-03.5"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-03-19",
+              "typ": "diagnos",
+              "titel": "Diagnos: plus och minus till 100",
+              "mal": [
+                "MA-2-03.1",
+                "MA-2-03.2",
+                "MA-2-03.3",
+                "MA-2-03.4",
+                "MA-2-03.5"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-03-20",
+              "typ": "repetition",
+              "titel": "Träna mer: plus och minus till 100",
+              "mal": [
+                "MA-2-03.1",
+                "MA-2-03.2",
+                "MA-2-03.3",
+                "MA-2-03.4",
+                "MA-2-03.5"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-03-21",
+              "typ": "utmaning",
+              "titel": "Utmaning: plus och minus till 100",
+              "mal": [
+                "MA-2-03.1",
+                "MA-2-03.2",
+                "MA-2-03.3",
+                "MA-2-03.4",
+                "MA-2-03.5"
+              ],
+              "status": "utkast"
+            }
+          ]
+        },
+        {
+          "id": "MA-2-04",
+          "titel": "Klockan: kvart och fem minuter",
+          "termin": "ht",
+          "veckor": 3,
+          "laroplan": [
+            "MA.1-3.3.3"
+          ],
+          "forkunskaper": [
+            "MA-1-10"
+          ],
+          "mal": [
+            {
+              "id": "MA-2-04.1",
+              "text": "Jag kan läsa och rita kvart över och kvart i."
+            },
+            {
+              "id": "MA-2-04.2",
+              "text": "Jag kan läsa klockan på fem minuter när."
+            },
+            {
+              "id": "MA-2-04.3",
+              "text": "Jag vet hur sekund, minut, timme och dygn hör ihop."
+            },
+            {
+              "id": "MA-2-04.4",
+              "text": "Jag kan räkna ut hur lång tid något tar i hela och halva timmar."
+            }
+          ],
+          "missuppfattningar": [
+            "Ritar kvart i fyra med timvisaren på fyran, eller läser kvart över på fel sida.",
+            "Tror att minutvisaren på 3 betyder 3 minuter.",
+            "Kopplar inte \"fem i halv\" till 25 minuter över.",
+            "Tror att en timme har 100 minuter."
+          ],
+          "blad": [
+            {
+              "id": "MA-2-04-01",
+              "typ": "teori",
+              "titel": "Kvart över och kvart i",
+              "mal": [
+                "MA-2-04.1"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-04-02",
+              "typ": "ovning",
+              "titel": "Kvart över, kvart i",
+              "mal": [
+                "MA-2-04.1"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-04-03",
+              "typ": "teori",
+              "titel": "Minutvisarens femhopp",
+              "mal": [
+                "MA-2-04.2"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-04-04",
+              "typ": "ovning",
+              "titel": "Fem och tio över, fem och tio i",
+              "mal": [
+                "MA-2-04.2"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-04-05",
+              "typ": "teori",
+              "titel": "Runt halv: fem i halv och fem över halv",
+              "mal": [
+                "MA-2-04.2"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-04-06",
+              "typ": "ovning",
+              "titel": "Klockan på fem minuter",
+              "mal": [
+                "MA-2-04.2"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-04-07",
+              "typ": "teori",
+              "titel": "Sekund, minut, timme, dygn",
+              "mal": [
+                "MA-2-04.3"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-04-08",
+              "typ": "laboration",
+              "titel": "Hur lång är en minut?",
+              "mal": [
+                "MA-2-04.3"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-04-09",
+              "typ": "ovning",
+              "titel": "Almanackan: datum och veckor",
+              "mal": [
+                "MA-2-04.3"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-04-10",
+              "typ": "teori",
+              "titel": "Hur lång tid tar det?",
+              "mal": [
+                "MA-2-04.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-04-11",
+              "typ": "ovning",
+              "titel": "Från start till slut",
+              "mal": [
+                "MA-2-04.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-04-12",
+              "typ": "sammanfattning",
+              "titel": "Det här kan jag nu: klockan",
+              "mal": [
+                "MA-2-04.1",
+                "MA-2-04.2",
+                "MA-2-04.3",
+                "MA-2-04.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-04-13",
+              "typ": "diagnos",
+              "titel": "Diagnos: klockan",
+              "mal": [
+                "MA-2-04.1",
+                "MA-2-04.2",
+                "MA-2-04.3",
+                "MA-2-04.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-04-14",
+              "typ": "repetition",
+              "titel": "Träna mer: klockan",
+              "mal": [
+                "MA-2-04.1",
+                "MA-2-04.2",
+                "MA-2-04.3",
+                "MA-2-04.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-04-15",
+              "typ": "utmaning",
+              "titel": "Utmaning: klockan",
+              "mal": [
+                "MA-2-04.1",
+                "MA-2-04.2",
+                "MA-2-04.3",
+                "MA-2-04.4"
+              ],
+              "status": "utkast"
+            }
+          ]
+        },
+        {
+          "id": "MA-2-05",
+          "titel": "Former, kroppar och symmetri",
+          "termin": "ht",
+          "veckor": 3,
+          "laroplan": [
+            "MA.1-3.3.1",
+            "MA.1-3.3.2",
+            "MA.1-3.3.5"
+          ],
+          "forkunskaper": [
+            "MA-1-05"
+          ],
+          "mal": [
+            {
+              "id": "MA-2-05.1",
+              "text": "Jag kan namnge och beskriva klot, kon, cylinder, kub och rätblock."
+            },
+            {
+              "id": "MA-2-05.2",
+              "text": "Jag kan beskriva månghörningar med antal sidor och hörn."
+            },
+            {
+              "id": "MA-2-05.3",
+              "text": "Jag kan hitta symmetrilinjer och göra symmetriska bilder."
+            },
+            {
+              "id": "MA-2-05.4",
+              "text": "Jag kan bygga och rita geometriska objekt efter en instruktion."
+            }
+          ],
+          "missuppfattningar": [
+            "Blandar ihop platta former och kroppar: kallar klotet cirkel och kuben kvadrat.",
+            "Tror att en symmetrilinje alltid är lodrät.",
+            "Ritar andra halvan förskjuten i stället för speglad.",
+            "Tror att rektangelns diagonal är en symmetrilinje."
+          ],
+          "blad": [
+            {
+              "id": "MA-2-05-01",
+              "typ": "teori",
+              "titel": "Platta former och kroppar",
+              "mal": [
+                "MA-2-05.1"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-05-02",
+              "typ": "ovning",
+              "titel": "Klot, kon, cylinder, kub, rätblock",
+              "mal": [
+                "MA-2-05.1"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-05-03",
+              "typ": "laboration",
+              "titel": "Kroppjakt hemma och i skolan",
+              "mal": [
+                "MA-2-05.1"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-05-04",
+              "typ": "teori",
+              "titel": "Sidoytor, kanter och hörn",
+              "mal": [
+                "MA-2-05.1"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-05-05",
+              "typ": "ovning",
+              "titel": "Vilken kropp är jag?",
+              "mal": [
+                "MA-2-05.1"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-05-06",
+              "typ": "teori",
+              "titel": "Månghörningar",
+              "mal": [
+                "MA-2-05.2"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-05-07",
+              "typ": "ovning",
+              "titel": "Sortera månghörningar",
+              "mal": [
+                "MA-2-05.2"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-05-08",
+              "typ": "teori",
+              "titel": "Spegelbilder och symmetrilinjer",
+              "mal": [
+                "MA-2-05.3"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-05-09",
+              "typ": "ovning",
+              "titel": "Rita den andra halvan",
+              "mal": [
+                "MA-2-05.3"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-05-10",
+              "typ": "laboration",
+              "titel": "Vik och klipp symmetri",
+              "mal": [
+                "MA-2-05.3"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-05-11",
+              "typ": "teori",
+              "titel": "Följ en ritinstruktion",
+              "mal": [
+                "MA-2-05.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-05-12",
+              "typ": "ovning",
+              "titel": "Rita efter instruktion",
+              "mal": [
+                "MA-2-05.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-05-13",
+              "typ": "laboration",
+              "titel": "Bygg kroppar av tandpetare och lera",
+              "mal": [
+                "MA-2-05.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-05-14",
+              "typ": "sammanfattning",
+              "titel": "Det här kan jag nu: former, kroppar och symmetri",
+              "mal": [
+                "MA-2-05.1",
+                "MA-2-05.2",
+                "MA-2-05.3",
+                "MA-2-05.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-05-15",
+              "typ": "diagnos",
+              "titel": "Diagnos: former, kroppar och symmetri",
+              "mal": [
+                "MA-2-05.1",
+                "MA-2-05.2",
+                "MA-2-05.3",
+                "MA-2-05.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-05-16",
+              "typ": "repetition",
+              "titel": "Träna mer: former, kroppar och symmetri",
+              "mal": [
+                "MA-2-05.1",
+                "MA-2-05.2",
+                "MA-2-05.3",
+                "MA-2-05.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-05-17",
+              "typ": "utmaning",
+              "titel": "Utmaning: former, kroppar och symmetri",
+              "mal": [
+                "MA-2-05.1",
+                "MA-2-05.2",
+                "MA-2-05.3",
+                "MA-2-05.4"
+              ],
+              "status": "utkast"
+            }
+          ]
+        },
+        {
+          "id": "MA-2-06",
+          "titel": "Gånger: tabellerna 2, 5 och 10",
+          "termin": "vt",
+          "veckor": 4,
+          "laroplan": [
+            "MA.1-3.1.6",
+            "MA.1-3.1.7",
+            "MA.1-3.2.3",
+            "MA.1-3.5.1"
+          ],
+          "forkunskaper": [
+            "MA-2-02"
+          ],
+          "mal": [
+            {
+              "id": "MA-2-06.1",
+              "text": "Jag kan förklara gånger som lika stora grupper och skriva det som plus och som gånger."
+            },
+            {
+              "id": "MA-2-06.2",
+              "text": "Jag kan tabellerna 2, 5 och 10."
+            },
+            {
+              "id": "MA-2-06.3",
+              "text": "Jag vet att jag får byta plats på talen: 2 · 5 = 5 · 2."
+            },
+            {
+              "id": "MA-2-06.4",
+              "text": "Jag kan lösa räknehändelser med gånger."
+            }
+          ],
+          "missuppfattningar": [
+            "Adderar i stället: 3 · 4 = 7.",
+            "Tror att 2 · 5 och 5 · 2 ger olika svar.",
+            "Gör grupper som inte är lika stora.",
+            "Tror att gånger 0 ger talet självt och att gånger 1 ger ett mer."
+          ],
+          "blad": [
+            {
+              "id": "MA-2-06-01",
+              "typ": "teori",
+              "titel": "Lika stora grupper",
+              "mal": [
+                "MA-2-06.1"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-06-02",
+              "typ": "ovning",
+              "titel": "Rita och räkna grupper",
+              "mal": [
+                "MA-2-06.1"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-06-03",
+              "typ": "teori",
+              "titel": "Från plus till gånger",
+              "mal": [
+                "MA-2-06.1"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-06-04",
+              "typ": "ovning",
+              "titel": "Skriv som plus och som gånger",
+              "mal": [
+                "MA-2-06.1"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-06-05",
+              "typ": "teori",
+              "titel": "Tvåans tabell är dubbelt",
+              "mal": [
+                "MA-2-06.2"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-06-06",
+              "typ": "ovning",
+              "titel": "Tvåans tabell",
+              "mal": [
+                "MA-2-06.2"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-06-07",
+              "typ": "teori",
+              "titel": "Tians och femmans tabell",
+              "mal": [
+                "MA-2-06.2"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-06-08",
+              "typ": "ovning",
+              "titel": "Femhopp och tiohopp",
+              "mal": [
+                "MA-2-06.2"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-06-09",
+              "typ": "ovning",
+              "titel": "Tabellerna 2, 5 och 10",
+              "mal": [
+                "MA-2-06.2"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-06-10",
+              "typ": "teori",
+              "titel": "Rutnätet: byt plats på talen",
+              "mal": [
+                "MA-2-06.3"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-06-11",
+              "typ": "ovning",
+              "titel": "Rader och kolumner",
+              "mal": [
+                "MA-2-06.3"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-06-12",
+              "typ": "teori",
+              "titel": "Gånger 0 och gånger 1",
+              "mal": [
+                "MA-2-06.2"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-06-13",
+              "typ": "teori",
+              "titel": "Räknehändelser: lika många i varje",
+              "mal": [
+                "MA-2-06.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-06-14",
+              "typ": "ovning",
+              "titel": "Räknehändelser med gånger",
+              "mal": [
+                "MA-2-06.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-06-15",
+              "typ": "laboration",
+              "titel": "Tärningsgånger – ett spel",
+              "mal": [
+                "MA-2-06.2"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-06-16",
+              "typ": "ovning",
+              "titel": "Hemlig kod: gånger",
+              "mal": [
+                "MA-2-06.2"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-06-17",
+              "typ": "sammanfattning",
+              "titel": "Det här kan jag nu: gånger med 2, 5 och 10",
+              "mal": [
+                "MA-2-06.1",
+                "MA-2-06.2",
+                "MA-2-06.3",
+                "MA-2-06.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-06-18",
+              "typ": "diagnos",
+              "titel": "Diagnos: gånger med 2, 5 och 10",
+              "mal": [
+                "MA-2-06.1",
+                "MA-2-06.2",
+                "MA-2-06.3",
+                "MA-2-06.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-06-19",
+              "typ": "repetition",
+              "titel": "Träna mer: gånger med 2, 5 och 10",
+              "mal": [
+                "MA-2-06.1",
+                "MA-2-06.2",
+                "MA-2-06.3",
+                "MA-2-06.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-06-20",
+              "typ": "utmaning",
+              "titel": "Utmaning: gånger med 2, 5 och 10",
+              "mal": [
+                "MA-2-06.1",
+                "MA-2-06.2",
+                "MA-2-06.3",
+                "MA-2-06.4"
+              ],
+              "status": "utkast"
+            }
+          ]
+        },
+        {
+          "id": "MA-2-07",
+          "titel": "Dela lika: division",
+          "termin": "vt",
+          "veckor": 3,
+          "laroplan": [
+            "MA.1-3.1.6",
+            "MA.1-3.1.7",
+            "MA.1-3.5.1"
+          ],
+          "forkunskaper": [
+            "MA-2-06"
+          ],
+          "mal": [
+            {
+              "id": "MA-2-07.1",
+              "text": "Jag kan dela ett antal i lika stora delar och skriva det som division."
+            },
+            {
+              "id": "MA-2-07.2",
+              "text": "Jag kan räkna ut hur många grupper det blir."
+            },
+            {
+              "id": "MA-2-07.3",
+              "text": "Jag kan använda gånger för att räkna division."
+            },
+            {
+              "id": "MA-2-07.4",
+              "text": "Jag kan räkna ut hälften av ett tal."
+            }
+          ],
+          "missuppfattningar": [
+            "Delar inte lika – någon får fler.",
+            "Tar bort i stället för att dela: 12 / 3 = 9.",
+            "Tror att man får byta plats på talen i division.",
+            "Ser inte att gånger och delat hör ihop."
+          ],
+          "blad": [
+            {
+              "id": "MA-2-07-01",
+              "typ": "teori",
+              "titel": "Dela lika",
+              "mal": [
+                "MA-2-07.1"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-07-02",
+              "typ": "ovning",
+              "titel": "Dela ut en i taget",
+              "mal": [
+                "MA-2-07.1"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-07-03",
+              "typ": "laboration",
+              "titel": "Dela russin rättvist",
+              "mal": [
+                "MA-2-07.1"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-07-04",
+              "typ": "teori",
+              "titel": "Hur många påsar blir det?",
+              "mal": [
+                "MA-2-07.2"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-07-05",
+              "typ": "ovning",
+              "titel": "Gör grupper",
+              "mal": [
+                "MA-2-07.2"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-07-06",
+              "typ": "teori",
+              "titel": "Gånger baklänges",
+              "mal": [
+                "MA-2-07.3"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-07-07",
+              "typ": "ovning",
+              "titel": "Division med tabell 2, 5 och 10",
+              "mal": [
+                "MA-2-07.3"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-07-08",
+              "typ": "teori",
+              "titel": "Hälften är delat med 2",
+              "mal": [
+                "MA-2-07.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-07-09",
+              "typ": "ovning",
+              "titel": "Hälften och dubbelt",
+              "mal": [
+                "MA-2-07.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-07-10",
+              "typ": "ovning",
+              "titel": "Räknehändelser med delat",
+              "mal": [
+                "MA-2-07.1",
+                "MA-2-07.2"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-07-11",
+              "typ": "sammanfattning",
+              "titel": "Det här kan jag nu: division",
+              "mal": [
+                "MA-2-07.1",
+                "MA-2-07.2",
+                "MA-2-07.3",
+                "MA-2-07.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-07-12",
+              "typ": "diagnos",
+              "titel": "Diagnos: division",
+              "mal": [
+                "MA-2-07.1",
+                "MA-2-07.2",
+                "MA-2-07.3",
+                "MA-2-07.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-07-13",
+              "typ": "repetition",
+              "titel": "Träna mer: division",
+              "mal": [
+                "MA-2-07.1",
+                "MA-2-07.2",
+                "MA-2-07.3",
+                "MA-2-07.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-07-14",
+              "typ": "utmaning",
+              "titel": "Utmaning: division",
+              "mal": [
+                "MA-2-07.1",
+                "MA-2-07.2",
+                "MA-2-07.3",
+                "MA-2-07.4"
+              ],
+              "status": "utkast"
+            }
+          ]
+        },
+        {
+          "id": "MA-2-08",
+          "titel": "Bråk: halv, tredjedel, fjärdedel",
+          "termin": "vt",
+          "veckor": 3,
+          "laroplan": [
+            "MA.1-3.1.4",
+            "MA.1-3.1.5"
+          ],
+          "forkunskaper": [
+            "MA-2-07"
+          ],
+          "mal": [
+            {
+              "id": "MA-2-08.1",
+              "text": "Jag kan dela en hel i lika stora delar och säga vad delarna heter."
+            },
+            {
+              "id": "MA-2-08.2",
+              "text": "Jag kan skriva en halv, en tredjedel och en fjärdedel som bråk."
+            },
+            {
+              "id": "MA-2-08.3",
+              "text": "Jag kan ta en halv, en tredjedel eller en fjärdedel av ett antal."
+            },
+            {
+              "id": "MA-2-08.4",
+              "text": "Jag kan jämföra en halv, en tredjedel och en fjärdedel."
+            }
+          ],
+          "missuppfattningar": [
+            "Tror att delarna inte behöver vara lika stora.",
+            "Tror att 1/4 är större än 1/2 eftersom 4 är större än 2.",
+            "Ser en halv bara som en halv cirkel – inte som hälften av ett antal.",
+            "Tror att en halv alltid är lika mycket, oavsett hur stor helheten är."
+          ],
+          "blad": [
+            {
+              "id": "MA-2-08-01",
+              "typ": "teori",
+              "titel": "Lika stora delar",
+              "mal": [
+                "MA-2-08.1"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-08-02",
+              "typ": "ovning",
+              "titel": "Är det delat lika?",
+              "mal": [
+                "MA-2-08.1"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-08-03",
+              "typ": "laboration",
+              "titel": "Vik papper: halvor och fjärdedelar",
+              "mal": [
+                "MA-2-08.1"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-08-04",
+              "typ": "teori",
+              "titel": "En halv, en tredjedel, en fjärdedel",
+              "mal": [
+                "MA-2-08.1",
+                "MA-2-08.2"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-08-05",
+              "typ": "ovning",
+              "titel": "Färglägg och skriv bråket",
+              "mal": [
+                "MA-2-08.2"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-08-06",
+              "typ": "teori",
+              "titel": "Bråk av ett antal",
+              "mal": [
+                "MA-2-08.3"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-08-07",
+              "typ": "ovning",
+              "titel": "En halv och en fjärdedel av ett antal",
+              "mal": [
+                "MA-2-08.3"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-08-08",
+              "typ": "teori",
+              "titel": "Vilken del är störst?",
+              "mal": [
+                "MA-2-08.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-08-09",
+              "typ": "ovning",
+              "titel": "Jämför delar",
+              "mal": [
+                "MA-2-08.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-08-10",
+              "typ": "ovning",
+              "titel": "Bråk i vardagen",
+              "mal": [
+                "MA-2-08.2",
+                "MA-2-08.3"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-08-11",
+              "typ": "sammanfattning",
+              "titel": "Det här kan jag nu: bråk",
+              "mal": [
+                "MA-2-08.1",
+                "MA-2-08.2",
+                "MA-2-08.3",
+                "MA-2-08.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-08-12",
+              "typ": "diagnos",
+              "titel": "Diagnos: bråk",
+              "mal": [
+                "MA-2-08.1",
+                "MA-2-08.2",
+                "MA-2-08.3",
+                "MA-2-08.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-08-13",
+              "typ": "repetition",
+              "titel": "Träna mer: bråk",
+              "mal": [
+                "MA-2-08.1",
+                "MA-2-08.2",
+                "MA-2-08.3",
+                "MA-2-08.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-08-14",
+              "typ": "utmaning",
+              "titel": "Utmaning: bråk",
+              "mal": [
+                "MA-2-08.1",
+                "MA-2-08.2",
+                "MA-2-08.3",
+                "MA-2-08.4"
+              ],
+              "status": "utkast"
+            }
+          ]
+        },
+        {
+          "id": "MA-2-09",
+          "titel": "Mäta: meter, kilo och liter",
+          "termin": "vt",
+          "veckor": 2,
+          "laroplan": [
+            "MA.1-3.3.3",
+            "MA.1-3.1.8"
+          ],
+          "forkunskaper": [
+            "MA-1-09"
+          ],
+          "mal": [
+            {
+              "id": "MA-2-09.1",
+              "text": "Jag kan mäta längd i meter och centimeter."
+            },
+            {
+              "id": "MA-2-09.2",
+              "text": "Jag kan väga och jämföra massa i kilogram och gram."
+            },
+            {
+              "id": "MA-2-09.3",
+              "text": "Jag kan mäta volym i liter och deciliter."
+            },
+            {
+              "id": "MA-2-09.4",
+              "text": "Jag kan uppskatta och välja en enhet som passar."
+            }
+          ],
+          "missuppfattningar": [
+            "Tror att 1 meter är 10 centimeter.",
+            "Tror att det största föremålet alltid väger mest.",
+            "Tror att det högsta glaset rymmer mest.",
+            "Tror att 150 cm är längre än 2 m eftersom 150 är större än 2."
+          ],
+          "blad": [
+            {
+              "id": "MA-2-09-01",
+              "typ": "teori",
+              "titel": "Meter och centimeter",
+              "mal": [
+                "MA-2-09.1"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-09-02",
+              "typ": "ovning",
+              "titel": "Mät och rita",
+              "mal": [
+                "MA-2-09.1"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-09-03",
+              "typ": "laboration",
+              "titel": "Mät klassrummet – också med famn och fot",
+              "mal": [
+                "MA-2-09.1",
+                "MA-2-09.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-09-04",
+              "typ": "teori",
+              "titel": "Kilogram och gram",
+              "mal": [
+                "MA-2-09.2"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-09-05",
+              "typ": "laboration",
+              "titel": "Vad väger ett kilo?",
+              "mal": [
+                "MA-2-09.2"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-09-06",
+              "typ": "ovning",
+              "titel": "Tyngst och lättast",
+              "mal": [
+                "MA-2-09.2"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-09-07",
+              "typ": "teori",
+              "titel": "Liter och deciliter",
+              "mal": [
+                "MA-2-09.3"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-09-08",
+              "typ": "laboration",
+              "titel": "Hur många deciliter ryms?",
+              "mal": [
+                "MA-2-09.3"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-09-09",
+              "typ": "ovning",
+              "titel": "Liter och deciliter i köket",
+              "mal": [
+                "MA-2-09.3"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-09-10",
+              "typ": "teori",
+              "titel": "Uppskatta: jämför med något du vet",
+              "mal": [
+                "MA-2-09.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-09-11",
+              "typ": "ovning",
+              "titel": "Vilken enhet passar?",
+              "mal": [
+                "MA-2-09.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-09-12",
+              "typ": "ovning",
+              "titel": "Uppskatta och jämför",
+              "mal": [
+                "MA-2-09.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-09-13",
+              "typ": "sammanfattning",
+              "titel": "Det här kan jag nu: meter, kilo och liter",
+              "mal": [
+                "MA-2-09.1",
+                "MA-2-09.2",
+                "MA-2-09.3",
+                "MA-2-09.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-09-14",
+              "typ": "diagnos",
+              "titel": "Diagnos: meter, kilo och liter",
+              "mal": [
+                "MA-2-09.1",
+                "MA-2-09.2",
+                "MA-2-09.3",
+                "MA-2-09.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-09-15",
+              "typ": "repetition",
+              "titel": "Träna mer: meter, kilo och liter",
+              "mal": [
+                "MA-2-09.1",
+                "MA-2-09.2",
+                "MA-2-09.3",
+                "MA-2-09.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-09-16",
+              "typ": "utmaning",
+              "titel": "Utmaning: meter, kilo och liter",
+              "mal": [
+                "MA-2-09.1",
+                "MA-2-09.2",
+                "MA-2-09.3",
+                "MA-2-09.4"
+              ],
+              "status": "utkast"
+            }
+          ]
+        },
+        {
+          "id": "MA-2-10",
+          "titel": "Pengar",
+          "termin": "vt",
+          "veckor": 2,
+          "laroplan": [
+            "MA.1-3.1.5",
+            "MA.1-3.1.6",
+            "MA.1-3.1.7"
+          ],
+          "forkunskaper": [
+            "MA-1-11",
+            "MA-2-03"
+          ],
+          "mal": [
+            {
+              "id": "MA-2-10.1",
+              "text": "Jag kan räkna mynt och sedlar upp till 100 kronor."
+            },
+            {
+              "id": "MA-2-10.2",
+              "text": "Jag kan betala ett pris på olika sätt."
+            },
+            {
+              "id": "MA-2-10.3",
+              "text": "Jag kan räkna ut hur mycket jag får tillbaka."
+            },
+            {
+              "id": "MA-2-10.4",
+              "text": "Jag kan räkna ut vad flera saker kostar tillsammans."
+            }
+          ],
+          "missuppfattningar": [
+            "Tror att fler mynt eller sedlar alltid är mer pengar.",
+            "Blandar ihop priset och växeln.",
+            "Räknar växeln siffra för siffra och tar den mindre siffran från den större."
+          ],
+          "blad": [
+            {
+              "id": "MA-2-10-01",
+              "typ": "teori",
+              "titel": "Mynt och sedlar",
+              "mal": [
+                "MA-2-10.1"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-10-02",
+              "typ": "ovning",
+              "titel": "Hur mycket pengar?",
+              "mal": [
+                "MA-2-10.1"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-10-03",
+              "typ": "teori",
+              "titel": "Betala jämnt",
+              "mal": [
+                "MA-2-10.2"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-10-04",
+              "typ": "ovning",
+              "titel": "Betala på olika sätt",
+              "mal": [
+                "MA-2-10.2"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-10-05",
+              "typ": "teori",
+              "titel": "Växel: räkna upp från priset",
+              "mal": [
+                "MA-2-10.3"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-10-06",
+              "typ": "ovning",
+              "titel": "Hur mycket får du tillbaka?",
+              "mal": [
+                "MA-2-10.3"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-10-07",
+              "typ": "teori",
+              "titel": "Flera saker: lägg ihop priserna",
+              "mal": [
+                "MA-2-10.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-10-08",
+              "typ": "ovning",
+              "titel": "Handla på loppis",
+              "mal": [
+                "MA-2-10.3",
+                "MA-2-10.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-10-09",
+              "typ": "laboration",
+              "titel": "Klassens kiosk",
+              "mal": [
+                "MA-2-10.2",
+                "MA-2-10.3"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-10-10",
+              "typ": "sammanfattning",
+              "titel": "Det här kan jag nu: pengar",
+              "mal": [
+                "MA-2-10.1",
+                "MA-2-10.2",
+                "MA-2-10.3",
+                "MA-2-10.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-10-11",
+              "typ": "diagnos",
+              "titel": "Diagnos: pengar",
+              "mal": [
+                "MA-2-10.1",
+                "MA-2-10.2",
+                "MA-2-10.3",
+                "MA-2-10.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-10-12",
+              "typ": "repetition",
+              "titel": "Träna mer: pengar",
+              "mal": [
+                "MA-2-10.1",
+                "MA-2-10.2",
+                "MA-2-10.3",
+                "MA-2-10.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-10-13",
+              "typ": "utmaning",
+              "titel": "Utmaning: pengar",
+              "mal": [
+                "MA-2-10.1",
+                "MA-2-10.2",
+                "MA-2-10.3",
+                "MA-2-10.4"
+              ],
+              "status": "utkast"
+            }
+          ]
+        },
+        {
+          "id": "MA-2-11",
+          "titel": "Mönster, likheter och programmering",
+          "termin": "vt",
+          "veckor": 3,
+          "laroplan": [
+            "MA.1-3.2.1",
+            "MA.1-3.2.2",
+            "MA.1-3.2.3",
+            "MA.1-3.2.4"
+          ],
+          "forkunskaper": [
+            "MA-1-08",
+            "MA-1-05"
+          ],
+          "mal": [
+            {
+              "id": "MA-2-11.1",
+              "text": "Jag kan hitta regeln i en talföljd och fortsätta den."
+            },
+            {
+              "id": "MA-2-11.2",
+              "text": "Jag kan beskriva och fortsätta ett mönster som växer."
+            },
+            {
+              "id": "MA-2-11.3",
+              "text": "Jag kan lösa likheter där ett tal är okänt."
+            },
+            {
+              "id": "MA-2-11.4",
+              "text": "Jag kan skriva och följa stegvisa instruktioner med pilar och symboler."
+            }
+          ],
+          "missuppfattningar": [
+            "Tittar bara på skillnaden mellan de två första talen.",
+            "Räknar 9 − 4 i likheten _ − 4 = 9.",
+            "Tror att = betyder att svaret kommer.",
+            "Tror att en otydlig instruktion ändå blir förstådd – \"gå dit\"."
+          ],
+          "blad": [
+            {
+              "id": "MA-2-11-01",
+              "typ": "teori",
+              "titel": "Regeln i talföljden",
+              "mal": [
+                "MA-2-11.1"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-11-02",
+              "typ": "ovning",
+              "titel": "Talföljder",
+              "mal": [
+                "MA-2-11.1"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-11-03",
+              "typ": "teori",
+              "titel": "Mönster som växer",
+              "mal": [
+                "MA-2-11.2"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-11-04",
+              "typ": "ovning",
+              "titel": "Bygg nästa figur",
+              "mal": [
+                "MA-2-11.2"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-11-05",
+              "typ": "teori",
+              "titel": "Okänt tal i en likhet",
+              "mal": [
+                "MA-2-11.3"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-11-06",
+              "typ": "ovning",
+              "titel": "Vilket tal gömmer sig?",
+              "mal": [
+                "MA-2-11.3"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-11-07",
+              "typ": "ovning",
+              "titel": "Lika på båda sidor",
+              "mal": [
+                "MA-2-11.3"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-11-08",
+              "typ": "teori",
+              "titel": "Program: en instruktion i taget",
+              "mal": [
+                "MA-2-11.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-11-09",
+              "typ": "ovning",
+              "titel": "Skriv kod med pilar",
+              "mal": [
+                "MA-2-11.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-11-10",
+              "typ": "laboration",
+              "titel": "Programmera en kompis",
+              "mal": [
+                "MA-2-11.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-11-11",
+              "typ": "ovning",
+              "titel": "Hitta buggen",
+              "mal": [
+                "MA-2-11.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-11-12",
+              "typ": "sammanfattning",
+              "titel": "Det här kan jag nu: mönster, likheter och programmering",
+              "mal": [
+                "MA-2-11.1",
+                "MA-2-11.2",
+                "MA-2-11.3",
+                "MA-2-11.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-11-13",
+              "typ": "diagnos",
+              "titel": "Diagnos: mönster, likheter och programmering",
+              "mal": [
+                "MA-2-11.1",
+                "MA-2-11.2",
+                "MA-2-11.3",
+                "MA-2-11.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-11-14",
+              "typ": "repetition",
+              "titel": "Träna mer: mönster, likheter och programmering",
+              "mal": [
+                "MA-2-11.1",
+                "MA-2-11.2",
+                "MA-2-11.3",
+                "MA-2-11.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-11-15",
+              "typ": "utmaning",
+              "titel": "Utmaning: mönster, likheter och programmering",
+              "mal": [
+                "MA-2-11.1",
+                "MA-2-11.2",
+                "MA-2-11.3",
+                "MA-2-11.4"
+              ],
+              "status": "utkast"
+            }
+          ]
+        },
+        {
+          "id": "MA-2-12",
+          "titel": "Undersök: diagram, slump och kluringar",
+          "termin": "vt",
+          "veckor": 2,
+          "laroplan": [
+            "MA.1-3.4.1",
+            "MA.1-3.4.2",
+            "MA.1-3.6.1",
+            "MA.1-3.6.2"
+          ],
+          "forkunskaper": [
+            "MA-1-12"
+          ],
+          "mal": [
+            {
+              "id": "MA-2-12.1",
+              "text": "Jag kan samla in svar, göra en tabell och rita ett stapeldiagram."
+            },
+            {
+              "id": "MA-2-12.2",
+              "text": "Jag kan läsa av och jämföra staplar."
+            },
+            {
+              "id": "MA-2-12.3",
+              "text": "Jag kan säga om något är säkert, möjligt eller omöjligt och pröva med försök."
+            },
+            {
+              "id": "MA-2-12.4",
+              "text": "Jag kan lösa problem på olika sätt och hitta på egna frågor."
+            }
+          ],
+          "missuppfattningar": [
+            "Tror att sexan är svårast att slå med en tärning.",
+            "Tror att klave måste komma efter tre krona i rad.",
+            "Jämför staplar med ögonmått utan att läsa av axeln."
+          ],
+          "blad": [
+            {
+              "id": "MA-2-12-01",
+              "typ": "teori",
+              "titel": "Från fråga till diagram",
+              "mal": [
+                "MA-2-12.1"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-12-02",
+              "typ": "laboration",
+              "titel": "Vår undersökning",
+              "mal": [
+                "MA-2-12.1"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-12-03",
+              "typ": "ovning",
+              "titel": "Rita diagrammet",
+              "mal": [
+                "MA-2-12.1"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-12-04",
+              "typ": "teori",
+              "titel": "Läs av staplarna noga",
+              "mal": [
+                "MA-2-12.2"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-12-05",
+              "typ": "ovning",
+              "titel": "Läs av och jämför",
+              "mal": [
+                "MA-2-12.2"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-12-06",
+              "typ": "teori",
+              "titel": "Säkert, möjligt, omöjligt",
+              "mal": [
+                "MA-2-12.3"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-12-07",
+              "typ": "laboration",
+              "titel": "Slå tärning 30 gånger",
+              "mal": [
+                "MA-2-12.3"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-12-08",
+              "typ": "ovning",
+              "titel": "Slumpen i påsen",
+              "mal": [
+                "MA-2-12.3"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-12-09",
+              "typ": "teori",
+              "titel": "Gissa och pröva – en strategi",
+              "mal": [
+                "MA-2-12.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-12-10",
+              "typ": "ovning",
+              "titel": "Kluringar på flera sätt",
+              "mal": [
+                "MA-2-12.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-12-11",
+              "typ": "ovning",
+              "titel": "Hitta på frågan",
+              "mal": [
+                "MA-2-12.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-12-12",
+              "typ": "sammanfattning",
+              "titel": "Det här kan jag nu: diagram, slump och kluringar",
+              "mal": [
+                "MA-2-12.1",
+                "MA-2-12.2",
+                "MA-2-12.3",
+                "MA-2-12.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-12-13",
+              "typ": "diagnos",
+              "titel": "Diagnos: diagram, slump och kluringar",
+              "mal": [
+                "MA-2-12.1",
+                "MA-2-12.2",
+                "MA-2-12.3",
+                "MA-2-12.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-12-14",
+              "typ": "repetition",
+              "titel": "Träna mer: diagram, slump och kluringar",
+              "mal": [
+                "MA-2-12.1",
+                "MA-2-12.2",
+                "MA-2-12.3",
+                "MA-2-12.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-2-12-15",
+              "typ": "utmaning",
+              "titel": "Utmaning: diagram, slump och kluringar",
+              "mal": [
+                "MA-2-12.1",
+                "MA-2-12.2",
+                "MA-2-12.3",
+                "MA-2-12.4"
+              ],
+              "status": "utkast"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ak": "3",
+      "oversikt": "I åk 3 knyts lågstadiets matematik ihop inför bedömningen i slutet av året: tal upp till 1000, huvudräkning i alla fyra räknesätten, uppställning i addition och subtraktion, gångertabellerna, division med rest och enkla bråk. Eleven mäter med rätt enhet, läser digital tid, ritar i skala, beskriver mönster, gör undersökningar – och löser problem med en strategi och ett omdöme om svaret är rimligt.",
+      "milstolpar": [
+        "I slutet av åk 3 visar eleven grundläggande kunskaper om naturliga tal: läser, skriver, jämför och delar upp tal upp till 1000 och beskriver hur tal förhåller sig till varandra (bedöms i slutet av åk 3).",
+        "I slutet av åk 3 delar eleven upp helheter i delar och jämför och namnger delarna som enkla bråk (bedöms i slutet av åk 3).",
+        "I slutet av åk 3 använder eleven huvudräkning för beräkningar med de fyra räknesätten, bland annat gångertabellerna och division i tabellerna (bedöms i slutet av åk 3).",
+        "I slutet av åk 3 väljer och använder eleven skriftliga räknemetoder för addition och subtraktion, till exempel uppställning (bedöms i slutet av åk 3).",
+        "I slutet av åk 3 hanterar eleven enkla likheter och använder likhetstecknet på ett fungerande sätt (bedöms i slutet av åk 3).",
+        "I slutet av åk 3 använder och beskriver eleven geometriska mönster och mönster i talföljder (bedöms i slutet av åk 3).",
+        "I slutet av åk 3 beskriver eleven geometriska objekts egenskaper, läge och inbördes relationer med geometriska begrepp och lägesord, och avbildar och konstruerar enkla geometriska objekt (bedöms i slutet av åk 3).",
+        "I slutet av åk 3 gör eleven enkla mätningar, jämförelser och uppskattningar av längd, massa, volym och tid med vanliga måttenheter (bedöms i slutet av åk 3).",
+        "I slutet av åk 3 läser eleven av och gör enkla tabeller och diagram för att sortera och redovisa resultat (bedöms i slutet av åk 3).",
+        "I slutet av åk 3 använder och ger eleven exempel på enkla proportionella samband, som dubbelt och hälften (bedöms i slutet av åk 3).",
+        "I slutet av åk 3 löser eleven enkla problem med en strategi som passar problemet, beskriver hur hen gjorde och säger om resultatet är rimligt (bedöms i slutet av åk 3).",
+        "I slutet av åk 3 ställer och besvarar eleven frågor i matematiska resonemang och visar sina lösningar med konkret material, bilder och symboler (bedöms i slutet av åk 3)."
+      ],
+      "enheter": [
+        {
+          "id": "MA-3-01",
+          "titel": "Talen till 1000",
+          "termin": "ht",
+          "veckor": 3,
+          "laroplan": [
+            "MA.1-3.1.1",
+            "MA.1-3.1.2"
+          ],
+          "forkunskaper": [
+            "MA-2-01"
+          ],
+          "mal": [
+            {
+              "id": "MA-3-01.1",
+              "text": "Jag kan dela upp ett tresiffrigt tal i hundratal, tiotal och ental."
+            },
+            {
+              "id": "MA-3-01.2",
+              "text": "Jag kan läsa och skriva tal upp till 1000 med siffror och med ord."
+            },
+            {
+              "id": "MA-3-01.3",
+              "text": "Jag kan jämföra och storleksordna tresiffriga tal."
+            },
+            {
+              "id": "MA-3-01.4",
+              "text": "Jag kan placera tal på tallinjen och räkna 1, 10 och 100 mer eller mindre."
+            }
+          ],
+          "missuppfattningar": [
+            "Skriver trehundrafem som 3005.",
+            "Tror att nollan i 407 kan tas bort.",
+            "Tror att 299 är större än 301 eftersom nior är stora siffror.",
+            "Tror att 1100 eller 1000 kommer efter 199.",
+            "Tror att femman i 352 är värd 5."
+          ],
+          "blad": [
+            {
+              "id": "MA-3-01-01",
+              "typ": "teori",
+              "titel": "Hundra är tio tior",
+              "mal": [
+                "MA-3-01.1"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-01-02",
+              "typ": "ovning",
+              "titel": "Hundratal, tiotal och ental",
+              "mal": [
+                "MA-3-01.1"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-01-03",
+              "typ": "ovning",
+              "titel": "Dela upp tal: 352 = 300 + 50 + 2",
+              "mal": [
+                "MA-3-01.1"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-01-04",
+              "typ": "teori",
+              "titel": "Nollan håller platsen",
+              "mal": [
+                "MA-3-01.1",
+                "MA-3-01.2"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-01-05",
+              "typ": "ovning",
+              "titel": "Skriv talet med siffror och med ord",
+              "mal": [
+                "MA-3-01.2"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-01-06",
+              "typ": "teori",
+              "titel": "Tallinjen till 1000",
+              "mal": [
+                "MA-3-01.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-01-07",
+              "typ": "ovning",
+              "titel": "Var på tallinjen?",
+              "mal": [
+                "MA-3-01.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-01-08",
+              "typ": "teori",
+              "titel": "Jämför: börja med hundratalen",
+              "mal": [
+                "MA-3-01.3"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-01-09",
+              "typ": "ovning",
+              "titel": "Störst och minst",
+              "mal": [
+                "MA-3-01.3"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-01-10",
+              "typ": "teori",
+              "titel": "1, 10 och 100 mer",
+              "mal": [
+                "MA-3-01.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-01-11",
+              "typ": "ovning",
+              "titel": "Talgrannar och hopp",
+              "mal": [
+                "MA-3-01.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-01-12",
+              "typ": "laboration",
+              "titel": "Bygg det största talet",
+              "mal": [
+                "MA-3-01.1",
+                "MA-3-01.3"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-01-13",
+              "typ": "laboration",
+              "titel": "Hur mycket är tusen?",
+              "mal": [
+                "MA-3-01.1"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-01-14",
+              "typ": "sammanfattning",
+              "titel": "Det här kan jag nu: talen till 1000",
+              "mal": [
+                "MA-3-01.1",
+                "MA-3-01.2",
+                "MA-3-01.3",
+                "MA-3-01.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-01-15",
+              "typ": "diagnos",
+              "titel": "Diagnos: talen till 1000",
+              "mal": [
+                "MA-3-01.1",
+                "MA-3-01.2",
+                "MA-3-01.3",
+                "MA-3-01.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-01-16",
+              "typ": "repetition",
+              "titel": "Träna mer: talen till 1000",
+              "mal": [
+                "MA-3-01.1",
+                "MA-3-01.2",
+                "MA-3-01.3",
+                "MA-3-01.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-01-17",
+              "typ": "utmaning",
+              "titel": "Utmaning: talen till 1000",
+              "mal": [
+                "MA-3-01.1",
+                "MA-3-01.2",
+                "MA-3-01.3",
+                "MA-3-01.4"
+              ],
+              "status": "utkast"
+            }
+          ]
+        },
+        {
+          "id": "MA-3-02",
+          "titel": "Huvudräkning och överslag",
+          "termin": "ht",
+          "veckor": 3,
+          "laroplan": [
+            "MA.1-3.1.6",
+            "MA.1-3.1.7",
+            "MA.1-3.1.8"
+          ],
+          "forkunskaper": [
+            "MA-2-03",
+            "MA-3-01"
+          ],
+          "mal": [
+            {
+              "id": "MA-3-02.1",
+              "text": "Jag kan räkna med hela hundratal och tiotal i huvudet: 300 + 400 och 250 + 30."
+            },
+            {
+              "id": "MA-3-02.2",
+              "text": "Jag kan välja en smart strategi i huvudräkning med tvåsiffriga tal."
+            },
+            {
+              "id": "MA-3-02.3",
+              "text": "Jag kan göra ett överslag med runda tal."
+            },
+            {
+              "id": "MA-3-02.4",
+              "text": "Jag kan säga om ett svar är rimligt."
+            }
+          ],
+          "missuppfattningar": [
+            "Räknar 300 + 40 som 700.",
+            "Skriver 198 + 7 som 1915.",
+            "Kompenserar åt fel håll: räknar 46 + 29 som 46 + 30 + 1.",
+            "Tror att ett överslag är ett slarvigt svar som är fel."
+          ],
+          "blad": [
+            {
+              "id": "MA-3-02-01",
+              "typ": "teori",
+              "titel": "Räkna med hundratal",
+              "mal": [
+                "MA-3-02.1"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-02-02",
+              "typ": "ovning",
+              "titel": "Hela hundratal och tiotal",
+              "mal": [
+                "MA-3-02.1"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-02-03",
+              "typ": "ovning",
+              "titel": "Lägg till och dra ifrån: 250 + 30, 480 − 50",
+              "mal": [
+                "MA-3-02.1"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-02-04",
+              "typ": "teori",
+              "titel": "Nästan ett jämnt tal: 46 + 29",
+              "mal": [
+                "MA-3-02.2"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-02-05",
+              "typ": "ovning",
+              "titel": "Räkna smart med nästan-tal",
+              "mal": [
+                "MA-3-02.2"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-02-06",
+              "typ": "teori",
+              "titel": "Minus som skillnad: räkna upp",
+              "mal": [
+                "MA-3-02.2"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-02-07",
+              "typ": "ovning",
+              "titel": "Välj strategi",
+              "mal": [
+                "MA-3-02.2"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-02-08",
+              "typ": "teori",
+              "titel": "Runda tal och överslag",
+              "mal": [
+                "MA-3-02.3"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-02-09",
+              "typ": "ovning",
+              "titel": "Ungefär hur mycket?",
+              "mal": [
+                "MA-3-02.3"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-02-10",
+              "typ": "laboration",
+              "titel": "Överslag med prislistan",
+              "mal": [
+                "MA-3-02.3"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-02-11",
+              "typ": "teori",
+              "titel": "Är svaret rimligt?",
+              "mal": [
+                "MA-3-02.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-02-12",
+              "typ": "ovning",
+              "titel": "Rimligt eller orimligt",
+              "mal": [
+                "MA-3-02.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-02-13",
+              "typ": "sammanfattning",
+              "titel": "Det här kan jag nu: huvudräkning och överslag",
+              "mal": [
+                "MA-3-02.1",
+                "MA-3-02.2",
+                "MA-3-02.3",
+                "MA-3-02.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-02-14",
+              "typ": "diagnos",
+              "titel": "Diagnos: huvudräkning och överslag",
+              "mal": [
+                "MA-3-02.1",
+                "MA-3-02.2",
+                "MA-3-02.3",
+                "MA-3-02.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-02-15",
+              "typ": "repetition",
+              "titel": "Träna mer: huvudräkning och överslag",
+              "mal": [
+                "MA-3-02.1",
+                "MA-3-02.2",
+                "MA-3-02.3",
+                "MA-3-02.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-02-16",
+              "typ": "utmaning",
+              "titel": "Utmaning: huvudräkning och överslag",
+              "mal": [
+                "MA-3-02.1",
+                "MA-3-02.2",
+                "MA-3-02.3",
+                "MA-3-02.4"
+              ],
+              "status": "utkast"
+            }
+          ]
+        },
+        {
+          "id": "MA-3-03",
+          "titel": "Uppställning: addition",
+          "termin": "ht",
+          "veckor": 2,
+          "laroplan": [
+            "MA.1-3.1.6",
+            "MA.1-3.1.7",
+            "MA.1-3.1.8"
+          ],
+          "forkunskaper": [
+            "MA-3-02"
+          ],
+          "mal": [
+            {
+              "id": "MA-3-03.1",
+              "text": "Jag kan ställa upp en addition med talen rätt under varandra."
+            },
+            {
+              "id": "MA-3-03.2",
+              "text": "Jag kan räkna addition med uppställning utan växling."
+            },
+            {
+              "id": "MA-3-03.3",
+              "text": "Jag kan växla tio ental till ett tiotal och skriva minnessiffran."
+            },
+            {
+              "id": "MA-3-03.4",
+              "text": "Jag kan kontrollera mitt svar med ett överslag."
+            }
+          ],
+          "missuppfattningar": [
+            "Ställer talen till vänster: 7 hamnar under 2 i 25 + 7.",
+            "Skriver hela summan i entalskolumnen: 47 + 38 = 715.",
+            "Glömmer minnessiffran.",
+            "Börjar från vänster och får fel när det ska växlas."
+          ],
+          "blad": [
+            {
+              "id": "MA-3-03-01",
+              "typ": "teori",
+              "titel": "Ställ upp: ental under ental",
+              "mal": [
+                "MA-3-03.1",
+                "MA-3-03.2"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-03-02",
+              "typ": "ovning",
+              "titel": "Ställ upp rätt",
+              "mal": [
+                "MA-3-03.1"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-03-03",
+              "typ": "ovning",
+              "titel": "Uppställning utan växling",
+              "mal": [
+                "MA-3-03.2"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-03-04",
+              "typ": "teori",
+              "titel": "Växla tio ental till en tia",
+              "mal": [
+                "MA-3-03.3"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-03-05",
+              "typ": "ovning",
+              "titel": "Addition med en växling",
+              "mal": [
+                "MA-3-03.3"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-03-06",
+              "typ": "teori",
+              "titel": "Flera växlingar och tresiffriga tal",
+              "mal": [
+                "MA-3-03.3"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-03-07",
+              "typ": "ovning",
+              "titel": "Addition med flera växlingar",
+              "mal": [
+                "MA-3-03.3"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-03-08",
+              "typ": "teori",
+              "titel": "Kolla med överslag",
+              "mal": [
+                "MA-3-03.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-03-09",
+              "typ": "ovning",
+              "titel": "Hitta felen i additionen",
+              "mal": [
+                "MA-3-03.3",
+                "MA-3-03.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-03-10",
+              "typ": "ovning",
+              "titel": "Räknehändelser med uppställning",
+              "mal": [
+                "MA-3-03.2",
+                "MA-3-03.3"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-03-11",
+              "typ": "sammanfattning",
+              "titel": "Det här kan jag nu: addition med uppställning",
+              "mal": [
+                "MA-3-03.1",
+                "MA-3-03.2",
+                "MA-3-03.3",
+                "MA-3-03.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-03-12",
+              "typ": "diagnos",
+              "titel": "Diagnos: addition med uppställning",
+              "mal": [
+                "MA-3-03.1",
+                "MA-3-03.2",
+                "MA-3-03.3",
+                "MA-3-03.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-03-13",
+              "typ": "repetition",
+              "titel": "Träna mer: addition med uppställning",
+              "mal": [
+                "MA-3-03.1",
+                "MA-3-03.2",
+                "MA-3-03.3",
+                "MA-3-03.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-03-14",
+              "typ": "utmaning",
+              "titel": "Utmaning: addition med uppställning",
+              "mal": [
+                "MA-3-03.1",
+                "MA-3-03.2",
+                "MA-3-03.3",
+                "MA-3-03.4"
+              ],
+              "status": "utkast"
+            }
+          ]
+        },
+        {
+          "id": "MA-3-04",
+          "titel": "Uppställning: subtraktion",
+          "termin": "ht",
+          "veckor": 3,
+          "laroplan": [
+            "MA.1-3.1.6",
+            "MA.1-3.1.7",
+            "MA.1-3.1.8"
+          ],
+          "forkunskaper": [
+            "MA-3-03"
+          ],
+          "mal": [
+            {
+              "id": "MA-3-04.1",
+              "text": "Jag kan räkna subtraktion med uppställning utan växling."
+            },
+            {
+              "id": "MA-3-04.2",
+              "text": "Jag kan växla ett tiotal till tio ental och ett hundratal till tio tiotal."
+            },
+            {
+              "id": "MA-3-04.3",
+              "text": "Jag kan växla över noll, till exempel 402 − 157."
+            },
+            {
+              "id": "MA-3-04.4",
+              "text": "Jag kan kontrollera en subtraktion med addition."
+            }
+          ],
+          "missuppfattningar": [
+            "Tar alltid den mindre siffran från den större: 52 − 27 = 35.",
+            "Glömmer att tiotalet har minskat efter växlingen.",
+            "Växlar fast det inte behövs.",
+            "Växlar vid 402 − 157 från hundratalet direkt till entalen och låter nollan stå kvar."
+          ],
+          "blad": [
+            {
+              "id": "MA-3-04-01",
+              "typ": "teori",
+              "titel": "Uppställning i minus",
+              "mal": [
+                "MA-3-04.1"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-04-02",
+              "typ": "ovning",
+              "titel": "Subtraktion utan växling",
+              "mal": [
+                "MA-3-04.1"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-04-03",
+              "typ": "teori",
+              "titel": "Växla en tia till tio ental",
+              "mal": [
+                "MA-3-04.2"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-04-04",
+              "typ": "ovning",
+              "titel": "Subtraktion med en växling",
+              "mal": [
+                "MA-3-04.2"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-04-05",
+              "typ": "teori",
+              "titel": "Växla ett hundratal",
+              "mal": [
+                "MA-3-04.2"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-04-06",
+              "typ": "ovning",
+              "titel": "Subtraktion med flera växlingar",
+              "mal": [
+                "MA-3-04.2"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-04-07",
+              "typ": "teori",
+              "titel": "När det står en nolla: 402 − 157",
+              "mal": [
+                "MA-3-04.3"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-04-08",
+              "typ": "ovning",
+              "titel": "Växla över noll",
+              "mal": [
+                "MA-3-04.3"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-04-09",
+              "typ": "teori",
+              "titel": "Kontrollera med plus",
+              "mal": [
+                "MA-3-04.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-04-10",
+              "typ": "ovning",
+              "titel": "Hitta felen i subtraktionen",
+              "mal": [
+                "MA-3-04.2",
+                "MA-3-04.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-04-11",
+              "typ": "ovning",
+              "titel": "Huvudräkning eller uppställning?",
+              "mal": [
+                "MA-3-04.1",
+                "MA-3-04.2"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-04-12",
+              "typ": "ovning",
+              "titel": "Räknehändelser med minus",
+              "mal": [
+                "MA-3-04.2",
+                "MA-3-04.3"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-04-13",
+              "typ": "sammanfattning",
+              "titel": "Det här kan jag nu: subtraktion med uppställning",
+              "mal": [
+                "MA-3-04.1",
+                "MA-3-04.2",
+                "MA-3-04.3",
+                "MA-3-04.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-04-14",
+              "typ": "diagnos",
+              "titel": "Diagnos: subtraktion med uppställning",
+              "mal": [
+                "MA-3-04.1",
+                "MA-3-04.2",
+                "MA-3-04.3",
+                "MA-3-04.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-04-15",
+              "typ": "repetition",
+              "titel": "Träna mer: subtraktion med uppställning",
+              "mal": [
+                "MA-3-04.1",
+                "MA-3-04.2",
+                "MA-3-04.3",
+                "MA-3-04.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-04-16",
+              "typ": "utmaning",
+              "titel": "Utmaning: subtraktion med uppställning",
+              "mal": [
+                "MA-3-04.1",
+                "MA-3-04.2",
+                "MA-3-04.3",
+                "MA-3-04.4"
+              ],
+              "status": "utkast"
+            }
+          ]
+        },
+        {
+          "id": "MA-3-05",
+          "titel": "Gångertabellerna",
+          "termin": "ht",
+          "veckor": 4,
+          "laroplan": [
+            "MA.1-3.1.6",
+            "MA.1-3.1.7",
+            "MA.1-3.2.3",
+            "MA.1-3.5.1"
+          ],
+          "forkunskaper": [
+            "MA-2-06"
+          ],
+          "mal": [
+            {
+              "id": "MA-3-05.1",
+              "text": "Jag kan tabellerna 2, 3, 4, 5 och 10 utantill."
+            },
+            {
+              "id": "MA-3-05.2",
+              "text": "Jag kan räkna ut tabellerna 6, 7, 8 och 9 med hjälp av dem jag redan kan."
+            },
+            {
+              "id": "MA-3-05.3",
+              "text": "Jag kan byta plats på talen och dela upp en multiplikation i två enklare."
+            },
+            {
+              "id": "MA-3-05.4",
+              "text": "Jag kan multiplicera med 10 och 100."
+            },
+            {
+              "id": "MA-3-05.5",
+              "text": "Jag kan lösa räknehändelser med multiplikation."
+            }
+          ],
+          "missuppfattningar": [
+            "Ser 7 · 8 som något helt nytt – inte som 5 · 8 + 2 · 8.",
+            "Tror att \"lägg till en nolla\" vid gånger 10 betyder + 0.",
+            "Tror att 6 · 0 = 6.",
+            "Blandar ihop 6 · 7, 6 · 8 och 7 · 8 (42, 48, 56)."
+          ],
+          "blad": [
+            {
+              "id": "MA-3-05-01",
+              "typ": "teori",
+              "titel": "Minns du 2, 5 och 10?",
+              "mal": [
+                "MA-3-05.1"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-05-02",
+              "typ": "teori",
+              "titel": "Treans tabell",
+              "mal": [
+                "MA-3-05.1"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-05-03",
+              "typ": "ovning",
+              "titel": "Treans tabell",
+              "mal": [
+                "MA-3-05.1"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-05-04",
+              "typ": "teori",
+              "titel": "Fyrans tabell: dubbelt dubbelt",
+              "mal": [
+                "MA-3-05.1"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-05-05",
+              "typ": "ovning",
+              "titel": "Tabell 3 och 4",
+              "mal": [
+                "MA-3-05.1"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-05-06",
+              "typ": "teori",
+              "titel": "Byt plats – halva tabellen är klar",
+              "mal": [
+                "MA-3-05.3"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-05-07",
+              "typ": "teori",
+              "titel": "Sexans tabell: dubbla trean",
+              "mal": [
+                "MA-3-05.2"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-05-08",
+              "typ": "ovning",
+              "titel": "Sexans tabell",
+              "mal": [
+                "MA-3-05.2"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-05-09",
+              "typ": "teori",
+              "titel": "Dela upp: 7 · 8 = 5 · 8 + 2 · 8",
+              "mal": [
+                "MA-3-05.2",
+                "MA-3-05.3"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-05-10",
+              "typ": "ovning",
+              "titel": "Sjuans och åttans tabell",
+              "mal": [
+                "MA-3-05.2"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-05-11",
+              "typ": "teori",
+              "titel": "Nians tabell: tio gånger minus en",
+              "mal": [
+                "MA-3-05.2"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-05-12",
+              "typ": "ovning",
+              "titel": "Tabell 7, 8 och 9",
+              "mal": [
+                "MA-3-05.2"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-05-13",
+              "typ": "ovning",
+              "titel": "Mönster i multiplikationsrutan",
+              "mal": [
+                "MA-3-05.3"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-05-14",
+              "typ": "teori",
+              "titel": "Gånger 10 och gånger 100",
+              "mal": [
+                "MA-3-05.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-05-15",
+              "typ": "ovning",
+              "titel": "Räkna gånger 10 och 100",
+              "mal": [
+                "MA-3-05.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-05-16",
+              "typ": "teori",
+              "titel": "Räknehändelser: gånger eller plus?",
+              "mal": [
+                "MA-3-05.5"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-05-17",
+              "typ": "ovning",
+              "titel": "Räknehändelser med multiplikation",
+              "mal": [
+                "MA-3-05.5"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-05-18",
+              "typ": "laboration",
+              "titel": "Tabellkampen med kortlek",
+              "mal": [
+                "MA-3-05.1",
+                "MA-3-05.2"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-05-19",
+              "typ": "ovning",
+              "titel": "Hemlig kod: tabellerna",
+              "mal": [
+                "MA-3-05.1",
+                "MA-3-05.2"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-05-20",
+              "typ": "sammanfattning",
+              "titel": "Det här kan jag nu: gångertabellerna",
+              "mal": [
+                "MA-3-05.1",
+                "MA-3-05.2",
+                "MA-3-05.3",
+                "MA-3-05.4",
+                "MA-3-05.5"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-05-21",
+              "typ": "diagnos",
+              "titel": "Diagnos: gångertabellerna",
+              "mal": [
+                "MA-3-05.1",
+                "MA-3-05.2",
+                "MA-3-05.3",
+                "MA-3-05.4",
+                "MA-3-05.5"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-05-22",
+              "typ": "repetition",
+              "titel": "Träna mer: gångertabellerna",
+              "mal": [
+                "MA-3-05.1",
+                "MA-3-05.2",
+                "MA-3-05.3",
+                "MA-3-05.4",
+                "MA-3-05.5"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-05-23",
+              "typ": "utmaning",
+              "titel": "Utmaning: gångertabellerna",
+              "mal": [
+                "MA-3-05.1",
+                "MA-3-05.2",
+                "MA-3-05.3",
+                "MA-3-05.4",
+                "MA-3-05.5"
+              ],
+              "status": "utkast"
+            }
+          ]
+        },
+        {
+          "id": "MA-3-06",
+          "titel": "Division",
+          "termin": "vt",
+          "veckor": 3,
+          "laroplan": [
+            "MA.1-3.1.6",
+            "MA.1-3.1.7",
+            "MA.1-3.1.8"
+          ],
+          "forkunskaper": [
+            "MA-3-05",
+            "MA-2-07"
+          ],
+          "mal": [
+            {
+              "id": "MA-3-06.1",
+              "text": "Jag kan räkna division med hjälp av gångertabellerna."
+            },
+            {
+              "id": "MA-3-06.2",
+              "text": "Jag kan förklara division både som att dela lika och som hur många gånger något ryms."
+            },
+            {
+              "id": "MA-3-06.3",
+              "text": "Jag kan räkna division med rest och säga vad resten betyder."
+            },
+            {
+              "id": "MA-3-06.4",
+              "text": "Jag kan välja räknesätt i en räknehändelse och kontrollera med det motsatta."
+            }
+          ],
+          "missuppfattningar": [
+            "Låter resten bli större än talet man delar med.",
+            "Glömmer resten eller skriver den som decimal: 13 / 4 = 3,1.",
+            "Tror att man får byta plats på talen i division.",
+            "Väljer räknesätt efter vilket tal som står först i texten."
+          ],
+          "blad": [
+            {
+              "id": "MA-3-06-01",
+              "typ": "teori",
+              "titel": "Division är gånger baklänges",
+              "mal": [
+                "MA-3-06.1"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-06-02",
+              "typ": "ovning",
+              "titel": "Division i tabellerna",
+              "mal": [
+                "MA-3-06.1"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-06-03",
+              "typ": "teori",
+              "titel": "Två sorters division",
+              "mal": [
+                "MA-3-06.2"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-06-04",
+              "typ": "ovning",
+              "titel": "Dela lika eller göra grupper?",
+              "mal": [
+                "MA-3-06.2"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-06-05",
+              "typ": "teori",
+              "titel": "Det blir över: rest",
+              "mal": [
+                "MA-3-06.3"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-06-06",
+              "typ": "ovning",
+              "titel": "Division med rest",
+              "mal": [
+                "MA-3-06.3"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-06-07",
+              "typ": "ovning",
+              "titel": "Vad gör vi med resten?",
+              "mal": [
+                "MA-3-06.3"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-06-08",
+              "typ": "laboration",
+              "titel": "Restjakten – ett tärningsspel",
+              "mal": [
+                "MA-3-06.3"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-06-09",
+              "typ": "teori",
+              "titel": "Fyra räknesätt som hör ihop",
+              "mal": [
+                "MA-3-06.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-06-10",
+              "typ": "ovning",
+              "titel": "Vilket räknesätt?",
+              "mal": [
+                "MA-3-06.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-06-11",
+              "typ": "ovning",
+              "titel": "Hemlig kod: division",
+              "mal": [
+                "MA-3-06.1"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-06-12",
+              "typ": "sammanfattning",
+              "titel": "Det här kan jag nu: division",
+              "mal": [
+                "MA-3-06.1",
+                "MA-3-06.2",
+                "MA-3-06.3",
+                "MA-3-06.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-06-13",
+              "typ": "diagnos",
+              "titel": "Diagnos: division",
+              "mal": [
+                "MA-3-06.1",
+                "MA-3-06.2",
+                "MA-3-06.3",
+                "MA-3-06.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-06-14",
+              "typ": "repetition",
+              "titel": "Träna mer: division",
+              "mal": [
+                "MA-3-06.1",
+                "MA-3-06.2",
+                "MA-3-06.3",
+                "MA-3-06.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-06-15",
+              "typ": "utmaning",
+              "titel": "Utmaning: division",
+              "mal": [
+                "MA-3-06.1",
+                "MA-3-06.2",
+                "MA-3-06.3",
+                "MA-3-06.4"
+              ],
+              "status": "utkast"
+            }
+          ]
+        },
+        {
+          "id": "MA-3-07",
+          "titel": "Bråk",
+          "termin": "vt",
+          "veckor": 3,
+          "laroplan": [
+            "MA.1-3.1.4",
+            "MA.1-3.1.5"
+          ],
+          "forkunskaper": [
+            "MA-2-08"
+          ],
+          "mal": [
+            {
+              "id": "MA-3-07.1",
+              "text": "Jag kan dela en hel i lika stora delar och skriva de färgade delarna som ett bråk."
+            },
+            {
+              "id": "MA-3-07.2",
+              "text": "Jag kan använda orden täljare och nämnare."
+            },
+            {
+              "id": "MA-3-07.3",
+              "text": "Jag kan jämföra enkla bråk."
+            },
+            {
+              "id": "MA-3-07.4",
+              "text": "Jag kan räkna ut en del av ett antal."
+            },
+            {
+              "id": "MA-3-07.5",
+              "text": "Jag vet att till exempel 4/4 är en hel och kan placera en halv på tallinjen."
+            }
+          ],
+          "missuppfattningar": [
+            "Tror att 1/5 är större än 1/3 eftersom 5 är större än 3.",
+            "Tror att delarna i ett bråk inte behöver vara lika stora.",
+            "Läser 3/4 som två olika tal, \"tre och fyra\".",
+            "Tror att 2/4 är mer än 1/2 eftersom talen är större."
+          ],
+          "blad": [
+            {
+              "id": "MA-3-07-01",
+              "typ": "teori",
+              "titel": "Täljare och nämnare",
+              "mal": [
+                "MA-3-07.1",
+                "MA-3-07.2"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-07-02",
+              "typ": "ovning",
+              "titel": "Skriv bråket",
+              "mal": [
+                "MA-3-07.1"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-07-03",
+              "typ": "ovning",
+              "titel": "Färglägg bråket",
+              "mal": [
+                "MA-3-07.1",
+                "MA-3-07.2"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-07-04",
+              "typ": "laboration",
+              "titel": "Bråkremsor att klippa",
+              "mal": [
+                "MA-3-07.1",
+                "MA-3-07.3"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-07-05",
+              "typ": "teori",
+              "titel": "Fler delar – mindre bitar",
+              "mal": [
+                "MA-3-07.3"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-07-06",
+              "typ": "ovning",
+              "titel": "Jämför bråk",
+              "mal": [
+                "MA-3-07.3"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-07-07",
+              "typ": "teori",
+              "titel": "Så många delar är en hel",
+              "mal": [
+                "MA-3-07.5"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-07-08",
+              "typ": "ovning",
+              "titel": "Bråk på tallinjen mellan 0 och 1",
+              "mal": [
+                "MA-3-07.5"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-07-09",
+              "typ": "teori",
+              "titel": "En del av ett antal",
+              "mal": [
+                "MA-3-07.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-07-10",
+              "typ": "ovning",
+              "titel": "Bråk av ett antal",
+              "mal": [
+                "MA-3-07.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-07-11",
+              "typ": "ovning",
+              "titel": "Bråk i vardagen",
+              "mal": [
+                "MA-3-07.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-07-12",
+              "typ": "sammanfattning",
+              "titel": "Det här kan jag nu: bråk",
+              "mal": [
+                "MA-3-07.1",
+                "MA-3-07.2",
+                "MA-3-07.3",
+                "MA-3-07.4",
+                "MA-3-07.5"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-07-13",
+              "typ": "diagnos",
+              "titel": "Diagnos: bråk",
+              "mal": [
+                "MA-3-07.1",
+                "MA-3-07.2",
+                "MA-3-07.3",
+                "MA-3-07.4",
+                "MA-3-07.5"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-07-14",
+              "typ": "repetition",
+              "titel": "Träna mer: bråk",
+              "mal": [
+                "MA-3-07.1",
+                "MA-3-07.2",
+                "MA-3-07.3",
+                "MA-3-07.4",
+                "MA-3-07.5"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-07-15",
+              "typ": "utmaning",
+              "titel": "Utmaning: bråk",
+              "mal": [
+                "MA-3-07.1",
+                "MA-3-07.2",
+                "MA-3-07.3",
+                "MA-3-07.4",
+                "MA-3-07.5"
+              ],
+              "status": "utkast"
+            }
+          ]
+        },
+        {
+          "id": "MA-3-08",
+          "titel": "Tid: analog och digital",
+          "termin": "vt",
+          "veckor": 2,
+          "laroplan": [
+            "MA.1-3.3.3"
+          ],
+          "forkunskaper": [
+            "MA-2-04"
+          ],
+          "mal": [
+            {
+              "id": "MA-3-08.1",
+              "text": "Jag kan läsa klockan på minuten."
+            },
+            {
+              "id": "MA-3-08.2",
+              "text": "Jag kan läsa och skriva digital tid med 24 timmar."
+            },
+            {
+              "id": "MA-3-08.3",
+              "text": "Jag kan räkna ut hur lång tid det är mellan två klockslag."
+            },
+            {
+              "id": "MA-3-08.4",
+              "text": "Jag kan använda almanackan: datum, veckor, månader och år."
+            }
+          ],
+          "missuppfattningar": [
+            "Ser inte att 15.30 och halv fyra är samma tid.",
+            "Tror att 14.00 är klockan fyra.",
+            "Räknar tid som tiotal: 50 minuter + 20 minuter = 70 minuter utan att växla till en timme.",
+            "Skriver halv tre som 3.30."
+          ],
+          "blad": [
+            {
+              "id": "MA-3-08-01",
+              "typ": "teori",
+              "titel": "Minut för minut",
+              "mal": [
+                "MA-3-08.1"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-08-02",
+              "typ": "ovning",
+              "titel": "Läs klockan på minuten",
+              "mal": [
+                "MA-3-08.1"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-08-03",
+              "typ": "teori",
+              "titel": "Digital tid",
+              "mal": [
+                "MA-3-08.2"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-08-04",
+              "typ": "ovning",
+              "titel": "Analog och digital",
+              "mal": [
+                "MA-3-08.2"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-08-05",
+              "typ": "teori",
+              "titel": "Eftermiddag: 13 till 24",
+              "mal": [
+                "MA-3-08.2"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-08-06",
+              "typ": "ovning",
+              "titel": "24-timmarsklockan",
+              "mal": [
+                "MA-3-08.2"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-08-07",
+              "typ": "teori",
+              "titel": "Hur lång tid?",
+              "mal": [
+                "MA-3-08.3"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-08-08",
+              "typ": "ovning",
+              "titel": "Tidtabellen",
+              "mal": [
+                "MA-3-08.3"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-08-09",
+              "typ": "laboration",
+              "titel": "Ta tid: en minut",
+              "mal": [
+                "MA-3-08.3"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-08-10",
+              "typ": "teori",
+              "titel": "Året i almanackan",
+              "mal": [
+                "MA-3-08.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-08-11",
+              "typ": "ovning",
+              "titel": "Almanackan",
+              "mal": [
+                "MA-3-08.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-08-12",
+              "typ": "sammanfattning",
+              "titel": "Det här kan jag nu: tid",
+              "mal": [
+                "MA-3-08.1",
+                "MA-3-08.2",
+                "MA-3-08.3",
+                "MA-3-08.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-08-13",
+              "typ": "diagnos",
+              "titel": "Diagnos: tid",
+              "mal": [
+                "MA-3-08.1",
+                "MA-3-08.2",
+                "MA-3-08.3",
+                "MA-3-08.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-08-14",
+              "typ": "repetition",
+              "titel": "Träna mer: tid",
+              "mal": [
+                "MA-3-08.1",
+                "MA-3-08.2",
+                "MA-3-08.3",
+                "MA-3-08.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-08-15",
+              "typ": "utmaning",
+              "titel": "Utmaning: tid",
+              "mal": [
+                "MA-3-08.1",
+                "MA-3-08.2",
+                "MA-3-08.3",
+                "MA-3-08.4"
+              ],
+              "status": "utkast"
+            }
+          ]
+        },
+        {
+          "id": "MA-3-09",
+          "titel": "Mäta: längd, massa och volym",
+          "termin": "vt",
+          "veckor": 3,
+          "laroplan": [
+            "MA.1-3.3.3",
+            "MA.1-3.1.8"
+          ],
+          "forkunskaper": [
+            "MA-2-09"
+          ],
+          "mal": [
+            {
+              "id": "MA-3-09.1",
+              "text": "Jag kan mäta längd i millimeter, centimeter och meter och vet vad en kilometer är."
+            },
+            {
+              "id": "MA-3-09.2",
+              "text": "Jag kan väga i gram, hekto och kilogram."
+            },
+            {
+              "id": "MA-3-09.3",
+              "text": "Jag kan mäta volym i liter, deciliter och centiliter."
+            },
+            {
+              "id": "MA-3-09.4",
+              "text": "Jag kan byta mellan enheter, till exempel 1 m = 100 cm."
+            },
+            {
+              "id": "MA-3-09.5",
+              "text": "Jag kan berätta om gamla mått som tum, fot, aln och famn."
+            }
+          ],
+          "missuppfattningar": [
+            "Tror att talet blir större när enheten blir större.",
+            "Tror att 1 kg är 100 g.",
+            "Skriver 2 m 5 cm som 25 cm.",
+            "Mäter från linjalens kant i stället för från nollan."
+          ],
+          "blad": [
+            {
+              "id": "MA-3-09-01",
+              "typ": "teori",
+              "titel": "Millimeter, centimeter, meter",
+              "mal": [
+                "MA-3-09.1"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-09-02",
+              "typ": "ovning",
+              "titel": "Mät i millimeter",
+              "mal": [
+                "MA-3-09.1"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-09-03",
+              "typ": "teori",
+              "titel": "Kilometer – långa sträckor",
+              "mal": [
+                "MA-3-09.1"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-09-04",
+              "typ": "ovning",
+              "titel": "Välj enhet för längd",
+              "mal": [
+                "MA-3-09.1"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-09-05",
+              "typ": "teori",
+              "titel": "Byt enhet",
+              "mal": [
+                "MA-3-09.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-09-06",
+              "typ": "ovning",
+              "titel": "Enhetsbyten med längd",
+              "mal": [
+                "MA-3-09.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-09-07",
+              "typ": "teori",
+              "titel": "Gram, hekto och kilo",
+              "mal": [
+                "MA-3-09.2"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-09-08",
+              "typ": "laboration",
+              "titel": "Väg och gissa",
+              "mal": [
+                "MA-3-09.2"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-09-09",
+              "typ": "ovning",
+              "titel": "Räkna med vikt",
+              "mal": [
+                "MA-3-09.2",
+                "MA-3-09.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-09-10",
+              "typ": "teori",
+              "titel": "Liter, deciliter och centiliter",
+              "mal": [
+                "MA-3-09.3"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-09-11",
+              "typ": "laboration",
+              "titel": "Mät upp i köket",
+              "mal": [
+                "MA-3-09.3"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-09-12",
+              "typ": "ovning",
+              "titel": "Räkna med volym",
+              "mal": [
+                "MA-3-09.3",
+                "MA-3-09.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-09-13",
+              "typ": "teori",
+              "titel": "Tum, fot, aln och famn",
+              "mal": [
+                "MA-3-09.5"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-09-14",
+              "typ": "laboration",
+              "titel": "Mät som förr",
+              "mal": [
+                "MA-3-09.5"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-09-15",
+              "typ": "ovning",
+              "titel": "Gamla mått och nya",
+              "mal": [
+                "MA-3-09.5"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-09-16",
+              "typ": "sammanfattning",
+              "titel": "Det här kan jag nu: längd, massa och volym",
+              "mal": [
+                "MA-3-09.1",
+                "MA-3-09.2",
+                "MA-3-09.3",
+                "MA-3-09.4",
+                "MA-3-09.5"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-09-17",
+              "typ": "diagnos",
+              "titel": "Diagnos: längd, massa och volym",
+              "mal": [
+                "MA-3-09.1",
+                "MA-3-09.2",
+                "MA-3-09.3",
+                "MA-3-09.4",
+                "MA-3-09.5"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-09-18",
+              "typ": "repetition",
+              "titel": "Träna mer: längd, massa och volym",
+              "mal": [
+                "MA-3-09.1",
+                "MA-3-09.2",
+                "MA-3-09.3",
+                "MA-3-09.4",
+                "MA-3-09.5"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-09-19",
+              "typ": "utmaning",
+              "titel": "Utmaning: längd, massa och volym",
+              "mal": [
+                "MA-3-09.1",
+                "MA-3-09.2",
+                "MA-3-09.3",
+                "MA-3-09.4",
+                "MA-3-09.5"
+              ],
+              "status": "utkast"
+            }
+          ]
+        },
+        {
+          "id": "MA-3-10",
+          "titel": "Geometri: former, symmetri och skala",
+          "termin": "vt",
+          "veckor": 3,
+          "laroplan": [
+            "MA.1-3.3.1",
+            "MA.1-3.3.2",
+            "MA.1-3.3.4",
+            "MA.1-3.3.5"
+          ],
+          "forkunskaper": [
+            "MA-2-05"
+          ],
+          "mal": [
+            {
+              "id": "MA-3-10.1",
+              "text": "Jag kan beskriva platta former och kroppar med geometriska ord."
+            },
+            {
+              "id": "MA-3-10.2",
+              "text": "Jag kan rita av och konstruera former efter en instruktion, med linjal."
+            },
+            {
+              "id": "MA-3-10.3",
+              "text": "Jag kan hitta och rita symmetrilinjer."
+            },
+            {
+              "id": "MA-3-10.4",
+              "text": "Jag kan förstora och förminska en figur i skala."
+            },
+            {
+              "id": "MA-3-10.5",
+              "text": "Jag kan beskriva läge med lägesord och med rutor på en karta."
+            }
+          ],
+          "missuppfattningar": [
+            "Tror att skala 1:2 gör figuren dubbelt så stor.",
+            "Lägger till två rutor på varje sida i stället för att dubbla sidorna.",
+            "Tror att alla fyrhörningar har symmetrilinjer genom hörnen.",
+            "Tror att en kub inte är ett rätblock."
+          ],
+          "blad": [
+            {
+              "id": "MA-3-10-01",
+              "typ": "teori",
+              "titel": "Geometrins ord: punkt, linje, sida, hörn, vinkel",
+              "mal": [
+                "MA-3-10.1"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-10-02",
+              "typ": "ovning",
+              "titel": "Beskriv formen",
+              "mal": [
+                "MA-3-10.1"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-10-03",
+              "typ": "teori",
+              "titel": "Trianglar och fyrhörningar av olika slag",
+              "mal": [
+                "MA-3-10.1"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-10-04",
+              "typ": "ovning",
+              "titel": "Vem är jag? Formgåtor",
+              "mal": [
+                "MA-3-10.1"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-10-05",
+              "typ": "teori",
+              "titel": "Kroppar och deras ytor",
+              "mal": [
+                "MA-3-10.1"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-10-06",
+              "typ": "laboration",
+              "titel": "Vik en kub",
+              "mal": [
+                "MA-3-10.2"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-10-07",
+              "typ": "teori",
+              "titel": "Rita med linjal – konstruera",
+              "mal": [
+                "MA-3-10.2"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-10-08",
+              "typ": "ovning",
+              "titel": "Konstruera former",
+              "mal": [
+                "MA-3-10.2"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-10-09",
+              "typ": "ovning",
+              "titel": "Hela vägen runt: omkrets",
+              "mal": [
+                "MA-3-10.2"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-10-10",
+              "typ": "teori",
+              "titel": "Symmetri med en eller flera linjer",
+              "mal": [
+                "MA-3-10.3"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-10-11",
+              "typ": "ovning",
+              "titel": "Symmetrilinjer",
+              "mal": [
+                "MA-3-10.3"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-10-12",
+              "typ": "teori",
+              "titel": "Skala: förstora och förminska",
+              "mal": [
+                "MA-3-10.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-10-13",
+              "typ": "ovning",
+              "titel": "Rita i skala 2:1 och 1:2",
+              "mal": [
+                "MA-3-10.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-10-14",
+              "typ": "teori",
+              "titel": "Rutkartan: A1, B3",
+              "mal": [
+                "MA-3-10.5"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-10-15",
+              "typ": "ovning",
+              "titel": "Skattkartan",
+              "mal": [
+                "MA-3-10.5"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-10-16",
+              "typ": "sammanfattning",
+              "titel": "Det här kan jag nu: geometri",
+              "mal": [
+                "MA-3-10.1",
+                "MA-3-10.2",
+                "MA-3-10.3",
+                "MA-3-10.4",
+                "MA-3-10.5"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-10-17",
+              "typ": "diagnos",
+              "titel": "Diagnos: geometri",
+              "mal": [
+                "MA-3-10.1",
+                "MA-3-10.2",
+                "MA-3-10.3",
+                "MA-3-10.4",
+                "MA-3-10.5"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-10-18",
+              "typ": "repetition",
+              "titel": "Träna mer: geometri",
+              "mal": [
+                "MA-3-10.1",
+                "MA-3-10.2",
+                "MA-3-10.3",
+                "MA-3-10.4",
+                "MA-3-10.5"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-10-19",
+              "typ": "utmaning",
+              "titel": "Utmaning: geometri",
+              "mal": [
+                "MA-3-10.1",
+                "MA-3-10.2",
+                "MA-3-10.3",
+                "MA-3-10.4",
+                "MA-3-10.5"
+              ],
+              "status": "utkast"
+            }
+          ]
+        },
+        {
+          "id": "MA-3-11",
+          "titel": "Algebra: likheter, mönster och program",
+          "termin": "vt",
+          "veckor": 3,
+          "laroplan": [
+            "MA.1-3.2.1",
+            "MA.1-3.2.2",
+            "MA.1-3.2.3",
+            "MA.1-3.2.4"
+          ],
+          "forkunskaper": [
+            "MA-2-11"
+          ],
+          "mal": [
+            {
+              "id": "MA-3-11.1",
+              "text": "Jag kan avgöra om en likhet stämmer och göra den sann."
+            },
+            {
+              "id": "MA-3-11.2",
+              "text": "Jag kan räkna ut ett okänt tal som står som en symbol eller en bokstav."
+            },
+            {
+              "id": "MA-3-11.3",
+              "text": "Jag kan beskriva regeln i en talföljd och i ett geometriskt mönster."
+            },
+            {
+              "id": "MA-3-11.4",
+              "text": "Jag kan skriva, följa och rätta stegvisa instruktioner med upprepning."
+            }
+          ],
+          "missuppfattningar": [
+            "Tror att x alltid är samma tal i alla uppgifter.",
+            "Lägger ihop i 12 = _ + 5 och svarar 17.",
+            "Beskriver en regel som \"det blir större\" utan att säga hur mycket.",
+            "Tror att \"upprepa 3\" gör tre olika saker."
+          ],
+          "blad": [
+            {
+              "id": "MA-3-11-01",
+              "typ": "teori",
+              "titel": "Räkning på båda sidor",
+              "mal": [
+                "MA-3-11.1"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-11-02",
+              "typ": "ovning",
+              "titel": "Stämmer likheten?",
+              "mal": [
+                "MA-3-11.1"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-11-03",
+              "typ": "teori",
+              "titel": "Ett okänt tal får ett namn",
+              "mal": [
+                "MA-3-11.2"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-11-04",
+              "typ": "ovning",
+              "titel": "Vad är x?",
+              "mal": [
+                "MA-3-11.2"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-11-05",
+              "typ": "ovning",
+              "titel": "Tänk på ett tal",
+              "mal": [
+                "MA-3-11.2"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-11-06",
+              "typ": "teori",
+              "titel": "Regler för talföljder",
+              "mal": [
+                "MA-3-11.3"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-11-07",
+              "typ": "ovning",
+              "titel": "Talföljder med regel",
+              "mal": [
+                "MA-3-11.3"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-11-08",
+              "typ": "teori",
+              "titel": "Växande mönster: figur nummer 10",
+              "mal": [
+                "MA-3-11.3"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-11-09",
+              "typ": "ovning",
+              "titel": "Beskriv mönstret",
+              "mal": [
+                "MA-3-11.3"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-11-10",
+              "typ": "teori",
+              "titel": "Upprepa: slingor i program",
+              "mal": [
+                "MA-3-11.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-11-11",
+              "typ": "ovning",
+              "titel": "Skriv kortare kod",
+              "mal": [
+                "MA-3-11.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-11-12",
+              "typ": "ovning",
+              "titel": "Felsök programmet",
+              "mal": [
+                "MA-3-11.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-11-13",
+              "typ": "laboration",
+              "titel": "Rita med kod på rutpapper",
+              "mal": [
+                "MA-3-11.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-11-14",
+              "typ": "sammanfattning",
+              "titel": "Det här kan jag nu: likheter, mönster och program",
+              "mal": [
+                "MA-3-11.1",
+                "MA-3-11.2",
+                "MA-3-11.3",
+                "MA-3-11.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-11-15",
+              "typ": "diagnos",
+              "titel": "Diagnos: likheter, mönster och program",
+              "mal": [
+                "MA-3-11.1",
+                "MA-3-11.2",
+                "MA-3-11.3",
+                "MA-3-11.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-11-16",
+              "typ": "repetition",
+              "titel": "Träna mer: likheter, mönster och program",
+              "mal": [
+                "MA-3-11.1",
+                "MA-3-11.2",
+                "MA-3-11.3",
+                "MA-3-11.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-11-17",
+              "typ": "utmaning",
+              "titel": "Utmaning: likheter, mönster och program",
+              "mal": [
+                "MA-3-11.1",
+                "MA-3-11.2",
+                "MA-3-11.3",
+                "MA-3-11.4"
+              ],
+              "status": "utkast"
+            }
+          ]
+        },
+        {
+          "id": "MA-3-12",
+          "titel": "Statistik, slump och samband",
+          "termin": "vt",
+          "veckor": 2,
+          "laroplan": [
+            "MA.1-3.4.1",
+            "MA.1-3.4.2",
+            "MA.1-3.5.1"
+          ],
+          "forkunskaper": [
+            "MA-2-12"
+          ],
+          "mal": [
+            {
+              "id": "MA-3-12.1",
+              "text": "Jag kan göra en undersökning och visa resultatet i tabell och stapeldiagram."
+            },
+            {
+              "id": "MA-3-12.2",
+              "text": "Jag kan läsa av diagram där ett steg på axeln är mer än ett."
+            },
+            {
+              "id": "MA-3-12.3",
+              "text": "Jag kan jämföra hur troliga olika händelser är i enkla slumpförsök."
+            },
+            {
+              "id": "MA-3-12.4",
+              "text": "Jag kan räkna med dubbelt, hälften och \"lika mycket för varje\"."
+            }
+          ],
+          "missuppfattningar": [
+            "Tror att varje streck på axeln alltid är 1.",
+            "Tror att slumpen har minne.",
+            "Lägger till i stället för att multiplicera: 2 kostar 10 kr, alltså kostar 4 stycken 12 kr."
+          ],
+          "blad": [
+            {
+              "id": "MA-3-12-01",
+              "typ": "teori",
+              "titel": "Planera en undersökning",
+              "mal": [
+                "MA-3-12.1"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-12-02",
+              "typ": "laboration",
+              "titel": "Undersök och redovisa",
+              "mal": [
+                "MA-3-12.1"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-12-03",
+              "typ": "ovning",
+              "titel": "Tabeller: läs och fyll i",
+              "mal": [
+                "MA-3-12.1",
+                "MA-3-12.2"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-12-04",
+              "typ": "teori",
+              "titel": "Läs skalan på axeln",
+              "mal": [
+                "MA-3-12.2"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-12-05",
+              "typ": "ovning",
+              "titel": "Diagram med skala",
+              "mal": [
+                "MA-3-12.2"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-12-06",
+              "typ": "teori",
+              "titel": "Troligt eller otroligt?",
+              "mal": [
+                "MA-3-12.3"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-12-07",
+              "typ": "laboration",
+              "titel": "Två tärningar: vilken summa vinner?",
+              "mal": [
+                "MA-3-12.3"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-12-08",
+              "typ": "ovning",
+              "titel": "Snurror och påsar",
+              "mal": [
+                "MA-3-12.3"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-12-09",
+              "typ": "teori",
+              "titel": "Dubbelt så många kostar dubbelt så mycket",
+              "mal": [
+                "MA-3-12.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-12-10",
+              "typ": "ovning",
+              "titel": "Recept och priser",
+              "mal": [
+                "MA-3-12.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-12-11",
+              "typ": "sammanfattning",
+              "titel": "Det här kan jag nu: statistik, slump och samband",
+              "mal": [
+                "MA-3-12.1",
+                "MA-3-12.2",
+                "MA-3-12.3",
+                "MA-3-12.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-12-12",
+              "typ": "diagnos",
+              "titel": "Diagnos: statistik, slump och samband",
+              "mal": [
+                "MA-3-12.1",
+                "MA-3-12.2",
+                "MA-3-12.3",
+                "MA-3-12.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-12-13",
+              "typ": "repetition",
+              "titel": "Träna mer: statistik, slump och samband",
+              "mal": [
+                "MA-3-12.1",
+                "MA-3-12.2",
+                "MA-3-12.3",
+                "MA-3-12.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-12-14",
+              "typ": "utmaning",
+              "titel": "Utmaning: statistik, slump och samband",
+              "mal": [
+                "MA-3-12.1",
+                "MA-3-12.2",
+                "MA-3-12.3",
+                "MA-3-12.4"
+              ],
+              "status": "utkast"
+            }
+          ]
+        },
+        {
+          "id": "MA-3-13",
+          "titel": "Talens historia och problemlösning",
+          "termin": "vt",
+          "veckor": 2,
+          "laroplan": [
+            "MA.1-3.1.3",
+            "MA.1-3.1.7",
+            "MA.1-3.6.1",
+            "MA.1-3.6.2"
+          ],
+          "forkunskaper": [
+            "MA-3-06"
+          ],
+          "mal": [
+            {
+              "id": "MA-3-13.1",
+              "text": "Jag kan berätta hur människor skrev tal förr och läsa romerska siffror."
+            },
+            {
+              "id": "MA-3-13.2",
+              "text": "Jag kan lösa ett problem med en strategi: rita, göra en tabell eller pröva mig fram."
+            },
+            {
+              "id": "MA-3-13.3",
+              "text": "Jag kan hitta på egna matteproblem till en bild eller en händelse."
+            },
+            {
+              "id": "MA-3-13.4",
+              "text": "Jag kan använda miniräknare och kontrollera om svaret är rimligt."
+            }
+          ],
+          "missuppfattningar": [
+            "Läser romerska siffror som ett positionssystem: blandar ihop IV och VI.",
+            "Tror att miniräknaren alltid har rätt.",
+            "Tror att varje problem har ett enda räknesätt och ett enda sätt att lösa det."
+          ],
+          "blad": [
+            {
+              "id": "MA-3-13-01",
+              "typ": "teori",
+              "titel": "Streck, knutar och hieroglyfer: tal förr",
+              "mal": [
+                "MA-3-13.1"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-13-02",
+              "typ": "ovning",
+              "titel": "Egyptiska tal",
+              "mal": [
+                "MA-3-13.1"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-13-03",
+              "typ": "teori",
+              "titel": "Romerska siffror",
+              "mal": [
+                "MA-3-13.1"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-13-04",
+              "typ": "ovning",
+              "titel": "Läs och skriv romerska siffror",
+              "mal": [
+                "MA-3-13.1"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-13-05",
+              "typ": "teori",
+              "titel": "Fyra steg för att lösa problem",
+              "mal": [
+                "MA-3-13.2"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-13-06",
+              "typ": "ovning",
+              "titel": "Strategi: rita en bild",
+              "mal": [
+                "MA-3-13.2"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-13-07",
+              "typ": "ovning",
+              "titel": "Strategi: gör en tabell",
+              "mal": [
+                "MA-3-13.2"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-13-08",
+              "typ": "ovning",
+              "titel": "Strategi: gissa och pröva",
+              "mal": [
+                "MA-3-13.2"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-13-09",
+              "typ": "teori",
+              "titel": "Hitta på egna problem",
+              "mal": [
+                "MA-3-13.3"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-13-10",
+              "typ": "ovning",
+              "titel": "Skriv frågan",
+              "mal": [
+                "MA-3-13.3"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-13-11",
+              "typ": "teori",
+              "titel": "Miniräknaren",
+              "mal": [
+                "MA-3-13.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-13-12",
+              "typ": "ovning",
+              "titel": "Räkna och kolla om det är rimligt",
+              "mal": [
+                "MA-3-13.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-13-13",
+              "typ": "sammanfattning",
+              "titel": "Det här kan jag nu: talens historia och problemlösning",
+              "mal": [
+                "MA-3-13.1",
+                "MA-3-13.2",
+                "MA-3-13.3",
+                "MA-3-13.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-13-14",
+              "typ": "diagnos",
+              "titel": "Diagnos: talens historia och problemlösning",
+              "mal": [
+                "MA-3-13.1",
+                "MA-3-13.2",
+                "MA-3-13.3",
+                "MA-3-13.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-13-15",
+              "typ": "repetition",
+              "titel": "Träna mer: talens historia och problemlösning",
+              "mal": [
+                "MA-3-13.1",
+                "MA-3-13.2",
+                "MA-3-13.3",
+                "MA-3-13.4"
+              ],
+              "status": "utkast"
+            },
+            {
+              "id": "MA-3-13-16",
+              "typ": "utmaning",
+              "titel": "Utmaning: talens historia och problemlösning",
+              "mal": [
+                "MA-3-13.1",
+                "MA-3-13.2",
+                "MA-3-13.3",
+                "MA-3-13.4"
+              ],
+              "status": "utkast"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,589 @@
+{
+  "amne": "HI",
+  "namn": "Historia",
+  "laroplan": "LGR22",
+  "ide": "Åk 7 ger historikerns verktyg och de långa rötterna: högkulturer, antiken, kolonisation, slavhandel och revolutionerna. Åk 8 följer hur industrialisering, ideologier, nationalism och imperialism leder fram till första världskriget och diktaturerna, och hur Sverige blir en demokrati. Åk 9 behandlar andra världskriget, Förintelsen och andra folkmord, kalla kriget och tiden efter 1989 och knyter ihop allt i långa linjer om levnadsvillkor, migration och makt. Källkritik (ursprung, syfte, tendens, närhet) och historiebruk tränas i varje arbetsområde.",
+  "arskurser": [
+    {
+      "ak": "7",
+      "oversikt": "Året börjar med hur historiker arbetar och går sedan från de första högkulturerna över antiken till européernas kolonisation och 1700-talets revolutioner. Eleven lär sig förklara med orsak och konsekvens och ställa frågor till källor.",
+      "milstolpar": [
+        "Efter åk 7 kan eleven placera epoker och händelser på en tidslinje och förklara förändringar med orsaker och konsekvenser.",
+        "Efter åk 7 kan eleven skilja på olika slags källor och pröva en källa med frågor om ursprung, syfte, tendens och närhet.",
+        "Efter åk 7 kan eleven beskriva högkulturer i olika världsdelar, antikens arv, kolonisationen och slavhandeln samt revolutionernas idéer.",
+        "Efter åk 7 kan eleven ge exempel på hur historia används i olika syften."
+      ],
+      "enheter": [
+        {
+          "id": "HI-7-01",
+          "titel": "Historikerns verktyg: tid, källor och historiebruk",
+          "termin": "ht",
+          "veckor": 2,
+          "laroplan": [
+            "HI.7-9.1.5",
+            "HI.7-9.1.6"
+          ],
+          "forkunskaper": [],
+          "mal": [
+            { "id": "HI-7-01.1", "text": "Jag kan placera epoker och händelser på en tidslinje och använda begreppen orsak, konsekvens, kontinuitet och förändring." },
+            { "id": "HI-7-01.2", "text": "Jag kan skilja på kvarleva och berättande källa och på förstahands- och andrahandskälla." },
+            { "id": "HI-7-01.3", "text": "Jag kan granska en källa med frågor om ursprung, syfte, tendens och närhet." },
+            { "id": "HI-7-01.4", "text": "Jag kan förklara vad historiebruk är och ge exempel på olika syften." }
+          ],
+          "missuppfattningar": [
+            "Historia är en färdig berättelse om hur det var.",
+            "En gammal källa är alltid mer trovärdig än en ny.",
+            "En partisk källa går inte att använda.",
+            "Den som var med vet alltid bäst."
+          ],
+          "blad": [
+            { "id": "HI-7-01-01", "typ": "teori", "titel": "Hur kan vi veta något om det förflutna?", "mal": ["HI-7-01.1", "HI-7-01.2"], "status": "utkast" },
+            { "id": "HI-7-01-02", "typ": "teori", "titel": "Tidslinjen och epokerna", "mal": ["HI-7-01.1"], "status": "utkast" },
+            { "id": "HI-7-01-03", "typ": "ovning", "titel": "Ordna tiden", "mal": ["HI-7-01.1"], "status": "utkast" },
+            { "id": "HI-7-01-04", "typ": "teori", "titel": "Orsak och konsekvens, kontinuitet och förändring", "mal": ["HI-7-01.1"], "status": "utkast" },
+            { "id": "HI-7-01-05", "typ": "ovning", "titel": "Varför hände det – och vad ledde det till?", "mal": ["HI-7-01.1"], "status": "utkast" },
+            { "id": "HI-7-01-06", "typ": "teori", "titel": "Källor: kvarlevor och berättelser", "mal": ["HI-7-01.2"], "status": "utkast" },
+            { "id": "HI-7-01-07", "typ": "ovning", "titel": "Vilken sorts källa?", "mal": ["HI-7-01.2"], "status": "utkast" },
+            { "id": "HI-7-01-08", "typ": "teori", "titel": "Källkritikens fyra frågor", "mal": ["HI-7-01.3"], "status": "utkast" },
+            { "id": "HI-7-01-09", "typ": "las", "titel": "Källövning: Vem tände eld på magasinet?", "mal": ["HI-7-01.3"], "status": "utkast" },
+            { "id": "HI-7-01-10", "typ": "ovning", "titel": "Granska källan", "mal": ["HI-7-01.3"], "status": "utkast" },
+            { "id": "HI-7-01-11", "typ": "teori", "titel": "Historiebruk: historia som används", "mal": ["HI-7-01.4"], "status": "utkast" },
+            { "id": "HI-7-01-12", "typ": "ovning", "titel": "Vem använder historien, och varför?", "mal": ["HI-7-01.4"], "status": "utkast" },
+            { "id": "HI-7-01-13", "typ": "sammanfattning", "titel": "Sammanfattning: historikerns verktyg", "mal": ["HI-7-01.1", "HI-7-01.2", "HI-7-01.3", "HI-7-01.4"], "status": "utkast" },
+            { "id": "HI-7-01-14", "typ": "diagnos", "titel": "Diagnos: historikerns verktyg", "mal": ["HI-7-01.1", "HI-7-01.2", "HI-7-01.3", "HI-7-01.4"], "status": "utkast" },
+            { "id": "HI-7-01-15", "typ": "repetition", "titel": "En gång till: källor och källkritik", "mal": ["HI-7-01.1", "HI-7-01.2", "HI-7-01.3", "HI-7-01.4"], "status": "utkast" },
+            { "id": "HI-7-01-16", "typ": "utmaning", "titel": "Arkivmysteriet", "mal": ["HI-7-01.1", "HI-7-01.2", "HI-7-01.3", "HI-7-01.4"], "status": "utkast" }
+          ]
+        },
+        {
+          "id": "HI-7-02",
+          "titel": "Högkulturer och antiken",
+          "termin": "ht",
+          "veckor": 3,
+          "laroplan": [
+            "HI.7-9.1.1",
+            "HI.7-9.1.6",
+            "HI.7-9.1.5"
+          ],
+          "forkunskaper": [
+            "HI-7-01"
+          ],
+          "mal": [
+            { "id": "HI-7-02.1", "text": "Jag kan förklara varför de första högkulturerna växte fram och vad de hade gemensamt." },
+            { "id": "HI-7-02.2", "text": "Jag kan jämföra högkulturer i olika delar av världen, till exempel i Afrika, Asien och Amerika." },
+            { "id": "HI-7-02.3", "text": "Jag kan beskriva antikens Grekland och Rom: styrelseskick, vardag och idéer." },
+            { "id": "HI-7-02.4", "text": "Jag kan resonera om vad antiken betyder för vår egen tid och hur den används i dag." }
+          ],
+          "missuppfattningar": [
+            "Högkulturer fanns bara runt Medelhavet.",
+            "Demokratin i Aten fungerade som vår.",
+            "Romarriket gick under vid ett enda tillfälle.",
+            "Människor förr var mindre intelligenta än vi."
+          ],
+          "blad": [
+            { "id": "HI-7-02-01", "typ": "teori", "titel": "Från by till stad: varför uppstod högkulturerna?", "mal": ["HI-7-02.1"], "status": "utkast" },
+            { "id": "HI-7-02-02", "typ": "ovning", "titel": "Vad gör en högkultur?", "mal": ["HI-7-02.1"], "status": "utkast" },
+            { "id": "HI-7-02-03", "typ": "teori", "titel": "Mesopotamien och Egypten", "mal": ["HI-7-02.1", "HI-7-02.2"], "status": "utkast" },
+            { "id": "HI-7-02-04", "typ": "teori", "titel": "Indus, Kina, Mesoamerika och Afrika söder om Sahara", "mal": ["HI-7-02.2"], "status": "utkast" },
+            { "id": "HI-7-02-05", "typ": "ovning", "titel": "Jämför högkulturer", "mal": ["HI-7-02.2"], "status": "utkast" },
+            { "id": "HI-7-02-06", "typ": "teori", "titel": "Aten och Sparta: två sätt att styra", "mal": ["HI-7-02.3"], "status": "utkast" },
+            { "id": "HI-7-02-07", "typ": "teori", "titel": "Romarriket: från republik till kejsardöme", "mal": ["HI-7-02.3"], "status": "utkast" },
+            { "id": "HI-7-02-08", "typ": "teori", "titel": "Slav, kvinna, medborgare: vardag i antiken", "mal": ["HI-7-02.3"], "status": "utkast" },
+            { "id": "HI-7-02-09", "typ": "ovning", "titel": "Antikens samhällen", "mal": ["HI-7-02.3"], "status": "utkast" },
+            { "id": "HI-7-02-10", "typ": "las", "titel": "Källövning: en lagtext, en inskrift och en historieskrivare", "mal": ["HI-7-02.3"], "status": "utkast" },
+            { "id": "HI-7-02-11", "typ": "teori", "titel": "Arvet från antiken – och hur det används", "mal": ["HI-7-02.4"], "status": "utkast" },
+            { "id": "HI-7-02-12", "typ": "ovning", "titel": "Antiken omkring dig", "mal": ["HI-7-02.4"], "status": "utkast" },
+            { "id": "HI-7-02-13", "typ": "skriv", "titel": "Var Aten en demokrati? Resonera på E-, C- och A-nivå", "mal": ["HI-7-02.3", "HI-7-02.4"], "status": "utkast" },
+            { "id": "HI-7-02-14", "typ": "sammanfattning", "titel": "Sammanfattning: högkulturer och antiken", "mal": ["HI-7-02.1", "HI-7-02.2", "HI-7-02.3", "HI-7-02.4"], "status": "utkast" },
+            { "id": "HI-7-02-15", "typ": "diagnos", "titel": "Diagnos: högkulturer och antiken", "mal": ["HI-7-02.1", "HI-7-02.2", "HI-7-02.3", "HI-7-02.4"], "status": "utkast" },
+            { "id": "HI-7-02-16", "typ": "repetition", "titel": "En gång till: högkulturer och antiken", "mal": ["HI-7-02.1", "HI-7-02.2", "HI-7-02.3", "HI-7-02.4"], "status": "utkast" },
+            { "id": "HI-7-02-17", "typ": "utmaning", "titel": "Varför föll Västrom? Fyra förklaringar", "mal": ["HI-7-02.1", "HI-7-02.2", "HI-7-02.3", "HI-7-02.4"], "status": "utkast" }
+          ]
+        },
+        {
+          "id": "HI-7-03",
+          "titel": "Upptäcktsresor, kolonier och slavhandel",
+          "termin": "vt",
+          "veckor": 2,
+          "laroplan": [
+            "HI.7-9.1.2",
+            "HI.7-9.1.5"
+          ],
+          "forkunskaper": [
+            "HI-7-01"
+          ],
+          "mal": [
+            { "id": "HI-7-03.1", "text": "Jag kan förklara varför européer gav sig ut på världshaven på 1400- och 1500-talen." },
+            { "id": "HI-7-03.2", "text": "Jag kan beskriva kolonisationens konsekvenser för människor och kulturer i Amerika, Afrika och Asien." },
+            { "id": "HI-7-03.3", "text": "Jag kan förklara hur triangelhandeln och den transatlantiska slavhandeln fungerade och vilka som tjänade på den." },
+            { "id": "HI-7-03.4", "text": "Jag kan resonera om hur handeln band ihop världen och vilka spår den har lämnat." }
+          ],
+          "missuppfattningar": [
+            "Columbus upptäckte en tom kontinent.",
+            "Ursprungsbefolkningen i Amerika dog främst i strid.",
+            "Slaveri var något som bara fanns i Amerika.",
+            "Sverige hade inget med kolonier och slavhandel att göra."
+          ],
+          "blad": [
+            { "id": "HI-7-03-01", "typ": "teori", "titel": "Varför seglade de?", "mal": ["HI-7-03.1"], "status": "utkast" },
+            { "id": "HI-7-03-02", "typ": "ovning", "titel": "Drivkrafter och ny teknik", "mal": ["HI-7-03.1"], "status": "utkast" },
+            { "id": "HI-7-03-03", "typ": "teori", "titel": "Mötet som förändrade två världar", "mal": ["HI-7-03.2"], "status": "utkast" },
+            { "id": "HI-7-03-04", "typ": "teori", "titel": "Det stora utbytet: grödor, djur och sjukdomar", "mal": ["HI-7-03.2", "HI-7-03.4"], "status": "utkast" },
+            { "id": "HI-7-03-05", "typ": "ovning", "titel": "Konsekvenser för olika grupper", "mal": ["HI-7-03.2"], "status": "utkast" },
+            { "id": "HI-7-03-06", "typ": "teori", "titel": "Triangelhandeln", "mal": ["HI-7-03.3"], "status": "utkast" },
+            { "id": "HI-7-03-07", "typ": "teori", "titel": "Människor som handelsvara – och deras motstånd", "mal": ["HI-7-03.3"], "status": "utkast" },
+            { "id": "HI-7-03-08", "typ": "ovning", "titel": "Triangelhandeln på kartan", "mal": ["HI-7-03.3"], "status": "utkast" },
+            { "id": "HI-7-03-09", "typ": "las", "titel": "Källövning: Olaudah Equianos berättelse från 1789", "mal": ["HI-7-03.3"], "status": "utkast" },
+            { "id": "HI-7-03-10", "typ": "teori", "titel": "Världen binds ihop: handelskompanier och Sveriges del", "mal": ["HI-7-03.4"], "status": "utkast" },
+            { "id": "HI-7-03-11", "typ": "skriv", "titel": "Vem vann och vem förlorade? Resonera på E-, C- och A-nivå", "mal": ["HI-7-03.2", "HI-7-03.3", "HI-7-03.4"], "status": "utkast" },
+            { "id": "HI-7-03-12", "typ": "sammanfattning", "titel": "Sammanfattning: kolonisation och slavhandel", "mal": ["HI-7-03.1", "HI-7-03.2", "HI-7-03.3", "HI-7-03.4"], "status": "utkast" },
+            { "id": "HI-7-03-13", "typ": "diagnos", "titel": "Diagnos: kolonisation och slavhandel", "mal": ["HI-7-03.1", "HI-7-03.2", "HI-7-03.3", "HI-7-03.4"], "status": "utkast" },
+            { "id": "HI-7-03-14", "typ": "repetition", "titel": "En gång till: kolonier och triangelhandel", "mal": ["HI-7-03.1", "HI-7-03.2", "HI-7-03.3", "HI-7-03.4"], "status": "utkast" },
+            { "id": "HI-7-03-15", "typ": "utmaning", "titel": "Sockerbiten: följ en vara bakåt i tiden", "mal": ["HI-7-03.1", "HI-7-03.2", "HI-7-03.3", "HI-7-03.4"], "status": "utkast" }
+          ]
+        },
+        {
+          "id": "HI-7-04",
+          "titel": "Revolutionernas tid: upplysningen, Amerika och Frankrike",
+          "termin": "vt",
+          "veckor": 3,
+          "laroplan": [
+            "HI.7-9.1.4",
+            "HI.7-9.1.5",
+            "HI.7-9.1.6"
+          ],
+          "forkunskaper": [
+            "HI-7-03"
+          ],
+          "mal": [
+            { "id": "HI-7-04.1", "text": "Jag kan förklara upplysningens idéer och varför de hotade kungar och kyrka." },
+            { "id": "HI-7-04.2", "text": "Jag kan beskriva orsaker till och följder av den amerikanska revolutionen." },
+            { "id": "HI-7-04.3", "text": "Jag kan förklara franska revolutionens orsaker, förlopp och konsekvenser." },
+            { "id": "HI-7-04.4", "text": "Jag kan resonera om vilka som fick del av de nya rättigheterna och vilka som lämnades utanför." }
+          ],
+          "missuppfattningar": [
+            "En revolution har en enda orsak.",
+            "Franska revolutionen gav alla frihet och jämlikhet.",
+            "Revolutionen var över när Bastiljen hade stormats.",
+            "Upplysningen var en händelse ett visst år."
+          ],
+          "blad": [
+            { "id": "HI-7-04-01", "typ": "teori", "titel": "Upplysningen: våga tänka själv", "mal": ["HI-7-04.1"], "status": "utkast" },
+            { "id": "HI-7-04-02", "typ": "ovning", "titel": "Idéer som hotade makten", "mal": ["HI-7-04.1"], "status": "utkast" },
+            { "id": "HI-7-04-03", "typ": "teori", "titel": "Tretton kolonier gör uppror", "mal": ["HI-7-04.2"], "status": "utkast" },
+            { "id": "HI-7-04-04", "typ": "las", "titel": "Källövning: självständighetsförklaringen 1776", "mal": ["HI-7-04.2", "HI-7-04.4"], "status": "utkast" },
+            { "id": "HI-7-04-05", "typ": "teori", "titel": "Frankrike 1789: tre stånd och en tom statskassa", "mal": ["HI-7-04.3"], "status": "utkast" },
+            { "id": "HI-7-04-06", "typ": "teori", "titel": "Från Bastiljen till skräckväldet", "mal": ["HI-7-04.3"], "status": "utkast" },
+            { "id": "HI-7-04-07", "typ": "teori", "titel": "Napoleon och arvet efter revolutionen", "mal": ["HI-7-04.3"], "status": "utkast" },
+            { "id": "HI-7-04-08", "typ": "ovning", "titel": "Orsaker på lång och kort sikt", "mal": ["HI-7-04.3"], "status": "utkast" },
+            { "id": "HI-7-04-09", "typ": "las", "titel": "Källövning: rättighetsförklaringen 1789 och Olympe de Gouges 1791", "mal": ["HI-7-04.4"], "status": "utkast" },
+            { "id": "HI-7-04-10", "typ": "ovning", "titel": "Frihet – för vem?", "mal": ["HI-7-04.4"], "status": "utkast" },
+            { "id": "HI-7-04-11", "typ": "teori", "titel": "Ringar på vattnet: Haiti 1791 och Sverige 1809", "mal": ["HI-7-04.2", "HI-7-04.3", "HI-7-04.4"], "status": "utkast" },
+            { "id": "HI-7-04-12", "typ": "skriv", "titel": "Varför blev det revolution? En orsaksanalys på E-, C- och A-nivå", "mal": ["HI-7-04.3"], "status": "utkast" },
+            { "id": "HI-7-04-13", "typ": "sammanfattning", "titel": "Sammanfattning: revolutionerna", "mal": ["HI-7-04.1", "HI-7-04.2", "HI-7-04.3", "HI-7-04.4"], "status": "utkast" },
+            { "id": "HI-7-04-14", "typ": "diagnos", "titel": "Diagnos: revolutionerna", "mal": ["HI-7-04.1", "HI-7-04.2", "HI-7-04.3", "HI-7-04.4"], "status": "utkast" },
+            { "id": "HI-7-04-15", "typ": "repetition", "titel": "En gång till: upplysning och revolution", "mal": ["HI-7-04.1", "HI-7-04.2", "HI-7-04.3", "HI-7-04.4"], "status": "utkast" },
+            { "id": "HI-7-04-16", "typ": "utmaning", "titel": "Rättegången mot Ludvig XVI", "mal": ["HI-7-04.1", "HI-7-04.2", "HI-7-04.3", "HI-7-04.4"], "status": "utkast" }
+          ]
+        }
+      ]
+    },
+    {
+      "ak": "8",
+      "oversikt": "Året handlar om 1800-talet och det tidiga 1900-talet: fabriker och städer, nya idéer om hur samhället ska styras, kapplöpningen om kolonier, första världskriget och diktaturernas framväxt – och Sveriges egen väg till demokrati.",
+      "milstolpar": [
+        "Efter åk 8 kan eleven förklara industrialiseringens orsaker och resonera om dess konsekvenser för människor och miljö.",
+        "Efter åk 8 kan eleven beskriva de klassiska ideologierna, nationalismen och imperialismen och hur de förändrade världen.",
+        "Efter åk 8 kan eleven förklara första världskrigets orsaker och följder och hur diktaturer växte fram under mellankrigstiden.",
+        "Efter åk 8 kan eleven redogöra för folkrörelserna, rösträttskampen och partiernas framväxt i Sverige.",
+        "Efter åk 8 kan eleven jämföra två källor om samma händelse och resonera om deras trovärdighet och relevans."
+      ],
+      "enheter": [
+        {
+          "id": "HI-8-01",
+          "titel": "Industrialiseringen förändrar allt",
+          "termin": "ht",
+          "veckor": 3,
+          "laroplan": [
+            "HI.7-9.1.3",
+            "HI.7-9.1.4",
+            "HI.7-9.1.5"
+          ],
+          "forkunskaper": [
+            "HI-7-04"
+          ],
+          "mal": [
+            { "id": "HI-8-01.1", "text": "Jag kan förklara varför industrialiseringen började i Storbritannien." },
+            { "id": "HI-8-01.2", "text": "Jag kan beskriva hur arbete, städer och vardag förändrades för olika grupper." },
+            { "id": "HI-8-01.3", "text": "Jag kan beskriva hur Sverige industrialiserades och varför många utvandrade." },
+            { "id": "HI-8-01.4", "text": "Jag kan resonera om industrialiseringens konsekvenser för människor och miljö på kort och lång sikt." }
+          ],
+          "missuppfattningar": [
+            "Industrialiseringen berodde på en enda uppfinning: ångmaskinen.",
+            "Alla fick det sämre – eller alla fick det bättre.",
+            "Barnarbete började med fabrikerna.",
+            "Sverige industrialiserades samtidigt som Storbritannien."
+          ],
+          "blad": [
+            { "id": "HI-8-01-01", "typ": "teori", "titel": "Varför just Storbritannien?", "mal": ["HI-8-01.1"], "status": "utkast" },
+            { "id": "HI-8-01-02", "typ": "ovning", "titel": "Orsakskedjan", "mal": ["HI-8-01.1"], "status": "utkast" },
+            { "id": "HI-8-01-03", "typ": "teori", "titel": "Ångan, spinnmaskinen och fabriken", "mal": ["HI-8-01.1", "HI-8-01.2"], "status": "utkast" },
+            { "id": "HI-8-01-04", "typ": "teori", "titel": "Livet i fabriksstaden", "mal": ["HI-8-01.2"], "status": "utkast" },
+            { "id": "HI-8-01-05", "typ": "las", "titel": "Källövning: barnarbetare inför parlamentets utredning 1832", "mal": ["HI-8-01.2"], "status": "utkast" },
+            { "id": "HI-8-01-06", "typ": "ovning", "titel": "Vinnare och förlorare", "mal": ["HI-8-01.2"], "status": "utkast" },
+            { "id": "HI-8-01-07", "typ": "teori", "titel": "Nya klasser: arbetare och borgare", "mal": ["HI-8-01.2"], "status": "utkast" },
+            { "id": "HI-8-01-08", "typ": "teori", "titel": "Sverige: skiften, sågverk och järnvägar", "mal": ["HI-8-01.3"], "status": "utkast" },
+            { "id": "HI-8-01-09", "typ": "teori", "titel": "Utvandringen till Amerika", "mal": ["HI-8-01.3"], "status": "utkast" },
+            { "id": "HI-8-01-10", "typ": "ovning", "titel": "Sverige förändras", "mal": ["HI-8-01.3"], "status": "utkast" },
+            { "id": "HI-8-01-11", "typ": "teori", "titel": "Rök, kol och klimat: följderna för miljön", "mal": ["HI-8-01.4"], "status": "utkast" },
+            { "id": "HI-8-01-12", "typ": "skriv", "titel": "Blev livet bättre? Resonera om konsekvenser på E-, C- och A-nivå", "mal": ["HI-8-01.2", "HI-8-01.4"], "status": "utkast" },
+            { "id": "HI-8-01-13", "typ": "sammanfattning", "titel": "Sammanfattning: industrialiseringen", "mal": ["HI-8-01.1", "HI-8-01.2", "HI-8-01.3", "HI-8-01.4"], "status": "utkast" },
+            { "id": "HI-8-01-14", "typ": "diagnos", "titel": "Diagnos: industrialiseringen", "mal": ["HI-8-01.1", "HI-8-01.2", "HI-8-01.3", "HI-8-01.4"], "status": "utkast" },
+            { "id": "HI-8-01-15", "typ": "repetition", "titel": "En gång till: industrialiseringens orsaker och följder", "mal": ["HI-8-01.1", "HI-8-01.2", "HI-8-01.3", "HI-8-01.4"], "status": "utkast" },
+            { "id": "HI-8-01-16", "typ": "utmaning", "titel": "Brev från två världar: torpet och fabriken", "mal": ["HI-8-01.1", "HI-8-01.2", "HI-8-01.3", "HI-8-01.4"], "status": "utkast" }
+          ]
+        },
+        {
+          "id": "HI-8-02",
+          "titel": "Ideologier, nationalism och imperialism",
+          "termin": "ht",
+          "veckor": 2,
+          "laroplan": [
+            "HI.7-9.1.4",
+            "HI.7-9.2.1",
+            "HI.7-9.2.4",
+            "HI.7-9.1.6"
+          ],
+          "forkunskaper": [
+            "HI-8-01"
+          ],
+          "mal": [
+            { "id": "HI-8-02.1", "text": "Jag kan beskriva liberalismens, konservatismens och socialismens svar på 1800-talets samhällsfrågor." },
+            { "id": "HI-8-02.2", "text": "Jag kan förklara vad nationalism är och hur den både enade och splittrade Europa." },
+            { "id": "HI-8-02.3", "text": "Jag kan förklara imperialismens drivkrafter och dess konsekvenser för de koloniserade." },
+            { "id": "HI-8-02.4", "text": "Jag kan analysera hur historia och bilder användes för att stärka nationer och legitimera makt." }
+          ],
+          "missuppfattningar": [
+            "Nationer har alltid funnits.",
+            "Imperialismen var ett sätt att hjälpa andra folk.",
+            "Ideologierna betyder samma sak i dag som på 1800-talet.",
+            "Afrika saknade stater före kolonisationen."
+          ],
+          "blad": [
+            { "id": "HI-8-02-01", "typ": "teori", "titel": "Tre svar på en ny tid: liberalism, konservatism, socialism", "mal": ["HI-8-02.1"], "status": "utkast" },
+            { "id": "HI-8-02-02", "typ": "ovning", "titel": "Vem skulle ha sagt det?", "mal": ["HI-8-02.1"], "status": "utkast" },
+            { "id": "HI-8-02-03", "typ": "teori", "titel": "Nationalism: vi och de", "mal": ["HI-8-02.2"], "status": "utkast" },
+            { "id": "HI-8-02-04", "typ": "teori", "titel": "Tyskland och Italien enas", "mal": ["HI-8-02.2"], "status": "utkast" },
+            { "id": "HI-8-02-05", "typ": "ovning", "titel": "Nationalismens två ansikten", "mal": ["HI-8-02.2"], "status": "utkast" },
+            { "id": "HI-8-02-06", "typ": "teori", "titel": "Kapplöpningen om Afrika", "mal": ["HI-8-02.3"], "status": "utkast" },
+            { "id": "HI-8-02-07", "typ": "teori", "titel": "Kongo, Indien och Kina: tre exempel", "mal": ["HI-8-02.3"], "status": "utkast" },
+            { "id": "HI-8-02-08", "typ": "ovning", "titel": "Drivkrafter och konsekvenser", "mal": ["HI-8-02.3"], "status": "utkast" },
+            { "id": "HI-8-02-09", "typ": "las", "titel": "Källövning: en dikt om imperiet och ett svar", "mal": ["HI-8-02.4"], "status": "utkast" },
+            { "id": "HI-8-02-10", "typ": "teori", "titel": "Historiebruk: så byggde man en nation", "mal": ["HI-8-02.4"], "status": "utkast" },
+            { "id": "HI-8-02-11", "typ": "ovning", "titel": "Historia som verktyg för makten", "mal": ["HI-8-02.4"], "status": "utkast" },
+            { "id": "HI-8-02-12", "typ": "skriv", "titel": "Imperialismens följder – då och nu, på E-, C- och A-nivå", "mal": ["HI-8-02.3"], "status": "utkast" },
+            { "id": "HI-8-02-13", "typ": "sammanfattning", "titel": "Sammanfattning: ideologier och imperialism", "mal": ["HI-8-02.1", "HI-8-02.2", "HI-8-02.3", "HI-8-02.4"], "status": "utkast" },
+            { "id": "HI-8-02-14", "typ": "diagnos", "titel": "Diagnos: ideologier och imperialism", "mal": ["HI-8-02.1", "HI-8-02.2", "HI-8-02.3", "HI-8-02.4"], "status": "utkast" },
+            { "id": "HI-8-02-15", "typ": "repetition", "titel": "En gång till: ideologier och imperier", "mal": ["HI-8-02.1", "HI-8-02.2", "HI-8-02.3", "HI-8-02.4"], "status": "utkast" },
+            { "id": "HI-8-02-16", "typ": "utmaning", "titel": "Berlinkonferensen 1884: rita om en karta", "mal": ["HI-8-02.1", "HI-8-02.2", "HI-8-02.3", "HI-8-02.4"], "status": "utkast" }
+          ]
+        },
+        {
+          "id": "HI-8-03",
+          "titel": "Första världskriget och mellankrigstiden",
+          "termin": "vt",
+          "veckor": 3,
+          "laroplan": [
+            "HI.7-9.2.2",
+            "HI.7-9.2.1",
+            "HI.7-9.2.3"
+          ],
+          "forkunskaper": [
+            "HI-8-02"
+          ],
+          "mal": [
+            { "id": "HI-8-03.1", "text": "Jag kan förklara första världskrigets orsaker på lång och kort sikt." },
+            { "id": "HI-8-03.2", "text": "Jag kan beskriva kriget vid fronten och hemma och förklara varför det kallas ett totalt krig." },
+            { "id": "HI-8-03.3", "text": "Jag kan förklara fredens följder: nya stater, Versaillesfreden och de ryska revolutionerna." },
+            { "id": "HI-8-03.4", "text": "Jag kan förklara hur demokratier föll och diktaturer växte fram under mellankrigstiden." }
+          ],
+          "missuppfattningar": [
+            "Skotten i Sarajevo var orsaken till kriget.",
+            "Versaillesfreden ledde rakt och ofrånkomligt till Hitler.",
+            "Hitler tog makten genom en statskupp.",
+            "Kommunism, fascism och nazism är samma sak."
+          ],
+          "blad": [
+            { "id": "HI-8-03-01", "typ": "teori", "titel": "Europa 1914: en krutdurk", "mal": ["HI-8-03.1"], "status": "utkast" },
+            { "id": "HI-8-03-02", "typ": "teori", "titel": "Skotten i Sarajevo och dominobrickorna", "mal": ["HI-8-03.1"], "status": "utkast" },
+            { "id": "HI-8-03-03", "typ": "ovning", "titel": "Orsaker: långa, korta och utlösande", "mal": ["HI-8-03.1"], "status": "utkast" },
+            { "id": "HI-8-03-04", "typ": "teori", "titel": "Skyttegravarnas krig", "mal": ["HI-8-03.2"], "status": "utkast" },
+            { "id": "HI-8-03-05", "typ": "teori", "titel": "Hemmafronten och det totala kriget", "mal": ["HI-8-03.2"], "status": "utkast" },
+            { "id": "HI-8-03-06", "typ": "las", "titel": "Källövning: ett brev från fronten och en värvningsaffisch", "mal": ["HI-8-03.2"], "status": "utkast" },
+            { "id": "HI-8-03-07", "typ": "ovning", "titel": "Kriget i siffror och bilder", "mal": ["HI-8-03.2"], "status": "utkast" },
+            { "id": "HI-8-03-08", "typ": "teori", "titel": "Freden i Versailles och den nya kartan", "mal": ["HI-8-03.3"], "status": "utkast" },
+            { "id": "HI-8-03-09", "typ": "teori", "titel": "Ryssland 1917: två revolutioner", "mal": ["HI-8-03.3"], "status": "utkast" },
+            { "id": "HI-8-03-10", "typ": "ovning", "titel": "Fredens följder", "mal": ["HI-8-03.3"], "status": "utkast" },
+            { "id": "HI-8-03-11", "typ": "teori", "titel": "Demokratins kris: depression och missnöje", "mal": ["HI-8-03.4"], "status": "utkast" },
+            { "id": "HI-8-03-12", "typ": "teori", "titel": "Mussolini, Stalin och Hitler: tre diktaturer", "mal": ["HI-8-03.4"], "status": "utkast" },
+            { "id": "HI-8-03-13", "typ": "ovning", "titel": "Hur faller en demokrati?", "mal": ["HI-8-03.4"], "status": "utkast" },
+            { "id": "HI-8-03-14", "typ": "skriv", "titel": "Var kriget oundvikligt? En orsaksanalys på E-, C- och A-nivå", "mal": ["HI-8-03.1", "HI-8-03.3"], "status": "utkast" },
+            { "id": "HI-8-03-15", "typ": "sammanfattning", "titel": "Sammanfattning: första världskriget", "mal": ["HI-8-03.1", "HI-8-03.2", "HI-8-03.3", "HI-8-03.4"], "status": "utkast" },
+            { "id": "HI-8-03-16", "typ": "diagnos", "titel": "Diagnos: första världskriget", "mal": ["HI-8-03.1", "HI-8-03.2", "HI-8-03.3", "HI-8-03.4"], "status": "utkast" },
+            { "id": "HI-8-03-17", "typ": "repetition", "titel": "En gång till: orsaker, krig och fred", "mal": ["HI-8-03.1", "HI-8-03.2", "HI-8-03.3", "HI-8-03.4"], "status": "utkast" },
+            { "id": "HI-8-03-18", "typ": "utmaning", "titel": "Weimarrepubliken: välj väg 1932", "mal": ["HI-8-03.1", "HI-8-03.2", "HI-8-03.3", "HI-8-03.4"], "status": "utkast" }
+          ]
+        },
+        {
+          "id": "HI-8-04",
+          "titel": "Sverige blir en demokrati",
+          "termin": "vt",
+          "veckor": 2,
+          "laroplan": [
+            "HI.7-9.3.1",
+            "HI.7-9.3.4",
+            "HI.7-9.3.5"
+          ],
+          "forkunskaper": [
+            "HI-8-01"
+          ],
+          "mal": [
+            { "id": "HI-8-04.1", "text": "Jag kan beskriva hur folkrörelserna förändrade Sverige." },
+            { "id": "HI-8-04.2", "text": "Jag kan redogöra för kampen om rösträtten och de viktigaste stegen fram till 1921." },
+            { "id": "HI-8-04.3", "text": "Jag kan förklara hur de politiska partierna växte fram och vilka grupper de talade för." },
+            { "id": "HI-8-04.4", "text": "Jag kan resonera om vilka som fortfarande stod utanför och hur synen på kön och jämställdhet har förändrats." }
+          ],
+          "missuppfattningar": [
+            "Sverige har alltid varit en demokrati.",
+            "Kvinnor fick rösträtt genom ett beslut uppifrån, utan kamp.",
+            "Från 1921 fick alla vuxna rösta.",
+            "Demokratin kom utan konflikter i Sverige."
+          ],
+          "blad": [
+            { "id": "HI-8-04-01", "typ": "teori", "titel": "Fattigsverige vid sekelskiftet 1900", "mal": ["HI-8-04.1"], "status": "utkast" },
+            { "id": "HI-8-04-02", "typ": "teori", "titel": "Folkrörelserna: nykterhet, frikyrka och arbetarrörelse", "mal": ["HI-8-04.1"], "status": "utkast" },
+            { "id": "HI-8-04-03", "typ": "ovning", "titel": "Folkrörelserna som skola i demokrati", "mal": ["HI-8-04.1"], "status": "utkast" },
+            { "id": "HI-8-04-04", "typ": "teori", "titel": "Rösträttsstriden: från pengar till person", "mal": ["HI-8-04.2"], "status": "utkast" },
+            { "id": "HI-8-04-05", "typ": "teori", "titel": "Kvinnornas kamp för rösträtt", "mal": ["HI-8-04.2"], "status": "utkast" },
+            { "id": "HI-8-04-06", "typ": "las", "titel": "Källövning: namninsamlingen 1913–1914 och en rösträttsaffisch", "mal": ["HI-8-04.2"], "status": "utkast" },
+            { "id": "HI-8-04-07", "typ": "ovning", "titel": "Stegen mot allmän rösträtt", "mal": ["HI-8-04.2"], "status": "utkast" },
+            { "id": "HI-8-04-08", "typ": "teori", "titel": "Partierna föds", "mal": ["HI-8-04.3"], "status": "utkast" },
+            { "id": "HI-8-04-09", "typ": "teori", "titel": "Från Ådalen 1931 till Saltsjöbaden 1938", "mal": ["HI-8-04.3"], "status": "utkast" },
+            { "id": "HI-8-04-10", "typ": "ovning", "titel": "Vem talade för vem?", "mal": ["HI-8-04.3"], "status": "utkast" },
+            { "id": "HI-8-04-11", "typ": "teori", "titel": "Vilka stod utanför?", "mal": ["HI-8-04.4"], "status": "utkast" },
+            { "id": "HI-8-04-12", "typ": "ovning", "titel": "Kontinuitet och förändring: kön och makt", "mal": ["HI-8-04.4"], "status": "utkast" },
+            { "id": "HI-8-04-13", "typ": "skriv", "titel": "Varför blev Sverige en demokrati utan revolution? Resonera på E-, C- och A-nivå", "mal": ["HI-8-04.1", "HI-8-04.2"], "status": "utkast" },
+            { "id": "HI-8-04-14", "typ": "sammanfattning", "titel": "Sammanfattning: Sveriges demokratisering", "mal": ["HI-8-04.1", "HI-8-04.2", "HI-8-04.3", "HI-8-04.4"], "status": "utkast" },
+            { "id": "HI-8-04-15", "typ": "diagnos", "titel": "Diagnos: Sveriges demokratisering", "mal": ["HI-8-04.1", "HI-8-04.2", "HI-8-04.3", "HI-8-04.4"], "status": "utkast" },
+            { "id": "HI-8-04-16", "typ": "repetition", "titel": "En gång till: folkrörelser och rösträtt", "mal": ["HI-8-04.1", "HI-8-04.2", "HI-8-04.3", "HI-8-04.4"], "status": "utkast" },
+            { "id": "HI-8-04-17", "typ": "utmaning", "titel": "Valdagen 1921: sex röster, sex berättelser", "mal": ["HI-8-04.1", "HI-8-04.2", "HI-8-04.3", "HI-8-04.4"], "status": "utkast" }
+          ]
+        }
+      ]
+    },
+    {
+      "ak": "9",
+      "oversikt": "Året behandlar 1900-talets katastrofer och vägen till vår egen tid: andra världskriget, Förintelsen och andra folkmord, kalla kriget och världen efter 1989, välfärdssamhället – och de långa linjerna som binder ihop hela högstadiets historia.",
+      "milstolpar": [
+        "I slutet av åk 9 visar eleven kunskaper om händelser, aktörer och förändringsprocesser under olika tidsperioder och om historiska begrepp, och om särskilt centrala skeenden, däribland Förintelsen (bedöms i slutet av åk 9).",
+        "Eleven för resonemang om orsaker till och konsekvenser av samhällsförändringar och av människors levnadsvillkor och handlingar i förfluten tid (bedöms i slutet av åk 9).",
+        "Eleven för resonemang om kontinuitet och förändring utifrån några långa historiska linjer – levnadsvillkor, migration och makt (bedöms i slutet av åk 9).",
+        "Eleven ställer frågor till historiska källor och resonerar om vad de kan berätta och om deras relevans och trovärdighet (bedöms i slutet av åk 9).",
+        "Eleven resonerar om hur historia kan brukas i olika sammanhang och för olika syften (bedöms i slutet av åk 9)."
+      ],
+      "enheter": [
+        {
+          "id": "HI-9-01",
+          "titel": "Andra världskriget",
+          "termin": "ht",
+          "veckor": 2,
+          "laroplan": [
+            "HI.7-9.2.2",
+            "HI.7-9.2.3",
+            "HI.7-9.2.1"
+          ],
+          "forkunskaper": [
+            "HI-8-03"
+          ],
+          "mal": [
+            { "id": "HI-9-01.1", "text": "Jag kan förklara orsakerna till andra världskriget." },
+            { "id": "HI-9-01.2", "text": "Jag kan redogöra för krigets förlopp och vändpunkter i Europa och Asien." },
+            { "id": "HI-9-01.3", "text": "Jag kan beskriva hur kriget drabbade civila och ge exempel på motstånd mot ockupation och förtryck." },
+            { "id": "HI-9-01.4", "text": "Jag kan beskriva Sveriges och Nordens situation och resonera om den svenska neutraliteten." },
+            { "id": "HI-9-01.5", "text": "Jag kan förklara krigets konsekvenser: nya gränser, FN och två supermakter." }
+          ],
+          "missuppfattningar": [
+            "Andra världskriget var ett europeiskt krig.",
+            "Sverige var helt neutralt och opåverkat av kriget.",
+            "Eftergiftspolitiken mot Hitler var bara feghet.",
+            "Sovjetunionen stod hela tiden på de allierades sida."
+          ],
+          "blad": [
+            { "id": "HI-9-01-01", "typ": "teori", "titel": "Vägen till krig 1933–1939", "mal": ["HI-9-01.1"], "status": "utkast" },
+            { "id": "HI-9-01-02", "typ": "ovning", "titel": "Steg för steg mot krig", "mal": ["HI-9-01.1"], "status": "utkast" },
+            { "id": "HI-9-01-03", "typ": "teori", "titel": "Blixtkrig och Europas mörkaste år", "mal": ["HI-9-01.2"], "status": "utkast" },
+            { "id": "HI-9-01-04", "typ": "teori", "titel": "Vändpunkterna: Stalingrad, Midway och Normandie", "mal": ["HI-9-01.2"], "status": "utkast" },
+            { "id": "HI-9-01-05", "typ": "teori", "titel": "Kriget i Asien och atombomberna", "mal": ["HI-9-01.2"], "status": "utkast" },
+            { "id": "HI-9-01-06", "typ": "ovning", "titel": "Krigets förlopp på karta och tidslinje", "mal": ["HI-9-01.2"], "status": "utkast" },
+            { "id": "HI-9-01-07", "typ": "teori", "titel": "Civila i kriget: ockupation, bomber och motstånd", "mal": ["HI-9-01.3"], "status": "utkast" },
+            { "id": "HI-9-01-08", "typ": "las", "titel": "Källövning: en dagbok och en propagandaaffisch", "mal": ["HI-9-01.3"], "status": "utkast" },
+            { "id": "HI-9-01-09", "typ": "teori", "titel": "Sverige och Norden under kriget", "mal": ["HI-9-01.4"], "status": "utkast" },
+            { "id": "HI-9-01-10", "typ": "ovning", "titel": "Debattkort: Sveriges eftergifter", "mal": ["HI-9-01.4"], "status": "utkast" },
+            { "id": "HI-9-01-11", "typ": "teori", "titel": "Efter kriget: en ny världskarta", "mal": ["HI-9-01.5"], "status": "utkast" },
+            { "id": "HI-9-01-12", "typ": "ovning", "titel": "Krigets konsekvenser", "mal": ["HI-9-01.5"], "status": "utkast" },
+            { "id": "HI-9-01-13", "typ": "skriv", "titel": "Orsaker och konsekvenser i flera led, på E-, C- och A-nivå", "mal": ["HI-9-01.1", "HI-9-01.5"], "status": "utkast" },
+            { "id": "HI-9-01-14", "typ": "sammanfattning", "titel": "Sammanfattning: andra världskriget", "mal": ["HI-9-01.1", "HI-9-01.2", "HI-9-01.3", "HI-9-01.4", "HI-9-01.5"], "status": "utkast" },
+            { "id": "HI-9-01-15", "typ": "diagnos", "titel": "Diagnos: andra världskriget", "mal": ["HI-9-01.1", "HI-9-01.2", "HI-9-01.3", "HI-9-01.4", "HI-9-01.5"], "status": "utkast" },
+            { "id": "HI-9-01-16", "typ": "repetition", "titel": "En gång till: krigets orsaker, förlopp och följder", "mal": ["HI-9-01.1", "HI-9-01.2", "HI-9-01.3", "HI-9-01.4", "HI-9-01.5"], "status": "utkast" },
+            { "id": "HI-9-01-17", "typ": "utmaning", "titel": "Tänk om? Tre vägval som kunde ha ändrat kriget", "mal": ["HI-9-01.1", "HI-9-01.2", "HI-9-01.3", "HI-9-01.4", "HI-9-01.5"], "status": "utkast" }
+          ]
+        },
+        {
+          "id": "HI-9-02",
+          "titel": "Förintelsen, Gulag och andra folkmord",
+          "termin": "ht",
+          "veckor": 3,
+          "laroplan": [
+            "HI.7-9.2.2",
+            "HI.7-9.2.3",
+            "HI.7-9.2.4"
+          ],
+          "forkunskaper": [
+            "HI-9-01"
+          ],
+          "mal": [
+            { "id": "HI-9-02.1", "text": "Jag kan beskriva hur förföljelsen av judar, romer och andra grupper trappades upp steg för steg." },
+            { "id": "HI-9-02.2", "text": "Jag kan redogöra för Förintelsen: getton, massakrer och förintelseläger, och vilka som drabbades." },
+            { "id": "HI-9-02.3", "text": "Jag kan resonera om förövare, åskådare, hjälpare och motstånd." },
+            { "id": "HI-9-02.4", "text": "Jag kan beskriva Gulag och andra folkmord och förklara vad begreppet folkmord betyder." },
+            { "id": "HI-9-02.5", "text": "Jag kan granska källor om Förintelsen och resonera om förnekelse, minne och historiebruk." }
+          ],
+          "missuppfattningar": [
+            "Förintelsen började med gaskamrarna.",
+            "Bara Hitler och SS var ansvariga.",
+            "Ingen visste något.",
+            "Offren gjorde inget motstånd.",
+            "Folkmord hör till det förflutna."
+          ],
+          "blad": [
+            { "id": "HI-9-02-01", "typ": "teori", "titel": "Antisemitismens långa historia", "mal": ["HI-9-02.1"], "status": "utkast" },
+            { "id": "HI-9-02-02", "typ": "teori", "titel": "Steg för steg: 1933–1939", "mal": ["HI-9-02.1"], "status": "utkast" },
+            { "id": "HI-9-02-03", "typ": "ovning", "titel": "Från ord till lagar till våld", "mal": ["HI-9-02.1"], "status": "utkast" },
+            { "id": "HI-9-02-04", "typ": "teori", "titel": "Getton och massakrer", "mal": ["HI-9-02.2"], "status": "utkast" },
+            { "id": "HI-9-02-05", "typ": "teori", "titel": "Förintelselägren", "mal": ["HI-9-02.2"], "status": "utkast" },
+            { "id": "HI-9-02-06", "typ": "teori", "titel": "Romer, personer med funktionsnedsättning och andra förföljda", "mal": ["HI-9-02.2"], "status": "utkast" },
+            { "id": "HI-9-02-07", "typ": "ovning", "titel": "Förintelsens tidslinje och geografi", "mal": ["HI-9-02.2"], "status": "utkast" },
+            { "id": "HI-9-02-08", "typ": "las", "titel": "Källövning: vittnesmål, dokument och fotografi", "mal": ["HI-9-02.5"], "status": "utkast" },
+            { "id": "HI-9-02-09", "typ": "teori", "titel": "Förövare, åskådare och hjälpare", "mal": ["HI-9-02.3"], "status": "utkast" },
+            { "id": "HI-9-02-10", "typ": "teori", "titel": "Motstånd och räddningsaktioner", "mal": ["HI-9-02.3"], "status": "utkast" },
+            { "id": "HI-9-02-11", "typ": "ovning", "titel": "Val i en omöjlig tid", "mal": ["HI-9-02.3"], "status": "utkast" },
+            { "id": "HI-9-02-12", "typ": "teori", "titel": "Gulag: Sovjetunionens lägersystem", "mal": ["HI-9-02.4"], "status": "utkast" },
+            { "id": "HI-9-02-13", "typ": "teori", "titel": "Folkmord före och efter: från 1915 till Srebrenica", "mal": ["HI-9-02.4"], "status": "utkast" },
+            { "id": "HI-9-02-14", "typ": "ovning", "titel": "Vad är ett folkmord?", "mal": ["HI-9-02.4"], "status": "utkast" },
+            { "id": "HI-9-02-15", "typ": "teori", "titel": "Minne, förnekelse och historiebruk", "mal": ["HI-9-02.5"], "status": "utkast" },
+            { "id": "HI-9-02-16", "typ": "ovning", "titel": "Granska påståenden om Förintelsen", "mal": ["HI-9-02.5"], "status": "utkast" },
+            { "id": "HI-9-02-17", "typ": "skriv", "titel": "Hur kunde det hända? Resonera på E-, C- och A-nivå", "mal": ["HI-9-02.1", "HI-9-02.3"], "status": "utkast" },
+            { "id": "HI-9-02-18", "typ": "sammanfattning", "titel": "Sammanfattning: Förintelsen och folkmord", "mal": ["HI-9-02.1", "HI-9-02.2", "HI-9-02.3", "HI-9-02.4", "HI-9-02.5"], "status": "utkast" },
+            { "id": "HI-9-02-19", "typ": "diagnos", "titel": "Diagnos: Förintelsen och folkmord", "mal": ["HI-9-02.1", "HI-9-02.2", "HI-9-02.3", "HI-9-02.4", "HI-9-02.5"], "status": "utkast" },
+            { "id": "HI-9-02-20", "typ": "repetition", "titel": "En gång till: Förintelsens steg och begrepp", "mal": ["HI-9-02.1", "HI-9-02.2", "HI-9-02.3", "HI-9-02.4", "HI-9-02.5"], "status": "utkast" },
+            { "id": "HI-9-02-21", "typ": "utmaning", "titel": "Minnesplatsen: hur ska vi minnas?", "mal": ["HI-9-02.1", "HI-9-02.2", "HI-9-02.3", "HI-9-02.4", "HI-9-02.5"], "status": "utkast" }
+          ]
+        },
+        {
+          "id": "HI-9-03",
+          "titel": "Kalla kriget och världen efter 1989",
+          "termin": "vt",
+          "veckor": 3,
+          "laroplan": [
+            "HI.7-9.3.2",
+            "HI.7-9.3.4",
+            "HI.7-9.3.5"
+          ],
+          "forkunskaper": [
+            "HI-9-01"
+          ],
+          "mal": [
+            { "id": "HI-9-03.1", "text": "Jag kan förklara varför världen delades i två block efter 1945." },
+            { "id": "HI-9-03.2", "text": "Jag kan beskriva några av kalla krigets konflikter och förklara terrorbalansen." },
+            { "id": "HI-9-03.3", "text": "Jag kan förklara varför östblocket och Sovjetunionen föll 1989–1991." },
+            { "id": "HI-9-03.4", "text": "Jag kan beskriva nya maktförhållanden och utmaningar i världen efter kalla kriget." },
+            { "id": "HI-9-03.5", "text": "Jag kan granska källor och propaganda från båda sidor." }
+          ],
+          "missuppfattningar": [
+            "Kalla kriget var ett krig utan strider och döda.",
+            "Berlinmuren byggdes direkt efter krigsslutet 1945.",
+            "Östblocket föll för att väst vann ett krig.",
+            "Efter 1991 blev världen fredlig."
+          ],
+          "blad": [
+            { "id": "HI-9-03-01", "typ": "teori", "titel": "Två supermakter, två system", "mal": ["HI-9-03.1"], "status": "utkast" },
+            { "id": "HI-9-03-02", "typ": "teori", "titel": "Järnridån och det delade Tyskland", "mal": ["HI-9-03.1"], "status": "utkast" },
+            { "id": "HI-9-03-03", "typ": "ovning", "titel": "Öst och väst", "mal": ["HI-9-03.1"], "status": "utkast" },
+            { "id": "HI-9-03-04", "typ": "teori", "titel": "Terrorbalansen och Kubakrisen", "mal": ["HI-9-03.2"], "status": "utkast" },
+            { "id": "HI-9-03-05", "typ": "teori", "titel": "Krig genom ombud: Korea, Vietnam och Afghanistan", "mal": ["HI-9-03.2"], "status": "utkast" },
+            { "id": "HI-9-03-06", "typ": "teori", "titel": "Avkoloniseringen: nya stater i Asien och Afrika", "mal": ["HI-9-03.2"], "status": "utkast" },
+            { "id": "HI-9-03-07", "typ": "ovning", "titel": "Kalla krigets konflikter på kartan", "mal": ["HI-9-03.2"], "status": "utkast" },
+            { "id": "HI-9-03-08", "typ": "las", "titel": "Källövning: två tal och två affischer", "mal": ["HI-9-03.5"], "status": "utkast" },
+            { "id": "HI-9-03-09", "typ": "teori", "titel": "Året 1989: muren faller", "mal": ["HI-9-03.3"], "status": "utkast" },
+            { "id": "HI-9-03-10", "typ": "teori", "titel": "Sovjetunionen upplöses", "mal": ["HI-9-03.3"], "status": "utkast" },
+            { "id": "HI-9-03-11", "typ": "ovning", "titel": "Varför föll östblocket?", "mal": ["HI-9-03.3"], "status": "utkast" },
+            { "id": "HI-9-03-12", "typ": "teori", "titel": "Efter 1991: Jugoslavien, ett större EU och den 11 september", "mal": ["HI-9-03.4"], "status": "utkast" },
+            { "id": "HI-9-03-13", "typ": "teori", "titel": "Nya stormakter och gamla konflikter", "mal": ["HI-9-03.4"], "status": "utkast" },
+            { "id": "HI-9-03-14", "typ": "ovning", "titel": "Linjer från kalla kriget till i dag", "mal": ["HI-9-03.4"], "status": "utkast" },
+            { "id": "HI-9-03-15", "typ": "skriv", "titel": "Historiebruk: hur används kalla kriget i dag? På E-, C- och A-nivå", "mal": ["HI-9-03.4", "HI-9-03.5"], "status": "utkast" },
+            { "id": "HI-9-03-16", "typ": "sammanfattning", "titel": "Sammanfattning: kalla kriget", "mal": ["HI-9-03.1", "HI-9-03.2", "HI-9-03.3", "HI-9-03.4", "HI-9-03.5"], "status": "utkast" },
+            { "id": "HI-9-03-17", "typ": "diagnos", "titel": "Diagnos: kalla kriget", "mal": ["HI-9-03.1", "HI-9-03.2", "HI-9-03.3", "HI-9-03.4", "HI-9-03.5"], "status": "utkast" },
+            { "id": "HI-9-03-18", "typ": "repetition", "titel": "En gång till: blocken, konflikterna och murens fall", "mal": ["HI-9-03.1", "HI-9-03.2", "HI-9-03.3", "HI-9-03.4", "HI-9-03.5"], "status": "utkast" },
+            { "id": "HI-9-03-19", "typ": "utmaning", "titel": "Tretton dagar i oktober: du är rådgivare", "mal": ["HI-9-03.1", "HI-9-03.2", "HI-9-03.3", "HI-9-03.4", "HI-9-03.5"], "status": "utkast" }
+          ]
+        },
+        {
+          "id": "HI-9-04",
+          "titel": "Folkhemmet och de långa linjerna",
+          "termin": "vt",
+          "veckor": 2,
+          "laroplan": [
+            "HI.7-9.3.1",
+            "HI.7-9.3.3",
+            "HI.7-9.3.5",
+            "HI.7-9.3.4"
+          ],
+          "forkunskaper": [
+            "HI-8-04"
+          ],
+          "mal": [
+            { "id": "HI-9-04.1", "text": "Jag kan beskriva hur välfärdssamhället växte fram i Sverige under 1900-talet." },
+            { "id": "HI-9-04.2", "text": "Jag kan resonera om kontinuitet och förändring i synen på kön, jämställdhet och sexualitet." },
+            { "id": "HI-9-04.3", "text": "Jag kan följa långa linjer om levnadsvillkor, migration och makt från 1800-talet till i dag." },
+            { "id": "HI-9-04.4", "text": "Jag kan analysera hur historia används för att kritisera nutiden och påverka bilden av framtiden." }
+          ],
+          "missuppfattningar": [
+            "Välfärden kom av sig själv när landet blev rikt.",
+            "Folkhemmet var lika bra för alla.",
+            "Utvecklingen går alltid framåt.",
+            "Sverige har alltid varit ett invandringsland – eller aldrig varit det."
+          ],
+          "blad": [
+            { "id": "HI-9-04-01", "typ": "teori", "titel": "Folkhemmet: en idé blir politik", "mal": ["HI-9-04.1"], "status": "utkast" },
+            { "id": "HI-9-04-02", "typ": "teori", "titel": "Rekordåren och reformerna", "mal": ["HI-9-04.1"], "status": "utkast" },
+            { "id": "HI-9-04-03", "typ": "teori", "titel": "Folkhemmets skuggsidor", "mal": ["HI-9-04.1"], "status": "utkast" },
+            { "id": "HI-9-04-04", "typ": "ovning", "titel": "Välfärdens framväxt", "mal": ["HI-9-04.1"], "status": "utkast" },
+            { "id": "HI-9-04-05", "typ": "teori", "titel": "Kön, jämställdhet och sexualitet: hundra år av förändring", "mal": ["HI-9-04.2"], "status": "utkast" },
+            { "id": "HI-9-04-06", "typ": "ovning", "titel": "Kontinuitet eller förändring?", "mal": ["HI-9-04.2"], "status": "utkast" },
+            { "id": "HI-9-04-07", "typ": "teori", "titel": "Lång linje: levnadsvillkor", "mal": ["HI-9-04.3"], "status": "utkast" },
+            { "id": "HI-9-04-08", "typ": "teori", "titel": "Lång linje: migration, från utvandring till invandring", "mal": ["HI-9-04.3"], "status": "utkast" },
+            { "id": "HI-9-04-09", "typ": "teori", "titel": "Lång linje: makt – vem bestämmer?", "mal": ["HI-9-04.3"], "status": "utkast" },
+            { "id": "HI-9-04-10", "typ": "ovning", "titel": "Följ linjen", "mal": ["HI-9-04.3"], "status": "utkast" },
+            { "id": "HI-9-04-11", "typ": "teori", "titel": "Var det bättre förr? Historia som argument", "mal": ["HI-9-04.4"], "status": "utkast" },
+            { "id": "HI-9-04-12", "typ": "ovning", "titel": "Historiebruk i debatten", "mal": ["HI-9-04.4"], "status": "utkast" },
+            { "id": "HI-9-04-13", "typ": "skriv", "titel": "Slutuppgift åk 9: en lång linje på E-, C- och A-nivå", "mal": ["HI-9-04.3", "HI-9-04.4"], "status": "utkast" },
+            { "id": "HI-9-04-14", "typ": "sammanfattning", "titel": "Sammanfattning: välfärd och långa linjer", "mal": ["HI-9-04.1", "HI-9-04.2", "HI-9-04.3", "HI-9-04.4"], "status": "utkast" },
+            { "id": "HI-9-04-15", "typ": "diagnos", "titel": "Diagnos: välfärd och långa linjer", "mal": ["HI-9-04.1", "HI-9-04.2", "HI-9-04.3", "HI-9-04.4"], "status": "utkast" },
+            { "id": "HI-9-04-16", "typ": "repetition", "titel": "En gång till: välfärden och linjerna", "mal": ["HI-9-04.1", "HI-9-04.2", "HI-9-04.3", "HI-9-04.4"], "status": "utkast" },
+            { "id": "HI-9-04-17", "typ": "utmaning", "titel": "Museet om vår tid: vad ska sparas?", "mal": ["HI-9-04.1", "HI-9-04.2", "HI-9-04.3", "HI-9-04.4"], "status": "utkast" }
+          ]
+        }
+      ]
+    }
+  ]
+}

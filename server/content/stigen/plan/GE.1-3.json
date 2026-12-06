@@ -1,0 +1,370 @@
+{
+ "amne": "GE",
+ "namn": "Geografi",
+ "laroplan": "LGR22",
+ "ide": "Geografin går inifrån och ut: från skolvägen och kartan över klassrummet (åk 1) till väderstrecken, Sverige och landskapet omkring oss (åk 2) och vidare till världsdelarna, varför människor bor där de bor och hur vardagen kan bli hållbar (åk 3). I åk 1–3 delar SO-ämnena ett centralt innehåll; här ligger kartan och jordgloben, mentala kartor, närområdets landskap och istidens spår, namn och läge, naturens förutsättningar, migration och miljöfrågor. I åk 4–6 vidgas rummet till Sverige, Norden, Europa och världen, och kartan blir ett verktyg för att förklara.",
+ "arskurser": [
+  {
+   "ak": "1",
+   "oversikt": "Åk 1 börjar där eleven står: vägen till skolan, platsen runt skolan och den första kartan – världen sedd uppifrån. Året slutar med jordgloben.",
+   "milstolpar": [
+    "Efter åk 1 kan eleven beskriva en väg med lägesord och rita en enkel karta ur minnet.",
+    "Efter åk 1 kan eleven förklara att en karta visar en plats uppifrån och läsa några enkla karttecken.",
+    "Efter åk 1 vet eleven att jorden är ett klot och kan visa land, hav och Sverige på en jordglob."
+   ],
+   "enheter": [
+    {
+     "id": "GE-1-01",
+     "titel": "Min skolväg",
+     "termin": "ht",
+     "veckor": 3,
+     "laroplan": [
+      "GE.1-3.4.3",
+      "GE.1-3.2.1"
+     ],
+     "forkunskaper": [],
+     "mal": [
+      { "id": "GE-1-01.1", "text": "Jag kan beskriva en väg med ord som höger, vänster, förbi och mittemot." },
+      { "id": "GE-1-01.2", "text": "Jag kan rita en enkel karta ur minnet över en plats jag känner väl." },
+      { "id": "GE-1-01.3", "text": "Jag kan säga vad som är natur och vad människor har byggt på en plats." }
+     ],
+     "missuppfattningar": [
+      "En karta ritas som man ser saker framifrån.",
+      "Allt som finns på en plats har alltid funnits där."
+     ],
+     "blad": [
+      { "id": "GE-1-01-01", "typ": "teori", "titel": "Vägen till skolan", "mal": ["GE-1-01.1"], "status": "utkast" },
+      { "id": "GE-1-01-02", "typ": "ovning", "titel": "Höger, vänster, förbi", "mal": ["GE-1-01.1"], "status": "utkast" },
+      { "id": "GE-1-01-03", "typ": "teori", "titel": "Kartan i huvudet", "mal": ["GE-1-01.2"], "status": "utkast" },
+      { "id": "GE-1-01-04", "typ": "laboration", "titel": "Rita din skolväg", "mal": ["GE-1-01.2"], "status": "utkast" },
+      { "id": "GE-1-01-05", "typ": "ovning", "titel": "Vad kommer först på vägen?", "mal": ["GE-1-01.2"], "status": "utkast" },
+      { "id": "GE-1-01-06", "typ": "teori", "titel": "Natur eller byggt?", "mal": ["GE-1-01.3"], "status": "utkast" },
+      { "id": "GE-1-01-07", "typ": "ovning", "titel": "Sortera: natur och byggt", "mal": ["GE-1-01.3"], "status": "utkast" },
+      { "id": "GE-1-01-08", "typ": "laboration", "titel": "Skolgårdsspaning", "mal": ["GE-1-01.3"], "status": "utkast" },
+      { "id": "GE-1-01-09", "typ": "sammanfattning", "titel": "Sammanfattning: Min skolväg", "mal": ["GE-1-01.1", "GE-1-01.2", "GE-1-01.3"], "status": "utkast" },
+      { "id": "GE-1-01-10", "typ": "diagnos", "titel": "Diagnos: Min skolväg", "mal": ["GE-1-01.1", "GE-1-01.2", "GE-1-01.3"], "status": "utkast" },
+      { "id": "GE-1-01-11", "typ": "repetition", "titel": "En gång till: vägen och kartan i huvudet", "mal": ["GE-1-01.1", "GE-1-01.2", "GE-1-01.3"], "status": "utkast" },
+      { "id": "GE-1-01-12", "typ": "utmaning", "titel": "Utmaning: Vägbeskrivning till en hemlig plats", "mal": ["GE-1-01.1", "GE-1-01.2", "GE-1-01.3"], "status": "utkast" }
+     ]
+    },
+    {
+     "id": "GE-1-02",
+     "titel": "Kartan – världen uppifrån",
+     "termin": "vt",
+     "veckor": 3,
+     "laroplan": [
+      "GE.1-3.4.2"
+     ],
+     "forkunskaper": [
+      "GE-1-01"
+     ],
+     "mal": [
+      { "id": "GE-1-02.1", "text": "Jag kan förklara att en karta visar en plats uppifrån och förminskad." },
+      { "id": "GE-1-02.2", "text": "Jag kan läsa några enkla karttecken." },
+      { "id": "GE-1-02.3", "text": "Jag kan hitta en ruta på en rutkarta." }
+     ],
+     "missuppfattningar": [
+      "På kartan är sakerna lika stora som i verkligheten.",
+      "En karta är samma sak som ett foto."
+     ],
+     "blad": [
+      { "id": "GE-1-02-01", "typ": "teori", "titel": "Som en fågel ser det", "mal": ["GE-1-02.1"], "status": "utkast" },
+      { "id": "GE-1-02-02", "typ": "ovning", "titel": "Från sidan eller uppifrån?", "mal": ["GE-1-02.1"], "status": "utkast" },
+      { "id": "GE-1-02-03", "typ": "teori", "titel": "Karttecken", "mal": ["GE-1-02.2"], "status": "utkast" },
+      { "id": "GE-1-02-04", "typ": "ovning", "titel": "Läs kartans tecken", "mal": ["GE-1-02.2"], "status": "utkast" },
+      { "id": "GE-1-02-05", "typ": "teori", "titel": "Rutor på kartan", "mal": ["GE-1-02.3"], "status": "utkast" },
+      { "id": "GE-1-02-06", "typ": "ovning", "titel": "Skattkartan", "mal": ["GE-1-02.3"], "status": "utkast" },
+      { "id": "GE-1-02-07", "typ": "laboration", "titel": "Rita klassrummet uppifrån", "mal": ["GE-1-02.1", "GE-1-02.2"], "status": "utkast" },
+      { "id": "GE-1-02-08", "typ": "sammanfattning", "titel": "Sammanfattning: Kartan – världen uppifrån", "mal": ["GE-1-02.1", "GE-1-02.2", "GE-1-02.3"], "status": "utkast" },
+      { "id": "GE-1-02-09", "typ": "diagnos", "titel": "Diagnos: Kartan – världen uppifrån", "mal": ["GE-1-02.1", "GE-1-02.2", "GE-1-02.3"], "status": "utkast" },
+      { "id": "GE-1-02-10", "typ": "repetition", "titel": "En gång till: kartan uppifrån", "mal": ["GE-1-02.1", "GE-1-02.2", "GE-1-02.3"], "status": "utkast" },
+      { "id": "GE-1-02-11", "typ": "utmaning", "titel": "Utmaning: Gör en skattkarta åt en kompis", "mal": ["GE-1-02.1", "GE-1-02.2", "GE-1-02.3"], "status": "utkast" }
+     ]
+    },
+    {
+     "id": "GE-1-03",
+     "titel": "Jorden – vårt klot",
+     "termin": "vt",
+     "veckor": 2,
+     "laroplan": [
+      "GE.1-3.4.2",
+      "GE.1-3.3.3"
+     ],
+     "forkunskaper": [
+      "GE-1-02"
+     ],
+     "mal": [
+      { "id": "GE-1-03.1", "text": "Jag vet att jorden är ett klot och att jordgloben är en modell av jorden." },
+      { "id": "GE-1-03.2", "text": "Jag kan visa land och hav på jordgloben." },
+      { "id": "GE-1-03.3", "text": "Jag kan visa Sverige på jordgloben och säga vad orten och landet jag bor i heter." }
+     ],
+     "missuppfattningar": [
+      "Jorden är platt som kartan.",
+      "De som bor på jordens undersida ramlar av."
+     ],
+     "blad": [
+      { "id": "GE-1-03-01", "typ": "teori", "titel": "Jorden är ett klot", "mal": ["GE-1-03.1"], "status": "utkast" },
+      { "id": "GE-1-03-02", "typ": "ovning", "titel": "Klot eller platta?", "mal": ["GE-1-03.1"], "status": "utkast" },
+      { "id": "GE-1-03-03", "typ": "teori", "titel": "Land och hav", "mal": ["GE-1-03.2"], "status": "utkast" },
+      { "id": "GE-1-03-04", "typ": "ovning", "titel": "Blått och grönt på globen", "mal": ["GE-1-03.2"], "status": "utkast" },
+      { "id": "GE-1-03-05", "typ": "teori", "titel": "Här bor jag", "mal": ["GE-1-03.3"], "status": "utkast" },
+      { "id": "GE-1-03-06", "typ": "ovning", "titel": "Min adress i världen", "mal": ["GE-1-03.3"], "status": "utkast" },
+      { "id": "GE-1-03-07", "typ": "laboration", "titel": "Apelsinjorden", "mal": ["GE-1-03.1", "GE-1-03.2"], "status": "utkast" },
+      { "id": "GE-1-03-08", "typ": "sammanfattning", "titel": "Sammanfattning: Jorden – vårt klot", "mal": ["GE-1-03.1", "GE-1-03.2", "GE-1-03.3"], "status": "utkast" },
+      { "id": "GE-1-03-09", "typ": "diagnos", "titel": "Diagnos: Jorden – vårt klot", "mal": ["GE-1-03.1", "GE-1-03.2", "GE-1-03.3"], "status": "utkast" },
+      { "id": "GE-1-03-10", "typ": "repetition", "titel": "En gång till: jordgloben", "mal": ["GE-1-03.1", "GE-1-03.2", "GE-1-03.3"], "status": "utkast" },
+      { "id": "GE-1-03-11", "typ": "utmaning", "titel": "Utmaning: Resan runt klotet", "mal": ["GE-1-03.1", "GE-1-03.2", "GE-1-03.3"], "status": "utkast" }
+     ]
+    }
+   ]
+  },
+  {
+   "ak": "2",
+   "oversikt": "I åk 2 lär vi oss hitta med väderstreck och läsa kartans färger, vi lär känna Sverige på kartan och ser hur landskapet omkring oss har formats – av isen och av människor.",
+   "milstolpar": [
+    "Efter åk 2 kan eleven de fyra väderstrecken och använda dem för att beskriva läge och väg på en karta.",
+    "Efter åk 2 kan eleven visa Sverige, grannländerna, de tre landsdelarna och sin hemort på en karta.",
+    "Efter åk 2 kan eleven beskriva landskapet nära skolan och ge exempel på spår av istiden och av människors arbete."
+   ],
+   "enheter": [
+    {
+     "id": "GE-2-01",
+     "titel": "Väderstrecken",
+     "termin": "ht",
+     "veckor": 3,
+     "laroplan": [
+      "GE.1-3.4.2"
+     ],
+     "forkunskaper": [
+      "GE-1-02"
+     ],
+     "mal": [
+      { "id": "GE-2-01.1", "text": "Jag kan de fyra väderstrecken och vet att norr är uppåt på de flesta kartor." },
+      { "id": "GE-2-01.2", "text": "Jag kan hitta väderstrecken ute med hjälp av solen eller en kompass." },
+      { "id": "GE-2-01.3", "text": "Jag kan beskriva läge och väg med väderstreck." },
+      { "id": "GE-2-01.4", "text": "Jag kan läsa kartans färger." }
+     ],
+     "missuppfattningar": [
+      "Norr är alltid rakt fram.",
+      "Solen står i norr mitt på dagen."
+     ],
+     "blad": [
+      { "id": "GE-2-01-01", "typ": "teori", "titel": "Norr, öster, söder, väster", "mal": ["GE-2-01.1"], "status": "utkast" },
+      { "id": "GE-2-01-02", "typ": "ovning", "titel": "Väderstrecken på kartan", "mal": ["GE-2-01.1"], "status": "utkast" },
+      { "id": "GE-2-01-03", "typ": "teori", "titel": "Hitta norr utan karta", "mal": ["GE-2-01.2"], "status": "utkast" },
+      { "id": "GE-2-01-04", "typ": "laboration", "titel": "Solen, skuggan och kompassen", "mal": ["GE-2-01.2"], "status": "utkast" },
+      { "id": "GE-2-01-05", "typ": "ovning", "titel": "Var står solen?", "mal": ["GE-2-01.2"], "status": "utkast" },
+      { "id": "GE-2-01-06", "typ": "teori", "titel": "Gå efter väderstreck", "mal": ["GE-2-01.3"], "status": "utkast" },
+      { "id": "GE-2-01-07", "typ": "ovning", "titel": "Vägen på rutkartan", "mal": ["GE-2-01.3"], "status": "utkast" },
+      { "id": "GE-2-01-08", "typ": "teori", "titel": "Kartans färger", "mal": ["GE-2-01.4"], "status": "utkast" },
+      { "id": "GE-2-01-09", "typ": "ovning", "titel": "Blått, grönt, gult och brunt", "mal": ["GE-2-01.4"], "status": "utkast" },
+      { "id": "GE-2-01-10", "typ": "sammanfattning", "titel": "Sammanfattning: Väderstrecken", "mal": ["GE-2-01.1", "GE-2-01.2", "GE-2-01.3", "GE-2-01.4"], "status": "utkast" },
+      { "id": "GE-2-01-11", "typ": "diagnos", "titel": "Diagnos: Väderstrecken", "mal": ["GE-2-01.1", "GE-2-01.2", "GE-2-01.3", "GE-2-01.4"], "status": "utkast" },
+      { "id": "GE-2-01-12", "typ": "repetition", "titel": "En gång till: väderstreck och färger", "mal": ["GE-2-01.1", "GE-2-01.2", "GE-2-01.3", "GE-2-01.4"], "status": "utkast" },
+      { "id": "GE-2-01-13", "typ": "utmaning", "titel": "Utmaning: Skattjakt med väderstreck", "mal": ["GE-2-01.1", "GE-2-01.2", "GE-2-01.3", "GE-2-01.4"], "status": "utkast" }
+     ]
+    },
+    {
+     "id": "GE-2-02",
+     "titel": "Sverige – vårt land",
+     "termin": "ht",
+     "veckor": 4,
+     "laroplan": [
+      "GE.1-3.3.3",
+      "GE.1-3.3.2",
+      "GE.1-3.4.2"
+     ],
+     "forkunskaper": [
+      "GE-1-03"
+     ],
+     "mal": [
+      { "id": "GE-2-02.1", "text": "Jag kan visa Sverige, grannländerna och haven runt Sverige på en karta." },
+      { "id": "GE-2-02.2", "text": "Jag kan de tre landsdelarna och visa ungefär var jag bor." },
+      { "id": "GE-2-02.3", "text": "Jag kan namnen på några stora städer och sjöar och visa dem på kartan." },
+      { "id": "GE-2-02.4", "text": "Jag kan berätta var i Sverige det bor många människor och ge ett skäl." }
+     ],
+     "missuppfattningar": [
+      "Stockholm ligger mitt i Sverige.",
+      "Norrland är en liten bit högst upp på kartan."
+     ],
+     "blad": [
+      { "id": "GE-2-02-01", "typ": "teori", "titel": "Sverige på kartan", "mal": ["GE-2-02.1"], "status": "utkast" },
+      { "id": "GE-2-02-02", "typ": "ovning", "titel": "Grannar och hav", "mal": ["GE-2-02.1"], "status": "utkast" },
+      { "id": "GE-2-02-03", "typ": "teori", "titel": "Götaland, Svealand och Norrland", "mal": ["GE-2-02.2"], "status": "utkast" },
+      { "id": "GE-2-02-04", "typ": "ovning", "titel": "Tre landsdelar", "mal": ["GE-2-02.2"], "status": "utkast" },
+      { "id": "GE-2-02-05", "typ": "teori", "titel": "Städer och sjöar", "mal": ["GE-2-02.3"], "status": "utkast" },
+      { "id": "GE-2-02-06", "typ": "ovning", "titel": "Kartjakten", "mal": ["GE-2-02.3"], "status": "utkast" },
+      { "id": "GE-2-02-07", "typ": "teori", "titel": "Var bor människorna?", "mal": ["GE-2-02.4"], "status": "utkast" },
+      { "id": "GE-2-02-08", "typ": "ovning", "titel": "Tätt och glest", "mal": ["GE-2-02.4"], "status": "utkast" },
+      { "id": "GE-2-02-09", "typ": "laboration", "titel": "Sverigepusslet", "mal": ["GE-2-02.2", "GE-2-02.3"], "status": "utkast" },
+      { "id": "GE-2-02-10", "typ": "sammanfattning", "titel": "Sammanfattning: Sverige – vårt land", "mal": ["GE-2-02.1", "GE-2-02.2", "GE-2-02.3", "GE-2-02.4"], "status": "utkast" },
+      { "id": "GE-2-02-11", "typ": "diagnos", "titel": "Diagnos: Sverige – vårt land", "mal": ["GE-2-02.1", "GE-2-02.2", "GE-2-02.3", "GE-2-02.4"], "status": "utkast" },
+      { "id": "GE-2-02-12", "typ": "repetition", "titel": "En gång till: Sverige på kartan", "mal": ["GE-2-02.1", "GE-2-02.2", "GE-2-02.3", "GE-2-02.4"], "status": "utkast" },
+      { "id": "GE-2-02-13", "typ": "utmaning", "titel": "Utmaning: Resan genom Sverige", "mal": ["GE-2-02.1", "GE-2-02.2", "GE-2-02.3", "GE-2-02.4"], "status": "utkast" }
+     ]
+    },
+    {
+     "id": "GE-2-03",
+     "titel": "Landskapet omkring oss",
+     "termin": "vt",
+     "veckor": 3,
+     "laroplan": [
+      "GE.1-3.2.1",
+      "GE.1-3.3.2"
+     ],
+     "forkunskaper": [],
+     "mal": [
+      { "id": "GE-2-03.1", "text": "Jag kan beskriva ett landskap med ord som skog, sjö, åker, berg och stad." },
+      { "id": "GE-2-03.2", "text": "Jag kan förklara skillnaden mellan naturlandskap och kulturlandskap." },
+      { "id": "GE-2-03.3", "text": "Jag kan berätta att is en gång täckte landet och visa spår som isen lämnade." },
+      { "id": "GE-2-03.4", "text": "Jag kan ge exempel på hur människor har förändrat landskapet." }
+     ],
+     "missuppfattningar": [
+      "De stora stenblocken i skogen har någon burit dit.",
+      "Landskapet har alltid sett ut som det gör nu."
+     ],
+     "blad": [
+      { "id": "GE-2-03-01", "typ": "teori", "titel": "Vad är ett landskap?", "mal": ["GE-2-03.1"], "status": "utkast" },
+      { "id": "GE-2-03-02", "typ": "ovning", "titel": "Beskriv landskapet", "mal": ["GE-2-03.1"], "status": "utkast" },
+      { "id": "GE-2-03-03", "typ": "teori", "titel": "Naturlandskap och kulturlandskap", "mal": ["GE-2-03.2"], "status": "utkast" },
+      { "id": "GE-2-03-04", "typ": "ovning", "titel": "Natur eller kultur?", "mal": ["GE-2-03.2"], "status": "utkast" },
+      { "id": "GE-2-03-05", "typ": "teori", "titel": "När isen låg över landet", "mal": ["GE-2-03.3"], "status": "utkast" },
+      { "id": "GE-2-03-06", "typ": "teori", "titel": "Spår efter isen", "mal": ["GE-2-03.3"], "status": "utkast" },
+      { "id": "GE-2-03-07", "typ": "ovning", "titel": "Isens spår", "mal": ["GE-2-03.3"], "status": "utkast" },
+      { "id": "GE-2-03-08", "typ": "laboration", "titel": "Isbiten som hyvlar", "mal": ["GE-2-03.3"], "status": "utkast" },
+      { "id": "GE-2-03-09", "typ": "teori", "titel": "Människan formar landskapet", "mal": ["GE-2-03.4"], "status": "utkast" },
+      { "id": "GE-2-03-10", "typ": "ovning", "titel": "Före och efter", "mal": ["GE-2-03.4"], "status": "utkast" },
+      { "id": "GE-2-03-11", "typ": "laboration", "titel": "Landskapsspaning", "mal": ["GE-2-03.1", "GE-2-03.2"], "status": "utkast" },
+      { "id": "GE-2-03-12", "typ": "sammanfattning", "titel": "Sammanfattning: Landskapet omkring oss", "mal": ["GE-2-03.1", "GE-2-03.2", "GE-2-03.3", "GE-2-03.4"], "status": "utkast" },
+      { "id": "GE-2-03-13", "typ": "diagnos", "titel": "Diagnos: Landskapet omkring oss", "mal": ["GE-2-03.1", "GE-2-03.2", "GE-2-03.3", "GE-2-03.4"], "status": "utkast" },
+      { "id": "GE-2-03-14", "typ": "repetition", "titel": "En gång till: landskapet och isen", "mal": ["GE-2-03.1", "GE-2-03.2", "GE-2-03.3", "GE-2-03.4"], "status": "utkast" },
+      { "id": "GE-2-03-15", "typ": "utmaning", "titel": "Utmaning: Jättens sten – saga eller is?", "mal": ["GE-2-03.1", "GE-2-03.2", "GE-2-03.3", "GE-2-03.4"], "status": "utkast" }
+     ]
+    }
+   ]
+  },
+  {
+   "ak": "3",
+   "oversikt": "I åk 3 blir kartan hela världen: världsdelar och världshav, jordgloben jämförd med kartan och digitala kartor. Vi undersöker varför människor bor där de bor och varför de flyttar, och hur våra val i vardagen påverkar miljön.",
+   "milstolpar": [
+    "Efter åk 3 kan eleven namn och läge på världsdelarna och världshaven och på länder och platser som är betydelsefulla för eleven (bedöms i slutet av åk 3).",
+    "Efter åk 3 kan eleven använda jordglob, kartor, väderstreck och storleksjämförelser för att beskriva platser (bedöms i slutet av åk 3).",
+    "Efter åk 3 kan eleven beskriva likheter och skillnader mellan platser och ge orsaker till och konsekvenser av att människor bor där de bor och flyttar (bedöms i slutet av åk 3).",
+    "Efter åk 3 kan eleven samtala om miljöfrågor i vardagen – trafik, energi och mat – ur olika perspektiv (bedöms i slutet av åk 3)."
+   ],
+   "enheter": [
+    {
+     "id": "GE-3-01",
+     "titel": "Världsdelar och världshav",
+     "termin": "ht",
+     "veckor": 3,
+     "laroplan": [
+      "GE.1-3.3.3",
+      "GE.1-3.4.2"
+     ],
+     "forkunskaper": [
+      "GE-1-03",
+      "GE-2-02"
+     ],
+     "mal": [
+      { "id": "GE-3-01.1", "text": "Jag kan namnen på världsdelarna och visa dem på en karta." },
+      { "id": "GE-3-01.2", "text": "Jag kan namnen på världshaven och visa dem på en karta." },
+      { "id": "GE-3-01.3", "text": "Jag kan visa ekvatorn, nordpolen och sydpolen och berätta vad de är." },
+      { "id": "GE-3-01.4", "text": "Jag kan förklara varför en jordglob visar storlekar bättre än en platt karta." },
+      { "id": "GE-3-01.5", "text": "Jag kan använda en digital karta för att hitta en plats." }
+     ],
+     "missuppfattningar": [
+      "Afrika är ett land.",
+      "Grönland är lika stort som Afrika, det ser man på kartan."
+     ],
+     "blad": [
+      { "id": "GE-3-01-01", "typ": "teori", "titel": "Sju världsdelar", "mal": ["GE-3-01.1"], "status": "utkast" },
+      { "id": "GE-3-01-02", "typ": "ovning", "titel": "Världsdelarna på kartan", "mal": ["GE-3-01.1"], "status": "utkast" },
+      { "id": "GE-3-01-03", "typ": "teori", "titel": "Världshaven", "mal": ["GE-3-01.2"], "status": "utkast" },
+      { "id": "GE-3-01-04", "typ": "ovning", "titel": "Hav och världsdelar", "mal": ["GE-3-01.2"], "status": "utkast" },
+      { "id": "GE-3-01-05", "typ": "teori", "titel": "Ekvatorn och polerna", "mal": ["GE-3-01.3"], "status": "utkast" },
+      { "id": "GE-3-01-06", "typ": "ovning", "titel": "Norr och söder om ekvatorn", "mal": ["GE-3-01.3"], "status": "utkast" },
+      { "id": "GE-3-01-07", "typ": "teori", "titel": "Glob eller karta – vem visar rätt?", "mal": ["GE-3-01.4"], "status": "utkast" },
+      { "id": "GE-3-01-08", "typ": "laboration", "titel": "Skala en apelsin", "mal": ["GE-3-01.4"], "status": "utkast" },
+      { "id": "GE-3-01-09", "typ": "ovning", "titel": "Jämför storlekar", "mal": ["GE-3-01.4"], "status": "utkast" },
+      { "id": "GE-3-01-10", "typ": "teori", "titel": "Kartan i skärmen", "mal": ["GE-3-01.5"], "status": "utkast" },
+      { "id": "GE-3-01-11", "typ": "ovning", "titel": "Zooma in, zooma ut", "mal": ["GE-3-01.5"], "status": "utkast" },
+      { "id": "GE-3-01-12", "typ": "sammanfattning", "titel": "Sammanfattning: Världsdelar och världshav", "mal": ["GE-3-01.1", "GE-3-01.2", "GE-3-01.3", "GE-3-01.4", "GE-3-01.5"], "status": "utkast" },
+      { "id": "GE-3-01-13", "typ": "diagnos", "titel": "Diagnos: Världsdelar och världshav", "mal": ["GE-3-01.1", "GE-3-01.2", "GE-3-01.3", "GE-3-01.4", "GE-3-01.5"], "status": "utkast" },
+      { "id": "GE-3-01-14", "typ": "repetition", "titel": "En gång till: världsdelar och hav", "mal": ["GE-3-01.1", "GE-3-01.2", "GE-3-01.3", "GE-3-01.4", "GE-3-01.5"], "status": "utkast" },
+      { "id": "GE-3-01-15", "typ": "utmaning", "titel": "Utmaning: Jorden runt på åtta ledtrådar", "mal": ["GE-3-01.1", "GE-3-01.2", "GE-3-01.3", "GE-3-01.4", "GE-3-01.5"], "status": "utkast" }
+     ]
+    },
+    {
+     "id": "GE-3-02",
+     "titel": "Bo och flytta",
+     "termin": "vt",
+     "veckor": 3,
+     "laroplan": [
+      "GE.1-3.3.2",
+      "GE.1-3.1.1"
+     ],
+     "forkunskaper": [
+      "GE-2-02"
+     ],
+     "mal": [
+      { "id": "GE-3-02.1", "text": "Jag kan förklara vad människor behöver av en plats för att kunna bo där." },
+      { "id": "GE-3-02.2", "text": "Jag kan ge exempel på varför människor flyttar inom ett land och mellan länder." },
+      { "id": "GE-3-02.3", "text": "Jag kan berätta vad som kan hända när människor flyttar – för den som flyttar och för platsen." }
+     ],
+     "missuppfattningar": [
+      "Alla som flyttar till ett annat land har flytt från krig.",
+      "Det bor ungefär lika många människor överallt."
+     ],
+     "blad": [
+      { "id": "GE-3-02-01", "typ": "teori", "titel": "Vatten, mark och väder", "mal": ["GE-3-02.1"], "status": "utkast" },
+      { "id": "GE-3-02-02", "typ": "ovning", "titel": "Bra plats att bo på?", "mal": ["GE-3-02.1"], "status": "utkast" },
+      { "id": "GE-3-02-03", "typ": "teori", "titel": "Från landet till staden", "mal": ["GE-3-02.2"], "status": "utkast" },
+      { "id": "GE-3-02-04", "typ": "teori", "titel": "Flytta till ett annat land", "mal": ["GE-3-02.2"], "status": "utkast" },
+      { "id": "GE-3-02-05", "typ": "ovning", "titel": "Därför flyttar människor", "mal": ["GE-3-02.2"], "status": "utkast" },
+      { "id": "GE-3-02-06", "typ": "las", "titel": "Två brev från Noor", "mal": ["GE-3-02.3"], "status": "utkast" },
+      { "id": "GE-3-02-07", "typ": "teori", "titel": "Vad händer när många flyttar?", "mal": ["GE-3-02.3"], "status": "utkast" },
+      { "id": "GE-3-02-08", "typ": "ovning", "titel": "Orsak och följd", "mal": ["GE-3-02.3"], "status": "utkast" },
+      { "id": "GE-3-02-09", "typ": "laboration", "titel": "Rollkort: ska familjen flytta?", "mal": ["GE-3-02.2", "GE-3-02.3"], "status": "utkast" },
+      { "id": "GE-3-02-10", "typ": "sammanfattning", "titel": "Sammanfattning: Bo och flytta", "mal": ["GE-3-02.1", "GE-3-02.2", "GE-3-02.3"], "status": "utkast" },
+      { "id": "GE-3-02-11", "typ": "diagnos", "titel": "Diagnos: Bo och flytta", "mal": ["GE-3-02.1", "GE-3-02.2", "GE-3-02.3"], "status": "utkast" },
+      { "id": "GE-3-02-12", "typ": "repetition", "titel": "En gång till: bo och flytta", "mal": ["GE-3-02.1", "GE-3-02.2", "GE-3-02.3"], "status": "utkast" },
+      { "id": "GE-3-02-13", "typ": "utmaning", "titel": "Utmaning: Byn vid floden", "mal": ["GE-3-02.1", "GE-3-02.2", "GE-3-02.3"], "status": "utkast" }
+     ]
+    },
+    {
+     "id": "GE-3-03",
+     "titel": "Hållbart i vardagen",
+     "termin": "vt",
+     "veckor": 2,
+     "laroplan": [
+      "GE.1-3.3.1"
+     ],
+     "forkunskaper": [],
+     "mal": [
+      { "id": "GE-3-03.1", "text": "Jag kan berätta om matens väg från jord till bord och varför matsvinn är ett problem." },
+      { "id": "GE-3-03.2", "text": "Jag kan jämföra olika sätt att resa och hur de påverkar miljön." },
+      { "id": "GE-3-03.3", "text": "Jag kan ge exempel på vad el används till och hur man sparar energi." }
+     ],
+     "missuppfattningar": [
+      "Elen kommer från väggen.",
+      "Soporna försvinner när sopbilen har hämtat dem."
+     ],
+     "blad": [
+      { "id": "GE-3-03-01", "typ": "teori", "titel": "Matens resa", "mal": ["GE-3-03.1"], "status": "utkast" },
+      { "id": "GE-3-03-02", "typ": "ovning", "titel": "Från jord till bord", "mal": ["GE-3-03.1"], "status": "utkast" },
+      { "id": "GE-3-03-03", "typ": "teori", "titel": "Gå, cykla, åka buss eller bil?", "mal": ["GE-3-03.2"], "status": "utkast" },
+      { "id": "GE-3-03-04", "typ": "ovning", "titel": "Jämför resorna", "mal": ["GE-3-03.2"], "status": "utkast" },
+      { "id": "GE-3-03-05", "typ": "teori", "titel": "Varifrån kommer elen?", "mal": ["GE-3-03.3"], "status": "utkast" },
+      { "id": "GE-3-03-06", "typ": "laboration", "titel": "Energijakten", "mal": ["GE-3-03.3"], "status": "utkast" },
+      { "id": "GE-3-03-07", "typ": "ovning", "titel": "Spara energi", "mal": ["GE-3-03.3"], "status": "utkast" },
+      { "id": "GE-3-03-08", "typ": "sammanfattning", "titel": "Sammanfattning: Hållbart i vardagen", "mal": ["GE-3-03.1", "GE-3-03.2", "GE-3-03.3"], "status": "utkast" },
+      { "id": "GE-3-03-09", "typ": "diagnos", "titel": "Diagnos: Hållbart i vardagen", "mal": ["GE-3-03.1", "GE-3-03.2", "GE-3-03.3"], "status": "utkast" },
+      { "id": "GE-3-03-10", "typ": "repetition", "titel": "En gång till: hållbart i vardagen", "mal": ["GE-3-03.1", "GE-3-03.2", "GE-3-03.3"], "status": "utkast" },
+      { "id": "GE-3-03-11", "typ": "utmaning", "titel": "Utmaning: Klassens miljöråd", "mal": ["GE-3-03.1", "GE-3-03.2", "GE-3-03.3"], "status": "utkast" }
+     ]
+    }
+   ]
+  }
+ ]
+}

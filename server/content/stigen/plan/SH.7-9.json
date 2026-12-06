@@ -1,0 +1,586 @@
+{
+  "amne": "SH",
+  "namn": "Samhällskunskap",
+  "laroplan": "LGR22",
+  "ide": "Åk 7 börjar hos individen och spelreglerna: demokrati och diktatur, lag och rätt, medier och identitet. Åk 8 visar systemen: hur Sverige styrs, ideologier och partier, ekonomins kretslopp och de mänskliga rättigheterna. Åk 9 sätter Sverige i världen – samhällsekonomi och arbetsmarknad, välfärd och migration, EU, FN och Norden – och avslutas med att eleven själv granskar en samhällsfråga. Politik beskrivs sakligt och utan att något parti gynnas; analysmodellen orsaker–konsekvenser–åtgärder och källkritiken följer med genom alla år.",
+  "arskurser": [
+    {
+      "ak": "7",
+      "oversikt": "Året ger grundbegreppen: vad som skiljer demokrati från diktatur, hur rättssamhället fungerar, hur medier formar bilden av världen och hur identitet, grupper och makt hänger ihop.",
+      "milstolpar": [
+        "Efter åk 7 kan eleven förklara demokratins kännetecken och jämföra olika stats- och styrelseskick.",
+        "Efter åk 7 kan eleven beskriva vägen från brott till dom och principerna för rättssäkerhet.",
+        "Efter åk 7 kan eleven förklara mediernas roll i demokratin och granska en nyhet källkritiskt.",
+        "Efter åk 7 kan eleven använda begreppen makt, rättvisa, jämlikhet och jämställdhet i resonemang om människors möjligheter."
+      ],
+      "enheter": [
+        {
+          "id": "SH-7-01",
+          "titel": "Demokrati och diktatur",
+          "termin": "ht",
+          "veckor": 3,
+          "laroplan": [
+            "SH.7-9.3.1",
+            "SH.7-9.4.3"
+          ],
+          "forkunskaper": [],
+          "mal": [
+            { "id": "SH-7-01.1", "text": "Jag kan förklara vad som kännetecknar en demokrati och en diktatur." },
+            { "id": "SH-7-01.2", "text": "Jag kan förklara skillnaden mellan monarki och republik och mellan parlamentarism och presidentstyre." },
+            { "id": "SH-7-01.3", "text": "Jag kan beskriva de demokratiska fri- och rättigheterna och vilka skyldigheter som hör till." },
+            { "id": "SH-7-01.4", "text": "Jag kan resonera om demokratins dilemman, till exempel gränsen mellan yttrandefrihet och kränkningar." }
+          ],
+          "missuppfattningar": [
+            "Demokrati betyder att majoriteten får bestämma allt.",
+            "Ett land som håller val är alltid en demokrati.",
+            "Monarki är motsatsen till demokrati.",
+            "Yttrandefrihet betyder att man får säga vad som helst utan följder."
+          ],
+          "blad": [
+            { "id": "SH-7-01-01", "typ": "teori", "titel": "Vem ska bestämma?", "mal": ["SH-7-01.1"], "status": "utkast" },
+            { "id": "SH-7-01-02", "typ": "teori", "titel": "Demokratins kännetecken", "mal": ["SH-7-01.1"], "status": "utkast" },
+            { "id": "SH-7-01-03", "typ": "teori", "titel": "Så fungerar en diktatur", "mal": ["SH-7-01.1"], "status": "utkast" },
+            { "id": "SH-7-01-04", "typ": "ovning", "titel": "Demokrati eller diktatur?", "mal": ["SH-7-01.1"], "status": "utkast" },
+            { "id": "SH-7-01-05", "typ": "teori", "titel": "Direkt och representativ demokrati", "mal": ["SH-7-01.1"], "status": "utkast" },
+            { "id": "SH-7-01-06", "typ": "teori", "titel": "Kung eller president? Monarki och republik", "mal": ["SH-7-01.2"], "status": "utkast" },
+            { "id": "SH-7-01-07", "typ": "teori", "titel": "Parlamentarism och presidentstyre", "mal": ["SH-7-01.2"], "status": "utkast" },
+            { "id": "SH-7-01-08", "typ": "ovning", "titel": "Statsskick i världen", "mal": ["SH-7-01.2"], "status": "utkast" },
+            { "id": "SH-7-01-09", "typ": "teori", "titel": "Friheter, rättigheter och skyldigheter", "mal": ["SH-7-01.3"], "status": "utkast" },
+            { "id": "SH-7-01-10", "typ": "ovning", "titel": "Rättighet eller skyldighet?", "mal": ["SH-7-01.3"], "status": "utkast" },
+            { "id": "SH-7-01-11", "typ": "teori", "titel": "Yttrandefrihetens gränser", "mal": ["SH-7-01.4"], "status": "utkast" },
+            { "id": "SH-7-01-12", "typ": "ovning", "titel": "Debattkort: får man säga så?", "mal": ["SH-7-01.4"], "status": "utkast" },
+            { "id": "SH-7-01-13", "typ": "skriv", "titel": "Är majoritetens beslut alltid demokratiskt? Resonera på E-, C- och A-nivå", "mal": ["SH-7-01.1", "SH-7-01.4"], "status": "utkast" },
+            { "id": "SH-7-01-14", "typ": "sammanfattning", "titel": "Sammanfattning: demokrati och diktatur", "mal": ["SH-7-01.1", "SH-7-01.2", "SH-7-01.3", "SH-7-01.4"], "status": "utkast" },
+            { "id": "SH-7-01-15", "typ": "diagnos", "titel": "Diagnos: demokrati och diktatur", "mal": ["SH-7-01.1", "SH-7-01.2", "SH-7-01.3", "SH-7-01.4"], "status": "utkast" },
+            { "id": "SH-7-01-16", "typ": "repetition", "titel": "En gång till: demokratins ord", "mal": ["SH-7-01.1", "SH-7-01.2", "SH-7-01.3", "SH-7-01.4"], "status": "utkast" },
+            { "id": "SH-7-01-17", "typ": "utmaning", "titel": "Ön utan regler: bygg ett styrelseskick", "mal": ["SH-7-01.1", "SH-7-01.2", "SH-7-01.3", "SH-7-01.4"], "status": "utkast" }
+          ]
+        },
+        {
+          "id": "SH-7-02",
+          "titel": "Lag och rätt",
+          "termin": "ht",
+          "veckor": 3,
+          "laroplan": [
+            "SH.7-9.4.4"
+          ],
+          "forkunskaper": [],
+          "mal": [
+            { "id": "SH-7-02.1", "text": "Jag kan förklara varför samhället har lagar och hur en lag skiljer sig från en regel och en norm." },
+            { "id": "SH-7-02.2", "text": "Jag kan beskriva vägen från brott till dom: polis, åklagare, domstol och kriminalvård." },
+            { "id": "SH-7-02.3", "text": "Jag kan förklara principerna för rättssäkerhet." },
+            { "id": "SH-7-02.4", "text": "Jag kan resonera om orsaker till och konsekvenser av brott för individ och samhälle." },
+            { "id": "SH-7-02.5", "text": "Jag kan beskriva vad som gäller för unga som misstänks för brott." }
+          ],
+          "missuppfattningar": [
+            "Den som är under 15 år kan göra vad som helst utan följder.",
+            "Den som är åtalad är skyldig.",
+            "Polisen bestämmer straffet.",
+            "Hårdare straff minskar alltid brottsligheten."
+          ],
+          "blad": [
+            { "id": "SH-7-02-01", "typ": "teori", "titel": "Varför har vi lagar?", "mal": ["SH-7-02.1"], "status": "utkast" },
+            { "id": "SH-7-02-02", "typ": "ovning", "titel": "Norm, regel eller lag?", "mal": ["SH-7-02.1"], "status": "utkast" },
+            { "id": "SH-7-02-03", "typ": "teori", "titel": "Från brott till dom", "mal": ["SH-7-02.2"], "status": "utkast" },
+            { "id": "SH-7-02-04", "typ": "teori", "titel": "Rättegången: vem gör vad i salen?", "mal": ["SH-7-02.2"], "status": "utkast" },
+            { "id": "SH-7-02-05", "typ": "ovning", "titel": "Rättskedjan", "mal": ["SH-7-02.2"], "status": "utkast" },
+            { "id": "SH-7-02-06", "typ": "teori", "titel": "Rättssäkerhet: hellre fria än fälla", "mal": ["SH-7-02.3"], "status": "utkast" },
+            { "id": "SH-7-02-07", "typ": "ovning", "titel": "Rättssäkert eller inte?", "mal": ["SH-7-02.3"], "status": "utkast" },
+            { "id": "SH-7-02-08", "typ": "teori", "titel": "Varför begår människor brott?", "mal": ["SH-7-02.4"], "status": "utkast" },
+            { "id": "SH-7-02-09", "typ": "teori", "titel": "Brottets följder: för offret, förövaren och samhället", "mal": ["SH-7-02.4"], "status": "utkast" },
+            { "id": "SH-7-02-10", "typ": "teori", "titel": "Korruption, våld i nära relationer och hedersförtryck", "mal": ["SH-7-02.4"], "status": "utkast" },
+            { "id": "SH-7-02-11", "typ": "ovning", "titel": "Orsaker och konsekvenser", "mal": ["SH-7-02.4"], "status": "utkast" },
+            { "id": "SH-7-02-12", "typ": "teori", "titel": "Ung och misstänkt: vad gäller?", "mal": ["SH-7-02.5"], "status": "utkast" },
+            { "id": "SH-7-02-13", "typ": "teori", "titel": "Straff och kriminalvård: varför straffar vi?", "mal": ["SH-7-02.2", "SH-7-02.4"], "status": "utkast" },
+            { "id": "SH-7-02-14", "typ": "ovning", "titel": "Ung och lagen", "mal": ["SH-7-02.5"], "status": "utkast" },
+            { "id": "SH-7-02-15", "typ": "laboration", "titel": "Rollspel: en rättegång i klassrummet", "mal": ["SH-7-02.2", "SH-7-02.3"], "status": "utkast" },
+            { "id": "SH-7-02-16", "typ": "skriv", "titel": "Hårdare straff eller mer förebyggande? Argumentera på E-, C- och A-nivå", "mal": ["SH-7-02.4"], "status": "utkast" },
+            { "id": "SH-7-02-17", "typ": "sammanfattning", "titel": "Sammanfattning: lag och rätt", "mal": ["SH-7-02.1", "SH-7-02.2", "SH-7-02.3", "SH-7-02.4", "SH-7-02.5"], "status": "utkast" },
+            { "id": "SH-7-02-18", "typ": "diagnos", "titel": "Diagnos: lag och rätt", "mal": ["SH-7-02.1", "SH-7-02.2", "SH-7-02.3", "SH-7-02.4", "SH-7-02.5"], "status": "utkast" },
+            { "id": "SH-7-02-19", "typ": "repetition", "titel": "En gång till: rättskedjan och rättssäkerheten", "mal": ["SH-7-02.1", "SH-7-02.2", "SH-7-02.3", "SH-7-02.4", "SH-7-02.5"], "status": "utkast" },
+            { "id": "SH-7-02-20", "typ": "utmaning", "titel": "Fallet med den försvunna mopeden", "mal": ["SH-7-02.1", "SH-7-02.2", "SH-7-02.3", "SH-7-02.4", "SH-7-02.5"], "status": "utkast" }
+          ]
+        },
+        {
+          "id": "SH-7-03",
+          "titel": "Medierna och du",
+          "termin": "vt",
+          "veckor": 2,
+          "laroplan": [
+            "SH.7-9.5.1",
+            "SH.7-9.5.2",
+            "SH.7-9.6.2"
+          ],
+          "forkunskaper": [],
+          "mal": [
+            { "id": "SH-7-03.1", "text": "Jag kan beskriva mediernas uppgifter i en demokrati: informera, granska och vara forum för debatt." },
+            { "id": "SH-7-03.2", "text": "Jag kan förklara hur nyheter väljs ut och hur urvalet påverkar bilden av omvärlden." },
+            { "id": "SH-7-03.3", "text": "Jag kan förklara hur sociala medier, algoritmer och reklam styr vad jag får se." },
+            { "id": "SH-7-03.4", "text": "Jag kan granska en källa med källkritiska frågor och skilja på nyhet, åsikt och reklam." },
+            { "id": "SH-7-03.5", "text": "Jag kan resonera om hur grupper framställs i medier och hur det påverkar normer och värderingar." }
+          ],
+          "missuppfattningar": [
+            "Det som delas mest är mest sant.",
+            "Nyheterna visar världen som den är.",
+            "Mitt flöde ser ut som alla andras.",
+            "Public service styrs av regeringen."
+          ],
+          "blad": [
+            { "id": "SH-7-03-01", "typ": "teori", "titel": "Mediernas tre uppgifter", "mal": ["SH-7-03.1"], "status": "utkast" },
+            { "id": "SH-7-03-02", "typ": "ovning", "titel": "Informera, granska, debattera", "mal": ["SH-7-03.1"], "status": "utkast" },
+            { "id": "SH-7-03-03", "typ": "teori", "titel": "Varför blev det en nyhet?", "mal": ["SH-7-03.2"], "status": "utkast" },
+            { "id": "SH-7-03-04", "typ": "ovning", "titel": "Du är nyhetschef", "mal": ["SH-7-03.2"], "status": "utkast" },
+            { "id": "SH-7-03-05", "typ": "teori", "titel": "Från tryckpress till flöde: vem betalar?", "mal": ["SH-7-03.1", "SH-7-03.3"], "status": "utkast" },
+            { "id": "SH-7-03-06", "typ": "teori", "titel": "Algoritmer, filterbubblor och desinformation", "mal": ["SH-7-03.3"], "status": "utkast" },
+            { "id": "SH-7-03-07", "typ": "ovning", "titel": "Vad styr flödet?", "mal": ["SH-7-03.3"], "status": "utkast" },
+            { "id": "SH-7-03-08", "typ": "teori", "titel": "Källkritik på nätet: vem, vad, varför, när?", "mal": ["SH-7-03.4"], "status": "utkast" },
+            { "id": "SH-7-03-09", "typ": "ovning", "titel": "Nyhet, åsikt eller reklam?", "mal": ["SH-7-03.4"], "status": "utkast" },
+            { "id": "SH-7-03-10", "typ": "teori", "titel": "Vem syns och hur? Kön och etnicitet i medierna", "mal": ["SH-7-03.5"], "status": "utkast" },
+            { "id": "SH-7-03-11", "typ": "ovning", "titel": "Räkna och granska", "mal": ["SH-7-03.5"], "status": "utkast" },
+            { "id": "SH-7-03-12", "typ": "skriv", "titel": "Granska en nyhet på E-, C- och A-nivå", "mal": ["SH-7-03.2", "SH-7-03.4"], "status": "utkast" },
+            { "id": "SH-7-03-13", "typ": "sammanfattning", "titel": "Sammanfattning: medier", "mal": ["SH-7-03.1", "SH-7-03.2", "SH-7-03.3", "SH-7-03.4", "SH-7-03.5"], "status": "utkast" },
+            { "id": "SH-7-03-14", "typ": "diagnos", "titel": "Diagnos: medier", "mal": ["SH-7-03.1", "SH-7-03.2", "SH-7-03.3", "SH-7-03.4", "SH-7-03.5"], "status": "utkast" },
+            { "id": "SH-7-03-15", "typ": "repetition", "titel": "En gång till: nyhetsvärdering och källkritik", "mal": ["SH-7-03.1", "SH-7-03.2", "SH-7-03.3", "SH-7-03.4", "SH-7-03.5"], "status": "utkast" },
+            { "id": "SH-7-03-16", "typ": "utmaning", "titel": "Ryktet som sprang fortare än sanningen", "mal": ["SH-7-03.1", "SH-7-03.2", "SH-7-03.3", "SH-7-03.4", "SH-7-03.5"], "status": "utkast" }
+          ]
+        },
+        {
+          "id": "SH-7-04",
+          "titel": "Identitet, grupper och makt",
+          "termin": "vt",
+          "veckor": 2,
+          "laroplan": [
+            "SH.7-9.1.1"
+          ],
+          "forkunskaper": [],
+          "mal": [
+            { "id": "SH-7-04.1", "text": "Jag kan förklara hur identitet formas av grupper, normer och socialisation." },
+            { "id": "SH-7-04.2", "text": "Jag kan förklara begreppen makt, rättvisa, jämlikhet och jämställdhet." },
+            { "id": "SH-7-04.3", "text": "Jag kan resonera om hur socioekonomisk bakgrund, kön, ålder och etnicitet kan påverka människors möjligheter." },
+            { "id": "SH-7-04.4", "text": "Jag kan förklara vad diskriminering är och vilket skydd lagen ger." }
+          ],
+          "missuppfattningar": [
+            "Jämlikhet och jämställdhet är samma sak.",
+            "Alla har samma chanser om de bara anstränger sig.",
+            "Makt är alltid något dåligt.",
+            "Normer är regler som någon har bestämt."
+          ],
+          "blad": [
+            { "id": "SH-7-04-01", "typ": "teori", "titel": "Vem formar dig? Socialisation och grupper", "mal": ["SH-7-04.1"], "status": "utkast" },
+            { "id": "SH-7-04-02", "typ": "ovning", "titel": "Normer omkring oss", "mal": ["SH-7-04.1"], "status": "utkast" },
+            { "id": "SH-7-04-03", "typ": "teori", "titel": "Makt: vem bestämmer och varför?", "mal": ["SH-7-04.2"], "status": "utkast" },
+            { "id": "SH-7-04-04", "typ": "teori", "titel": "Rättvisa, jämlikhet och jämställdhet", "mal": ["SH-7-04.2"], "status": "utkast" },
+            { "id": "SH-7-04-05", "typ": "ovning", "titel": "Fyra begrepp i vardagen", "mal": ["SH-7-04.2"], "status": "utkast" },
+            { "id": "SH-7-04-06", "typ": "teori", "titel": "Olika startlinjer: bakgrund och möjligheter", "mal": ["SH-7-04.3"], "status": "utkast" },
+            { "id": "SH-7-04-07", "typ": "teori", "titel": "Kön, ålder och etnicitet", "mal": ["SH-7-04.3"], "status": "utkast" },
+            { "id": "SH-7-04-08", "typ": "ovning", "titel": "Läs statistiken", "mal": ["SH-7-04.3"], "status": "utkast" },
+            { "id": "SH-7-04-09", "typ": "teori", "titel": "Diskriminering: de sju grunderna", "mal": ["SH-7-04.4"], "status": "utkast" },
+            { "id": "SH-7-04-10", "typ": "ovning", "titel": "Diskriminering eller inte?", "mal": ["SH-7-04.4"], "status": "utkast" },
+            { "id": "SH-7-04-11", "typ": "skriv", "titel": "Har alla samma möjligheter? Resonera på E-, C- och A-nivå", "mal": ["SH-7-04.2", "SH-7-04.3"], "status": "utkast" },
+            { "id": "SH-7-04-12", "typ": "sammanfattning", "titel": "Sammanfattning: identitet och makt", "mal": ["SH-7-04.1", "SH-7-04.2", "SH-7-04.3", "SH-7-04.4"], "status": "utkast" },
+            { "id": "SH-7-04-13", "typ": "diagnos", "titel": "Diagnos: identitet och makt", "mal": ["SH-7-04.1", "SH-7-04.2", "SH-7-04.3", "SH-7-04.4"], "status": "utkast" },
+            { "id": "SH-7-04-14", "typ": "repetition", "titel": "En gång till: makt och jämlikhet", "mal": ["SH-7-04.1", "SH-7-04.2", "SH-7-04.3", "SH-7-04.4"], "status": "utkast" },
+            { "id": "SH-7-04-15", "typ": "utmaning", "titel": "Startlinjen: ett tankeexperiment", "mal": ["SH-7-04.1", "SH-7-04.2", "SH-7-04.3", "SH-7-04.4"], "status": "utkast" }
+          ]
+        }
+      ]
+    },
+    {
+      "ak": "8",
+      "oversikt": "Året visar hur samhällets system fungerar: riksdag, regering, kommuner, regioner och Sametinget, ideologier och partier, pengarnas kretslopp mellan hushåll, företag, banker och det offentliga – och de mänskliga rättigheterna, med de nationella minoriteterna.",
+      "milstolpar": [
+        "Efter åk 8 kan eleven förklara hur Sverige styrs, hur en lag blir till och hur man kan påverka beslut.",
+        "Efter åk 8 kan eleven sakligt beskriva ideologier och skiljelinjer mellan riksdagens partier.",
+        "Efter åk 8 kan eleven förklara det ekonomiska kretsloppet och vad skatterna används till.",
+        "Efter åk 8 kan eleven beskriva de mänskliga rättigheterna, de nationella minoriteterna och samernas ställning som urfolk."
+      ],
+      "enheter": [
+        {
+          "id": "SH-8-01",
+          "titel": "Så styrs Sverige",
+          "termin": "ht",
+          "veckor": 3,
+          "laroplan": [
+            "SH.7-9.3.3",
+            "SH.7-9.3.4"
+          ],
+          "forkunskaper": [
+            "SH-7-01"
+          ],
+          "mal": [
+            { "id": "SH-8-01.1", "text": "Jag kan förklara vad riksdagen och regeringen gör och hur en regering bildas." },
+            { "id": "SH-8-01.2", "text": "Jag kan beskriva hur en lag blir till, från förslag till beslut." },
+            { "id": "SH-8-01.3", "text": "Jag kan förklara vad kommuner, regioner och Sametinget ansvarar för." },
+            { "id": "SH-8-01.4", "text": "Jag kan redogöra för de fyra grundlagarna och varför de är svårare att ändra än andra lagar." },
+            { "id": "SH-8-01.5", "text": "Jag kan ge exempel på var olika beslut fattas och hur jag kan påverka dem." }
+          ],
+          "missuppfattningar": [
+            "Statsministern väljs direkt av folket.",
+            "Regeringen stiftar lagarna.",
+            "Kungen har politisk makt.",
+            "Det största partiet bildar alltid regering."
+          ],
+          "blad": [
+            { "id": "SH-8-01-01", "typ": "teori", "titel": "All makt utgår från folket", "mal": ["SH-8-01.1", "SH-8-01.4"], "status": "utkast" },
+            { "id": "SH-8-01-02", "typ": "teori", "titel": "Valet: så fördelas 349 platser", "mal": ["SH-8-01.1"], "status": "utkast" },
+            { "id": "SH-8-01-03", "typ": "teori", "titel": "Riksdagen: lagar, pengar och kontroll", "mal": ["SH-8-01.1"], "status": "utkast" },
+            { "id": "SH-8-01-04", "typ": "teori", "titel": "Regeringen bildas – och kan fällas", "mal": ["SH-8-01.1"], "status": "utkast" },
+            { "id": "SH-8-01-05", "typ": "ovning", "titel": "Riksdag och regering", "mal": ["SH-8-01.1"], "status": "utkast" },
+            { "id": "SH-8-01-06", "typ": "teori", "titel": "Från idé till lag", "mal": ["SH-8-01.2"], "status": "utkast" },
+            { "id": "SH-8-01-07", "typ": "ovning", "titel": "Lagens väg", "mal": ["SH-8-01.2"], "status": "utkast" },
+            { "id": "SH-8-01-08", "typ": "teori", "titel": "Kommunen och regionen", "mal": ["SH-8-01.3"], "status": "utkast" },
+            { "id": "SH-8-01-09", "typ": "teori", "titel": "Sametinget: myndighet och folkvalt parlament", "mal": ["SH-8-01.3"], "status": "utkast" },
+            { "id": "SH-8-01-10", "typ": "ovning", "titel": "Vem ansvarar för vad?", "mal": ["SH-8-01.3"], "status": "utkast" },
+            { "id": "SH-8-01-11", "typ": "teori", "titel": "Fyra grundlagar", "mal": ["SH-8-01.4"], "status": "utkast" },
+            { "id": "SH-8-01-12", "typ": "ovning", "titel": "Grundlagarna i praktiken", "mal": ["SH-8-01.4"], "status": "utkast" },
+            { "id": "SH-8-01-13", "typ": "teori", "titel": "Påverka: rösta, organisera, debattera, överklaga", "mal": ["SH-8-01.5"], "status": "utkast" },
+            { "id": "SH-8-01-14", "typ": "ovning", "titel": "Var fattas beslutet?", "mal": ["SH-8-01.5"], "status": "utkast" },
+            { "id": "SH-8-01-15", "typ": "laboration", "titel": "Rollspel: kommunfullmäktige beslutar", "mal": ["SH-8-01.3", "SH-8-01.5"], "status": "utkast" },
+            { "id": "SH-8-01-16", "typ": "skriv", "titel": "Hur kan en fjortonåring påverka? Resonera på E-, C- och A-nivå", "mal": ["SH-8-01.5"], "status": "utkast" },
+            { "id": "SH-8-01-17", "typ": "sammanfattning", "titel": "Sammanfattning: Sveriges politiska system", "mal": ["SH-8-01.1", "SH-8-01.2", "SH-8-01.3", "SH-8-01.4", "SH-8-01.5"], "status": "utkast" },
+            { "id": "SH-8-01-18", "typ": "diagnos", "titel": "Diagnos: Sveriges politiska system", "mal": ["SH-8-01.1", "SH-8-01.2", "SH-8-01.3", "SH-8-01.4", "SH-8-01.5"], "status": "utkast" },
+            { "id": "SH-8-01-19", "typ": "repetition", "titel": "En gång till: riksdag, regering och kommun", "mal": ["SH-8-01.1", "SH-8-01.2", "SH-8-01.3", "SH-8-01.4", "SH-8-01.5"], "status": "utkast" },
+            { "id": "SH-8-01-20", "typ": "utmaning", "titel": "Regeringsbildaren: räkna mandat", "mal": ["SH-8-01.1", "SH-8-01.2", "SH-8-01.3", "SH-8-01.4", "SH-8-01.5"], "status": "utkast" }
+          ]
+        },
+        {
+          "id": "SH-8-02",
+          "titel": "Ideologier och partier",
+          "termin": "ht",
+          "veckor": 2,
+          "laroplan": [
+            "SH.7-9.3.2"
+          ],
+          "forkunskaper": [
+            "SH-8-01"
+          ],
+          "mal": [
+            { "id": "SH-8-02.1", "text": "Jag kan beskriva grundtankarna i liberalism, konservatism, socialism och några yngre ideologier." },
+            { "id": "SH-8-02.2", "text": "Jag kan förklara höger–vänster-skalan och andra skiljelinjer i svensk politik." },
+            { "id": "SH-8-02.3", "text": "Jag kan sakligt beskriva riksdagens partier och var de står i några frågor." },
+            { "id": "SH-8-02.4", "text": "Jag kan granska politiska budskap och skilja på sakargument och värdeargument." }
+          ],
+          "missuppfattningar": [
+            "Höger–vänster räcker för att beskriva alla partier.",
+            "Ett partis namn berättar vad det står för.",
+            "Partier som samarbetar tycker lika om allt.",
+            "En ideologi är en åsikt i en enskild fråga."
+          ],
+          "blad": [
+            { "id": "SH-8-02-01", "typ": "teori", "titel": "Vad är en ideologi?", "mal": ["SH-8-02.1"], "status": "utkast" },
+            { "id": "SH-8-02-02", "typ": "teori", "titel": "De tre klassiska: liberalism, konservatism, socialism", "mal": ["SH-8-02.1"], "status": "utkast" },
+            { "id": "SH-8-02-03", "typ": "teori", "titel": "Yngre idéer: ekologism, feminism och nationalism", "mal": ["SH-8-02.1"], "status": "utkast" },
+            { "id": "SH-8-02-04", "typ": "ovning", "titel": "Vilken ideologi talar?", "mal": ["SH-8-02.1"], "status": "utkast" },
+            { "id": "SH-8-02-05", "typ": "teori", "titel": "Höger och vänster – och andra skalor", "mal": ["SH-8-02.2"], "status": "utkast" },
+            { "id": "SH-8-02-06", "typ": "ovning", "titel": "Placera på skalan", "mal": ["SH-8-02.2"], "status": "utkast" },
+            { "id": "SH-8-02-07", "typ": "teori", "titel": "Riksdagens partier: en saklig översikt", "mal": ["SH-8-02.3"], "status": "utkast" },
+            { "id": "SH-8-02-08", "typ": "ovning", "titel": "Parti och ideologi", "mal": ["SH-8-02.3"], "status": "utkast" },
+            { "id": "SH-8-02-09", "typ": "teori", "titel": "Sakargument och värdeargument", "mal": ["SH-8-02.4"], "status": "utkast" },
+            { "id": "SH-8-02-10", "typ": "ovning", "titel": "Granska ett valbudskap", "mal": ["SH-8-02.4"], "status": "utkast" },
+            { "id": "SH-8-02-11", "typ": "laboration", "titel": "Bygg ett parti: från värdering till förslag", "mal": ["SH-8-02.1", "SH-8-02.2"], "status": "utkast" },
+            { "id": "SH-8-02-12", "typ": "skriv", "titel": "En fråga – flera ideologiska svar, på E-, C- och A-nivå", "mal": ["SH-8-02.1", "SH-8-02.2"], "status": "utkast" },
+            { "id": "SH-8-02-13", "typ": "sammanfattning", "titel": "Sammanfattning: ideologier och partier", "mal": ["SH-8-02.1", "SH-8-02.2", "SH-8-02.3", "SH-8-02.4"], "status": "utkast" },
+            { "id": "SH-8-02-14", "typ": "diagnos", "titel": "Diagnos: ideologier och partier", "mal": ["SH-8-02.1", "SH-8-02.2", "SH-8-02.3", "SH-8-02.4"], "status": "utkast" },
+            { "id": "SH-8-02-15", "typ": "repetition", "titel": "En gång till: ideologier och skalor", "mal": ["SH-8-02.1", "SH-8-02.2", "SH-8-02.3", "SH-8-02.4"], "status": "utkast" },
+            { "id": "SH-8-02-16", "typ": "utmaning", "titel": "Valdebatten: byt sida", "mal": ["SH-8-02.1", "SH-8-02.2", "SH-8-02.3", "SH-8-02.4"], "status": "utkast" }
+          ]
+        },
+        {
+          "id": "SH-8-03",
+          "titel": "Pengarnas kretslopp: hushåll, företag, banker och det offentliga",
+          "termin": "vt",
+          "veckor": 3,
+          "laroplan": [
+            "SH.7-9.2.1",
+            "SH.7-9.1.2"
+          ],
+          "forkunskaper": [],
+          "mal": [
+            { "id": "SH-8-03.1", "text": "Jag kan göra en hushållsbudget och förklara inkomster, utgifter, sparande och lån." },
+            { "id": "SH-8-03.2", "text": "Jag kan förklara hur företag fungerar och hur priser påverkas av utbud och efterfrågan." },
+            { "id": "SH-8-03.3", "text": "Jag kan förklara bankernas roll och vad ränta är." },
+            { "id": "SH-8-03.4", "text": "Jag kan beskriva det ekonomiska kretsloppet mellan hushåll, företag, banker och offentlig sektor." },
+            { "id": "SH-8-03.5", "text": "Jag kan förklara vad skatterna används till och hur välfärden betalas." }
+          ],
+          "missuppfattningar": [
+            "Banken förvarar mina pengar i ett valv.",
+            "Staten har egna pengar.",
+            "Ett högt pris betyder att varan var dyr att tillverka.",
+            "Köp nu, betala senare kostar ingenting."
+          ],
+          "blad": [
+            { "id": "SH-8-03-01", "typ": "teori", "titel": "Pengar in, pengar ut: hushållets ekonomi", "mal": ["SH-8-03.1"], "status": "utkast" },
+            { "id": "SH-8-03-02", "typ": "ovning", "titel": "Gör en budget", "mal": ["SH-8-03.1"], "status": "utkast" },
+            { "id": "SH-8-03-03", "typ": "teori", "titel": "Spara och låna: ränta på ränta", "mal": ["SH-8-03.1", "SH-8-03.3"], "status": "utkast" },
+            { "id": "SH-8-03-04", "typ": "ovning", "titel": "Vad kostar lånet?", "mal": ["SH-8-03.3"], "status": "utkast" },
+            { "id": "SH-8-03-05", "typ": "teori", "titel": "Företaget: idé, kostnad och vinst", "mal": ["SH-8-03.2"], "status": "utkast" },
+            { "id": "SH-8-03-06", "typ": "teori", "titel": "Utbud och efterfrågan: så sätts priset", "mal": ["SH-8-03.2"], "status": "utkast" },
+            { "id": "SH-8-03-07", "typ": "ovning", "titel": "Marknaden i klassrummet", "mal": ["SH-8-03.2"], "status": "utkast" },
+            { "id": "SH-8-03-08", "typ": "teori", "titel": "Banken: mellanhand mellan sparare och låntagare", "mal": ["SH-8-03.3"], "status": "utkast" },
+            { "id": "SH-8-03-09", "typ": "teori", "titel": "Det ekonomiska kretsloppet", "mal": ["SH-8-03.4"], "status": "utkast" },
+            { "id": "SH-8-03-10", "typ": "ovning", "titel": "Följ hundralappen", "mal": ["SH-8-03.4"], "status": "utkast" },
+            { "id": "SH-8-03-11", "typ": "teori", "titel": "Skatten och välfärden: vad får vi för pengarna?", "mal": ["SH-8-03.5"], "status": "utkast" },
+            { "id": "SH-8-03-12", "typ": "ovning", "titel": "Kommunens, regionens och statens pengar", "mal": ["SH-8-03.5"], "status": "utkast" },
+            { "id": "SH-8-03-13", "typ": "teori", "titel": "Konsumentens rätt: när köpet går fel", "mal": ["SH-8-03.1"], "status": "utkast" },
+            { "id": "SH-8-03-14", "typ": "skriv", "titel": "Vad händer i kretsloppet om …? Samband i flera led på E-, C- och A-nivå", "mal": ["SH-8-03.4", "SH-8-03.5"], "status": "utkast" },
+            { "id": "SH-8-03-15", "typ": "sammanfattning", "titel": "Sammanfattning: ekonomins kretslopp", "mal": ["SH-8-03.1", "SH-8-03.2", "SH-8-03.3", "SH-8-03.4", "SH-8-03.5"], "status": "utkast" },
+            { "id": "SH-8-03-16", "typ": "diagnos", "titel": "Diagnos: ekonomins kretslopp", "mal": ["SH-8-03.1", "SH-8-03.2", "SH-8-03.3", "SH-8-03.4", "SH-8-03.5"], "status": "utkast" },
+            { "id": "SH-8-03-17", "typ": "repetition", "titel": "En gång till: budget, ränta och kretslopp", "mal": ["SH-8-03.1", "SH-8-03.2", "SH-8-03.3", "SH-8-03.4", "SH-8-03.5"], "status": "utkast" },
+            { "id": "SH-8-03-18", "typ": "utmaning", "titel": "Starta ett skolföretag: räkna på idén", "mal": ["SH-8-03.1", "SH-8-03.2", "SH-8-03.3", "SH-8-03.4", "SH-8-03.5"], "status": "utkast" }
+          ]
+        },
+        {
+          "id": "SH-8-04",
+          "titel": "Mänskliga rättigheter och nationella minoriteter",
+          "termin": "vt",
+          "veckor": 2,
+          "laroplan": [
+            "SH.7-9.4.1",
+            "SH.7-9.4.2",
+            "SH.7-9.4.3"
+          ],
+          "forkunskaper": [
+            "SH-7-01"
+          ],
+          "mal": [
+            { "id": "SH-8-04.1", "text": "Jag kan beskriva de mänskliga rättigheterna och hur de skyddas av FN, Europakonventionen och svensk lag." },
+            { "id": "SH-8-04.2", "text": "Jag kan ge exempel på kränkningar av rättigheter i världen och på arbete för att stoppa dem." },
+            { "id": "SH-8-04.3", "text": "Jag kan redogöra för Sveriges fem nationella minoriteter, deras språk och rättigheter." },
+            { "id": "SH-8-04.4", "text": "Jag kan förklara samernas ställning som urfolk och hur minoritetspolitiken har vuxit fram." },
+            { "id": "SH-8-04.5", "text": "Jag kan resonera om vad som händer när rättigheter krockar." }
+          ],
+          "missuppfattningar": [
+            "Mänskliga rättigheter gäller automatiskt överallt.",
+            "En nationell minoritet är en invandrargrupp.",
+            "Rättigheter kränks bara i diktaturer långt borta.",
+            "Samerna är en minoritet som alla andra."
+          ],
+          "blad": [
+            { "id": "SH-8-04-01", "typ": "teori", "titel": "Trettio artiklar: FN:s förklaring 1948", "mal": ["SH-8-04.1"], "status": "utkast" },
+            { "id": "SH-8-04-02", "typ": "teori", "titel": "Från ord till skydd: konventioner och domstolar", "mal": ["SH-8-04.1"], "status": "utkast" },
+            { "id": "SH-8-04-03", "typ": "teori", "titel": "Barnkonventionen – en svensk lag", "mal": ["SH-8-04.1", "SH-8-04.5"], "status": "utkast" },
+            { "id": "SH-8-04-04", "typ": "ovning", "titel": "Vilken rättighet?", "mal": ["SH-8-04.1"], "status": "utkast" },
+            { "id": "SH-8-04-05", "typ": "teori", "titel": "När rättigheterna kränks", "mal": ["SH-8-04.2"], "status": "utkast" },
+            { "id": "SH-8-04-06", "typ": "teori", "titel": "De som försvarar rättigheterna", "mal": ["SH-8-04.2"], "status": "utkast" },
+            { "id": "SH-8-04-07", "typ": "ovning", "titel": "Fall från världen", "mal": ["SH-8-04.2"], "status": "utkast" },
+            { "id": "SH-8-04-08", "typ": "teori", "titel": "Sveriges fem nationella minoriteter", "mal": ["SH-8-04.3"], "status": "utkast" },
+            { "id": "SH-8-04-09", "typ": "ovning", "titel": "Minoriteter och minoritetsspråk", "mal": ["SH-8-04.3"], "status": "utkast" },
+            { "id": "SH-8-04-10", "typ": "teori", "titel": "Samerna – urfolk i fyra länder", "mal": ["SH-8-04.4"], "status": "utkast" },
+            { "id": "SH-8-04-11", "typ": "teori", "titel": "Från försvenskning till erkännande", "mal": ["SH-8-04.4"], "status": "utkast" },
+            { "id": "SH-8-04-12", "typ": "ovning", "titel": "Minoritetspolitikens tidslinje", "mal": ["SH-8-04.4"], "status": "utkast" },
+            { "id": "SH-8-04-13", "typ": "teori", "titel": "När rättigheter krockar", "mal": ["SH-8-04.5"], "status": "utkast" },
+            { "id": "SH-8-04-14", "typ": "skriv", "titel": "Rättighet mot rättighet: resonera på E-, C- och A-nivå", "mal": ["SH-8-04.5"], "status": "utkast" },
+            { "id": "SH-8-04-15", "typ": "sammanfattning", "titel": "Sammanfattning: mänskliga rättigheter", "mal": ["SH-8-04.1", "SH-8-04.2", "SH-8-04.3", "SH-8-04.4", "SH-8-04.5"], "status": "utkast" },
+            { "id": "SH-8-04-16", "typ": "diagnos", "titel": "Diagnos: mänskliga rättigheter", "mal": ["SH-8-04.1", "SH-8-04.2", "SH-8-04.3", "SH-8-04.4", "SH-8-04.5"], "status": "utkast" },
+            { "id": "SH-8-04-17", "typ": "repetition", "titel": "En gång till: rättigheter och minoriteter", "mal": ["SH-8-04.1", "SH-8-04.2", "SH-8-04.3", "SH-8-04.4", "SH-8-04.5"], "status": "utkast" },
+            { "id": "SH-8-04-18", "typ": "utmaning", "titel": "Renbetet och vindkraftsparken", "mal": ["SH-8-04.1", "SH-8-04.2", "SH-8-04.3", "SH-8-04.4", "SH-8-04.5"], "status": "utkast" }
+          ]
+        }
+      ]
+    },
+    {
+      "ak": "9",
+      "oversikt": "Året sätter Sverige i världen: konjunkturer, räntor och arbetsmarknad, välfärdens system, migration och integration, EU, FN och Norden. Det avslutas med att eleven själv granskar en samhällsfråga ur flera perspektiv.",
+      "milstolpar": [
+        "I slutet av åk 9 visar eleven kunskaper om demokratiska värden och beslutsprocesser och om mänskliga rättigheter och för resonemang om demokratins möjligheter och utmaningar (bedöms i slutet av åk 9).",
+        "Eleven visar kunskaper om förhållanden och strukturer i samhället och beskriver samband inom och mellan olika samhällsstrukturer – enkla (E), förhållandevis komplexa (C) eller komplexa (A) (bedöms i slutet av åk 9).",
+        "Eleven för resonemang om hur individer och grupper kan påverka och påverkas av förhållanden och strukturer i samhället (bedöms i slutet av åk 9).",
+        "Eleven för resonemang om samhällsfrågor utifrån kunskaper om förhållanden och strukturer i samhället (bedöms i slutet av åk 9).",
+        "Eleven granskar information och åsikter som rör samhällsfrågor i olika källor med källkritiska argument (bedöms i slutet av åk 9)."
+      ],
+      "enheter": [
+        {
+          "id": "SH-9-01",
+          "titel": "Samhällsekonomi, arbetsmarknad och fördelning",
+          "termin": "ht",
+          "veckor": 3,
+          "laroplan": [
+            "SH.7-9.2.1",
+            "SH.7-9.2.4",
+            "SH.7-9.2.3"
+          ],
+          "forkunskaper": [
+            "SH-8-03"
+          ],
+          "mal": [
+            { "id": "SH-9-01.1", "text": "Jag kan förklara begreppen BNP, konjunktur, inflation och arbetslöshet." },
+            { "id": "SH-9-01.2", "text": "Jag kan förklara hur Riksbankens ränta och statens budget används för att påverka ekonomin." },
+            { "id": "SH-9-01.3", "text": "Jag kan beskriva hur arbetsmarknaden fungerar: parter, kollektivavtal, lönebildning, arbetsrätt och arbetsmiljö." },
+            { "id": "SH-9-01.4", "text": "Jag kan resonera om orsaker till och konsekvenser av ojämlik fördelning av inkomster och förmögenheter." },
+            { "id": "SH-9-01.5", "text": "Jag kan beskriva hur arbetslivet förändras och vad det betyder för den som ska ut i arbete." }
+          ],
+          "missuppfattningar": [
+            "Sverige har en minimilön som bestäms i lag.",
+            "Riksbanken är en vanlig bank som styrs av regeringen.",
+            "Staten bestämmer lönerna.",
+            "Inflation betyder att allt blir dyrare för alltid."
+          ],
+          "blad": [
+            { "id": "SH-9-01-01", "typ": "teori", "titel": "Hur mår ekonomin? BNP och konjunkturer", "mal": ["SH-9-01.1"], "status": "utkast" },
+            { "id": "SH-9-01-02", "typ": "teori", "titel": "Inflation: när pengarna krymper", "mal": ["SH-9-01.1"], "status": "utkast" },
+            { "id": "SH-9-01-03", "typ": "ovning", "titel": "Läs konjunkturen", "mal": ["SH-9-01.1"], "status": "utkast" },
+            { "id": "SH-9-01-04", "typ": "teori", "titel": "Riksbanken och räntan", "mal": ["SH-9-01.2"], "status": "utkast" },
+            { "id": "SH-9-01-05", "typ": "teori", "titel": "Statens budget: gasa eller bromsa", "mal": ["SH-9-01.2"], "status": "utkast" },
+            { "id": "SH-9-01-06", "typ": "ovning", "titel": "Vad händer om räntan höjs?", "mal": ["SH-9-01.2"], "status": "utkast" },
+            { "id": "SH-9-01-07", "typ": "teori", "titel": "Arbetsmarknaden: den svenska modellen", "mal": ["SH-9-01.3"], "status": "utkast" },
+            { "id": "SH-9-01-08", "typ": "teori", "titel": "Lön: varför tjänar människor olika?", "mal": ["SH-9-01.3"], "status": "utkast" },
+            { "id": "SH-9-01-09", "typ": "teori", "titel": "Dina rättigheter på jobbet: arbetsrätt och arbetsmiljö", "mal": ["SH-9-01.3"], "status": "utkast" },
+            { "id": "SH-9-01-10", "typ": "ovning", "titel": "Sommarjobbet", "mal": ["SH-9-01.3"], "status": "utkast" },
+            { "id": "SH-9-01-11", "typ": "teori", "titel": "Arbetslöshet: orsaker och skyddsnät", "mal": ["SH-9-01.1", "SH-9-01.3"], "status": "utkast" },
+            { "id": "SH-9-01-12", "typ": "teori", "titel": "Inkomst och förmögenhet: hur ojämlikt är det?", "mal": ["SH-9-01.4"], "status": "utkast" },
+            { "id": "SH-9-01-13", "typ": "ovning", "titel": "Fördelning i diagram", "mal": ["SH-9-01.4"], "status": "utkast" },
+            { "id": "SH-9-01-14", "typ": "teori", "titel": "Framtidens arbete", "mal": ["SH-9-01.5"], "status": "utkast" },
+            { "id": "SH-9-01-15", "typ": "ovning", "titel": "Debattkort: kortare arbetsdag?", "mal": ["SH-9-01.3", "SH-9-01.5"], "status": "utkast" },
+            { "id": "SH-9-01-16", "typ": "skriv", "titel": "Analysera en ekonomisk förändring i flera led på E-, C- och A-nivå", "mal": ["SH-9-01.1", "SH-9-01.2"], "status": "utkast" },
+            { "id": "SH-9-01-17", "typ": "sammanfattning", "titel": "Sammanfattning: samhällsekonomi och arbete", "mal": ["SH-9-01.1", "SH-9-01.2", "SH-9-01.3", "SH-9-01.4", "SH-9-01.5"], "status": "utkast" },
+            { "id": "SH-9-01-18", "typ": "diagnos", "titel": "Diagnos: samhällsekonomi och arbete", "mal": ["SH-9-01.1", "SH-9-01.2", "SH-9-01.3", "SH-9-01.4", "SH-9-01.5"], "status": "utkast" },
+            { "id": "SH-9-01-19", "typ": "repetition", "titel": "En gång till: konjunktur, ränta och arbetsmarknad", "mal": ["SH-9-01.1", "SH-9-01.2", "SH-9-01.3", "SH-9-01.4", "SH-9-01.5"], "status": "utkast" },
+            { "id": "SH-9-01-20", "typ": "utmaning", "titel": "Du är finansminister i ett år", "mal": ["SH-9-01.1", "SH-9-01.2", "SH-9-01.3", "SH-9-01.4", "SH-9-01.5"], "status": "utkast" }
+          ]
+        },
+        {
+          "id": "SH-9-02",
+          "titel": "Välfärd, migration och integration",
+          "termin": "ht",
+          "veckor": 2,
+          "laroplan": [
+            "SH.7-9.1.2",
+            "SH.7-9.1.3",
+            "SH.7-9.1.1",
+            "SH.7-9.2.3"
+          ],
+          "forkunskaper": [
+            "SH-8-03"
+          ],
+          "mal": [
+            { "id": "SH-9-02.1", "text": "Jag kan beskriva hur välfärdssystemet fungerar: försäkringar, tjänster och bidrag." },
+            { "id": "SH-9-02.2", "text": "Jag kan förklara olika skäl till migration till Sverige och vad som gäller för asyl och uppehållstillstånd." },
+            { "id": "SH-9-02.3", "text": "Jag kan förklara begreppen integration och segregation och resonera om orsaker och konsekvenser." },
+            { "id": "SH-9-02.4", "text": "Jag kan jämföra olika perspektiv på välfärdens och integrationens utmaningar." }
+          ],
+          "missuppfattningar": [
+            "Invandring är något nytt i Sverige.",
+            "Alla som invandrar är flyktingar.",
+            "Bidrag och försäkring är samma sak.",
+            "Segregation handlar bara om var utrikes födda bor."
+          ],
+          "blad": [
+            { "id": "SH-9-02-01", "typ": "teori", "titel": "Välfärdens tre delar: försäkringar, tjänster och bidrag", "mal": ["SH-9-02.1"], "status": "utkast" },
+            { "id": "SH-9-02-02", "typ": "teori", "titel": "Välfärden genom ett liv", "mal": ["SH-9-02.1"], "status": "utkast" },
+            { "id": "SH-9-02-03", "typ": "teori", "titel": "Sjukvården och a-kassan på nära håll", "mal": ["SH-9-02.1"], "status": "utkast" },
+            { "id": "SH-9-02-04", "typ": "ovning", "titel": "Vem betalar, vem får?", "mal": ["SH-9-02.1"], "status": "utkast" },
+            { "id": "SH-9-02-05", "typ": "teori", "titel": "Varför kommer människor till Sverige?", "mal": ["SH-9-02.2"], "status": "utkast" },
+            { "id": "SH-9-02-06", "typ": "teori", "titel": "Asyl: från ansökan till beslut", "mal": ["SH-9-02.2"], "status": "utkast" },
+            { "id": "SH-9-02-07", "typ": "ovning", "titel": "Migrationens ord", "mal": ["SH-9-02.2"], "status": "utkast" },
+            { "id": "SH-9-02-08", "typ": "teori", "titel": "Integration och segregation", "mal": ["SH-9-02.3"], "status": "utkast" },
+            { "id": "SH-9-02-09", "typ": "ovning", "titel": "Läs kartan över en stad", "mal": ["SH-9-02.3"], "status": "utkast" },
+            { "id": "SH-9-02-10", "typ": "teori", "titel": "Välfärdens utmaningar: fler äldre, färre som arbetar", "mal": ["SH-9-02.4"], "status": "utkast" },
+            { "id": "SH-9-02-11", "typ": "ovning", "titel": "Debattkort: olika syn på integration", "mal": ["SH-9-02.4"], "status": "utkast" },
+            { "id": "SH-9-02-12", "typ": "skriv", "titel": "Analysera en samhällsfråga ur flera perspektiv på E-, C- och A-nivå", "mal": ["SH-9-02.3", "SH-9-02.4"], "status": "utkast" },
+            { "id": "SH-9-02-13", "typ": "sammanfattning", "titel": "Sammanfattning: välfärd och migration", "mal": ["SH-9-02.1", "SH-9-02.2", "SH-9-02.3", "SH-9-02.4"], "status": "utkast" },
+            { "id": "SH-9-02-14", "typ": "diagnos", "titel": "Diagnos: välfärd och migration", "mal": ["SH-9-02.1", "SH-9-02.2", "SH-9-02.3", "SH-9-02.4"], "status": "utkast" },
+            { "id": "SH-9-02-15", "typ": "repetition", "titel": "En gång till: välfärd och migration", "mal": ["SH-9-02.1", "SH-9-02.2", "SH-9-02.3", "SH-9-02.4"], "status": "utkast" },
+            { "id": "SH-9-02-16", "typ": "utmaning", "titel": "Kommunens budget: tio miljoner för lite", "mal": ["SH-9-02.1", "SH-9-02.2", "SH-9-02.3", "SH-9-02.4"], "status": "utkast" }
+          ]
+        },
+        {
+          "id": "SH-9-03",
+          "titel": "EU, FN och Norden – en värld som hänger ihop",
+          "termin": "vt",
+          "veckor": 3,
+          "laroplan": [
+            "SH.7-9.3.3",
+            "SH.7-9.3.5",
+            "SH.7-9.2.2",
+            "SH.7-9.4.1"
+          ],
+          "forkunskaper": [
+            "SH-8-01",
+            "SH-8-04"
+          ],
+          "mal": [
+            { "id": "SH-9-03.1", "text": "Jag kan förklara varför EU bildades och hur EU:s institutioner fattar beslut." },
+            { "id": "SH-9-03.2", "text": "Jag kan ge exempel på hur EU påverkar Sverige och min vardag." },
+            { "id": "SH-9-03.3", "text": "Jag kan redogöra för FN:s syfte, huvudorgan och verksamhet och för dess begränsningar." },
+            { "id": "SH-9-03.4", "text": "Jag kan beskriva det nordiska samarbetets bakgrund och innehåll." },
+            { "id": "SH-9-03.5", "text": "Jag kan förklara hur länder är beroende av varandra i en globaliserad ekonomi." }
+          ],
+          "missuppfattningar": [
+            "EU är ett land som bestämmer allt i Sverige.",
+            "FN är en världsregering med egen armé.",
+            "Europarådet och Europeiska rådet är samma sak.",
+            "Globaliseringen är bra – eller dålig – för alla."
+          ],
+          "blad": [
+            { "id": "SH-9-03-01", "typ": "teori", "titel": "Från kol och stål till 27 länder", "mal": ["SH-9-03.1"], "status": "utkast" },
+            { "id": "SH-9-03-02", "typ": "teori", "titel": "EU:s institutioner: vem gör vad?", "mal": ["SH-9-03.1"], "status": "utkast" },
+            { "id": "SH-9-03-03", "typ": "ovning", "titel": "EU:s beslutsmaskin", "mal": ["SH-9-03.1"], "status": "utkast" },
+            { "id": "SH-9-03-04", "typ": "teori", "titel": "EU i vardagen: den inre marknaden och de fyra friheterna", "mal": ["SH-9-03.2"], "status": "utkast" },
+            { "id": "SH-9-03-05", "typ": "teori", "titel": "Vem bestämmer – Bryssel eller Stockholm?", "mal": ["SH-9-03.2"], "status": "utkast" },
+            { "id": "SH-9-03-06", "typ": "ovning", "titel": "EU-beslut eller svenskt beslut?", "mal": ["SH-9-03.2"], "status": "utkast" },
+            { "id": "SH-9-03-07", "typ": "teori", "titel": "FN: fred, rättigheter och utveckling", "mal": ["SH-9-03.3"], "status": "utkast" },
+            { "id": "SH-9-03-08", "typ": "teori", "titel": "Säkerhetsrådet och vetot", "mal": ["SH-9-03.3"], "status": "utkast" },
+            { "id": "SH-9-03-09", "typ": "ovning", "titel": "FN:s organ och uppdrag", "mal": ["SH-9-03.3"], "status": "utkast" },
+            { "id": "SH-9-03-10", "typ": "teori", "titel": "Norden: grannar som samarbetar", "mal": ["SH-9-03.4"], "status": "utkast" },
+            { "id": "SH-9-03-11", "typ": "ovning", "titel": "Nordiskt samarbete", "mal": ["SH-9-03.4"], "status": "utkast" },
+            { "id": "SH-9-03-12", "typ": "teori", "titel": "Globalisering: beroende åt alla håll", "mal": ["SH-9-03.5"], "status": "utkast" },
+            { "id": "SH-9-03-13", "typ": "teori", "titel": "Konflikter och säkerhet: Nato, sanktioner och diplomati", "mal": ["SH-9-03.3", "SH-9-03.5"], "status": "utkast" },
+            { "id": "SH-9-03-14", "typ": "ovning", "titel": "Vinnare och förlorare i globaliseringen", "mal": ["SH-9-03.5"], "status": "utkast" },
+            { "id": "SH-9-03-15", "typ": "laboration", "titel": "Rollspel: säkerhetsrådet sammanträder", "mal": ["SH-9-03.3"], "status": "utkast" },
+            { "id": "SH-9-03-16", "typ": "skriv", "titel": "Mer eller mindre samarbete? Resonera på E-, C- och A-nivå", "mal": ["SH-9-03.2", "SH-9-03.5"], "status": "utkast" },
+            { "id": "SH-9-03-17", "typ": "sammanfattning", "titel": "Sammanfattning: internationellt samarbete", "mal": ["SH-9-03.1", "SH-9-03.2", "SH-9-03.3", "SH-9-03.4", "SH-9-03.5"], "status": "utkast" },
+            { "id": "SH-9-03-18", "typ": "diagnos", "titel": "Diagnos: internationellt samarbete", "mal": ["SH-9-03.1", "SH-9-03.2", "SH-9-03.3", "SH-9-03.4", "SH-9-03.5"], "status": "utkast" },
+            { "id": "SH-9-03-19", "typ": "repetition", "titel": "En gång till: EU, FN och Norden", "mal": ["SH-9-03.1", "SH-9-03.2", "SH-9-03.3", "SH-9-03.4", "SH-9-03.5"], "status": "utkast" },
+            { "id": "SH-9-03-20", "typ": "utmaning", "titel": "Krisen vid gränsfloden: vem kan göra vad?", "mal": ["SH-9-03.1", "SH-9-03.2", "SH-9-03.3", "SH-9-03.4", "SH-9-03.5"], "status": "utkast" }
+          ]
+        },
+        {
+          "id": "SH-9-04",
+          "titel": "Granska en samhällsfråga",
+          "termin": "vt",
+          "veckor": 2,
+          "laroplan": [
+            "SH.7-9.6.1",
+            "SH.7-9.6.2",
+            "SH.7-9.3.4",
+            "SH.7-9.5.2"
+          ],
+          "forkunskaper": [
+            "SH-7-03"
+          ],
+          "mal": [
+            { "id": "SH-9-04.1", "text": "Jag kan formulera en samhällsfråga och se den lokalt, nationellt och globalt." },
+            { "id": "SH-9-04.2", "text": "Jag kan analysera en fråga med modellen orsaker–konsekvenser–åtgärder på individ-, grupp- och samhällsnivå." },
+            { "id": "SH-9-04.3", "text": "Jag kan granska källor, statistik och argument och upptäcka vanliga tankefel." },
+            { "id": "SH-9-04.4", "text": "Jag kan redovisa en egen analys med flera perspektiv och ett underbyggt ställningstagande." }
+          ],
+          "missuppfattningar": [
+            "En analys är samma sak som en åsikt.",
+            "Statistik kan inte ljuga.",
+            "Två sidor av en fråga är alltid lika väl underbyggda.",
+            "Ett samband bevisar en orsak."
+          ],
+          "blad": [
+            { "id": "SH-9-04-01", "typ": "teori", "titel": "Vad är en samhällsfråga?", "mal": ["SH-9-04.1"], "status": "utkast" },
+            { "id": "SH-9-04-02", "typ": "ovning", "titel": "Från problem till fråga", "mal": ["SH-9-04.1"], "status": "utkast" },
+            { "id": "SH-9-04-03", "typ": "teori", "titel": "Analysmodellen: orsaker, konsekvenser, åtgärder", "mal": ["SH-9-04.2"], "status": "utkast" },
+            { "id": "SH-9-04-04", "typ": "teori", "titel": "Tre nivåer: individ, grupp och samhälle", "mal": ["SH-9-04.2"], "status": "utkast" },
+            { "id": "SH-9-04-05", "typ": "ovning", "titel": "Fyll modellen", "mal": ["SH-9-04.2"], "status": "utkast" },
+            { "id": "SH-9-04-06", "typ": "teori", "titel": "Statistik som lurar ögat", "mal": ["SH-9-04.3"], "status": "utkast" },
+            { "id": "SH-9-04-07", "typ": "ovning", "titel": "Granska diagrammen", "mal": ["SH-9-04.3"], "status": "utkast" },
+            { "id": "SH-9-04-08", "typ": "teori", "titel": "Tankefel och fula knep i debatten", "mal": ["SH-9-04.3"], "status": "utkast" },
+            { "id": "SH-9-04-09", "typ": "ovning", "titel": "Hitta argumentationsfelet", "mal": ["SH-9-04.3"], "status": "utkast" },
+            { "id": "SH-9-04-10", "typ": "teori", "titel": "Perspektiv: vem berörs och vad vill de?", "mal": ["SH-9-04.4"], "status": "utkast" },
+            { "id": "SH-9-04-11", "typ": "ovning", "titel": "Samma fråga, fyra perspektiv", "mal": ["SH-9-04.4"], "status": "utkast" },
+            { "id": "SH-9-04-12", "typ": "projekt", "titel": "Slutuppgift åk 9: min samhällsfråga", "mal": ["SH-9-04.1", "SH-9-04.2", "SH-9-04.3", "SH-9-04.4"], "status": "utkast" },
+            { "id": "SH-9-04-13", "typ": "skriv", "titel": "Skriv analysen: disposition och checklista för E, C och A", "mal": ["SH-9-04.4"], "status": "utkast" },
+            { "id": "SH-9-04-14", "typ": "sammanfattning", "titel": "Sammanfattning: granska samhällsfrågor", "mal": ["SH-9-04.1", "SH-9-04.2", "SH-9-04.3", "SH-9-04.4"], "status": "utkast" },
+            { "id": "SH-9-04-15", "typ": "diagnos", "titel": "Diagnos: granska samhällsfrågor", "mal": ["SH-9-04.1", "SH-9-04.2", "SH-9-04.3", "SH-9-04.4"], "status": "utkast" },
+            { "id": "SH-9-04-16", "typ": "repetition", "titel": "En gång till: analysmodellen", "mal": ["SH-9-04.1", "SH-9-04.2", "SH-9-04.3", "SH-9-04.4"], "status": "utkast" },
+            { "id": "SH-9-04-17", "typ": "utmaning", "titel": "Granskaren: tre källor om samma fråga", "mal": ["SH-9-04.1", "SH-9-04.2", "SH-9-04.3", "SH-9-04.4"], "status": "utkast" }
+          ]
+        }
+      ]
+    }
+  ]
+}

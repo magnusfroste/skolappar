@@ -27,6 +27,7 @@ import { TERMS, MAILINGS, PLACEHOLDERS } from './mailings.mjs';
 import { markdownToHtml } from './markdown.mjs';
 import { landing } from './landing.mjs';
 import { createLaroplan } from './laroplan.mjs';
+import { loadStigen } from './stigen.mjs';
 import { maybeCheckCurriculum } from './curriculum-check.mjs';
 import { validate, ValidationError, isUuid, SOURCE_URL } from './validate.mjs';
 import { HttpError, MB, readBody, readJson, sendJson, sendText, sendError, clientIp, escapeHtml } from './http.mjs';
@@ -105,9 +106,12 @@ export function createApp(config, { fetchImpl = globalThis.fetch, fetchOutside, 
   const images = createImageStore(config.dataDir, db);
   const importer = createImporter({ store, images, fetchImpl: fetchOutside, log });
   const journey = createJourney({ shipholm, store, mailer, siteUrl: config.siteUrl, fetchImpl, log });
-  const laroplan = createLaroplan({ curriculum, store });
+  // Stigen: the study plan and its sheets, read from the files under server/content/stigen/ (nothing is stored)
+  const stigen = loadStigen({ curriculum, siteUrl: config.siteUrl, log });
+  stigen.warm();
+  const laroplan = createLaroplan({ curriculum, store, stigen });
   const checkCurriculumNow = () => maybeCheckCurriculum({ store, log, force: true });
-  const mcp = createMcpHandler({ checkCurriculumNow, store, images: { ...images, download: (u) => images.download(u, { fetchImpl: fetchOutside }) }, checkApp, journey, content, curriculum, siteUrl: config.siteUrl, log });
+  const mcp = createMcpHandler({ checkCurriculumNow, store, images: { ...images, download: (u) => images.download(u, { fetchImpl: fetchOutside }) }, checkApp, journey, content, curriculum, stigen, siteUrl: config.siteUrl, log });
   const statics = createStatic(config.distDir);
   const submitLimiter = createRateLimiter({ limit: config.submitLimit, windowMs: HOUR });
   const checkLimiter = createRateLimiter({ limit: config.checkLimit || 30, windowMs: HOUR });
@@ -350,6 +354,27 @@ export function createApp(config, { fetchImpl = globalThis.fetch, fetchOutside, 
   route('GET', '/api/laroplan', () => laroplanPage('/vad-ska-man-kunna'));
   route('GET', '/api/laroplan/:subject', ({ params }) => laroplanPage(`/vad-ska-man-kunna/${params.subject}`));
   route('GET', '/api/laroplan/:subject/:grade', ({ params }) => laroplanPage(`/vad-ska-man-kunna/${params.subject}/${params.grade}`));
+  // Stigen: the model of a page (server/stigen.mjs) – the same one the server renders as text. A planned sheet
+  // answers with what the plan says about it (kind 'planned'); the page's own address answers 404.
+  const stigenPage = (path) => {
+    const page = stigen.page(path);
+    if (page?.status === 301) return { redirect: page.location };
+    return found(page, 'Page not found');
+  };
+  const part = (v) => String(v).replace(/\//g, '');
+  route('GET', '/api/stigen', () => stigenPage('/stigen'));
+  route('GET', '/api/stigen/tackning', () => stigenPage('/stigen/tackning'));
+  route('GET', '/api/stigen/amne/:subject', ({ params }) => stigenPage(`/stigen/${part(params.subject)}`));
+  route('GET', '/api/stigen/amne/:subject/:grade', ({ params }) => stigenPage(`/stigen/${part(params.subject)}/${part(params.grade)}`));
+  route('GET', '/api/stigen/enhet/:id', ({ params }) => stigenPage(`/stigen/enhet/${part(params.id)}`));
+  route('GET', '/api/stigen/enhet/:id/hafte', ({ params }) => stigenPage(`/stigen/enhet/${part(params.id)}/hafte`));
+  route('GET', '/api/stigen/blad/:id', ({ params }) => stigenPage(`/stigen/blad/${part(params.id)}`));
+  // the units that take up a point of the curriculum (MA.4-6.1.2) or any point of an area (MA.4-6.1)
+  route('GET', '/api/stigen/laroplan/:id', ({ params }) => {
+    const id = params.id;
+    if (!curriculum.point(id) && !curriculum.area(id)) throw new HttpError(404, 'Unknown curriculum point or area');
+    return { id, units: curriculum.point(id) ? stigen.unitsForPoint(id) : stigen.unitsForArea(id) };
+  });
   // exact quotes from the curriculum with where they stand (what a chat or an agent may cite)
   route('GET', '/api/curriculum/quotes', ({ query }) => {
     const quotes = curriculum.quotes({ q: query.get('q') || '', subject: query.get('subject') || undefined, stage: query.get('stage') || undefined,
@@ -873,7 +898,7 @@ a.btn{display:inline-block;margin-top:16px;padding:12px 22px;border-radius:999px
       });
     }
     if (path === '/sitemap.xml') {
-      return sendText(res, 200, buildSitemap(store, config.siteUrl, laroplan), 'application/xml; charset=utf-8', { 'Cache-Control': 'public, max-age=3600' });
+      return sendText(res, 200, buildSitemap(store, config.siteUrl, laroplan, stigen), 'application/xml; charset=utf-8', { 'Cache-Control': 'public, max-age=3600' });
     }
     // new app keys: the mailed link shows a button first (a mail scanner opening it changes nothing)
     const keys = /^\/nyckel\/([^/]+)\/?$/.exec(path);
@@ -915,7 +940,7 @@ a.btn{display:inline-block;margin-top:16px;padding:12px 22px;border-radius:999px
     if (path.startsWith('/assets/')) throw new HttpError(404, 'Not found');
     // Every page gets its own title, description, canonical address and text in the HTML itself
     // (server/prerender.mjs); an address that is no page answers 404 with the app's "finns inte".
-    const page = pageFor(path, { store, siteUrl: config.siteUrl, laroplan });
+    const page = pageFor(path, { store, siteUrl: config.siteUrl, laroplan, stigen });
     if (page.location) {
       res.writeHead(page.status, { Location: page.location, 'Cache-Control': 'public, max-age=3600' });
       return res.end();

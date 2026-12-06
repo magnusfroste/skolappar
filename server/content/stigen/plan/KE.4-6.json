@@ -1,0 +1,384 @@
+{
+  "amne": "KE", "namn": "Kemi", "laroplan": "LGR22",
+  "ide": "På mellanstadiet får kemin sin förklaringsmodell: partiklar. Åk 4 använder den på fast, flytande och gas, på vatten och på lösningar. Åk 5 tar luften, surt och basiskt, förbränning som kemisk reaktion och matens näringsämnen. Åk 6 vänder sig mot samhället: kemikalier och märkning, råvarors väg till produkter och tillbaka, bränslen och klimat – och avslutar med upptäckter, en egen undersökning och granskning av information. Laborationerna är ofarliga och görs med hushållets ämnen; öppen eld förekommer bara som lärarens demonstration.",
+  "arskurser": [
+    { "ak": "4",
+      "oversikt": "En enda idé bär året: allt består av partiklar. Med partikelmodellen förklarar vi fast, flytande och gas, vattnets märkliga egenskaper och kretslopp, och vad som egentligen händer när något löser sig.",
+      "milstolpar": [
+        "Efter åk 4 kan eleven rita och förklara fast, flytande och gas med partikelmodellen.",
+        "Efter åk 4 kan eleven förklara fasövergångarna och varför ämnen tar mer plats när de värms.",
+        "Efter åk 4 kan eleven beskriva vattnets egenskaper och kretslopp med rätt begrepp.",
+        "Efter åk 4 kan eleven skilja på rent ämne, blandning och lösning och välja metod för att separera.",
+        "Efter åk 4 kan eleven undersöka löslighet systematiskt och redovisa i tabell."
+      ],
+      "enheter": [
+        { "id": "KE-4-01", "titel": "Allt består av partiklar", "termin": "ht", "veckor": 4,
+          "laroplan": ["KE.4-6.1.1","KE.4-6.1.3"],
+          "forkunskaper": ["KE-3-01"],
+          "mal": [
+            { "id": "KE-4-01.1", "text": "Jag kan beskriva fast, flytande och gas med partikelmodellen." },
+            { "id": "KE-4-01.2", "text": "Jag kan förklara smältning, stelning, avdunstning, kokning och kondensation med partiklar." },
+            { "id": "KE-4-01.3", "text": "Jag kan förklara varför ämnen tar mer plats när de värms." },
+            { "id": "KE-4-01.4", "text": "Jag kan förklara vad en modell är och vad den inte visar." }
+          ],
+          "missuppfattningar": [
+            "Partiklarna i is är hårda och partiklarna i vatten mjuka.",
+            "Mellan partiklarna finns det luft.",
+            "Partiklarna försvinner när vattnet avdunstar.",
+            "Partiklarna blir större när ämnet värms."
+          ],
+          "blad": [
+            { "id": "KE-4-01-01", "typ": "teori", "titel": "Allt består av partiklar", "mal": ["KE-4-01.1","KE-4-01.4"], "status": "utkast" },
+            { "id": "KE-4-01-02", "typ": "teori", "titel": "Fast, flytande, gas", "mal": ["KE-4-01.1"], "status": "utkast" },
+            { "id": "KE-4-01-03", "typ": "ovning", "titel": "Rita partiklarna", "mal": ["KE-4-01.1"], "status": "utkast" },
+            { "id": "KE-4-01-04", "typ": "laboration", "titel": "Vi är partiklar!", "mal": ["KE-4-01.1"], "status": "utkast" },
+            { "id": "KE-4-01-05", "typ": "teori", "titel": "När is smälter och vatten kokar", "mal": ["KE-4-01.2"], "status": "utkast" },
+            { "id": "KE-4-01-06", "typ": "ovning", "titel": "Fasövergångar", "mal": ["KE-4-01.2"], "status": "utkast" },
+            { "id": "KE-4-01-07", "typ": "laboration", "titel": "Färgen som sprider sig", "mal": ["KE-4-01.2"], "status": "utkast" },
+            { "id": "KE-4-01-08", "typ": "teori", "titel": "Värme ger mer rörelse", "mal": ["KE-4-01.3"], "status": "utkast" },
+            { "id": "KE-4-01-09", "typ": "laboration", "titel": "Ballongen på flaskan", "mal": ["KE-4-01.3"], "status": "utkast" },
+            { "id": "KE-4-01-10", "typ": "teori", "titel": "Modeller – bra men inte hela sanningen", "mal": ["KE-4-01.4"], "status": "utkast" },
+            { "id": "KE-4-01-11", "typ": "ovning", "titel": "Partikelmodellen förklarar", "mal": ["KE-4-01.2","KE-4-01.3"], "status": "utkast" },
+            { "id": "KE-4-01-12", "typ": "sammanfattning", "titel": "Sammanfattning: partiklar", "mal": ["KE-4-01.1","KE-4-01.2","KE-4-01.3","KE-4-01.4"], "status": "utkast" },
+            { "id": "KE-4-01-13", "typ": "diagnos", "titel": "Diagnos: partiklar", "mal": ["KE-4-01.1","KE-4-01.2","KE-4-01.3","KE-4-01.4"], "status": "utkast" },
+            { "id": "KE-4-01-14", "typ": "repetition", "titel": "En gång till: partiklar i tre former", "mal": ["KE-4-01.1","KE-4-01.2","KE-4-01.3","KE-4-01.4"], "status": "utkast" },
+            { "id": "KE-4-01-15", "typ": "utmaning", "titel": "Utmaning: sprickan i bron", "mal": ["KE-4-01.1","KE-4-01.2","KE-4-01.3","KE-4-01.4"], "status": "utkast" }
+          ] },
+        { "id": "KE-4-02", "titel": "Vatten – egenskaper och kretslopp", "termin": "ht", "veckor": 3,
+          "laroplan": ["KE.4-6.1.3","KE.4-6.2.1"],
+          "forkunskaper": ["KE-4-01","KE-3-01"],
+          "mal": [
+            { "id": "KE-4-02.1", "text": "Jag kan beskriva vattnets särskilda egenskaper: ytspänning, att is flyter och att vatten löser mycket." },
+            { "id": "KE-4-02.2", "text": "Jag kan beskriva vattnets kretslopp med rätt begrepp." },
+            { "id": "KE-4-02.3", "text": "Jag kan förklara var dricksvattnet kommer ifrån och varför rent vatten är en resurs." }
+          ],
+          "missuppfattningar": [
+            "Is är tyngre än vatten.",
+            "Nytt vatten bildas hela tiden.",
+            "Grundvatten är sjöar under jorden."
+          ],
+          "blad": [
+            { "id": "KE-4-02-01", "typ": "teori", "titel": "Vatten – ett ovanligt ämne", "mal": ["KE-4-02.1"], "status": "utkast" },
+            { "id": "KE-4-02-02", "typ": "laboration", "titel": "Gemet som flyter", "mal": ["KE-4-02.1"], "status": "utkast" },
+            { "id": "KE-4-02-03", "typ": "teori", "titel": "Varför flyter is?", "mal": ["KE-4-02.1"], "status": "utkast" },
+            { "id": "KE-4-02-04", "typ": "ovning", "titel": "Vattnets egenskaper", "mal": ["KE-4-02.1"], "status": "utkast" },
+            { "id": "KE-4-02-05", "typ": "teori", "titel": "Vattnets kretslopp", "mal": ["KE-4-02.2"], "status": "utkast" },
+            { "id": "KE-4-02-06", "typ": "ovning", "titel": "Kretsloppets ord", "mal": ["KE-4-02.2"], "status": "utkast" },
+            { "id": "KE-4-02-07", "typ": "laboration", "titel": "Kretslopp i en skål", "mal": ["KE-4-02.2"], "status": "utkast" },
+            { "id": "KE-4-02-08", "typ": "teori", "titel": "Grundvatten och dricksvatten", "mal": ["KE-4-02.3"], "status": "utkast" },
+            { "id": "KE-4-02-09", "typ": "ovning", "titel": "Vattnet vi använder", "mal": ["KE-4-02.3"], "status": "utkast" },
+            { "id": "KE-4-02-10", "typ": "sammanfattning", "titel": "Sammanfattning: vatten", "mal": ["KE-4-02.1","KE-4-02.2","KE-4-02.3"], "status": "utkast" },
+            { "id": "KE-4-02-11", "typ": "diagnos", "titel": "Diagnos: vatten", "mal": ["KE-4-02.1","KE-4-02.2","KE-4-02.3"], "status": "utkast" },
+            { "id": "KE-4-02-12", "typ": "repetition", "titel": "En gång till: egenskaper och kretslopp", "mal": ["KE-4-02.1","KE-4-02.2","KE-4-02.3"], "status": "utkast" },
+            { "id": "KE-4-02-13", "typ": "utmaning", "titel": "Utmaning: sjön som inte bottenfryser", "mal": ["KE-4-02.1","KE-4-02.2","KE-4-02.3"], "status": "utkast" }
+          ] },
+        { "id": "KE-4-03", "titel": "Blandningar och lösningar", "termin": "vt", "veckor": 4,
+          "laroplan": ["KE.4-6.1.2","KE.4-6.2.1"],
+          "forkunskaper": ["KE-3-02","KE-4-01"],
+          "mal": [
+            { "id": "KE-4-03.1", "text": "Jag kan skilja på rent ämne och blandning." },
+            { "id": "KE-4-03.2", "text": "Jag kan förklara lösning, lösningsmedel, löst ämne och mättad lösning." },
+            { "id": "KE-4-03.3", "text": "Jag kan undersöka löslighet systematiskt." },
+            { "id": "KE-4-03.4", "text": "Jag kan välja separationsmetod: filtrering, indunstning, dekantering eller kromatografi." }
+          ],
+          "missuppfattningar": [
+            "Det lösta ämnet försvinner – lösningen väger lika mycket som vattnet.",
+            "Att smälta och att lösa sig är samma sak.",
+            "Kranvatten är ett rent ämne."
+          ],
+          "blad": [
+            { "id": "KE-4-03-01", "typ": "teori", "titel": "Rent ämne eller blandning?", "mal": ["KE-4-03.1"], "status": "utkast" },
+            { "id": "KE-4-03-02", "typ": "ovning", "titel": "Sortera ämnen", "mal": ["KE-4-03.1"], "status": "utkast" },
+            { "id": "KE-4-03-03", "typ": "teori", "titel": "Lösningar", "mal": ["KE-4-03.2"], "status": "utkast" },
+            { "id": "KE-4-03-04", "typ": "laboration", "titel": "Väger saltet kvar?", "mal": ["KE-4-03.2"], "status": "utkast" },
+            { "id": "KE-4-03-05", "typ": "teori", "titel": "Mättad lösning", "mal": ["KE-4-03.2"], "status": "utkast" },
+            { "id": "KE-4-03-06", "typ": "laboration", "titel": "Hur mycket salt får plats?", "mal": ["KE-4-03.3"], "status": "utkast" },
+            { "id": "KE-4-03-07", "typ": "laboration", "titel": "Varmt eller kallt – vad löser fortast?", "mal": ["KE-4-03.3"], "status": "utkast" },
+            { "id": "KE-4-03-08", "typ": "ovning", "titel": "Löslighet i tabell och diagram", "mal": ["KE-4-03.3"], "status": "utkast" },
+            { "id": "KE-4-03-09", "typ": "teori", "titel": "Slamning, emulsion och legering", "mal": ["KE-4-03.1"], "status": "utkast" },
+            { "id": "KE-4-03-10", "typ": "teori", "titel": "Fyra sätt att separera", "mal": ["KE-4-03.4"], "status": "utkast" },
+            { "id": "KE-4-03-11", "typ": "laboration", "titel": "Tuschpennans hemlighet", "mal": ["KE-4-03.4"], "status": "utkast" },
+            { "id": "KE-4-03-12", "typ": "ovning", "titel": "Vilken metod?", "mal": ["KE-4-03.4"], "status": "utkast" },
+            { "id": "KE-4-03-13", "typ": "sammanfattning", "titel": "Sammanfattning: blandningar och lösningar", "mal": ["KE-4-03.1","KE-4-03.2","KE-4-03.3","KE-4-03.4"], "status": "utkast" },
+            { "id": "KE-4-03-14", "typ": "diagnos", "titel": "Diagnos: blandningar och lösningar", "mal": ["KE-4-03.1","KE-4-03.2","KE-4-03.3","KE-4-03.4"], "status": "utkast" },
+            { "id": "KE-4-03-15", "typ": "repetition", "titel": "En gång till: lösningar", "mal": ["KE-4-03.1","KE-4-03.2","KE-4-03.3","KE-4-03.4"], "status": "utkast" },
+            { "id": "KE-4-03-16", "typ": "utmaning", "titel": "Utmaning: saltverket", "mal": ["KE-4-03.1","KE-4-03.2","KE-4-03.3","KE-4-03.4"], "status": "utkast" }
+          ] }
+      ] },
+    { "ak": "5",
+      "oversikt": "Kemin kommer nära vardagen: luften vi andas, det sura och det basiska i köket, elden som är en kemisk reaktion, och maten som bygger kroppen och ger den energi.",
+      "milstolpar": [
+        "Efter åk 5 kan eleven berätta vad luften består av och förklara lufttryck.",
+        "Efter åk 5 kan eleven placera vardagsämnen på pH-skalan och använda en indikator.",
+        "Efter åk 5 kan eleven förklara vad en kemisk reaktion är, vad eld behöver och vad som bildas vid förbränning.",
+        "Efter åk 5 kan eleven jämföra fotosyntes och förbränning.",
+        "Efter åk 5 kan eleven namnge näringsämnena, läsa en näringsdeklaration och granska ett påstående om mat."
+      ],
+      "enheter": [
+        { "id": "KE-5-01", "titel": "Luft", "termin": "ht", "veckor": 3,
+          "laroplan": ["KE.4-6.1.4"],
+          "forkunskaper": ["KE-4-01","KE-2-02"],
+          "mal": [
+            { "id": "KE-5-01.1", "text": "Jag kan berätta vilka gaser luften består av och ungefär hur mycket av varje." },
+            { "id": "KE-5-01.2", "text": "Jag kan visa att luft har massa, tar plats och kan pressas ihop." },
+            { "id": "KE-5-01.3", "text": "Jag kan förklara lufttryck med ett exempel." },
+            { "id": "KE-5-01.4", "text": "Jag kan berätta vilken roll syre och koldioxid har." }
+          ],
+          "missuppfattningar": [
+            "Luft är mest syre.",
+            "Luft väger ingenting.",
+            "Vi andas ut bara koldioxid.",
+            "Sugröret suger upp drycken."
+          ],
+          "blad": [
+            { "id": "KE-5-01-01", "typ": "teori", "titel": "Vad består luften av?", "mal": ["KE-5-01.1"], "status": "utkast" },
+            { "id": "KE-5-01-02", "typ": "ovning", "titel": "Luftens gaser", "mal": ["KE-5-01.1"], "status": "utkast" },
+            { "id": "KE-5-01-03", "typ": "teori", "titel": "Luft väger och tar plats", "mal": ["KE-5-01.2"], "status": "utkast" },
+            { "id": "KE-5-01-04", "typ": "laboration", "titel": "Sprutan och ballongvågen", "mal": ["KE-5-01.2"], "status": "utkast" },
+            { "id": "KE-5-01-05", "typ": "teori", "titel": "Lufttrycket", "mal": ["KE-5-01.3"], "status": "utkast" },
+            { "id": "KE-5-01-06", "typ": "laboration", "titel": "Glaset och kortet", "mal": ["KE-5-01.3"], "status": "utkast" },
+            { "id": "KE-5-01-07", "typ": "ovning", "titel": "Tryck och sugrör", "mal": ["KE-5-01.3"], "status": "utkast" },
+            { "id": "KE-5-01-08", "typ": "teori", "titel": "Syre och koldioxid", "mal": ["KE-5-01.4"], "status": "utkast" },
+            { "id": "KE-5-01-09", "typ": "ovning", "titel": "Gaserna i vardagen", "mal": ["KE-5-01.4"], "status": "utkast" },
+            { "id": "KE-5-01-10", "typ": "sammanfattning", "titel": "Sammanfattning: luft", "mal": ["KE-5-01.1","KE-5-01.2","KE-5-01.3","KE-5-01.4"], "status": "utkast" },
+            { "id": "KE-5-01-11", "typ": "diagnos", "titel": "Diagnos: luft", "mal": ["KE-5-01.1","KE-5-01.2","KE-5-01.3","KE-5-01.4"], "status": "utkast" },
+            { "id": "KE-5-01-12", "typ": "repetition", "titel": "En gång till: luftens gaser och tryck", "mal": ["KE-5-01.1","KE-5-01.2","KE-5-01.3","KE-5-01.4"], "status": "utkast" },
+            { "id": "KE-5-01-13", "typ": "utmaning", "titel": "Utmaning: bergsklättraren", "mal": ["KE-5-01.1","KE-5-01.2","KE-5-01.3","KE-5-01.4"], "status": "utkast" }
+          ] },
+        { "id": "KE-5-02", "titel": "Surt och basiskt", "termin": "ht", "veckor": 3,
+          "laroplan": ["KE.4-6.1.2","KE.4-6.2.1"],
+          "forkunskaper": ["KE-4-03"],
+          "mal": [
+            { "id": "KE-5-02.1", "text": "Jag kan ge exempel på sura, neutrala och basiska ämnen." },
+            { "id": "KE-5-02.2", "text": "Jag kan förklara pH-skalan." },
+            { "id": "KE-5-02.3", "text": "Jag kan använda en indikator för att undersöka pH." },
+            { "id": "KE-5-02.4", "text": "Jag kan förklara neutralisation och försurning." }
+          ],
+          "missuppfattningar": [
+            "Alla syror är farliga och fräter.",
+            "Basiska ämnen är ofarliga.",
+            "Man kan smaka sig fram till om något är surt.",
+            "Högt pH betyder mycket syra."
+          ],
+          "blad": [
+            { "id": "KE-5-02-01", "typ": "teori", "titel": "Surt, neutralt, basiskt", "mal": ["KE-5-02.1"], "status": "utkast" },
+            { "id": "KE-5-02-02", "typ": "teori", "titel": "pH-skalan", "mal": ["KE-5-02.2"], "status": "utkast" },
+            { "id": "KE-5-02-03", "typ": "ovning", "titel": "Placera på pH-skalan", "mal": ["KE-5-02.1","KE-5-02.2"], "status": "utkast" },
+            { "id": "KE-5-02-04", "typ": "teori", "titel": "Indikatorer – färger som avslöjar", "mal": ["KE-5-02.3"], "status": "utkast" },
+            { "id": "KE-5-02-05", "typ": "laboration", "titel": "Rödkålssaften", "mal": ["KE-5-02.3"], "status": "utkast" },
+            { "id": "KE-5-02-06", "typ": "ovning", "titel": "Läs av indikatorn", "mal": ["KE-5-02.3"], "status": "utkast" },
+            { "id": "KE-5-02-07", "typ": "teori", "titel": "Neutralisation", "mal": ["KE-5-02.4"], "status": "utkast" },
+            { "id": "KE-5-02-08", "typ": "laboration", "titel": "Bikarbonat möter ättika", "mal": ["KE-5-02.4"], "status": "utkast" },
+            { "id": "KE-5-02-09", "typ": "teori", "titel": "Försurning och kalkning", "mal": ["KE-5-02.4"], "status": "utkast" },
+            { "id": "KE-5-02-10", "typ": "ovning", "titel": "Syror och baser i vardagen", "mal": ["KE-5-02.1","KE-5-02.4"], "status": "utkast" },
+            { "id": "KE-5-02-11", "typ": "sammanfattning", "titel": "Sammanfattning: surt och basiskt", "mal": ["KE-5-02.1","KE-5-02.2","KE-5-02.3","KE-5-02.4"], "status": "utkast" },
+            { "id": "KE-5-02-12", "typ": "diagnos", "titel": "Diagnos: surt och basiskt", "mal": ["KE-5-02.1","KE-5-02.2","KE-5-02.3","KE-5-02.4"], "status": "utkast" },
+            { "id": "KE-5-02-13", "typ": "repetition", "titel": "En gång till: pH-skalan", "mal": ["KE-5-02.1","KE-5-02.2","KE-5-02.3","KE-5-02.4"], "status": "utkast" },
+            { "id": "KE-5-02-14", "typ": "utmaning", "titel": "Utmaning: det hemliga brevet", "mal": ["KE-5-02.1","KE-5-02.2","KE-5-02.3","KE-5-02.4"], "status": "utkast" }
+          ] },
+        { "id": "KE-5-03", "titel": "Eld och förbränning – kemiska reaktioner", "termin": "vt", "veckor": 4,
+          "laroplan": ["KE.4-6.1.5","KE.4-6.2.1"],
+          "forkunskaper": ["KE-5-01"],
+          "mal": [
+            { "id": "KE-5-03.1", "text": "Jag kan förklara vad en kemisk reaktion är." },
+            { "id": "KE-5-03.2", "text": "Jag kan förklara vad som behövs för eld och hur man släcker." },
+            { "id": "KE-5-03.3", "text": "Jag kan berätta vad som bildas vid förbränning." },
+            { "id": "KE-5-03.4", "text": "Jag kan jämföra fotosyntes och förbränning." },
+            { "id": "KE-5-03.5", "text": "Jag vet hur man gör om det börjar brinna." }
+          ],
+          "missuppfattningar": [
+            "När något brinner försvinner ämnet.",
+            "Eld är ett ämne.",
+            "Vatten släcker alla bränder.",
+            "Det är veken som brinner i ett stearinljus."
+          ],
+          "blad": [
+            { "id": "KE-5-03-01", "typ": "teori", "titel": "Kemisk reaktion – nya ämnen bildas", "mal": ["KE-5-03.1"], "status": "utkast" },
+            { "id": "KE-5-03-02", "typ": "ovning", "titel": "Reaktion eller inte?", "mal": ["KE-5-03.1"], "status": "utkast" },
+            { "id": "KE-5-03-03", "typ": "laboration", "titel": "Stålullen som rostar", "mal": ["KE-5-03.1"], "status": "utkast" },
+            { "id": "KE-5-03-04", "typ": "teori", "titel": "Brandtriangeln", "mal": ["KE-5-03.2"], "status": "utkast" },
+            { "id": "KE-5-03-05", "typ": "teori", "titel": "Vad brinner i ett stearinljus?", "mal": ["KE-5-03.2","KE-5-03.3"], "status": "utkast" },
+            { "id": "KE-5-03-06", "typ": "laboration", "titel": "Ljuset under glaset", "mal": ["KE-5-03.2"], "status": "utkast" },
+            { "id": "KE-5-03-07", "typ": "teori", "titel": "Vad blir det av veden?", "mal": ["KE-5-03.3"], "status": "utkast" },
+            { "id": "KE-5-03-08", "typ": "ovning", "titel": "Före och efter elden", "mal": ["KE-5-03.3"], "status": "utkast" },
+            { "id": "KE-5-03-09", "typ": "teori", "titel": "Fotosyntes och förbränning – varandras spegelbild", "mal": ["KE-5-03.4"], "status": "utkast" },
+            { "id": "KE-5-03-10", "typ": "ovning", "titel": "Två reaktioner", "mal": ["KE-5-03.4"], "status": "utkast" },
+            { "id": "KE-5-03-11", "typ": "teori", "titel": "Om det börjar brinna", "mal": ["KE-5-03.5"], "status": "utkast" },
+            { "id": "KE-5-03-12", "typ": "ovning", "titel": "Släck rätt", "mal": ["KE-5-03.2","KE-5-03.5"], "status": "utkast" },
+            { "id": "KE-5-03-13", "typ": "sammanfattning", "titel": "Sammanfattning: eld och förbränning", "mal": ["KE-5-03.1","KE-5-03.2","KE-5-03.3","KE-5-03.4","KE-5-03.5"], "status": "utkast" },
+            { "id": "KE-5-03-14", "typ": "diagnos", "titel": "Diagnos: eld och förbränning", "mal": ["KE-5-03.1","KE-5-03.2","KE-5-03.3","KE-5-03.4","KE-5-03.5"], "status": "utkast" },
+            { "id": "KE-5-03-15", "typ": "repetition", "titel": "En gång till: reaktioner och eld", "mal": ["KE-5-03.1","KE-5-03.2","KE-5-03.3","KE-5-03.4","KE-5-03.5"], "status": "utkast" },
+            { "id": "KE-5-03-16", "typ": "utmaning", "titel": "Utmaning: brandutredaren", "mal": ["KE-5-03.1","KE-5-03.2","KE-5-03.3","KE-5-03.4","KE-5-03.5"], "status": "utkast" }
+          ] },
+        { "id": "KE-5-04", "titel": "Maten och näringsämnena", "termin": "vt", "veckor": 3,
+          "laroplan": ["KE.4-6.1.7","KE.4-6.2.3"],
+          "forkunskaper": ["BI-3-04"],
+          "mal": [
+            { "id": "KE-5-04.1", "text": "Jag kan namnge näringsämnena och vad kroppen använder dem till." },
+            { "id": "KE-5-04.2", "text": "Jag kan läsa en näringsdeklaration och en innehållsförteckning." },
+            { "id": "KE-5-04.3", "text": "Jag kan sätta ihop en dag med bra mat och förklara varför." },
+            { "id": "KE-5-04.4", "text": "Jag kan granska ett påstående om mat." }
+          ],
+          "missuppfattningar": [
+            "Fett är alltid dåligt.",
+            "Kolhydrater är samma sak som socker.",
+            "Vitaminer ger energi.",
+            "Det som är naturligt är alltid nyttigt."
+          ],
+          "blad": [
+            { "id": "KE-5-04-01", "typ": "teori", "titel": "Sex näringsämnen", "mal": ["KE-5-04.1"], "status": "utkast" },
+            { "id": "KE-5-04-02", "typ": "teori", "titel": "Kolhydrater, fett och protein", "mal": ["KE-5-04.1"], "status": "utkast" },
+            { "id": "KE-5-04-03", "typ": "teori", "titel": "Vitaminer, mineraler och vatten", "mal": ["KE-5-04.1"], "status": "utkast" },
+            { "id": "KE-5-04-04", "typ": "ovning", "titel": "Vad gör näringsämnet?", "mal": ["KE-5-04.1"], "status": "utkast" },
+            { "id": "KE-5-04-05", "typ": "laboration", "titel": "Fettfläckstestet", "mal": ["KE-5-04.1"], "status": "utkast" },
+            { "id": "KE-5-04-06", "typ": "teori", "titel": "Läs förpackningen", "mal": ["KE-5-04.2"], "status": "utkast" },
+            { "id": "KE-5-04-07", "typ": "ovning", "titel": "Jämför två flingpaket", "mal": ["KE-5-04.2"], "status": "utkast" },
+            { "id": "KE-5-04-08", "typ": "laboration", "titel": "Sockerdetektiven", "mal": ["KE-5-04.2"], "status": "utkast" },
+            { "id": "KE-5-04-09", "typ": "teori", "titel": "En bra matdag", "mal": ["KE-5-04.3"], "status": "utkast" },
+            { "id": "KE-5-04-10", "typ": "ovning", "titel": "Planera en dag", "mal": ["KE-5-04.3"], "status": "utkast" },
+            { "id": "KE-5-04-11", "typ": "teori", "titel": "Sant om mat? Granska!", "mal": ["KE-5-04.4"], "status": "utkast" },
+            { "id": "KE-5-04-12", "typ": "sammanfattning", "titel": "Sammanfattning: maten", "mal": ["KE-5-04.1","KE-5-04.2","KE-5-04.3","KE-5-04.4"], "status": "utkast" },
+            { "id": "KE-5-04-13", "typ": "diagnos", "titel": "Diagnos: maten", "mal": ["KE-5-04.1","KE-5-04.2","KE-5-04.3","KE-5-04.4"], "status": "utkast" },
+            { "id": "KE-5-04-14", "typ": "repetition", "titel": "En gång till: näringsämnena", "mal": ["KE-5-04.1","KE-5-04.2","KE-5-04.3","KE-5-04.4"], "status": "utkast" },
+            { "id": "KE-5-04-15", "typ": "utmaning", "titel": "Utmaning: expeditionens matsäck", "mal": ["KE-5-04.1","KE-5-04.2","KE-5-04.3","KE-5-04.4"], "status": "utkast" }
+          ] }
+      ] },
+    { "ak": "6",
+      "oversikt": "Kemin i samhället: kemikalierna hemma och deras märkning, vägen från råvara till produkt och tillbaka, bränslena och klimatet. Året avslutas med kemins upptäckter, en egen undersökning och granskning av reklam och påståenden.",
+      "milstolpar": [
+        "Efter åk 6 visar eleven grundläggande kunskaper om kemins begrepp och förklaringsmodeller – partikelmodellen, lösningar, surt och basiskt, kemiska reaktioner, kretslopp – och använder dem för att beskriva enkla kemiska samband i naturen, samhället och människokroppen (bedöms i slutet av åk 6).",
+        "Efter åk 6 använder eleven information som rör kemi för att föra resonemang med naturvetenskaplig underbyggnad i frågor om miljö och hälsa, till exempel bränsleval, kemikalier och återvinning (bedöms i slutet av åk 6).",
+        "Efter åk 6 söker eleven svar på frågor genom systematiska undersökningar på ett säkert och fungerande sätt, värderar resultaten och beskriver undersökningarna (bedöms i slutet av åk 6).",
+        "Efter åk 6 kan eleven tolka farosymboler och hantera hemmets kemikalier säkert.",
+        "Efter åk 6 kan eleven beskriva hur en råvara blir en produkt och hur materialet kan återanvändas eller återvinnas."
+      ],
+      "enheter": [
+        { "id": "KE-6-01", "titel": "Kemikalier hemma", "termin": "ht", "veckor": 3,
+          "laroplan": ["KE.4-6.1.8","KE.4-6.1.2"],
+          "forkunskaper": ["KE-5-02"],
+          "mal": [
+            { "id": "KE-6-01.1", "text": "Jag kan ge exempel på kemikalier i hemmet och vad de används till." },
+            { "id": "KE-6-01.2", "text": "Jag kan tolka farosymbolerna." },
+            { "id": "KE-6-01.3", "text": "Jag vet hur kemikalier ska förvaras, användas och slängas." },
+            { "id": "KE-6-01.4", "text": "Jag kan förklara hur kemikalier kan påverka miljön." }
+          ],
+          "missuppfattningar": [
+            "Kemikalier är bara farliga ämnen i laboratorier.",
+            "Mer medel gör renare.",
+            "Det som säljs i mataffären är ofarligt.",
+            "Allt flytande kan hällas ut i avloppet."
+          ],
+          "blad": [
+            { "id": "KE-6-01-01", "typ": "teori", "titel": "Allt är kemi", "mal": ["KE-6-01.1"], "status": "utkast" },
+            { "id": "KE-6-01-02", "typ": "ovning", "titel": "Kemikalier i köket, badrummet och förrådet", "mal": ["KE-6-01.1"], "status": "utkast" },
+            { "id": "KE-6-01-03", "typ": "teori", "titel": "Farosymbolerna", "mal": ["KE-6-01.2"], "status": "utkast" },
+            { "id": "KE-6-01-04", "typ": "ovning", "titel": "Vad betyder symbolen?", "mal": ["KE-6-01.2"], "status": "utkast" },
+            { "id": "KE-6-01-05", "typ": "laboration", "titel": "Symboljakt hemma – titta, rör inte", "mal": ["KE-6-01.2"], "status": "utkast" },
+            { "id": "KE-6-01-06", "typ": "teori", "titel": "Förvara, använda, slänga", "mal": ["KE-6-01.3"], "status": "utkast" },
+            { "id": "KE-6-01-07", "typ": "ovning", "titel": "Rätt eller farligt?", "mal": ["KE-6-01.3"], "status": "utkast" },
+            { "id": "KE-6-01-08", "typ": "teori", "titel": "Om olyckan är framme", "mal": ["KE-6-01.3"], "status": "utkast" },
+            { "id": "KE-6-01-09", "typ": "teori", "titel": "Vart tar medlet vägen?", "mal": ["KE-6-01.4"], "status": "utkast" },
+            { "id": "KE-6-01-10", "typ": "laboration", "titel": "Dosera rätt: löddertestet", "mal": ["KE-6-01.4"], "status": "utkast" },
+            { "id": "KE-6-01-11", "typ": "sammanfattning", "titel": "Sammanfattning: kemikalier hemma", "mal": ["KE-6-01.1","KE-6-01.2","KE-6-01.3","KE-6-01.4"], "status": "utkast" },
+            { "id": "KE-6-01-12", "typ": "diagnos", "titel": "Diagnos: kemikalier hemma", "mal": ["KE-6-01.1","KE-6-01.2","KE-6-01.3","KE-6-01.4"], "status": "utkast" },
+            { "id": "KE-6-01-13", "typ": "repetition", "titel": "En gång till: symboler och säkerhet", "mal": ["KE-6-01.1","KE-6-01.2","KE-6-01.3","KE-6-01.4"], "status": "utkast" },
+            { "id": "KE-6-01-14", "typ": "utmaning", "titel": "Utmaning: städskåpets inspektör", "mal": ["KE-6-01.1","KE-6-01.2","KE-6-01.3","KE-6-01.4"], "status": "utkast" }
+          ] },
+        { "id": "KE-6-02", "titel": "Från råvara till produkt – och tillbaka", "termin": "ht", "veckor": 4,
+          "laroplan": ["KE.4-6.1.9","KE.4-6.1.2"],
+          "forkunskaper": ["KE-3-03"],
+          "mal": [
+            { "id": "KE-6-02.1", "text": "Jag kan beskriva hur järn och stål görs av malm." },
+            { "id": "KE-6-02.2", "text": "Jag kan beskriva hur papper görs av trä." },
+            { "id": "KE-6-02.3", "text": "Jag kan beskriva hur plast görs och varför plast är både användbar och ett problem." },
+            { "id": "KE-6-02.4", "text": "Jag kan skilja på att återanvända och att återvinna och förklara materialens kretslopp." },
+            { "id": "KE-6-02.5", "text": "Jag kan undersöka vilka material som leder ström." }
+          ],
+          "missuppfattningar": [
+            "Metaller ligger färdiga i marken.",
+            "Plast bryts ner i naturen på några år.",
+            "Papper kan återvinnas hur många gånger som helst.",
+            "Alla material som leder ström är magnetiska."
+          ],
+          "blad": [
+            { "id": "KE-6-02-01", "typ": "teori", "titel": "Råvara, material, produkt", "mal": ["KE-6-02.1"], "status": "utkast" },
+            { "id": "KE-6-02-02", "typ": "teori", "titel": "Från malm till stål", "mal": ["KE-6-02.1"], "status": "utkast" },
+            { "id": "KE-6-02-03", "typ": "ovning", "titel": "Järnets väg", "mal": ["KE-6-02.1"], "status": "utkast" },
+            { "id": "KE-6-02-04", "typ": "teori", "titel": "Från träd till papper", "mal": ["KE-6-02.2"], "status": "utkast" },
+            { "id": "KE-6-02-05", "typ": "laboration", "titel": "Gör papper – och testa det", "mal": ["KE-6-02.2"], "status": "utkast" },
+            { "id": "KE-6-02-06", "typ": "teori", "titel": "Plast – formbar och seg", "mal": ["KE-6-02.3"], "status": "utkast" },
+            { "id": "KE-6-02-07", "typ": "ovning", "titel": "Plast: för och emot", "mal": ["KE-6-02.3"], "status": "utkast" },
+            { "id": "KE-6-02-08", "typ": "teori", "titel": "Glas och aluminium", "mal": ["KE-6-02.4"], "status": "utkast" },
+            { "id": "KE-6-02-09", "typ": "teori", "titel": "Återanvända eller återvinna?", "mal": ["KE-6-02.4"], "status": "utkast" },
+            { "id": "KE-6-02-10", "typ": "ovning", "titel": "Avfallstrappan", "mal": ["KE-6-02.4"], "status": "utkast" },
+            { "id": "KE-6-02-11", "typ": "teori", "titel": "Ledare och isolatorer", "mal": ["KE-6-02.5"], "status": "utkast" },
+            { "id": "KE-6-02-12", "typ": "laboration", "titel": "Vad leder ström?", "mal": ["KE-6-02.5"], "status": "utkast" },
+            { "id": "KE-6-02-13", "typ": "ovning", "titel": "Materialens egenskaper", "mal": ["KE-6-02.5"], "status": "utkast" },
+            { "id": "KE-6-02-14", "typ": "sammanfattning", "titel": "Sammanfattning: råvara till produkt", "mal": ["KE-6-02.1","KE-6-02.2","KE-6-02.3","KE-6-02.4","KE-6-02.5"], "status": "utkast" },
+            { "id": "KE-6-02-15", "typ": "diagnos", "titel": "Diagnos: råvara till produkt", "mal": ["KE-6-02.1","KE-6-02.2","KE-6-02.3","KE-6-02.4","KE-6-02.5"], "status": "utkast" },
+            { "id": "KE-6-02-16", "typ": "repetition", "titel": "En gång till: materialens väg", "mal": ["KE-6-02.1","KE-6-02.2","KE-6-02.3","KE-6-02.4","KE-6-02.5"], "status": "utkast" },
+            { "id": "KE-6-02-17", "typ": "utmaning", "titel": "Utmaning: mobilens resa", "mal": ["KE-6-02.1","KE-6-02.2","KE-6-02.3","KE-6-02.4","KE-6-02.5"], "status": "utkast" }
+          ] },
+        { "id": "KE-6-03", "titel": "Bränslen och klimatet", "termin": "vt", "veckor": 3,
+          "laroplan": ["KE.4-6.1.6","KE.4-6.1.5"],
+          "forkunskaper": ["KE-5-03","BI-5-02"],
+          "mal": [
+            { "id": "KE-6-03.1", "text": "Jag kan skilja på fossila och förnybara bränslen." },
+            { "id": "KE-6-03.2", "text": "Jag kan förklara vad som händer med kolet när bränslen brinner." },
+            { "id": "KE-6-03.3", "text": "Jag kan förklara växthuseffekten och varför den förstärks." },
+            { "id": "KE-6-03.4", "text": "Jag kan resonera om val som minskar utsläppen." }
+          ],
+          "missuppfattningar": [
+            "Växthuseffekten är bara skadlig.",
+            "Hålet i ozonskiktet orsakar uppvärmningen.",
+            "Förnybara bränslen släpper inte ut koldioxid när de brinner.",
+            "Koldioxid är en giftig rök."
+          ],
+          "blad": [
+            { "id": "KE-6-03-01", "typ": "teori", "titel": "Fossila bränslen – lagrad solenergi", "mal": ["KE-6-03.1"], "status": "utkast" },
+            { "id": "KE-6-03-02", "typ": "teori", "titel": "Förnybara bränslen", "mal": ["KE-6-03.1"], "status": "utkast" },
+            { "id": "KE-6-03-03", "typ": "ovning", "titel": "Fossilt eller förnybart?", "mal": ["KE-6-03.1"], "status": "utkast" },
+            { "id": "KE-6-03-04", "typ": "teori", "titel": "Kolet som flyttar till luften", "mal": ["KE-6-03.2"], "status": "utkast" },
+            { "id": "KE-6-03-05", "typ": "ovning", "titel": "Kolets två kretslopp – snabbt och långsamt", "mal": ["KE-6-03.2"], "status": "utkast" },
+            { "id": "KE-6-03-06", "typ": "teori", "titel": "Växthuseffekten", "mal": ["KE-6-03.3"], "status": "utkast" },
+            { "id": "KE-6-03-07", "typ": "laboration", "titel": "Burkväxthuset", "mal": ["KE-6-03.3"], "status": "utkast" },
+            { "id": "KE-6-03-08", "typ": "teori", "titel": "Klimatet förändras", "mal": ["KE-6-03.3"], "status": "utkast" },
+            { "id": "KE-6-03-09", "typ": "ovning", "titel": "Läs diagrammet: koldioxid i luften", "mal": ["KE-6-03.3"], "status": "utkast" },
+            { "id": "KE-6-03-10", "typ": "teori", "titel": "Vad kan vi göra?", "mal": ["KE-6-03.4"], "status": "utkast" },
+            { "id": "KE-6-03-11", "typ": "skriv", "titel": "Insändare: så vill jag att vi reser", "mal": ["KE-6-03.4"], "status": "utkast" },
+            { "id": "KE-6-03-12", "typ": "sammanfattning", "titel": "Sammanfattning: bränslen och klimat", "mal": ["KE-6-03.1","KE-6-03.2","KE-6-03.3","KE-6-03.4"], "status": "utkast" },
+            { "id": "KE-6-03-13", "typ": "diagnos", "titel": "Diagnos: bränslen och klimat", "mal": ["KE-6-03.1","KE-6-03.2","KE-6-03.3","KE-6-03.4"], "status": "utkast" },
+            { "id": "KE-6-03-14", "typ": "repetition", "titel": "En gång till: bränslen och växthuseffekt", "mal": ["KE-6-03.1","KE-6-03.2","KE-6-03.3","KE-6-03.4"], "status": "utkast" },
+            { "id": "KE-6-03-15", "typ": "utmaning", "titel": "Utmaning: skolans klimatplan", "mal": ["KE-6-03.1","KE-6-03.2","KE-6-03.3","KE-6-03.4"], "status": "utkast" }
+          ] },
+        { "id": "KE-6-04", "titel": "Kemins upptäckter – undersöka och granska", "termin": "vt", "veckor": 3,
+          "laroplan": ["KE.4-6.2.1","KE.4-6.2.2","KE.4-6.2.3"],
+          "forkunskaper": ["KE-4-03"],
+          "mal": [
+            { "id": "KE-6-04.1", "text": "Jag kan planera, genomföra och värdera en egen undersökning." },
+            { "id": "KE-6-04.2", "text": "Jag kan berätta om några upptäckter i kemin och vad de har betytt." },
+            { "id": "KE-6-04.3", "text": "Jag kan granska information och reklam som rör kemi." }
+          ],
+          "missuppfattningar": [
+            "Det finns produkter helt utan kemikalier.",
+            "Naturliga ämnen är ofarliga och konstgjorda är farliga.",
+            "En upptäckt görs av en enda person."
+          ],
+          "blad": [
+            { "id": "KE-6-04-01", "typ": "teori", "titel": "Planera en kemiundersökning", "mal": ["KE-6-04.1"], "status": "utkast" },
+            { "id": "KE-6-04-02", "typ": "laboration", "titel": "Vilket hushållspapper suger mest?", "mal": ["KE-6-04.1"], "status": "utkast" },
+            { "id": "KE-6-04-03", "typ": "ovning", "titel": "Värdera och förbättra", "mal": ["KE-6-04.1"], "status": "utkast" },
+            { "id": "KE-6-04-04", "typ": "las", "titel": "Scheele och eldsluften", "mal": ["KE-6-04.2"], "status": "utkast" },
+            { "id": "KE-6-04-05", "typ": "las", "titel": "Berzelius och bokstäverna", "mal": ["KE-6-04.2"], "status": "utkast" },
+            { "id": "KE-6-04-06", "typ": "las", "titel": "Plasten som förändrade vardagen", "mal": ["KE-6-04.2"], "status": "utkast" },
+            { "id": "KE-6-04-07", "typ": "ovning", "titel": "Upptäckter på tidslinjen", "mal": ["KE-6-04.2"], "status": "utkast" },
+            { "id": "KE-6-04-08", "typ": "teori", "titel": "Kemikaliefri finns inte – granska reklamen", "mal": ["KE-6-04.3"], "status": "utkast" },
+            { "id": "KE-6-04-09", "typ": "ovning", "titel": "Källkoll: kemi", "mal": ["KE-6-04.3"], "status": "utkast" },
+            { "id": "KE-6-04-10", "typ": "sammanfattning", "titel": "Sammanfattning: undersöka och granska", "mal": ["KE-6-04.1","KE-6-04.2","KE-6-04.3"], "status": "utkast" },
+            { "id": "KE-6-04-11", "typ": "diagnos", "titel": "Diagnos: undersöka och granska", "mal": ["KE-6-04.1","KE-6-04.2","KE-6-04.3"], "status": "utkast" },
+            { "id": "KE-6-04-12", "typ": "repetition", "titel": "En gång till: variabler och källor", "mal": ["KE-6-04.1","KE-6-04.2","KE-6-04.3"], "status": "utkast" },
+            { "id": "KE-6-04-13", "typ": "utmaning", "titel": "Utmaning: granska testet", "mal": ["KE-6-04.1","KE-6-04.2","KE-6-04.3"], "status": "utkast" }
+          ] }
+      ] }
+  ]
+}

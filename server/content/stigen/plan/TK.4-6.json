@@ -1,0 +1,339 @@
+{
+  "amne": "TK", "namn": "Teknik", "laroplan": "LGR22",
+  "ide": "På mellanstadiet fördjupas de tre trådarna. Tekniska lösningar: mekanismer som förstärker krafter, cykeln, hållfasta konstruktioner, elkomponenter, datorn och nätverk. Arbetsmetoder: skiss med vyer, mått och skala, teknikutvecklingens faser i egna projekt, programmering med villkor. Teknik och samhälle: de stora systemen, säkerhet, teknikval och deras konsekvenser, teknikens historia. Åk 6 knyter ihop mot betygskriterierna: ge exempel och väga för- och nackdelar, undersöka hur delar samverkar, genomföra och dokumentera ett eget arbete.",
+  "arskurser": [
+    { "ak": "4",
+      "oversikt": "Mekanismernas år: hävstänger, kugghjul, länkar och block som överför och förstärker krafter. Cykeln blir exemplet på delar som samverkar, och vi lär oss teknikens språk – skissen med vyer, mått och skala.",
+      "milstolpar": [
+        "Efter åk 4 kan eleven förklara hur hävstänger, kugghjul, länkar och block överför och förstärker krafter.",
+        "Efter åk 4 kan eleven beskriva hur cykelns delar samverkar från pedal till hjul.",
+        "Efter åk 4 kan eleven rita en skiss i tre vyer med mått och i skala.",
+        "Efter åk 4 kan eleven bygga en modell med rörliga delar efter en ritning."
+      ],
+      "enheter": [
+        { "id": "TK-4-01", "titel": "Mekanismer som överför och förstärker kraft", "termin": "ht", "veckor": 4,
+          "laroplan": ["TK.4-6.2.2","TK.4-6.3.2"],
+          "forkunskaper": ["TK-2-01"],
+          "mal": [
+            { "id": "TK-4-01.1", "text": "Jag kan förklara hävstången och skilja på enarmad och tvåarmad." },
+            { "id": "TK-4-01.2", "text": "Jag kan förklara hur kugghjul ändrar fart, kraft och riktning." },
+            { "id": "TK-4-01.3", "text": "Jag kan beskriva länkar, vev och remdrift." },
+            { "id": "TK-4-01.4", "text": "Jag kan förklara vad man vinner och förlorar med block och skruv." },
+            { "id": "TK-4-01.5", "text": "Jag kan bygga en modell med rörliga delar." }
+          ],
+          "missuppfattningar": [
+            "En mekanism skapar kraft ur ingenting – man vinner både kraft och väg.",
+            "Två kugghjul som griper i varandra snurrar åt samma håll.",
+            "Det stora kugghjulet snurrar fortast."
+          ],
+          "blad": [
+            { "id": "TK-4-01-01", "typ": "teori", "titel": "Hävstången – enarmad och tvåarmad", "mal": ["TK-4-01.1"], "status": "utkast" },
+            { "id": "TK-4-01-02", "typ": "ovning", "titel": "Hävstänger i verktygslådan", "mal": ["TK-4-01.1"], "status": "utkast" },
+            { "id": "TK-4-01-03", "typ": "laboration", "titel": "Var ska man hålla?", "mal": ["TK-4-01.1"], "status": "utkast" },
+            { "id": "TK-4-01-04", "typ": "teori", "titel": "Kugghjul", "mal": ["TK-4-01.2"], "status": "utkast" },
+            { "id": "TK-4-01-05", "typ": "ovning", "titel": "Räkna kuggar och varv", "mal": ["TK-4-01.2"], "status": "utkast" },
+            { "id": "TK-4-01-06", "typ": "laboration", "titel": "Kugghjul av kartong", "mal": ["TK-4-01.2","TK-4-01.5"], "status": "utkast" },
+            { "id": "TK-4-01-07", "typ": "teori", "titel": "Länkar och vev", "mal": ["TK-4-01.3"], "status": "utkast" },
+            { "id": "TK-4-01-08", "typ": "laboration", "titel": "Länkarmsdjuret", "mal": ["TK-4-01.3","TK-4-01.5"], "status": "utkast" },
+            { "id": "TK-4-01-09", "typ": "teori", "titel": "Rem och kedja", "mal": ["TK-4-01.3"], "status": "utkast" },
+            { "id": "TK-4-01-10", "typ": "teori", "titel": "Block och skruv", "mal": ["TK-4-01.4"], "status": "utkast" },
+            { "id": "TK-4-01-11", "typ": "ovning", "titel": "Mekanikens gyllene regel", "mal": ["TK-4-01.4"], "status": "utkast" },
+            { "id": "TK-4-01-12", "typ": "sammanfattning", "titel": "Sammanfattning: mekanismer", "mal": ["TK-4-01.1","TK-4-01.2","TK-4-01.3","TK-4-01.4","TK-4-01.5"], "status": "utkast" },
+            { "id": "TK-4-01-13", "typ": "diagnos", "titel": "Diagnos: mekanismer", "mal": ["TK-4-01.1","TK-4-01.2","TK-4-01.3","TK-4-01.4","TK-4-01.5"], "status": "utkast" },
+            { "id": "TK-4-01-14", "typ": "repetition", "titel": "En gång till: hävstång och kugghjul", "mal": ["TK-4-01.1","TK-4-01.2","TK-4-01.3","TK-4-01.4","TK-4-01.5"], "status": "utkast" },
+            { "id": "TK-4-01-15", "typ": "utmaning", "titel": "Utmaning: maskinen i sagan", "mal": ["TK-4-01.1","TK-4-01.2","TK-4-01.3","TK-4-01.4","TK-4-01.5"], "status": "utkast" }
+          ] },
+        { "id": "TK-4-02", "titel": "Cykeln – delar som samverkar", "termin": "vt", "veckor": 3,
+          "laroplan": ["TK.4-6.2.1","TK.4-6.2.2","TK.4-6.1.1"],
+          "forkunskaper": ["TK-4-01"],
+          "mal": [
+            { "id": "TK-4-02.1", "text": "Jag kan namnge cykelns viktigaste delar." },
+            { "id": "TK-4-02.2", "text": "Jag kan förklara hur kraften går från pedal till bakhjul och vad växlar gör." },
+            { "id": "TK-4-02.3", "text": "Jag kan förklara hur bromsarna fungerar." },
+            { "id": "TK-4-02.4", "text": "Jag kan berätta hur cykeln har förändrats över tid." }
+          ],
+          "missuppfattningar": [
+            "På lätt växel kommer man längre per tramptag.",
+            "Bromsen stoppar hjulet utan friktion.",
+            "Cykeln uppfanns färdig som den ser ut i dag."
+          ],
+          "blad": [
+            { "id": "TK-4-02-01", "typ": "teori", "titel": "Cykeln – ett system av delar", "mal": ["TK-4-02.1"], "status": "utkast" },
+            { "id": "TK-4-02-02", "typ": "ovning", "titel": "Sätt namn på delarna", "mal": ["TK-4-02.1"], "status": "utkast" },
+            { "id": "TK-4-02-03", "typ": "teori", "titel": "Från pedal till hjul", "mal": ["TK-4-02.2"], "status": "utkast" },
+            { "id": "TK-4-02-04", "typ": "laboration", "titel": "Ett tramp – hur många hjulvarv?", "mal": ["TK-4-02.2"], "status": "utkast" },
+            { "id": "TK-4-02-05", "typ": "ovning", "titel": "Växlar", "mal": ["TK-4-02.2"], "status": "utkast" },
+            { "id": "TK-4-02-06", "typ": "teori", "titel": "Bromsar: friktion som räddar liv", "mal": ["TK-4-02.3"], "status": "utkast" },
+            { "id": "TK-4-02-07", "typ": "laboration", "titel": "Cykelkollen", "mal": ["TK-4-02.1","TK-4-02.3"], "status": "utkast" },
+            { "id": "TK-4-02-08", "typ": "teori", "titel": "Cykelns historia", "mal": ["TK-4-02.4"], "status": "utkast" },
+            { "id": "TK-4-02-09", "typ": "ovning", "titel": "Vad blev bättre?", "mal": ["TK-4-02.4"], "status": "utkast" },
+            { "id": "TK-4-02-10", "typ": "sammanfattning", "titel": "Sammanfattning: cykeln", "mal": ["TK-4-02.1","TK-4-02.2","TK-4-02.3","TK-4-02.4"], "status": "utkast" },
+            { "id": "TK-4-02-11", "typ": "diagnos", "titel": "Diagnos: cykeln", "mal": ["TK-4-02.1","TK-4-02.2","TK-4-02.3","TK-4-02.4"], "status": "utkast" },
+            { "id": "TK-4-02-12", "typ": "repetition", "titel": "En gång till: från pedal till hjul", "mal": ["TK-4-02.1","TK-4-02.2","TK-4-02.3","TK-4-02.4"], "status": "utkast" },
+            { "id": "TK-4-02-13", "typ": "utmaning", "titel": "Utmaning: framtidens cykel", "mal": ["TK-4-02.1","TK-4-02.2","TK-4-02.3","TK-4-02.4"], "status": "utkast" }
+          ] },
+        { "id": "TK-4-03", "titel": "Skiss, vyer och mått", "termin": "vt", "veckor": 3,
+          "laroplan": ["TK.4-6.3.4","TK.4-6.3.2"],
+          "forkunskaper": ["TK-3-02"],
+          "mal": [
+            { "id": "TK-4-03.1", "text": "Jag kan rita ett föremål i tre vyer." },
+            { "id": "TK-4-03.2", "text": "Jag kan sätta ut mått på en skiss." },
+            { "id": "TK-4-03.3", "text": "Jag kan rita i skala." },
+            { "id": "TK-4-03.4", "text": "Jag kan bygga en modell efter en ritning." }
+          ],
+          "missuppfattningar": [
+            "En ritning är en fin teckning.",
+            "Måtten kan stå var som helst.",
+            "Skala 1:2 betyder dubbelt så stor."
+          ],
+          "blad": [
+            { "id": "TK-4-03-01", "typ": "teori", "titel": "Tre vyer", "mal": ["TK-4-03.1"], "status": "utkast" },
+            { "id": "TK-4-03-02", "typ": "ovning", "titel": "Vilken vy?", "mal": ["TK-4-03.1"], "status": "utkast" },
+            { "id": "TK-4-03-03", "typ": "ovning", "titel": "Rita klossbygget från tre håll", "mal": ["TK-4-03.1"], "status": "utkast" },
+            { "id": "TK-4-03-04", "typ": "teori", "titel": "Måttsättning", "mal": ["TK-4-03.2"], "status": "utkast" },
+            { "id": "TK-4-03-05", "typ": "ovning", "titel": "Sätt ut måtten", "mal": ["TK-4-03.2"], "status": "utkast" },
+            { "id": "TK-4-03-06", "typ": "teori", "titel": "Skala", "mal": ["TK-4-03.3"], "status": "utkast" },
+            { "id": "TK-4-03-07", "typ": "ovning", "titel": "Rita i skala", "mal": ["TK-4-03.3"], "status": "utkast" },
+            { "id": "TK-4-03-08", "typ": "laboration", "titel": "Bygg efter en kompis ritning", "mal": ["TK-4-03.4"], "status": "utkast" },
+            { "id": "TK-4-03-09", "typ": "sammanfattning", "titel": "Sammanfattning: skiss och ritning", "mal": ["TK-4-03.1","TK-4-03.2","TK-4-03.3","TK-4-03.4"], "status": "utkast" },
+            { "id": "TK-4-03-10", "typ": "diagnos", "titel": "Diagnos: skiss och ritning", "mal": ["TK-4-03.1","TK-4-03.2","TK-4-03.3","TK-4-03.4"], "status": "utkast" },
+            { "id": "TK-4-03-11", "typ": "repetition", "titel": "En gång till: vyer, mått och skala", "mal": ["TK-4-03.1","TK-4-03.2","TK-4-03.3","TK-4-03.4"], "status": "utkast" },
+            { "id": "TK-4-03-12", "typ": "utmaning", "titel": "Utmaning: ritningen med ett fel", "mal": ["TK-4-03.1","TK-4-03.2","TK-4-03.3","TK-4-03.4"], "status": "utkast" }
+          ] }
+      ] },
+    { "ak": "5",
+      "oversikt": "Varför rasar inte bron? Vi undersöker hållfasta och stabila konstruktioner, bygger kopplingar som ger ljus, ljud och rörelse, och går sedan hela vägen i ett teknikutvecklingsarbete – från behov till prövad lösning.",
+      "milstolpar": [
+        "Efter åk 5 kan eleven förklara hur fackverk, skal, profiler och armering gör konstruktioner hållfasta och stabila.",
+        "Efter åk 5 kan eleven namnge elkomponenter och bygga en koppling som ger ljus, ljud eller rörelse.",
+        "Efter åk 5 kan eleven beskriva teknikutvecklingens faser och arbeta sig igenom dem i ett eget projekt.",
+        "Efter åk 5 kan eleven dokumentera en lösning med skiss, mått och ord så att någon annan förstår tanken."
+      ],
+      "enheter": [
+        { "id": "TK-5-01", "titel": "Hållfast och stabilt: broar, torn och skal", "termin": "ht", "veckor": 4,
+          "laroplan": ["TK.4-6.2.5","TK.4-6.3.2"],
+          "forkunskaper": ["TK-1-02","TK-4-03"],
+          "mal": [
+            { "id": "TK-5-01.1", "text": "Jag kan förklara varför trianglar gör en konstruktion stabil." },
+            { "id": "TK-5-01.2", "text": "Jag kan beskriva balkbro, valvbro och hängbro." },
+            { "id": "TK-5-01.3", "text": "Jag kan förklara skal, profiler och armering." },
+            { "id": "TK-5-01.4", "text": "Jag kan välja material efter vad konstruktionen ska tåla." },
+            { "id": "TK-5-01.5", "text": "Jag kan bygga och testa en konstruktion." }
+          ],
+          "missuppfattningar": [
+            "Tjockare är alltid starkare – formen spelar ingen roll.",
+            "Betong tål allt.",
+            "Ett äggskal är svagt åt alla håll."
+          ],
+          "blad": [
+            { "id": "TK-5-01-01", "typ": "teori", "titel": "Tryck och drag", "mal": ["TK-5-01.1"], "status": "utkast" },
+            { "id": "TK-5-01-02", "typ": "teori", "titel": "Triangeln – den stabila formen", "mal": ["TK-5-01.1"], "status": "utkast" },
+            { "id": "TK-5-01-03", "typ": "laboration", "titel": "Fyrkant mot triangel", "mal": ["TK-5-01.1"], "status": "utkast" },
+            { "id": "TK-5-01-04", "typ": "ovning", "titel": "Hitta fackverket", "mal": ["TK-5-01.1"], "status": "utkast" },
+            { "id": "TK-5-01-05", "typ": "teori", "titel": "Tre broar", "mal": ["TK-5-01.2"], "status": "utkast" },
+            { "id": "TK-5-01-06", "typ": "ovning", "titel": "Vilken bro?", "mal": ["TK-5-01.2"], "status": "utkast" },
+            { "id": "TK-5-01-07", "typ": "teori", "titel": "Form ger styrka: rör, veck och skal", "mal": ["TK-5-01.3"], "status": "utkast" },
+            { "id": "TK-5-01-08", "typ": "laboration", "titel": "Papprets styrka: platt, vikt, rullat", "mal": ["TK-5-01.3"], "status": "utkast" },
+            { "id": "TK-5-01-09", "typ": "teori", "titel": "Armerad betong", "mal": ["TK-5-01.3"], "status": "utkast" },
+            { "id": "TK-5-01-10", "typ": "teori", "titel": "Rätt material", "mal": ["TK-5-01.4"], "status": "utkast" },
+            { "id": "TK-5-01-11", "typ": "ovning", "titel": "Välj material", "mal": ["TK-5-01.4"], "status": "utkast" },
+            { "id": "TK-5-01-12", "typ": "projekt", "titel": "Brobygget", "mal": ["TK-5-01.5"], "status": "utkast" },
+            { "id": "TK-5-01-13", "typ": "sammanfattning", "titel": "Sammanfattning: hållfasta konstruktioner", "mal": ["TK-5-01.1","TK-5-01.2","TK-5-01.3","TK-5-01.4","TK-5-01.5"], "status": "utkast" },
+            { "id": "TK-5-01-14", "typ": "diagnos", "titel": "Diagnos: hållfasta konstruktioner", "mal": ["TK-5-01.1","TK-5-01.2","TK-5-01.3","TK-5-01.4","TK-5-01.5"], "status": "utkast" },
+            { "id": "TK-5-01-15", "typ": "repetition", "titel": "En gång till: former som håller", "mal": ["TK-5-01.1","TK-5-01.2","TK-5-01.3","TK-5-01.4","TK-5-01.5"], "status": "utkast" },
+            { "id": "TK-5-01-16", "typ": "utmaning", "titel": "Utmaning: tornet i blåsten", "mal": ["TK-5-01.1","TK-5-01.2","TK-5-01.3","TK-5-01.4","TK-5-01.5"], "status": "utkast" }
+          ] },
+        { "id": "TK-5-02", "titel": "El som ger ljus, ljud och rörelse", "termin": "ht", "veckor": 3,
+          "laroplan": ["TK.4-6.2.4","TK.4-6.3.2","TK.4-6.1.2"],
+          "forkunskaper": ["FY-5-01"],
+          "mal": [
+            { "id": "TK-5-02.1", "text": "Jag kan namnge elkomponenter och deras symboler: batteri, lampa, lysdiod, summer, motor och strömbrytare." },
+            { "id": "TK-5-02.2", "text": "Jag kan förklara hur ett enkelt larm fungerar." },
+            { "id": "TK-5-02.3", "text": "Jag kan bygga en koppling som ger ljus, ljud eller rörelse." },
+            { "id": "TK-5-02.4", "text": "Jag kan förklara risker med el och hur man skyddar sig." }
+          ],
+          "missuppfattningar": [
+            "Lysdioden lyser åt vilket håll den än kopplas.",
+            "Strömbrytaren gör strömmen.",
+            "Det är ofarligt att kortsluta ett batteri."
+          ],
+          "blad": [
+            { "id": "TK-5-02-01", "typ": "teori", "titel": "Komponenter och symboler", "mal": ["TK-5-02.1"], "status": "utkast" },
+            { "id": "TK-5-02-02", "typ": "ovning", "titel": "Läs schemat", "mal": ["TK-5-02.1"], "status": "utkast" },
+            { "id": "TK-5-02-03", "typ": "teori", "titel": "Lysdioden – lampan med rätt håll", "mal": ["TK-5-02.1"], "status": "utkast" },
+            { "id": "TK-5-02-04", "typ": "teori", "titel": "Strömbrytare på många sätt", "mal": ["TK-5-02.2"], "status": "utkast" },
+            { "id": "TK-5-02-05", "typ": "teori", "titel": "Så fungerar ett larm", "mal": ["TK-5-02.2"], "status": "utkast" },
+            { "id": "TK-5-02-06", "typ": "laboration", "titel": "Bygg ett lådlarm", "mal": ["TK-5-02.2","TK-5-02.3"], "status": "utkast" },
+            { "id": "TK-5-02-07", "typ": "laboration", "titel": "Motorn snurrar – byt håll", "mal": ["TK-5-02.3"], "status": "utkast" },
+            { "id": "TK-5-02-08", "typ": "ovning", "titel": "Felsök kopplingen", "mal": ["TK-5-02.3"], "status": "utkast" },
+            { "id": "TK-5-02-09", "typ": "teori", "titel": "El med respekt", "mal": ["TK-5-02.4"], "status": "utkast" },
+            { "id": "TK-5-02-10", "typ": "ovning", "titel": "Risk och skydd", "mal": ["TK-5-02.4"], "status": "utkast" },
+            { "id": "TK-5-02-11", "typ": "sammanfattning", "titel": "Sammanfattning: elkomponenter", "mal": ["TK-5-02.1","TK-5-02.2","TK-5-02.3","TK-5-02.4"], "status": "utkast" },
+            { "id": "TK-5-02-12", "typ": "diagnos", "titel": "Diagnos: elkomponenter", "mal": ["TK-5-02.1","TK-5-02.2","TK-5-02.3","TK-5-02.4"], "status": "utkast" },
+            { "id": "TK-5-02-13", "typ": "repetition", "titel": "En gång till: komponenter och larm", "mal": ["TK-5-02.1","TK-5-02.2","TK-5-02.3","TK-5-02.4"], "status": "utkast" },
+            { "id": "TK-5-02-14", "typ": "utmaning", "titel": "Utmaning: trappbelysningen", "mal": ["TK-5-02.1","TK-5-02.2","TK-5-02.3","TK-5-02.4"], "status": "utkast" }
+          ] },
+        { "id": "TK-5-03", "titel": "Teknikutveckling: från behov till lösning", "termin": "vt", "veckor": 4,
+          "laroplan": ["TK.4-6.3.1","TK.4-6.3.2","TK.4-6.3.4","TK.4-6.1.3"],
+          "forkunskaper": ["TK-3-02","TK-4-03"],
+          "mal": [
+            { "id": "TK-5-03.1", "text": "Jag kan beskriva teknikutvecklingens faser." },
+            { "id": "TK-5-03.2", "text": "Jag kan formulera ett behov och krav på en lösning." },
+            { "id": "TK-5-03.3", "text": "Jag kan ta fram flera idéer och välja en med skäl." },
+            { "id": "TK-5-03.4", "text": "Jag kan bygga, pröva och förbättra." },
+            { "id": "TK-5-03.5", "text": "Jag kan dokumentera med skiss, mått och ord." }
+          ],
+          "missuppfattningar": [
+            "Den första idén är den bästa.",
+            "Man testar för att visa att det fungerar – inte för att hitta fel.",
+            "Dokumentationen gör man efteråt."
+          ],
+          "blad": [
+            { "id": "TK-5-03-01", "typ": "teori", "titel": "Fem faser", "mal": ["TK-5-03.1"], "status": "utkast" },
+            { "id": "TK-5-03-02", "typ": "ovning", "titel": "Ordna faserna", "mal": ["TK-5-03.1"], "status": "utkast" },
+            { "id": "TK-5-03-03", "typ": "teori", "titel": "Behov och krav", "mal": ["TK-5-03.2"], "status": "utkast" },
+            { "id": "TK-5-03-04", "typ": "ovning", "titel": "Skriv en kravlista", "mal": ["TK-5-03.2"], "status": "utkast" },
+            { "id": "TK-5-03-05", "typ": "teori", "titel": "Många idéer – välj en", "mal": ["TK-5-03.3"], "status": "utkast" },
+            { "id": "TK-5-03-06", "typ": "ovning", "titel": "Idématrisen", "mal": ["TK-5-03.3"], "status": "utkast" },
+            { "id": "TK-5-03-07", "typ": "projekt", "titel": "Projekt: en lösning för klassrummet", "mal": ["TK-5-03.2","TK-5-03.3","TK-5-03.4","TK-5-03.5"], "status": "utkast" },
+            { "id": "TK-5-03-08", "typ": "teori", "titel": "Pröva, mät, förbättra", "mal": ["TK-5-03.4"], "status": "utkast" },
+            { "id": "TK-5-03-09", "typ": "teori", "titel": "Loggboken", "mal": ["TK-5-03.5"], "status": "utkast" },
+            { "id": "TK-5-03-10", "typ": "skriv", "titel": "Min teknikrapport", "mal": ["TK-5-03.5"], "status": "utkast" },
+            { "id": "TK-5-03-11", "typ": "sammanfattning", "titel": "Sammanfattning: teknikutveckling", "mal": ["TK-5-03.1","TK-5-03.2","TK-5-03.3","TK-5-03.4","TK-5-03.5"], "status": "utkast" },
+            { "id": "TK-5-03-12", "typ": "diagnos", "titel": "Diagnos: teknikutveckling", "mal": ["TK-5-03.1","TK-5-03.2","TK-5-03.3","TK-5-03.4","TK-5-03.5"], "status": "utkast" },
+            { "id": "TK-5-03-13", "typ": "repetition", "titel": "En gång till: faserna", "mal": ["TK-5-03.1","TK-5-03.2","TK-5-03.3","TK-5-03.4","TK-5-03.5"], "status": "utkast" },
+            { "id": "TK-5-03-14", "typ": "utmaning", "titel": "Utmaning: uppdrag från kunden", "mal": ["TK-5-03.1","TK-5-03.2","TK-5-03.3","TK-5-03.4","TK-5-03.5"], "status": "utkast" }
+          ] }
+      ] },
+    { "ak": "6",
+      "oversikt": "Blicken lyfts från föremålet till samhället: de stora systemen för vatten, avlopp och återvinning, datorer och nätverk, programmering som styr – och frågan om vad våra teknikval kostar och ger, förr, nu och sedan.",
+      "milstolpar": [
+        "Efter åk 6 ger eleven exempel på tekniska lösningar och beskriver några av deras för- och nackdelar för individ och miljö samt hur de har förändrats över tid (bedöms i slutet av åk 6).",
+        "Efter åk 6 undersöker eleven tekniska lösningar – en cykel, ett larm, ett vattensystem, en dator – och beskriver hur delarna samverkar för att uppnå ändamålsenlighet och funktion (bedöms i slutet av åk 6).",
+        "Efter åk 6 genomför eleven enkla teknikutvecklings- och konstruktionsarbeten, bidrar till att formulera och välja handlingsalternativ och gör dokumentationer där intentionen i lösningen är synliggjord (bedöms i slutet av åk 6).",
+        "Efter åk 6 kan eleven beskriva datorns delar, hur program styr och hur nätverk kopplar ihop datorer, och skydda sig på nätet.",
+        "Efter åk 6 kan eleven skriva och felsöka program med sekvens, upprepning och villkor."
+      ],
+      "enheter": [
+        { "id": "TK-6-01", "titel": "Tekniska system: vatten, avlopp och återvinning", "termin": "ht", "veckor": 4,
+          "laroplan": ["TK.4-6.1.1","TK.4-6.2.1","TK.4-6.1.3"],
+          "forkunskaper": ["TK-3-01"],
+          "mal": [
+            { "id": "TK-6-01.1", "text": "Jag kan beskriva ett tekniskt system med delar som samverkar." },
+            { "id": "TK-6-01.2", "text": "Jag kan beskriva dricksvattnets väg från vattentäkt till kran." },
+            { "id": "TK-6-01.3", "text": "Jag kan beskriva reningsverkets steg." },
+            { "id": "TK-6-01.4", "text": "Jag kan beskriva systemet för återvinning." },
+            { "id": "TK-6-01.5", "text": "Jag kan förklara hur systemen har förändrats och varför." }
+          ],
+          "missuppfattningar": [
+            "Avloppsvattnet släpps ut orenat.",
+            "Allt som lämnas till återvinning bränns ändå.",
+            "Vatten och avlopp har alltid funnits i städerna."
+          ],
+          "blad": [
+            { "id": "TK-6-01-01", "typ": "teori", "titel": "Vad är ett tekniskt system?", "mal": ["TK-6-01.1"], "status": "utkast" },
+            { "id": "TK-6-01-02", "typ": "ovning", "titel": "System, delsystem, komponent", "mal": ["TK-6-01.1"], "status": "utkast" },
+            { "id": "TK-6-01-03", "typ": "teori", "titel": "Vattenverket", "mal": ["TK-6-01.2"], "status": "utkast" },
+            { "id": "TK-6-01-04", "typ": "laboration", "titel": "Bygg ett sandfilter", "mal": ["TK-6-01.2"], "status": "utkast" },
+            { "id": "TK-6-01-05", "typ": "teori", "titel": "Vattentornet och ledningarna", "mal": ["TK-6-01.2"], "status": "utkast" },
+            { "id": "TK-6-01-06", "typ": "teori", "titel": "Reningsverket", "mal": ["TK-6-01.3"], "status": "utkast" },
+            { "id": "TK-6-01-07", "typ": "ovning", "titel": "Tre steg i reningen", "mal": ["TK-6-01.3"], "status": "utkast" },
+            { "id": "TK-6-01-08", "typ": "teori", "titel": "Återvinningens system", "mal": ["TK-6-01.4"], "status": "utkast" },
+            { "id": "TK-6-01-09", "typ": "ovning", "titel": "Följ en förpackning", "mal": ["TK-6-01.4"], "status": "utkast" },
+            { "id": "TK-6-01-10", "typ": "las", "titel": "När koleran kom till staden", "mal": ["TK-6-01.5"], "status": "utkast" },
+            { "id": "TK-6-01-11", "typ": "ovning", "titel": "Förr, nu och sen", "mal": ["TK-6-01.5"], "status": "utkast" },
+            { "id": "TK-6-01-12", "typ": "laboration", "titel": "Vattenspaning", "mal": ["TK-6-01.1"], "status": "utkast" },
+            { "id": "TK-6-01-13", "typ": "sammanfattning", "titel": "Sammanfattning: tekniska system", "mal": ["TK-6-01.1","TK-6-01.2","TK-6-01.3","TK-6-01.4","TK-6-01.5"], "status": "utkast" },
+            { "id": "TK-6-01-14", "typ": "diagnos", "titel": "Diagnos: tekniska system", "mal": ["TK-6-01.1","TK-6-01.2","TK-6-01.3","TK-6-01.4","TK-6-01.5"], "status": "utkast" },
+            { "id": "TK-6-01-15", "typ": "repetition", "titel": "En gång till: systemens delar", "mal": ["TK-6-01.1","TK-6-01.2","TK-6-01.3","TK-6-01.4","TK-6-01.5"], "status": "utkast" },
+            { "id": "TK-6-01-16", "typ": "utmaning", "titel": "Utmaning: staden utan el", "mal": ["TK-6-01.1","TK-6-01.2","TK-6-01.3","TK-6-01.4","TK-6-01.5"], "status": "utkast" }
+          ] },
+        { "id": "TK-6-02", "titel": "Datorer, program och nätverk", "termin": "ht", "veckor": 4,
+          "laroplan": ["TK.4-6.2.3","TK.4-6.1.2"],
+          "forkunskaper": ["TK-2-02","TK-3-03"],
+          "mal": [
+            { "id": "TK-6-02.1", "text": "Jag kan beskriva processor, arbetsminne och lagring." },
+            { "id": "TK-6-02.2", "text": "Jag kan förklara att datorn styrs av program som består av instruktioner." },
+            { "id": "TK-6-02.3", "text": "Jag kan förklara hur datorer kopplas ihop i nätverk och vad internet är." },
+            { "id": "TK-6-02.4", "text": "Jag kan skydda mig: lösenord, nätfiske och uppdateringar." }
+          ],
+          "missuppfattningar": [
+            "Internet och wifi är samma sak.",
+            "Molnet finns i luften.",
+            "Arbetsminne och lagring är samma sak.",
+            "Datorn förstår ord och bilder direkt."
+          ],
+          "blad": [
+            { "id": "TK-6-02-01", "typ": "teori", "titel": "Inuti datorn", "mal": ["TK-6-02.1"], "status": "utkast" },
+            { "id": "TK-6-02-02", "typ": "ovning", "titel": "Processor, minne, lagring", "mal": ["TK-6-02.1"], "status": "utkast" },
+            { "id": "TK-6-02-03", "typ": "teori", "titel": "Ettor och nollor", "mal": ["TK-6-02.1"], "status": "utkast" },
+            { "id": "TK-6-02-04", "typ": "ovning", "titel": "Räkna binärt", "mal": ["TK-6-02.1"], "status": "utkast" },
+            { "id": "TK-6-02-05", "typ": "teori", "titel": "Program – recept för datorn", "mal": ["TK-6-02.2"], "status": "utkast" },
+            { "id": "TK-6-02-16", "typ": "ovning", "titel": "Följ programmet", "mal": ["TK-6-02.2"], "status": "utkast" },
+            { "id": "TK-6-02-06", "typ": "teori", "titel": "Nätverk: så hänger datorer ihop", "mal": ["TK-6-02.3"], "status": "utkast" },
+            { "id": "TK-6-02-07", "typ": "laboration", "titel": "Paketleken", "mal": ["TK-6-02.3"], "status": "utkast" },
+            { "id": "TK-6-02-08", "typ": "ovning", "titel": "Meddelandets väg", "mal": ["TK-6-02.3"], "status": "utkast" },
+            { "id": "TK-6-02-09", "typ": "teori", "titel": "Molnet är någon annans dator", "mal": ["TK-6-02.3"], "status": "utkast" },
+            { "id": "TK-6-02-10", "typ": "teori", "titel": "Lösenord och nätfiske", "mal": ["TK-6-02.4"], "status": "utkast" },
+            { "id": "TK-6-02-11", "typ": "ovning", "titel": "Äkta eller nätfiske?", "mal": ["TK-6-02.4"], "status": "utkast" },
+            { "id": "TK-6-02-12", "typ": "sammanfattning", "titel": "Sammanfattning: datorer och nätverk", "mal": ["TK-6-02.1","TK-6-02.2","TK-6-02.3","TK-6-02.4"], "status": "utkast" },
+            { "id": "TK-6-02-13", "typ": "diagnos", "titel": "Diagnos: datorer och nätverk", "mal": ["TK-6-02.1","TK-6-02.2","TK-6-02.3","TK-6-02.4"], "status": "utkast" },
+            { "id": "TK-6-02-14", "typ": "repetition", "titel": "En gång till: datorns delar och nätet", "mal": ["TK-6-02.1","TK-6-02.2","TK-6-02.3","TK-6-02.4"], "status": "utkast" },
+            { "id": "TK-6-02-15", "typ": "utmaning", "titel": "Utmaning: kodknäckaren", "mal": ["TK-6-02.1","TK-6-02.2","TK-6-02.3","TK-6-02.4"], "status": "utkast" }
+          ] },
+        { "id": "TK-6-03", "titel": "Programmera och styra", "termin": "vt", "veckor": 2,
+          "laroplan": ["TK.4-6.3.3","TK.4-6.3.2"],
+          "forkunskaper": ["TK-2-03","TK-6-02"],
+          "mal": [
+            { "id": "TK-6-03.1", "text": "Jag kan använda sekvens, upprepning och villkor i ett program." },
+            { "id": "TK-6-03.2", "text": "Jag kan beskriva hur en sensor, ett program och en motor eller lampa samverkar." },
+            { "id": "TK-6-03.3", "text": "Jag kan hitta och rätta fel i ett program." }
+          ],
+          "missuppfattningar": [
+            "Datorn förstår ungefär vad man menar.",
+            "Ett villkor körs alltid.",
+            "Ett program som fungerar en gång fungerar alltid."
+          ],
+          "blad": [
+            { "id": "TK-6-03-01", "typ": "teori", "titel": "Sekvens, upprepning och villkor", "mal": ["TK-6-03.1"], "status": "utkast" },
+            { "id": "TK-6-03-02", "typ": "ovning", "titel": "Läs programmet – vad händer?", "mal": ["TK-6-03.1"], "status": "utkast" },
+            { "id": "TK-6-03-03", "typ": "ovning", "titel": "Skriv program för ljusroboten", "mal": ["TK-6-03.1"], "status": "utkast" },
+            { "id": "TK-6-03-04", "typ": "teori", "titel": "Sensorer – datorns sinnen", "mal": ["TK-6-03.2"], "status": "utkast" },
+            { "id": "TK-6-03-05", "typ": "ovning", "titel": "Styr gatlampan", "mal": ["TK-6-03.2"], "status": "utkast" },
+            { "id": "TK-6-03-06", "typ": "laboration", "titel": "Människodatorn", "mal": ["TK-6-03.1","TK-6-03.3"], "status": "utkast" },
+            { "id": "TK-6-03-07", "typ": "teori", "titel": "Felsökning", "mal": ["TK-6-03.3"], "status": "utkast" },
+            { "id": "TK-6-03-08", "typ": "sammanfattning", "titel": "Sammanfattning: programmera och styra", "mal": ["TK-6-03.1","TK-6-03.2","TK-6-03.3"], "status": "utkast" },
+            { "id": "TK-6-03-09", "typ": "diagnos", "titel": "Diagnos: programmera och styra", "mal": ["TK-6-03.1","TK-6-03.2","TK-6-03.3"], "status": "utkast" },
+            { "id": "TK-6-03-10", "typ": "repetition", "titel": "En gång till: om – annars", "mal": ["TK-6-03.1","TK-6-03.2","TK-6-03.3"], "status": "utkast" },
+            { "id": "TK-6-03-11", "typ": "utmaning", "titel": "Utmaning: övergångsstället", "mal": ["TK-6-03.1","TK-6-03.2","TK-6-03.3"], "status": "utkast" }
+          ] },
+        { "id": "TK-6-04", "titel": "Teknikval och konsekvenser – då, nu och sen", "termin": "vt", "veckor": 3,
+          "laroplan": ["TK.4-6.1.3","TK.4-6.1.1","TK.4-6.1.2"],
+          "forkunskaper": ["TK-6-01","TK-5-03"],
+          "mal": [
+            { "id": "TK-6-04.1", "text": "Jag kan jämföra tekniska lösningars för- och nackdelar för människa och miljö." },
+            { "id": "TK-6-04.2", "text": "Jag kan beskriva hur en teknisk lösning har förändrats över tid och varför." },
+            { "id": "TK-6-04.3", "text": "Jag kan resonera om möjligheter och risker med ny teknik." }
+          ],
+          "missuppfattningar": [
+            "Det finns en lösning som är bäst på allt.",
+            "Tekniken utvecklas av sig själv.",
+            "Nytt är alltid bättre."
+          ],
+          "blad": [
+            { "id": "TK-6-04-01", "typ": "teori", "titel": "Varje val har en baksida", "mal": ["TK-6-04.1"], "status": "utkast" },
+            { "id": "TK-6-04-02", "typ": "ovning", "titel": "Fyra sätt att resa", "mal": ["TK-6-04.1"], "status": "utkast" },
+            { "id": "TK-6-04-03", "typ": "teori", "titel": "Från vagga till grav: en saks livscykel", "mal": ["TK-6-04.1"], "status": "utkast" },
+            { "id": "TK-6-04-04", "typ": "las", "titel": "Boktryckarkonsten – tekniken som spred orden", "mal": ["TK-6-04.2"], "status": "utkast" },
+            { "id": "TK-6-04-05", "typ": "teori", "titel": "Tekniken som förändrade vardagen", "mal": ["TK-6-04.2"], "status": "utkast" },
+            { "id": "TK-6-04-06", "typ": "ovning", "titel": "Varför förändras teknik?", "mal": ["TK-6-04.2"], "status": "utkast" },
+            { "id": "TK-6-04-07", "typ": "teori", "titel": "Möjligheter och risker", "mal": ["TK-6-04.3"], "status": "utkast" },
+            { "id": "TK-6-04-08", "typ": "skriv", "titel": "Argumentera: självkörande bussar i vår stad?", "mal": ["TK-6-04.3"], "status": "utkast" },
+            { "id": "TK-6-04-09", "typ": "sammanfattning", "titel": "Sammanfattning: teknikval", "mal": ["TK-6-04.1","TK-6-04.2","TK-6-04.3"], "status": "utkast" },
+            { "id": "TK-6-04-10", "typ": "diagnos", "titel": "Diagnos: teknikval", "mal": ["TK-6-04.1","TK-6-04.2","TK-6-04.3"], "status": "utkast" },
+            { "id": "TK-6-04-11", "typ": "repetition", "titel": "En gång till: för- och nackdelar", "mal": ["TK-6-04.1","TK-6-04.2","TK-6-04.3"], "status": "utkast" },
+            { "id": "TK-6-04-12", "typ": "utmaning", "titel": "Utmaning: tekniknämnden", "mal": ["TK-6-04.1","TK-6-04.2","TK-6-04.3"], "status": "utkast" }
+          ] }
+      ] }
+  ]
+}

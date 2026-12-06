@@ -1,0 +1,801 @@
+{
+  "amne": "EN", "namn": "Engelska", "laroplan": "LGR22",
+  "ide": "Engelskan byggs som en spiral i tre varv. Åk 1–3: ord och fraser i teman, med bild, ramsa, lek och mycket tal – nästan ingen text. Åk 4–6: egna korta texter (dialoger, berättelser, faktatexter, brev), ordförråd i teman, grammatik i användning, skrivande med mall och checklista, samtal i par och den engelsktalande världen. Åk 7–9: längre texter i flera genrer, lässtrategier, språklig säkerhet, formellt och informellt skrivande, diskussion och strategier samt kultur och samhälle där engelska används. Varje enhet går samma väg: möta språket (läsa, lyssna genom högläsning) – förstå hur det fungerar – öva – använda det själv i tal och skrift.",
+  "arskurser": [
+    { "ak": "4",
+      "oversikt": "Eleven börjar läsa och skriva sammanhängande: dialoger, korta berättelser och faktatexter om sig själv, familjen, skolan, hemmet, djur, mat och fritid. Grammatiken är nutid: to be, have, presens, there is/are, prepositioner, flertal, can och frågor med do. Året slutar med en första översikt över var engelska talas.",
+      "milstolpar": [
+        "Efter åk 4 kan eleven läsa en kort dialog, berättelse eller faktatext om något välbekant och svara på frågor om det viktigaste.",
+        "Efter åk 4 kan eleven presentera sig själv, en person, sin skoldag och sin fritid i tal och skrift med enkla meningar i presens.",
+        "Efter åk 4 kan eleven fråga och svara i vardagliga samtal: hälsa, handla, fråga om klockan, fråga med do och can.",
+        "Efter åk 4 kan eleven använda am/is/are, have/has, presens med -s, there is/are, flertal och vanliga prepositioner för det mesta rätt.",
+        "Efter åk 4 kan eleven nämna länder där engelska talas, Storbritanniens fyra delar och något om vardagen där."
+      ],
+      "enheter": [
+        { "id": "EN-4-01", "titel": "Nice to meet you! – presentera dig", "termin": "ht", "veckor": 4,
+          "laroplan": ["EN.4-6.1.1","EN.4-6.1.2","EN.4-6.2.2","EN.4-6.2.9","EN.4-6.3.1","EN.4-6.3.4"],
+          "forkunskaper": ["EN-3-01"],
+          "mal": [
+            {"id":"EN-4-01.1","text":"Jag kan hälsa, presentera mig och avsluta ett samtal artigt."},
+            {"id":"EN-4-01.2","text":"Jag kan använda am, is och are i meningar, frågor och nekande."},
+            {"id":"EN-4-01.3","text":"Jag kan använda I, you, he, she, it, we och they i stället för namn."},
+            {"id":"EN-4-01.4","text":"Jag kan läsa en dialog och hitta det viktigaste."}
+          ],
+          "missuppfattningar": [
+            "\"He are\" och \"They is\" – verbet är ju alltid \"är\" på svenska.",
+            "\"It\" kan användas om människor, och \"he\" eller \"she\" om saker.",
+            "\"You\" finns bara i ental: \"you is\"."
+          ],
+          "blad": [
+            { "id": "EN-4-01-01", "typ": "las", "titel": "Läs: A new girl in class", "mal": ["EN-4-01.1","EN-4-01.4"], "status": "utkast" },
+            { "id": "EN-4-01-02", "typ": "teori", "titel": "Hälsa och säga hej då", "mal": ["EN-4-01.1"], "status": "utkast" },
+            { "id": "EN-4-01-03", "typ": "ovning", "titel": "Hälsningsfraser: vad säger man när?", "mal": ["EN-4-01.1"], "status": "utkast" },
+            { "id": "EN-4-01-04", "typ": "teori", "titel": "To be: am, is, are", "mal": ["EN-4-01.2"], "status": "utkast" },
+            { "id": "EN-4-01-05", "typ": "ovning", "titel": "Am, is eller are?", "mal": ["EN-4-01.2"], "status": "utkast" },
+            { "id": "EN-4-01-06", "typ": "teori", "titel": "Frågor och nekande: Are you …? I'm not …", "mal": ["EN-4-01.2"], "status": "utkast" },
+            { "id": "EN-4-01-07", "typ": "ovning", "titel": "Fråga och svara med to be", "mal": ["EN-4-01.2"], "status": "utkast" },
+            { "id": "EN-4-01-08", "typ": "teori", "titel": "I, you, he, she, it, we, they", "mal": ["EN-4-01.3"], "status": "utkast" },
+            { "id": "EN-4-01-09", "typ": "ovning", "titel": "Byt namnet mot ett pronomen", "mal": ["EN-4-01.3"], "status": "utkast" },
+            { "id": "EN-4-01-10", "typ": "las", "titel": "Läs högt för en kompis: Three friends", "mal": ["EN-4-01.3","EN-4-01.4"], "status": "utkast" },
+            { "id": "EN-4-01-11", "typ": "ovning", "titel": "Förstod du? Läsa en dialog", "mal": ["EN-4-01.4"], "status": "utkast" },
+            { "id": "EN-4-01-12", "typ": "ovning", "titel": "Tala: rollkort – Nice to meet you!", "mal": ["EN-4-01.1"], "status": "utkast" },
+            { "id": "EN-4-01-13", "typ": "skriv", "titel": "Skriv: This is me", "mal": ["EN-4-01.1","EN-4-01.2"], "status": "utkast" },
+            { "id": "EN-4-01-14", "typ": "sammanfattning", "titel": "Sammanfattning: Nice to meet you!", "mal": ["EN-4-01.1","EN-4-01.2","EN-4-01.3","EN-4-01.4"], "status": "utkast" },
+            { "id": "EN-4-01-15", "typ": "diagnos", "titel": "Diagnos: Nice to meet you!", "mal": ["EN-4-01.1","EN-4-01.2","EN-4-01.3","EN-4-01.4"], "status": "utkast" },
+            { "id": "EN-4-01-16", "typ": "repetition", "titel": "En gång till: am, is, are och pronomen", "mal": ["EN-4-01.1","EN-4-01.2","EN-4-01.3","EN-4-01.4"], "status": "utkast" },
+            { "id": "EN-4-01-17", "typ": "utmaning", "titel": "Utmaning: intervju med en utomjording", "mal": ["EN-4-01.1","EN-4-01.2","EN-4-01.3","EN-4-01.4"], "status": "utkast" }
+          ] },
+        { "id": "EN-4-02", "titel": "Family and friends – beskriv personer", "termin": "ht", "veckor": 4,
+          "laroplan": ["EN.4-6.1.2","EN.4-6.1.3","EN.4-6.2.1","EN.4-6.2.3","EN.4-6.3.2","EN.4-6.3.4"],
+          "forkunskaper": ["EN-4-01"],
+          "mal": [
+            {"id":"EN-4-02.1","text":"Jag kan beskriva hur en person ser ut och är, med adjektiv."},
+            {"id":"EN-4-02.2","text":"Jag kan använda have och has."},
+            {"id":"EN-4-02.3","text":"Jag kan visa vem som äger något med my, your, his, her, our, their och 's."},
+            {"id":"EN-4-02.4","text":"Jag kan läsa en berättelse och svara på frågor om personerna."}
+          ],
+          "missuppfattningar": [
+            "\"He have\" och \"She have got\".",
+            "\"His\" och \"her\" väljs efter saken som ägs (som sin och sitt) – inte efter ägaren.",
+            "'s betyder alltid \"is\"."
+          ],
+          "blad": [
+            { "id": "EN-4-02-01", "typ": "las", "titel": "Läs: My best friend", "mal": ["EN-4-02.1","EN-4-02.4"], "status": "utkast" },
+            { "id": "EN-4-02-02", "typ": "teori", "titel": "Ord: family and friends", "mal": ["EN-4-02.1"], "status": "utkast" },
+            { "id": "EN-4-02-03", "typ": "teori", "titel": "Beskriv en person: tall, short, kind, funny", "mal": ["EN-4-02.1"], "status": "utkast" },
+            { "id": "EN-4-02-04", "typ": "ovning", "titel": "Vem är vem? Läs och para ihop", "mal": ["EN-4-02.1","EN-4-02.4"], "status": "utkast" },
+            { "id": "EN-4-02-05", "typ": "teori", "titel": "Have and has", "mal": ["EN-4-02.2"], "status": "utkast" },
+            { "id": "EN-4-02-06", "typ": "ovning", "titel": "Have eller has?", "mal": ["EN-4-02.2"], "status": "utkast" },
+            { "id": "EN-4-02-07", "typ": "teori", "titel": "My, your, his, her … och 's", "mal": ["EN-4-02.3"], "status": "utkast" },
+            { "id": "EN-4-02-08", "typ": "ovning", "titel": "Vems är den?", "mal": ["EN-4-02.3"], "status": "utkast" },
+            { "id": "EN-4-02-09", "typ": "ovning", "titel": "Tala: gissa vem – kort att klippa", "mal": ["EN-4-02.1","EN-4-02.2"], "status": "utkast" },
+            { "id": "EN-4-02-10", "typ": "las", "titel": "Läs högt för en kompis: The family photo", "mal": ["EN-4-02.3","EN-4-02.4"], "status": "utkast" },
+            { "id": "EN-4-02-11", "typ": "skriv", "titel": "Skriv: en personbeskrivning", "mal": ["EN-4-02.1","EN-4-02.2","EN-4-02.3"], "status": "utkast" },
+            { "id": "EN-4-02-12", "typ": "sammanfattning", "titel": "Sammanfattning: Family and friends", "mal": ["EN-4-02.1","EN-4-02.2","EN-4-02.3","EN-4-02.4"], "status": "utkast" },
+            { "id": "EN-4-02-13", "typ": "diagnos", "titel": "Diagnos: Family and friends", "mal": ["EN-4-02.1","EN-4-02.2","EN-4-02.3","EN-4-02.4"], "status": "utkast" },
+            { "id": "EN-4-02-14", "typ": "repetition", "titel": "En gång till: have, has och his, her", "mal": ["EN-4-02.1","EN-4-02.2","EN-4-02.3","EN-4-02.4"], "status": "utkast" },
+            { "id": "EN-4-02-15", "typ": "utmaning", "titel": "Utmaning: vem tog kakan? – en deckargåta", "mal": ["EN-4-02.1","EN-4-02.2","EN-4-02.3","EN-4-02.4"], "status": "utkast" }
+          ] },
+        { "id": "EN-4-03", "titel": "A day at school – skolan, schemat och klockan", "termin": "ht", "veckor": 5,
+          "laroplan": ["EN.4-6.1.1","EN.4-6.1.2","EN.4-6.1.4","EN.4-6.2.1","EN.4-6.2.5","EN.4-6.2.8","EN.4-6.3.2"],
+          "forkunskaper": ["EN-3-04"],
+          "mal": [
+            {"id":"EN-4-03.1","text":"Jag kan skolämnen och saker i skolan på engelska."},
+            {"id":"EN-4-03.2","text":"Jag kan säga vad klockan är med o'clock, half past, quarter past och quarter to."},
+            {"id":"EN-4-03.3","text":"Jag kan berätta vad jag gör varje dag med presens: I walk, we read."},
+            {"id":"EN-4-03.4","text":"Jag kan läsa ett schema och hitta information i det."}
+          ],
+          "missuppfattningar": [
+            "\"Half past three\" är halv tre (det är 3.30 – halv fyra).",
+            "\"I am go to school\" – am sätts in framför alla verb.",
+            "\"Gymnasium\" betyder gymnasium (på engelska är det en idrottshall)."
+          ],
+          "blad": [
+            { "id": "EN-4-03-01", "typ": "las", "titel": "Läs: Monday morning at Oak Hill School", "mal": ["EN-4-03.1","EN-4-03.3"], "status": "utkast" },
+            { "id": "EN-4-03-02", "typ": "teori", "titel": "Ord: school subjects and things at school", "mal": ["EN-4-03.1"], "status": "utkast" },
+            { "id": "EN-4-03-03", "typ": "ovning", "titel": "Skolord: korsord", "mal": ["EN-4-03.1"], "status": "utkast" },
+            { "id": "EN-4-03-04", "typ": "teori", "titel": "What time is it? Half past, quarter past, quarter to", "mal": ["EN-4-03.2"], "status": "utkast" },
+            { "id": "EN-4-03-05", "typ": "ovning", "titel": "Klockan: rita och skriv", "mal": ["EN-4-03.2"], "status": "utkast" },
+            { "id": "EN-4-03-06", "typ": "teori", "titel": "Presens: I walk, we read", "mal": ["EN-4-03.3"], "status": "utkast" },
+            { "id": "EN-4-03-07", "typ": "ovning", "titel": "Vad gör de varje dag?", "mal": ["EN-4-03.3"], "status": "utkast" },
+            { "id": "EN-4-03-08", "typ": "las", "titel": "Läs ett schema: Class 4B's timetable", "mal": ["EN-4-03.2","EN-4-03.4"], "status": "utkast" },
+            { "id": "EN-4-03-09", "typ": "ovning", "titel": "Hitta i schemat", "mal": ["EN-4-03.4"], "status": "utkast" },
+            { "id": "EN-4-03-10", "typ": "las", "titel": "Läs: School in England", "mal": ["EN-4-03.1"], "status": "utkast" },
+            { "id": "EN-4-03-11", "typ": "ovning", "titel": "Tala: mitt drömschema", "mal": ["EN-4-03.1","EN-4-03.2","EN-4-03.3"], "status": "utkast" },
+            { "id": "EN-4-03-12", "typ": "skriv", "titel": "Skriv: My school day", "mal": ["EN-4-03.2","EN-4-03.3"], "status": "utkast" },
+            { "id": "EN-4-03-13", "typ": "sammanfattning", "titel": "Sammanfattning: A day at school", "mal": ["EN-4-03.1","EN-4-03.2","EN-4-03.3","EN-4-03.4"], "status": "utkast" },
+            { "id": "EN-4-03-14", "typ": "diagnos", "titel": "Diagnos: A day at school", "mal": ["EN-4-03.1","EN-4-03.2","EN-4-03.3","EN-4-03.4"], "status": "utkast" },
+            { "id": "EN-4-03-15", "typ": "repetition", "titel": "En gång till: klockan och presens", "mal": ["EN-4-03.1","EN-4-03.2","EN-4-03.3","EN-4-03.4"], "status": "utkast" },
+            { "id": "EN-4-03-16", "typ": "utmaning", "titel": "Utmaning: schemat som gick sönder – en logikgåta", "mal": ["EN-4-03.1","EN-4-03.2","EN-4-03.3","EN-4-03.4"], "status": "utkast" }
+          ] },
+        { "id": "EN-4-04", "titel": "Home sweet home – rum, saker och var de finns", "termin": "ht", "veckor": 4,
+          "laroplan": ["EN.4-6.1.1","EN.4-6.1.2","EN.4-6.2.1","EN.4-6.2.8","EN.4-6.3.2","EN.4-6.3.4"],
+          "forkunskaper": ["EN-3-02"],
+          "mal": [
+            {"id":"EN-4-04.1","text":"Jag kan ord för rum, möbler och saker hemma."},
+            {"id":"EN-4-04.2","text":"Jag kan beskriva med there is och there are."},
+            {"id":"EN-4-04.3","text":"Jag kan säga var något finns med in, on, under, next to, behind, in front of och between."},
+            {"id":"EN-4-04.4","text":"Jag kan välja a eller an och bilda flertal med -s och -es."}
+          ],
+          "missuppfattningar": [
+            "\"It is a bed in my room\" – svenskans \"det finns\" blir \"there is\", inte \"it is\".",
+            "\"An\" används före ord som stavas med vokal på svenska; \"a apple\", \"an house\".",
+            "Flertal är alltid bara -s: \"boxs\", \"two bus\"."
+          ],
+          "blad": [
+            { "id": "EN-4-04-01", "typ": "las", "titel": "Läs: Welcome to my flat", "mal": ["EN-4-04.1","EN-4-04.2"], "status": "utkast" },
+            { "id": "EN-4-04-02", "typ": "teori", "titel": "Ord: rooms and furniture", "mal": ["EN-4-04.1"], "status": "utkast" },
+            { "id": "EN-4-04-03", "typ": "ovning", "titel": "Möblera huset", "mal": ["EN-4-04.1"], "status": "utkast" },
+            { "id": "EN-4-04-04", "typ": "teori", "titel": "There is, there are", "mal": ["EN-4-04.2"], "status": "utkast" },
+            { "id": "EN-4-04-05", "typ": "ovning", "titel": "There is eller there are?", "mal": ["EN-4-04.2"], "status": "utkast" },
+            { "id": "EN-4-04-06", "typ": "teori", "titel": "Prepositioner: in, on, under, next to, behind …", "mal": ["EN-4-04.3"], "status": "utkast" },
+            { "id": "EN-4-04-07", "typ": "ovning", "titel": "Var är katten?", "mal": ["EN-4-04.3"], "status": "utkast" },
+            { "id": "EN-4-04-08", "typ": "teori", "titel": "A eller an? En eller flera?", "mal": ["EN-4-04.4"], "status": "utkast" },
+            { "id": "EN-4-04-09", "typ": "ovning", "titel": "A, an och flertal", "mal": ["EN-4-04.4"], "status": "utkast" },
+            { "id": "EN-4-04-10", "typ": "ovning", "titel": "Tala: rita mitt rum – en parövning", "mal": ["EN-4-04.2","EN-4-04.3"], "status": "utkast" },
+            { "id": "EN-4-04-11", "typ": "skriv", "titel": "Skriv: My dream room", "mal": ["EN-4-04.1","EN-4-04.2","EN-4-04.3"], "status": "utkast" },
+            { "id": "EN-4-04-12", "typ": "sammanfattning", "titel": "Sammanfattning: Home sweet home", "mal": ["EN-4-04.1","EN-4-04.2","EN-4-04.3","EN-4-04.4"], "status": "utkast" },
+            { "id": "EN-4-04-13", "typ": "diagnos", "titel": "Diagnos: Home sweet home", "mal": ["EN-4-04.1","EN-4-04.2","EN-4-04.3","EN-4-04.4"], "status": "utkast" },
+            { "id": "EN-4-04-14", "typ": "repetition", "titel": "En gång till: there is och prepositioner", "mal": ["EN-4-04.1","EN-4-04.2","EN-4-04.3","EN-4-04.4"], "status": "utkast" },
+            { "id": "EN-4-04-15", "typ": "utmaning", "titel": "Utmaning: tjuven i huset – läs ledtrådarna", "mal": ["EN-4-04.1","EN-4-04.2","EN-4-04.3","EN-4-04.4"], "status": "utkast" }
+          ] },
+        { "id": "EN-4-05", "titel": "Animals – husdjur och vilda djur", "termin": "vt", "veckor": 5,
+          "laroplan": ["EN.4-6.1.1","EN.4-6.1.2","EN.4-6.2.1","EN.4-6.2.6","EN.4-6.2.7","EN.4-6.3.2","EN.4-6.3.4"],
+          "forkunskaper": ["EN-3-03"],
+          "mal": [
+            {"id":"EN-4-05.1","text":"Jag kan läsa en faktatext om ett djur och hitta nyckelorden."},
+            {"id":"EN-4-05.2","text":"Jag kan använda presens med -s för he, she och it."},
+            {"id":"EN-4-05.3","text":"Jag kan fråga och svara med can och can't."},
+            {"id":"EN-4-05.4","text":"Jag kan söka fakta och skriva en faktatext om ett djur med hjälp av en mall."}
+          ],
+          "missuppfattningar": [
+            "\"The cat eat\" – s:et glöms, eller hamnar på fel ställe: \"I eats\".",
+            "\"It cans swim\" och \"It can to swim\".",
+            "I en faktatext skriver man vad man själv tycker om djuret."
+          ],
+          "blad": [
+            { "id": "EN-4-05-01", "typ": "las", "titel": "Läs: The red fox", "mal": ["EN-4-05.1","EN-4-05.4"], "status": "utkast" },
+            { "id": "EN-4-05-02", "typ": "teori", "titel": "Lässtrategi: rubrik, bild och nyckelord", "mal": ["EN-4-05.1"], "status": "utkast" },
+            { "id": "EN-4-05-03", "typ": "ovning", "titel": "Hitta nyckelorden", "mal": ["EN-4-05.1"], "status": "utkast" },
+            { "id": "EN-4-05-04", "typ": "teori", "titel": "Ord: animal bodies and homes", "mal": ["EN-4-05.1"], "status": "utkast" },
+            { "id": "EN-4-05-05", "typ": "teori", "titel": "Presens: he, she, it + s", "mal": ["EN-4-05.2"], "status": "utkast" },
+            { "id": "EN-4-05-06", "typ": "ovning", "titel": "Med -s eller utan?", "mal": ["EN-4-05.2"], "status": "utkast" },
+            { "id": "EN-4-05-07", "typ": "teori", "titel": "Can and can't", "mal": ["EN-4-05.3"], "status": "utkast" },
+            { "id": "EN-4-05-08", "typ": "ovning", "titel": "Can a penguin fly?", "mal": ["EN-4-05.3"], "status": "utkast" },
+            { "id": "EN-4-05-09", "typ": "las", "titel": "Läs: Pets need care", "mal": ["EN-4-05.1","EN-4-05.2"], "status": "utkast" },
+            { "id": "EN-4-05-10", "typ": "ovning", "titel": "Sök fakta: tre djurkort", "mal": ["EN-4-05.4"], "status": "utkast" },
+            { "id": "EN-4-05-11", "typ": "ovning", "titel": "Tala: 20 frågor om ett djur", "mal": ["EN-4-05.3"], "status": "utkast" },
+            { "id": "EN-4-05-12", "typ": "skriv", "titel": "Skriv: en faktatext om ett djur", "mal": ["EN-4-05.4"], "status": "utkast" },
+            { "id": "EN-4-05-13", "typ": "sammanfattning", "titel": "Sammanfattning: Animals", "mal": ["EN-4-05.1","EN-4-05.2","EN-4-05.3","EN-4-05.4"], "status": "utkast" },
+            { "id": "EN-4-05-14", "typ": "diagnos", "titel": "Diagnos: Animals", "mal": ["EN-4-05.1","EN-4-05.2","EN-4-05.3","EN-4-05.4"], "status": "utkast" },
+            { "id": "EN-4-05-15", "typ": "repetition", "titel": "En gång till: -s i presens och can", "mal": ["EN-4-05.1","EN-4-05.2","EN-4-05.3","EN-4-05.4"], "status": "utkast" },
+            { "id": "EN-4-05-16", "typ": "utmaning", "titel": "Utmaning: djurdetektiven", "mal": ["EN-4-05.1","EN-4-05.2","EN-4-05.3","EN-4-05.4"], "status": "utkast" }
+          ] },
+        { "id": "EN-4-06", "titel": "Food and shopping – mat, pengar och artiga fraser", "termin": "vt", "veckor": 4,
+          "laroplan": ["EN.4-6.1.2","EN.4-6.2.2","EN.4-6.2.5","EN.4-6.3.1","EN.4-6.3.3","EN.4-6.3.4"],
+          "forkunskaper": ["EN-2-04"],
+          "mal": [
+            {"id":"EN-4-06.1","text":"Jag kan ord för mat, dryck och måltider."},
+            {"id":"EN-4-06.2","text":"Jag kan beställa och handla artigt med I'd like, Can I have och How much."},
+            {"id":"EN-4-06.3","text":"Jag kan läsa en meny, ett recept och en annons."},
+            {"id":"EN-4-06.4","text":"Jag kan välja mellan some och any."}
+          ],
+          "missuppfattningar": [
+            "\"I want a pizza\" är lika artigt som \"I'd like a pizza\".",
+            "Pundtecknet skrivs efter talet som \"kr\": \"5£\".",
+            "\"Chips\" betyder samma sak i Storbritannien och USA."
+          ],
+          "blad": [
+            { "id": "EN-4-06-01", "typ": "las", "titel": "Läs: At the market", "mal": ["EN-4-06.1","EN-4-06.2"], "status": "utkast" },
+            { "id": "EN-4-06-02", "typ": "teori", "titel": "Ord: food, drinks and meals", "mal": ["EN-4-06.1"], "status": "utkast" },
+            { "id": "EN-4-06-03", "typ": "ovning", "titel": "Matord: sortera och skriv", "mal": ["EN-4-06.1"], "status": "utkast" },
+            { "id": "EN-4-06-04", "typ": "teori", "titel": "Artiga fraser: I'd like …, Could I have …?", "mal": ["EN-4-06.2"], "status": "utkast" },
+            { "id": "EN-4-06-05", "typ": "ovning", "titel": "Artigt eller oartigt?", "mal": ["EN-4-06.2"], "status": "utkast" },
+            { "id": "EN-4-06-06", "typ": "teori", "titel": "Pounds and pence – priser på engelska", "mal": ["EN-4-06.2"], "status": "utkast" },
+            { "id": "EN-4-06-07", "typ": "teori", "titel": "Some and any", "mal": ["EN-4-06.4"], "status": "utkast" },
+            { "id": "EN-4-06-08", "typ": "ovning", "titel": "Some eller any?", "mal": ["EN-4-06.4"], "status": "utkast" },
+            { "id": "EN-4-06-09", "typ": "las", "titel": "Läs: menyn, receptet och annonsen", "mal": ["EN-4-06.3"], "status": "utkast" },
+            { "id": "EN-4-06-10", "typ": "ovning", "titel": "Hitta i menyn", "mal": ["EN-4-06.3"], "status": "utkast" },
+            { "id": "EN-4-06-11", "typ": "ovning", "titel": "Tala: rollkort – in the café", "mal": ["EN-4-06.2"], "status": "utkast" },
+            { "id": "EN-4-06-12", "typ": "skriv", "titel": "Skriv: mitt recept", "mal": ["EN-4-06.1","EN-4-06.3"], "status": "utkast" },
+            { "id": "EN-4-06-13", "typ": "sammanfattning", "titel": "Sammanfattning: Food and shopping", "mal": ["EN-4-06.1","EN-4-06.2","EN-4-06.3","EN-4-06.4"], "status": "utkast" },
+            { "id": "EN-4-06-14", "typ": "diagnos", "titel": "Diagnos: Food and shopping", "mal": ["EN-4-06.1","EN-4-06.2","EN-4-06.3","EN-4-06.4"], "status": "utkast" },
+            { "id": "EN-4-06-15", "typ": "repetition", "titel": "En gång till: handla artigt", "mal": ["EN-4-06.1","EN-4-06.2","EN-4-06.3","EN-4-06.4"], "status": "utkast" },
+            { "id": "EN-4-06-16", "typ": "utmaning", "titel": "Utmaning: festen och budgeten", "mal": ["EN-4-06.1","EN-4-06.2","EN-4-06.3","EN-4-06.4"], "status": "utkast" }
+          ] },
+        { "id": "EN-4-07", "titel": "Free time – fritid och hobbyer", "termin": "vt", "veckor": 4,
+          "laroplan": ["EN.4-6.1.2","EN.4-6.1.3","EN.4-6.2.2","EN.4-6.2.8","EN.4-6.3.1","EN.4-6.3.2","EN.4-6.3.4"],
+          "forkunskaper": ["EN-4-03"],
+          "mal": [
+            {"id":"EN-4-07.1","text":"Jag kan berätta om fritidsintressen med like, love och hate + -ing."},
+            {"id":"EN-4-07.2","text":"Jag kan ställa frågor och neka med do, don't, does och doesn't."},
+            {"id":"EN-4-07.3","text":"Jag kan säga hur ofta något händer: always, often, sometimes, never."},
+            {"id":"EN-4-07.4","text":"Jag kan läsa en intervju och säga vad personerna tycker."}
+          ],
+          "missuppfattningar": [
+            "\"Like you football?\" och \"I like not football\" – frågor och nekande som på svenska.",
+            "\"He don't like\" och \"Does she likes?\".",
+            "\"I go always\" – frekvensordet hamnar efter verbet som på svenska."
+          ],
+          "blad": [
+            { "id": "EN-4-07-01", "typ": "las", "titel": "Läs: en intervju – What do you do after school?", "mal": ["EN-4-07.1","EN-4-07.4"], "status": "utkast" },
+            { "id": "EN-4-07-02", "typ": "teori", "titel": "Ord: hobbies and sports – play, go eller do?", "mal": ["EN-4-07.1"], "status": "utkast" },
+            { "id": "EN-4-07-03", "typ": "teori", "titel": "I like swimming", "mal": ["EN-4-07.1"], "status": "utkast" },
+            { "id": "EN-4-07-04", "typ": "ovning", "titel": "Like, love, hate", "mal": ["EN-4-07.1"], "status": "utkast" },
+            { "id": "EN-4-07-05", "typ": "teori", "titel": "Do och don't, does och doesn't", "mal": ["EN-4-07.2"], "status": "utkast" },
+            { "id": "EN-4-07-06", "typ": "ovning", "titel": "Frågor och nekande", "mal": ["EN-4-07.2"], "status": "utkast" },
+            { "id": "EN-4-07-07", "typ": "teori", "titel": "Always, often, sometimes, never", "mal": ["EN-4-07.3"], "status": "utkast" },
+            { "id": "EN-4-07-08", "typ": "ovning", "titel": "Hur ofta?", "mal": ["EN-4-07.3"], "status": "utkast" },
+            { "id": "EN-4-07-09", "typ": "ovning", "titel": "Tala: klassens undersökning – Find someone who …", "mal": ["EN-4-07.1","EN-4-07.2"], "status": "utkast" },
+            { "id": "EN-4-07-10", "typ": "las", "titel": "Läs högt för en kompis: The Saturday club", "mal": ["EN-4-07.3","EN-4-07.4"], "status": "utkast" },
+            { "id": "EN-4-07-11", "typ": "ovning", "titel": "Förstod du? Vad tycker de?", "mal": ["EN-4-07.4"], "status": "utkast" },
+            { "id": "EN-4-07-12", "typ": "skriv", "titel": "Skriv: My free time", "mal": ["EN-4-07.1","EN-4-07.3"], "status": "utkast" },
+            { "id": "EN-4-07-13", "typ": "sammanfattning", "titel": "Sammanfattning: Free time", "mal": ["EN-4-07.1","EN-4-07.2","EN-4-07.3","EN-4-07.4"], "status": "utkast" },
+            { "id": "EN-4-07-14", "typ": "diagnos", "titel": "Diagnos: Free time", "mal": ["EN-4-07.1","EN-4-07.2","EN-4-07.3","EN-4-07.4"], "status": "utkast" },
+            { "id": "EN-4-07-15", "typ": "repetition", "titel": "En gång till: do, does och hur ofta", "mal": ["EN-4-07.1","EN-4-07.2","EN-4-07.3","EN-4-07.4"], "status": "utkast" },
+            { "id": "EN-4-07-16", "typ": "utmaning", "titel": "Utmaning: hobbygåtan – ett logikrutnät", "mal": ["EN-4-07.1","EN-4-07.2","EN-4-07.3","EN-4-07.4"], "status": "utkast" }
+          ] },
+        { "id": "EN-4-08", "titel": "English around the world – var talas engelska?", "termin": "vt", "veckor": 4,
+          "laroplan": ["EN.4-6.1.4","EN.4-6.2.1","EN.4-6.2.6","EN.4-6.2.7","EN.4-6.3.2","EN.4-6.3.5"],
+          "forkunskaper": ["EN-3-06"],
+          "mal": [
+            {"id":"EN-4-08.1","text":"Jag kan berätta var i världen engelska talas och varför språket är bra att kunna."},
+            {"id":"EN-4-08.2","text":"Jag kan namnen på Storbritanniens fyra delar och deras huvudstäder."},
+            {"id":"EN-4-08.3","text":"Jag kan jämföra vardagen i ett engelsktalande land med min egen."},
+            {"id":"EN-4-08.4","text":"Jag kan göra en kort presentation och förbättra den efter respons."}
+          ],
+          "missuppfattningar": [
+            "England, Storbritannien och UK är samma sak.",
+            "Engelska låter och stavas likadant överallt.",
+            "Engelska används bara av dem som har det som modersmål."
+          ],
+          "blad": [
+            { "id": "EN-4-08-01", "typ": "las", "titel": "Läs: English – a world language", "mal": ["EN-4-08.1"], "status": "utkast" },
+            { "id": "EN-4-08-02", "typ": "ovning", "titel": "Världskartan: var talas engelska?", "mal": ["EN-4-08.1"], "status": "utkast" },
+            { "id": "EN-4-08-03", "typ": "teori", "titel": "The United Kingdom: four countries", "mal": ["EN-4-08.2"], "status": "utkast" },
+            { "id": "EN-4-08-04", "typ": "ovning", "titel": "UK-quiz", "mal": ["EN-4-08.2"], "status": "utkast" },
+            { "id": "EN-4-08-05", "typ": "las", "titel": "Läs: A day in Sydney, a day in Toronto", "mal": ["EN-4-08.3"], "status": "utkast" },
+            { "id": "EN-4-08-06", "typ": "ovning", "titel": "Jämför: där och här", "mal": ["EN-4-08.3"], "status": "utkast" },
+            { "id": "EN-4-08-07", "typ": "teori", "titel": "British or American? Samma språk, olika ord", "mal": ["EN-4-08.1"], "status": "utkast" },
+            { "id": "EN-4-08-08", "typ": "ovning", "titel": "Lift eller elevator?", "mal": ["EN-4-08.1"], "status": "utkast" },
+            { "id": "EN-4-08-09", "typ": "teori", "titel": "Så gör du en presentation – och gör den bättre", "mal": ["EN-4-08.4"], "status": "utkast" },
+            { "id": "EN-4-08-10", "typ": "ovning", "titel": "Öva: förbättra Alex presentation", "mal": ["EN-4-08.4"], "status": "utkast" },
+            { "id": "EN-4-08-11", "typ": "projekt", "titel": "Projekt: min engelsktalande plats", "mal": ["EN-4-08.1","EN-4-08.3","EN-4-08.4"], "status": "utkast" },
+            { "id": "EN-4-08-12", "typ": "sammanfattning", "titel": "Sammanfattning: English around the world", "mal": ["EN-4-08.1","EN-4-08.2","EN-4-08.3","EN-4-08.4"], "status": "utkast" },
+            { "id": "EN-4-08-13", "typ": "diagnos", "titel": "Diagnos: English around the world", "mal": ["EN-4-08.1","EN-4-08.2","EN-4-08.3","EN-4-08.4"], "status": "utkast" },
+            { "id": "EN-4-08-14", "typ": "repetition", "titel": "En gång till: länder där engelska talas", "mal": ["EN-4-08.1","EN-4-08.2","EN-4-08.3","EN-4-08.4"], "status": "utkast" },
+            { "id": "EN-4-08-15", "typ": "utmaning", "titel": "Utmaning: världsresan – en frågesport med hemlig kod", "mal": ["EN-4-08.1","EN-4-08.2","EN-4-08.3","EN-4-08.4"], "status": "utkast" }
+          ] }
+      ] },
+    { "ak": "5",
+      "oversikt": "Dåtiden kommer in: was/were, preteritum med -ed och de första oregelbundna verben, så att eleven kan berätta om det som hänt. Pågående form, modala hjälpverb (should, must), frågeord och komparation byggs på. Eleven läser berättelser, brev, skyltar och faktatexter, skriver en berättelse och ett brev och lär sig om Storbritannien och Irland.",
+      "milstolpar": [
+        "Efter åk 5 kan eleven läsa berättelser, brev och faktatexter på ungefär en halv sida och återge huvuddragen.",
+        "Efter åk 5 kan eleven berätta om något som har hänt, muntligt och skriftligt, med was/were, -ed och vanliga oregelbundna verb.",
+        "Efter åk 5 kan eleven skriva en berättelse och ett brev med början, mitt och slut och förbättra texten efter respons.",
+        "Efter åk 5 kan eleven klara vardagliga samtal: fråga efter vägen, ge råd, ringa ett samtal – och be om hjälp när ordet saknas.",
+        "Efter åk 5 kan eleven berätta fakta om Storbritannien och Irland och jämföra med Sverige."
+      ],
+      "enheter": [
+        { "id": "EN-5-01", "titel": "Back to school – berätta om lovet", "termin": "ht", "veckor": 4,
+          "laroplan": ["EN.4-6.1.2","EN.4-6.1.3","EN.4-6.2.1","EN.4-6.2.8","EN.4-6.3.2","EN.4-6.3.4"],
+          "forkunskaper": ["EN-4-01","EN-4-02"],
+          "mal": [
+            {"id":"EN-5-01.1","text":"Jag kan använda was och were för att berätta om det som var."},
+            {"id":"EN-5-01.2","text":"Jag kan berätta om ett lov med några meningar i rätt ordning."},
+            {"id":"EN-5-01.3","text":"Jag kan använda am, is, are, have och has utan att tveka."},
+            {"id":"EN-5-01.4","text":"Jag kan ord för resor, väder och platser."}
+          ],
+          "missuppfattningar": [
+            "\"I were\" och \"We was\" – eftersom svenskan bara har \"var\".",
+            "\"I was go to the beach\" – was sätts framför alla verb i dåtid.",
+            "\"It was fun\" och \"It was funny\" betyder samma sak."
+          ],
+          "blad": [
+            { "id": "EN-5-01-01", "typ": "las", "titel": "Läs: Back at school", "mal": ["EN-5-01.1","EN-5-01.2"], "status": "utkast" },
+            { "id": "EN-5-01-02", "typ": "teori", "titel": "Repetera: am, is, are, have, has", "mal": ["EN-5-01.3"], "status": "utkast" },
+            { "id": "EN-5-01-03", "typ": "ovning", "titel": "Värm upp: to be och have", "mal": ["EN-5-01.3"], "status": "utkast" },
+            { "id": "EN-5-01-04", "typ": "teori", "titel": "Was and were", "mal": ["EN-5-01.1"], "status": "utkast" },
+            { "id": "EN-5-01-05", "typ": "ovning", "titel": "Was eller were?", "mal": ["EN-5-01.1"], "status": "utkast" },
+            { "id": "EN-5-01-06", "typ": "teori", "titel": "Frågor och nekande: Was it fun? It wasn't", "mal": ["EN-5-01.1"], "status": "utkast" },
+            { "id": "EN-5-01-07", "typ": "ovning", "titel": "Fråga om lovet", "mal": ["EN-5-01.1"], "status": "utkast" },
+            { "id": "EN-5-01-08", "typ": "teori", "titel": "Ord: holidays, weather and places", "mal": ["EN-5-01.4"], "status": "utkast" },
+            { "id": "EN-5-01-09", "typ": "ovning", "titel": "Semesterord", "mal": ["EN-5-01.4"], "status": "utkast" },
+            { "id": "EN-5-01-10", "typ": "las", "titel": "Läs högt för en kompis: Three postcards", "mal": ["EN-5-01.2","EN-5-01.4"], "status": "utkast" },
+            { "id": "EN-5-01-11", "typ": "ovning", "titel": "Tala: två sanningar och en lögn", "mal": ["EN-5-01.1","EN-5-01.2"], "status": "utkast" },
+            { "id": "EN-5-01-12", "typ": "skriv", "titel": "Skriv: My holiday", "mal": ["EN-5-01.1","EN-5-01.2"], "status": "utkast" },
+            { "id": "EN-5-01-13", "typ": "sammanfattning", "titel": "Sammanfattning: Back to school", "mal": ["EN-5-01.1","EN-5-01.2","EN-5-01.3","EN-5-01.4"], "status": "utkast" },
+            { "id": "EN-5-01-14", "typ": "diagnos", "titel": "Diagnos: Back to school", "mal": ["EN-5-01.1","EN-5-01.2","EN-5-01.3","EN-5-01.4"], "status": "utkast" },
+            { "id": "EN-5-01-15", "typ": "repetition", "titel": "En gång till: was och were", "mal": ["EN-5-01.1","EN-5-01.2","EN-5-01.3","EN-5-01.4"], "status": "utkast" },
+            { "id": "EN-5-01-16", "typ": "utmaning", "titel": "Utmaning: vem var var? – en logikgåta", "mal": ["EN-5-01.1","EN-5-01.2","EN-5-01.3","EN-5-01.4"], "status": "utkast" }
+          ] },
+        { "id": "EN-5-02", "titel": "What are you doing? – just nu", "termin": "ht", "veckor": 4,
+          "laroplan": ["EN.4-6.1.2","EN.4-6.2.1","EN.4-6.2.2","EN.4-6.2.8","EN.4-6.3.2","EN.4-6.3.4"],
+          "forkunskaper": ["EN-4-03"],
+          "mal": [
+            {"id":"EN-5-02.1","text":"Jag kan berätta vad som händer just nu med am, is, are + -ing."},
+            {"id":"EN-5-02.2","text":"Jag kan stava ing-formen: run – running, make – making."},
+            {"id":"EN-5-02.3","text":"Jag kan välja mellan presens (varje dag) och pågående form (just nu)."},
+            {"id":"EN-5-02.4","text":"Jag kan beskriva en bild: kläder, väder och vad personerna gör."}
+          ],
+          "missuppfattningar": [
+            "\"I am play\" och \"I playing\" – en av delarna glöms.",
+            "Pågående form används också för vanor: \"I am going to school every day.\"",
+            "\"Writeing\" och \"runing\"."
+          ],
+          "blad": [
+            { "id": "EN-5-02-01", "typ": "las", "titel": "Läs: A phone call from the park", "mal": ["EN-5-02.1"], "status": "utkast" },
+            { "id": "EN-5-02-02", "typ": "teori", "titel": "Pågående form: I am reading", "mal": ["EN-5-02.1"], "status": "utkast" },
+            { "id": "EN-5-02-03", "typ": "ovning", "titel": "Vad gör de just nu?", "mal": ["EN-5-02.1"], "status": "utkast" },
+            { "id": "EN-5-02-04", "typ": "teori", "titel": "Stava -ing: running, making", "mal": ["EN-5-02.2"], "status": "utkast" },
+            { "id": "EN-5-02-05", "typ": "ovning", "titel": "Stava rätt med -ing", "mal": ["EN-5-02.2"], "status": "utkast" },
+            { "id": "EN-5-02-06", "typ": "teori", "titel": "Varje dag eller just nu?", "mal": ["EN-5-02.3"], "status": "utkast" },
+            { "id": "EN-5-02-07", "typ": "ovning", "titel": "Presens eller pågående form?", "mal": ["EN-5-02.3"], "status": "utkast" },
+            { "id": "EN-5-02-08", "typ": "teori", "titel": "Ord: clothes and weather", "mal": ["EN-5-02.4"], "status": "utkast" },
+            { "id": "EN-5-02-09", "typ": "ovning", "titel": "Beskriv bilden", "mal": ["EN-5-02.1","EN-5-02.4"], "status": "utkast" },
+            { "id": "EN-5-02-10", "typ": "ovning", "titel": "Tala: hitta fem skillnader", "mal": ["EN-5-02.1","EN-5-02.4"], "status": "utkast" },
+            { "id": "EN-5-02-11", "typ": "las", "titel": "Läs: Live from the school fair", "mal": ["EN-5-02.1","EN-5-02.3"], "status": "utkast" },
+            { "id": "EN-5-02-12", "typ": "skriv", "titel": "Skriv: Look at my picture!", "mal": ["EN-5-02.4"], "status": "utkast" },
+            { "id": "EN-5-02-13", "typ": "sammanfattning", "titel": "Sammanfattning: What are you doing?", "mal": ["EN-5-02.1","EN-5-02.2","EN-5-02.3","EN-5-02.4"], "status": "utkast" },
+            { "id": "EN-5-02-14", "typ": "diagnos", "titel": "Diagnos: What are you doing?", "mal": ["EN-5-02.1","EN-5-02.2","EN-5-02.3","EN-5-02.4"], "status": "utkast" },
+            { "id": "EN-5-02-15", "typ": "repetition", "titel": "En gång till: am, is, are + -ing", "mal": ["EN-5-02.1","EN-5-02.2","EN-5-02.3","EN-5-02.4"], "status": "utkast" },
+            { "id": "EN-5-02-16", "typ": "utmaning", "titel": "Utmaning: What is the robot doing?", "mal": ["EN-5-02.1","EN-5-02.2","EN-5-02.3","EN-5-02.4"], "status": "utkast" }
+          ] },
+        { "id": "EN-5-03", "titel": "Once upon a time – berättelser och preteritum", "termin": "ht", "veckor": 5,
+          "laroplan": ["EN.4-6.1.2","EN.4-6.2.3","EN.4-6.2.4","EN.4-6.2.8","EN.4-6.3.2","EN.4-6.3.4","EN.4-6.3.5"],
+          "forkunskaper": ["EN-5-01"],
+          "mal": [
+            {"id":"EN-5-03.1","text":"Jag kan läsa en berättelse och återge början, mitten och slutet."},
+            {"id":"EN-5-03.2","text":"Jag kan bilda preteritum med -ed och uttala ändelsen."},
+            {"id":"EN-5-03.3","text":"Jag kan använda tio vanliga oregelbundna verb i preteritum."},
+            {"id":"EN-5-03.4","text":"Jag kan skriva en egen berättelse med inledning, händelse och slut – och bearbeta den."}
+          ],
+          "missuppfattningar": [
+            "Alla verb får -ed: \"goed\", \"eated\", \"seed\".",
+            "Ändelsen -ed uttalas alltid som en egen stavelse: \"walk-ed\".",
+            "\"I did went\" – dåtiden visas två gånger."
+          ],
+          "blad": [
+            { "id": "EN-5-03-01", "typ": "las", "titel": "Läs: The night the lights went out", "mal": ["EN-5-03.1"], "status": "utkast" },
+            { "id": "EN-5-03-02", "typ": "ovning", "titel": "Början, mitten och slutet", "mal": ["EN-5-03.1"], "status": "utkast" },
+            { "id": "EN-5-03-03", "typ": "teori", "titel": "Preteritum: verb + ed", "mal": ["EN-5-03.2"], "status": "utkast" },
+            { "id": "EN-5-03-04", "typ": "ovning", "titel": "I går: verb med -ed", "mal": ["EN-5-03.2"], "status": "utkast" },
+            { "id": "EN-5-03-05", "typ": "teori", "titel": "Tio oregelbundna verb: went, saw, had …", "mal": ["EN-5-03.3"], "status": "utkast" },
+            { "id": "EN-5-03-06", "typ": "ovning", "titel": "Oregelbundna verb: korsord", "mal": ["EN-5-03.3"], "status": "utkast" },
+            { "id": "EN-5-03-07", "typ": "las", "titel": "Saga: The girl who talked to the wind", "mal": ["EN-5-03.1","EN-5-03.3"], "status": "utkast" },
+            { "id": "EN-5-03-08", "typ": "teori", "titel": "Berättelsens delar och ord: suddenly, then, finally", "mal": ["EN-5-03.1","EN-5-03.4"], "status": "utkast" },
+            { "id": "EN-5-03-09", "typ": "ovning", "titel": "Laga berättelsen", "mal": ["EN-5-03.4"], "status": "utkast" },
+            { "id": "EN-5-03-10", "typ": "ovning", "titel": "Tala: kedjeberättelsen", "mal": ["EN-5-03.2","EN-5-03.3"], "status": "utkast" },
+            { "id": "EN-5-03-11", "typ": "skriv", "titel": "Skriv: min berättelse", "mal": ["EN-5-03.4"], "status": "utkast" },
+            { "id": "EN-5-03-12", "typ": "ovning", "titel": "Bearbeta: two stars and a wish", "mal": ["EN-5-03.4"], "status": "utkast" },
+            { "id": "EN-5-03-13", "typ": "sammanfattning", "titel": "Sammanfattning: Once upon a time", "mal": ["EN-5-03.1","EN-5-03.2","EN-5-03.3","EN-5-03.4"], "status": "utkast" },
+            { "id": "EN-5-03-14", "typ": "diagnos", "titel": "Diagnos: Once upon a time", "mal": ["EN-5-03.1","EN-5-03.2","EN-5-03.3","EN-5-03.4"], "status": "utkast" },
+            { "id": "EN-5-03-15", "typ": "repetition", "titel": "En gång till: preteritum", "mal": ["EN-5-03.1","EN-5-03.2","EN-5-03.3","EN-5-03.4"], "status": "utkast" },
+            { "id": "EN-5-03-16", "typ": "utmaning", "titel": "Utmaning: skriv om slutet", "mal": ["EN-5-03.1","EN-5-03.2","EN-5-03.3","EN-5-03.4"], "status": "utkast" }
+          ] },
+        { "id": "EN-5-04", "titel": "In town – hitta rätt och följa instruktioner", "termin": "vt", "veckor": 4,
+          "laroplan": ["EN.4-6.1.2","EN.4-6.2.1","EN.4-6.2.5","EN.4-6.2.6","EN.4-6.3.2","EN.4-6.3.3"],
+          "forkunskaper": ["EN-4-04"],
+          "mal": [
+            {"id":"EN-5-04.1","text":"Jag kan ord för platser och trafik i en stad."},
+            {"id":"EN-5-04.2","text":"Jag kan fråga efter vägen och beskriva vägen."},
+            {"id":"EN-5-04.3","text":"Jag kan ge och följa instruktioner med uppmaningsform."},
+            {"id":"EN-5-04.4","text":"Jag kan förstå skyltar, anslag och tidtabeller."}
+          ],
+          "missuppfattningar": [
+            "\"Turn to left\" och \"go straight forward\".",
+            "\"Opposite\" betyder samma som \"next to\".",
+            "\"Excuse me\" och \"sorry\" kan alltid bytas mot varandra."
+          ],
+          "blad": [
+            { "id": "EN-5-04-01", "typ": "las", "titel": "Läs: Lost in Greenford", "mal": ["EN-5-04.1","EN-5-04.2"], "status": "utkast" },
+            { "id": "EN-5-04-02", "typ": "teori", "titel": "Ord: places in town", "mal": ["EN-5-04.1"], "status": "utkast" },
+            { "id": "EN-5-04-03", "typ": "ovning", "titel": "Stadens platser", "mal": ["EN-5-04.1"], "status": "utkast" },
+            { "id": "EN-5-04-04", "typ": "teori", "titel": "Asking the way: Excuse me, where is …?", "mal": ["EN-5-04.2"], "status": "utkast" },
+            { "id": "EN-5-04-05", "typ": "ovning", "titel": "Följ vägen på kartan", "mal": ["EN-5-04.2"], "status": "utkast" },
+            { "id": "EN-5-04-06", "typ": "teori", "titel": "Uppmaningar: Turn left! Don't run!", "mal": ["EN-5-04.3"], "status": "utkast" },
+            { "id": "EN-5-04-07", "typ": "ovning", "titel": "Ge instruktioner", "mal": ["EN-5-04.3"], "status": "utkast" },
+            { "id": "EN-5-04-08", "typ": "las", "titel": "Läs: signs, notices and a bus timetable", "mal": ["EN-5-04.4"], "status": "utkast" },
+            { "id": "EN-5-04-09", "typ": "ovning", "titel": "Skyltar och tidtabell", "mal": ["EN-5-04.4"], "status": "utkast" },
+            { "id": "EN-5-04-10", "typ": "ovning", "titel": "Tala: guide och turist – två kartor", "mal": ["EN-5-04.2","EN-5-04.3"], "status": "utkast" },
+            { "id": "EN-5-04-11", "typ": "skriv", "titel": "Skriv: vägen till skatten", "mal": ["EN-5-04.2","EN-5-04.3"], "status": "utkast" },
+            { "id": "EN-5-04-12", "typ": "sammanfattning", "titel": "Sammanfattning: In town", "mal": ["EN-5-04.1","EN-5-04.2","EN-5-04.3","EN-5-04.4"], "status": "utkast" },
+            { "id": "EN-5-04-13", "typ": "diagnos", "titel": "Diagnos: In town", "mal": ["EN-5-04.1","EN-5-04.2","EN-5-04.3","EN-5-04.4"], "status": "utkast" },
+            { "id": "EN-5-04-14", "typ": "repetition", "titel": "En gång till: fråga efter vägen", "mal": ["EN-5-04.1","EN-5-04.2","EN-5-04.3","EN-5-04.4"], "status": "utkast" },
+            { "id": "EN-5-04-15", "typ": "utmaning", "titel": "Utmaning: följ ledtrådarna genom staden", "mal": ["EN-5-04.1","EN-5-04.2","EN-5-04.3","EN-5-04.4"], "status": "utkast" }
+          ] },
+        { "id": "EN-5-05", "titel": "Sports and health – kropp, känsla och goda råd", "termin": "vt", "veckor": 4,
+          "laroplan": ["EN.4-6.1.2","EN.4-6.1.3","EN.4-6.2.2","EN.4-6.2.8","EN.4-6.3.2","EN.4-6.3.3","EN.4-6.3.4"],
+          "forkunskaper": ["EN-4-07"],
+          "mal": [
+            {"id":"EN-5-05.1","text":"Jag kan ord för sport, kroppen och hur man mår."},
+            {"id":"EN-5-05.2","text":"Jag kan ge råd med should och shouldn't och säga regler med must och mustn't."},
+            {"id":"EN-5-05.3","text":"Jag kan läsa en intervju och ställa egna följdfrågor."},
+            {"id":"EN-5-05.4","text":"Jag kan säga vad jag tycker och känner med I think och because."}
+          ],
+          "missuppfattningar": [
+            "\"He should to rest\" och \"She musts go\".",
+            "\"You mustn't\" betyder \"du behöver inte\".",
+            "\"I have pain in my head\" i stället för \"I have a headache\".",
+            "\"I mean that …\" för \"jag tycker att …\" – på engelska heter det \"I think …\"."
+          ],
+          "blad": [
+            { "id": "EN-5-05-01", "typ": "las", "titel": "Läs: an interview with a young swimmer", "mal": ["EN-5-05.1","EN-5-05.3"], "status": "utkast" },
+            { "id": "EN-5-05-02", "typ": "teori", "titel": "Ord: sports – and what's the matter?", "mal": ["EN-5-05.1"], "status": "utkast" },
+            { "id": "EN-5-05-03", "typ": "ovning", "titel": "Sport och kropp", "mal": ["EN-5-05.1"], "status": "utkast" },
+            { "id": "EN-5-05-04", "typ": "teori", "titel": "Should and shouldn't", "mal": ["EN-5-05.2"], "status": "utkast" },
+            { "id": "EN-5-05-05", "typ": "ovning", "titel": "Goda råd", "mal": ["EN-5-05.2"], "status": "utkast" },
+            { "id": "EN-5-05-06", "typ": "teori", "titel": "Must and mustn't", "mal": ["EN-5-05.2"], "status": "utkast" },
+            { "id": "EN-5-05-07", "typ": "ovning", "titel": "Regler i simhallen", "mal": ["EN-5-05.2"], "status": "utkast" },
+            { "id": "EN-5-05-08", "typ": "teori", "titel": "I think … because …", "mal": ["EN-5-05.4"], "status": "utkast" },
+            { "id": "EN-5-05-09", "typ": "ovning", "titel": "Säg vad du tycker", "mal": ["EN-5-05.4"], "status": "utkast" },
+            { "id": "EN-5-05-10", "typ": "ovning", "titel": "Tala: intervjua en idrottsstjärna", "mal": ["EN-5-05.3"], "status": "utkast" },
+            { "id": "EN-5-05-11", "typ": "las", "titel": "Läs högt för en kompis: The big match", "mal": ["EN-5-05.1","EN-5-05.4"], "status": "utkast" },
+            { "id": "EN-5-05-12", "typ": "skriv", "titel": "Skriv: fem råd till en ny lagkompis", "mal": ["EN-5-05.2","EN-5-05.4"], "status": "utkast" },
+            { "id": "EN-5-05-13", "typ": "sammanfattning", "titel": "Sammanfattning: Sports and health", "mal": ["EN-5-05.1","EN-5-05.2","EN-5-05.3","EN-5-05.4"], "status": "utkast" },
+            { "id": "EN-5-05-14", "typ": "diagnos", "titel": "Diagnos: Sports and health", "mal": ["EN-5-05.1","EN-5-05.2","EN-5-05.3","EN-5-05.4"], "status": "utkast" },
+            { "id": "EN-5-05-15", "typ": "repetition", "titel": "En gång till: should och must", "mal": ["EN-5-05.1","EN-5-05.2","EN-5-05.3","EN-5-05.4"], "status": "utkast" },
+            { "id": "EN-5-05-16", "typ": "utmaning", "titel": "Utmaning: uppfinn en ny sport", "mal": ["EN-5-05.1","EN-5-05.2","EN-5-05.3","EN-5-05.4"], "status": "utkast" }
+          ] },
+        { "id": "EN-5-06", "titel": "Letters and messages – brev, mejl och meddelanden", "termin": "vt", "veckor": 4,
+          "laroplan": ["EN.4-6.1.3","EN.4-6.2.1","EN.4-6.2.5","EN.4-6.2.9","EN.4-6.3.1","EN.4-6.3.3","EN.4-6.3.5"],
+          "forkunskaper": ["EN-5-01"],
+          "mal": [
+            {"id":"EN-5-06.1","text":"Jag kan börja och avsluta ett brev, ett mejl och ett meddelande på rätt sätt."},
+            {"id":"EN-5-06.2","text":"Jag kan ställa frågor med what, where, when, who, why och how."},
+            {"id":"EN-5-06.3","text":"Jag kan läsa ett brev och svara på det."},
+            {"id":"EN-5-06.4","text":"Jag kan anpassa språket efter om jag skriver till en kompis eller till en vuxen jag inte känner."}
+          ],
+          "missuppfattningar": [
+            "\"Dear\" skriver man bara till någon man älskar.",
+            "Frågeord med svensk ordföljd: \"Where you live?\" och \"What likes you?\".",
+            "Man skriver likadant till rektorn som till sin bästa kompis."
+          ],
+          "blad": [
+            { "id": "EN-5-06-01", "typ": "las", "titel": "Läs: A letter from a pen friend", "mal": ["EN-5-06.3"], "status": "utkast" },
+            { "id": "EN-5-06-02", "typ": "teori", "titel": "Brevets delar: Dear …, Best wishes", "mal": ["EN-5-06.1"], "status": "utkast" },
+            { "id": "EN-5-06-03", "typ": "ovning", "titel": "Börja och sluta rätt", "mal": ["EN-5-06.1"], "status": "utkast" },
+            { "id": "EN-5-06-04", "typ": "teori", "titel": "Frågeord: what, where, when, who, why, how", "mal": ["EN-5-06.2"], "status": "utkast" },
+            { "id": "EN-5-06-05", "typ": "ovning", "titel": "Ställ frågan", "mal": ["EN-5-06.2"], "status": "utkast" },
+            { "id": "EN-5-06-06", "typ": "teori", "titel": "Till en kompis eller till en vuxen?", "mal": ["EN-5-06.4"], "status": "utkast" },
+            { "id": "EN-5-06-07", "typ": "ovning", "titel": "Samma sak på två sätt", "mal": ["EN-5-06.4"], "status": "utkast" },
+            { "id": "EN-5-06-08", "typ": "las", "titel": "Läs: e-mails and text messages", "mal": ["EN-5-06.1","EN-5-06.3"], "status": "utkast" },
+            { "id": "EN-5-06-09", "typ": "ovning", "titel": "Svara på meddelandet", "mal": ["EN-5-06.3"], "status": "utkast" },
+            { "id": "EN-5-06-10", "typ": "ovning", "titel": "Tala: telefonsamtalet – rollkort", "mal": ["EN-5-06.1","EN-5-06.2"], "status": "utkast" },
+            { "id": "EN-5-06-11", "typ": "skriv", "titel": "Skriv: ett brev till en brevvän", "mal": ["EN-5-06.1","EN-5-06.2","EN-5-06.3"], "status": "utkast" },
+            { "id": "EN-5-06-12", "typ": "ovning", "titel": "Bearbeta: gör ditt brev tydligare", "mal": ["EN-5-06.4"], "status": "utkast" },
+            { "id": "EN-5-06-13", "typ": "sammanfattning", "titel": "Sammanfattning: Letters and messages", "mal": ["EN-5-06.1","EN-5-06.2","EN-5-06.3","EN-5-06.4"], "status": "utkast" },
+            { "id": "EN-5-06-14", "typ": "diagnos", "titel": "Diagnos: Letters and messages", "mal": ["EN-5-06.1","EN-5-06.2","EN-5-06.3","EN-5-06.4"], "status": "utkast" },
+            { "id": "EN-5-06-15", "typ": "repetition", "titel": "En gång till: brev och frågeord", "mal": ["EN-5-06.1","EN-5-06.2","EN-5-06.3","EN-5-06.4"], "status": "utkast" },
+            { "id": "EN-5-06-16", "typ": "utmaning", "titel": "Utmaning: flaskposten", "mal": ["EN-5-06.1","EN-5-06.2","EN-5-06.3","EN-5-06.4"], "status": "utkast" }
+          ] },
+        { "id": "EN-5-07", "titel": "The British Isles – Storbritannien och Irland", "termin": "vt", "veckor": 5,
+          "laroplan": ["EN.4-6.1.4","EN.4-6.2.1","EN.4-6.2.6","EN.4-6.2.7","EN.4-6.3.2","EN.4-6.3.5"],
+          "forkunskaper": ["EN-4-08"],
+          "mal": [
+            {"id":"EN-5-07.1","text":"Jag kan berätta fakta om Storbritannien och Irland."},
+            {"id":"EN-5-07.2","text":"Jag kan jämföra med -er than och the -est."},
+            {"id":"EN-5-07.3","text":"Jag kan söka fakta i några texter och välja det jag behöver."},
+            {"id":"EN-5-07.4","text":"Jag kan kommentera likheter och skillnader mellan livet där och här."}
+          ],
+          "missuppfattningar": [
+            "Hela Irland hör till Storbritannien.",
+            "\"More big\" och \"gooder\" – alla adjektiv jämförs på samma sätt.",
+            "Allt som står i en källa ska med i det egna arbetet."
+          ],
+          "blad": [
+            { "id": "EN-5-07-01", "typ": "las", "titel": "Läs: Four countries and one more", "mal": ["EN-5-07.1"], "status": "utkast" },
+            { "id": "EN-5-07-02", "typ": "ovning", "titel": "Kartan över de brittiska öarna", "mal": ["EN-5-07.1"], "status": "utkast" },
+            { "id": "EN-5-07-03", "typ": "las", "titel": "Läs: London – a city by the river", "mal": ["EN-5-07.1"], "status": "utkast" },
+            { "id": "EN-5-07-04", "typ": "teori", "titel": "Jämför: bigger than, the biggest", "mal": ["EN-5-07.2"], "status": "utkast" },
+            { "id": "EN-5-07-05", "typ": "ovning", "titel": "Jämför länder och städer", "mal": ["EN-5-07.2"], "status": "utkast" },
+            { "id": "EN-5-07-06", "typ": "las", "titel": "Läs: Traditions through the year", "mal": ["EN-5-07.1","EN-5-07.4"], "status": "utkast" },
+            { "id": "EN-5-07-07", "typ": "teori", "titel": "Lässtrategi: skumma och sökläsa", "mal": ["EN-5-07.3"], "status": "utkast" },
+            { "id": "EN-5-07-08", "typ": "ovning", "titel": "Sök fakta i tre källor", "mal": ["EN-5-07.3"], "status": "utkast" },
+            { "id": "EN-5-07-09", "typ": "teori", "titel": "Lika och olika: both, but, too", "mal": ["EN-5-07.4"], "status": "utkast" },
+            { "id": "EN-5-07-10", "typ": "ovning", "titel": "Jämför: där och här", "mal": ["EN-5-07.4"], "status": "utkast" },
+            { "id": "EN-5-07-11", "typ": "projekt", "titel": "Projekt: en faktaaffisch om en plats", "mal": ["EN-5-07.1","EN-5-07.3"], "status": "utkast" },
+            { "id": "EN-5-07-12", "typ": "sammanfattning", "titel": "Sammanfattning: The British Isles", "mal": ["EN-5-07.1","EN-5-07.2","EN-5-07.3","EN-5-07.4"], "status": "utkast" },
+            { "id": "EN-5-07-13", "typ": "diagnos", "titel": "Diagnos: The British Isles", "mal": ["EN-5-07.1","EN-5-07.2","EN-5-07.3","EN-5-07.4"], "status": "utkast" },
+            { "id": "EN-5-07-14", "typ": "repetition", "titel": "En gång till: fakta och jämförelser", "mal": ["EN-5-07.1","EN-5-07.2","EN-5-07.3","EN-5-07.4"], "status": "utkast" },
+            { "id": "EN-5-07-15", "typ": "utmaning", "titel": "Utmaning: the great British Isles quiz", "mal": ["EN-5-07.1","EN-5-07.2","EN-5-07.3","EN-5-07.4"], "status": "utkast" }
+          ] },
+        { "id": "EN-5-08", "titel": "Poems and sounds – dikter, rim och uttal", "termin": "vt", "veckor": 4,
+          "laroplan": ["EN.4-6.1.3","EN.4-6.2.4","EN.4-6.2.8","EN.4-6.3.2","EN.4-6.3.4"],
+          "forkunskaper": ["EN-3-05"],
+          "mal": [
+            {"id":"EN-5-08.1","text":"Jag kan läsa en dikt högt med rytm och känsla."},
+            {"id":"EN-5-08.2","text":"Jag kan hitta rim – också när orden stavas olika."},
+            {"id":"EN-5-08.3","text":"Jag kan uttala th, w och v och vet att vissa bokstäver är tysta."},
+            {"id":"EN-5-08.4","text":"Jag kan skriva en egen kort dikt efter en mall."}
+          ],
+          "missuppfattningar": [
+            "Ord som slutar på samma bokstäver rimmar alltid (good – food, cough – though).",
+            "\"Th\" uttalas som t eller d, och \"w\" som v.",
+            "Alla bokstäver i ett ord ska höras: k i \"know\", w i \"write\"."
+          ],
+          "blad": [
+            { "id": "EN-5-08-01", "typ": "las", "titel": "Dikter: Four seasons, four poems", "mal": ["EN-5-08.1","EN-5-08.2"], "status": "utkast" },
+            { "id": "EN-5-08-02", "typ": "teori", "titel": "Rim: samma ljud, olika stavning", "mal": ["EN-5-08.2"], "status": "utkast" },
+            { "id": "EN-5-08-03", "typ": "ovning", "titel": "Rimjakt", "mal": ["EN-5-08.2"], "status": "utkast" },
+            { "id": "EN-5-08-04", "typ": "teori", "titel": "Uttal: th, w and v", "mal": ["EN-5-08.3"], "status": "utkast" },
+            { "id": "EN-5-08-05", "typ": "ovning", "titel": "Tungvrickare", "mal": ["EN-5-08.3"], "status": "utkast" },
+            { "id": "EN-5-08-06", "typ": "teori", "titel": "Tysta bokstäver: knee, write, lamb", "mal": ["EN-5-08.3"], "status": "utkast" },
+            { "id": "EN-5-08-07", "typ": "ovning", "titel": "Vilken bokstav hörs inte?", "mal": ["EN-5-08.3"], "status": "utkast" },
+            { "id": "EN-5-08-08", "typ": "las", "titel": "Läs högt för en kompis: The rain on the roof", "mal": ["EN-5-08.1"], "status": "utkast" },
+            { "id": "EN-5-08-09", "typ": "ovning", "titel": "Öva högläsning: paus, betoning, känsla", "mal": ["EN-5-08.1"], "status": "utkast" },
+            { "id": "EN-5-08-10", "typ": "teori", "titel": "Diktformer: akrostikon, listdikt och limerick", "mal": ["EN-5-08.4"], "status": "utkast" },
+            { "id": "EN-5-08-11", "typ": "ovning", "titel": "Bygg en dikt", "mal": ["EN-5-08.4"], "status": "utkast" },
+            { "id": "EN-5-08-12", "typ": "skriv", "titel": "Skriv: min egen dikt", "mal": ["EN-5-08.4"], "status": "utkast" },
+            { "id": "EN-5-08-13", "typ": "sammanfattning", "titel": "Sammanfattning: Poems and sounds", "mal": ["EN-5-08.1","EN-5-08.2","EN-5-08.3","EN-5-08.4"], "status": "utkast" },
+            { "id": "EN-5-08-14", "typ": "diagnos", "titel": "Diagnos: Poems and sounds", "mal": ["EN-5-08.1","EN-5-08.2","EN-5-08.3","EN-5-08.4"], "status": "utkast" },
+            { "id": "EN-5-08-15", "typ": "repetition", "titel": "En gång till: rim och uttal", "mal": ["EN-5-08.1","EN-5-08.2","EN-5-08.3","EN-5-08.4"], "status": "utkast" },
+            { "id": "EN-5-08-16", "typ": "utmaning", "titel": "Utmaning: limerickverkstaden", "mal": ["EN-5-08.1","EN-5-08.2","EN-5-08.3","EN-5-08.4"], "status": "utkast" }
+          ] }
+      ] },
+    { "ak": "6",
+      "oversikt": "Året knyter ihop mellanstadiet mot betygskriterierna i åk 6: eleven berättar i dåtid och om framtiden, uttrycker åsikter, läser med strategier och väljer fakta ur källor, håller igång samtal och skriver sammanhängande texter som bearbetas. Nordamerika och engelskans utbredning i världen ger innehåll att kommentera på engelska.",
+      "milstolpar": [
+        "Eleven läser och förstår det mest väsentliga – och tydliga detaljer – i enkla texter om vardagliga och välbekanta ämnen (bedöms i slutet av åk 6).",
+        "Eleven förstår tydligt talad, enkel engelska i lugnt tempo om välbekanta ämnen, till exempel när en kamrat eller läraren läser högt (bedöms i slutet av åk 6).",
+        "Eleven väljer enkel information ur ett avgränsat urval av källor och använder den på ett relevant sätt i egna texter och presentationer (bedöms i slutet av åk 6).",
+        "Eleven formulerar sig enkelt, begripligt och till viss del sammanhängande i tal och skrift med fraser och meningar (bedöms i slutet av åk 6).",
+        "Eleven uttrycker sig begripligt i samtal och använder strategier – frågor, omformuleringar, stödjande fraser – som underlättar och förbättrar interaktionen (bedöms i slutet av åk 6).",
+        "Eleven kommenterar på enkel engelska förhållanden i sammanhang och områden där engelska används (bedöms i slutet av åk 6)."
+      ],
+      "enheter": [
+        { "id": "EN-6-01", "titel": "This is me – åsikter, känslor och bindeord", "termin": "ht", "veckor": 4,
+          "laroplan": ["EN.4-6.1.1","EN.4-6.1.3","EN.4-6.2.1","EN.4-6.2.8","EN.4-6.3.2","EN.4-6.3.4","EN.4-6.3.5"],
+          "forkunskaper": ["EN-5-05"],
+          "mal": [
+            {"id":"EN-6-01.1","text":"Jag kan beskriva personlighet och känslor med varierade ord."},
+            {"id":"EN-6-01.2","text":"Jag kan binda ihop meningar med and, but, because, so och or."},
+            {"id":"EN-6-01.3","text":"Jag kan uttrycka en åsikt och förklara varför."},
+            {"id":"EN-6-01.4","text":"Jag kan skriva en sammanhängande text om mig själv och förbättra den med en checklista."}
+          ],
+          "missuppfattningar": [
+            "\"I am agree\" i stället för \"I agree\".",
+            "\"Fun\" och \"funny\" betyder samma sak.",
+            "\"Because\" kan stå som en egen mening: \"I like it. Because it is fun.\""
+          ],
+          "blad": [
+            { "id": "EN-6-01-01", "typ": "las", "titel": "Läs: Four profiles", "mal": ["EN-6-01.1","EN-6-01.3"], "status": "utkast" },
+            { "id": "EN-6-01-02", "typ": "teori", "titel": "Ord: personality and feelings", "mal": ["EN-6-01.1"], "status": "utkast" },
+            { "id": "EN-6-01-03", "typ": "ovning", "titel": "Fun eller funny? Ord för hur man är", "mal": ["EN-6-01.1"], "status": "utkast" },
+            { "id": "EN-6-01-04", "typ": "teori", "titel": "Bindeord: and, but, because, so, or", "mal": ["EN-6-01.2"], "status": "utkast" },
+            { "id": "EN-6-01-05", "typ": "ovning", "titel": "Bind ihop meningarna", "mal": ["EN-6-01.2"], "status": "utkast" },
+            { "id": "EN-6-01-06", "typ": "teori", "titel": "Åsikter: I think, In my opinion, I agree", "mal": ["EN-6-01.3"], "status": "utkast" },
+            { "id": "EN-6-01-07", "typ": "ovning", "titel": "Tycka och förklara", "mal": ["EN-6-01.3"], "status": "utkast" },
+            { "id": "EN-6-01-08", "typ": "ovning", "titel": "Tala: håller du med? – åsiktskort", "mal": ["EN-6-01.3"], "status": "utkast" },
+            { "id": "EN-6-01-09", "typ": "las", "titel": "Läs högt för en kompis: The talent show", "mal": ["EN-6-01.1","EN-6-01.2"], "status": "utkast" },
+            { "id": "EN-6-01-10", "typ": "teori", "titel": "Från utkast till färdig text – checklistan", "mal": ["EN-6-01.4"], "status": "utkast" },
+            { "id": "EN-6-01-11", "typ": "ovning", "titel": "Förbättra Robins text", "mal": ["EN-6-01.2","EN-6-01.4"], "status": "utkast" },
+            { "id": "EN-6-01-12", "typ": "skriv", "titel": "Skriv: This is me", "mal": ["EN-6-01.4"], "status": "utkast" },
+            { "id": "EN-6-01-13", "typ": "sammanfattning", "titel": "Sammanfattning: This is me", "mal": ["EN-6-01.1","EN-6-01.2","EN-6-01.3","EN-6-01.4"], "status": "utkast" },
+            { "id": "EN-6-01-14", "typ": "diagnos", "titel": "Diagnos: This is me", "mal": ["EN-6-01.1","EN-6-01.2","EN-6-01.3","EN-6-01.4"], "status": "utkast" },
+            { "id": "EN-6-01-15", "typ": "repetition", "titel": "En gång till: bindeord och åsikter", "mal": ["EN-6-01.1","EN-6-01.2","EN-6-01.3","EN-6-01.4"], "status": "utkast" },
+            { "id": "EN-6-01-16", "typ": "utmaning", "titel": "Utmaning: klassens tidskapsel", "mal": ["EN-6-01.1","EN-6-01.2","EN-6-01.3","EN-6-01.4"], "status": "utkast" }
+          ] },
+        { "id": "EN-6-02", "titel": "What happened? – berätta om det som har hänt", "termin": "ht", "veckor": 5,
+          "laroplan": ["EN.4-6.1.2","EN.4-6.2.1","EN.4-6.2.5","EN.4-6.2.8","EN.4-6.3.2","EN.4-6.3.4"],
+          "forkunskaper": ["EN-5-03"],
+          "mal": [
+            {"id":"EN-6-02.1","text":"Jag kan använda regelbundna och trettio oregelbundna verb i preteritum."},
+            {"id":"EN-6-02.2","text":"Jag kan fråga och neka i preteritum med did och didn't."},
+            {"id":"EN-6-02.3","text":"Jag kan läsa notiser och korta nyheter och hitta vem, vad, var och när."},
+            {"id":"EN-6-02.4","text":"Jag kan berätta om en händelse muntligt och skriftligt i rätt tidsordning."}
+          ],
+          "missuppfattningar": [
+            "\"Did you went?\" och \"I didn't saw\" – dåtiden visas två gånger.",
+            "Oregelbundna verb får -ed: \"bringed\", \"catched\", \"thinked\".",
+            "\"Yesterday I have seen\" – svenskans \"har sett\" förs över."
+          ],
+          "blad": [
+            { "id": "EN-6-02-01", "typ": "las", "titel": "Läs: The missing bike", "mal": ["EN-6-02.1","EN-6-02.4"], "status": "utkast" },
+            { "id": "EN-6-02-02", "typ": "teori", "titel": "Preteritum: regelbundna verb och stavning", "mal": ["EN-6-02.1"], "status": "utkast" },
+            { "id": "EN-6-02-03", "typ": "teori", "titel": "Oregelbundna verb: trettio du behöver", "mal": ["EN-6-02.1"], "status": "utkast" },
+            { "id": "EN-6-02-04", "typ": "ovning", "titel": "Verbträning: luckor och bingo", "mal": ["EN-6-02.1"], "status": "utkast" },
+            { "id": "EN-6-02-05", "typ": "teori", "titel": "Did och didn't", "mal": ["EN-6-02.2"], "status": "utkast" },
+            { "id": "EN-6-02-06", "typ": "ovning", "titel": "Frågor och nekande i preteritum", "mal": ["EN-6-02.2"], "status": "utkast" },
+            { "id": "EN-6-02-07", "typ": "las", "titel": "Läs: news in brief – tre notiser", "mal": ["EN-6-02.3"], "status": "utkast" },
+            { "id": "EN-6-02-08", "typ": "ovning", "titel": "Vem, vad, var och när?", "mal": ["EN-6-02.3"], "status": "utkast" },
+            { "id": "EN-6-02-09", "typ": "teori", "titel": "Tidsord: first, after that, later, in the end", "mal": ["EN-6-02.4"], "status": "utkast" },
+            { "id": "EN-6-02-10", "typ": "ovning", "titel": "Sätt händelserna i ordning", "mal": ["EN-6-02.4"], "status": "utkast" },
+            { "id": "EN-6-02-11", "typ": "ovning", "titel": "Tala: vittnet berättar – rollkort", "mal": ["EN-6-02.2","EN-6-02.4"], "status": "utkast" },
+            { "id": "EN-6-02-12", "typ": "skriv", "titel": "Skriv: en notis till skoltidningen", "mal": ["EN-6-02.3","EN-6-02.4"], "status": "utkast" },
+            { "id": "EN-6-02-13", "typ": "sammanfattning", "titel": "Sammanfattning: What happened?", "mal": ["EN-6-02.1","EN-6-02.2","EN-6-02.3","EN-6-02.4"], "status": "utkast" },
+            { "id": "EN-6-02-14", "typ": "diagnos", "titel": "Diagnos: What happened?", "mal": ["EN-6-02.1","EN-6-02.2","EN-6-02.3","EN-6-02.4"], "status": "utkast" },
+            { "id": "EN-6-02-15", "typ": "repetition", "titel": "En gång till: preteritum med did", "mal": ["EN-6-02.1","EN-6-02.2","EN-6-02.3","EN-6-02.4"], "status": "utkast" },
+            { "id": "EN-6-02-16", "typ": "utmaning", "titel": "Utmaning: alibit – Who did it?", "mal": ["EN-6-02.1","EN-6-02.2","EN-6-02.3","EN-6-02.4"], "status": "utkast" }
+          ] },
+        { "id": "EN-6-03", "titel": "Plans and dreams – framtiden", "termin": "ht", "veckor": 4,
+          "laroplan": ["EN.4-6.1.2","EN.4-6.1.3","EN.4-6.2.2","EN.4-6.2.8","EN.4-6.3.2","EN.4-6.3.4"],
+          "forkunskaper": ["EN-5-02"],
+          "mal": [
+            {"id":"EN-6-03.1","text":"Jag kan berätta om planer med going to."},
+            {"id":"EN-6-03.2","text":"Jag kan säga vad jag tror om framtiden och lova något med will och won't."},
+            {"id":"EN-6-03.3","text":"Jag kan ord för yrken och berätta vad man gör i dem."},
+            {"id":"EN-6-03.4","text":"Jag kan läsa och göra en intervju om planer och drömmar."}
+          ],
+          "missuppfattningar": [
+            "\"I going to play\" – am, is eller are glöms.",
+            "\"I will to go\" och \"I am going to went\".",
+            "\"Will\" passar bäst för det man redan har bestämt och planerat."
+          ],
+          "blad": [
+            { "id": "EN-6-03-01", "typ": "las", "titel": "Läs: en intervju – When I grow up", "mal": ["EN-6-03.3","EN-6-03.4"], "status": "utkast" },
+            { "id": "EN-6-03-02", "typ": "teori", "titel": "Ord: jobs – what do they do?", "mal": ["EN-6-03.3"], "status": "utkast" },
+            { "id": "EN-6-03-03", "typ": "ovning", "titel": "Yrkesgåtor", "mal": ["EN-6-03.3"], "status": "utkast" },
+            { "id": "EN-6-03-04", "typ": "teori", "titel": "Going to – planer", "mal": ["EN-6-03.1"], "status": "utkast" },
+            { "id": "EN-6-03-05", "typ": "ovning", "titel": "Vad ska de göra i helgen?", "mal": ["EN-6-03.1"], "status": "utkast" },
+            { "id": "EN-6-03-06", "typ": "teori", "titel": "Will and won't – tro och lova", "mal": ["EN-6-03.2"], "status": "utkast" },
+            { "id": "EN-6-03-07", "typ": "ovning", "titel": "Going to eller will?", "mal": ["EN-6-03.1","EN-6-03.2"], "status": "utkast" },
+            { "id": "EN-6-03-08", "typ": "las", "titel": "Läs: The class of 2050", "mal": ["EN-6-03.2"], "status": "utkast" },
+            { "id": "EN-6-03-09", "typ": "ovning", "titel": "Tala: intervju om framtiden – rollkort", "mal": ["EN-6-03.4"], "status": "utkast" },
+            { "id": "EN-6-03-10", "typ": "las", "titel": "Läs högt för en kompis: The time capsule", "mal": ["EN-6-03.1","EN-6-03.2"], "status": "utkast" },
+            { "id": "EN-6-03-11", "typ": "skriv", "titel": "Skriv: a letter to my future self", "mal": ["EN-6-03.1","EN-6-03.2"], "status": "utkast" },
+            { "id": "EN-6-03-12", "typ": "sammanfattning", "titel": "Sammanfattning: Plans and dreams", "mal": ["EN-6-03.1","EN-6-03.2","EN-6-03.3","EN-6-03.4"], "status": "utkast" },
+            { "id": "EN-6-03-13", "typ": "diagnos", "titel": "Diagnos: Plans and dreams", "mal": ["EN-6-03.1","EN-6-03.2","EN-6-03.3","EN-6-03.4"], "status": "utkast" },
+            { "id": "EN-6-03-14", "typ": "repetition", "titel": "En gång till: going to och will", "mal": ["EN-6-03.1","EN-6-03.2","EN-6-03.3","EN-6-03.4"], "status": "utkast" },
+            { "id": "EN-6-03-15", "typ": "utmaning", "titel": "Utmaning: min uppfinning för framtiden", "mal": ["EN-6-03.1","EN-6-03.2","EN-6-03.3","EN-6-03.4"], "status": "utkast" }
+          ] },
+        { "id": "EN-6-04", "titel": "Let's travel! – läsa för att hitta fakta", "termin": "ht", "veckor": 4,
+          "laroplan": ["EN.4-6.1.2","EN.4-6.2.5","EN.4-6.2.6","EN.4-6.2.7","EN.4-6.3.1","EN.4-6.3.3"],
+          "forkunskaper": ["EN-5-04"],
+          "mal": [
+            {"id":"EN-6-04.1","text":"Jag kan ord för resor, biljetter och platser."},
+            {"id":"EN-6-04.2","text":"Jag kan läsa på olika sätt: skumma, sökläsa och läsa noga."},
+            {"id":"EN-6-04.3","text":"Jag kan gissa vad ett ord betyder med hjälp av sammanhanget."},
+            {"id":"EN-6-04.4","text":"Jag kan hitta information i annonser, tidtabeller och broschyrer och använda den."},
+            {"id":"EN-6-04.5","text":"Jag kan klara ett samtal på resa: köpa biljett, fråga och be om hjälp."}
+          ],
+          "missuppfattningar": [
+            "Man måste slå upp varje ord man inte kan för att förstå en text.",
+            "\"A travel\" – travel används som svenskans \"en resa\" (det heter a trip eller a journey).",
+            "Alla texter ska läsas på samma sätt, från första ordet till det sista."
+          ],
+          "blad": [
+            { "id": "EN-6-04-01", "typ": "las", "titel": "Läs: Welcome to Port Merrow", "mal": ["EN-6-04.2","EN-6-04.4"], "status": "utkast" },
+            { "id": "EN-6-04-02", "typ": "teori", "titel": "Lässtrategier: skumma, sökläsa, läsa noga", "mal": ["EN-6-04.2"], "status": "utkast" },
+            { "id": "EN-6-04-03", "typ": "ovning", "titel": "Tre sätt att läsa", "mal": ["EN-6-04.2"], "status": "utkast" },
+            { "id": "EN-6-04-04", "typ": "teori", "titel": "Gissa ordet av sammanhanget", "mal": ["EN-6-04.3"], "status": "utkast" },
+            { "id": "EN-6-04-05", "typ": "ovning", "titel": "Orddetektiven", "mal": ["EN-6-04.3"], "status": "utkast" },
+            { "id": "EN-6-04-06", "typ": "teori", "titel": "Ord: travel – trip, ticket, platform", "mal": ["EN-6-04.1"], "status": "utkast" },
+            { "id": "EN-6-04-07", "typ": "ovning", "titel": "Reseord", "mal": ["EN-6-04.1"], "status": "utkast" },
+            { "id": "EN-6-04-08", "typ": "las", "titel": "Läs: timetable, advert and notice", "mal": ["EN-6-04.4"], "status": "utkast" },
+            { "id": "EN-6-04-09", "typ": "ovning", "titel": "Planera resan – välj information", "mal": ["EN-6-04.4"], "status": "utkast" },
+            { "id": "EN-6-04-10", "typ": "teori", "titel": "At the station: fraser som hjälper dig", "mal": ["EN-6-04.5"], "status": "utkast" },
+            { "id": "EN-6-04-11", "typ": "ovning", "titel": "Tala: rollkort – at the ticket office", "mal": ["EN-6-04.5"], "status": "utkast" },
+            { "id": "EN-6-04-12", "typ": "skriv", "titel": "Skriv: ett mejl till vandrarhemmet", "mal": ["EN-6-04.1","EN-6-04.4"], "status": "utkast" },
+            { "id": "EN-6-04-13", "typ": "sammanfattning", "titel": "Sammanfattning: Let's travel!", "mal": ["EN-6-04.1","EN-6-04.2","EN-6-04.3","EN-6-04.4","EN-6-04.5"], "status": "utkast" },
+            { "id": "EN-6-04-14", "typ": "diagnos", "titel": "Diagnos: Let's travel!", "mal": ["EN-6-04.1","EN-6-04.2","EN-6-04.3","EN-6-04.4","EN-6-04.5"], "status": "utkast" },
+            { "id": "EN-6-04-15", "typ": "repetition", "titel": "En gång till: lässtrategier och reseord", "mal": ["EN-6-04.1","EN-6-04.2","EN-6-04.3","EN-6-04.4","EN-6-04.5"], "status": "utkast" },
+            { "id": "EN-6-04-16", "typ": "utmaning", "titel": "Utmaning: resan med fem byten", "mal": ["EN-6-04.1","EN-6-04.2","EN-6-04.3","EN-6-04.4","EN-6-04.5"], "status": "utkast" }
+          ] },
+        { "id": "EN-6-05", "titel": "North America – USA och Kanada", "termin": "vt", "veckor": 5,
+          "laroplan": ["EN.4-6.1.4","EN.4-6.2.1","EN.4-6.2.6","EN.4-6.2.7","EN.4-6.3.2","EN.4-6.3.5"],
+          "forkunskaper": ["EN-5-07"],
+          "mal": [
+            {"id":"EN-6-05.1","text":"Jag kan berätta fakta om USA och Kanada: platser, språk och natur."},
+            {"id":"EN-6-05.2","text":"Jag kan berätta om skola, vardag och traditioner där och jämföra med Sverige."},
+            {"id":"EN-6-05.3","text":"Jag kan jämföra med more … than, the most … och as … as."},
+            {"id":"EN-6-05.4","text":"Jag kan välja fakta från flera källor och använda dem i en egen text eller presentation."}
+          ],
+          "missuppfattningar": [
+            "New York är USA:s huvudstad, och Toronto är Kanadas.",
+            "I Kanada talar alla bara engelska.",
+            "\"More bigger\" och \"beautifuller\" – de två sätten att jämföra blandas."
+          ],
+          "blad": [
+            { "id": "EN-6-05-01", "typ": "las", "titel": "Läs: Two big neighbours", "mal": ["EN-6-05.1"], "status": "utkast" },
+            { "id": "EN-6-05-02", "typ": "ovning", "titel": "Karta och fakta: USA och Kanada", "mal": ["EN-6-05.1"], "status": "utkast" },
+            { "id": "EN-6-05-03", "typ": "las", "titel": "Läs: A school day in the USA", "mal": ["EN-6-05.2"], "status": "utkast" },
+            { "id": "EN-6-05-04", "typ": "las", "titel": "Läs: Thanksgiving – two countries, two dates", "mal": ["EN-6-05.2"], "status": "utkast" },
+            { "id": "EN-6-05-05", "typ": "ovning", "titel": "Jämför: skola och högtider där och här", "mal": ["EN-6-05.2"], "status": "utkast" },
+            { "id": "EN-6-05-06", "typ": "teori", "titel": "Jämför: more … than, the most …, as … as", "mal": ["EN-6-05.3"], "status": "utkast" },
+            { "id": "EN-6-05-07", "typ": "ovning", "titel": "Störst, längst, mest – jämför i Nordamerika", "mal": ["EN-6-05.3"], "status": "utkast" },
+            { "id": "EN-6-05-08", "typ": "teori", "titel": "Välj fakta: vad behöver jag?", "mal": ["EN-6-05.4"], "status": "utkast" },
+            { "id": "EN-6-05-09", "typ": "ovning", "titel": "Sök i tre källor", "mal": ["EN-6-05.4"], "status": "utkast" },
+            { "id": "EN-6-05-10", "typ": "ovning", "titel": "Tala: turistbyrån – rollkort", "mal": ["EN-6-05.1","EN-6-05.2"], "status": "utkast" },
+            { "id": "EN-6-05-11", "typ": "projekt", "titel": "Projekt: presentera en delstat eller provins", "mal": ["EN-6-05.1","EN-6-05.4"], "status": "utkast" },
+            { "id": "EN-6-05-12", "typ": "sammanfattning", "titel": "Sammanfattning: North America", "mal": ["EN-6-05.1","EN-6-05.2","EN-6-05.3","EN-6-05.4"], "status": "utkast" },
+            { "id": "EN-6-05-13", "typ": "diagnos", "titel": "Diagnos: North America", "mal": ["EN-6-05.1","EN-6-05.2","EN-6-05.3","EN-6-05.4"], "status": "utkast" },
+            { "id": "EN-6-05-14", "typ": "repetition", "titel": "En gång till: fakta om Nordamerika och jämförelser", "mal": ["EN-6-05.1","EN-6-05.2","EN-6-05.3","EN-6-05.4"], "status": "utkast" },
+            { "id": "EN-6-05-15", "typ": "utmaning", "titel": "Utmaning: road trip – planera resan", "mal": ["EN-6-05.1","EN-6-05.2","EN-6-05.3","EN-6-05.4"], "status": "utkast" }
+          ] },
+        { "id": "EN-6-06", "titel": "Let's talk! – samtala och hålla igång samtalet", "termin": "vt", "veckor": 4,
+          "laroplan": ["EN.4-6.2.2","EN.4-6.2.8","EN.4-6.2.9","EN.4-6.3.1","EN.4-6.3.3","EN.4-6.3.4"],
+          "forkunskaper": ["EN-5-06"],
+          "mal": [
+            {"id":"EN-6-06.1","text":"Jag kan börja, hålla igång och avsluta ett samtal."},
+            {"id":"EN-6-06.2","text":"Jag kan använda strategier när jag inte förstår eller inte hittar ordet."},
+            {"id":"EN-6-06.3","text":"Jag kan vara artig på engelska med please, excuse me, could you och would you like."},
+            {"id":"EN-6-06.4","text":"Jag kan uttala svåra ljud och betona rätt del av ordet."}
+          ],
+          "missuppfattningar": [
+            "När ordet saknas finns bara två utvägar: tystna eller byta till svenska.",
+            "\"What?\" är ett artigt sätt att be någon säga om.",
+            "Engelskan har ingen artighet eftersom alla kallas \"you\"."
+          ],
+          "blad": [
+            { "id": "EN-6-06-01", "typ": "las", "titel": "Läs: Small talk at the bus stop", "mal": ["EN-6-06.1"], "status": "utkast" },
+            { "id": "EN-6-06-02", "typ": "teori", "titel": "Börja, hålla igång och avsluta", "mal": ["EN-6-06.1"], "status": "utkast" },
+            { "id": "EN-6-06-03", "typ": "ovning", "titel": "Samtalsfraser: vad passar var?", "mal": ["EN-6-06.1"], "status": "utkast" },
+            { "id": "EN-6-06-04", "typ": "teori", "titel": "När ordet saknas: förklara, fråga, säg det på ett annat sätt", "mal": ["EN-6-06.2"], "status": "utkast" },
+            { "id": "EN-6-06-05", "typ": "ovning", "titel": "Förklara ordet utan att säga det", "mal": ["EN-6-06.2"], "status": "utkast" },
+            { "id": "EN-6-06-06", "typ": "teori", "titel": "Artighet: Could you …? Would you like …?", "mal": ["EN-6-06.3"], "status": "utkast" },
+            { "id": "EN-6-06-07", "typ": "ovning", "titel": "Gör det artigare", "mal": ["EN-6-06.3"], "status": "utkast" },
+            { "id": "EN-6-06-08", "typ": "teori", "titel": "Uttal och betoning", "mal": ["EN-6-06.4"], "status": "utkast" },
+            { "id": "EN-6-06-09", "typ": "ovning", "titel": "Uttalsträning: läs högt för en kompis", "mal": ["EN-6-06.4"], "status": "utkast" },
+            { "id": "EN-6-06-10", "typ": "las", "titel": "Läs: The interview that went wrong", "mal": ["EN-6-06.2","EN-6-06.3"], "status": "utkast" },
+            { "id": "EN-6-06-11", "typ": "ovning", "titel": "Tala: tio samtalskort", "mal": ["EN-6-06.1","EN-6-06.2","EN-6-06.3"], "status": "utkast" },
+            { "id": "EN-6-06-12", "typ": "skriv", "titel": "Skriv: en chatt som håller igång", "mal": ["EN-6-06.1","EN-6-06.3"], "status": "utkast" },
+            { "id": "EN-6-06-13", "typ": "sammanfattning", "titel": "Sammanfattning: Let's talk!", "mal": ["EN-6-06.1","EN-6-06.2","EN-6-06.3","EN-6-06.4"], "status": "utkast" },
+            { "id": "EN-6-06-14", "typ": "diagnos", "titel": "Diagnos: Let's talk!", "mal": ["EN-6-06.1","EN-6-06.2","EN-6-06.3","EN-6-06.4"], "status": "utkast" },
+            { "id": "EN-6-06-15", "typ": "repetition", "titel": "En gång till: samtalsfraser och strategier", "mal": ["EN-6-06.1","EN-6-06.2","EN-6-06.3","EN-6-06.4"], "status": "utkast" },
+            { "id": "EN-6-06-16", "typ": "utmaning", "titel": "Utmaning: tabu – förklara utan de förbjudna orden", "mal": ["EN-6-06.1","EN-6-06.2","EN-6-06.3","EN-6-06.4"], "status": "utkast" }
+          ] },
+        { "id": "EN-6-07", "titel": "Stories – läsa och skriva berättelser", "termin": "vt", "veckor": 4,
+          "laroplan": ["EN.4-6.1.3","EN.4-6.2.3","EN.4-6.2.4","EN.4-6.2.6","EN.4-6.3.2","EN.4-6.3.5"],
+          "forkunskaper": ["EN-5-03"],
+          "mal": [
+            {"id":"EN-6-07.1","text":"Jag kan läsa en längre berättelse och förstå helheten och viktiga detaljer."},
+            {"id":"EN-6-07.2","text":"Jag kan beskriva personer, platser och känslor i en berättelse."},
+            {"id":"EN-6-07.3","text":"Jag kan använda adjektiv och adverb (quick – quickly) för att göra texten levande."},
+            {"id":"EN-6-07.4","text":"Jag kan skriva en berättelse med dialog och bearbeta den."}
+          ],
+          "missuppfattningar": [
+            "\"He runs quick\" – adjektivet används i stället för adverbet.",
+            "Alla adverb slutar på -ly: \"goodly\", \"fastly\".",
+            "Repliker skrivs med pratminus som på svenska – på engelska används citattecken."
+          ],
+          "blad": [
+            { "id": "EN-6-07-01", "typ": "las", "titel": "Läs: The lighthouse, part 1", "mal": ["EN-6-07.1"], "status": "utkast" },
+            { "id": "EN-6-07-02", "typ": "las", "titel": "Läs: The lighthouse, part 2", "mal": ["EN-6-07.1","EN-6-07.2"], "status": "utkast" },
+            { "id": "EN-6-07-03", "typ": "ovning", "titel": "Förstå berättelsen: helhet och detaljer", "mal": ["EN-6-07.1"], "status": "utkast" },
+            { "id": "EN-6-07-04", "typ": "teori", "titel": "Personer och miljö: visa, berätta inte bara", "mal": ["EN-6-07.2"], "status": "utkast" },
+            { "id": "EN-6-07-05", "typ": "ovning", "titel": "Beskriv så att man ser det", "mal": ["EN-6-07.2"], "status": "utkast" },
+            { "id": "EN-6-07-06", "typ": "teori", "titel": "Adjektiv och adverb: quick – quickly", "mal": ["EN-6-07.3"], "status": "utkast" },
+            { "id": "EN-6-07-07", "typ": "ovning", "titel": "Adjektiv eller adverb?", "mal": ["EN-6-07.3"], "status": "utkast" },
+            { "id": "EN-6-07-08", "typ": "teori", "titel": "Skriv dialog: \"Stop!\" she said", "mal": ["EN-6-07.4"], "status": "utkast" },
+            { "id": "EN-6-07-09", "typ": "ovning", "titel": "Sätt ut citattecken", "mal": ["EN-6-07.4"], "status": "utkast" },
+            { "id": "EN-6-07-10", "typ": "las", "titel": "Dikt: The storm", "mal": ["EN-6-07.2"], "status": "utkast" },
+            { "id": "EN-6-07-11", "typ": "skriv", "titel": "Skriv: min berättelse med dialog", "mal": ["EN-6-07.4"], "status": "utkast" },
+            { "id": "EN-6-07-12", "typ": "ovning", "titel": "Bearbeta: från första utkast till färdig berättelse", "mal": ["EN-6-07.4"], "status": "utkast" },
+            { "id": "EN-6-07-13", "typ": "sammanfattning", "titel": "Sammanfattning: Stories", "mal": ["EN-6-07.1","EN-6-07.2","EN-6-07.3","EN-6-07.4"], "status": "utkast" },
+            { "id": "EN-6-07-14", "typ": "diagnos", "titel": "Diagnos: Stories", "mal": ["EN-6-07.1","EN-6-07.2","EN-6-07.3","EN-6-07.4"], "status": "utkast" },
+            { "id": "EN-6-07-15", "typ": "repetition", "titel": "En gång till: adverb och dialog", "mal": ["EN-6-07.1","EN-6-07.2","EN-6-07.3","EN-6-07.4"], "status": "utkast" },
+            { "id": "EN-6-07-16", "typ": "utmaning", "titel": "Utmaning: berättelsen från en annan persons håll", "mal": ["EN-6-07.1","EN-6-07.2","EN-6-07.3","EN-6-07.4"], "status": "utkast" }
+          ] },
+        { "id": "EN-6-08", "titel": "English in the world – redo för åk 7", "termin": "vt", "veckor": 4,
+          "laroplan": ["EN.4-6.1.1","EN.4-6.1.4","EN.4-6.2.1","EN.4-6.2.6","EN.4-6.3.1","EN.4-6.3.2","EN.4-6.3.3"],
+          "forkunskaper": ["EN-6-05"],
+          "mal": [
+            {"id":"EN-6-08.1","text":"Jag kan berätta hur engelskan har spridits i världen och ge exempel från flera världsdelar."},
+            {"id":"EN-6-08.2","text":"Jag kan kommentera hur människor lever i några länder där engelska används."},
+            {"id":"EN-6-08.3","text":"Jag kan visa vad jag kan i att läsa, skriva, tala och samtala på engelska."}
+          ],
+          "missuppfattningar": [
+            "Engelska är modersmål för alla i de länder där det är officiellt språk.",
+            "Indisk, nigeriansk eller australisk engelska är \"fel\" engelska.",
+            "Att kommentera är att räkna upp fakta – en egen tanke behövs inte."
+          ],
+          "blad": [
+            { "id": "EN-6-08-01", "typ": "las", "titel": "Läs: How English travelled the world", "mal": ["EN-6-08.1"], "status": "utkast" },
+            { "id": "EN-6-08-02", "typ": "ovning", "titel": "Tidslinje och karta", "mal": ["EN-6-08.1"], "status": "utkast" },
+            { "id": "EN-6-08-03", "typ": "las", "titel": "Läs: Australia and New Zealand", "mal": ["EN-6-08.1","EN-6-08.2"], "status": "utkast" },
+            { "id": "EN-6-08-04", "typ": "las", "titel": "Läs: English in India and South Africa", "mal": ["EN-6-08.1","EN-6-08.2"], "status": "utkast" },
+            { "id": "EN-6-08-05", "typ": "teori", "titel": "Kommentera på engelska: In …, people … I think …", "mal": ["EN-6-08.2"], "status": "utkast" },
+            { "id": "EN-6-08-06", "typ": "ovning", "titel": "Kommentera: lika och olika", "mal": ["EN-6-08.2"], "status": "utkast" },
+            { "id": "EN-6-08-07", "typ": "ovning", "titel": "Avstämning läsa: three short texts", "mal": ["EN-6-08.3"], "status": "utkast" },
+            { "id": "EN-6-08-08", "typ": "ovning", "titel": "Avstämning skriva: an e-mail to a new friend", "mal": ["EN-6-08.3"], "status": "utkast" },
+            { "id": "EN-6-08-09", "typ": "ovning", "titel": "Avstämning tala och samtala: kort för par", "mal": ["EN-6-08.3"], "status": "utkast" },
+            { "id": "EN-6-08-10", "typ": "teori", "titel": "Så bedöms engelska i åk 6", "mal": ["EN-6-08.3"], "status": "utkast" },
+            { "id": "EN-6-08-11", "typ": "sammanfattning", "titel": "Sammanfattning: English in the world", "mal": ["EN-6-08.1","EN-6-08.2","EN-6-08.3"], "status": "utkast" },
+            { "id": "EN-6-08-12", "typ": "diagnos", "titel": "Diagnos: English in the world", "mal": ["EN-6-08.1","EN-6-08.2","EN-6-08.3"], "status": "utkast" },
+            { "id": "EN-6-08-13", "typ": "repetition", "titel": "En gång till: det jag behöver träna mer på", "mal": ["EN-6-08.1","EN-6-08.2","EN-6-08.3"], "status": "utkast" },
+            { "id": "EN-6-08-14", "typ": "utmaning", "titel": "Utmaning: klassens radioprogram", "mal": ["EN-6-08.1","EN-6-08.2","EN-6-08.3"], "status": "utkast" }
+          ] }
+      ] }
+  ]
+}

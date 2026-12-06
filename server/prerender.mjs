@@ -11,6 +11,7 @@ import { lessonCode } from './klass.mjs';
 import { SHEET_TEMPLATES, BLADVERKET_TITLE, BLADVERKET_SUBTITLE, BLADVERKET_DESCRIPTION, HAFTEN_TITLE, HAFTEN_SUBTITLE, HAFTEN_DESCRIPTION, HAFTEN_AREAS, CURRICULUM, curriculumPoint, gradeSpan, sheetTemplate } from './content/bladverket.mjs';
 
 import { laroplanHtml, LAROPLAN_BASE } from './laroplan.mjs';
+import { stigenHtml, STIGEN_BASE } from './stigen.mjs';
 
 import { readFileSync } from 'node:fs';
 
@@ -60,7 +61,7 @@ const NOINDEX = /^\/(admin|min-sida|auth|reset-password|profil|ideer\/ny)(\/|$)/
  * The page at this path: {status, title, description, canonical, image, jsonLd[], body, noindex}.
  * status 404 when nothing lives there (the browser still gets the app, which shows "finns inte").
  */
-export function pageFor(path, { store, siteUrl, laroplan }) {
+export function pageFor(path, { store, siteUrl, laroplan, stigen }) {
   const p = path.replace(/\/+$/, '') || '/';
   const canonical = (x) => siteUrl + (x === '/' ? '/' : x);
 
@@ -70,7 +71,8 @@ export function pageFor(path, { store, siteUrl, laroplan }) {
       status: 200, canonical: canonical('/'), title: fullTitle(),
       description: 'Bygg appar med barnen – dela och inspireras. Med en AI-agent som hjälpreda. Gratis pedagogiska appar efter svensk läroplan, utan inloggning och utan reklam.',
       body: `<h1>Bygg appar med barnen – dela och inspireras</h1><p>Barnet har idén, ni bygger den med en AI-agent som hjälpreda. Sen hamnar den här, gratis för alla barn att spela. Efter svensk läroplan.</p>` +
-        `<h2>Appar</h2>${appList(apps, siteUrl, 30)}<p><a href="/apps">Alla appar</a> · <a href="/bygg">Så bygger du</a> · <a href="/resurser">Resurser</a></p>`,
+        `<h2>Appar</h2>${appList(apps, siteUrl, 30)}<p><a href="/apps">Alla appar</a> · <a href="/bygg">Så bygger du</a> · <a href="/resurser">Resurser</a></p>` +
+        `<p>För lärare: <a href="/klass">Klassläget</a> · <a href="/bladverket">Bladverket – arbetsblad med facit</a> · <a href="${STIGEN_BASE}">Stigen – studieplan F–9 med blad att skriva ut</a></p>`,
     };
   }
 
@@ -207,7 +209,8 @@ export function pageFor(path, { store, siteUrl, laroplan }) {
     return { status: 200, canonical: canonical(p), title: fullTitle(`${BLADVERKET_TITLE} – ${BLADVERKET_SUBTITLE}`), description: BLADVERKET_DESCRIPTION,
       body: `<h1>${esc(BLADVERKET_TITLE)} – ${esc(BLADVERKET_SUBTITLE)}</h1><p>${esc(BLADVERKET_DESCRIPTION)}</p>` +
         `<ul>${SHEET_TEMPLATES.map((t) => `<li><a href="/bladverket/${t.id}">${esc(t.title)}</a> – ${esc(t.subtitle)}, ${esc(gradeSpan(t))}</li>`).join('')}</ul>` +
-        `<p><a href="/bladverket/haften">${esc(HAFTEN_TITLE)}</a> – ${esc(HAFTEN_SUBTITLE)}</p>` };
+        `<p><a href="/bladverket/haften">${esc(HAFTEN_TITLE)}</a> – ${esc(HAFTEN_SUBTITLE)}</p>` +
+        `<p><a href="${STIGEN_BASE}">Stigen – studieplan från förskoleklass till åk 9 med blad att skriva ut</a></p>` };
   }
   // Häften: a whole work area as a planned booklet (the address carries the settings; the page is one)
   if (p === '/bladverket/haften') {
@@ -237,6 +240,31 @@ export function pageFor(path, { store, siteUrl, laroplan }) {
       jsonLd: [{ '@context': 'https://schema.org', '@type': 'BreadcrumbList',
         itemListElement: crumbs.map(([name, path], i) => ({ '@type': 'ListItem', position: i + 1, name, item: canonical(path) })) }],
       body: laroplanHtml(m),
+    };
+  }
+  // Stigen: the study plan F–9 and its sheets (server/stigen.mjs). A planned sheet has no page yet: 404.
+  if (stigen && (p === STIGEN_BASE || p.startsWith(`${STIGEN_BASE}/`))) {
+    const m = stigen.page(p);
+    if (!m) return { status: 404, noindex: true };
+    if (m.status === 301) return { status: 301, location: m.location };
+    const subject = m.subject || m.sheet?.subject;
+    const grade = m.kind === 'grade' ? { namn: m.ak_namn, path: m.path } : m.grade || m.sheet?.grade;
+    const unit = m.kind === 'unit' ? { titel: m.unit.titel, path: m.path } : m.sheet?.unit;
+    const crumbs = [['Stigen', STIGEN_BASE], ...(subject ? [[subject.namn, subject.path]] : []), ...(grade ? [[grade.namn, grade.path]] : []),
+      ...(unit ? [[unit.titel, unit.path]] : []), ...(m.kind === 'sheet' ? [[m.sheet.titel, m.path]] : []), ...(m.kind === 'coverage' ? [[m.h1, m.path]] : [])];
+    const s = m.sheet;
+    return {
+      status: m.status, title: fullTitle(m.title), description: m.description, body: stigenHtml(m),
+      ...(m.noindex ? { noindex: true } : { canonical: canonical(m.path) }),
+      jsonLd: m.noindex ? [] : [
+        { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: crumbs.map(([name, path], i) => ({ '@type': 'ListItem', position: i + 1, name, item: canonical(path) })) },
+        ...(m.kind === 'sheet' ? [{
+          '@context': 'https://schema.org', '@type': 'LearningResource', name: s.titel, description: m.description, url: canonical(m.path), inLanguage: 'sv-SE',
+          isAccessibleForFree: true, learningResourceType: s.typ_namn, about: s.subject.namn, educationalLevel: s.ak_namn, version: String(s.version),
+          creativeWorkStatus: s.status_namn, teaches: s.mal.map((g) => g.text), isPartOf: { '@type': 'Course', name: s.unit.titel, url: canonical(s.unit.path) },
+          educationalAlignment: s.laroplan.filter((x) => x.text).map((x) => ({ '@type': 'AlignmentObject', alignmentType: 'teaches', educationalFramework: x.label, targetName: x.area, targetDescription: x.text })),
+        }] : []),
+      ],
     };
   }
   if (p === '/for-skolor') {

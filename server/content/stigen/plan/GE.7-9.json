@@ -1,0 +1,461 @@
+{
+  "amne": "GE",
+  "namn": "Geografi",
+  "laroplan": "LGR22",
+  "ide": "Åk 7 lägger grunden i naturgeografi: jordens inre och yttre krafter, kartan som verktyg och klimatets mönster. Åk 8 handlar om människorna: var vi bor, varför vi flyttar och vilka platser som är sårbara. Åk 9 knyter ihop natur och samhälle i de stora hållbarhetsfrågorna – klimatförändringar, resurser, handel och levnadsvillkor – med analys ur ekologiskt, socialt och ekonomiskt perspektiv. Kartan, statistiken och namngeografin övas i varje arbetsområde.",
+  "arskurser": [
+    {
+      "ak": "7",
+      "oversikt": "Året ger förklaringarna bakom landskap och klimat: plattor, vulkaner, erosion, kartans språk och varför det är varmt på ett ställe och kallt på ett annat. Eleven lär sig fråga \"varför just där?\" och svara med en modell.",
+      "milstolpar": [
+        "Efter åk 7 kan eleven förklara hur plattrörelser, vittring, erosion och inlandsisen formar landskapet, med exempel från Sverige och världen.",
+        "Efter åk 7 kan eleven läsa kartor i olika skalor, jämföra projektioner och förklara vad ett GIS är.",
+        "Efter åk 7 kan eleven skilja på väder och klimat och resonera om varför olika platser har olika klimat.",
+        "Efter åk 7 kan eleven visa världsdelar, hav, stora bergskedjor, plattgränser och klimatzoner på en världskarta."
+      ],
+      "enheter": [
+        {
+          "id": "GE-7-01",
+          "titel": "Jorden lever: plattor, vulkaner och jordbävningar",
+          "termin": "ht",
+          "veckor": 3,
+          "laroplan": [
+            "GE.7-9.1.1",
+            "GE.7-9.1.5"
+          ],
+          "forkunskaper": [],
+          "mal": [
+            { "id": "GE-7-01.1", "text": "Jag kan beskriva jordens uppbyggnad och förklara varför jordskorpans plattor rör sig." },
+            { "id": "GE-7-01.2", "text": "Jag kan förklara vad som händer vid olika plattgränser och visa exempel på kartan." },
+            { "id": "GE-7-01.3", "text": "Jag kan förklara hur jordbävningar, tsunamier, vulkaner och bergskedjor uppstår." },
+            { "id": "GE-7-01.4", "text": "Jag kan förklara hur vittring, erosion och inlandsisen har format landskapet." }
+          ],
+          "missuppfattningar": [
+            "Manteln är ett hav av flytande lava som plattorna flyter på.",
+            "Jordbävningar och vulkaner finns utspridda slumpvis över jorden.",
+            "Vittring och erosion är samma sak.",
+            "Berg och kuster har alltid sett ut som i dag."
+          ],
+          "blad": [
+            { "id": "GE-7-01-01", "typ": "teori", "titel": "Jordens inre – varför rör sig plattorna?", "mal": ["GE-7-01.1"], "status": "utkast" },
+            { "id": "GE-7-01-02", "typ": "ovning", "titel": "Jordens skal och plattor", "mal": ["GE-7-01.1"], "status": "utkast" },
+            { "id": "GE-7-01-03", "typ": "teori", "titel": "Tre sorters plattgränser", "mal": ["GE-7-01.2"], "status": "utkast" },
+            { "id": "GE-7-01-04", "typ": "ovning", "titel": "Plattgränser på kartan", "mal": ["GE-7-01.2"], "status": "utkast" },
+            { "id": "GE-7-01-05", "typ": "teori", "titel": "Jordbävningar och tsunamier", "mal": ["GE-7-01.3"], "status": "utkast" },
+            { "id": "GE-7-01-06", "typ": "teori", "titel": "Vulkaner och bergskedjor", "mal": ["GE-7-01.3"], "status": "utkast" },
+            { "id": "GE-7-01-07", "typ": "ovning", "titel": "När jorden skakar och sprutar", "mal": ["GE-7-01.3"], "status": "utkast" },
+            { "id": "GE-7-01-08", "typ": "teori", "titel": "Vittring och erosion – krafterna utifrån", "mal": ["GE-7-01.4"], "status": "utkast" },
+            { "id": "GE-7-01-09", "typ": "teori", "titel": "Isen som formade Sverige", "mal": ["GE-7-01.4"], "status": "utkast" },
+            { "id": "GE-7-01-10", "typ": "ovning", "titel": "Spår i landskapet", "mal": ["GE-7-01.4"], "status": "utkast" },
+            { "id": "GE-7-01-11", "typ": "laboration", "titel": "Vatten som gräver – erosion i liten skala", "mal": ["GE-7-01.4"], "status": "utkast" },
+            { "id": "GE-7-01-12", "typ": "skriv", "titel": "Förklara ett landskap: orsak och konsekvens", "mal": ["GE-7-01.2", "GE-7-01.3", "GE-7-01.4"], "status": "utkast" },
+            { "id": "GE-7-01-13", "typ": "sammanfattning", "titel": "Sammanfattning: jordens krafter", "mal": ["GE-7-01.1", "GE-7-01.2", "GE-7-01.3", "GE-7-01.4"], "status": "utkast" },
+            { "id": "GE-7-01-14", "typ": "diagnos", "titel": "Diagnos: jordens krafter", "mal": ["GE-7-01.1", "GE-7-01.2", "GE-7-01.3", "GE-7-01.4"], "status": "utkast" },
+            { "id": "GE-7-01-15", "typ": "repetition", "titel": "En gång till: plattor, skalv och erosion", "mal": ["GE-7-01.1", "GE-7-01.2", "GE-7-01.3", "GE-7-01.4"], "status": "utkast" },
+            { "id": "GE-7-01-16", "typ": "utmaning", "titel": "Mysteriet med ön som steg ur havet", "mal": ["GE-7-01.1", "GE-7-01.2", "GE-7-01.3", "GE-7-01.4"], "status": "utkast" }
+          ]
+        },
+        {
+          "id": "GE-7-02",
+          "titel": "Kartan, projektionerna och GIS",
+          "termin": "ht",
+          "veckor": 2,
+          "laroplan": [
+            "GE.7-9.3.1",
+            "GE.7-9.3.2",
+            "GE.7-9.1.5"
+          ],
+          "forkunskaper": [],
+          "mal": [
+            { "id": "GE-7-02.1", "text": "Jag kan använda skala, gradnät och teckenförklaring för att läsa av läge, avstånd och höjd på en karta." },
+            { "id": "GE-7-02.2", "text": "Jag kan förklara varför alla världskartor är förvrängda och jämföra några projektioner." },
+            { "id": "GE-7-02.3", "text": "Jag kan förklara vad GIS är, hur kartlager fungerar och ge exempel på hur GIS används i samhället." },
+            { "id": "GE-7-02.4", "text": "Jag kan välja rätt sorts karta för en geografisk fråga och dra slutsatser av tematiska kartor." }
+          ],
+          "missuppfattningar": [
+            "Grönland är lika stort som Afrika.",
+            "Kartan visar världen precis som den är, och norr är alltid uppåt.",
+            "Stor skala betyder att kartan visar ett stort område.",
+            "GIS är samma sak som GPS."
+          ],
+          "blad": [
+            { "id": "GE-7-02-01", "typ": "teori", "titel": "Kartans språk: skala, gradnät och tecken", "mal": ["GE-7-02.1"], "status": "utkast" },
+            { "id": "GE-7-02-02", "typ": "ovning", "titel": "Läge, avstånd och höjd", "mal": ["GE-7-02.1"], "status": "utkast" },
+            { "id": "GE-7-02-03", "typ": "teori", "titel": "Varför ljuger alla världskartor?", "mal": ["GE-7-02.2"], "status": "utkast" },
+            { "id": "GE-7-02-04", "typ": "laboration", "titel": "Skala apelsinen – gör din egen projektion", "mal": ["GE-7-02.2"], "status": "utkast" },
+            { "id": "GE-7-02-05", "typ": "ovning", "titel": "Jämför projektioner", "mal": ["GE-7-02.2"], "status": "utkast" },
+            { "id": "GE-7-02-06", "typ": "teori", "titel": "GIS – kartor i lager", "mal": ["GE-7-02.3"], "status": "utkast" },
+            { "id": "GE-7-02-07", "typ": "ovning", "titel": "Lager på lager", "mal": ["GE-7-02.3"], "status": "utkast" },
+            { "id": "GE-7-02-08", "typ": "teori", "titel": "Tematiska kartor: mönster som syns", "mal": ["GE-7-02.4"], "status": "utkast" },
+            { "id": "GE-7-02-09", "typ": "ovning", "titel": "Vilken karta svarar på frågan?", "mal": ["GE-7-02.4"], "status": "utkast" },
+            { "id": "GE-7-02-10", "typ": "skriv", "titel": "Var ska den nya skolan ligga? En GIS-analys på papper", "mal": ["GE-7-02.3", "GE-7-02.4"], "status": "utkast" },
+            { "id": "GE-7-02-11", "typ": "sammanfattning", "titel": "Sammanfattning: kartan och GIS", "mal": ["GE-7-02.1", "GE-7-02.2", "GE-7-02.3", "GE-7-02.4"], "status": "utkast" },
+            { "id": "GE-7-02-12", "typ": "diagnos", "titel": "Diagnos: kartan och GIS", "mal": ["GE-7-02.1", "GE-7-02.2", "GE-7-02.3", "GE-7-02.4"], "status": "utkast" },
+            { "id": "GE-7-02-13", "typ": "repetition", "titel": "En gång till: skala, gradnät och lager", "mal": ["GE-7-02.1", "GE-7-02.2", "GE-7-02.3", "GE-7-02.4"], "status": "utkast" },
+            { "id": "GE-7-02-14", "typ": "utmaning", "titel": "Kartdetektiven", "mal": ["GE-7-02.1", "GE-7-02.2", "GE-7-02.3", "GE-7-02.4"], "status": "utkast" }
+          ]
+        },
+        {
+          "id": "GE-7-03",
+          "titel": "Väder och klimat: varför är det varmt där och kallt här?",
+          "termin": "vt",
+          "veckor": 3,
+          "laroplan": [
+            "GE.7-9.2.1",
+            "GE.7-9.1.5",
+            "GE.7-9.3.2"
+          ],
+          "forkunskaper": [],
+          "mal": [
+            { "id": "GE-7-03.1", "text": "Jag kan förklara skillnaden mellan väder och klimat och läsa ett klimatdiagram." },
+            { "id": "GE-7-03.2", "text": "Jag kan förklara hur solinstrålning, vindar, havsströmmar, höjd och avstånd till hav påverkar klimatet." },
+            { "id": "GE-7-03.3", "text": "Jag kan beskriva jordens klimatzoner och deras växtlighet och visa dem på kartan." },
+            { "id": "GE-7-03.4", "text": "Jag kan förklara den naturliga växthuseffekten och varför livet behöver den." }
+          ],
+          "missuppfattningar": [
+            "Det är sommar när jorden är närmast solen.",
+            "En kall vinter visar att klimatet inte blir varmare – väder och klimat är samma sak.",
+            "Växthuseffekten är något skadligt som människan har skapat.",
+            "Vid kusten är det alltid varmare än i inlandet."
+          ],
+          "blad": [
+            { "id": "GE-7-03-01", "typ": "teori", "titel": "Väder eller klimat?", "mal": ["GE-7-03.1"], "status": "utkast" },
+            { "id": "GE-7-03-02", "typ": "ovning", "titel": "Läs ett klimatdiagram", "mal": ["GE-7-03.1"], "status": "utkast" },
+            { "id": "GE-7-03-03", "typ": "laboration", "titel": "Mät vädret i en vecka", "mal": ["GE-7-03.1"], "status": "utkast" },
+            { "id": "GE-7-03-04", "typ": "teori", "titel": "Solen värmer ojämnt: breddgrad och årstider", "mal": ["GE-7-03.2"], "status": "utkast" },
+            { "id": "GE-7-03-05", "typ": "teori", "titel": "Vindar och havsströmmar flyttar värmen", "mal": ["GE-7-03.2"], "status": "utkast" },
+            { "id": "GE-7-03-06", "typ": "teori", "titel": "Hav, höjd och berg ändrar klimatet", "mal": ["GE-7-03.2"], "status": "utkast" },
+            { "id": "GE-7-03-07", "typ": "ovning", "titel": "Varför har platsen det klimatet?", "mal": ["GE-7-03.2"], "status": "utkast" },
+            { "id": "GE-7-03-08", "typ": "teori", "titel": "Klimatzoner och växtlighet", "mal": ["GE-7-03.3"], "status": "utkast" },
+            { "id": "GE-7-03-09", "typ": "ovning", "titel": "Klimatzonerna på kartan", "mal": ["GE-7-03.3"], "status": "utkast" },
+            { "id": "GE-7-03-10", "typ": "teori", "titel": "Den naturliga växthuseffekten", "mal": ["GE-7-03.4"], "status": "utkast" },
+            { "id": "GE-7-03-11", "typ": "ovning", "titel": "Växthuseffekten steg för steg", "mal": ["GE-7-03.4"], "status": "utkast" },
+            { "id": "GE-7-03-12", "typ": "skriv", "titel": "Två städer på samma breddgrad – olika klimat", "mal": ["GE-7-03.2", "GE-7-03.3"], "status": "utkast" },
+            { "id": "GE-7-03-13", "typ": "sammanfattning", "titel": "Sammanfattning: väder och klimat", "mal": ["GE-7-03.1", "GE-7-03.2", "GE-7-03.3", "GE-7-03.4"], "status": "utkast" },
+            { "id": "GE-7-03-14", "typ": "diagnos", "titel": "Diagnos: väder och klimat", "mal": ["GE-7-03.1", "GE-7-03.2", "GE-7-03.3", "GE-7-03.4"], "status": "utkast" },
+            { "id": "GE-7-03-15", "typ": "repetition", "titel": "En gång till: klimatets fem faktorer", "mal": ["GE-7-03.1", "GE-7-03.2", "GE-7-03.3", "GE-7-03.4"], "status": "utkast" },
+            { "id": "GE-7-03-16", "typ": "utmaning", "titel": "Klimatgåtan: vilken stad är vilken?", "mal": ["GE-7-03.1", "GE-7-03.2", "GE-7-03.3", "GE-7-03.4"], "status": "utkast" }
+          ]
+        }
+      ]
+    },
+    {
+      "ak": "8",
+      "oversikt": "Året handlar om människan på jorden: var vi bor, hur befolkningar växer och åldras, varför människor flyttar och varför samma naturhändelse blir en katastrof på en plats men inte på en annan.",
+      "milstolpar": [
+        "Efter åk 8 kan eleven beskriva jordens befolkningsfördelning och förklara befolkningsförändringar med födelsetal, dödstal, flyttningar och den demografiska transitionen.",
+        "Efter åk 8 kan eleven förklara orsaker till och konsekvenser av migration och urbanisering med exempel från olika delar av världen.",
+        "Efter åk 8 kan eleven förklara varför vissa platser är sårbara och hur samhällsplanering kan minska eller öka riskerna.",
+        "Efter åk 8 kan eleven läsa befolkningspyramider, tematiska kartor och statistik och dra egna slutsatser av dem."
+      ],
+      "enheter": [
+        {
+          "id": "GE-8-01",
+          "titel": "Jordens befolkning: var bor vi och hur många blir vi?",
+          "termin": "ht",
+          "veckor": 3,
+          "laroplan": [
+            "GE.7-9.1.4",
+            "GE.7-9.2.3",
+            "GE.7-9.1.5"
+          ],
+          "forkunskaper": [
+            "GE-7-02"
+          ],
+          "mal": [
+            { "id": "GE-8-01.1", "text": "Jag kan beskriva var på jorden människor bor tätt och glest och förklara varför." },
+            { "id": "GE-8-01.2", "text": "Jag kan förklara hur födelsetal, dödstal och flyttningar ändrar en befolkning och läsa en befolkningspyramid." },
+            { "id": "GE-8-01.3", "text": "Jag kan använda den demografiska transitionen för att förklara varför befolkningen växer olika snabbt i olika länder." },
+            { "id": "GE-8-01.4", "text": "Jag kan resonera om samband mellan befolkningsutveckling och utbildning, jämställdhet, hälsa och levnadsstandard." }
+          ],
+          "missuppfattningar": [
+            "Jordens befolkning växer allt snabbare och utan slut.",
+            "I fattiga länder föds många barn för att människor inte vet bättre.",
+            "Folkmängd och befolkningstäthet är samma sak.",
+            "En åldrande befolkning beror bara på att människor lever längre."
+          ],
+          "blad": [
+            { "id": "GE-8-01-01", "typ": "teori", "titel": "Åtta miljarder – var bor alla?", "mal": ["GE-8-01.1"], "status": "utkast" },
+            { "id": "GE-8-01-02", "typ": "ovning", "titel": "Tätt och glest på kartan", "mal": ["GE-8-01.1"], "status": "utkast" },
+            { "id": "GE-8-01-03", "typ": "teori", "titel": "Födda, döda och flyttade", "mal": ["GE-8-01.2"], "status": "utkast" },
+            { "id": "GE-8-01-04", "typ": "teori", "titel": "Befolkningspyramiden berättar", "mal": ["GE-8-01.2"], "status": "utkast" },
+            { "id": "GE-8-01-05", "typ": "ovning", "titel": "Läs tre pyramider", "mal": ["GE-8-01.2"], "status": "utkast" },
+            { "id": "GE-8-01-06", "typ": "teori", "titel": "Den demografiska transitionen", "mal": ["GE-8-01.3"], "status": "utkast" },
+            { "id": "GE-8-01-07", "typ": "ovning", "titel": "Var i modellen är landet?", "mal": ["GE-8-01.3"], "status": "utkast" },
+            { "id": "GE-8-01-08", "typ": "las", "titel": "Sverige från 1750 till i dag: från nödår till åldrande befolkning", "mal": ["GE-8-01.2", "GE-8-01.3"], "status": "utkast" },
+            { "id": "GE-8-01-09", "typ": "teori", "titel": "Varför föds färre barn?", "mal": ["GE-8-01.4"], "status": "utkast" },
+            { "id": "GE-8-01-10", "typ": "ovning", "titel": "Samband i statistiken", "mal": ["GE-8-01.4"], "status": "utkast" },
+            { "id": "GE-8-01-11", "typ": "skriv", "titel": "Analysera ett lands befolkning", "mal": ["GE-8-01.3", "GE-8-01.4"], "status": "utkast" },
+            { "id": "GE-8-01-12", "typ": "sammanfattning", "titel": "Sammanfattning: befolkning", "mal": ["GE-8-01.1", "GE-8-01.2", "GE-8-01.3", "GE-8-01.4"], "status": "utkast" },
+            { "id": "GE-8-01-13", "typ": "diagnos", "titel": "Diagnos: befolkning", "mal": ["GE-8-01.1", "GE-8-01.2", "GE-8-01.3", "GE-8-01.4"], "status": "utkast" },
+            { "id": "GE-8-01-14", "typ": "repetition", "titel": "En gång till: pyramider och transition", "mal": ["GE-8-01.1", "GE-8-01.2", "GE-8-01.3", "GE-8-01.4"], "status": "utkast" },
+            { "id": "GE-8-01-15", "typ": "utmaning", "titel": "År 2100: hur många blir vi?", "mal": ["GE-8-01.1", "GE-8-01.2", "GE-8-01.3", "GE-8-01.4"], "status": "utkast" }
+          ]
+        },
+        {
+          "id": "GE-8-02",
+          "titel": "Migration och urbanisering: människor i rörelse",
+          "termin": "ht",
+          "veckor": 2,
+          "laroplan": [
+            "GE.7-9.1.4",
+            "GE.7-9.1.5",
+            "GE.7-9.3.2"
+          ],
+          "forkunskaper": [
+            "GE-8-01"
+          ],
+          "mal": [
+            { "id": "GE-8-02.1", "text": "Jag kan förklara varför människor flyttar med hjälp av push- och pullfaktorer och skilja på olika slags migration." },
+            { "id": "GE-8-02.2", "text": "Jag kan beskriva dagens stora migrationsmönster och deras konsekvenser för länder som människor lämnar och kommer till." },
+            { "id": "GE-8-02.3", "text": "Jag kan förklara vad urbanisering är, varför städer växer och vilka möjligheter och problem det ger." }
+          ],
+          "missuppfattningar": [
+            "De flesta som flyr tar sig till Europa.",
+            "Alla som flyttar till ett annat land är flyktingar.",
+            "Migration är något nytt.",
+            "Urbanisering betyder att det byggs fler städer."
+          ],
+          "blad": [
+            { "id": "GE-8-02-01", "typ": "teori", "titel": "Varför flyttar människor? Push och pull", "mal": ["GE-8-02.1"], "status": "utkast" },
+            { "id": "GE-8-02-02", "typ": "ovning", "titel": "Skäl att stanna, skäl att gå", "mal": ["GE-8-02.1"], "status": "utkast" },
+            { "id": "GE-8-02-03", "typ": "teori", "titel": "Världens migrationsmönster", "mal": ["GE-8-02.2"], "status": "utkast" },
+            { "id": "GE-8-02-04", "typ": "teori", "titel": "Landet man lämnar och landet man kommer till", "mal": ["GE-8-02.2"], "status": "utkast" },
+            { "id": "GE-8-02-05", "typ": "ovning", "titel": "Flöden på kartan", "mal": ["GE-8-02.2"], "status": "utkast" },
+            { "id": "GE-8-02-06", "typ": "teori", "titel": "Världen flyttar till staden", "mal": ["GE-8-02.3"], "status": "utkast" },
+            { "id": "GE-8-02-07", "typ": "teori", "titel": "Megastäder: möjligheter och problem", "mal": ["GE-8-02.3"], "status": "utkast" },
+            { "id": "GE-8-02-08", "typ": "ovning", "titel": "Stadens dragkraft", "mal": ["GE-8-02.3"], "status": "utkast" },
+            { "id": "GE-8-02-09", "typ": "skriv", "titel": "Flytta eller stanna? Ett resonemang i flera led", "mal": ["GE-8-02.1", "GE-8-02.2", "GE-8-02.3"], "status": "utkast" },
+            { "id": "GE-8-02-10", "typ": "sammanfattning", "titel": "Sammanfattning: migration och städer", "mal": ["GE-8-02.1", "GE-8-02.2", "GE-8-02.3"], "status": "utkast" },
+            { "id": "GE-8-02-11", "typ": "diagnos", "titel": "Diagnos: migration och städer", "mal": ["GE-8-02.1", "GE-8-02.2", "GE-8-02.3"], "status": "utkast" },
+            { "id": "GE-8-02-12", "typ": "repetition", "titel": "En gång till: push, pull och urbanisering", "mal": ["GE-8-02.1", "GE-8-02.2", "GE-8-02.3"], "status": "utkast" },
+            { "id": "GE-8-02-13", "typ": "utmaning", "titel": "Planera en stad för en miljon nya invånare", "mal": ["GE-8-02.1", "GE-8-02.2", "GE-8-02.3"], "status": "utkast" }
+          ]
+        },
+        {
+          "id": "GE-8-03",
+          "titel": "Sårbara platser: när naturen blir en katastrof",
+          "termin": "vt",
+          "veckor": 3,
+          "laroplan": [
+            "GE.7-9.1.2",
+            "GE.7-9.1.1",
+            "GE.7-9.3.2",
+            "GE.7-9.1.5"
+          ],
+          "forkunskaper": [
+            "GE-7-01",
+            "GE-7-03"
+          ],
+          "mal": [
+            { "id": "GE-8-03.1", "text": "Jag kan förklara skillnaden mellan naturhändelse, risk och katastrof och vad som gör en plats sårbar." },
+            { "id": "GE-8-03.2", "text": "Jag kan visa på kartan var översvämningar, torka, tropiska cykloner och jordbävningar ofta drabbar och förklara varför." },
+            { "id": "GE-8-03.3", "text": "Jag kan förklara varför samma naturhändelse får olika följder i olika samhällen." },
+            { "id": "GE-8-03.4", "text": "Jag kan ge exempel på hur samhällsplanering kan förebygga risker och hur människan själv kan öka dem." }
+          ],
+          "missuppfattningar": [
+            "En naturkatastrof beror bara på naturen.",
+            "Den starkaste jordbävningen dödar alltid flest.",
+            "Översvämningar beror bara på att det regnar mycket.",
+            "I Sverige finns inga sårbara platser."
+          ],
+          "blad": [
+            { "id": "GE-8-03-01", "typ": "teori", "titel": "När blir en naturhändelse en katastrof?", "mal": ["GE-8-03.1"], "status": "utkast" },
+            { "id": "GE-8-03-02", "typ": "ovning", "titel": "Fara, sårbarhet och risk", "mal": ["GE-8-03.1"], "status": "utkast" },
+            { "id": "GE-8-03-03", "typ": "teori", "titel": "Översvämningar: floder, kuster och skyfall", "mal": ["GE-8-03.2"], "status": "utkast" },
+            { "id": "GE-8-03-04", "typ": "teori", "titel": "Torka och ökenspridning", "mal": ["GE-8-03.2"], "status": "utkast" },
+            { "id": "GE-8-03-05", "typ": "teori", "titel": "Tropiska cykloner", "mal": ["GE-8-03.2"], "status": "utkast" },
+            { "id": "GE-8-03-06", "typ": "ovning", "titel": "Sårbara platser på världskartan", "mal": ["GE-8-03.2"], "status": "utkast" },
+            { "id": "GE-8-03-07", "typ": "teori", "titel": "Samma skalv, olika följder", "mal": ["GE-8-03.3"], "status": "utkast" },
+            { "id": "GE-8-03-08", "typ": "ovning", "titel": "Jämför två katastrofer", "mal": ["GE-8-03.3"], "status": "utkast" },
+            { "id": "GE-8-03-09", "typ": "teori", "titel": "Bygga klokt: planering som räddar liv", "mal": ["GE-8-03.4"], "status": "utkast" },
+            { "id": "GE-8-03-10", "typ": "teori", "titel": "Sårbart i Sverige: skred, skyfall och stigande hav", "mal": ["GE-8-03.4"], "status": "utkast" },
+            { "id": "GE-8-03-11", "typ": "ovning", "titel": "Planera en säkrare stad", "mal": ["GE-8-03.4"], "status": "utkast" },
+            { "id": "GE-8-03-12", "typ": "skriv", "titel": "Analysera en sårbar plats", "mal": ["GE-8-03.1", "GE-8-03.3", "GE-8-03.4"], "status": "utkast" },
+            { "id": "GE-8-03-13", "typ": "sammanfattning", "titel": "Sammanfattning: sårbara platser", "mal": ["GE-8-03.1", "GE-8-03.2", "GE-8-03.3", "GE-8-03.4"], "status": "utkast" },
+            { "id": "GE-8-03-14", "typ": "diagnos", "titel": "Diagnos: sårbara platser", "mal": ["GE-8-03.1", "GE-8-03.2", "GE-8-03.3", "GE-8-03.4"], "status": "utkast" },
+            { "id": "GE-8-03-15", "typ": "repetition", "titel": "En gång till: risk och sårbarhet", "mal": ["GE-8-03.1", "GE-8-03.2", "GE-8-03.3", "GE-8-03.4"], "status": "utkast" },
+            { "id": "GE-8-03-16", "typ": "utmaning", "titel": "Du är kommunens riskutredare", "mal": ["GE-8-03.1", "GE-8-03.2", "GE-8-03.3", "GE-8-03.4"], "status": "utkast" }
+          ]
+        }
+      ]
+    },
+    {
+      "ak": "9",
+      "oversikt": "Året samlar ämnet i de stora framtidsfrågorna: klimatförändringar, naturresurser, världshandel och levnadsvillkor. Eleven analyserar orsaker, konsekvenser och åtgärder ur ekologiskt, socialt och ekonomiskt perspektiv och gör en egen fältstudie.",
+      "milstolpar": [
+        "I slutet av åk 9 visar eleven kunskaper om geografiska förhållanden, mönster och processer och för resonemang om deras orsaker och om konsekvenser för människa, samhälle och natur (bedöms i slutet av åk 9).",
+        "Eleven visar kunskaper om miljö- och utvecklingsfrågor och resonerar om åtgärder för hållbar utveckling utifrån ekologiska, sociala och ekonomiska perspektiv (bedöms i slutet av åk 9).",
+        "Eleven använder geografins metoder och verktyg – kartor, statistik, enkla GIS och fältstudier – för att beskriva och analysera platser och regioner utifrån geografiska frågor (bedöms i slutet av åk 9).",
+        "Eleven visar kunskaper om namn och läge på platser och regioner som är relevanta för klimat, resurser, handel och befolkning (bedöms i slutet av åk 9).",
+        "Skrivuppgifterna visar stegen mellan enkla (E), utvecklade (C) och välutvecklade (A) resonemang med en checklista per nivå."
+      ],
+      "enheter": [
+        {
+          "id": "GE-9-01",
+          "titel": "Klimatförändringarna",
+          "termin": "ht",
+          "veckor": 3,
+          "laroplan": [
+            "GE.7-9.2.1",
+            "GE.7-9.2.4",
+            "GE.7-9.1.5"
+          ],
+          "forkunskaper": [
+            "GE-7-03"
+          ],
+          "mal": [
+            { "id": "GE-9-01.1", "text": "Jag kan förklara hur människans utsläpp förstärker växthuseffekten och beskriva kolets kretslopp." },
+            { "id": "GE-9-01.2", "text": "Jag kan beskriva hur forskare vet att klimatet ändras och skilja på mätning, prognos och åsikt." },
+            { "id": "GE-9-01.3", "text": "Jag kan resonera om klimatförändringarnas konsekvenser för människa, samhälle och natur i olika delar av världen." },
+            { "id": "GE-9-01.4", "text": "Jag kan jämföra åtgärder – att minska utsläppen och att anpassa samhället – ur ekologiskt, socialt och ekonomiskt perspektiv." }
+          ],
+          "missuppfattningar": [
+            "Ozonhålet orsakar den globala uppvärmningen.",
+            "Klimatet har alltid ändrats, alltså är dagens förändring naturlig.",
+            "Uppvärmningen blir lika stor överallt på jorden.",
+            "De som släpper ut mest drabbas hårdast."
+          ],
+          "blad": [
+            { "id": "GE-9-01-01", "typ": "teori", "titel": "Den förstärkta växthuseffekten", "mal": ["GE-9-01.1"], "status": "utkast" },
+            { "id": "GE-9-01-02", "typ": "teori", "titel": "Kolets kretslopp: var tar koldioxiden vägen?", "mal": ["GE-9-01.1"], "status": "utkast" },
+            { "id": "GE-9-01-03", "typ": "ovning", "titel": "Kolets vägar", "mal": ["GE-9-01.1"], "status": "utkast" },
+            { "id": "GE-9-01-04", "typ": "teori", "titel": "Hur vet vi? Mätningar, iskärnor och modeller", "mal": ["GE-9-01.2"], "status": "utkast" },
+            { "id": "GE-9-01-05", "typ": "ovning", "titel": "Mätning, prognos eller åsikt?", "mal": ["GE-9-01.2"], "status": "utkast" },
+            { "id": "GE-9-01-06", "typ": "teori", "titel": "Smältande is och stigande hav", "mal": ["GE-9-01.3"], "status": "utkast" },
+            { "id": "GE-9-01-07", "typ": "teori", "titel": "Torka, skyfall och skördar: olika följder i olika delar av världen", "mal": ["GE-9-01.3"], "status": "utkast" },
+            { "id": "GE-9-01-08", "typ": "teori", "titel": "Klimat och rättvisa: vem släpper ut och vem drabbas?", "mal": ["GE-9-01.3"], "status": "utkast" },
+            { "id": "GE-9-01-09", "typ": "ovning", "titel": "Konsekvenser i flera led", "mal": ["GE-9-01.3"], "status": "utkast" },
+            { "id": "GE-9-01-10", "typ": "teori", "titel": "Två vägar: minska utsläppen och anpassa samhället", "mal": ["GE-9-01.4"], "status": "utkast" },
+            { "id": "GE-9-01-11", "typ": "ovning", "titel": "Åtgärder ur tre perspektiv", "mal": ["GE-9-01.4"], "status": "utkast" },
+            { "id": "GE-9-01-12", "typ": "ovning", "titel": "Debattkort: vem ska göra vad?", "mal": ["GE-9-01.4"], "status": "utkast" },
+            { "id": "GE-9-01-13", "typ": "skriv", "titel": "Analysera en klimatåtgärd på E-, C- och A-nivå", "mal": ["GE-9-01.3", "GE-9-01.4"], "status": "utkast" },
+            { "id": "GE-9-01-14", "typ": "sammanfattning", "titel": "Sammanfattning: klimatförändringar", "mal": ["GE-9-01.1", "GE-9-01.2", "GE-9-01.3", "GE-9-01.4"], "status": "utkast" },
+            { "id": "GE-9-01-15", "typ": "diagnos", "titel": "Diagnos: klimatförändringar", "mal": ["GE-9-01.1", "GE-9-01.2", "GE-9-01.3", "GE-9-01.4"], "status": "utkast" },
+            { "id": "GE-9-01-16", "typ": "repetition", "titel": "En gång till: växthuseffekt och kretslopp", "mal": ["GE-9-01.1", "GE-9-01.2", "GE-9-01.3", "GE-9-01.4"], "status": "utkast" },
+            { "id": "GE-9-01-17", "typ": "utmaning", "titel": "Klimatförhandlingen", "mal": ["GE-9-01.1", "GE-9-01.2", "GE-9-01.3", "GE-9-01.4"], "status": "utkast" }
+          ]
+        },
+        {
+          "id": "GE-9-02",
+          "titel": "Naturresurser: vatten, energi, mark och metaller",
+          "termin": "ht",
+          "veckor": 2,
+          "laroplan": [
+            "GE.7-9.2.2",
+            "GE.7-9.2.4",
+            "GE.7-9.1.5"
+          ],
+          "forkunskaper": [],
+          "mal": [
+            { "id": "GE-9-02.1", "text": "Jag kan skilja på förnybara och icke-förnybara resurser och förklara vad hållbar användning innebär." },
+            { "id": "GE-9-02.2", "text": "Jag kan beskriva tillgång till och användning av vatten, energi, mark och metaller i olika delar av världen." },
+            { "id": "GE-9-02.3", "text": "Jag kan analysera en intressekonflikt kring en naturresurs ur olika aktörers perspektiv." }
+          ],
+          "missuppfattningar": [
+            "Förnybara resurser kan aldrig ta slut.",
+            "Vattenbrist beror bara på att det regnar för lite.",
+            "El är en energikälla.",
+            "En gruva eller en vindkraftspark är antingen bra eller dålig – för alla."
+          ],
+          "blad": [
+            { "id": "GE-9-02-01", "typ": "teori", "titel": "Förnybart, icke-förnybart och det som kan ta slut ändå", "mal": ["GE-9-02.1"], "status": "utkast" },
+            { "id": "GE-9-02-02", "typ": "ovning", "titel": "Sortera resurserna", "mal": ["GE-9-02.1"], "status": "utkast" },
+            { "id": "GE-9-02-03", "typ": "teori", "titel": "Vatten – ojämnt fördelat", "mal": ["GE-9-02.2"], "status": "utkast" },
+            { "id": "GE-9-02-04", "typ": "teori", "titel": "Energi: från kol och olja till sol och vind", "mal": ["GE-9-02.2"], "status": "utkast" },
+            { "id": "GE-9-02-05", "typ": "teori", "titel": "Mark, skog och mat", "mal": ["GE-9-02.2"], "status": "utkast" },
+            { "id": "GE-9-02-06", "typ": "teori", "titel": "Metaller för mobilen och elbilen", "mal": ["GE-9-02.2"], "status": "utkast" },
+            { "id": "GE-9-02-07", "typ": "ovning", "titel": "Resurser på kartan", "mal": ["GE-9-02.2"], "status": "utkast" },
+            { "id": "GE-9-02-08", "typ": "teori", "titel": "Vem ska få använda marken? Intressekonflikter", "mal": ["GE-9-02.3"], "status": "utkast" },
+            { "id": "GE-9-02-09", "typ": "ovning", "titel": "Rollkort: gruvan vid sjön", "mal": ["GE-9-02.3"], "status": "utkast" },
+            { "id": "GE-9-02-10", "typ": "skriv", "titel": "Analysera en intressekonflikt på E-, C- och A-nivå", "mal": ["GE-9-02.1", "GE-9-02.3"], "status": "utkast" },
+            { "id": "GE-9-02-11", "typ": "sammanfattning", "titel": "Sammanfattning: naturresurser", "mal": ["GE-9-02.1", "GE-9-02.2", "GE-9-02.3"], "status": "utkast" },
+            { "id": "GE-9-02-12", "typ": "diagnos", "titel": "Diagnos: naturresurser", "mal": ["GE-9-02.1", "GE-9-02.2", "GE-9-02.3"], "status": "utkast" },
+            { "id": "GE-9-02-13", "typ": "repetition", "titel": "En gång till: resurser och konflikter", "mal": ["GE-9-02.1", "GE-9-02.2", "GE-9-02.3"], "status": "utkast" },
+            { "id": "GE-9-02-14", "typ": "utmaning", "titel": "Älven, kraftverket och laxen", "mal": ["GE-9-02.1", "GE-9-02.2", "GE-9-02.3"], "status": "utkast" }
+          ]
+        },
+        {
+          "id": "GE-9-03",
+          "titel": "Världshandel och levnadsvillkor",
+          "termin": "vt",
+          "veckor": 2,
+          "laroplan": [
+            "GE.7-9.1.3",
+            "GE.7-9.2.3",
+            "GE.7-9.1.5"
+          ],
+          "forkunskaper": [
+            "GE-8-01"
+          ],
+          "mal": [
+            { "id": "GE-9-03.1", "text": "Jag kan beskriva hur en vara produceras i flera länder och förklara varför produktionen ligger där den gör." },
+            { "id": "GE-9-03.2", "text": "Jag kan förklara mönster i världshandeln och vad som flödar mellan olika delar av världen." },
+            { "id": "GE-9-03.3", "text": "Jag kan använda mått som BNP per invånare och HDI för att jämföra levnadsstandard och säga vad måtten missar." },
+            { "id": "GE-9-03.4", "text": "Jag kan resonera om samband mellan levnadsstandard och utbildning, jämställdhet, demografi och naturresurser." }
+          ],
+          "missuppfattningar": [
+            "Världen består av rika länder och fattiga länder – inget däremellan.",
+            "Ett land med mycket naturresurser blir automatiskt rikt.",
+            "BNP visar hur människorna i ett land har det.",
+            "I handel finns alltid en vinnare och en förlorare."
+          ],
+          "blad": [
+            { "id": "GE-9-03-01", "typ": "teori", "titel": "En tröjas resa runt jorden", "mal": ["GE-9-03.1"], "status": "utkast" },
+            { "id": "GE-9-03-02", "typ": "ovning", "titel": "Följ varan", "mal": ["GE-9-03.1"], "status": "utkast" },
+            { "id": "GE-9-03-03", "typ": "teori", "titel": "Världshandelns mönster: varor, tjänster och containrar", "mal": ["GE-9-03.2"], "status": "utkast" },
+            { "id": "GE-9-03-04", "typ": "ovning", "titel": "Vem handlar med vem?", "mal": ["GE-9-03.2"], "status": "utkast" },
+            { "id": "GE-9-03-05", "typ": "teori", "titel": "Hur mäter man hur människor har det? BNP och HDI", "mal": ["GE-9-03.3"], "status": "utkast" },
+            { "id": "GE-9-03-06", "typ": "ovning", "titel": "Jämför länder med statistik", "mal": ["GE-9-03.3"], "status": "utkast" },
+            { "id": "GE-9-03-07", "typ": "teori", "titel": "Fyra inkomstnivåer – en värld som förändras", "mal": ["GE-9-03.3", "GE-9-03.4"], "status": "utkast" },
+            { "id": "GE-9-03-08", "typ": "teori", "titel": "Varför är vissa länder rika och andra fattiga?", "mal": ["GE-9-03.4"], "status": "utkast" },
+            { "id": "GE-9-03-09", "typ": "ovning", "titel": "Samband: utbildning, jämställdhet och resurser", "mal": ["GE-9-03.4"], "status": "utkast" },
+            { "id": "GE-9-03-10", "typ": "skriv", "titel": "Jämför levnadsvillkor i två länder på E-, C- och A-nivå", "mal": ["GE-9-03.3", "GE-9-03.4"], "status": "utkast" },
+            { "id": "GE-9-03-11", "typ": "sammanfattning", "titel": "Sammanfattning: handel och levnadsvillkor", "mal": ["GE-9-03.1", "GE-9-03.2", "GE-9-03.3", "GE-9-03.4"], "status": "utkast" },
+            { "id": "GE-9-03-12", "typ": "diagnos", "titel": "Diagnos: handel och levnadsvillkor", "mal": ["GE-9-03.1", "GE-9-03.2", "GE-9-03.3", "GE-9-03.4"], "status": "utkast" },
+            { "id": "GE-9-03-13", "typ": "repetition", "titel": "En gång till: handel och mått på välstånd", "mal": ["GE-9-03.1", "GE-9-03.2", "GE-9-03.3", "GE-9-03.4"], "status": "utkast" },
+            { "id": "GE-9-03-14", "typ": "utmaning", "titel": "Resursrik men fattig – hur går det ihop?", "mal": ["GE-9-03.1", "GE-9-03.2", "GE-9-03.3", "GE-9-03.4"], "status": "utkast" }
+          ]
+        },
+        {
+          "id": "GE-9-04",
+          "titel": "Hållbar utveckling – från plats till planet",
+          "termin": "vt",
+          "veckor": 1,
+          "laroplan": [
+            "GE.7-9.2.4",
+            "GE.7-9.3.2",
+            "GE.7-9.3.1"
+          ],
+          "forkunskaper": [
+            "GE-9-01",
+            "GE-9-02",
+            "GE-9-03"
+          ],
+          "mal": [
+            { "id": "GE-9-04.1", "text": "Jag kan förklara hållbar utveckling med de tre perspektiven ekologiskt, socialt och ekonomiskt." },
+            { "id": "GE-9-04.2", "text": "Jag kan ge exempel på arbete för hållbar utveckling lokalt, regionalt och globalt." },
+            { "id": "GE-9-04.3", "text": "Jag kan göra en enkel fältstudie och redovisa en geografisk analys av en plats med karta, data och slutsats." }
+          ],
+          "missuppfattningar": [
+            "Hållbar utveckling handlar bara om miljö.",
+            "Det som är bra för miljön är alltid dåligt för ekonomin.",
+            "Globala mål angår bara regeringar."
+          ],
+          "blad": [
+            { "id": "GE-9-04-01", "typ": "teori", "titel": "Tre perspektiv på hållbar utveckling", "mal": ["GE-9-04.1"], "status": "utkast" },
+            { "id": "GE-9-04-02", "typ": "ovning", "titel": "Sortera i tre perspektiv", "mal": ["GE-9-04.1"], "status": "utkast" },
+            { "id": "GE-9-04-03", "typ": "teori", "titel": "Från kommunen till FN: vem gör vad?", "mal": ["GE-9-04.2"], "status": "utkast" },
+            { "id": "GE-9-04-04", "typ": "ovning", "titel": "Globala mål i vardagen", "mal": ["GE-9-04.2"], "status": "utkast" },
+            { "id": "GE-9-04-05", "typ": "laboration", "titel": "Fältstudie: hur hållbar är din närmiljö?", "mal": ["GE-9-04.3"], "status": "utkast" },
+            { "id": "GE-9-04-06", "typ": "skriv", "titel": "Slutuppgift åk 9: en geografisk analys av en plats", "mal": ["GE-9-04.1", "GE-9-04.2", "GE-9-04.3"], "status": "utkast" },
+            { "id": "GE-9-04-07", "typ": "sammanfattning", "titel": "Sammanfattning: hållbar utveckling", "mal": ["GE-9-04.1", "GE-9-04.2", "GE-9-04.3"], "status": "utkast" },
+            { "id": "GE-9-04-08", "typ": "diagnos", "titel": "Diagnos: hållbar utveckling", "mal": ["GE-9-04.1", "GE-9-04.2", "GE-9-04.3"], "status": "utkast" },
+            { "id": "GE-9-04-09", "typ": "repetition", "titel": "En gång till: tre perspektiv, tre nivåer", "mal": ["GE-9-04.1", "GE-9-04.2", "GE-9-04.3"], "status": "utkast" },
+            { "id": "GE-9-04-10", "typ": "utmaning", "titel": "Framtidsstaden 2050", "mal": ["GE-9-04.1", "GE-9-04.2", "GE-9-04.3"], "status": "utkast" }
+          ]
+        }
+      ]
+    }
+  ]
+}

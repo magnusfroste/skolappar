@@ -12,6 +12,7 @@
     "start": "node server/index.mjs",
     "test": "node --test",
     "lint": "eslint .",
+    "sweep:stigen": "node scripts/stigen-sweep.mjs",
     "bladverket:sweep": "node scripts/bladverket-sweep.mjs",
     "preview": "vite preview"
   },
