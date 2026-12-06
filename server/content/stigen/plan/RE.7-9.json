@@ -360,21 +360,21 @@
             "Medierna visar religion som den är."
           ],
           "blad": [
-            { "id": "RE-9-02-01", "typ": "teori", "titel": "Bilden av religion i medierna", "mal": ["RE-9-02.1"], "status": "planerad" },
-            { "id": "RE-9-02-02", "typ": "ovning", "titel": "Granska rubrikerna", "mal": ["RE-9-02.1"], "status": "planerad" },
-            { "id": "RE-9-02-03", "typ": "teori", "titel": "Religionsfrihet: rätten att tro och rätten att slippa", "mal": ["RE-9-02.2"], "status": "planerad" },
-            { "id": "RE-9-02-04", "typ": "ovning", "titel": "Var går gränsen? Fem fall", "mal": ["RE-9-02.2"], "status": "planerad" },
-            { "id": "RE-9-02-05", "typ": "teori", "titel": "Kvinnor, män och ledarskap i religionerna", "mal": ["RE-9-02.3"], "status": "planerad" },
-            { "id": "RE-9-02-06", "typ": "teori", "titel": "Religion och sexualitet: olika tolkningar", "mal": ["RE-9-02.3"], "status": "planerad" },
-            { "id": "RE-9-02-07", "typ": "ovning", "titel": "Samma religion, olika svar", "mal": ["RE-9-02.3"], "status": "planerad" },
-            { "id": "RE-9-02-08", "typ": "teori", "titel": "Religion i konflikt – och i fredsarbete", "mal": ["RE-9-02.4"], "status": "planerad" },
-            { "id": "RE-9-02-09", "typ": "ovning", "titel": "Orsak eller förklädnad?", "mal": ["RE-9-02.4"], "status": "planerad" },
-            { "id": "RE-9-02-10", "typ": "teori", "titel": "Dialog: när synsätt möts", "mal": ["RE-9-02.3", "RE-9-02.4"], "status": "planerad" },
-            { "id": "RE-9-02-11", "typ": "skriv", "titel": "Granska en mediebild av religion på E-, C- och A-nivå", "mal": ["RE-9-02.1"], "status": "planerad" },
-            { "id": "RE-9-02-12", "typ": "sammanfattning", "titel": "Sammanfattning: religion och samhälle", "mal": ["RE-9-02.1", "RE-9-02.2", "RE-9-02.3", "RE-9-02.4"], "status": "planerad" },
-            { "id": "RE-9-02-13", "typ": "diagnos", "titel": "Diagnos: religion och samhälle", "mal": ["RE-9-02.1", "RE-9-02.2", "RE-9-02.3", "RE-9-02.4"], "status": "planerad" },
-            { "id": "RE-9-02-14", "typ": "repetition", "titel": "En gång till: religionsfrihet och mediebilder", "mal": ["RE-9-02.1", "RE-9-02.2", "RE-9-02.3", "RE-9-02.4"], "status": "planerad" },
-            { "id": "RE-9-02-15", "typ": "utmaning", "titel": "Skolans matsal, bönerum och lucia: tre fall att lösa", "mal": ["RE-9-02.1", "RE-9-02.2", "RE-9-02.3", "RE-9-02.4"], "status": "planerad" }
+            { "id": "RE-9-02-01", "typ": "teori", "titel": "Bilden av religion i medierna", "mal": ["RE-9-02.1"], "status": "utkast" },
+            { "id": "RE-9-02-02", "typ": "ovning", "titel": "Granska rubrikerna", "mal": ["RE-9-02.1"], "status": "utkast" },
+            { "id": "RE-9-02-03", "typ": "teori", "titel": "Religionsfrihet: rätten att tro och rätten att slippa", "mal": ["RE-9-02.2"], "status": "utkast" },
+            { "id": "RE-9-02-04", "typ": "ovning", "titel": "Var går gränsen? Fem fall", "mal": ["RE-9-02.2"], "status": "utkast" },
+            { "id": "RE-9-02-05", "typ": "teori", "titel": "Kvinnor, män och ledarskap i religionerna", "mal": ["RE-9-02.3"], "status": "utkast" },
+            { "id": "RE-9-02-06", "typ": "teori", "titel": "Religion och sexualitet: olika tolkningar", "mal": ["RE-9-02.3"], "status": "utkast" },
+            { "id": "RE-9-02-07", "typ": "ovning", "titel": "Samma religion, olika svar", "mal": ["RE-9-02.3"], "status": "utkast" },
+            { "id": "RE-9-02-08", "typ": "teori", "titel": "Religion i konflikt – och i fredsarbete", "mal": ["RE-9-02.4"], "status": "utkast" },
+            { "id": "RE-9-02-09", "typ": "ovning", "titel": "Orsak eller förklädnad?", "mal": ["RE-9-02.4"], "status": "utkast" },
+            { "id": "RE-9-02-10", "typ": "teori", "titel": "Dialog: när synsätt möts", "mal": ["RE-9-02.3", "RE-9-02.4"], "status": "utkast" },
+            { "id": "RE-9-02-11", "typ": "skriv", "titel": "Granska en mediebild av religion på E-, C- och A-nivå", "mal": ["RE-9-02.1"], "status": "utkast" },
+            { "id": "RE-9-02-12", "typ": "sammanfattning", "titel": "Sammanfattning: religion och samhälle", "mal": ["RE-9-02.1", "RE-9-02.2", "RE-9-02.3", "RE-9-02.4"], "status": "utkast" },
+            { "id": "RE-9-02-13", "typ": "diagnos", "titel": "Diagnos: religion och samhälle", "mal": ["RE-9-02.1", "RE-9-02.2", "RE-9-02.3", "RE-9-02.4"], "status": "utkast" },
+            { "id": "RE-9-02-14", "typ": "repetition", "titel": "En gång till: religionsfrihet och mediebilder", "mal": ["RE-9-02.1", "RE-9-02.2", "RE-9-02.3", "RE-9-02.4"], "status": "utkast" },
+            { "id": "RE-9-02-15", "typ": "utmaning", "titel": "Skolans matsal, bönerum och lucia: tre fall att lösa", "mal": ["RE-9-02.1", "RE-9-02.2", "RE-9-02.3", "RE-9-02.4"], "status": "utkast" }
           ]
         },
         {
