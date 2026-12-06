@@ -114,17 +114,17 @@
           ],
           "missuppfattningar": ["Stora instrument låter alltid starkare än små.","Öronen vänjer sig vid starkt ljud, så det är inte farligt."],
           "blad": [
-            { "id": "MU-1-03-01", "typ": "teori", "titel": "Slagverk – man slår, skakar eller skrapar", "mal": ["MU-1-03.1","MU-1-03.2"], "status": "planerad" },
-            { "id": "MU-1-03-02", "typ": "teori", "titel": "Strängar som svänger", "mal": ["MU-1-03.1","MU-1-03.2"], "status": "planerad" },
-            { "id": "MU-1-03-03", "typ": "teori", "titel": "Tangenter", "mal": ["MU-1-03.1","MU-1-03.2"], "status": "planerad" },
-            { "id": "MU-1-03-04", "typ": "ovning", "titel": "Sortera instrumenten", "mal": ["MU-1-03.1"], "status": "planerad" },
-            { "id": "MU-1-03-05", "typ": "laboration", "titel": "Bygg ett gummibandsinstrument", "mal": ["MU-1-03.2"], "status": "planerad" },
-            { "id": "MU-1-03-06", "typ": "teori", "titel": "Var rädd om öronen", "mal": ["MU-1-03.3"], "status": "planerad" },
-            { "id": "MU-1-03-07", "typ": "ovning", "titel": "Starkt eller lagom?", "mal": ["MU-1-03.3"], "status": "planerad" },
-            { "id": "MU-1-03-08", "typ": "sammanfattning", "titel": "Sammanfattning: Instrument: slå, knäppa, trycka", "mal": ["MU-1-03.1","MU-1-03.2","MU-1-03.3"], "status": "planerad" },
-            { "id": "MU-1-03-09", "typ": "diagnos", "titel": "Diagnos: Instrument: slå, knäppa, trycka", "mal": ["MU-1-03.1","MU-1-03.2","MU-1-03.3"], "status": "planerad" },
-            { "id": "MU-1-03-10", "typ": "repetition", "titel": "En gång till: Instrument: slå, knäppa, trycka", "mal": ["MU-1-03.1","MU-1-03.2","MU-1-03.3"], "status": "planerad" },
-            { "id": "MU-1-03-11", "typ": "utmaning", "titel": "Utmaning: Instrument: slå, knäppa, trycka", "mal": ["MU-1-03.1","MU-1-03.2","MU-1-03.3"], "status": "planerad" }
+            { "id": "MU-1-03-01", "typ": "teori", "titel": "Slagverk – man slår, skakar eller skrapar", "mal": ["MU-1-03.1","MU-1-03.2"], "status": "utkast" },
+            { "id": "MU-1-03-02", "typ": "teori", "titel": "Strängar som svänger", "mal": ["MU-1-03.1","MU-1-03.2"], "status": "utkast" },
+            { "id": "MU-1-03-03", "typ": "teori", "titel": "Tangenter", "mal": ["MU-1-03.1","MU-1-03.2"], "status": "utkast" },
+            { "id": "MU-1-03-04", "typ": "ovning", "titel": "Sortera instrumenten", "mal": ["MU-1-03.1"], "status": "utkast" },
+            { "id": "MU-1-03-05", "typ": "laboration", "titel": "Bygg ett gummibandsinstrument", "mal": ["MU-1-03.2"], "status": "utkast" },
+            { "id": "MU-1-03-06", "typ": "teori", "titel": "Var rädd om öronen", "mal": ["MU-1-03.3"], "status": "utkast" },
+            { "id": "MU-1-03-07", "typ": "ovning", "titel": "Starkt eller lagom?", "mal": ["MU-1-03.3"], "status": "utkast" },
+            { "id": "MU-1-03-08", "typ": "sammanfattning", "titel": "Sammanfattning: Instrument: slå, knäppa, trycka", "mal": ["MU-1-03.1","MU-1-03.2","MU-1-03.3"], "status": "utkast" },
+            { "id": "MU-1-03-09", "typ": "diagnos", "titel": "Diagnos: Instrument: slå, knäppa, trycka", "mal": ["MU-1-03.1","MU-1-03.2","MU-1-03.3"], "status": "utkast" },
+            { "id": "MU-1-03-10", "typ": "repetition", "titel": "En gång till: Instrument: slå, knäppa, trycka", "mal": ["MU-1-03.1","MU-1-03.2","MU-1-03.3"], "status": "utkast" },
+            { "id": "MU-1-03-11", "typ": "utmaning", "titel": "Utmaning: Instrument: slå, knäppa, trycka", "mal": ["MU-1-03.1","MU-1-03.2","MU-1-03.3"], "status": "utkast" }
           ] }
       ] },
     { "ak": "2",
