@@ -130,16 +130,16 @@
       "Rättigheterna gäller bara barn i Sverige."
      ],
      "blad": [
-      { "id": "SH-F-04-01", "typ": "teori", "titel": "Alla barn – samma rättigheter", "mal": ["SH-F-04.1"], "status": "planerad" },
-      { "id": "SH-F-04-02", "typ": "ovning", "titel": "Vilka barn gäller det?", "mal": ["SH-F-04.1"], "status": "planerad" },
-      { "id": "SH-F-04-03", "typ": "teori", "titel": "Rätt att leka, lära och vara trygg", "mal": ["SH-F-04.2"], "status": "planerad" },
-      { "id": "SH-F-04-04", "typ": "ovning", "titel": "Vilken rättighet ser du?", "mal": ["SH-F-04.2"], "status": "planerad" },
-      { "id": "SH-F-04-05", "typ": "teori", "titel": "Behöver eller vill ha?", "mal": ["SH-F-04.3"], "status": "planerad" },
-      { "id": "SH-F-04-06", "typ": "ovning", "titel": "Sortera: behöver och vill ha", "mal": ["SH-F-04.3"], "status": "planerad" },
-      { "id": "SH-F-04-07", "typ": "sammanfattning", "titel": "Sammanfattning: Barn har rättigheter", "mal": ["SH-F-04.1", "SH-F-04.2", "SH-F-04.3"], "status": "planerad" },
-      { "id": "SH-F-04-08", "typ": "diagnos", "titel": "Diagnos: Barn har rättigheter", "mal": ["SH-F-04.1", "SH-F-04.2", "SH-F-04.3"], "status": "planerad" },
-      { "id": "SH-F-04-09", "typ": "repetition", "titel": "En gång till: barnets rättigheter", "mal": ["SH-F-04.1", "SH-F-04.2", "SH-F-04.3"], "status": "planerad" },
-      { "id": "SH-F-04-10", "typ": "utmaning", "titel": "Utmaning: Rättighetsdetektiven", "mal": ["SH-F-04.1", "SH-F-04.2", "SH-F-04.3"], "status": "planerad" }
+      { "id": "SH-F-04-01", "typ": "teori", "titel": "Alla barn – samma rättigheter", "mal": ["SH-F-04.1"], "status": "utkast" },
+      { "id": "SH-F-04-02", "typ": "ovning", "titel": "Vilka barn gäller det?", "mal": ["SH-F-04.1"], "status": "utkast" },
+      { "id": "SH-F-04-03", "typ": "teori", "titel": "Rätt att leka, lära och vara trygg", "mal": ["SH-F-04.2"], "status": "utkast" },
+      { "id": "SH-F-04-04", "typ": "ovning", "titel": "Vilken rättighet ser du?", "mal": ["SH-F-04.2"], "status": "utkast" },
+      { "id": "SH-F-04-05", "typ": "teori", "titel": "Behöver eller vill ha?", "mal": ["SH-F-04.3"], "status": "utkast" },
+      { "id": "SH-F-04-06", "typ": "ovning", "titel": "Sortera: behöver och vill ha", "mal": ["SH-F-04.3"], "status": "utkast" },
+      { "id": "SH-F-04-07", "typ": "sammanfattning", "titel": "Sammanfattning: Barn har rättigheter", "mal": ["SH-F-04.1", "SH-F-04.2", "SH-F-04.3"], "status": "utkast" },
+      { "id": "SH-F-04-08", "typ": "diagnos", "titel": "Diagnos: Barn har rättigheter", "mal": ["SH-F-04.1", "SH-F-04.2", "SH-F-04.3"], "status": "utkast" },
+      { "id": "SH-F-04-09", "typ": "repetition", "titel": "En gång till: barnets rättigheter", "mal": ["SH-F-04.1", "SH-F-04.2", "SH-F-04.3"], "status": "utkast" },
+      { "id": "SH-F-04-10", "typ": "utmaning", "titel": "Utmaning: Rättighetsdetektiven", "mal": ["SH-F-04.1", "SH-F-04.2", "SH-F-04.3"], "status": "utkast" }
      ]
     },
     {
