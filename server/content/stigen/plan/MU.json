@@ -897,19 +897,19 @@
           ],
           "missuppfattningar": ["Genretypiskt betyder att kopiera en befintlig låt.","Att öva är att spela igenom låten från början till slut många gånger."],
           "blad": [
-            { "id": "MU-9-04-01", "typ": "teori", "titel": "Välj genre: vad gör stilen?", "mal": ["MU-9-04.1"], "status": "planerad" },
-            { "id": "MU-9-04-02", "typ": "ovning", "titel": "Genrens checklista", "mal": ["MU-9-04.1"], "status": "planerad" },
-            { "id": "MU-9-04-03", "typ": "teori", "titel": "Arrangemang: vem spelar vad, när?", "mal": ["MU-9-04.2"], "status": "planerad" },
-            { "id": "MU-9-04-04", "typ": "ovning", "titel": "Rita arrangemangskartan", "mal": ["MU-9-04.2"], "status": "planerad" },
-            { "id": "MU-9-04-05", "typ": "teori", "titel": "Öva smart", "mal": ["MU-9-04.3"], "status": "planerad" },
-            { "id": "MU-9-04-06", "typ": "teori", "titel": "Scennärvaro och samspel", "mal": ["MU-9-04.3"], "status": "planerad" },
-            { "id": "MU-9-04-07", "typ": "projekt", "titel": "Låtprojekt: plan", "mal": ["MU-9-04.1","MU-9-04.2"], "status": "planerad" },
-            { "id": "MU-9-04-08", "typ": "projekt", "titel": "Låtprojekt: loggbok", "mal": ["MU-9-04.4"], "status": "planerad" },
-            { "id": "MU-9-04-09", "typ": "projekt", "titel": "Låtprojekt: utvärdering mot kriterierna", "mal": ["MU-9-04.4"], "status": "planerad" },
-            { "id": "MU-9-04-10", "typ": "sammanfattning", "titel": "Sammanfattning: Eget låtprojekt: skriva, arrangera, framföra", "mal": ["MU-9-04.1","MU-9-04.2","MU-9-04.3","MU-9-04.4"], "status": "planerad" },
-            { "id": "MU-9-04-11", "typ": "diagnos", "titel": "Diagnos: Eget låtprojekt: skriva, arrangera, framföra", "mal": ["MU-9-04.1","MU-9-04.2","MU-9-04.3","MU-9-04.4"], "status": "planerad" },
-            { "id": "MU-9-04-12", "typ": "repetition", "titel": "En gång till: Eget låtprojekt: skriva, arrangera, framföra", "mal": ["MU-9-04.1","MU-9-04.2","MU-9-04.3","MU-9-04.4"], "status": "planerad" },
-            { "id": "MU-9-04-13", "typ": "utmaning", "titel": "Utmaning: Eget låtprojekt: skriva, arrangera, framföra", "mal": ["MU-9-04.1","MU-9-04.2","MU-9-04.3","MU-9-04.4"], "status": "planerad" }
+            { "id": "MU-9-04-01", "typ": "teori", "titel": "Välj genre: vad gör stilen?", "mal": ["MU-9-04.1"], "status": "utkast" },
+            { "id": "MU-9-04-02", "typ": "ovning", "titel": "Genrens checklista", "mal": ["MU-9-04.1"], "status": "utkast" },
+            { "id": "MU-9-04-03", "typ": "teori", "titel": "Arrangemang: vem spelar vad, när?", "mal": ["MU-9-04.2"], "status": "utkast" },
+            { "id": "MU-9-04-04", "typ": "ovning", "titel": "Rita arrangemangskartan", "mal": ["MU-9-04.2"], "status": "utkast" },
+            { "id": "MU-9-04-05", "typ": "teori", "titel": "Öva smart", "mal": ["MU-9-04.3"], "status": "utkast" },
+            { "id": "MU-9-04-06", "typ": "teori", "titel": "Scennärvaro och samspel", "mal": ["MU-9-04.3"], "status": "utkast" },
+            { "id": "MU-9-04-07", "typ": "projekt", "titel": "Låtprojekt: plan", "mal": ["MU-9-04.1","MU-9-04.2"], "status": "utkast" },
+            { "id": "MU-9-04-08", "typ": "projekt", "titel": "Låtprojekt: loggbok", "mal": ["MU-9-04.4"], "status": "utkast" },
+            { "id": "MU-9-04-09", "typ": "projekt", "titel": "Låtprojekt: utvärdering mot kriterierna", "mal": ["MU-9-04.4"], "status": "utkast" },
+            { "id": "MU-9-04-10", "typ": "sammanfattning", "titel": "Sammanfattning: Eget låtprojekt: skriva, arrangera, framföra", "mal": ["MU-9-04.1","MU-9-04.2","MU-9-04.3","MU-9-04.4"], "status": "utkast" },
+            { "id": "MU-9-04-11", "typ": "diagnos", "titel": "Diagnos: Eget låtprojekt: skriva, arrangera, framföra", "mal": ["MU-9-04.1","MU-9-04.2","MU-9-04.3","MU-9-04.4"], "status": "utkast" },
+            { "id": "MU-9-04-12", "typ": "repetition", "titel": "En gång till: Eget låtprojekt: skriva, arrangera, framföra", "mal": ["MU-9-04.1","MU-9-04.2","MU-9-04.3","MU-9-04.4"], "status": "utkast" },
+            { "id": "MU-9-04-13", "typ": "utmaning", "titel": "Utmaning: Eget låtprojekt: skriva, arrangera, framföra", "mal": ["MU-9-04.1","MU-9-04.2","MU-9-04.3","MU-9-04.4"], "status": "utkast" }
           ] }
       ] }
   ]
