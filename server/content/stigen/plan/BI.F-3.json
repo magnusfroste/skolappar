@@ -72,14 +72,14 @@
             "Isen försvinner när den smälter."
           ],
           "blad": [
-            { "id": "BI-F-03-01", "typ": "teori", "titel": "Is är vatten", "mal": ["BI-F-03.1"], "status": "planerad" },
-            { "id": "BI-F-03-02", "typ": "laboration", "titel": "Vem smälter först?", "mal": ["BI-F-03.1","BI-F-03.2"], "status": "planerad" },
-            { "id": "BI-F-03-03", "typ": "ovning", "titel": "Fryser eller smälter?", "mal": ["BI-F-03.1"], "status": "planerad" },
-            { "id": "BI-F-03-04", "typ": "laboration", "titel": "Frys in en skatt", "mal": ["BI-F-03.1","BI-F-03.2"], "status": "planerad" },
-            { "id": "BI-F-03-05", "typ": "sammanfattning", "titel": "Det här har jag lärt mig om is och vatten", "mal": ["BI-F-03.1","BI-F-03.2"], "status": "planerad" },
-            { "id": "BI-F-03-06", "typ": "diagnos", "titel": "Visa vad du kan: is och vatten", "mal": ["BI-F-03.1","BI-F-03.2"], "status": "planerad" },
-            { "id": "BI-F-03-07", "typ": "repetition", "titel": "En gång till: smälta och frysa", "mal": ["BI-F-03.1","BI-F-03.2"], "status": "planerad" },
-            { "id": "BI-F-03-08", "typ": "utmaning", "titel": "Kluring: snögubben i vanten", "mal": ["BI-F-03.1","BI-F-03.2"], "status": "planerad" }
+            { "id": "BI-F-03-01", "typ": "teori", "titel": "Is är vatten", "mal": ["BI-F-03.1"], "status": "utkast" },
+            { "id": "BI-F-03-02", "typ": "laboration", "titel": "Vem smälter först?", "mal": ["BI-F-03.1","BI-F-03.2"], "status": "utkast" },
+            { "id": "BI-F-03-03", "typ": "ovning", "titel": "Fryser eller smälter?", "mal": ["BI-F-03.1"], "status": "utkast" },
+            { "id": "BI-F-03-04", "typ": "laboration", "titel": "Frys in en skatt", "mal": ["BI-F-03.1","BI-F-03.2"], "status": "utkast" },
+            { "id": "BI-F-03-05", "typ": "sammanfattning", "titel": "Det här har jag lärt mig om is och vatten", "mal": ["BI-F-03.1","BI-F-03.2"], "status": "utkast" },
+            { "id": "BI-F-03-06", "typ": "diagnos", "titel": "Visa vad du kan: is och vatten", "mal": ["BI-F-03.1","BI-F-03.2"], "status": "utkast" },
+            { "id": "BI-F-03-07", "typ": "repetition", "titel": "En gång till: smälta och frysa", "mal": ["BI-F-03.1","BI-F-03.2"], "status": "utkast" },
+            { "id": "BI-F-03-08", "typ": "utmaning", "titel": "Kluring: snögubben i vanten", "mal": ["BI-F-03.1","BI-F-03.2"], "status": "utkast" }
           ] },
         { "id": "BI-F-04", "titel": "Rulla, glida, falla", "termin": "vt", "veckor": 3, "del": "forskoleklassen",
           "laroplan": [],
