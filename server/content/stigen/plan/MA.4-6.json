@@ -1,0 +1,16 @@
+{
+  "amne": "MA", "namn": "Matematik", "laroplan": "LGR22",
+  "ide": "EXEMPEL – ersätts av ämnets författare. Bladet MA-4-03-02 visar kontroll och generator och ska ligga kvar.",
+  "arskurser": [
+    { "ak": "4", "oversikt": "Exempel.", "milstolpar": ["Efter åk 4 kan eleven jämföra och storleksordna enkla bråk."],
+      "enheter": [
+        { "id": "MA-4-03", "titel": "Bråk", "termin": "ht", "veckor": 4, "laroplan": ["MA.4-6.1.2"], "forkunskaper": [],
+          "mal": [ { "id": "MA-4-03.1", "text": "Jag kan jämföra bråk med samma nämnare och bråk med täljaren 1." } ],
+          "missuppfattningar": ["1/4 är större än 1/3 eftersom 4 är större än 3."],
+          "blad": [
+            { "id": "MA-4-03-01", "typ": "teori", "titel": "Vad är ett bråk?", "mal": ["MA-4-03.1"], "status": "planerad" },
+            { "id": "MA-4-03-02", "typ": "ovning", "titel": "Jämför bråk", "mal": ["MA-4-03.1"], "status": "utkast" },
+            { "id": "MA-4-03-03", "typ": "sammanfattning", "titel": "Det här har jag lärt mig", "mal": ["MA-4-03.1"], "status": "planerad" },
+            { "id": "MA-4-03-04", "typ": "diagnos", "titel": "Diagnos: bråk", "mal": ["MA-4-03.1"], "status": "planerad" }
+          ] } ] } ]
+}

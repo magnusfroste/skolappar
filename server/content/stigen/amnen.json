@@ -1,0 +1,21 @@
+{
+  "amnen": [
+    { "kod": "MA", "namn": "Matematik", "ak": ["F","1","2","3","4","5","6","7","8","9"] },
+    { "kod": "SV", "namn": "Svenska", "ak": ["F","1","2","3","4","5","6","7","8","9"] },
+    { "kod": "SVA", "namn": "Svenska som andraspråk", "ak": ["1","2","3","4","5","6","7","8","9"], "heltid": false },
+    { "kod": "EN", "namn": "Engelska", "ak": ["1","2","3","4","5","6","7","8","9"], "heltid": false },
+    { "kod": "BI", "namn": "Biologi", "ak": ["F","1","2","3","4","5","6","7","8","9"], "heltid": false },
+    { "kod": "FY", "namn": "Fysik", "ak": ["1","2","3","4","5","6","7","8","9"], "heltid": false },
+    { "kod": "KE", "namn": "Kemi", "ak": ["1","2","3","4","5","6","7","8","9"], "heltid": false },
+    { "kod": "TK", "namn": "Teknik", "ak": ["1","2","3","4","5","6","7","8","9"], "heltid": false },
+    { "kod": "GE", "namn": "Geografi", "ak": ["1","2","3","4","5","6","7","8","9"], "heltid": false },
+    { "kod": "HI", "namn": "Historia", "ak": ["1","2","3","4","5","6","7","8","9"], "heltid": false },
+    { "kod": "RE", "namn": "Religionskunskap", "ak": ["1","2","3","4","5","6","7","8","9"], "heltid": false },
+    { "kod": "SH", "namn": "Samhällskunskap", "ak": ["F","1","2","3","4","5","6","7","8","9"], "heltid": false },
+    { "kod": "BL", "namn": "Bild", "ak": ["F","1","2","3","4","5","6","7","8","9"], "heltid": false },
+    { "kod": "MU", "namn": "Musik", "ak": ["F","1","2","3","4","5","6","7","8","9"], "heltid": false },
+    { "kod": "SL", "namn": "Slöjd", "ak": ["1","2","3","4","5","6","7","8","9"], "heltid": false },
+    { "kod": "IDH", "namn": "Idrott och hälsa", "ak": ["F","1","2","3","4","5","6","7","8","9"], "heltid": false },
+    { "kod": "HKK", "namn": "Hem- och konsumentkunskap", "ak": ["1","2","3","4","5","6","7","8","9"], "heltid": false }
+  ]
+}
