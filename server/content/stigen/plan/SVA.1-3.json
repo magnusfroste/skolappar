@@ -185,17 +185,17 @@
             "Bilderna är bara pynt."
           ],
           "blad": [
-            { "id": "SVA-1-07-01", "typ": "las", "titel": "Lyssna: Amirs röda mössa", "mal": ["SVA-1-07.1"], "status": "planerad" },
-            { "id": "SVA-1-07-02", "typ": "ovning", "titel": "Peka och berätta", "mal": ["SVA-1-07.1","SVA-1-07.2"], "status": "planerad" },
-            { "id": "SVA-1-07-03", "typ": "teori", "titel": "Bilden hjälper dig att förstå", "mal": ["SVA-1-07.1","SVA-1-07.3"], "status": "planerad" },
-            { "id": "SVA-1-07-04", "typ": "las", "titel": "Mina i parken", "mal": ["SVA-1-07.3"], "status": "planerad" },
-            { "id": "SVA-1-07-05", "typ": "ovning", "titel": "Vad hände? Sätt i ordning", "mal": ["SVA-1-07.2"], "status": "planerad" },
-            { "id": "SVA-1-07-06", "typ": "las", "titel": "Katten vill ha mat", "mal": ["SVA-1-07.3"], "status": "planerad" },
-            { "id": "SVA-1-07-07", "typ": "ovning", "titel": "Rita och berätta vidare", "mal": ["SVA-1-07.2"], "status": "planerad" },
-            { "id": "SVA-1-07-08", "typ": "sammanfattning", "titel": "Det här kan jag: små berättelser", "mal": ["SVA-1-07.1","SVA-1-07.2","SVA-1-07.3"], "status": "planerad" },
-            { "id": "SVA-1-07-09", "typ": "diagnos", "titel": "Diagnos: små berättelser", "mal": ["SVA-1-07.1","SVA-1-07.2","SVA-1-07.3"], "status": "planerad" },
-            { "id": "SVA-1-07-10", "typ": "repetition", "titel": "Träna mer: små berättelser", "mal": ["SVA-1-07.1","SVA-1-07.2","SVA-1-07.3"], "status": "planerad" },
-            { "id": "SVA-1-07-11", "typ": "utmaning", "titel": "Utmaning: berätta vidare", "mal": ["SVA-1-07.1","SVA-1-07.2","SVA-1-07.3"], "status": "planerad" }
+            { "id": "SVA-1-07-01", "typ": "las", "titel": "Lyssna: Amirs röda mössa", "mal": ["SVA-1-07.1"], "status": "utkast" },
+            { "id": "SVA-1-07-02", "typ": "ovning", "titel": "Peka och berätta", "mal": ["SVA-1-07.1","SVA-1-07.2"], "status": "utkast" },
+            { "id": "SVA-1-07-03", "typ": "teori", "titel": "Bilden hjälper dig att förstå", "mal": ["SVA-1-07.1","SVA-1-07.3"], "status": "utkast" },
+            { "id": "SVA-1-07-04", "typ": "las", "titel": "Mina i parken", "mal": ["SVA-1-07.3"], "status": "utkast" },
+            { "id": "SVA-1-07-05", "typ": "ovning", "titel": "Vad hände? Sätt i ordning", "mal": ["SVA-1-07.2"], "status": "utkast" },
+            { "id": "SVA-1-07-06", "typ": "las", "titel": "Katten vill ha mat", "mal": ["SVA-1-07.3"], "status": "utkast" },
+            { "id": "SVA-1-07-07", "typ": "ovning", "titel": "Rita och berätta vidare", "mal": ["SVA-1-07.2"], "status": "utkast" },
+            { "id": "SVA-1-07-08", "typ": "sammanfattning", "titel": "Det här kan jag: små berättelser", "mal": ["SVA-1-07.1","SVA-1-07.2","SVA-1-07.3"], "status": "utkast" },
+            { "id": "SVA-1-07-09", "typ": "diagnos", "titel": "Diagnos: små berättelser", "mal": ["SVA-1-07.1","SVA-1-07.2","SVA-1-07.3"], "status": "utkast" },
+            { "id": "SVA-1-07-10", "typ": "repetition", "titel": "Träna mer: små berättelser", "mal": ["SVA-1-07.1","SVA-1-07.2","SVA-1-07.3"], "status": "utkast" },
+            { "id": "SVA-1-07-11", "typ": "utmaning", "titel": "Utmaning: berätta vidare", "mal": ["SVA-1-07.1","SVA-1-07.2","SVA-1-07.3"], "status": "utkast" }
           ] }
       ] },
     { "ak": "2",
