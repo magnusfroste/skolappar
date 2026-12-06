@@ -401,20 +401,20 @@
             "I handel finns alltid en vinnare och en förlorare."
           ],
           "blad": [
-            { "id": "GE-9-03-01", "typ": "teori", "titel": "En tröjas resa runt jorden", "mal": ["GE-9-03.1"], "status": "planerad" },
-            { "id": "GE-9-03-02", "typ": "ovning", "titel": "Följ varan", "mal": ["GE-9-03.1"], "status": "planerad" },
-            { "id": "GE-9-03-03", "typ": "teori", "titel": "Världshandelns mönster: varor, tjänster och containrar", "mal": ["GE-9-03.2"], "status": "planerad" },
-            { "id": "GE-9-03-04", "typ": "ovning", "titel": "Vem handlar med vem?", "mal": ["GE-9-03.2"], "status": "planerad" },
-            { "id": "GE-9-03-05", "typ": "teori", "titel": "Hur mäter man hur människor har det? BNP och HDI", "mal": ["GE-9-03.3"], "status": "planerad" },
-            { "id": "GE-9-03-06", "typ": "ovning", "titel": "Jämför länder med statistik", "mal": ["GE-9-03.3"], "status": "planerad" },
-            { "id": "GE-9-03-07", "typ": "teori", "titel": "Fyra inkomstnivåer – en värld som förändras", "mal": ["GE-9-03.3", "GE-9-03.4"], "status": "planerad" },
-            { "id": "GE-9-03-08", "typ": "teori", "titel": "Varför är vissa länder rika och andra fattiga?", "mal": ["GE-9-03.4"], "status": "planerad" },
-            { "id": "GE-9-03-09", "typ": "ovning", "titel": "Samband: utbildning, jämställdhet och resurser", "mal": ["GE-9-03.4"], "status": "planerad" },
-            { "id": "GE-9-03-10", "typ": "skriv", "titel": "Jämför levnadsvillkor i två länder på E-, C- och A-nivå", "mal": ["GE-9-03.3", "GE-9-03.4"], "status": "planerad" },
-            { "id": "GE-9-03-11", "typ": "sammanfattning", "titel": "Sammanfattning: handel och levnadsvillkor", "mal": ["GE-9-03.1", "GE-9-03.2", "GE-9-03.3", "GE-9-03.4"], "status": "planerad" },
-            { "id": "GE-9-03-12", "typ": "diagnos", "titel": "Diagnos: handel och levnadsvillkor", "mal": ["GE-9-03.1", "GE-9-03.2", "GE-9-03.3", "GE-9-03.4"], "status": "planerad" },
-            { "id": "GE-9-03-13", "typ": "repetition", "titel": "En gång till: handel och mått på välstånd", "mal": ["GE-9-03.1", "GE-9-03.2", "GE-9-03.3", "GE-9-03.4"], "status": "planerad" },
-            { "id": "GE-9-03-14", "typ": "utmaning", "titel": "Resursrik men fattig – hur går det ihop?", "mal": ["GE-9-03.1", "GE-9-03.2", "GE-9-03.3", "GE-9-03.4"], "status": "planerad" }
+            { "id": "GE-9-03-01", "typ": "teori", "titel": "En tröjas resa runt jorden", "mal": ["GE-9-03.1"], "status": "utkast" },
+            { "id": "GE-9-03-02", "typ": "ovning", "titel": "Följ varan", "mal": ["GE-9-03.1"], "status": "utkast" },
+            { "id": "GE-9-03-03", "typ": "teori", "titel": "Världshandelns mönster: varor, tjänster och containrar", "mal": ["GE-9-03.2"], "status": "utkast" },
+            { "id": "GE-9-03-04", "typ": "ovning", "titel": "Vem handlar med vem?", "mal": ["GE-9-03.2"], "status": "utkast" },
+            { "id": "GE-9-03-05", "typ": "teori", "titel": "Hur mäter man hur människor har det? BNP och HDI", "mal": ["GE-9-03.3"], "status": "utkast" },
+            { "id": "GE-9-03-06", "typ": "ovning", "titel": "Jämför länder med statistik", "mal": ["GE-9-03.3"], "status": "utkast" },
+            { "id": "GE-9-03-07", "typ": "teori", "titel": "Fyra inkomstnivåer – en värld som förändras", "mal": ["GE-9-03.3", "GE-9-03.4"], "status": "utkast" },
+            { "id": "GE-9-03-08", "typ": "teori", "titel": "Varför är vissa länder rika och andra fattiga?", "mal": ["GE-9-03.4"], "status": "utkast" },
+            { "id": "GE-9-03-09", "typ": "ovning", "titel": "Samband: utbildning, jämställdhet och resurser", "mal": ["GE-9-03.4"], "status": "utkast" },
+            { "id": "GE-9-03-10", "typ": "skriv", "titel": "Jämför levnadsvillkor i två länder på E-, C- och A-nivå", "mal": ["GE-9-03.3", "GE-9-03.4"], "status": "utkast" },
+            { "id": "GE-9-03-11", "typ": "sammanfattning", "titel": "Sammanfattning: handel och levnadsvillkor", "mal": ["GE-9-03.1", "GE-9-03.2", "GE-9-03.3", "GE-9-03.4"], "status": "utkast" },
+            { "id": "GE-9-03-12", "typ": "diagnos", "titel": "Diagnos: handel och levnadsvillkor", "mal": ["GE-9-03.1", "GE-9-03.2", "GE-9-03.3", "GE-9-03.4"], "status": "utkast" },
+            { "id": "GE-9-03-13", "typ": "repetition", "titel": "En gång till: handel och mått på välstånd", "mal": ["GE-9-03.1", "GE-9-03.2", "GE-9-03.3", "GE-9-03.4"], "status": "utkast" },
+            { "id": "GE-9-03-14", "typ": "utmaning", "titel": "Resursrik men fattig – hur går det ihop?", "mal": ["GE-9-03.1", "GE-9-03.2", "GE-9-03.3", "GE-9-03.4"], "status": "utkast" }
           ]
         },
         {
