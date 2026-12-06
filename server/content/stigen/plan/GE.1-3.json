@@ -188,19 +188,19 @@
       "Norrland är en liten bit högst upp på kartan."
      ],
      "blad": [
-      { "id": "GE-2-02-01", "typ": "teori", "titel": "Sverige på kartan", "mal": ["GE-2-02.1"], "status": "planerad" },
-      { "id": "GE-2-02-02", "typ": "ovning", "titel": "Grannar och hav", "mal": ["GE-2-02.1"], "status": "planerad" },
-      { "id": "GE-2-02-03", "typ": "teori", "titel": "Götaland, Svealand och Norrland", "mal": ["GE-2-02.2"], "status": "planerad" },
-      { "id": "GE-2-02-04", "typ": "ovning", "titel": "Tre landsdelar", "mal": ["GE-2-02.2"], "status": "planerad" },
-      { "id": "GE-2-02-05", "typ": "teori", "titel": "Städer och sjöar", "mal": ["GE-2-02.3"], "status": "planerad" },
-      { "id": "GE-2-02-06", "typ": "ovning", "titel": "Kartjakten", "mal": ["GE-2-02.3"], "status": "planerad" },
-      { "id": "GE-2-02-07", "typ": "teori", "titel": "Var bor människorna?", "mal": ["GE-2-02.4"], "status": "planerad" },
-      { "id": "GE-2-02-08", "typ": "ovning", "titel": "Tätt och glest", "mal": ["GE-2-02.4"], "status": "planerad" },
-      { "id": "GE-2-02-09", "typ": "laboration", "titel": "Sverigepusslet", "mal": ["GE-2-02.2", "GE-2-02.3"], "status": "planerad" },
-      { "id": "GE-2-02-10", "typ": "sammanfattning", "titel": "Sammanfattning: Sverige – vårt land", "mal": ["GE-2-02.1", "GE-2-02.2", "GE-2-02.3", "GE-2-02.4"], "status": "planerad" },
-      { "id": "GE-2-02-11", "typ": "diagnos", "titel": "Diagnos: Sverige – vårt land", "mal": ["GE-2-02.1", "GE-2-02.2", "GE-2-02.3", "GE-2-02.4"], "status": "planerad" },
-      { "id": "GE-2-02-12", "typ": "repetition", "titel": "En gång till: Sverige på kartan", "mal": ["GE-2-02.1", "GE-2-02.2", "GE-2-02.3", "GE-2-02.4"], "status": "planerad" },
-      { "id": "GE-2-02-13", "typ": "utmaning", "titel": "Utmaning: Resan genom Sverige", "mal": ["GE-2-02.1", "GE-2-02.2", "GE-2-02.3", "GE-2-02.4"], "status": "planerad" }
+      { "id": "GE-2-02-01", "typ": "teori", "titel": "Sverige på kartan", "mal": ["GE-2-02.1"], "status": "utkast" },
+      { "id": "GE-2-02-02", "typ": "ovning", "titel": "Grannar och hav", "mal": ["GE-2-02.1"], "status": "utkast" },
+      { "id": "GE-2-02-03", "typ": "teori", "titel": "Götaland, Svealand och Norrland", "mal": ["GE-2-02.2"], "status": "utkast" },
+      { "id": "GE-2-02-04", "typ": "ovning", "titel": "Tre landsdelar", "mal": ["GE-2-02.2"], "status": "utkast" },
+      { "id": "GE-2-02-05", "typ": "teori", "titel": "Städer och sjöar", "mal": ["GE-2-02.3"], "status": "utkast" },
+      { "id": "GE-2-02-06", "typ": "ovning", "titel": "Kartjakten", "mal": ["GE-2-02.3"], "status": "utkast" },
+      { "id": "GE-2-02-07", "typ": "teori", "titel": "Var bor människorna?", "mal": ["GE-2-02.4"], "status": "utkast" },
+      { "id": "GE-2-02-08", "typ": "ovning", "titel": "Tätt och glest", "mal": ["GE-2-02.4"], "status": "utkast" },
+      { "id": "GE-2-02-09", "typ": "laboration", "titel": "Sverigepusslet", "mal": ["GE-2-02.2", "GE-2-02.3"], "status": "utkast" },
+      { "id": "GE-2-02-10", "typ": "sammanfattning", "titel": "Sammanfattning: Sverige – vårt land", "mal": ["GE-2-02.1", "GE-2-02.2", "GE-2-02.3", "GE-2-02.4"], "status": "utkast" },
+      { "id": "GE-2-02-11", "typ": "diagnos", "titel": "Diagnos: Sverige – vårt land", "mal": ["GE-2-02.1", "GE-2-02.2", "GE-2-02.3", "GE-2-02.4"], "status": "utkast" },
+      { "id": "GE-2-02-12", "typ": "repetition", "titel": "En gång till: Sverige på kartan", "mal": ["GE-2-02.1", "GE-2-02.2", "GE-2-02.3", "GE-2-02.4"], "status": "utkast" },
+      { "id": "GE-2-02-13", "typ": "utmaning", "titel": "Utmaning: Resan genom Sverige", "mal": ["GE-2-02.1", "GE-2-02.2", "GE-2-02.3", "GE-2-02.4"], "status": "utkast" }
      ]
     },
     {
