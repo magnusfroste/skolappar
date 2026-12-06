@@ -160,17 +160,17 @@
       "Förr i tiden fanns inga barn som lekte."
      ],
      "blad": [
-      { "id": "SH-F-05-01", "typ": "teori", "titel": "Platser där jag bor", "mal": ["SH-F-05.1"], "status": "planerad" },
-      { "id": "SH-F-05-02", "typ": "laboration", "titel": "Promenaden: vad finns runt skolan?", "mal": ["SH-F-05.1"], "status": "planerad" },
-      { "id": "SH-F-05-03", "typ": "ovning", "titel": "Vad gör man där?", "mal": ["SH-F-05.1"], "status": "planerad" },
-      { "id": "SH-F-05-04", "typ": "teori", "titel": "När mormors mormor var liten", "mal": ["SH-F-05.2"], "status": "planerad" },
-      { "id": "SH-F-05-05", "typ": "ovning", "titel": "Förr eller nu?", "mal": ["SH-F-05.2"], "status": "planerad" },
-      { "id": "SH-F-05-06", "typ": "teori", "titel": "Stad och land", "mal": ["SH-F-05.3"], "status": "planerad" },
-      { "id": "SH-F-05-07", "typ": "ovning", "titel": "Var hör det hemma?", "mal": ["SH-F-05.3"], "status": "planerad" },
-      { "id": "SH-F-05-08", "typ": "sammanfattning", "titel": "Sammanfattning: Där jag bor – förr och nu", "mal": ["SH-F-05.1", "SH-F-05.2", "SH-F-05.3"], "status": "planerad" },
-      { "id": "SH-F-05-09", "typ": "diagnos", "titel": "Diagnos: Där jag bor – förr och nu", "mal": ["SH-F-05.1", "SH-F-05.2", "SH-F-05.3"], "status": "planerad" },
-      { "id": "SH-F-05-10", "typ": "repetition", "titel": "En gång till: platser förr och nu", "mal": ["SH-F-05.1", "SH-F-05.2", "SH-F-05.3"], "status": "planerad" },
-      { "id": "SH-F-05-11", "typ": "utmaning", "titel": "Utmaning: Bygg din egen plats", "mal": ["SH-F-05.1", "SH-F-05.2", "SH-F-05.3"], "status": "planerad" }
+      { "id": "SH-F-05-01", "typ": "teori", "titel": "Platser där jag bor", "mal": ["SH-F-05.1"], "status": "utkast" },
+      { "id": "SH-F-05-02", "typ": "laboration", "titel": "Promenaden: vad finns runt skolan?", "mal": ["SH-F-05.1"], "status": "utkast" },
+      { "id": "SH-F-05-03", "typ": "ovning", "titel": "Vad gör man där?", "mal": ["SH-F-05.1"], "status": "utkast" },
+      { "id": "SH-F-05-04", "typ": "teori", "titel": "När mormors mormor var liten", "mal": ["SH-F-05.2"], "status": "utkast" },
+      { "id": "SH-F-05-05", "typ": "ovning", "titel": "Förr eller nu?", "mal": ["SH-F-05.2"], "status": "utkast" },
+      { "id": "SH-F-05-06", "typ": "teori", "titel": "Stad och land", "mal": ["SH-F-05.3"], "status": "utkast" },
+      { "id": "SH-F-05-07", "typ": "ovning", "titel": "Var hör det hemma?", "mal": ["SH-F-05.3"], "status": "utkast" },
+      { "id": "SH-F-05-08", "typ": "sammanfattning", "titel": "Sammanfattning: Där jag bor – förr och nu", "mal": ["SH-F-05.1", "SH-F-05.2", "SH-F-05.3"], "status": "utkast" },
+      { "id": "SH-F-05-09", "typ": "diagnos", "titel": "Diagnos: Där jag bor – förr och nu", "mal": ["SH-F-05.1", "SH-F-05.2", "SH-F-05.3"], "status": "utkast" },
+      { "id": "SH-F-05-10", "typ": "repetition", "titel": "En gång till: platser förr och nu", "mal": ["SH-F-05.1", "SH-F-05.2", "SH-F-05.3"], "status": "utkast" },
+      { "id": "SH-F-05-11", "typ": "utmaning", "titel": "Utmaning: Bygg din egen plats", "mal": ["SH-F-05.1", "SH-F-05.2", "SH-F-05.3"], "status": "utkast" }
      ]
     },
     {
