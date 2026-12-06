@@ -921,18 +921,18 @@
           ],
           "missuppfattningar": ["Säkerhet är ledarens ansvar, inte deltagarnas.","Mobilen räcker som karta och nödutrustning."],
           "blad": [
-            { "id": "IDH-9-04-01", "typ": "teori", "titel": "Friluftsliv på vintern", "mal": ["IDH-9-04.1"], "status": "planerad" },
-            { "id": "IDH-9-04-02", "typ": "teori", "titel": "Riskanalys: sannolikhet och konsekvens", "mal": ["IDH-9-04.5"], "status": "planerad" },
-            { "id": "IDH-9-04-03", "typ": "ovning", "titel": "Gör en riskanalys", "mal": ["IDH-9-04.5"], "status": "planerad" },
-            { "id": "IDH-9-04-04", "typ": "teori", "titel": "Karta, kompass och GPS tillsammans", "mal": ["IDH-9-04.2"], "status": "planerad" },
-            { "id": "IDH-9-04-05", "typ": "ovning", "titel": "Orienteringsprov på papper", "mal": ["IDH-9-04.2"], "status": "planerad" },
-            { "id": "IDH-9-04-06", "typ": "ovning", "titel": "Stor repetition: första hjälpen och HLR", "mal": ["IDH-9-04.3"], "status": "planerad" },
-            { "id": "IDH-9-04-07", "typ": "ovning", "titel": "Stor repetition: vatten och is", "mal": ["IDH-9-04.4"], "status": "planerad" },
-            { "id": "IDH-9-04-08", "typ": "projekt", "titel": "Slutuppgift: planera en dag ute", "mal": ["IDH-9-04.1","IDH-9-04.5"], "status": "planerad" },
-            { "id": "IDH-9-04-09", "typ": "sammanfattning", "titel": "Sammanfattning: Säker i alla lägen", "mal": ["IDH-9-04.1","IDH-9-04.2","IDH-9-04.3","IDH-9-04.4","IDH-9-04.5"], "status": "planerad" },
-            { "id": "IDH-9-04-10", "typ": "diagnos", "titel": "Diagnos: Säker i alla lägen", "mal": ["IDH-9-04.1","IDH-9-04.2","IDH-9-04.3","IDH-9-04.4","IDH-9-04.5"], "status": "planerad" },
-            { "id": "IDH-9-04-11", "typ": "repetition", "titel": "En gång till: Säker i alla lägen", "mal": ["IDH-9-04.1","IDH-9-04.2","IDH-9-04.3","IDH-9-04.4","IDH-9-04.5"], "status": "planerad" },
-            { "id": "IDH-9-04-12", "typ": "utmaning", "titel": "Utmaning: Säker i alla lägen", "mal": ["IDH-9-04.1","IDH-9-04.2","IDH-9-04.3","IDH-9-04.4","IDH-9-04.5"], "status": "planerad" }
+            { "id": "IDH-9-04-01", "typ": "teori", "titel": "Friluftsliv på vintern", "mal": ["IDH-9-04.1"], "status": "utkast" },
+            { "id": "IDH-9-04-02", "typ": "teori", "titel": "Riskanalys: sannolikhet och konsekvens", "mal": ["IDH-9-04.5"], "status": "utkast" },
+            { "id": "IDH-9-04-03", "typ": "ovning", "titel": "Gör en riskanalys", "mal": ["IDH-9-04.5"], "status": "utkast" },
+            { "id": "IDH-9-04-04", "typ": "teori", "titel": "Karta, kompass och GPS tillsammans", "mal": ["IDH-9-04.2"], "status": "utkast" },
+            { "id": "IDH-9-04-05", "typ": "ovning", "titel": "Orienteringsprov på papper", "mal": ["IDH-9-04.2"], "status": "utkast" },
+            { "id": "IDH-9-04-06", "typ": "ovning", "titel": "Stor repetition: första hjälpen och HLR", "mal": ["IDH-9-04.3"], "status": "utkast" },
+            { "id": "IDH-9-04-07", "typ": "ovning", "titel": "Stor repetition: vatten och is", "mal": ["IDH-9-04.4"], "status": "utkast" },
+            { "id": "IDH-9-04-08", "typ": "projekt", "titel": "Slutuppgift: planera en dag ute", "mal": ["IDH-9-04.1","IDH-9-04.5"], "status": "utkast" },
+            { "id": "IDH-9-04-09", "typ": "sammanfattning", "titel": "Sammanfattning: Säker i alla lägen", "mal": ["IDH-9-04.1","IDH-9-04.2","IDH-9-04.3","IDH-9-04.4","IDH-9-04.5"], "status": "utkast" },
+            { "id": "IDH-9-04-10", "typ": "diagnos", "titel": "Diagnos: Säker i alla lägen", "mal": ["IDH-9-04.1","IDH-9-04.2","IDH-9-04.3","IDH-9-04.4","IDH-9-04.5"], "status": "utkast" },
+            { "id": "IDH-9-04-11", "typ": "repetition", "titel": "En gång till: Säker i alla lägen", "mal": ["IDH-9-04.1","IDH-9-04.2","IDH-9-04.3","IDH-9-04.4","IDH-9-04.5"], "status": "utkast" },
+            { "id": "IDH-9-04-12", "typ": "utmaning", "titel": "Utmaning: Säker i alla lägen", "mal": ["IDH-9-04.1","IDH-9-04.2","IDH-9-04.3","IDH-9-04.4","IDH-9-04.5"], "status": "utkast" }
           ] }
       ] }
   ]
