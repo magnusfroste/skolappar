@@ -399,20 +399,20 @@
             "Det som delas av många på nätet är sant."
           ],
           "blad": [
-            { "id": "BI-6-04-01", "typ": "teori", "titel": "Från fråga till slutsats", "mal": ["BI-6-04.1"], "status": "planerad" },
-            { "id": "BI-6-04-02", "typ": "ovning", "titel": "Är testet rättvist?", "mal": ["BI-6-04.1"], "status": "planerad" },
-            { "id": "BI-6-04-03", "typ": "laboration", "titel": "Stor undersökning: vad får jästen att jäsa mest?", "mal": ["BI-6-04.1","BI-6-04.2"], "status": "planerad" },
-            { "id": "BI-6-04-04", "typ": "teori", "titel": "Tabeller, diagram och felkällor", "mal": ["BI-6-04.2"], "status": "planerad" },
-            { "id": "BI-6-04-05", "typ": "ovning", "titel": "Värdera resultatet", "mal": ["BI-6-04.2"], "status": "planerad" },
-            { "id": "BI-6-04-06", "typ": "las", "titel": "Möglet som räddade liv", "mal": ["BI-6-04.3"], "status": "planerad" },
-            { "id": "BI-6-04-07", "typ": "las", "titel": "Kopporna och det första vaccinet", "mal": ["BI-6-04.3"], "status": "planerad" },
-            { "id": "BI-6-04-08", "typ": "ovning", "titel": "Upptäckter på tidslinjen", "mal": ["BI-6-04.3"], "status": "planerad" },
-            { "id": "BI-6-04-09", "typ": "teori", "titel": "Källkritik i biologi", "mal": ["BI-6-04.4"], "status": "planerad" },
-            { "id": "BI-6-04-10", "typ": "ovning", "titel": "Granska tre påståenden", "mal": ["BI-6-04.4"], "status": "planerad" },
-            { "id": "BI-6-04-11", "typ": "sammanfattning", "titel": "Sammanfattning: forska och granska", "mal": ["BI-6-04.1","BI-6-04.2","BI-6-04.3","BI-6-04.4"], "status": "planerad" },
-            { "id": "BI-6-04-12", "typ": "diagnos", "titel": "Diagnos: forska och granska", "mal": ["BI-6-04.1","BI-6-04.2","BI-6-04.3","BI-6-04.4"], "status": "planerad" },
-            { "id": "BI-6-04-13", "typ": "repetition", "titel": "En gång till: planera och värdera", "mal": ["BI-6-04.1","BI-6-04.2","BI-6-04.3","BI-6-04.4"], "status": "planerad" },
-            { "id": "BI-6-04-14", "typ": "utmaning", "titel": "Utmaning: granska en undersökning", "mal": ["BI-6-04.1","BI-6-04.2","BI-6-04.3","BI-6-04.4"], "status": "planerad" }
+            { "id": "BI-6-04-01", "typ": "teori", "titel": "Från fråga till slutsats", "mal": ["BI-6-04.1"], "status": "utkast" },
+            { "id": "BI-6-04-02", "typ": "ovning", "titel": "Är testet rättvist?", "mal": ["BI-6-04.1"], "status": "utkast" },
+            { "id": "BI-6-04-03", "typ": "laboration", "titel": "Stor undersökning: vad får jästen att jäsa mest?", "mal": ["BI-6-04.1","BI-6-04.2"], "status": "utkast" },
+            { "id": "BI-6-04-04", "typ": "teori", "titel": "Tabeller, diagram och felkällor", "mal": ["BI-6-04.2"], "status": "utkast" },
+            { "id": "BI-6-04-05", "typ": "ovning", "titel": "Värdera resultatet", "mal": ["BI-6-04.2"], "status": "utkast" },
+            { "id": "BI-6-04-06", "typ": "las", "titel": "Möglet som räddade liv", "mal": ["BI-6-04.3"], "status": "utkast" },
+            { "id": "BI-6-04-07", "typ": "las", "titel": "Kopporna och det första vaccinet", "mal": ["BI-6-04.3"], "status": "utkast" },
+            { "id": "BI-6-04-08", "typ": "ovning", "titel": "Upptäckter på tidslinjen", "mal": ["BI-6-04.3"], "status": "utkast" },
+            { "id": "BI-6-04-09", "typ": "teori", "titel": "Källkritik i biologi", "mal": ["BI-6-04.4"], "status": "utkast" },
+            { "id": "BI-6-04-10", "typ": "ovning", "titel": "Granska tre påståenden", "mal": ["BI-6-04.4"], "status": "utkast" },
+            { "id": "BI-6-04-11", "typ": "sammanfattning", "titel": "Sammanfattning: forska och granska", "mal": ["BI-6-04.1","BI-6-04.2","BI-6-04.3","BI-6-04.4"], "status": "utkast" },
+            { "id": "BI-6-04-12", "typ": "diagnos", "titel": "Diagnos: forska och granska", "mal": ["BI-6-04.1","BI-6-04.2","BI-6-04.3","BI-6-04.4"], "status": "utkast" },
+            { "id": "BI-6-04-13", "typ": "repetition", "titel": "En gång till: planera och värdera", "mal": ["BI-6-04.1","BI-6-04.2","BI-6-04.3","BI-6-04.4"], "status": "utkast" },
+            { "id": "BI-6-04-14", "typ": "utmaning", "titel": "Utmaning: granska en undersökning", "mal": ["BI-6-04.1","BI-6-04.2","BI-6-04.3","BI-6-04.4"], "status": "utkast" }
           ] }
       ] }
   ]
