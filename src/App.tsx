@@ -35,6 +35,7 @@ const ClassTeacher = lazy(() => import("./pages/ClassTeacher"));
 const ClassJoin = lazy(() => import("./pages/ClassJoin"));
 const Bladverket = lazy(() => import("./pages/Bladverket"));
 const BladverketSheet = lazy(() => import("./pages/BladverketSheet"));
+const BladverketHaften = lazy(() => import("./pages/BladverketHaften"));
 const WhatToKnow = lazy(() => import("./pages/WhatToKnow"));
 
 
@@ -80,6 +81,7 @@ const App = () => (
             <Route path="/k" element={<ClassJoin />} />
             <Route path="/k/:code" element={<ClassJoin />} />
             <Route path="/bladverket" element={<Bladverket />} />
+            <Route path="/bladverket/haften" element={<BladverketHaften />} />
             <Route path="/bladverket/:template" element={<BladverketSheet />} />
             <Route path="/vad-ska-man-kunna" element={<WhatToKnow />} />
             <Route path="/vad-ska-man-kunna/:subject" element={<WhatToKnow />} />

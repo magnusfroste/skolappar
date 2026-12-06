@@ -1,6 +1,6 @@
 import { useMemo, useState, type FormEvent } from 'react';
-import { Link, useSearchParams } from 'react-router-dom';
-import { RefreshCw, Search, Printer, ShieldCheck } from 'lucide-react';
+import { Link, useNavigate, useSearchParams } from 'react-router-dom';
+import { ArrowRight, BookOpen, RefreshCw, Search, Printer, ShieldCheck } from 'lucide-react';
 import { PublicNav } from '@/components/PublicNav';
 import { PublicFooter } from '@/components/PublicFooter';
 import { SEO } from '@/components/SEO';
@@ -8,13 +8,14 @@ import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { makeSheet, parseQuery, templatesFor, THEMES, variantOf, sheetTemplate, nearestGrade } from '@/lib/bladverket';
 import { newSeed, rngFrom } from '@/lib/bladverket/rng';
+import { bookletDef } from '@/lib/bladverket/booklets';
 import { SheetDefs } from '@/components/bladverket/pieces';
 import { WorkSheet, type Extra } from '@/components/bladverket/Sheet';
 import { Chips, PaperPreview } from '@/components/bladverket/shared';
 import { LEVEL_LABEL, readSettings, sheetQuery } from '@/components/bladverket/settings';
 import { BLADVERKET_DESCRIPTION, BLADVERKET_SUBTITLE, BLADVERKET_TITLE } from '../../server/content/bladverket.mjs';
 
-const EXAMPLES = ['åk 3 gånger nivå 2', 'åk 2 klockan', 'åk 5 procent rymden', 'åk 1 plus och minus', 'åk 4 bråk svår'];
+const EXAMPLES = ['åk 3 gånger nivå 2', 'åk 2 klockan', 'åk 5 procent rymden', 'åk 1 plus och minus', 'häfte bråk åk 4'];
 
 /** Three sheets for the settings: three layouts of one topic, or three topics for the grade. */
 function threeSheets(batch: string, grade: number, template: string | null) {
@@ -34,6 +35,7 @@ function threeSheets(batch: string, grade: number, template: string | null) {
 /** /bladverket – Bladverket: type what the class needs, get three worksheets to choose from. */
 export default function Bladverket() {
   const [params, setParams] = useSearchParams();
+  const navigate = useNavigate();
   const settings = readSettings(params);
   const grade = settings.grade ?? 3;
   const batch = params.get('b') || 'start';
@@ -49,6 +51,18 @@ export default function Bladverket() {
   const search = (e?: FormEvent, value = text) => {
     e?.preventDefault();
     const q = parseQuery(value);
+    // "häfte bråk åk 4": a whole work area is a booklet, on its own page (which reads the same line)
+    if (q.booklet) {
+      const to = new URLSearchParams({ q: value.trim() });
+      const g = q.grade ? Math.min(6, q.grade) : grade;
+      to.set('ak', String(g));
+      if (q.template) to.set('omrade', q.template);
+      if (q.length) to.set('blad', String(q.length));
+      if (q.theme || settings.theme !== 'enkel') to.set('tema', q.theme || settings.theme);
+      if (q.color ?? settings.color) to.set('farg', '1');
+      navigate(`/bladverket/haften?${to}`);
+      return;
+    }
     const patch: Record<string, string | null> = { q: value.trim() || null };
     if (q.grade) patch.ak = String(Math.min(6, q.grade));
     if (q.level) patch.niva = String(q.level);
@@ -107,6 +121,18 @@ export default function Bladverket() {
               <ShieldCheck className="h-4 w-4 text-secondary" aria-hidden="true" /> Gratis. Ingen inloggning – inget sparas.
             </p>
           </div>
+        </section>
+
+        <section className="container mx-auto max-w-6xl px-4 pt-6" aria-label="Häften">
+          <Link to={`/bladverket/haften?ak=${bookletDef(settings.template || '', grade)?.grade ?? grade}${bookletDef(settings.template || '', grade) ? `&omrade=${settings.template}` : ''}${settings.theme !== 'enkel' ? `&tema=${settings.theme}` : ''}${settings.color ? '&farg=1' : ''}`}
+            className="group flex flex-col gap-3 rounded-3xl border-2 border-primary/30 bg-primary/5 p-4 transition-colors hover:border-primary/60 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-ring sm:flex-row sm:items-center md:p-5">
+            <span className="flex h-12 w-12 flex-none items-center justify-center rounded-2xl bg-primary text-primary-foreground"><BookOpen className="h-6 w-6" aria-hidden="true" /></span>
+            <span className="min-w-0 flex-1">
+              <span className="block text-xl font-heading font-black">Häften: ett helt arbetsområde på en gång</span>
+              <span className="block text-muted-foreground">Till exempel bråk i åk 4 under tre veckor: introduktion, övning i stigande nivå, diagnos, repetition eller utmaning – planerat som ett kapitel och utskrivet som ett häfte.</span>
+            </span>
+            <span className="inline-flex flex-none items-center gap-1.5 font-bold text-primary">Gör ett häfte <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" aria-hidden="true" /></span>
+          </Link>
         </section>
 
         <section className="container mx-auto max-w-6xl px-4 py-6" aria-label="Inställningar">

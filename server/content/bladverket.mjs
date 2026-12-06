@@ -89,6 +89,23 @@ export const BLADVERKET_DESCRIPTION =
   'Gratis arbetsblad i matte för åk 1–6, rakt ur läroplanens centrala innehåll: skriv till exempel ”åk 3 gånger” och välj bland tre färdiga blad med facit. ' +
   'Svartvitt eller färg, teman och hemlig kod. Utan inloggning – inget sparas.';
 
+// Häften (/bladverket/haften): a whole work area as a planned sequence of sheets with a diagnosis. The
+// progressions themselves are data in src/lib/bladverket/booklets.ts; this is the list the server shows
+// (a test keeps the two the same).
+export const HAFTEN_TITLE = 'Häften';
+export const HAFTEN_SUBTITLE = 'ett helt arbetsområde, planerat som ett kapitel';
+export const HAFTEN_DESCRIPTION =
+  'Gratis häften i matte för åk 1–6: ett helt arbetsområde som en planerad följd av arbetsblad – introduktion, övning, diagnos, repetition eller utmaning och en sammanfattning. ' +
+  'Skriv till exempel ”häfte bråk åk 4”, välj 4, 6 eller 8 blad och skriv ut allt på en gång, med facit och lärarsida. Utan inloggning – inget sparas.';
+export const HAFTEN_AREAS = [
+  { area: 'plus-minus', grades: [1, 2] },
+  { area: 'gangertabellen', grades: [2, 3] },
+  { area: 'klockan', grades: [1, 2, 3] },
+  { area: 'brak', grades: [3, 4] },
+  { area: 'decimaltal', grades: [4, 5] },
+  { area: 'procent', grades: [5, 6] },
+];
+
 /** The stage of Lgr22 a grade belongs to. */
 export const stageOf = (grade) => (grade <= 3 ? '1-3' : '4-6');
 

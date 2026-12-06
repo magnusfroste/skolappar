@@ -35,8 +35,8 @@
 ## Bladverket och läroplanen (2026-12-06)
 
 - [x] Bladverket: utskrivbara arbetsblad i matematik för åk 1–6, tolv mallar, tre nivåer, facit.
-- [ ] Bladverket: korta de mallar där texten krymper (mäta, omkrets, pengar nivå 3) och rätta fula radbrytningar.
-- [ ] Häften: ett arbetsområde som en följd av blad, utskrivet i ett svep.
+- [x] Bladverket: korta de mallar där texten krymper (mäta, omkrets, pengar nivå 3) och rätta fula radbrytningar (`npm run bladverket:sweep`).
+- [x] Häften: ett arbetsområde som en följd av blad, utskrivet i ett svep (`/bladverket/haften`, progressionerna i `src/lib/bladverket/booklets.ts`).
 - [ ] Läroplanen i sin helhet från Skolverkets API: syfte, betygskriterier, versioner, kontroll varje natt.
 - [ ] "Vad ska man kunna?": fasta sidor per ämne och årskurs, ärliga om att läroplanen anger innehåll per stadium.
 - [ ] Fråga Kotten: svar med ordagranna citat ur läroplanen, som slutar i appar och blad.

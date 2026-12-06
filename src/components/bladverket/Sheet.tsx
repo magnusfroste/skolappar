@@ -20,26 +20,33 @@ export interface SheetOptions { color: boolean; extra: Extra; app?: { title: str
 const STAGE_NAME = { ova: 'Öva', prova: 'Pröva' } as const;
 
 /** The CSS variables of a theme (black and white overrides them in sheet.css). */
-function themeStyle(themeId: string): React.CSSProperties {
+export function themeStyle(themeId: string): React.CSSProperties {
   const t = themeById(themeId);
   return { '--main': t.colors.main, '--soft': t.colors.soft, '--mid': t.colors.mid, '--accent': t.colors.accent } as React.CSSProperties;
 }
 
-const Num = ({ n }: { n?: number }) => <span className="st-num">{n}</span>;
+export const Num = ({ n }: { n?: number }) => <span className="st-num">{n}</span>;
 /** A figure's number, with its label above the figure; a bare number sits in the figure's corner. */
 const FigTop = ({ n, label, small }: { n?: number; label?: ReactNode; small?: boolean }) => (
   <div className={label ? 'st-fig-top' : 'st-fig-top st-fig-top-bare'}><Num n={n} />{label && <span className={small ? 'st-fig-label st-fig-small' : 'st-fig-label'}>{label}</span>}</div>
 );
-const Stars = ({ level }: { level: number }) => (
+export const Stars = ({ level }: { level: number }) => (
   <span className="st-stars" aria-label={`${level} av 3 stjärnor`}>{[1, 2, 3].map((i) => <StarIcon key={i} filled={i <= level} size={4.2} />)}</span>
 );
-const AnswerLine = ({ unit, w = 26 }: { unit?: string; w?: number }) => (
+export const AnswerLine = ({ unit, w = 26 }: { unit?: string; w?: number }) => (
   <span className="st-answer"><span className="st-line" style={{ width: `${w}mm` }} />{unit && <span className="st-unit">{unit}</span>}</span>
 );
 
+/** What the pupil writes in one box: "6 rest 2" is two boxes, and a unit printed after the box is not written. */
+function written(it: Item): string[] {
+  const prompt = (it as GridItem).prompt || '';
+  const parts = it.answer.replace(/\{|\}/g, '').split(' rest ');
+  return /□[ \u00a0](?:kr|cm|mm|m|%)/.test(prompt) ? parts.map((p) => p.replace(/[ \u00a0](?:kr|cm|mm|m|%)$/, '')) : parts;
+}
+
 /** The longest answer in a block decides the size of its boxes, so they line up and do not hint. */
 function boxWidth(items: Item[], young: boolean): number {
-  const longest = Math.max(...items.map((i) => i.answer.replace(/\{|\}/g, '').length));
+  const longest = Math.max(...items.flatMap(written).map((w) => w.length));
   const per = young ? 3.6 : 2.7;
   return Math.max(young ? 13 : 11, Math.min(34, 5 + longest * per));
 }
@@ -104,7 +111,8 @@ const Pic = ({ pic }: { pic: NonNullable<GridItem['pic']> }) =>
 
 // ---------- the blocks ----------
 
-function BlockView({ block, young, answers = false }: { block: Block; young: boolean; answers?: boolean }) {
+/** The tasks of one block. `small` draws the figures a size down (the diagnosis of a booklet has two columns). */
+export function BlockView({ block, young, answers = false, small = false }: { block: Block; young: boolean; answers?: boolean; small?: boolean }) {
   const items = block.items as Item[];
   const box = boxWidth(items, young);
   switch (block.kind) {
@@ -139,20 +147,21 @@ function BlockView({ block, young, answers = false }: { block: Block; young: boo
           {block.items.map((it) => (
             <figure key={it.n} className="st-fig">
               <FigTop n={it.n} label={it.mode === 'draw' ? it.label : undefined} />
-              <ClockFace h={it.h} m={it.m} hands={it.mode === 'read' || answers} size={young ? 26.5 : 27} />
-              {it.mode === 'read' && <figcaption>{answers ? <b>{it.answer}</b> : <AnswerLine w={30} />}</figcaption>}
+              <ClockFace h={it.h} m={it.m} hands={it.mode === 'read' || answers} size={small ? 21 : 25} />
+              {it.mode === 'read' && <figcaption>{answers ? <b>{it.answer}</b> : <AnswerLine w={small ? 26 : 30} />}</figcaption>}
             </figure>
           ))}
         </div>
       );
     case 'fractions':
+      // the answer is written beside the figure, not under it: four figures and their boxes on one low row
       return (
         <div className="st-row4">
           {block.items.map((it) => (
-            <figure key={it.n} className="st-fig">
+            <figure key={it.n} className={it.mode === 'read' ? 'st-fig st-fig-side' : 'st-fig'}>
               <FigTop n={it.n} label={it.label ? <Rich text={it.label} /> : undefined} />
-              <FractionShape shape={it.shape} parts={it.parts} shaded={it.mode === 'read' || answers ? it.shaded : 0} size={young ? 22 : 21} />
-              {it.mode === 'read' && <figcaption>{answers ? <b><Rich text={it.answer} /></b> : it.as === 'decimal' ? <AnswerLine w={18} /> : <FracBoxes />}</figcaption>}
+              <FractionShape shape={it.shape} parts={it.parts} shaded={it.mode === 'read' || answers ? it.shaded : 0} from={it.mode === 'read' ? it.from : 0} size={small ? 17 : young ? 21 : 20} />
+              {it.mode === 'read' && <figcaption>{answers ? <b><Rich text={it.answer} /></b> : it.as === 'decimal' ? <AnswerLine w={12} /> : <FracBoxes />}</figcaption>}
             </figure>
           ))}
         </div>
@@ -163,7 +172,7 @@ function BlockView({ block, young, answers = false }: { block: Block; young: boo
           {block.items.map((it) => (
             <figure key={it.n} className="st-fig">
               <FigTop n={it.n} label={it.label || undefined} />
-              <HundredGrid shaded={it.mode === 'read' || answers ? it.shaded : 0} size={young ? 34 : 32} />
+              <HundredGrid shaded={it.mode === 'read' || answers ? it.shaded : 0} size={small ? 27 : young ? 34 : 32} />
               {it.mode === 'read' && <figcaption>{answers ? <b>{it.answer}</b> : <AnswerLine w={16} unit="%" />}</figcaption>}
             </figure>
           ))}
@@ -187,8 +196,8 @@ function BlockView({ block, young, answers = false }: { block: Block; young: boo
           {block.items.map((it) => (
             <figure key={it.n} className="st-fig">
               <FigTop n={it.n} label={it.ask || undefined} small />
-              <ShapeFigure item={it} width={54} height={29} />
-              <figcaption>{answers ? <b>{it.answer}</b> : <AnswerLine w={18} unit="cm" />}</figcaption>
+              <ShapeFigure item={it} width={54} height={young ? 25 : 27} />
+              <figcaption>{answers ? <b>{it.answer}</b> : <>{/^Omkretsen är/.test(it.ask || '') && <span className="st-side-ask">? = </span>}<AnswerLine w={18} unit="cm" /></>}</figcaption>
             </figure>
           ))}
         </div>
@@ -232,11 +241,11 @@ function BlockView({ block, young, answers = false }: { block: Block; young: boo
             <div key={it.n} className="st-word">
               <Num n={it.n} />
               <div className="st-word-body">
-                <p><Rich text={it.text} /></p>
-                <div className="st-word-answer">
-                  {it.codable === false ? <span className="st-lines"><span /><span /></span>
-                    : <>Svar: {answers ? <b><Rich text={it.answer} /></b> : <AnswerLine w={34} unit={it.unit} />}</>}
-                </div>
+                <p>
+                  <Rich text={it.text} />
+                  {it.codable !== false && <>{' '}<span className="st-word-answer">Svar: {answers ? <b><Rich text={it.answer} /></b> : <AnswerLine w={34} unit={it.unit} />}</span></>}
+                </p>
+                {it.codable === false && <div className="st-word-answer"><span className="st-lines"><span /></span></div>}
               </div>
             </div>
           ))}
@@ -262,11 +271,11 @@ function BlockView({ block, young, answers = false }: { block: Block; young: boo
         <div className="st-chart-block">
           <figure className="st-chart">
             <figcaption>{block.chart.caption}</figcaption>
-            <BarChart chart={block.chart} width={young ? 88 : 84} height={46} />
+            <BarChart chart={block.chart} width={young ? 76 : 84} height={young ? 38 : 41} />
           </figure>
           <ol className="st-chart-qs">
             {block.items.map((it) => (
-              <li key={it.n}><Num n={it.n} /><span className="st-q">{it.q}{' '}{answers ? <b>{it.answer}</b> : <AnswerLine w={18} />}</span></li>
+              <li key={it.n}><Num n={it.n} /><span className="st-q">{it.q}{' '}{answers ? <b>{it.answer}</b> : <AnswerLine w={14} />}</span></li>
             ))}
           </ol>
         </div>
@@ -278,7 +287,7 @@ function BlockView({ block, young, answers = false }: { block: Block; young: boo
             <thead><tr><th>{block.chart.caption === 'Rita ett eget diagram' ? 'Sort' : ''}</th><th>Antal</th></tr></thead>
             <tbody>{block.chart.bars.map((b) => <tr key={b.label}><td>{b.label}</td><td>{b.value}</td></tr>)}</tbody>
           </table>
-          <figure className="st-chart st-chart-draw"><FigTop n={block.items[0]?.n} /><BarChart chart={block.chart} width={100} height={46} empty={!answers} /></figure>
+          <figure className="st-chart st-chart-draw"><FigTop n={block.items[0]?.n} /><BarChart chart={block.chart} width={100} height={young ? 37 : 40} empty={!answers} /></figure>
         </div>
       );
   }
@@ -308,8 +317,9 @@ function VisualView({ v, young, k = 1 }: { v: Visual; young: boolean; k?: number
 
 /**
  * The last guard against a sheet that does not fit its A4 page: when the tasks need more room than is
- * left, they are drawn a step smaller (data-fit 1–4 in sheet.css). Measured after every render and once
- * the fonts are in; layout sizes are not affected by the preview's scaling, so print gets the same steps.
+ * left, they are drawn one step smaller (data-fit="1" in sheet.css) – never more: the templates are cut
+ * to fit, and scripts/bladverket-sweep.mjs checks it. Measured after every render and once the fonts are
+ * in; layout sizes are not affected by the preview's scaling, so print gets the same.
  */
 function useFitToPage() {
   const ref = useRef<HTMLElement>(null);
@@ -319,10 +329,8 @@ function useFitToPage() {
     const fit = () => {
       const tasks = el.querySelector<HTMLElement>('.st-tasks');
       if (!tasks) return;
-      for (let f = 0; f <= 4; f++) {
-        el.dataset.fit = String(f);
-        if (tasks.scrollHeight <= tasks.clientHeight + 1) break;
-      }
+      el.dataset.fit = '0';
+      if (tasks.scrollHeight > tasks.clientHeight + 1) el.dataset.fit = '1';
     };
     fit();
     let live = true;
@@ -332,7 +340,8 @@ function useFitToPage() {
   return ref;
 }
 
-export function WorkSheet({ sheet, options }: { sheet: Sheet; options: SheetOptions }) {
+/** `mark`: the sheet's place in a booklet – "Blad 3" in the header and the page number at the foot. */
+export function WorkSheet({ sheet, options, mark }: { sheet: Sheet; options: SheetOptions; mark?: { label: string; page: number } }) {
   const young = sheet.grade <= 3;
   const extra: Extra = options.extra === 'kod' && !sheet.mystery ? 'lapp' : options.extra;
   const stages = (['ova', 'prova'] as const).map((st) => ({ st, blocks: sheet.blocks.filter((b) => b.stage === st) })).filter((x) => x.blocks.length);
@@ -341,7 +350,7 @@ export function WorkSheet({ sheet, options }: { sheet: Sheet; options: SheetOpti
     <article ref={ref} className={`st-sheet ${young ? 'st-young' : 'st-older'}`} data-ink={options.color ? 'color' : 'bw'} style={themeStyle(sheet.theme)} lang="sv">
       <header className="st-head">
         <div className="st-head-text">
-          <div className="st-kicker"><span>Matematik</span><span>Åk {sheet.grade}</span><Stars level={sheet.level} /></div>
+          <div className="st-kicker">{mark && <span className="st-kicker-mark">{mark.label}</span>}<span>Matematik</span><span>Åk {sheet.grade}</span><Stars level={sheet.level} /></div>
           <h1 className="st-title">{sheet.title}</h1>
           <div className="st-goal"><span className="st-goal-box" aria-hidden="true" />{sheet.goal}</div>
         </div>
@@ -399,12 +408,12 @@ export function WorkSheet({ sheet, options }: { sheet: Sheet; options: SheetOpti
       <section className={options.app ? 'st-pair st-pair-qr' : 'st-pair'}>
         <div className="st-recall">
           <h3><span className="st-stage-tag st-tag-soft">Minns du?</span><span className="st-from">{sheet.recall.from}</span></h3>
-          {sheet.recall.items.map((it, i) => <p key={i}><span className="st-dash">{String.fromCharCode(97 + i)}</span><span><Rich text={it.q} box={14} />{!it.q.includes('□') && <> <AnswerLine w={16} /></>}</span></p>)}
+          {sheet.recall.items.map((it, i) => <p key={i}><span className="st-dash">{String.fromCharCode(97 + i)}</span><span><Rich text={it.q} box={11} />{!it.q.includes('□') && <> <AnswerLine w={16} /></>}</span></p>)}
         </div>
         <div className="st-challenge">
           <h3><StarIcon filled size={5} /> Utmaningen <span className="st-from">för dig som vill</span></h3>
           <p><Rich text={sheet.challenge.text} /></p>
-          <div className="st-word-answer">Svar: <AnswerLine w={34} /></div>
+          <div className="st-word-answer">{sheet.challenge.open ? <AnswerLine w={options.app ? 40 : 62} /> : <>Svar: <AnswerLine w={34} /></>}</div>
         </div>
         {options.app && (
           <div className="st-qr">
@@ -418,7 +427,7 @@ export function WorkSheet({ sheet, options }: { sheet: Sheet; options: SheetOpti
         <section className="st-code">
           <h3><span className="st-stage-tag">Hemlig kod</span><span className="st-from">Leta upp ditt svar på uppgiften. Skriv bokstaven i rutan med samma nummer.</span></h3>
           <div className="st-code-body">
-            <div className="st-code-word">
+            <div className="st-code-word" style={{ width: `${Math.min(100, sheet.mystery.numbers.length * 11.9 - 1.4)}mm` }}>
               {sheet.mystery.numbers.map((n) => <span key={n} className="st-code-slot"><span className="st-code-n">{n}</span><span className="st-code-box" /></span>)}
             </div>
             <div className="st-code-key">
@@ -429,6 +438,7 @@ export function WorkSheet({ sheet, options }: { sheet: Sheet; options: SheetOpti
       )}
 
       <p className="st-brand">skolappar.org/bladverket</p>
+      {mark && <p className="st-pageno">{mark.page}</p>}
 
       {extra === 'lapp' && (
         <section className="st-exit">
@@ -514,7 +524,7 @@ export function AnswerKey({ sheet, options, gradeLabel }: { sheet: Sheet; option
           )}
           <div className="st-facit-block st-teacher">
             <h3>Till läraren</h3>
-            <p>{sheet.talk}</p>
+            <p><Rich text={sheet.talk} /></p>
           </div>
         </section>
       </div>

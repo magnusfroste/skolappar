@@ -8,7 +8,7 @@ import { guideMarkdown, GUIDE_TITLE } from './guide.mjs';
 import { landing } from './landing.mjs';
 import { TERMS } from './mailings.mjs';
 import { lessonCode } from './klass.mjs';
-import { SHEET_TEMPLATES, BLADVERKET_TITLE, BLADVERKET_SUBTITLE, BLADVERKET_DESCRIPTION, CURRICULUM, curriculumPoint, gradeSpan, sheetTemplate } from './content/bladverket.mjs';
+import { SHEET_TEMPLATES, BLADVERKET_TITLE, BLADVERKET_SUBTITLE, BLADVERKET_DESCRIPTION, HAFTEN_TITLE, HAFTEN_SUBTITLE, HAFTEN_DESCRIPTION, HAFTEN_AREAS, CURRICULUM, curriculumPoint, gradeSpan, sheetTemplate } from './content/bladverket.mjs';
 
 import { laroplanHtml, LAROPLAN_BASE } from './laroplan.mjs';
 
@@ -206,7 +206,15 @@ export function pageFor(path, { store, siteUrl, laroplan }) {
   if (p === '/bladverket') {
     return { status: 200, canonical: canonical(p), title: fullTitle(`${BLADVERKET_TITLE} – ${BLADVERKET_SUBTITLE}`), description: BLADVERKET_DESCRIPTION,
       body: `<h1>${esc(BLADVERKET_TITLE)} – ${esc(BLADVERKET_SUBTITLE)}</h1><p>${esc(BLADVERKET_DESCRIPTION)}</p>` +
-        `<ul>${SHEET_TEMPLATES.map((t) => `<li><a href="/bladverket/${t.id}">${esc(t.title)}</a> – ${esc(t.subtitle)}, ${esc(gradeSpan(t))}</li>`).join('')}</ul>` };
+        `<ul>${SHEET_TEMPLATES.map((t) => `<li><a href="/bladverket/${t.id}">${esc(t.title)}</a> – ${esc(t.subtitle)}, ${esc(gradeSpan(t))}</li>`).join('')}</ul>` +
+        `<p><a href="/bladverket/haften">${esc(HAFTEN_TITLE)}</a> – ${esc(HAFTEN_SUBTITLE)}</p>` };
+  }
+  // Häften: a whole work area as a planned booklet (the address carries the settings; the page is one)
+  if (p === '/bladverket/haften') {
+    return { status: 200, canonical: canonical(p), title: fullTitle(`${HAFTEN_TITLE} – ${HAFTEN_SUBTITLE}`), description: HAFTEN_DESCRIPTION,
+      body: `<h1>${esc(HAFTEN_TITLE)} – ${esc(HAFTEN_SUBTITLE)}</h1><p>${esc(HAFTEN_DESCRIPTION)}</p>` +
+        `<ul>${HAFTEN_AREAS.map((a) => `<li>${esc(sheetTemplate(a.area).title)}: ${a.grades.map((g) => `<a href="/bladverket/haften?omrade=${a.area}&amp;ak=${g}">häfte för åk ${g}</a>`).join(', ')}</li>`).join('')}</ul>` +
+        `<p><a href="/bladverket">${esc(BLADVERKET_TITLE)}</a></p>` };
   }
   const sheet = /^\/bladverket\/([a-z-]+)$/.exec(p);
   if (sheet) {
