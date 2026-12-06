@@ -922,16 +922,16 @@
             "Ett program som fungerar går inte att göra bättre."
           ],
           "blad": [
-            {"id":"MA-9-09-01","typ":"teori","titel":"Talföljder med formel","mal":["MA-9-09.1"],"status":"planerad"},
-            {"id":"MA-9-09-02","typ":"ovning","titel":"Aritmetisk eller geometrisk?","mal":["MA-9-09.1"],"status":"planerad"},
-            {"id":"MA-9-09-03","typ":"teori","titel":"Algoritmer som söker svaret","mal":["MA-9-09.2"],"status":"planerad"},
-            {"id":"MA-9-09-04","typ":"ovning","titel":"Pröva med program","mal":["MA-9-09.2"],"status":"planerad"},
-            {"id":"MA-9-09-05","typ":"teori","titel":"Snabbare! Förbättra algoritmen","mal":["MA-9-09.3"],"status":"planerad"},
-            {"id":"MA-9-09-06","typ":"ovning","titel":"Testa och förbättra","mal":["MA-9-09.3"],"status":"planerad"},
-            {"id":"MA-9-09-07","typ":"sammanfattning","titel":"Sammanfattning: talföljder och algoritmer","mal":["MA-9-09.1","MA-9-09.2","MA-9-09.3"],"status":"planerad"},
-            {"id":"MA-9-09-08","typ":"diagnos","titel":"Diagnos: talföljder och algoritmer","mal":["MA-9-09.1","MA-9-09.2","MA-9-09.3"],"status":"planerad"},
-            {"id":"MA-9-09-09","typ":"repetition","titel":"Repetition: talföljder och algoritmer","mal":["MA-9-09.1","MA-9-09.2","MA-9-09.3"],"status":"planerad"},
-            {"id":"MA-9-09-10","typ":"utmaning","titel":"Utmaning: talföljder och algoritmer","mal":["MA-9-09.1","MA-9-09.2","MA-9-09.3"],"status":"planerad"}
+            {"id":"MA-9-09-01","typ":"teori","titel":"Talföljder med formel","mal":["MA-9-09.1"],"status":"utkast"},
+            {"id":"MA-9-09-02","typ":"ovning","titel":"Aritmetisk eller geometrisk?","mal":["MA-9-09.1"],"status":"utkast"},
+            {"id":"MA-9-09-03","typ":"teori","titel":"Algoritmer som söker svaret","mal":["MA-9-09.2"],"status":"utkast"},
+            {"id":"MA-9-09-04","typ":"ovning","titel":"Pröva med program","mal":["MA-9-09.2"],"status":"utkast"},
+            {"id":"MA-9-09-05","typ":"teori","titel":"Snabbare! Förbättra algoritmen","mal":["MA-9-09.3"],"status":"utkast"},
+            {"id":"MA-9-09-06","typ":"ovning","titel":"Testa och förbättra","mal":["MA-9-09.3"],"status":"utkast"},
+            {"id":"MA-9-09-07","typ":"sammanfattning","titel":"Sammanfattning: talföljder och algoritmer","mal":["MA-9-09.1","MA-9-09.2","MA-9-09.3"],"status":"utkast"},
+            {"id":"MA-9-09-08","typ":"diagnos","titel":"Diagnos: talföljder och algoritmer","mal":["MA-9-09.1","MA-9-09.2","MA-9-09.3"],"status":"utkast"},
+            {"id":"MA-9-09-09","typ":"repetition","titel":"Repetition: talföljder och algoritmer","mal":["MA-9-09.1","MA-9-09.2","MA-9-09.3"],"status":"utkast"},
+            {"id":"MA-9-09-10","typ":"utmaning","titel":"Utmaning: talföljder och algoritmer","mal":["MA-9-09.1","MA-9-09.2","MA-9-09.3"],"status":"utkast"}
           ] },
         { "id": "MA-9-10", "titel": "Slutspurten: problemlösning, resonemang och repetition", "termin": "vt", "veckor": 3,
           "laroplan": ["MA.7-9.6.1","MA.7-9.6.2","MA.7-9.6.3","MA.7-9.1.5","MA.7-9.1.6"], "forkunskaper": ["MA-8-11","MA-9-03"],
