@@ -1192,23 +1192,23 @@
           "Ett svar som räknats fram måste vara rimligt."
         ],
         "blad": [
-          {"id":"MA-6-12-01","typ":"teori","titel":"Problemlösarens verktygslåda","mal":["MA-6-12.1"],"status":"planerad"},
-          {"id":"MA-6-12-02","typ":"ovning","titel":"Ett problem – tre lösningar","mal":["MA-6-12.1"],"status":"planerad"},
-          {"id":"MA-6-12-03","typ":"teori","titel":"Redovisa så att andra förstår","mal":["MA-6-12.2"],"status":"planerad"},
-          {"id":"MA-6-12-04","typ":"ovning","titel":"Rätta lösningen","mal":["MA-6-12.2"],"status":"planerad"},
-          {"id":"MA-6-12-05","typ":"teori","titel":"Gör matematik av vardagen","mal":["MA-6-12.3"],"status":"planerad"},
-          {"id":"MA-6-12-06","typ":"ovning","titel":"Tidtabellen, kvittot och receptet","mal":["MA-6-12.3"],"status":"planerad"},
-          {"id":"MA-6-12-07","typ":"teori","titel":"Alltid, ibland eller aldrig sant?","mal":["MA-6-12.4"],"status":"planerad"},
-          {"id":"MA-6-12-08","typ":"ovning","titel":"Visa eller motbevisa","mal":["MA-6-12.4"],"status":"planerad"},
-          {"id":"MA-6-12-09","typ":"ovning","titel":"Stora repetitionen: tal och räkning","mal":["MA-6-12.5"],"status":"planerad"},
-          {"id":"MA-6-12-10","typ":"ovning","titel":"Stora repetitionen: algebra och samband","mal":["MA-6-12.5"],"status":"planerad"},
-          {"id":"MA-6-12-11","typ":"ovning","titel":"Stora repetitionen: geometri","mal":["MA-6-12.5"],"status":"planerad"},
-          {"id":"MA-6-12-12","typ":"ovning","titel":"Stora repetitionen: statistik och sannolikhet","mal":["MA-6-12.5"],"status":"planerad"},
-          {"id":"MA-6-12-13","typ":"projekt","titel":"Planera klassresan","mal":["MA-6-12.1","MA-6-12.2","MA-6-12.3"],"status":"planerad"},
-          {"id":"MA-6-12-14","typ":"sammanfattning","titel":"Matematiken i åk 4–6 på en sida","mal":["MA-6-12.1","MA-6-12.2","MA-6-12.3","MA-6-12.4","MA-6-12.5"],"status":"planerad"},
-          {"id":"MA-6-12-15","typ":"diagnos","titel":"Slutdiagnos för åk 6","mal":["MA-6-12.1","MA-6-12.2","MA-6-12.3","MA-6-12.4","MA-6-12.5"],"status":"planerad"},
-          {"id":"MA-6-12-16","typ":"repetition","titel":"Repetition: problemlösning och resonemang","mal":["MA-6-12.1","MA-6-12.2","MA-6-12.4"],"status":"planerad"},
-          {"id":"MA-6-12-17","typ":"utmaning","titel":"Utmaning: de stora problemen","mal":["MA-6-12.1","MA-6-12.2","MA-6-12.4"],"status":"planerad"}
+          {"id":"MA-6-12-01","typ":"teori","titel":"Problemlösarens verktygslåda","mal":["MA-6-12.1"],"status":"utkast"},
+          {"id":"MA-6-12-02","typ":"ovning","titel":"Ett problem – tre lösningar","mal":["MA-6-12.1"],"status":"utkast"},
+          {"id":"MA-6-12-03","typ":"teori","titel":"Redovisa så att andra förstår","mal":["MA-6-12.2"],"status":"utkast"},
+          {"id":"MA-6-12-04","typ":"ovning","titel":"Rätta lösningen","mal":["MA-6-12.2"],"status":"utkast"},
+          {"id":"MA-6-12-05","typ":"teori","titel":"Gör matematik av vardagen","mal":["MA-6-12.3"],"status":"utkast"},
+          {"id":"MA-6-12-06","typ":"ovning","titel":"Tidtabellen, kvittot och receptet","mal":["MA-6-12.3"],"status":"utkast"},
+          {"id":"MA-6-12-07","typ":"teori","titel":"Alltid, ibland eller aldrig sant?","mal":["MA-6-12.4"],"status":"utkast"},
+          {"id":"MA-6-12-08","typ":"ovning","titel":"Visa eller motbevisa","mal":["MA-6-12.4"],"status":"utkast"},
+          {"id":"MA-6-12-09","typ":"ovning","titel":"Stora repetitionen: tal och räkning","mal":["MA-6-12.5"],"status":"utkast"},
+          {"id":"MA-6-12-10","typ":"ovning","titel":"Stora repetitionen: algebra och samband","mal":["MA-6-12.5"],"status":"utkast"},
+          {"id":"MA-6-12-11","typ":"ovning","titel":"Stora repetitionen: geometri","mal":["MA-6-12.5"],"status":"utkast"},
+          {"id":"MA-6-12-12","typ":"ovning","titel":"Stora repetitionen: statistik och sannolikhet","mal":["MA-6-12.5"],"status":"utkast"},
+          {"id":"MA-6-12-13","typ":"projekt","titel":"Planera klassresan","mal":["MA-6-12.1","MA-6-12.2","MA-6-12.3"],"status":"utkast"},
+          {"id":"MA-6-12-14","typ":"sammanfattning","titel":"Matematiken i åk 4–6 på en sida","mal":["MA-6-12.1","MA-6-12.2","MA-6-12.3","MA-6-12.4","MA-6-12.5"],"status":"utkast"},
+          {"id":"MA-6-12-15","typ":"diagnos","titel":"Slutdiagnos för åk 6","mal":["MA-6-12.1","MA-6-12.2","MA-6-12.3","MA-6-12.4","MA-6-12.5"],"status":"utkast"},
+          {"id":"MA-6-12-16","typ":"repetition","titel":"Repetition: problemlösning och resonemang","mal":["MA-6-12.1","MA-6-12.2","MA-6-12.4"],"status":"utkast"},
+          {"id":"MA-6-12-17","typ":"utmaning","titel":"Utmaning: de stora problemen","mal":["MA-6-12.1","MA-6-12.2","MA-6-12.4"],"status":"utkast"}
         ]
       }
     ]
