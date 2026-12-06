@@ -244,17 +244,17 @@
       "Det medierna visar av en religion är hur alla troende är."
      ],
      "blad": [
-      { "id": "RE-5-03-01", "typ": "teori", "titel": "Abrahams barn", "mal": ["RE-5-03.1"], "status": "planerad" },
-      { "id": "RE-5-03-02", "typ": "ovning", "titel": "Lika i tre religioner", "mal": ["RE-5-03.1"], "status": "planerad" },
-      { "id": "RE-5-03-03", "typ": "teori", "titel": "Tre svar på samma frågor", "mal": ["RE-5-03.2"], "status": "planerad" },
-      { "id": "RE-5-03-04", "typ": "ovning", "titel": "Jämför i en tabell", "mal": ["RE-5-03.2"], "status": "planerad" },
-      { "id": "RE-5-03-05", "typ": "teori", "titel": "Jerusalem – helig för tre", "mal": ["RE-5-03.1"], "status": "planerad" },
-      { "id": "RE-5-03-06", "typ": "teori", "titel": "Religioner i medier", "mal": ["RE-5-03.3"], "status": "planerad" },
-      { "id": "RE-5-03-07", "typ": "ovning", "titel": "Källuppgift: rubriken och bilden", "mal": ["RE-5-03.3"], "status": "planerad" },
-      { "id": "RE-5-03-08", "typ": "sammanfattning", "titel": "Sammanfattning: Tre religioner med samma rötter", "mal": ["RE-5-03.1", "RE-5-03.2", "RE-5-03.3"], "status": "planerad" },
-      { "id": "RE-5-03-09", "typ": "diagnos", "titel": "Diagnos: Tre religioner med samma rötter", "mal": ["RE-5-03.1", "RE-5-03.2", "RE-5-03.3"], "status": "planerad" },
-      { "id": "RE-5-03-10", "typ": "repetition", "titel": "En gång till: likheter och skillnader", "mal": ["RE-5-03.1", "RE-5-03.2", "RE-5-03.3"], "status": "planerad" },
-      { "id": "RE-5-03-11", "typ": "utmaning", "titel": "Utmaning: Samtalet vid bordet", "mal": ["RE-5-03.1", "RE-5-03.2", "RE-5-03.3"], "status": "planerad" }
+      { "id": "RE-5-03-01", "typ": "teori", "titel": "Abrahams barn", "mal": ["RE-5-03.1"], "status": "utkast" },
+      { "id": "RE-5-03-02", "typ": "ovning", "titel": "Lika i tre religioner", "mal": ["RE-5-03.1"], "status": "utkast" },
+      { "id": "RE-5-03-03", "typ": "teori", "titel": "Tre svar på samma frågor", "mal": ["RE-5-03.2"], "status": "utkast" },
+      { "id": "RE-5-03-04", "typ": "ovning", "titel": "Jämför i en tabell", "mal": ["RE-5-03.2"], "status": "utkast" },
+      { "id": "RE-5-03-05", "typ": "teori", "titel": "Jerusalem – helig för tre", "mal": ["RE-5-03.1"], "status": "utkast" },
+      { "id": "RE-5-03-06", "typ": "teori", "titel": "Religioner i medier", "mal": ["RE-5-03.3"], "status": "utkast" },
+      { "id": "RE-5-03-07", "typ": "ovning", "titel": "Källuppgift: rubriken och bilden", "mal": ["RE-5-03.3"], "status": "utkast" },
+      { "id": "RE-5-03-08", "typ": "sammanfattning", "titel": "Sammanfattning: Tre religioner med samma rötter", "mal": ["RE-5-03.1", "RE-5-03.2", "RE-5-03.3"], "status": "utkast" },
+      { "id": "RE-5-03-09", "typ": "diagnos", "titel": "Diagnos: Tre religioner med samma rötter", "mal": ["RE-5-03.1", "RE-5-03.2", "RE-5-03.3"], "status": "utkast" },
+      { "id": "RE-5-03-10", "typ": "repetition", "titel": "En gång till: likheter och skillnader", "mal": ["RE-5-03.1", "RE-5-03.2", "RE-5-03.3"], "status": "utkast" },
+      { "id": "RE-5-03-11", "typ": "utmaning", "titel": "Utmaning: Samtalet vid bordet", "mal": ["RE-5-03.1", "RE-5-03.2", "RE-5-03.3"], "status": "utkast" }
      ]
     }
    ]
