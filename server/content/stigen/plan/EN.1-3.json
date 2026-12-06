@@ -132,18 +132,18 @@
             "\"This is\" kan bara användas om saker, inte om människor."
           ],
           "blad": [
-            { "id": "EN-1-05-01", "typ": "teori", "titel": "The family: mum, dad, sister, brother", "mal": ["EN-1-05.1"], "status": "planerad" },
-            { "id": "EN-1-05-02", "typ": "ovning", "titel": "Vem är vem?", "mal": ["EN-1-05.1"], "status": "planerad" },
-            { "id": "EN-1-05-03", "typ": "teori", "titel": "Grandma, grandpa and the baby", "mal": ["EN-1-05.1"], "status": "planerad" },
-            { "id": "EN-1-05-04", "typ": "teori", "titel": "This is my …", "mal": ["EN-1-05.2"], "status": "planerad" },
-            { "id": "EN-1-05-05", "typ": "ovning", "titel": "Presentera familjen Green", "mal": ["EN-1-05.2"], "status": "planerad" },
-            { "id": "EN-1-05-06", "typ": "las", "titel": "Läs: Sam's family", "mal": ["EN-1-05.3"], "status": "planerad" },
-            { "id": "EN-1-05-07", "typ": "ovning", "titel": "Läs och rita: A family", "mal": ["EN-1-05.3"], "status": "planerad" },
-            { "id": "EN-1-05-08", "typ": "las", "titel": "Ramsa: Family fingers", "mal": ["EN-1-05.1"], "status": "planerad" },
-            { "id": "EN-1-05-09", "typ": "sammanfattning", "titel": "Sammanfattning: My family", "mal": ["EN-1-05.1","EN-1-05.2","EN-1-05.3"], "status": "planerad" },
-            { "id": "EN-1-05-10", "typ": "diagnos", "titel": "Diagnos: My family", "mal": ["EN-1-05.1","EN-1-05.2","EN-1-05.3"], "status": "planerad" },
-            { "id": "EN-1-05-11", "typ": "repetition", "titel": "En gång till: familjeorden", "mal": ["EN-1-05.1","EN-1-05.2","EN-1-05.3"], "status": "planerad" },
-            { "id": "EN-1-05-12", "typ": "utmaning", "titel": "Utmaning: gör en minibok – A family", "mal": ["EN-1-05.1","EN-1-05.2","EN-1-05.3"], "status": "planerad" }
+            { "id": "EN-1-05-01", "typ": "teori", "titel": "The family: mum, dad, sister, brother", "mal": ["EN-1-05.1"], "status": "utkast" },
+            { "id": "EN-1-05-02", "typ": "ovning", "titel": "Vem är vem?", "mal": ["EN-1-05.1"], "status": "utkast" },
+            { "id": "EN-1-05-03", "typ": "teori", "titel": "Grandma, grandpa and the baby", "mal": ["EN-1-05.1"], "status": "utkast" },
+            { "id": "EN-1-05-04", "typ": "teori", "titel": "This is my …", "mal": ["EN-1-05.2"], "status": "utkast" },
+            { "id": "EN-1-05-05", "typ": "ovning", "titel": "Presentera familjen Green", "mal": ["EN-1-05.2"], "status": "utkast" },
+            { "id": "EN-1-05-06", "typ": "las", "titel": "Läs: Sam's family", "mal": ["EN-1-05.3"], "status": "utkast" },
+            { "id": "EN-1-05-07", "typ": "ovning", "titel": "Läs och rita: A family", "mal": ["EN-1-05.3"], "status": "utkast" },
+            { "id": "EN-1-05-08", "typ": "las", "titel": "Ramsa: Family fingers", "mal": ["EN-1-05.1"], "status": "utkast" },
+            { "id": "EN-1-05-09", "typ": "sammanfattning", "titel": "Sammanfattning: My family", "mal": ["EN-1-05.1","EN-1-05.2","EN-1-05.3"], "status": "utkast" },
+            { "id": "EN-1-05-10", "typ": "diagnos", "titel": "Diagnos: My family", "mal": ["EN-1-05.1","EN-1-05.2","EN-1-05.3"], "status": "utkast" },
+            { "id": "EN-1-05-11", "typ": "repetition", "titel": "En gång till: familjeorden", "mal": ["EN-1-05.1","EN-1-05.2","EN-1-05.3"], "status": "utkast" },
+            { "id": "EN-1-05-12", "typ": "utmaning", "titel": "Utmaning: gör en minibok – A family", "mal": ["EN-1-05.1","EN-1-05.2","EN-1-05.3"], "status": "utkast" }
           ] }
       ] },
     { "ak": "2",
