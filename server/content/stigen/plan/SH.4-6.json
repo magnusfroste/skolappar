@@ -321,22 +321,22 @@
       "Kungen bestämmer över regeringen."
      ],
      "blad": [
-      { "id": "SH-6-01-01", "typ": "teori", "titel": "Makten utgår från folket", "mal": ["SH-6-01.1"], "status": "planerad" },
-      { "id": "SH-6-01-02", "typ": "ovning", "titel": "Grundlagarna", "mal": ["SH-6-01.1"], "status": "planerad" },
-      { "id": "SH-6-01-03", "typ": "teori", "titel": "Riksdagen", "mal": ["SH-6-01.2"], "status": "planerad" },
-      { "id": "SH-6-01-04", "typ": "teori", "titel": "Regeringen", "mal": ["SH-6-01.2"], "status": "planerad" },
-      { "id": "SH-6-01-05", "typ": "ovning", "titel": "Riksdag eller regering?", "mal": ["SH-6-01.2"], "status": "planerad" },
-      { "id": "SH-6-01-06", "typ": "teori", "titel": "Valdagen", "mal": ["SH-6-01.3"], "status": "planerad" },
-      { "id": "SH-6-01-07", "typ": "ovning", "titel": "Från röst till mandat", "mal": ["SH-6-01.3"], "status": "planerad" },
-      { "id": "SH-6-01-08", "typ": "teori", "titel": "Partier och idéer", "mal": ["SH-6-01.4"], "status": "planerad" },
-      { "id": "SH-6-01-09", "typ": "ovning", "titel": "Skiljelinjer: samma fråga – olika svar", "mal": ["SH-6-01.4"], "status": "planerad" },
-      { "id": "SH-6-01-10", "typ": "teori", "titel": "Hur blir en lag till?", "mal": ["SH-6-01.5"], "status": "planerad" },
-      { "id": "SH-6-01-11", "typ": "ovning", "titel": "Lagens väg", "mal": ["SH-6-01.5"], "status": "planerad" },
-      { "id": "SH-6-01-12", "typ": "laboration", "titel": "Klassens riksdag", "mal": ["SH-6-01.2", "SH-6-01.5"], "status": "planerad" },
-      { "id": "SH-6-01-13", "typ": "sammanfattning", "titel": "Sammanfattning: Så styrs Sverige", "mal": ["SH-6-01.1", "SH-6-01.2", "SH-6-01.3", "SH-6-01.4", "SH-6-01.5"], "status": "planerad" },
-      { "id": "SH-6-01-14", "typ": "diagnos", "titel": "Diagnos: Så styrs Sverige", "mal": ["SH-6-01.1", "SH-6-01.2", "SH-6-01.3", "SH-6-01.4", "SH-6-01.5"], "status": "planerad" },
-      { "id": "SH-6-01-15", "typ": "repetition", "titel": "En gång till: hur Sverige styrs", "mal": ["SH-6-01.1", "SH-6-01.2", "SH-6-01.3", "SH-6-01.4", "SH-6-01.5"], "status": "planerad" },
-      { "id": "SH-6-01-16", "typ": "utmaning", "titel": "Utmaning: Bilda regering", "mal": ["SH-6-01.1", "SH-6-01.2", "SH-6-01.3", "SH-6-01.4", "SH-6-01.5"], "status": "planerad" }
+      { "id": "SH-6-01-01", "typ": "teori", "titel": "Makten utgår från folket", "mal": ["SH-6-01.1"], "status": "utkast" },
+      { "id": "SH-6-01-02", "typ": "ovning", "titel": "Grundlagarna", "mal": ["SH-6-01.1"], "status": "utkast" },
+      { "id": "SH-6-01-03", "typ": "teori", "titel": "Riksdagen", "mal": ["SH-6-01.2"], "status": "utkast" },
+      { "id": "SH-6-01-04", "typ": "teori", "titel": "Regeringen", "mal": ["SH-6-01.2"], "status": "utkast" },
+      { "id": "SH-6-01-05", "typ": "ovning", "titel": "Riksdag eller regering?", "mal": ["SH-6-01.2"], "status": "utkast" },
+      { "id": "SH-6-01-06", "typ": "teori", "titel": "Valdagen", "mal": ["SH-6-01.3"], "status": "utkast" },
+      { "id": "SH-6-01-07", "typ": "ovning", "titel": "Från röst till mandat", "mal": ["SH-6-01.3"], "status": "utkast" },
+      { "id": "SH-6-01-08", "typ": "teori", "titel": "Partier och idéer", "mal": ["SH-6-01.4"], "status": "utkast" },
+      { "id": "SH-6-01-09", "typ": "ovning", "titel": "Skiljelinjer: samma fråga – olika svar", "mal": ["SH-6-01.4"], "status": "utkast" },
+      { "id": "SH-6-01-10", "typ": "teori", "titel": "Hur blir en lag till?", "mal": ["SH-6-01.5"], "status": "utkast" },
+      { "id": "SH-6-01-11", "typ": "ovning", "titel": "Lagens väg", "mal": ["SH-6-01.5"], "status": "utkast" },
+      { "id": "SH-6-01-12", "typ": "laboration", "titel": "Klassens riksdag", "mal": ["SH-6-01.2", "SH-6-01.5"], "status": "utkast" },
+      { "id": "SH-6-01-13", "typ": "sammanfattning", "titel": "Sammanfattning: Så styrs Sverige", "mal": ["SH-6-01.1", "SH-6-01.2", "SH-6-01.3", "SH-6-01.4", "SH-6-01.5"], "status": "utkast" },
+      { "id": "SH-6-01-14", "typ": "diagnos", "titel": "Diagnos: Så styrs Sverige", "mal": ["SH-6-01.1", "SH-6-01.2", "SH-6-01.3", "SH-6-01.4", "SH-6-01.5"], "status": "utkast" },
+      { "id": "SH-6-01-15", "typ": "repetition", "titel": "En gång till: hur Sverige styrs", "mal": ["SH-6-01.1", "SH-6-01.2", "SH-6-01.3", "SH-6-01.4", "SH-6-01.5"], "status": "utkast" },
+      { "id": "SH-6-01-16", "typ": "utmaning", "titel": "Utmaning: Bilda regering", "mal": ["SH-6-01.1", "SH-6-01.2", "SH-6-01.3", "SH-6-01.4", "SH-6-01.5"], "status": "utkast" }
      ]
     },
     {
