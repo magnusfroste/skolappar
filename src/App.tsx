@@ -36,6 +36,7 @@ const ClassJoin = lazy(() => import("./pages/ClassJoin"));
 const Bladverket = lazy(() => import("./pages/Bladverket"));
 const BladverketSheet = lazy(() => import("./pages/BladverketSheet"));
 const BladverketHaften = lazy(() => import("./pages/BladverketHaften"));
+const WhatToKnow = lazy(() => import("./pages/WhatToKnow"));
 
 
 const queryClient = new QueryClient({
@@ -82,6 +83,9 @@ const App = () => (
             <Route path="/bladverket" element={<Bladverket />} />
             <Route path="/bladverket/haften" element={<BladverketHaften />} />
             <Route path="/bladverket/:template" element={<BladverketSheet />} />
+            <Route path="/vad-ska-man-kunna" element={<WhatToKnow />} />
+            <Route path="/vad-ska-man-kunna/:subject" element={<WhatToKnow />} />
+            <Route path="/vad-ska-man-kunna/:subject/:grade" element={<WhatToKnow />} />
             <Route path="/stenciler" element={<Navigate to="/bladverket" replace />} />
             <Route path="/stenciler/*" element={<Navigate to="/bladverket" replace />} />
 

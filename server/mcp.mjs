@@ -24,7 +24,7 @@ const DESTRUCTIVE = { readOnlyHint: false, destructiveHint: true, openWorldHint:
 
 const defined = (o) => Object.fromEntries(Object.entries(o).filter(([, v]) => v !== undefined));
 
-export function createTools({ store, images, checkApp, journey, curriculum }) {
+export function createTools({ store, images, checkApp, journey, curriculum, checkCurriculumNow }) {
   const appRefId = { ...uuid, description: APP_REF_HINT };
   const tools = [
     {
@@ -608,6 +608,16 @@ export function createTools({ store, images, checkApp, journey, curriculum }) {
       },
     },
     {
+      name: 'check_curriculum',
+      title: 'Har läroplanen ändrats hos Skolverket?',
+      description: 'Jämför läroplanen vi har sparad (centralt innehåll, syfte, kriterier, läroplanens delar) med Skolverkets öppna data: version, ändringsdatum och själva texten. ' +
+        'Ändrar ingenting. Servern gör samma kontroll en gång om dygnet; senaste svaret står också i platform_stats (curriculum_check). ' +
+        'changed: true betyder att scripts/lgr22.mjs behöver köras och diffen läsas.',
+      inputSchema: obj({}),
+      annotations: { ...RO, openWorldHint: true },
+      handler: async () => (checkCurriculumNow ? await checkCurriculumNow() : fail('Kontrollen är inte tillgänglig här.')),
+    },
+    {
       name: 'set_setting',
       title: 'Ändra inställning',
       description: 'Skriv en plattformsinställning (varumärke, tema, typsnitt, SEO/AEO, analys, startsidans sektioner). Värdet är JSON.',
@@ -632,8 +642,8 @@ function fail(message) {
   throw new ToolFailure(message);
 }
 
-export function createMcpHandler({ store, images, checkApp, journey, content, curriculum, siteUrl = 'https://www.skolappar.org', log = console }) {
-  const adminTools = createTools({ store, images, checkApp, journey, curriculum });
+export function createMcpHandler({ store, images, checkApp, journey, content, curriculum, checkCurriculumNow, siteUrl = 'https://www.skolappar.org', log = console }) {
+  const adminTools = createTools({ store, images, checkApp, journey, curriculum, checkCurriculumNow });
   const publicTools = createPublicTools({ store, images, checkApp, content, curriculum, siteUrl, fail, imageHint: IMAGE_HINT, categoryHint: CATEGORY_HINT });
   // With a key: the administration, plus the open tools it has no version of (submit_app, app_status …).
   const adminNames = new Set(adminTools.map((t) => t.name));

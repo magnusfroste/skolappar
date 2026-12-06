@@ -29,6 +29,10 @@ Then check and submit the app over MCP at https://www.skolappar.org/mcp (`check_
 
 The template is free to use and change, with or without saying where it came from.
 
+`LICENSE` is an MIT licence for your app: write the year and your first name (or the app's name) on its
+second line. It covers your code; Kotten's pictures and recorded voices keep their own terms, as the
+file says. With it in a public repository the app is open source (`source_url` in `submit_app`).
+
 ## Uppläsning
 
 Frågorna läses upp med inspelade repliker i `ljud/` (en MP3 per replik, gjorda med Shipholms

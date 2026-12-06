@@ -39,6 +39,11 @@
 - Every public page is rendered by the server too (`server/prerender.mjs`): a new route in `src/App.tsx` needs a
   case in `pageFor` (title, description, canonical, text) or it answers 404. Canonical addresses never point
   to another page.
+- The curriculum is data with a version (`server/curriculum.mjs`): code never names the curriculum or its last term, and
+  text shown as the curriculum's words is the stored text, exact (`isQuote`; a test reads every page). An explanation of
+  ours is marked as ours. The curriculum gives content per stage – never write what belongs to one grade, never say
+  what grade a child would get. Facts about 2028 live in `server/content/laroplan-2028.json` with source and date;
+  the proposals under `docs/laroplan-2028-PROPOSAL-…` are never shown as rules.
 - Articles (resources) are Markdown. Agents edit parts of one with `edit_resource` (old_str/new_str or a whole
   section under a heading, all or nothing) after reading it with `get_resource`.
 - Reuse a shared app-thumbnail component across card variants so screenshot and fallback behaviour stays consistent.
