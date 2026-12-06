@@ -41,6 +41,9 @@ const zero = () => ({ planerad: 0, utkast: 0, granskad: 0, utprovad: 0 });
 /** {planerad, utkast, granskad, utprovad} -> what the pages show: all, written, reviewed, tried. */
 const tally = (c) => ({ totalt: c.planerad + c.utkast + c.granskad + c.utprovad, skrivna: c.utkast + c.granskad + c.utprovad, granskade: c.granskad + c.utprovad, utprovade: c.utprovad, utkast: c.utkast });
 
+/** How many figures of a parsed sheet are still to draw (`rita:`), read from the file without rendering it. */
+const ritaOf = (parsed) => parsed.parts.filter((p) => p.kind === 'block' && p.name === 'figur' && /^rita:\s*\S/.test(p.lines.join('\n').trim())).length;
+
 export function loadStigen({ curriculum, dir = defaultDir, siteUrl = 'https://www.skolappar.org', log = console } = {}) {
   const problems = [];   // what the files themselves show to be wrong (the checker says more)
   const problem = (where, text) => problems.push({ where, text });
@@ -122,8 +125,10 @@ export function loadStigen({ curriculum, dir = defaultDir, siteUrl = 'https://ww
           if (parsed.unclosed) problem(id, `blocket :::${parsed.unclosed} är inte stängt`);
           sheet.written = true;
           sheet.file = `blad/${kod}/${ak}/${unit}/${f}`;
-          sheet.source = source;
-          sheet.parsed = parsed;
+          // Only what the lists need stays in memory; the text is read again when a sheet is shown (10 000 sheets
+          // parsed and kept would need more memory than the app has).
+          sheet.abs = join(bladDir, kod, ak, unit, f);
+          sheet.rita = ritaOf(parsed);
           sheet.meta = parsed.meta;
           sheet.status = WRITTEN.includes(parsed.meta.status) ? parsed.meta.status : 'utkast';
           if (parsed.meta.titel) sheet.titel = String(parsed.meta.titel);
@@ -187,19 +192,33 @@ export function loadStigen({ curriculum, dir = defaultDir, siteUrl = 'https://ww
   }
 
   // figures still to draw, read from the file without rendering the sheet (the same test renderSheet makes)
-  const ritaCount = (b) => (b.written ? b.parsed.parts.filter((p) => p.kind === 'block' && p.name === 'figur' && /^rita:\s*\S/.test(p.lines.join('\n').trim())).length : 0);
+  const ritaCount = (b) => (b.written ? b.rita : 0);
 
+  /** A written sheet's file, read again (the files do not change while the server runs). */
+  const sourceOf = (sheet) => read(sheet.abs);
+  /** A written sheet as parts of a page. The last RENDER_KEEP are kept; the rest are made again when asked for. */
+  const RENDER_KEEP = 100;
   const rendered = new Map();
-  /** A written sheet as parts of a page (cached: the files do not change while the server runs). */
-  function render(sheet) {
-    if (!rendered.has(sheet.id)) {
-      rendered.set(sheet.id, renderSheet(sheet.parsed, {
-        id: sheet.id, subject: sheet.amne, young: ['F', '1', '2', '3'].includes(sheet.ak),
-        sheetTitle: (id) => { const t = sheets.get(id); return t ? { title: t.titel, type: t.typ, written: t.written } : null; },
-      }));
-    }
-    return rendered.get(sheet.id);
+  function renderFresh(sheet) {
+    return renderSheet(parseSheet(sourceOf(sheet)), {
+      id: sheet.id, subject: sheet.amne, young: ['F', '1', '2', '3'].includes(sheet.ak),
+      sheetTitle: (id) => { const t = sheets.get(id); return t ? { title: t.titel, type: t.typ, written: t.written } : null; },
+    });
   }
+  function render(sheet) {
+    let r = rendered.get(sheet.id);
+    if (r) { rendered.delete(sheet.id); rendered.set(sheet.id, r); return r; }
+    r = renderFresh(sheet);
+    rendered.set(sheet.id, r);
+    if (rendered.size > RENDER_KEEP) rendered.delete(rendered.keys().next().value);
+    return r;
+  }
+  /** The figures still to draw or broken, per sheet – all the coverage page needs from a rendered sheet. */
+  const figuresOf = new Map();
+  const figureLines = (b) => {
+    if (!figuresOf.has(b.id)) figuresOf.set(b.id, renderFresh(b).figures.filter((f) => f.rita || f.error).map((f) => ({ blad: b.id, titel: b.titel, path: b.path, caption: f.caption || '', rita: f.rita || '', error: f.error || '' })));
+    return figuresOf.get(b.id);
+  };
 
   // ---------- how far the work has come ----------
 
@@ -249,7 +268,7 @@ export function loadStigen({ curriculum, dir = defaultDir, siteUrl = 'https://ww
         points.push({ amne: s.kod, amne_namn: s.namn, stage, stage_namn: stageLabel(stage, 'åk'), total: all.length, covered: all.length - missing.length, missing: missing.map((p) => ({ id: p.id, text: p.text, area: p.area })), ref: refOf(s.kod, stage) });
       }
     }
-    const figures = written.flatMap((b) => render(b).figures.filter((f) => f.rita || f.error).map((f) => ({ blad: b.id, titel: b.titel, path: b.path, caption: f.caption || '', rita: f.rita || '', error: f.error || '' })));
+    const figures = written.flatMap(figureLines);
     const unchecked = written.filter((b) => b.meta.faktakoll === 'ej gjord').map((b) => ({ ...sheetLine(b), kallor: Array.isArray(b.meta.kallor) ? b.meta.kallor.length : 0 }));
     return {
       kind: 'coverage', status: 200, path: `${STIGEN_BASE}/tackning`,
@@ -558,7 +577,7 @@ export function loadStigen({ curriculum, dir = defaultDir, siteUrl = 'https://ww
       mal: sheet.mal.map((g) => u.mal.find((x) => x.id === g)).filter(Boolean),
       order: { index: u.blad.indexOf(sheet) + 1, of: u.blad.length, before: u.blad[u.blad.indexOf(sheet) - 1]?.id || null, after: u.blad[u.blad.indexOf(sheet) + 1]?.id || null },
       ...(sheet.written ? {
-        meta: sheet.meta, source: sheet.source,
+        meta: sheet.meta, source: sourceOf(sheet),
         open: { rita: r.figures.filter((f) => f.rita).map((f) => ({ figure: f.caption, rita: f.rita })), faktakoll: sheet.meta.faktakoll || null, unknown_blocks: r.unknown.filter((b) => !KNOWN_BLOCKS.includes(b)) },
       } : {}),
     };
@@ -567,15 +586,15 @@ export function loadStigen({ curriculum, dir = defaultDir, siteUrl = 'https://ww
   if (problems.length) log.warn?.(`stigen: ${problems.length} problem(s) in the files – run node scripts/stigen-check.mjs`);
 
   /**
-   * Render every written sheet and count the coverage in the background, a slice at a time, so the first visitor of
+   * Look through every written sheet for figures still to draw and count the coverage in the background, a slice at a time, so the first visitor of
    * /stigen/tackning does not wait for thousands of sheets (and the server never stops answering while it works).
    * The timers do not keep the process alive.
    */
   function warm({ slice = 15 } = {}) {
-    const todo = [...sheets.values()].filter((b) => b.written && !rendered.has(b.id));
+    const todo = [...sheets.values()].filter((b) => b.written && !figuresOf.has(b.id));
     let at = 0;
     const step = () => {
-      for (const end = Math.min(at + slice, todo.length); at < end; at++) render(todo[at]);
+      for (const end = Math.min(at + slice, todo.length); at < end; at++) figureLines(todo[at]);
       if (at < todo.length) setTimeout(step, 0).unref?.();
       else coveragePage();
     };

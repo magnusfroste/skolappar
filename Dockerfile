@@ -23,4 +23,5 @@ USER 10001:10001
 EXPOSE 8080
 HEALTHCHECK --interval=30s --timeout=3s --start-period=10s \
   CMD wget -qO- "http://127.0.0.1:${PORT}/healthz" > /dev/null || exit 1
-CMD ["node", "--disable-warning=ExperimentalWarning", "server/index.mjs"]
+# The app runs with 256Mi; a heap cap makes V8 collect before the container limit is reached.
+CMD ["node", "--disable-warning=ExperimentalWarning", "--max-old-space-size=160", "server/index.mjs"]
