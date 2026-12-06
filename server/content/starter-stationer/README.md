@@ -21,3 +21,7 @@ En skolapp med **stationer**, **stjärnor** och ett **quiz på slutet** – samm
 - Kotten som figur är för de yngsta. För åk 4–6 kan en liten Kotten jubla vid resultatet: ladda ner `https://www.skolappar.org/kotten/jublar.svg` till appen (`get_kotten` över MCP). För åk 7–9: ingen figur.
 
 Prova mallen på https://www.skolappar.org/starter/stationer/. Fri att använda och ändra.
+
+`LICENSE` är en MIT-licens för din app: skriv året och ditt förnamn (eller appens namn) på andra raden.
+Den gäller din kod; Kottens bilder och inspelade röster har sina egna villkor, som filen säger. Med den i
+ett publikt repo är appen öppen källkod (`source_url` i `submit_app`).
