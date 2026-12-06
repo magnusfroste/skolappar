@@ -309,16 +309,16 @@
       "Norge var en del av Sverige på 1800-talet."
      ],
      "blad": [
-      { "id": "HI-6-01-01", "typ": "teori", "titel": "Kriget som delade riket", "mal": ["HI-6-01.1"], "status": "planerad" },
-      { "id": "HI-6-01-02", "typ": "ovning", "titel": "Före och efter 1809", "mal": ["HI-6-01.1"], "status": "planerad" },
-      { "id": "HI-6-01-03", "typ": "teori", "titel": "En ny grundlag och en fransk kung", "mal": ["HI-6-01.2"], "status": "planerad" },
-      { "id": "HI-6-01-04", "typ": "ovning", "titel": "Makten delas", "mal": ["HI-6-01.2"], "status": "planerad" },
-      { "id": "HI-6-01-05", "typ": "teori", "titel": "Unionen med Norge", "mal": ["HI-6-01.3"], "status": "planerad" },
-      { "id": "HI-6-01-06", "typ": "ovning", "titel": "Två länder, en kung", "mal": ["HI-6-01.3"], "status": "planerad" },
-      { "id": "HI-6-01-07", "typ": "sammanfattning", "titel": "Sammanfattning: 1809 – ett nytt Sverige", "mal": ["HI-6-01.1", "HI-6-01.2", "HI-6-01.3"], "status": "planerad" },
-      { "id": "HI-6-01-08", "typ": "diagnos", "titel": "Diagnos: 1809 – ett nytt Sverige", "mal": ["HI-6-01.1", "HI-6-01.2", "HI-6-01.3"], "status": "planerad" },
-      { "id": "HI-6-01-09", "typ": "repetition", "titel": "En gång till: 1809 och unionen", "mal": ["HI-6-01.1", "HI-6-01.2", "HI-6-01.3"], "status": "planerad" },
-      { "id": "HI-6-01-10", "typ": "utmaning", "titel": "Utmaning: Tre länder, tre berättelser", "mal": ["HI-6-01.1", "HI-6-01.2", "HI-6-01.3"], "status": "planerad" }
+      { "id": "HI-6-01-01", "typ": "teori", "titel": "Kriget som delade riket", "mal": ["HI-6-01.1"], "status": "utkast" },
+      { "id": "HI-6-01-02", "typ": "ovning", "titel": "Före och efter 1809", "mal": ["HI-6-01.1"], "status": "utkast" },
+      { "id": "HI-6-01-03", "typ": "teori", "titel": "En ny grundlag och en fransk kung", "mal": ["HI-6-01.2"], "status": "utkast" },
+      { "id": "HI-6-01-04", "typ": "ovning", "titel": "Makten delas", "mal": ["HI-6-01.2"], "status": "utkast" },
+      { "id": "HI-6-01-05", "typ": "teori", "titel": "Unionen med Norge", "mal": ["HI-6-01.3"], "status": "utkast" },
+      { "id": "HI-6-01-06", "typ": "ovning", "titel": "Två länder, en kung", "mal": ["HI-6-01.3"], "status": "utkast" },
+      { "id": "HI-6-01-07", "typ": "sammanfattning", "titel": "Sammanfattning: 1809 – ett nytt Sverige", "mal": ["HI-6-01.1", "HI-6-01.2", "HI-6-01.3"], "status": "utkast" },
+      { "id": "HI-6-01-08", "typ": "diagnos", "titel": "Diagnos: 1809 – ett nytt Sverige", "mal": ["HI-6-01.1", "HI-6-01.2", "HI-6-01.3"], "status": "utkast" },
+      { "id": "HI-6-01-09", "typ": "repetition", "titel": "En gång till: 1809 och unionen", "mal": ["HI-6-01.1", "HI-6-01.2", "HI-6-01.3"], "status": "utkast" },
+      { "id": "HI-6-01-10", "typ": "utmaning", "titel": "Utmaning: Tre länder, tre berättelser", "mal": ["HI-6-01.1", "HI-6-01.2", "HI-6-01.3"], "status": "utkast" }
      ]
     },
     {
