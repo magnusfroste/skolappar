@@ -901,20 +901,20 @@
             "Det räcker att texten har bra innehåll – texttypen spelar mindre roll."
           ],
           "blad": [
-            {"id":"SV-9-09-01","typ":"teori","titel":"Så är betygskriterierna uppbyggda","mal":["SV-9-09.3","SV-9-09.4"],"status":"planerad"},
-            {"id":"SV-9-09-02","typ":"las","titel":"Lästräning 1: en novell","mal":["SV-9-09.1"],"status":"planerad"},
-            {"id":"SV-9-09-03","typ":"las","titel":"Lästräning 2: en sakprosatext","mal":["SV-9-09.1"],"status":"planerad"},
-            {"id":"SV-9-09-04","typ":"ovning","titel":"Tre sorters frågor: hitta, tolka, värdera","mal":["SV-9-09.1"],"status":"planerad"},
-            {"id":"SV-9-09-05","typ":"teori","titel":"Läs uppgiften noga: instruktionsorden","mal":["SV-9-09.2"],"status":"planerad"},
-            {"id":"SV-9-09-06","typ":"ovning","titel":"Vad frågar uppgiften efter?","mal":["SV-9-09.2"],"status":"planerad"},
-            {"id":"SV-9-09-07","typ":"ovning","titel":"Bedöm tre elevtexter","mal":["SV-9-09.3"],"status":"planerad"},
-            {"id":"SV-9-09-08","typ":"skriv","titel":"Skrivträning: fyra uppgifter att välja mellan","mal":["SV-9-09.2"],"status":"planerad"},
-            {"id":"SV-9-09-09","typ":"laboration","titel":"Muntlig träning: samtal i grupp","mal":["SV-9-09.2","SV-9-09.3"],"status":"planerad"},
-            {"id":"SV-9-09-10","typ":"ovning","titel":"Min repetitionsplan","mal":["SV-9-09.4"],"status":"planerad"},
-            {"id":"SV-9-09-11","typ":"sammanfattning","titel":"Hela svenskan på en sida","mal":["SV-9-09.1","SV-9-09.2","SV-9-09.3","SV-9-09.4"],"status":"planerad"},
-            {"id":"SV-9-09-12","typ":"diagnos","titel":"Slutdiagnos: läsa, skriva, språk","mal":["SV-9-09.1","SV-9-09.2","SV-9-09.3","SV-9-09.4"],"status":"planerad"},
-            {"id":"SV-9-09-13","typ":"repetition","titel":"En gång till: det viktigaste från åk 7–9","mal":["SV-9-09.1","SV-9-09.2"],"status":"planerad"},
-            {"id":"SV-9-09-14","typ":"utmaning","titel":"Skriv provet själv","mal":["SV-9-09.1","SV-9-09.3"],"status":"planerad"}
+            {"id":"SV-9-09-01","typ":"teori","titel":"Så är betygskriterierna uppbyggda","mal":["SV-9-09.3","SV-9-09.4"],"status":"utkast"},
+            {"id":"SV-9-09-02","typ":"las","titel":"Lästräning 1: en novell","mal":["SV-9-09.1"],"status":"utkast"},
+            {"id":"SV-9-09-03","typ":"las","titel":"Lästräning 2: en sakprosatext","mal":["SV-9-09.1"],"status":"utkast"},
+            {"id":"SV-9-09-04","typ":"ovning","titel":"Tre sorters frågor: hitta, tolka, värdera","mal":["SV-9-09.1"],"status":"utkast"},
+            {"id":"SV-9-09-05","typ":"teori","titel":"Läs uppgiften noga: instruktionsorden","mal":["SV-9-09.2"],"status":"utkast"},
+            {"id":"SV-9-09-06","typ":"ovning","titel":"Vad frågar uppgiften efter?","mal":["SV-9-09.2"],"status":"utkast"},
+            {"id":"SV-9-09-07","typ":"ovning","titel":"Bedöm tre elevtexter","mal":["SV-9-09.3"],"status":"utkast"},
+            {"id":"SV-9-09-08","typ":"skriv","titel":"Skrivträning: fyra uppgifter att välja mellan","mal":["SV-9-09.2"],"status":"utkast"},
+            {"id":"SV-9-09-09","typ":"laboration","titel":"Muntlig träning: samtal i grupp","mal":["SV-9-09.2","SV-9-09.3"],"status":"utkast"},
+            {"id":"SV-9-09-10","typ":"ovning","titel":"Min repetitionsplan","mal":["SV-9-09.4"],"status":"utkast"},
+            {"id":"SV-9-09-11","typ":"sammanfattning","titel":"Hela svenskan på en sida","mal":["SV-9-09.1","SV-9-09.2","SV-9-09.3","SV-9-09.4"],"status":"utkast"},
+            {"id":"SV-9-09-12","typ":"diagnos","titel":"Slutdiagnos: läsa, skriva, språk","mal":["SV-9-09.1","SV-9-09.2","SV-9-09.3","SV-9-09.4"],"status":"utkast"},
+            {"id":"SV-9-09-13","typ":"repetition","titel":"En gång till: det viktigaste från åk 7–9","mal":["SV-9-09.1","SV-9-09.2"],"status":"utkast"},
+            {"id":"SV-9-09-14","typ":"utmaning","titel":"Skriv provet själv","mal":["SV-9-09.1","SV-9-09.3"],"status":"utkast"}
           ] }
       ] }
   ]
