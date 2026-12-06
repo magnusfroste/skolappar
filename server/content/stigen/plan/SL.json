@@ -128,17 +128,17 @@
           ],
           "missuppfattningar": ["Garn och tyg tillverkas i fabrik av \"ingenting\".","Spillbitar är skräp."],
           "blad": [
-            { "id": "SL-3-03-01", "typ": "teori", "titel": "Från får till garn", "mal": ["SL-3-03.1"], "status": "planerad" },
-            { "id": "SL-3-03-02", "typ": "teori", "titel": "Från tall till bräda", "mal": ["SL-3-03.2"], "status": "planerad" },
-            { "id": "SL-3-03-03", "typ": "teori", "titel": "Från malm till ståltråd", "mal": ["SL-3-03.3"], "status": "planerad" },
-            { "id": "SL-3-03-04", "typ": "ovning", "titel": "Rätt väg: sortera stegen", "mal": ["SL-3-03.1","SL-3-03.2","SL-3-03.3"], "status": "planerad" },
-            { "id": "SL-3-03-05", "typ": "laboration", "titel": "Undersök tre trådar", "mal": ["SL-3-03.1"], "status": "planerad" },
-            { "id": "SL-3-03-06", "typ": "teori", "titel": "Slösa inte: lägg mallen smart", "mal": ["SL-3-03.4"], "status": "planerad" },
-            { "id": "SL-3-03-07", "typ": "ovning", "titel": "Var ska jag klippa?", "mal": ["SL-3-03.4"], "status": "planerad" },
-            { "id": "SL-3-03-08", "typ": "sammanfattning", "titel": "Sammanfattning: Var kommer materialet ifrån?", "mal": ["SL-3-03.1","SL-3-03.2","SL-3-03.3","SL-3-03.4"], "status": "planerad" },
-            { "id": "SL-3-03-09", "typ": "diagnos", "titel": "Diagnos: Var kommer materialet ifrån?", "mal": ["SL-3-03.1","SL-3-03.2","SL-3-03.3","SL-3-03.4"], "status": "planerad" },
-            { "id": "SL-3-03-10", "typ": "repetition", "titel": "En gång till: Var kommer materialet ifrån?", "mal": ["SL-3-03.1","SL-3-03.2","SL-3-03.3","SL-3-03.4"], "status": "planerad" },
-            { "id": "SL-3-03-11", "typ": "utmaning", "titel": "Utmaning: Var kommer materialet ifrån?", "mal": ["SL-3-03.1","SL-3-03.2","SL-3-03.3","SL-3-03.4"], "status": "planerad" }
+            { "id": "SL-3-03-01", "typ": "teori", "titel": "Från får till garn", "mal": ["SL-3-03.1"], "status": "utkast" },
+            { "id": "SL-3-03-02", "typ": "teori", "titel": "Från tall till bräda", "mal": ["SL-3-03.2"], "status": "utkast" },
+            { "id": "SL-3-03-03", "typ": "teori", "titel": "Från malm till ståltråd", "mal": ["SL-3-03.3"], "status": "utkast" },
+            { "id": "SL-3-03-04", "typ": "ovning", "titel": "Rätt väg: sortera stegen", "mal": ["SL-3-03.1","SL-3-03.2","SL-3-03.3"], "status": "utkast" },
+            { "id": "SL-3-03-05", "typ": "laboration", "titel": "Undersök tre trådar", "mal": ["SL-3-03.1"], "status": "utkast" },
+            { "id": "SL-3-03-06", "typ": "teori", "titel": "Slösa inte: lägg mallen smart", "mal": ["SL-3-03.4"], "status": "utkast" },
+            { "id": "SL-3-03-07", "typ": "ovning", "titel": "Var ska jag klippa?", "mal": ["SL-3-03.4"], "status": "utkast" },
+            { "id": "SL-3-03-08", "typ": "sammanfattning", "titel": "Sammanfattning: Var kommer materialet ifrån?", "mal": ["SL-3-03.1","SL-3-03.2","SL-3-03.3","SL-3-03.4"], "status": "utkast" },
+            { "id": "SL-3-03-09", "typ": "diagnos", "titel": "Diagnos: Var kommer materialet ifrån?", "mal": ["SL-3-03.1","SL-3-03.2","SL-3-03.3","SL-3-03.4"], "status": "utkast" },
+            { "id": "SL-3-03-10", "typ": "repetition", "titel": "En gång till: Var kommer materialet ifrån?", "mal": ["SL-3-03.1","SL-3-03.2","SL-3-03.3","SL-3-03.4"], "status": "utkast" },
+            { "id": "SL-3-03-11", "typ": "utmaning", "titel": "Utmaning: Var kommer materialet ifrån?", "mal": ["SL-3-03.1","SL-3-03.2","SL-3-03.3","SL-3-03.4"], "status": "utkast" }
           ] }
       ] },
     { "ak": "4",
