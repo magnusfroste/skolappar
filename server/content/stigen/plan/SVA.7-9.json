@@ -236,16 +236,16 @@
             "En källa på mitt modersmål räknas inte."
           ],
           "blad": [
-            {"id":"SVA-7-08-01","typ":"teori","titel":"Från fråga till sökord","mal":["SVA-7-08.1"],"status":"planerad"},
-            {"id":"SVA-7-08-02","typ":"ovning","titel":"Hitta sökorden","mal":["SVA-7-08.1"],"status":"planerad"},
-            {"id":"SVA-7-08-03","typ":"teori","titel":"Fråga källan: vem, vad, när, varför?","mal":["SVA-7-08.2"],"status":"planerad"},
-            {"id":"SVA-7-08-04","typ":"ovning","titel":"Granska tre källor","mal":["SVA-7-08.2"],"status":"planerad"},
-            {"id":"SVA-7-08-05","typ":"teori","titel":"Egna ord – inte kopiera","mal":["SVA-7-08.3"],"status":"planerad"},
-            {"id":"SVA-7-08-06","typ":"ovning","titel":"Skriv om och ange källa","mal":["SVA-7-08.3"],"status":"planerad"},
-            {"id":"SVA-7-08-07","typ":"sammanfattning","titel":"Sök och granska på en sida","mal":["SVA-7-08.1","SVA-7-08.2","SVA-7-08.3"],"status":"planerad"},
-            {"id":"SVA-7-08-08","typ":"diagnos","titel":"Diagnos: sök och granska","mal":["SVA-7-08.1","SVA-7-08.2","SVA-7-08.3"],"status":"planerad"},
-            {"id":"SVA-7-08-09","typ":"repetition","titel":"En gång till: källans fyra frågor","mal":["SVA-7-08.2"],"status":"planerad"},
-            {"id":"SVA-7-08-10","typ":"utmaning","titel":"Samma nyhet på två språk","mal":["SVA-7-08.2","SVA-7-08.3"],"status":"planerad"}
+            {"id":"SVA-7-08-01","typ":"teori","titel":"Från fråga till sökord","mal":["SVA-7-08.1"],"status":"utkast"},
+            {"id":"SVA-7-08-02","typ":"ovning","titel":"Hitta sökorden","mal":["SVA-7-08.1"],"status":"utkast"},
+            {"id":"SVA-7-08-03","typ":"teori","titel":"Fråga källan: vem, vad, när, varför?","mal":["SVA-7-08.2"],"status":"utkast"},
+            {"id":"SVA-7-08-04","typ":"ovning","titel":"Granska tre källor","mal":["SVA-7-08.2"],"status":"utkast"},
+            {"id":"SVA-7-08-05","typ":"teori","titel":"Egna ord – inte kopiera","mal":["SVA-7-08.3"],"status":"utkast"},
+            {"id":"SVA-7-08-06","typ":"ovning","titel":"Skriv om och ange källa","mal":["SVA-7-08.3"],"status":"utkast"},
+            {"id":"SVA-7-08-07","typ":"sammanfattning","titel":"Sök och granska på en sida","mal":["SVA-7-08.1","SVA-7-08.2","SVA-7-08.3"],"status":"utkast"},
+            {"id":"SVA-7-08-08","typ":"diagnos","titel":"Diagnos: sök och granska","mal":["SVA-7-08.1","SVA-7-08.2","SVA-7-08.3"],"status":"utkast"},
+            {"id":"SVA-7-08-09","typ":"repetition","titel":"En gång till: källans fyra frågor","mal":["SVA-7-08.2"],"status":"utkast"},
+            {"id":"SVA-7-08-10","typ":"utmaning","titel":"Samma nyhet på två språk","mal":["SVA-7-08.2","SVA-7-08.3"],"status":"utkast"}
           ] }
       ] },
     { "ak": "8",
@@ -484,18 +484,18 @@
             "Det jag lagt ut kan jag alltid ta bort."
           ],
           "blad": [
-            {"id":"SVA-8-08-01","typ":"teori","titel":"Film berättar med bild och ljud","mal":["SVA-8-08.1"],"status":"planerad"},
-            {"id":"SVA-8-08-02","typ":"ovning","titel":"Beskriv en scen","mal":["SVA-8-08.1"],"status":"planerad"},
-            {"id":"SVA-8-08-03","typ":"teori","titel":"Ord + bild i reklam och på webben","mal":["SVA-8-08.2","SVA-8-08.4"],"status":"planerad"},
-            {"id":"SVA-8-08-04","typ":"ovning","titel":"Granska en annons","mal":["SVA-8-08.2"],"status":"planerad"},
-            {"id":"SVA-8-08-05","typ":"teori","titel":"Yttrandefrihet och dess gränser","mal":["SVA-8-08.3"],"status":"planerad"},
-            {"id":"SVA-8-08-06","typ":"teori","titel":"Din integritet på nätet","mal":["SVA-8-08.3"],"status":"planerad"},
-            {"id":"SVA-8-08-07","typ":"ovning","titel":"Får man skriva så?","mal":["SVA-8-08.3"],"status":"planerad"},
-            {"id":"SVA-8-08-08","typ":"projekt","titel":"Gör ett ljudreportage","mal":["SVA-8-08.4"],"status":"planerad"},
-            {"id":"SVA-8-08-09","typ":"sammanfattning","titel":"Medier på en sida","mal":["SVA-8-08.1","SVA-8-08.2","SVA-8-08.3","SVA-8-08.4"],"status":"planerad"},
-            {"id":"SVA-8-08-10","typ":"diagnos","titel":"Diagnos: texter i medier","mal":["SVA-8-08.1","SVA-8-08.2","SVA-8-08.3","SVA-8-08.4"],"status":"planerad"},
-            {"id":"SVA-8-08-11","typ":"repetition","titel":"En gång till: yttrandefrihet och bildspråk","mal":["SVA-8-08.1","SVA-8-08.3"],"status":"planerad"},
-            {"id":"SVA-8-08-12","typ":"utmaning","titel":"Samma nyhet i tre medier","mal":["SVA-8-08.2","SVA-8-08.4"],"status":"planerad"}
+            {"id":"SVA-8-08-01","typ":"teori","titel":"Film berättar med bild och ljud","mal":["SVA-8-08.1"],"status":"utkast"},
+            {"id":"SVA-8-08-02","typ":"ovning","titel":"Beskriv en scen","mal":["SVA-8-08.1"],"status":"utkast"},
+            {"id":"SVA-8-08-03","typ":"teori","titel":"Ord + bild i reklam och på webben","mal":["SVA-8-08.2","SVA-8-08.4"],"status":"utkast"},
+            {"id":"SVA-8-08-04","typ":"ovning","titel":"Granska en annons","mal":["SVA-8-08.2"],"status":"utkast"},
+            {"id":"SVA-8-08-05","typ":"teori","titel":"Yttrandefrihet och dess gränser","mal":["SVA-8-08.3"],"status":"utkast"},
+            {"id":"SVA-8-08-06","typ":"teori","titel":"Din integritet på nätet","mal":["SVA-8-08.3"],"status":"utkast"},
+            {"id":"SVA-8-08-07","typ":"ovning","titel":"Får man skriva så?","mal":["SVA-8-08.3"],"status":"utkast"},
+            {"id":"SVA-8-08-08","typ":"projekt","titel":"Gör ett ljudreportage","mal":["SVA-8-08.4"],"status":"utkast"},
+            {"id":"SVA-8-08-09","typ":"sammanfattning","titel":"Medier på en sida","mal":["SVA-8-08.1","SVA-8-08.2","SVA-8-08.3","SVA-8-08.4"],"status":"utkast"},
+            {"id":"SVA-8-08-10","typ":"diagnos","titel":"Diagnos: texter i medier","mal":["SVA-8-08.1","SVA-8-08.2","SVA-8-08.3","SVA-8-08.4"],"status":"utkast"},
+            {"id":"SVA-8-08-11","typ":"repetition","titel":"En gång till: yttrandefrihet och bildspråk","mal":["SVA-8-08.1","SVA-8-08.3"],"status":"utkast"},
+            {"id":"SVA-8-08-12","typ":"utmaning","titel":"Samma nyhet i tre medier","mal":["SVA-8-08.2","SVA-8-08.4"],"status":"utkast"}
           ] }
       ] },
     { "ak": "9",
