@@ -628,19 +628,19 @@
           ],
           "missuppfattningar": ["En bra utvärdering berättar bara vad man gjorde, i tur och ordning.","Att be om hjälp eller byta plan visar att man misslyckats."],
           "blad": [
-            { "id": "SL-9-03-01", "typ": "teori", "titel": "Så blir en idé ett projekt", "mal": ["SL-9-03.1"], "status": "planerad" },
-            { "id": "SL-9-03-02", "typ": "ovning", "titel": "Tre inspirationskällor – en idé", "mal": ["SL-9-03.1"], "status": "planerad" },
-            { "id": "SL-9-03-03", "typ": "teori", "titel": "Motivera dina val", "mal": ["SL-9-03.2"], "status": "planerad" },
-            { "id": "SL-9-03-04", "typ": "ovning", "titel": "Från \"för att det är fint\" till ett resonemang", "mal": ["SL-9-03.2"], "status": "planerad" },
-            { "id": "SL-9-03-05", "typ": "teori", "titel": "Handlingsalternativ: när planen spricker", "mal": ["SL-9-03.3"], "status": "planerad" },
-            { "id": "SL-9-03-06", "typ": "projekt", "titel": "Slutprojekt: idé och plan", "mal": ["SL-9-03.1","SL-9-03.2"], "status": "planerad" },
-            { "id": "SL-9-03-07", "typ": "projekt", "titel": "Slutprojekt: loggbok", "mal": ["SL-9-03.3"], "status": "planerad" },
-            { "id": "SL-9-03-08", "typ": "teori", "titel": "Resonera om resultatet: kvalitet, uttryck, miljö", "mal": ["SL-9-03.4"], "status": "planerad" },
-            { "id": "SL-9-03-09", "typ": "skriv", "titel": "Slutprojekt: skriftlig utvärdering", "mal": ["SL-9-03.4"], "status": "planerad" },
-            { "id": "SL-9-03-10", "typ": "sammanfattning", "titel": "Sammanfattning: Slutprojekt: från idé till utvärdering", "mal": ["SL-9-03.1","SL-9-03.2","SL-9-03.3","SL-9-03.4"], "status": "planerad" },
-            { "id": "SL-9-03-11", "typ": "diagnos", "titel": "Diagnos: Slutprojekt: från idé till utvärdering", "mal": ["SL-9-03.1","SL-9-03.2","SL-9-03.3","SL-9-03.4"], "status": "planerad" },
-            { "id": "SL-9-03-12", "typ": "repetition", "titel": "En gång till: Slutprojekt: från idé till utvärdering", "mal": ["SL-9-03.1","SL-9-03.2","SL-9-03.3","SL-9-03.4"], "status": "planerad" },
-            { "id": "SL-9-03-13", "typ": "utmaning", "titel": "Utmaning: Slutprojekt: från idé till utvärdering", "mal": ["SL-9-03.1","SL-9-03.2","SL-9-03.3","SL-9-03.4"], "status": "planerad" }
+            { "id": "SL-9-03-01", "typ": "teori", "titel": "Så blir en idé ett projekt", "mal": ["SL-9-03.1"], "status": "utkast" },
+            { "id": "SL-9-03-02", "typ": "ovning", "titel": "Tre inspirationskällor – en idé", "mal": ["SL-9-03.1"], "status": "utkast" },
+            { "id": "SL-9-03-03", "typ": "teori", "titel": "Motivera dina val", "mal": ["SL-9-03.2"], "status": "utkast" },
+            { "id": "SL-9-03-04", "typ": "ovning", "titel": "Från \"för att det är fint\" till ett resonemang", "mal": ["SL-9-03.2"], "status": "utkast" },
+            { "id": "SL-9-03-05", "typ": "teori", "titel": "Handlingsalternativ: när planen spricker", "mal": ["SL-9-03.3"], "status": "utkast" },
+            { "id": "SL-9-03-06", "typ": "projekt", "titel": "Slutprojekt: idé och plan", "mal": ["SL-9-03.1","SL-9-03.2"], "status": "utkast" },
+            { "id": "SL-9-03-07", "typ": "projekt", "titel": "Slutprojekt: loggbok", "mal": ["SL-9-03.3"], "status": "utkast" },
+            { "id": "SL-9-03-08", "typ": "teori", "titel": "Resonera om resultatet: kvalitet, uttryck, miljö", "mal": ["SL-9-03.4"], "status": "utkast" },
+            { "id": "SL-9-03-09", "typ": "skriv", "titel": "Slutprojekt: skriftlig utvärdering", "mal": ["SL-9-03.4"], "status": "utkast" },
+            { "id": "SL-9-03-10", "typ": "sammanfattning", "titel": "Sammanfattning: Slutprojekt: från idé till utvärdering", "mal": ["SL-9-03.1","SL-9-03.2","SL-9-03.3","SL-9-03.4"], "status": "utkast" },
+            { "id": "SL-9-03-11", "typ": "diagnos", "titel": "Diagnos: Slutprojekt: från idé till utvärdering", "mal": ["SL-9-03.1","SL-9-03.2","SL-9-03.3","SL-9-03.4"], "status": "utkast" },
+            { "id": "SL-9-03-12", "typ": "repetition", "titel": "En gång till: Slutprojekt: från idé till utvärdering", "mal": ["SL-9-03.1","SL-9-03.2","SL-9-03.3","SL-9-03.4"], "status": "utkast" },
+            { "id": "SL-9-03-13", "typ": "utmaning", "titel": "Utmaning: Slutprojekt: från idé till utvärdering", "mal": ["SL-9-03.1","SL-9-03.2","SL-9-03.3","SL-9-03.4"], "status": "utkast" }
           ] }
       ] }
   ]
