@@ -257,23 +257,23 @@
       "Vattnet på jorden håller på att försvinna."
      ],
      "blad": [
-      { "id": "GE-5-03-01", "typ": "teori", "titel": "Vad är en naturresurs?", "mal": ["GE-5-03.1"], "status": "planerad" },
-      { "id": "GE-5-03-02", "typ": "ovning", "titel": "Förnybar eller inte?", "mal": ["GE-5-03.1"], "status": "planerad" },
-      { "id": "GE-5-03-03", "typ": "teori", "titel": "Vatten – den viktigaste resursen", "mal": ["GE-5-03.2"], "status": "planerad" },
-      { "id": "GE-5-03-04", "typ": "ovning", "titel": "Vattnets väg och vattnets brist", "mal": ["GE-5-03.2"], "status": "planerad" },
-      { "id": "GE-5-03-05", "typ": "teori", "titel": "Skogen", "mal": ["GE-5-03.2"], "status": "planerad" },
-      { "id": "GE-5-03-06", "typ": "teori", "titel": "Malm och mineral", "mal": ["GE-5-03.2"], "status": "planerad" },
-      { "id": "GE-5-03-07", "typ": "ovning", "titel": "Var finns resurserna?", "mal": ["GE-5-03.2"], "status": "planerad" },
-      { "id": "GE-5-03-08", "typ": "teori", "titel": "Odlingsmarken", "mal": ["GE-5-03.3"], "status": "planerad" },
-      { "id": "GE-5-03-09", "typ": "teori", "titel": "När resursen förändrar landskapet", "mal": ["GE-5-03.3"], "status": "planerad" },
-      { "id": "GE-5-03-10", "typ": "ovning", "titel": "Före och efter gruvan", "mal": ["GE-5-03.3"], "status": "planerad" },
-      { "id": "GE-5-03-11", "typ": "teori", "titel": "Använda utan att förbruka", "mal": ["GE-5-03.4"], "status": "planerad" },
-      { "id": "GE-5-03-12", "typ": "ovning", "titel": "Hållbart eller inte?", "mal": ["GE-5-03.4"], "status": "planerad" },
-      { "id": "GE-5-03-13", "typ": "laboration", "titel": "Rollkort: gruvan utanför byn", "mal": ["GE-5-03.3", "GE-5-03.4"], "status": "planerad" },
-      { "id": "GE-5-03-14", "typ": "sammanfattning", "titel": "Sammanfattning: Naturresurser", "mal": ["GE-5-03.1", "GE-5-03.2", "GE-5-03.3", "GE-5-03.4"], "status": "planerad" },
-      { "id": "GE-5-03-15", "typ": "diagnos", "titel": "Diagnos: Naturresurser", "mal": ["GE-5-03.1", "GE-5-03.2", "GE-5-03.3", "GE-5-03.4"], "status": "planerad" },
-      { "id": "GE-5-03-16", "typ": "repetition", "titel": "En gång till: naturresurser", "mal": ["GE-5-03.1", "GE-5-03.2", "GE-5-03.3", "GE-5-03.4"], "status": "planerad" },
-      { "id": "GE-5-03-17", "typ": "utmaning", "titel": "Utmaning: Öns resurser", "mal": ["GE-5-03.1", "GE-5-03.2", "GE-5-03.3", "GE-5-03.4"], "status": "planerad" }
+      { "id": "GE-5-03-01", "typ": "teori", "titel": "Vad är en naturresurs?", "mal": ["GE-5-03.1"], "status": "utkast" },
+      { "id": "GE-5-03-02", "typ": "ovning", "titel": "Förnybar eller inte?", "mal": ["GE-5-03.1"], "status": "utkast" },
+      { "id": "GE-5-03-03", "typ": "teori", "titel": "Vatten – den viktigaste resursen", "mal": ["GE-5-03.2"], "status": "utkast" },
+      { "id": "GE-5-03-04", "typ": "ovning", "titel": "Vattnets väg och vattnets brist", "mal": ["GE-5-03.2"], "status": "utkast" },
+      { "id": "GE-5-03-05", "typ": "teori", "titel": "Skogen", "mal": ["GE-5-03.2"], "status": "utkast" },
+      { "id": "GE-5-03-06", "typ": "teori", "titel": "Malm och mineral", "mal": ["GE-5-03.2"], "status": "utkast" },
+      { "id": "GE-5-03-07", "typ": "ovning", "titel": "Var finns resurserna?", "mal": ["GE-5-03.2"], "status": "utkast" },
+      { "id": "GE-5-03-08", "typ": "teori", "titel": "Odlingsmarken", "mal": ["GE-5-03.3"], "status": "utkast" },
+      { "id": "GE-5-03-09", "typ": "teori", "titel": "När resursen förändrar landskapet", "mal": ["GE-5-03.3"], "status": "utkast" },
+      { "id": "GE-5-03-10", "typ": "ovning", "titel": "Före och efter gruvan", "mal": ["GE-5-03.3"], "status": "utkast" },
+      { "id": "GE-5-03-11", "typ": "teori", "titel": "Använda utan att förbruka", "mal": ["GE-5-03.4"], "status": "utkast" },
+      { "id": "GE-5-03-12", "typ": "ovning", "titel": "Hållbart eller inte?", "mal": ["GE-5-03.4"], "status": "utkast" },
+      { "id": "GE-5-03-13", "typ": "laboration", "titel": "Rollkort: gruvan utanför byn", "mal": ["GE-5-03.3", "GE-5-03.4"], "status": "utkast" },
+      { "id": "GE-5-03-14", "typ": "sammanfattning", "titel": "Sammanfattning: Naturresurser", "mal": ["GE-5-03.1", "GE-5-03.2", "GE-5-03.3", "GE-5-03.4"], "status": "utkast" },
+      { "id": "GE-5-03-15", "typ": "diagnos", "titel": "Diagnos: Naturresurser", "mal": ["GE-5-03.1", "GE-5-03.2", "GE-5-03.3", "GE-5-03.4"], "status": "utkast" },
+      { "id": "GE-5-03-16", "typ": "repetition", "titel": "En gång till: naturresurser", "mal": ["GE-5-03.1", "GE-5-03.2", "GE-5-03.3", "GE-5-03.4"], "status": "utkast" },
+      { "id": "GE-5-03-17", "typ": "utmaning", "titel": "Utmaning: Öns resurser", "mal": ["GE-5-03.1", "GE-5-03.2", "GE-5-03.3", "GE-5-03.4"], "status": "utkast" }
      ]
     }
    ]
