@@ -267,15 +267,15 @@
           ],
           "missuppfattningar": ["Bilder visar bara hur det är – de påverkar inte hur vi tänker."],
           "blad": [
-            { "id": "BL-3-03-01", "typ": "teori", "titel": "Rosa och blått – vem bestämde det?", "mal": ["BL-3-03.1"], "status": "planerad" },
-            { "id": "BL-3-03-02", "typ": "ovning", "titel": "Titta på leksakssidan", "mal": ["BL-3-03.1"], "status": "planerad" },
-            { "id": "BL-3-03-03", "typ": "teori", "titel": "Vad är en stereotyp?", "mal": ["BL-3-03.2"], "status": "planerad" },
-            { "id": "BL-3-03-04", "typ": "ovning", "titel": "Stämmer det alltid?", "mal": ["BL-3-03.2"], "status": "planerad" },
-            { "id": "BL-3-03-05", "typ": "projekt", "titel": "Vänd på bilden: en hjälte på nytt sätt", "mal": ["BL-3-03.3"], "status": "planerad" },
-            { "id": "BL-3-03-06", "typ": "sammanfattning", "titel": "Sammanfattning: Vem är på bilden?", "mal": ["BL-3-03.1","BL-3-03.2","BL-3-03.3"], "status": "planerad" },
-            { "id": "BL-3-03-07", "typ": "diagnos", "titel": "Diagnos: Vem är på bilden?", "mal": ["BL-3-03.1","BL-3-03.2","BL-3-03.3"], "status": "planerad" },
-            { "id": "BL-3-03-08", "typ": "repetition", "titel": "En gång till: Vem är på bilden?", "mal": ["BL-3-03.1","BL-3-03.2","BL-3-03.3"], "status": "planerad" },
-            { "id": "BL-3-03-09", "typ": "utmaning", "titel": "Utmaning: Vem är på bilden?", "mal": ["BL-3-03.1","BL-3-03.2","BL-3-03.3"], "status": "planerad" }
+            { "id": "BL-3-03-01", "typ": "teori", "titel": "Rosa och blått – vem bestämde det?", "mal": ["BL-3-03.1"], "status": "utkast" },
+            { "id": "BL-3-03-02", "typ": "ovning", "titel": "Titta på leksakssidan", "mal": ["BL-3-03.1"], "status": "utkast" },
+            { "id": "BL-3-03-03", "typ": "teori", "titel": "Vad är en stereotyp?", "mal": ["BL-3-03.2"], "status": "utkast" },
+            { "id": "BL-3-03-04", "typ": "ovning", "titel": "Stämmer det alltid?", "mal": ["BL-3-03.2"], "status": "utkast" },
+            { "id": "BL-3-03-05", "typ": "projekt", "titel": "Vänd på bilden: en hjälte på nytt sätt", "mal": ["BL-3-03.3"], "status": "utkast" },
+            { "id": "BL-3-03-06", "typ": "sammanfattning", "titel": "Sammanfattning: Vem är på bilden?", "mal": ["BL-3-03.1","BL-3-03.2","BL-3-03.3"], "status": "utkast" },
+            { "id": "BL-3-03-07", "typ": "diagnos", "titel": "Diagnos: Vem är på bilden?", "mal": ["BL-3-03.1","BL-3-03.2","BL-3-03.3"], "status": "utkast" },
+            { "id": "BL-3-03-08", "typ": "repetition", "titel": "En gång till: Vem är på bilden?", "mal": ["BL-3-03.1","BL-3-03.2","BL-3-03.3"], "status": "utkast" },
+            { "id": "BL-3-03-09", "typ": "utmaning", "titel": "Utmaning: Vem är på bilden?", "mal": ["BL-3-03.1","BL-3-03.2","BL-3-03.3"], "status": "utkast" }
           ] }
       ] },
     { "ak": "4",
