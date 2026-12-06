@@ -1,0 +1,3868 @@
+{
+ "amne": "SVA",
+ "namn": "Svenska som andraspråk",
+ "laroplan": "LGR22",
+ "ide": "Svenska som andraspråk åk 4–6 följer samma genrer och samma kunskapskrav i läsning, skrivande och källkritik som svenskan, men bygger dem på det som en andraspråkselev behöver få undervisning i: strategier för att förstå och bli förstådd, substantivets och verbets former, ordföljd (verbet på plats två, inte i bisats), uttal och lyssnande, skolspråkets ord, flertydiga ord och talesätt. Varje år har ett spår för läsning, ett för språkets byggstenar, ett för tal och lyssnande, ett för ord och ett för skrivande i genre med stödmeningar. Elevens andra språk används genomgående som resurs: jämför, översätt, förklara. Innehållet får vara tankemässigt svårt även när formen är enkel.",
+ "arskurser": [
+  {
+   "ak": "4",
+   "oversikt": "Eleven bygger ett språk som räcker till skolans alla ämnen: strategier för att förstå och bli förstådd, substantivets former, verbet på andra plats, dåtid för att berätta och ord för att beskriva. Kraven på korrekthet växer steg för steg – innehållet får alltid vara svårare än formen.",
+   "milstolpar": [
+    "Efter åk 4 kan eleven be om förtydligande, omformulera sig och använda sina andra språk som stöd när svenskan inte räcker till.",
+    "Efter åk 4 kan eleven läsa elevnära texter med strategier: förutspå, använda bilder och rubriker och reda ut nya ord.",
+    "Efter åk 4 kan eleven oftast välja en eller ett, bilda bestämd form och plural av vanliga substantiv och sätta verbet på andra plats i påståenden.",
+    "Efter åk 4 kan eleven skriva en berättelse i dåtid med röd tråd och en beskrivande text i stycken.",
+    "Efter åk 4 kan eleven höra och uttala skillnaden mellan lång och kort vokal i vanliga ord."
+   ],
+   "enheter": [
+    {
+     "id": "SVA-4-01",
+     "titel": "Förstå och bli förstådd",
+     "termin": "ht",
+     "veckor": 3,
+     "laroplan": [
+      "SVA.4-6.2.1",
+      "SVA.4-6.2.3",
+      "SVA.4-6.4.1"
+     ],
+     "mal": [
+      {
+       "id": "SVA-4-01.1",
+       "text": "Jag kan säga till när jag inte förstår och be någon förklara, visa eller säga om."
+      },
+      {
+       "id": "SVA-4-01.2",
+       "text": "Jag kan förklara ett ord jag inte kan på svenska med andra ord, gester eller ett annat språk."
+      },
+      {
+       "id": "SVA-4-01.3",
+       "text": "Jag kan föra en kort dialog med hälsning, fråga, svar och avslut."
+      },
+      {
+       "id": "SVA-4-01.4",
+       "text": "Jag kan samla nya ord på ett sätt som hjälper mig att minnas dem."
+      }
+     ],
+     "missuppfattningar": [
+      "Att fråga visar att man är dålig på svenska.",
+      "Kan jag inte ordet på svenska kan jag inte säga det alls.",
+      "Mina andra språk stör svenskan.",
+      "Nya ord lär man sig genom att skriva dem tio gånger."
+     ],
+     "blad": [
+      {
+       "id": "SVA-4-01-01",
+       "typ": "las",
+       "titel": "Första dagen i simhallen",
+       "mal": [
+        "SVA-4-01.1",
+        "SVA-4-01.2"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-4-01-02",
+       "typ": "teori",
+       "titel": "Sex meningar som räddar dig",
+       "mal": [
+        "SVA-4-01.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-4-01-03",
+       "typ": "ovning",
+       "titel": "Säg till när du inte förstår",
+       "mal": [
+        "SVA-4-01.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-4-01-04",
+       "typ": "teori",
+       "titel": "Förklara ordet du inte kan",
+       "mal": [
+        "SVA-4-01.2"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-4-01-05",
+       "typ": "ovning",
+       "titel": "Ordet jag letar efter",
+       "mal": [
+        "SVA-4-01.2"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-4-01-06",
+       "typ": "teori",
+       "titel": "Dialogens fyra delar",
+       "mal": [
+        "SVA-4-01.3"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-4-01-07",
+       "typ": "ovning",
+       "titel": "Spela dialogen",
+       "mal": [
+        "SVA-4-01.3"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-4-01-08",
+       "typ": "teori",
+       "titel": "Min ordbank: bild, mening och mitt språk",
+       "mal": [
+        "SVA-4-01.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-4-01-09",
+       "typ": "sammanfattning",
+       "titel": "Förstå och bli förstådd på en sida",
+       "mal": [
+        "SVA-4-01.1",
+        "SVA-4-01.2",
+        "SVA-4-01.3",
+        "SVA-4-01.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-4-01-10",
+       "typ": "diagnos",
+       "titel": "Diagnos: Förstå och bli förstådd",
+       "mal": [
+        "SVA-4-01.1",
+        "SVA-4-01.2",
+        "SVA-4-01.3",
+        "SVA-4-01.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-4-01-11",
+       "typ": "repetition",
+       "titel": "Repetition: Fraser som hjälper",
+       "mal": [
+        "SVA-4-01.1",
+        "SVA-4-01.2",
+        "SVA-4-01.3",
+        "SVA-4-01.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-4-01-12",
+       "typ": "utmaning",
+       "titel": "Utmaning: Förklara utan att säga ordet",
+       "mal": [
+        "SVA-4-01.1",
+        "SVA-4-01.2",
+        "SVA-4-01.3",
+        "SVA-4-01.4"
+       ],
+       "status": "planerad"
+      }
+     ]
+    },
+    {
+     "id": "SVA-4-02",
+     "titel": "Läsa med strategier",
+     "termin": "ht",
+     "veckor": 4,
+     "laroplan": [
+      "SVA.4-6.1.1",
+      "SVA.4-6.1.3",
+      "SVA.4-6.1.8"
+     ],
+     "mal": [
+      {
+       "id": "SVA-4-02.1",
+       "text": "Jag kan förbereda min läsning med rubrik, bilder och det jag redan vet – på alla mina språk."
+      },
+      {
+       "id": "SVA-4-02.2",
+       "text": "Jag kan läsa långa ord genom att dela upp dem i delar."
+      },
+      {
+       "id": "SVA-4-02.3",
+       "text": "Jag kan reda ut ett nytt ord med hjälp av sammanhanget, en ordbok eller ett översättningsverktyg."
+      },
+      {
+       "id": "SVA-4-02.4",
+       "text": "Jag kan svara på frågor om en text och säga vad jag tycker om den."
+      }
+     ],
+     "missuppfattningar": [
+      "Jag måste förstå varje ord för att förstå texten.",
+      "Översättningsverktyget ger alltid rätt ord.",
+      "Ett ord har en enda betydelse.",
+      "Att läsa högt utan fel är att förstå."
+     ],
+     "blad": [
+      {
+       "id": "SVA-4-02-01",
+       "typ": "las",
+       "titel": "Katten som flyttade in",
+       "mal": [
+        "SVA-4-02.1",
+        "SVA-4-02.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-4-02-02",
+       "typ": "teori",
+       "titel": "Innan du läser: tre frågor",
+       "mal": [
+        "SVA-4-02.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-4-02-03",
+       "typ": "ovning",
+       "titel": "Förbered läsningen",
+       "mal": [
+        "SVA-4-02.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-4-02-04",
+       "typ": "teori",
+       "titel": "Långa ord är korta ord i rad",
+       "mal": [
+        "SVA-4-02.2"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-4-02-05",
+       "typ": "ovning",
+       "titel": "Dela upp orden",
+       "mal": [
+        "SVA-4-02.2"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-4-02-06",
+       "typ": "teori",
+       "titel": "Nytt ord? Fyra vägar",
+       "mal": [
+        "SVA-4-02.3"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-4-02-07",
+       "typ": "ovning",
+       "titel": "Ordbok och översättning med eftertanke",
+       "mal": [
+        "SVA-4-02.3"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-4-02-08",
+       "typ": "las",
+       "titel": "Biblioteket – så funkar det",
+       "mal": [
+        "SVA-4-02.3",
+        "SVA-4-02.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-4-02-09",
+       "typ": "sammanfattning",
+       "titel": "Läsa med strategier på en sida",
+       "mal": [
+        "SVA-4-02.1",
+        "SVA-4-02.2",
+        "SVA-4-02.3",
+        "SVA-4-02.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-4-02-10",
+       "typ": "diagnos",
+       "titel": "Diagnos: Läsa med strategier",
+       "mal": [
+        "SVA-4-02.1",
+        "SVA-4-02.2",
+        "SVA-4-02.3",
+        "SVA-4-02.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-4-02-11",
+       "typ": "repetition",
+       "titel": "Repetition: Långa ord och nya ord",
+       "mal": [
+        "SVA-4-02.1",
+        "SVA-4-02.2",
+        "SVA-4-02.3",
+        "SVA-4-02.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-4-02-12",
+       "typ": "utmaning",
+       "titel": "Utmaning: Läs en text med tio okända ord",
+       "mal": [
+        "SVA-4-02.1",
+        "SVA-4-02.2",
+        "SVA-4-02.3",
+        "SVA-4-02.4"
+       ],
+       "status": "planerad"
+      }
+     ]
+    },
+    {
+     "id": "SVA-4-03",
+     "titel": "En eller ett? Substantivets former",
+     "termin": "ht",
+     "veckor": 4,
+     "laroplan": [
+      "SVA.4-6.1.7"
+     ],
+     "mal": [
+      {
+       "id": "SVA-4-03.1",
+       "text": "Jag kan lära mig substantiv tillsammans med en eller ett."
+      },
+      {
+       "id": "SVA-4-03.2",
+       "text": "Jag kan bilda bestämd form: en bok – boken, ett hus – huset."
+      },
+      {
+       "id": "SVA-4-03.3",
+       "text": "Jag kan bilda plural av vanliga substantiv."
+      },
+      {
+       "id": "SVA-4-03.4",
+       "text": "Jag kan välja obestämd eller bestämd form i en text."
+      }
+     ],
+     "missuppfattningar": [
+      "Det finns en regel som alltid säger om det är en eller ett.",
+      "Bestämd form görs med ett ord framför, som i engelska the.",
+      "Alla ord får -ar eller -s i plural.",
+      "Första gången man nämner något använder man bestämd form."
+     ],
+     "blad": [
+      {
+       "id": "SVA-4-03-01",
+       "typ": "las",
+       "titel": "Rummet där allt bytte plats",
+       "mal": [
+        "SVA-4-03.1",
+        "SVA-4-03.2"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-4-03-02",
+       "typ": "teori",
+       "titel": "En eller ett: lär ordet med sin artikel",
+       "mal": [
+        "SVA-4-03.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-4-03-03",
+       "typ": "ovning",
+       "titel": "En- och ett-ord i klassrummet",
+       "mal": [
+        "SVA-4-03.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-4-03-04",
+       "typ": "teori",
+       "titel": "Bestämd form: slutet på ordet",
+       "mal": [
+        "SVA-4-03.2"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-4-03-05",
+       "typ": "ovning",
+       "titel": "Boken, huset, äpplet",
+       "mal": [
+        "SVA-4-03.2"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-4-03-06",
+       "typ": "teori",
+       "titel": "Fem sätt att bilda plural",
+       "mal": [
+        "SVA-4-03.3"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-4-03-07",
+       "typ": "ovning",
+       "titel": "En, två, många",
+       "mal": [
+        "SVA-4-03.3"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-4-03-08",
+       "typ": "teori",
+       "titel": "En katt – katten: ny eller känd?",
+       "mal": [
+        "SVA-4-03.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-4-03-09",
+       "typ": "ovning",
+       "titel": "Obestämd eller bestämd?",
+       "mal": [
+        "SVA-4-03.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-4-03-10",
+       "typ": "sammanfattning",
+       "titel": "Substantivets former på en sida",
+       "mal": [
+        "SVA-4-03.1",
+        "SVA-4-03.2",
+        "SVA-4-03.3",
+        "SVA-4-03.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-4-03-11",
+       "typ": "diagnos",
+       "titel": "Diagnos: Substantivets former",
+       "mal": [
+        "SVA-4-03.1",
+        "SVA-4-03.2",
+        "SVA-4-03.3",
+        "SVA-4-03.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-4-03-12",
+       "typ": "repetition",
+       "titel": "Repetition: En, ett och bestämd form",
+       "mal": [
+        "SVA-4-03.1",
+        "SVA-4-03.2",
+        "SVA-4-03.3",
+        "SVA-4-03.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-4-03-13",
+       "typ": "utmaning",
+       "titel": "Utmaning: Inköpslistan",
+       "mal": [
+        "SVA-4-03.1",
+        "SVA-4-03.2",
+        "SVA-4-03.3",
+        "SVA-4-03.4"
+       ],
+       "status": "planerad"
+      }
+     ]
+    },
+    {
+     "id": "SVA-4-04",
+     "titel": "Verbet på plats två",
+     "termin": "ht",
+     "veckor": 3,
+     "laroplan": [
+      "SVA.4-6.1.7"
+     ],
+     "mal": [
+      {
+       "id": "SVA-4-04.1",
+       "text": "Jag kan bygga påståenden med verbet på andra plats."
+      },
+      {
+       "id": "SVA-4-04.2",
+       "text": "Jag kan börja en mening med tid eller plats och ändå hålla verbet på andra plats."
+      },
+      {
+       "id": "SVA-4-04.3",
+       "text": "Jag kan bilda frågor med frågeord och ja- och nej-frågor."
+      },
+      {
+       "id": "SVA-4-04.4",
+       "text": "Jag kan jämföra svensk ordföljd med ordföljden i ett annat språk jag kan."
+      }
+     ],
+     "missuppfattningar": [
+      "Subjektet kommer alltid före verbet (I dag jag går till skolan).",
+      "Andra plats betyder andra ordet.",
+      "En fråga görs bara med rösten.",
+      "Ordföljden är likadan i alla språk."
+     ],
+     "blad": [
+      {
+       "id": "SVA-4-04-01",
+       "typ": "las",
+       "titel": "Ali berättar om sin dag",
+       "mal": [
+        "SVA-4-04.1",
+        "SVA-4-04.2"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-4-04-02",
+       "typ": "teori",
+       "titel": "Verbet på plats två",
+       "mal": [
+        "SVA-4-04.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-4-04-03",
+       "typ": "ovning",
+       "titel": "Bygg meningar med ordkort",
+       "mal": [
+        "SVA-4-04.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-4-04-04",
+       "typ": "teori",
+       "titel": "Börja med i dag, sedan, i skolan",
+       "mal": [
+        "SVA-4-04.2"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-4-04-05",
+       "typ": "ovning",
+       "titel": "Flytta fram tiden",
+       "mal": [
+        "SVA-4-04.2"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-4-04-06",
+       "typ": "teori",
+       "titel": "Två sorters frågor",
+       "mal": [
+        "SVA-4-04.3"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-4-04-07",
+       "typ": "ovning",
+       "titel": "Fråga och svara",
+       "mal": [
+        "SVA-4-04.3"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-4-04-08",
+       "typ": "laboration",
+       "titel": "Jämför ordföljden med ett annat språk",
+       "mal": [
+        "SVA-4-04.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-4-04-09",
+       "typ": "sammanfattning",
+       "titel": "Ordföljden på en sida",
+       "mal": [
+        "SVA-4-04.1",
+        "SVA-4-04.2",
+        "SVA-4-04.3",
+        "SVA-4-04.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-4-04-10",
+       "typ": "diagnos",
+       "titel": "Diagnos: Verbet på plats två",
+       "mal": [
+        "SVA-4-04.1",
+        "SVA-4-04.2",
+        "SVA-4-04.3",
+        "SVA-4-04.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-4-04-11",
+       "typ": "repetition",
+       "titel": "Repetition: Verbet på plats två",
+       "mal": [
+        "SVA-4-04.1",
+        "SVA-4-04.2",
+        "SVA-4-04.3",
+        "SVA-4-04.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-4-04-12",
+       "typ": "utmaning",
+       "titel": "Utmaning: Den omkastade berättelsen",
+       "mal": [
+        "SVA-4-04.1",
+        "SVA-4-04.2",
+        "SVA-4-04.3",
+        "SVA-4-04.4"
+       ],
+       "status": "planerad"
+      }
+     ]
+    },
+    {
+     "id": "SVA-4-05",
+     "titel": "Berätta vad som hände",
+     "termin": "vt",
+     "veckor": 4,
+     "laroplan": [
+      "SVA.4-6.1.4",
+      "SVA.4-6.1.7",
+      "SVA.4-6.3.1",
+      "SVA.4-6.3.2"
+     ],
+     "forkunskaper": [
+      "SVA-4-04"
+     ],
+     "mal": [
+      {
+       "id": "SVA-4-05.1",
+       "text": "Jag kan böja vanliga verb i dåtid (preteritum)."
+      },
+      {
+       "id": "SVA-4-05.2",
+       "text": "Jag kan berätta i tidsordning med tidsord: först, sedan, efter en stund, till slut."
+      },
+      {
+       "id": "SVA-4-05.3",
+       "text": "Jag kan förstå en berättelses början, problem och slut."
+      },
+      {
+       "id": "SVA-4-05.4",
+       "text": "Jag kan skriva en egen berättelse i dåtid med röd tråd."
+      }
+     ],
+     "missuppfattningar": [
+      "Alla verb får -de i dåtid (gådde, springde).",
+      "Det räcker med ordet i går – verbet behöver inte ändras.",
+      "En berättelse blir tydlig om varje mening börjar med sedan.",
+      "Presens och dåtid kan blandas fritt."
+     ],
+     "blad": [
+      {
+       "id": "SVA-4-05-01",
+       "typ": "las",
+       "titel": "Den borttappade vanten",
+       "mal": [
+        "SVA-4-05.2",
+        "SVA-4-05.3"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-4-05-02",
+       "typ": "teori",
+       "titel": "Dåtid: verb som slutar på -de och -te",
+       "mal": [
+        "SVA-4-05.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-4-05-03",
+       "typ": "ovning",
+       "titel": "I dag och i går",
+       "mal": [
+        "SVA-4-05.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-4-05-04",
+       "typ": "teori",
+       "titel": "Verb som byter vokal",
+       "mal": [
+        "SVA-4-05.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-4-05-05",
+       "typ": "ovning",
+       "titel": "Gick, såg, sprang",
+       "mal": [
+        "SVA-4-05.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-4-05-06",
+       "typ": "teori",
+       "titel": "Tidsord håller ordning",
+       "mal": [
+        "SVA-4-05.2"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-4-05-07",
+       "typ": "ovning",
+       "titel": "Sätt händelserna i ordning",
+       "mal": [
+        "SVA-4-05.2"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-4-05-08",
+       "typ": "teori",
+       "titel": "Början, problem och slut",
+       "mal": [
+        "SVA-4-05.3"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-4-05-09",
+       "typ": "skriv",
+       "titel": "Skriv en berättelse i dåtid",
+       "mal": [
+        "SVA-4-05.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-4-05-10",
+       "typ": "sammanfattning",
+       "titel": "Berätta vad som hände på en sida",
+       "mal": [
+        "SVA-4-05.1",
+        "SVA-4-05.2",
+        "SVA-4-05.3",
+        "SVA-4-05.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-4-05-11",
+       "typ": "diagnos",
+       "titel": "Diagnos: Berätta vad som hände",
+       "mal": [
+        "SVA-4-05.1",
+        "SVA-4-05.2",
+        "SVA-4-05.3",
+        "SVA-4-05.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-4-05-12",
+       "typ": "repetition",
+       "titel": "Repetition: Verb i dåtid",
+       "mal": [
+        "SVA-4-05.1",
+        "SVA-4-05.2",
+        "SVA-4-05.3",
+        "SVA-4-05.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-4-05-13",
+       "typ": "utmaning",
+       "titel": "Utmaning: Berättelsen i sex bilder",
+       "mal": [
+        "SVA-4-05.1",
+        "SVA-4-05.2",
+        "SVA-4-05.3",
+        "SVA-4-05.4"
+       ],
+       "status": "planerad"
+      }
+     ]
+    },
+    {
+     "id": "SVA-4-06",
+     "titel": "Uttal: långa och korta ljud",
+     "termin": "vt",
+     "veckor": 3,
+     "laroplan": [
+      "SVA.4-6.2.6"
+     ],
+     "mal": [
+      {
+       "id": "SVA-4-06.1",
+       "text": "Jag kan höra och uttala skillnaden mellan lång och kort vokal (glas – glass)."
+      },
+      {
+       "id": "SVA-4-06.2",
+       "text": "Jag kan uttala de svenska vokalerna y, u, å, ä och ö."
+      },
+      {
+       "id": "SVA-4-06.3",
+       "text": "Jag kan lägga betoningen på rätt stavelse i vanliga ord."
+      },
+      {
+       "id": "SVA-4-06.4",
+       "text": "Jag kan jämföra svenska ljud med ljud i ett annat språk jag kan."
+      }
+     ],
+     "missuppfattningar": [
+      "Uttal är samma sak som stavning.",
+      "Alla språk har samma ljud.",
+      "Brytning betyder att man talar fel.",
+      "Det spelar ingen roll var betoningen ligger."
+     ],
+     "blad": [
+      {
+       "id": "SVA-4-06-01",
+       "typ": "teori",
+       "titel": "Lång eller kort vokal?",
+       "mal": [
+        "SVA-4-06.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-4-06-02",
+       "typ": "laboration",
+       "titel": "Lyssna och sortera: glas eller glass?",
+       "mal": [
+        "SVA-4-06.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-4-06-03",
+       "typ": "ovning",
+       "titel": "Ordpar som byter betydelse",
+       "mal": [
+        "SVA-4-06.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-4-06-04",
+       "typ": "teori",
+       "titel": "Nio vokaler: y, u, å, ä och ö",
+       "mal": [
+        "SVA-4-06.2"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-4-06-05",
+       "typ": "laboration",
+       "titel": "Spegeln: forma munnen",
+       "mal": [
+        "SVA-4-06.2"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-4-06-06",
+       "typ": "teori",
+       "titel": "Betoningen: ordets hjärtslag",
+       "mal": [
+        "SVA-4-06.3"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-4-06-07",
+       "typ": "ovning",
+       "titel": "Klappa betoningen",
+       "mal": [
+        "SVA-4-06.3"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-4-06-08",
+       "typ": "laboration",
+       "titel": "Mina språks ljud",
+       "mal": [
+        "SVA-4-06.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-4-06-09",
+       "typ": "sammanfattning",
+       "titel": "Uttal på en sida",
+       "mal": [
+        "SVA-4-06.1",
+        "SVA-4-06.2",
+        "SVA-4-06.3",
+        "SVA-4-06.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-4-06-10",
+       "typ": "diagnos",
+       "titel": "Diagnos: Långa och korta ljud",
+       "mal": [
+        "SVA-4-06.1",
+        "SVA-4-06.2",
+        "SVA-4-06.3",
+        "SVA-4-06.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-4-06-11",
+       "typ": "repetition",
+       "titel": "Repetition: Lång och kort vokal",
+       "mal": [
+        "SVA-4-06.1",
+        "SVA-4-06.2",
+        "SVA-4-06.3",
+        "SVA-4-06.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-4-06-12",
+       "typ": "utmaning",
+       "titel": "Utmaning: Tungvrickare",
+       "mal": [
+        "SVA-4-06.1",
+        "SVA-4-06.2",
+        "SVA-4-06.3",
+        "SVA-4-06.4"
+       ],
+       "status": "planerad"
+      }
+     ]
+    },
+    {
+     "id": "SVA-4-07",
+     "titel": "Skolans ord",
+     "termin": "vt",
+     "veckor": 3,
+     "laroplan": [
+      "SVA.4-6.4.1",
+      "SVA.4-6.4.3"
+     ],
+     "mal": [
+      {
+       "id": "SVA-4-07.1",
+       "text": "Jag kan skilja på vardagsord och skolord för samma sak."
+      },
+      {
+       "id": "SVA-4-07.2",
+       "text": "Jag kan sortera ord i överordnade och underordnade (frukt – äpple)."
+      },
+      {
+       "id": "SVA-4-07.3",
+       "text": "Jag kan förstå vanliga instruktionsord i skolan: jämför, beskriv, förklara, ringa in."
+      },
+      {
+       "id": "SVA-4-07.4",
+       "text": "Jag kan ordna ämnesord i en tankekarta eller tabell."
+      }
+     ],
+     "missuppfattningar": [
+      "Kan jag prata med kompisar på svenska kan jag skolspråket.",
+      "Skolord är bara svåra ord för samma sak – de behövs inte.",
+      "Beskriv och förklara betyder samma sak.",
+      "Ett ord som finns i mitt språk betyder exakt samma sak på svenska."
+     ],
+     "blad": [
+      {
+       "id": "SVA-4-07-01",
+       "typ": "las",
+       "titel": "Två sätt att berätta om ett experiment",
+       "mal": [
+        "SVA-4-07.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-4-07-02",
+       "typ": "teori",
+       "titel": "Vardagsord och skolord",
+       "mal": [
+        "SVA-4-07.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-4-07-03",
+       "typ": "ovning",
+       "titel": "Byt till skolord",
+       "mal": [
+        "SVA-4-07.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-4-07-04",
+       "typ": "teori",
+       "titel": "Ord i ordning: över och under",
+       "mal": [
+        "SVA-4-07.2"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-4-07-05",
+       "typ": "ovning",
+       "titel": "Sortera orden",
+       "mal": [
+        "SVA-4-07.2"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-4-07-06",
+       "typ": "teori",
+       "titel": "Uppgiftens ord: vad ska jag göra?",
+       "mal": [
+        "SVA-4-07.3"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-4-07-07",
+       "typ": "ovning",
+       "titel": "Gör som uppgiften säger",
+       "mal": [
+        "SVA-4-07.3"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-4-07-08",
+       "typ": "teori",
+       "titel": "Tankekarta och tabell för ämnesord",
+       "mal": [
+        "SVA-4-07.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-4-07-09",
+       "typ": "sammanfattning",
+       "titel": "Skolans ord på en sida",
+       "mal": [
+        "SVA-4-07.1",
+        "SVA-4-07.2",
+        "SVA-4-07.3",
+        "SVA-4-07.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-4-07-10",
+       "typ": "diagnos",
+       "titel": "Diagnos: Skolans ord",
+       "mal": [
+        "SVA-4-07.1",
+        "SVA-4-07.2",
+        "SVA-4-07.3",
+        "SVA-4-07.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-4-07-11",
+       "typ": "repetition",
+       "titel": "Repetition: Över- och underordnade ord",
+       "mal": [
+        "SVA-4-07.1",
+        "SVA-4-07.2",
+        "SVA-4-07.3",
+        "SVA-4-07.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-4-07-12",
+       "typ": "utmaning",
+       "titel": "Utmaning: Ordtrappan",
+       "mal": [
+        "SVA-4-07.1",
+        "SVA-4-07.2",
+        "SVA-4-07.3",
+        "SVA-4-07.4"
+       ],
+       "status": "planerad"
+      }
+     ]
+    },
+    {
+     "id": "SVA-4-08",
+     "titel": "Beskriva: så ser det ut",
+     "termin": "vt",
+     "veckor": 4,
+     "laroplan": [
+      "SVA.4-6.1.4",
+      "SVA.4-6.1.6",
+      "SVA.4-6.1.7",
+      "SVA.4-6.3.4"
+     ],
+     "forkunskaper": [
+      "SVA-4-03"
+     ],
+     "mal": [
+      {
+       "id": "SVA-4-08.1",
+       "text": "Jag kan böja adjektiv efter substantivet: en stor hund, ett stort hus, två stora hundar."
+      },
+      {
+       "id": "SVA-4-08.2",
+       "text": "Jag kan känna igen en beskrivande faktatext med rubrik, stycken och ämnesord."
+      },
+      {
+       "id": "SVA-4-08.3",
+       "text": "Jag kan skriva en beskrivande text med stödmeningar."
+      },
+      {
+       "id": "SVA-4-08.4",
+       "text": "Jag kan skriva min text läsligt för hand och på tangentbord."
+      }
+     ],
+     "missuppfattningar": [
+      "Adjektivet ser alltid likadant ut.",
+      "Adjektivet kommer efter substantivet, som i flera andra språk.",
+      "En beskrivning är en lång mening med och, och, och.",
+      "På datorn blir texten rätt av sig själv."
+     ],
+     "blad": [
+      {
+       "id": "SVA-4-08-01",
+       "typ": "las",
+       "titel": "Älgen – skogens största djur",
+       "mal": [
+        "SVA-4-08.2"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-4-08-02",
+       "typ": "teori",
+       "titel": "Stor, stort, stora",
+       "mal": [
+        "SVA-4-08.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-4-08-03",
+       "typ": "ovning",
+       "titel": "Böj adjektivet",
+       "mal": [
+        "SVA-4-08.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-4-08-04",
+       "typ": "teori",
+       "titel": "Den stora hunden",
+       "mal": [
+        "SVA-4-08.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-4-08-05",
+       "typ": "ovning",
+       "titel": "Beskriv bilden",
+       "mal": [
+        "SVA-4-08.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-4-08-06",
+       "typ": "teori",
+       "titel": "Så är en beskrivande text byggd",
+       "mal": [
+        "SVA-4-08.2"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-4-08-07",
+       "typ": "skriv",
+       "titel": "Skriv en beskrivande text med stödmeningar",
+       "mal": [
+        "SVA-4-08.3"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-4-08-08",
+       "typ": "ovning",
+       "titel": "Skriv rent: för hand och på tangentbord",
+       "mal": [
+        "SVA-4-08.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-4-08-09",
+       "typ": "sammanfattning",
+       "titel": "Beskriva på en sida",
+       "mal": [
+        "SVA-4-08.1",
+        "SVA-4-08.2",
+        "SVA-4-08.3",
+        "SVA-4-08.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-4-08-10",
+       "typ": "diagnos",
+       "titel": "Diagnos: Beskriva",
+       "mal": [
+        "SVA-4-08.1",
+        "SVA-4-08.2",
+        "SVA-4-08.3",
+        "SVA-4-08.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-4-08-11",
+       "typ": "repetition",
+       "titel": "Repetition: Adjektivets former",
+       "mal": [
+        "SVA-4-08.1",
+        "SVA-4-08.2",
+        "SVA-4-08.3",
+        "SVA-4-08.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-4-08-12",
+       "typ": "utmaning",
+       "titel": "Utmaning: Gissa vem jag beskriver",
+       "mal": [
+        "SVA-4-08.1",
+        "SVA-4-08.2",
+        "SVA-4-08.3",
+        "SVA-4-08.4"
+       ],
+       "status": "planerad"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ak": "5",
+   "oversikt": "Eleven går från vardagsspråk mot skolspråk: läser mellan raderna, behärskar verbets tider och bisatsens ordföljd, förstår tal i naturlig hastighet och skriver förklarande och instruerande texter. Ordförrådet fördjupas med flertydiga ord, liknelser och talesätt.",
+   "milstolpar": [
+    "Efter åk 5 kan eleven dra enkla slutsatser av ledtrådar i en text och sammanfatta den med stöd av nyckelord.",
+    "Efter åk 5 kan eleven använda presens, preteritum, perfekt och futurum och placera inte rätt i huvudsats och bisats i vanliga meningar.",
+    "Efter åk 5 kan eleven följa med i inlästa texter och radioprogram för barn och känner igen vanliga sammandragningar i talspråk.",
+    "Efter åk 5 kan eleven skriva en förklarande och en instruerande text med sambandsord.",
+    "Efter åk 5 kan eleven förklara vanliga flertydiga ord, liknelser och talesätt och genomföra en intervju."
+   ],
+   "enheter": [
+    {
+     "id": "SVA-5-01",
+     "titel": "Läsa mellan raderna",
+     "termin": "ht",
+     "veckor": 4,
+     "laroplan": [
+      "SVA.4-6.1.1",
+      "SVA.4-6.1.3",
+      "SVA.4-6.3.2"
+     ],
+     "forkunskaper": [
+      "SVA-4-02"
+     ],
+     "mal": [
+      {
+       "id": "SVA-5-01.1",
+       "text": "Jag kan skilja på det som står på raderna och det jag måste räkna ut själv."
+      },
+      {
+       "id": "SVA-5-01.2",
+       "text": "Jag kan dra en slutsats och peka på ledtråden i texten."
+      },
+      {
+       "id": "SVA-5-01.3",
+       "text": "Jag kan förstå ord och uttryck som beskriver känslor och stämning i en berättelse."
+      },
+      {
+       "id": "SVA-5-01.4",
+       "text": "Jag kan koppla en text till något jag själv varit med om eller läst."
+      }
+     ],
+     "missuppfattningar": [
+      "Det som inte står i texten kan man inte veta.",
+      "Förstår jag orden förstår jag texten.",
+      "Uttryck ska förstås ord för ord (ha fjärilar i magen).",
+      "Min erfarenhet räknas inte om den kommer från ett annat land."
+     ],
+     "blad": [
+      {
+       "id": "SVA-5-01-01",
+       "typ": "las",
+       "titel": "Platsen längst bak",
+       "mal": [
+        "SVA-5-01.1",
+        "SVA-5-01.2"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-5-01-02",
+       "typ": "teori",
+       "titel": "På raderna och mellan raderna",
+       "mal": [
+        "SVA-5-01.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-5-01-03",
+       "typ": "ovning",
+       "titel": "Var finns svaret?",
+       "mal": [
+        "SVA-5-01.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-5-01-04",
+       "typ": "teori",
+       "titel": "Ledtråd + det du vet = slutsats",
+       "mal": [
+        "SVA-5-01.2"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-5-01-05",
+       "typ": "ovning",
+       "titel": "Hitta ledtråden",
+       "mal": [
+        "SVA-5-01.2"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-5-01-06",
+       "typ": "teori",
+       "titel": "Ord för känslor: från sur till rasande",
+       "mal": [
+        "SVA-5-01.3"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-5-01-07",
+       "typ": "ovning",
+       "titel": "Hur känner personen sig?",
+       "mal": [
+        "SVA-5-01.3"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-5-01-08",
+       "typ": "skriv",
+       "titel": "Texten och jag",
+       "mal": [
+        "SVA-5-01.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-5-01-09",
+       "typ": "sammanfattning",
+       "titel": "Läsa mellan raderna på en sida",
+       "mal": [
+        "SVA-5-01.1",
+        "SVA-5-01.2",
+        "SVA-5-01.3",
+        "SVA-5-01.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-5-01-10",
+       "typ": "diagnos",
+       "titel": "Diagnos: Läsa mellan raderna",
+       "mal": [
+        "SVA-5-01.1",
+        "SVA-5-01.2",
+        "SVA-5-01.3",
+        "SVA-5-01.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-5-01-11",
+       "typ": "repetition",
+       "titel": "Repetition: Ledtrådar",
+       "mal": [
+        "SVA-5-01.1",
+        "SVA-5-01.2",
+        "SVA-5-01.3",
+        "SVA-5-01.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-5-01-12",
+       "typ": "utmaning",
+       "titel": "Utmaning: Vad hände före och efter?",
+       "mal": [
+        "SVA-5-01.1",
+        "SVA-5-01.2",
+        "SVA-5-01.3",
+        "SVA-5-01.4"
+       ],
+       "status": "planerad"
+      }
+     ]
+    },
+    {
+     "id": "SVA-5-02",
+     "titel": "Verbets tider",
+     "termin": "ht",
+     "veckor": 3,
+     "laroplan": [
+      "SVA.4-6.1.7"
+     ],
+     "forkunskaper": [
+      "SVA-4-05"
+     ],
+     "mal": [
+      {
+       "id": "SVA-5-02.1",
+       "text": "Jag kan välja mellan presens och preteritum."
+      },
+      {
+       "id": "SVA-5-02.2",
+       "text": "Jag kan bilda perfekt med har och supinum (har ätit)."
+      },
+      {
+       "id": "SVA-5-02.3",
+       "text": "Jag kan tala om framtiden med ska och kommer att."
+      },
+      {
+       "id": "SVA-5-02.4",
+       "text": "Jag kan hålla samma tid genom en text."
+      }
+     ],
+     "missuppfattningar": [
+      "Perfekt och preteritum betyder samma sak.",
+      "Efter har kommer verbet i dåtid (har åt).",
+      "Svenskan har en särskild verbform för framtid.",
+      "Verbet böjs efter person, som i många andra språk (jag är, vi ärom)."
+     ],
+     "blad": [
+      {
+       "id": "SVA-5-02-01",
+       "typ": "las",
+       "titel": "Tre dagböcker: i går, i dag, i morgon",
+       "mal": [
+        "SVA-5-02.1",
+        "SVA-5-02.3"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-5-02-02",
+       "typ": "teori",
+       "titel": "Nu och då: presens och preteritum",
+       "mal": [
+        "SVA-5-02.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-5-02-03",
+       "typ": "ovning",
+       "titel": "Välj tid",
+       "mal": [
+        "SVA-5-02.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-5-02-04",
+       "typ": "teori",
+       "titel": "Har ätit: perfekt",
+       "mal": [
+        "SVA-5-02.2"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-5-02-05",
+       "typ": "ovning",
+       "titel": "Har du någonsin …?",
+       "mal": [
+        "SVA-5-02.2"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-5-02-06",
+       "typ": "teori",
+       "titel": "Framtid: ska och kommer att",
+       "mal": [
+        "SVA-5-02.3"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-5-02-07",
+       "typ": "ovning",
+       "titel": "Planer och gissningar",
+       "mal": [
+        "SVA-5-02.3"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-5-02-08",
+       "typ": "ovning",
+       "titel": "Håll tiden genom texten",
+       "mal": [
+        "SVA-5-02.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-5-02-09",
+       "typ": "sammanfattning",
+       "titel": "Verbets tider på en sida",
+       "mal": [
+        "SVA-5-02.1",
+        "SVA-5-02.2",
+        "SVA-5-02.3",
+        "SVA-5-02.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-5-02-10",
+       "typ": "diagnos",
+       "titel": "Diagnos: Verbets tider",
+       "mal": [
+        "SVA-5-02.1",
+        "SVA-5-02.2",
+        "SVA-5-02.3",
+        "SVA-5-02.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-5-02-11",
+       "typ": "repetition",
+       "titel": "Repetition: Preteritum och perfekt",
+       "mal": [
+        "SVA-5-02.1",
+        "SVA-5-02.2",
+        "SVA-5-02.3",
+        "SVA-5-02.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-5-02-12",
+       "typ": "utmaning",
+       "titel": "Utmaning: Tidsresan",
+       "mal": [
+        "SVA-5-02.1",
+        "SVA-5-02.2",
+        "SVA-5-02.3",
+        "SVA-5-02.4"
+       ],
+       "status": "planerad"
+      }
+     ]
+    },
+    {
+     "id": "SVA-5-03",
+     "titel": "Bisatsen och ordet inte",
+     "termin": "ht",
+     "veckor": 3,
+     "laroplan": [
+      "SVA.4-6.1.7"
+     ],
+     "forkunskaper": [
+      "SVA-4-04"
+     ],
+     "mal": [
+      {
+       "id": "SVA-5-03.1",
+       "text": "Jag kan skilja på huvudsats och bisats."
+      },
+      {
+       "id": "SVA-5-03.2",
+       "text": "Jag kan placera inte efter verbet i huvudsats och före verbet i bisats."
+      },
+      {
+       "id": "SVA-5-03.3",
+       "text": "Jag kan binda ihop satser med att, när, eftersom, om och som."
+      },
+      {
+       "id": "SVA-5-03.4",
+       "text": "Jag kan hålla verbet på andra plats när meningen börjar med en bisats."
+      }
+     ],
+     "missuppfattningar": [
+      "Inte står alltid efter verbet.",
+      "En bisats är en mening för sig.",
+      "Efter en inledande bisats kommer subjektet (När jag kom hem jag åt).",
+      "Eftersom och därför fungerar likadant."
+     ],
+     "blad": [
+      {
+       "id": "SVA-5-03-01",
+       "typ": "las",
+       "titel": "Varför kom du inte?",
+       "mal": [
+        "SVA-5-03.1",
+        "SVA-5-03.2"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-5-03-02",
+       "typ": "teori",
+       "titel": "Huvudsats och bisats",
+       "mal": [
+        "SVA-5-03.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-5-03-03",
+       "typ": "ovning",
+       "titel": "Kan satsen stå ensam?",
+       "mal": [
+        "SVA-5-03.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-5-03-04",
+       "typ": "teori",
+       "titel": "Inte i huvudsats, inte i bisats",
+       "mal": [
+        "SVA-5-03.2"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-5-03-05",
+       "typ": "ovning",
+       "titel": "Var ska inte stå?",
+       "mal": [
+        "SVA-5-03.2"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-5-03-06",
+       "typ": "teori",
+       "titel": "Fem ord som startar en bisats",
+       "mal": [
+        "SVA-5-03.3"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-5-03-07",
+       "typ": "ovning",
+       "titel": "Bind ihop satserna",
+       "mal": [
+        "SVA-5-03.3"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-5-03-08",
+       "typ": "teori",
+       "titel": "Bisatsen först: verbet direkt efter",
+       "mal": [
+        "SVA-5-03.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-5-03-09",
+       "typ": "ovning",
+       "titel": "När jag kom hem …",
+       "mal": [
+        "SVA-5-03.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-5-03-10",
+       "typ": "sammanfattning",
+       "titel": "Bisatsen på en sida",
+       "mal": [
+        "SVA-5-03.1",
+        "SVA-5-03.2",
+        "SVA-5-03.3",
+        "SVA-5-03.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-5-03-11",
+       "typ": "diagnos",
+       "titel": "Diagnos: Bisatsen och ordet inte",
+       "mal": [
+        "SVA-5-03.1",
+        "SVA-5-03.2",
+        "SVA-5-03.3",
+        "SVA-5-03.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-5-03-12",
+       "typ": "repetition",
+       "titel": "Repetition: Inte på rätt plats",
+       "mal": [
+        "SVA-5-03.1",
+        "SVA-5-03.2",
+        "SVA-5-03.3",
+        "SVA-5-03.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-5-03-13",
+       "typ": "utmaning",
+       "titel": "Utmaning: Meningskedjan",
+       "mal": [
+        "SVA-5-03.1",
+        "SVA-5-03.2",
+        "SVA-5-03.3",
+        "SVA-5-03.4"
+       ],
+       "status": "planerad"
+      }
+     ]
+    },
+    {
+     "id": "SVA-5-04",
+     "titel": "Lyssna på riktigt tal",
+     "termin": "ht",
+     "veckor": 3,
+     "laroplan": [
+      "SVA.4-6.2.2",
+      "SVA.4-6.2.6",
+      "SVA.4-6.3.5"
+     ],
+     "mal": [
+      {
+       "id": "SVA-5-04.1",
+       "text": "Jag kan känna igen vanliga sammandragningar i tal: nåt, sen, nån, e, å, ja."
+      },
+      {
+       "id": "SVA-5-04.2",
+       "text": "Jag kan förstå att ljud smälter ihop när man talar fort."
+      },
+      {
+       "id": "SVA-5-04.3",
+       "text": "Jag kan lyssna efter det viktigaste i en inläst text eller ett radioprogram."
+      },
+      {
+       "id": "SVA-5-04.4",
+       "text": "Jag kan höra hur satsmelodin skiljer fråga från påstående."
+      }
+     ],
+     "missuppfattningar": [
+      "Folk talar slarvigt – riktigt språk låter som det skrivs.",
+      "Jag måste höra varje ord för att förstå.",
+      "Talspråkets former kan skrivas i alla texter.",
+      "Förstår jag inte direkt hjälper det inte att lyssna en gång till."
+     ],
+     "blad": [
+      {
+       "id": "SVA-5-04-01",
+       "typ": "teori",
+       "titel": "Talat och skrivet: nåt och något",
+       "mal": [
+        "SVA-5-04.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-5-04-02",
+       "typ": "ovning",
+       "titel": "Skriv ut talspråket",
+       "mal": [
+        "SVA-5-04.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-5-04-03",
+       "typ": "teori",
+       "titel": "När orden smälter ihop",
+       "mal": [
+        "SVA-5-04.2"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-5-04-04",
+       "typ": "laboration",
+       "titel": "Lyssna: långsamt och snabbt",
+       "mal": [
+        "SVA-5-04.2"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-5-04-05",
+       "typ": "teori",
+       "titel": "Lyssna efter det viktigaste",
+       "mal": [
+        "SVA-5-04.3"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-5-04-06",
+       "typ": "laboration",
+       "titel": "Lyssna på en inläst text",
+       "mal": [
+        "SVA-5-04.3"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-5-04-07",
+       "typ": "teori",
+       "titel": "Satsmelodi: fråga eller påstående?",
+       "mal": [
+        "SVA-5-04.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-5-04-08",
+       "typ": "ovning",
+       "titel": "Pilen upp eller ner",
+       "mal": [
+        "SVA-5-04.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-5-04-09",
+       "typ": "sammanfattning",
+       "titel": "Lyssna på riktigt tal på en sida",
+       "mal": [
+        "SVA-5-04.1",
+        "SVA-5-04.2",
+        "SVA-5-04.3",
+        "SVA-5-04.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-5-04-10",
+       "typ": "diagnos",
+       "titel": "Diagnos: Lyssna på riktigt tal",
+       "mal": [
+        "SVA-5-04.1",
+        "SVA-5-04.2",
+        "SVA-5-04.3",
+        "SVA-5-04.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-5-04-11",
+       "typ": "repetition",
+       "titel": "Repetition: Talspråkets former",
+       "mal": [
+        "SVA-5-04.1",
+        "SVA-5-04.2",
+        "SVA-5-04.3",
+        "SVA-5-04.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-5-04-12",
+       "typ": "utmaning",
+       "titel": "Utmaning: Sms-språk till skolspråk",
+       "mal": [
+        "SVA-5-04.1",
+        "SVA-5-04.2",
+        "SVA-5-04.3",
+        "SVA-5-04.4"
+       ],
+       "status": "planerad"
+      }
+     ]
+    },
+    {
+     "id": "SVA-5-05",
+     "titel": "Förklara och instruera",
+     "termin": "vt",
+     "veckor": 4,
+     "laroplan": [
+      "SVA.4-6.1.4",
+      "SVA.4-6.2.4",
+      "SVA.4-6.3.4"
+     ],
+     "forkunskaper": [
+      "SVA-4-08"
+     ],
+     "mal": [
+      {
+       "id": "SVA-5-05.1",
+       "text": "Jag kan följa och skriva en instruktion med uppmaningsform och tidsord."
+      },
+      {
+       "id": "SVA-5-05.2",
+       "text": "Jag kan känna igen en förklarande text och dess orsaksord."
+      },
+      {
+       "id": "SVA-5-05.3",
+       "text": "Jag kan använda eftersom, därför att och därför med rätt ordföljd."
+      },
+      {
+       "id": "SVA-5-05.4",
+       "text": "Jag kan skriva en kort förklarande text med ämnesord och stödmeningar."
+      }
+     ],
+     "missuppfattningar": [
+      "Uppmaningsform är oartigt.",
+      "Därför och därför att betyder samma sak.",
+      "En förklaring är en beskrivning.",
+      "Ämnesord kan bytas mot vardagsord utan att något går förlorat."
+     ],
+     "blad": [
+      {
+       "id": "SVA-5-05-01",
+       "typ": "laboration",
+       "titel": "Följ instruktionen: vik en bokmärkesficka",
+       "mal": [
+        "SVA-5-05.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-5-05-02",
+       "typ": "teori",
+       "titel": "Uppmaningsform: ta, vik, klipp",
+       "mal": [
+        "SVA-5-05.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-5-05-03",
+       "typ": "ovning",
+       "titel": "Skriv stegen",
+       "mal": [
+        "SVA-5-05.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-5-05-04",
+       "typ": "las",
+       "titel": "Varför blir det dag och natt?",
+       "mal": [
+        "SVA-5-05.2"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-5-05-05",
+       "typ": "teori",
+       "titel": "Orsak och följd: tre små ord",
+       "mal": [
+        "SVA-5-05.3"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-5-05-06",
+       "typ": "ovning",
+       "titel": "Eftersom, därför att eller därför?",
+       "mal": [
+        "SVA-5-05.3"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-5-05-07",
+       "typ": "teori",
+       "titel": "Ämnesord i förklaringen",
+       "mal": [
+        "SVA-5-05.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-5-05-08",
+       "typ": "skriv",
+       "titel": "Skriv en förklarande text",
+       "mal": [
+        "SVA-5-05.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-5-05-09",
+       "typ": "sammanfattning",
+       "titel": "Förklara och instruera på en sida",
+       "mal": [
+        "SVA-5-05.1",
+        "SVA-5-05.2",
+        "SVA-5-05.3",
+        "SVA-5-05.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-5-05-10",
+       "typ": "diagnos",
+       "titel": "Diagnos: Förklara och instruera",
+       "mal": [
+        "SVA-5-05.1",
+        "SVA-5-05.2",
+        "SVA-5-05.3",
+        "SVA-5-05.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-5-05-11",
+       "typ": "repetition",
+       "titel": "Repetition: Orsaksord och ordföljd",
+       "mal": [
+        "SVA-5-05.1",
+        "SVA-5-05.2",
+        "SVA-5-05.3",
+        "SVA-5-05.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-5-05-12",
+       "typ": "utmaning",
+       "titel": "Utmaning: Förklara ett spel utan att visa",
+       "mal": [
+        "SVA-5-05.1",
+        "SVA-5-05.2",
+        "SVA-5-05.3",
+        "SVA-5-05.4"
+       ],
+       "status": "planerad"
+      }
+     ]
+    },
+    {
+     "id": "SVA-5-06",
+     "titel": "Ord med flera ansikten",
+     "termin": "vt",
+     "veckor": 4,
+     "laroplan": [
+      "SVA.4-6.4.2",
+      "SVA.4-6.4.3",
+      "SVA.4-6.4.4"
+     ],
+     "mal": [
+      {
+       "id": "SVA-5-06.1",
+       "text": "Jag kan förklara vanliga flertydiga ord med hjälp av sammanhanget (en våg, ett får)."
+      },
+      {
+       "id": "SVA-5-06.2",
+       "text": "Jag kan förstå och använda vanliga liknelser och fasta fraser."
+      },
+      {
+       "id": "SVA-5-06.3",
+       "text": "Jag kan förklara några svenska talesätt och ordspråk och jämföra med ett annat språk jag kan."
+      },
+      {
+       "id": "SVA-5-06.4",
+       "text": "Jag kan välja ord med rätt nyans och laddning."
+      }
+     ],
+     "missuppfattningar": [
+      "Ett ord har en betydelse – den som står först i ordboken.",
+      "Talesätt kan översättas ord för ord.",
+      "Liknelser är likadana i alla språk.",
+      "Synonymer kan alltid byta plats."
+     ],
+     "blad": [
+      {
+       "id": "SVA-5-06-01",
+       "typ": "las",
+       "titel": "Missförståndet i matsalen",
+       "mal": [
+        "SVA-5-06.1",
+        "SVA-5-06.3"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-5-06-02",
+       "typ": "teori",
+       "titel": "Ett ord, flera betydelser",
+       "mal": [
+        "SVA-5-06.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-5-06-03",
+       "typ": "ovning",
+       "titel": "Vilken betydelse?",
+       "mal": [
+        "SVA-5-06.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-5-06-04",
+       "typ": "teori",
+       "titel": "Stark som en björn: liknelser",
+       "mal": [
+        "SVA-5-06.2"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-5-06-05",
+       "typ": "ovning",
+       "titel": "Fasta fraser: ord som hör ihop",
+       "mal": [
+        "SVA-5-06.2"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-5-06-06",
+       "typ": "teori",
+       "titel": "Talesätt och ordspråk",
+       "mal": [
+        "SVA-5-06.3"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-5-06-07",
+       "typ": "laboration",
+       "titel": "Samla talesätt på flera språk",
+       "mal": [
+        "SVA-5-06.3"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-5-06-08",
+       "typ": "teori",
+       "titel": "Nyans och laddning: snål, sparsam, ekonomisk",
+       "mal": [
+        "SVA-5-06.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-5-06-09",
+       "typ": "ovning",
+       "titel": "Välj rätt ord",
+       "mal": [
+        "SVA-5-06.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-5-06-10",
+       "typ": "sammanfattning",
+       "titel": "Ord med flera ansikten på en sida",
+       "mal": [
+        "SVA-5-06.1",
+        "SVA-5-06.2",
+        "SVA-5-06.3",
+        "SVA-5-06.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-5-06-11",
+       "typ": "diagnos",
+       "titel": "Diagnos: Ord med flera ansikten",
+       "mal": [
+        "SVA-5-06.1",
+        "SVA-5-06.2",
+        "SVA-5-06.3",
+        "SVA-5-06.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-5-06-12",
+       "typ": "repetition",
+       "titel": "Repetition: Flertydiga ord och talesätt",
+       "mal": [
+        "SVA-5-06.1",
+        "SVA-5-06.2",
+        "SVA-5-06.3",
+        "SVA-5-06.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-5-06-13",
+       "typ": "utmaning",
+       "titel": "Utmaning: Rita talesättet",
+       "mal": [
+        "SVA-5-06.1",
+        "SVA-5-06.2",
+        "SVA-5-06.3",
+        "SVA-5-06.4"
+       ],
+       "status": "planerad"
+      }
+     ]
+    },
+    {
+     "id": "SVA-5-07",
+     "titel": "Sammanfatta och söka fakta",
+     "termin": "vt",
+     "veckor": 3,
+     "laroplan": [
+      "SVA.4-6.1.2",
+      "SVA.4-6.1.8",
+      "SVA.4-6.4.1",
+      "SVA.4-6.5.1"
+     ],
+     "mal": [
+      {
+       "id": "SVA-5-07.1",
+       "text": "Jag kan hitta nyckelord i en faktatext."
+      },
+      {
+       "id": "SVA-5-07.2",
+       "text": "Jag kan skriva en sammanfattning med egna ord med stöd av nyckelord."
+      },
+      {
+       "id": "SVA-5-07.3",
+       "text": "Jag kan söka fakta i en uppslagsbok och med en söktjänst och använda ordböcker på flera språk som stöd."
+      },
+      {
+       "id": "SVA-5-07.4",
+       "text": "Jag kan ordna fakta i en tankekarta eller tabell."
+      }
+     ],
+     "missuppfattningar": [
+      "Egna ord betyder att skriva av och byta ett ord.",
+      "Jag får bara använda källor på svenska.",
+      "En sammanfattning ska vara lika lång som texten.",
+      "Nyckelord är de svåraste orden."
+     ],
+     "blad": [
+      {
+       "id": "SVA-5-07-01",
+       "typ": "las",
+       "titel": "Vargen – tillbaka i skogen",
+       "mal": [
+        "SVA-5-07.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-5-07-02",
+       "typ": "teori",
+       "titel": "Nyckelord: textens skelett",
+       "mal": [
+        "SVA-5-07.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-5-07-03",
+       "typ": "ovning",
+       "titel": "Stryk under nyckelorden",
+       "mal": [
+        "SVA-5-07.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-5-07-04",
+       "typ": "teori",
+       "titel": "Från nyckelord till egna meningar",
+       "mal": [
+        "SVA-5-07.2"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-5-07-05",
+       "typ": "ovning",
+       "titel": "Sammanfatta stycket",
+       "mal": [
+        "SVA-5-07.2"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-5-07-06",
+       "typ": "teori",
+       "titel": "Sök fakta på flera språk – skriv på svenska",
+       "mal": [
+        "SVA-5-07.3"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-5-07-07",
+       "typ": "ovning",
+       "titel": "Tankekarta och tabell",
+       "mal": [
+        "SVA-5-07.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-5-07-08",
+       "typ": "sammanfattning",
+       "titel": "Sammanfatta och söka fakta på en sida",
+       "mal": [
+        "SVA-5-07.1",
+        "SVA-5-07.2",
+        "SVA-5-07.3",
+        "SVA-5-07.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-5-07-09",
+       "typ": "diagnos",
+       "titel": "Diagnos: Sammanfatta och söka fakta",
+       "mal": [
+        "SVA-5-07.1",
+        "SVA-5-07.2",
+        "SVA-5-07.3",
+        "SVA-5-07.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-5-07-10",
+       "typ": "repetition",
+       "titel": "Repetition: Nyckelord och egna ord",
+       "mal": [
+        "SVA-5-07.1",
+        "SVA-5-07.2",
+        "SVA-5-07.3",
+        "SVA-5-07.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-5-07-11",
+       "typ": "utmaning",
+       "titel": "Utmaning: Faktaaffischen",
+       "mal": [
+        "SVA-5-07.1",
+        "SVA-5-07.2",
+        "SVA-5-07.3",
+        "SVA-5-07.4"
+       ],
+       "status": "planerad"
+      }
+     ]
+    },
+    {
+     "id": "SVA-5-08",
+     "titel": "Samtal och intervju",
+     "termin": "vt",
+     "veckor": 3,
+     "laroplan": [
+      "SVA.4-6.2.1",
+      "SVA.4-6.2.3",
+      "SVA.4-6.2.4",
+      "SVA.4-6.5.1"
+     ],
+     "forkunskaper": [
+      "SVA-4-01"
+     ],
+     "mal": [
+      {
+       "id": "SVA-5-08.1",
+       "text": "Jag kan hålla igång ett samtal med följdfrågor och kommentarer."
+      },
+      {
+       "id": "SVA-5-08.2",
+       "text": "Jag kan säga vad jag tycker och motivera med för att och till exempel."
+      },
+      {
+       "id": "SVA-5-08.3",
+       "text": "Jag kan förbereda och genomföra en intervju med öppna frågor."
+      },
+      {
+       "id": "SVA-5-08.4",
+       "text": "Jag kan delta när gruppen ska bestämma något tillsammans."
+      }
+     ],
+     "missuppfattningar": [
+      "Ett bra samtal är att svara rätt på frågor.",
+      "Ja- och nej-frågor ger de bästa intervjusvaren.",
+      "Att säga emot är oartigt.",
+      "Jag måste ha perfekt svenska för att få säga min åsikt."
+     ],
+     "blad": [
+      {
+       "id": "SVA-5-08-01",
+       "typ": "teori",
+       "titel": "Håll igång samtalet",
+       "mal": [
+        "SVA-5-08.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-5-08-02",
+       "typ": "ovning",
+       "titel": "Följdfrågor",
+       "mal": [
+        "SVA-5-08.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-5-08-03",
+       "typ": "teori",
+       "titel": "Jag tycker … för att … till exempel …",
+       "mal": [
+        "SVA-5-08.2"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-5-08-04",
+       "typ": "ovning",
+       "titel": "Motivera din åsikt",
+       "mal": [
+        "SVA-5-08.2"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-5-08-05",
+       "typ": "teori",
+       "titel": "Öppna och stängda frågor",
+       "mal": [
+        "SVA-5-08.3"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-5-08-06",
+       "typ": "laboration",
+       "titel": "Intervjua en vuxen på skolan",
+       "mal": [
+        "SVA-5-08.3"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-5-08-07",
+       "typ": "teori",
+       "titel": "När gruppen ska bestämma",
+       "mal": [
+        "SVA-5-08.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-5-08-08",
+       "typ": "sammanfattning",
+       "titel": "Samtal och intervju på en sida",
+       "mal": [
+        "SVA-5-08.1",
+        "SVA-5-08.2",
+        "SVA-5-08.3",
+        "SVA-5-08.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-5-08-09",
+       "typ": "diagnos",
+       "titel": "Diagnos: Samtal och intervju",
+       "mal": [
+        "SVA-5-08.1",
+        "SVA-5-08.2",
+        "SVA-5-08.3",
+        "SVA-5-08.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-5-08-10",
+       "typ": "repetition",
+       "titel": "Repetition: Frågor som öppnar",
+       "mal": [
+        "SVA-5-08.1",
+        "SVA-5-08.2",
+        "SVA-5-08.3",
+        "SVA-5-08.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-5-08-11",
+       "typ": "utmaning",
+       "titel": "Utmaning: Klassens nyhetssändning",
+       "mal": [
+        "SVA-5-08.1",
+        "SVA-5-08.2",
+        "SVA-5-08.3",
+        "SVA-5-08.4"
+       ],
+       "status": "planerad"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ak": "6",
+   "oversikt": "Eleven möter betygskriterierna: läser skönlitteratur och sakprosa på djupet, argumenterar, berättar med dialog och tillbakablick, presenterar muntligt och granskar källor. Språkläran handlar om ordföljd, textbindning och ton – jämfört med elevens andra språk.",
+   "milstolpar": [
+    "Eleven läser skönlitteratur och sakprosatexter för barn och unga med flyt, visar grundläggande läsförståelse, sammanfattar texter och resonerar om tydligt framträdande budskap (bedöms i slutet av åk 6).",
+    "Eleven skriver olika slags texter med begripligt innehåll, i huvudsak fungerande struktur och viss språklig variation och följer grundläggande regler för språkriktighet på ett i huvudsak fungerande sätt; texterna kan innehålla andraspråksdrag (bedöms i slutet av åk 6).",
+    "Eleven samtalar om bekanta ämnen så att samtalet hålls igång och förbereder och genomför muntliga framställningar med inledning, innehåll och avslutning, anpassade till syfte och mottagare (bedöms i slutet av åk 6).",
+    "Eleven söker och väljer information från ett avgränsat urval av källor, presenterar den med egna formuleringar och ämnesspecifika ord och resonerar om informationens användbarhet (bedöms i slutet av åk 6)."
+   ],
+   "enheter": [
+    {
+     "id": "SVA-6-01",
+     "titel": "Läsa på djupet",
+     "termin": "ht",
+     "veckor": 4,
+     "laroplan": [
+      "SVA.4-6.1.1",
+      "SVA.4-6.1.2",
+      "SVA.4-6.1.3",
+      "SVA.4-6.3.1"
+     ],
+     "forkunskaper": [
+      "SVA-5-01",
+      "SVA-5-07"
+     ],
+     "mal": [
+      {
+       "id": "SVA-6-01.1",
+       "text": "Jag kan säga vad en text vill säga (budskapet) och visa det med exempel."
+      },
+      {
+       "id": "SVA-6-01.2",
+       "text": "Jag kan sammanfatta en berättelse och en sakprosatext."
+      },
+      {
+       "id": "SVA-6-01.3",
+       "text": "Jag kan förstå en text även när den har ord jag inte kan, och välja vilka ord jag behöver slå upp."
+      },
+      {
+       "id": "SVA-6-01.4",
+       "text": "Jag kan resonera om en text och jämföra med egna erfarenheter och andra texter."
+      }
+     ],
+     "missuppfattningar": [
+      "Budskapet är samma sak som handlingen.",
+      "Alla okända ord måste slås upp.",
+      "En sammanfattning innehåller allt som händer.",
+      "Ett resonemang är ett kort svar."
+     ],
+     "blad": [
+      {
+       "id": "SVA-6-01-01",
+       "typ": "las",
+       "titel": "Två hem",
+       "mal": [
+        "SVA-6-01.1",
+        "SVA-6-01.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-6-01-02",
+       "typ": "teori",
+       "titel": "Vad vill texten säga?",
+       "mal": [
+        "SVA-6-01.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-6-01-03",
+       "typ": "ovning",
+       "titel": "Handling eller budskap?",
+       "mal": [
+        "SVA-6-01.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-6-01-04",
+       "typ": "teori",
+       "titel": "Sammanfatta med nyckelord och sambandsord",
+       "mal": [
+        "SVA-6-01.2"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-6-01-05",
+       "typ": "ovning",
+       "titel": "Sammanfatta två texter",
+       "mal": [
+        "SVA-6-01.2"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-6-01-06",
+       "typ": "teori",
+       "titel": "Vilka ord måste jag slå upp?",
+       "mal": [
+        "SVA-6-01.3"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-6-01-07",
+       "typ": "las",
+       "titel": "Så blir en bok till",
+       "mal": [
+        "SVA-6-01.2",
+        "SVA-6-01.3"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-6-01-08",
+       "typ": "skriv",
+       "titel": "Resonera om texten: tre meningsstarter",
+       "mal": [
+        "SVA-6-01.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-6-01-09",
+       "typ": "sammanfattning",
+       "titel": "Läsa på djupet på en sida",
+       "mal": [
+        "SVA-6-01.1",
+        "SVA-6-01.2",
+        "SVA-6-01.3",
+        "SVA-6-01.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-6-01-10",
+       "typ": "diagnos",
+       "titel": "Diagnos: Läsa på djupet",
+       "mal": [
+        "SVA-6-01.1",
+        "SVA-6-01.2",
+        "SVA-6-01.3",
+        "SVA-6-01.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-6-01-11",
+       "typ": "repetition",
+       "titel": "Repetition: Budskap och sammanfattning",
+       "mal": [
+        "SVA-6-01.1",
+        "SVA-6-01.2",
+        "SVA-6-01.3",
+        "SVA-6-01.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-6-01-12",
+       "typ": "utmaning",
+       "titel": "Utmaning: Jämför två berättelser",
+       "mal": [
+        "SVA-6-01.1",
+        "SVA-6-01.2",
+        "SVA-6-01.3",
+        "SVA-6-01.4"
+       ],
+       "status": "planerad"
+      }
+     ]
+    },
+    {
+     "id": "SVA-6-02",
+     "titel": "Tycka och argumentera",
+     "termin": "ht",
+     "veckor": 4,
+     "laroplan": [
+      "SVA.4-6.1.4",
+      "SVA.4-6.2.4",
+      "SVA.4-6.3.4",
+      "SVA.4-6.4.2"
+     ],
+     "mal": [
+      {
+       "id": "SVA-6-02.1",
+       "text": "Jag kan hitta åsikt och argument i en insändare."
+      },
+      {
+       "id": "SVA-6-02.2",
+       "text": "Jag kan använda sambandsord för att motivera, jämföra och ge exempel."
+      },
+      {
+       "id": "SVA-6-02.3",
+       "text": "Jag kan skriva en insändare med åsikt, två argument och avslutning."
+      },
+      {
+       "id": "SVA-6-02.4",
+       "text": "Jag kan argumentera muntligt och bemöta någon som tycker annorlunda."
+      }
+     ],
+     "missuppfattningar": [
+      "Ett argument är samma sak som en åsikt.",
+      "Starka ord gör argumentet starkt.",
+      "Dessutom, däremot och till exempel kan byta plats.",
+      "Den som talar bäst svenska har rätt."
+     ],
+     "blad": [
+      {
+       "id": "SVA-6-02-01",
+       "typ": "las",
+       "titel": "Insändare: Längre raster!",
+       "mal": [
+        "SVA-6-02.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-6-02-02",
+       "typ": "teori",
+       "titel": "Åsikt och argument",
+       "mal": [
+        "SVA-6-02.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-6-02-03",
+       "typ": "ovning",
+       "titel": "Hitta åsikten och argumenten",
+       "mal": [
+        "SVA-6-02.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-6-02-04",
+       "typ": "teori",
+       "titel": "Sambandsord för den som vill övertyga",
+       "mal": [
+        "SVA-6-02.2"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-6-02-05",
+       "typ": "ovning",
+       "titel": "Dessutom, däremot, till exempel",
+       "mal": [
+        "SVA-6-02.2"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-6-02-06",
+       "typ": "skriv",
+       "titel": "Skriv en insändare med stödmeningar",
+       "mal": [
+        "SVA-6-02.3"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-6-02-07",
+       "typ": "teori",
+       "titel": "Säga emot med respekt",
+       "mal": [
+        "SVA-6-02.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-6-02-08",
+       "typ": "laboration",
+       "titel": "Fyra hörn",
+       "mal": [
+        "SVA-6-02.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-6-02-09",
+       "typ": "sammanfattning",
+       "titel": "Tycka och argumentera på en sida",
+       "mal": [
+        "SVA-6-02.1",
+        "SVA-6-02.2",
+        "SVA-6-02.3",
+        "SVA-6-02.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-6-02-10",
+       "typ": "diagnos",
+       "titel": "Diagnos: Tycka och argumentera",
+       "mal": [
+        "SVA-6-02.1",
+        "SVA-6-02.2",
+        "SVA-6-02.3",
+        "SVA-6-02.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-6-02-11",
+       "typ": "repetition",
+       "titel": "Repetition: Argument och sambandsord",
+       "mal": [
+        "SVA-6-02.1",
+        "SVA-6-02.2",
+        "SVA-6-02.3",
+        "SVA-6-02.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-6-02-12",
+       "typ": "utmaning",
+       "titel": "Utmaning: Byt sida",
+       "mal": [
+        "SVA-6-02.1",
+        "SVA-6-02.2",
+        "SVA-6-02.3",
+        "SVA-6-02.4"
+       ],
+       "status": "planerad"
+      }
+     ]
+    },
+    {
+     "id": "SVA-6-03",
+     "titel": "Ordföljd på djupet",
+     "termin": "ht",
+     "veckor": 3,
+     "laroplan": [
+      "SVA.4-6.1.7"
+     ],
+     "forkunskaper": [
+      "SVA-5-03"
+     ],
+     "mal": [
+      {
+       "id": "SVA-6-03.1",
+       "text": "Jag kan placera småord som inte, alltid, ofta och kanske rätt i huvudsats och bisats."
+      },
+      {
+       "id": "SVA-6-03.2",
+       "text": "Jag kan använda partikelverb som tycka om, hålla med och känna igen."
+      },
+      {
+       "id": "SVA-6-03.3",
+       "text": "Jag kan variera mina meningar genom att börja på olika sätt."
+      },
+      {
+       "id": "SVA-6-03.4",
+       "text": "Jag kan jämföra svensk meningsbyggnad med ett annat språk jag kan och förklara en skillnad."
+      }
+     ],
+     "missuppfattningar": [
+      "Ordföljdsfel gör texten obegriplig – därför är det bäst att skriva korta meningar.",
+      "Partikeln i ett partikelverb är en preposition utan betydelse.",
+      "Mitt andra språks ordföljd är fel väg in i svenskan.",
+      "Alltid och aldrig står sist i meningen."
+     ],
+     "blad": [
+      {
+       "id": "SVA-6-03-01",
+       "typ": "las",
+       "titel": "Mejlet som blev fel",
+       "mal": [
+        "SVA-6-03.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-6-03-02",
+       "typ": "teori",
+       "titel": "Satsadverb: inte, alltid, kanske",
+       "mal": [
+        "SVA-6-03.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-6-03-03",
+       "typ": "ovning",
+       "titel": "Sätt ordet på rätt plats",
+       "mal": [
+        "SVA-6-03.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-6-03-04",
+       "typ": "teori",
+       "titel": "Partikelverb: två ord, en betydelse",
+       "mal": [
+        "SVA-6-03.2"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-6-03-05",
+       "typ": "ovning",
+       "titel": "Tycka om, hålla med, känna igen",
+       "mal": [
+        "SVA-6-03.2"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-6-03-06",
+       "typ": "teori",
+       "titel": "Börja på ett nytt sätt",
+       "mal": [
+        "SVA-6-03.3"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-6-03-07",
+       "typ": "ovning",
+       "titel": "Bygg om meningarna",
+       "mal": [
+        "SVA-6-03.3"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-6-03-08",
+       "typ": "laboration",
+       "titel": "Språkjämförelsen",
+       "mal": [
+        "SVA-6-03.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-6-03-09",
+       "typ": "sammanfattning",
+       "titel": "Ordföljd på en sida",
+       "mal": [
+        "SVA-6-03.1",
+        "SVA-6-03.2",
+        "SVA-6-03.3",
+        "SVA-6-03.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-6-03-10",
+       "typ": "diagnos",
+       "titel": "Diagnos: Ordföljd på djupet",
+       "mal": [
+        "SVA-6-03.1",
+        "SVA-6-03.2",
+        "SVA-6-03.3",
+        "SVA-6-03.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-6-03-11",
+       "typ": "repetition",
+       "titel": "Repetition: Satsadverb och bisats",
+       "mal": [
+        "SVA-6-03.1",
+        "SVA-6-03.2",
+        "SVA-6-03.3",
+        "SVA-6-03.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-6-03-12",
+       "typ": "utmaning",
+       "titel": "Utmaning: Meningsakrobaten",
+       "mal": [
+        "SVA-6-03.1",
+        "SVA-6-03.2",
+        "SVA-6-03.3",
+        "SVA-6-03.4"
+       ],
+       "status": "planerad"
+      }
+     ]
+    },
+    {
+     "id": "SVA-6-04",
+     "titel": "Berätta med dialog och tillbakablick",
+     "termin": "ht",
+     "veckor": 4,
+     "laroplan": [
+      "SVA.4-6.1.4",
+      "SVA.4-6.1.5",
+      "SVA.4-6.3.2"
+     ],
+     "forkunskaper": [
+      "SVA-4-05"
+     ],
+     "mal": [
+      {
+       "id": "SVA-6-04.1",
+       "text": "Jag kan beskriva personer och miljöer med adjektiv och liknelser."
+      },
+      {
+       "id": "SVA-6-04.2",
+       "text": "Jag kan skriva dialog med talstreck och anföringsverb."
+      },
+      {
+       "id": "SVA-6-04.3",
+       "text": "Jag kan känna igen och skriva en tillbakablick."
+      },
+      {
+       "id": "SVA-6-04.4",
+       "text": "Jag kan ge och ta emot respons och bearbeta min text."
+      }
+     ],
+     "missuppfattningar": [
+      "Dialog skrivs som ett manus med namn och kolon.",
+      "En tillbakablick kräver att hela texten byter tid.",
+      "Respons är att rätta språkfel.",
+      "En bra text har inga andraspråksdrag."
+     ],
+     "blad": [
+      {
+       "id": "SVA-6-04-01",
+       "typ": "las",
+       "titel": "Regnjackan",
+       "mal": [
+        "SVA-6-04.1",
+        "SVA-6-04.3"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-6-04-02",
+       "typ": "teori",
+       "titel": "Person och miljö: måla med ord",
+       "mal": [
+        "SVA-6-04.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-6-04-03",
+       "typ": "ovning",
+       "titel": "Beskriv med adjektiv och liknelse",
+       "mal": [
+        "SVA-6-04.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-6-04-04",
+       "typ": "teori",
+       "titel": "Så skriver du dialog",
+       "mal": [
+        "SVA-6-04.2"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-6-04-05",
+       "typ": "ovning",
+       "titel": "Sa, viskade, ropade",
+       "mal": [
+        "SVA-6-04.2"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-6-04-06",
+       "typ": "teori",
+       "titel": "Tillbakablick: hade + supinum",
+       "mal": [
+        "SVA-6-04.3"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-6-04-07",
+       "typ": "ovning",
+       "titel": "Skriv tillbakablicken",
+       "mal": [
+        "SVA-6-04.3"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-6-04-08",
+       "typ": "skriv",
+       "titel": "Skriv en berättelse",
+       "mal": [
+        "SVA-6-04.1",
+        "SVA-6-04.2",
+        "SVA-6-04.3"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-6-04-09",
+       "typ": "ovning",
+       "titel": "Respons: innehåll först, språk sedan",
+       "mal": [
+        "SVA-6-04.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-6-04-10",
+       "typ": "sammanfattning",
+       "titel": "Berätta på en sida",
+       "mal": [
+        "SVA-6-04.1",
+        "SVA-6-04.2",
+        "SVA-6-04.3",
+        "SVA-6-04.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-6-04-11",
+       "typ": "diagnos",
+       "titel": "Diagnos: Berätta med dialog och tillbakablick",
+       "mal": [
+        "SVA-6-04.1",
+        "SVA-6-04.2",
+        "SVA-6-04.3",
+        "SVA-6-04.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-6-04-12",
+       "typ": "repetition",
+       "titel": "Repetition: Dialog och tillbakablick",
+       "mal": [
+        "SVA-6-04.1",
+        "SVA-6-04.2",
+        "SVA-6-04.3",
+        "SVA-6-04.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-6-04-13",
+       "typ": "utmaning",
+       "titel": "Utmaning: Fortsätt berättelsen",
+       "mal": [
+        "SVA-6-04.1",
+        "SVA-6-04.2",
+        "SVA-6-04.3",
+        "SVA-6-04.4"
+       ],
+       "status": "planerad"
+      }
+     ]
+    },
+    {
+     "id": "SVA-6-05",
+     "titel": "Presentera",
+     "termin": "vt",
+     "veckor": 3,
+     "laroplan": [
+      "SVA.4-6.2.5",
+      "SVA.4-6.2.6"
+     ],
+     "forkunskaper": [
+      "SVA-4-06"
+     ],
+     "mal": [
+      {
+       "id": "SVA-6-05.1",
+       "text": "Jag kan planera en presentation med inledning, innehåll och avslutning."
+      },
+      {
+       "id": "SVA-6-05.2",
+       "text": "Jag kan använda stödord och bilder i stället för att läsa innantill."
+      },
+      {
+       "id": "SVA-6-05.3",
+       "text": "Jag kan betona de viktiga orden och använda pauser."
+      },
+      {
+       "id": "SVA-6-05.4",
+       "text": "Jag kan använda blick, gester och kroppsspråk."
+      }
+     ],
+     "missuppfattningar": [
+      "Jag måste tala utan brytning för att bli förstådd.",
+      "Det är säkrast att läsa hela texten från pappret.",
+      "Att tala fort låter mer flytande.",
+      "Betoning är bara starkare röst."
+     ],
+     "blad": [
+      {
+       "id": "SVA-6-05-01",
+       "typ": "teori",
+       "titel": "Presentationens tre delar",
+       "mal": [
+        "SVA-6-05.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-6-05-02",
+       "typ": "ovning",
+       "titel": "Planera med stödord",
+       "mal": [
+        "SVA-6-05.1",
+        "SVA-6-05.2"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-6-05-03",
+       "typ": "teori",
+       "titel": "Fraser som bär: börja, byta del, avsluta",
+       "mal": [
+        "SVA-6-05.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-6-05-04",
+       "typ": "teori",
+       "titel": "Betona det viktiga ordet",
+       "mal": [
+        "SVA-6-05.3"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-6-05-05",
+       "typ": "laboration",
+       "titel": "Samma mening, fyra betydelser",
+       "mal": [
+        "SVA-6-05.3"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-6-05-06",
+       "typ": "teori",
+       "titel": "Blick, gester och pauser",
+       "mal": [
+        "SVA-6-05.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-6-05-07",
+       "typ": "skriv",
+       "titel": "Förbered din presentation",
+       "mal": [
+        "SVA-6-05.1",
+        "SVA-6-05.2"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-6-05-08",
+       "typ": "sammanfattning",
+       "titel": "Presentera på en sida",
+       "mal": [
+        "SVA-6-05.1",
+        "SVA-6-05.2",
+        "SVA-6-05.3",
+        "SVA-6-05.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-6-05-09",
+       "typ": "diagnos",
+       "titel": "Diagnos: Presentera",
+       "mal": [
+        "SVA-6-05.1",
+        "SVA-6-05.2",
+        "SVA-6-05.3",
+        "SVA-6-05.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-6-05-10",
+       "typ": "repetition",
+       "titel": "Repetition: Stödord och betoning",
+       "mal": [
+        "SVA-6-05.1",
+        "SVA-6-05.2",
+        "SVA-6-05.3",
+        "SVA-6-05.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-6-05-11",
+       "typ": "utmaning",
+       "titel": "Utmaning: Presentera på två språk",
+       "mal": [
+        "SVA-6-05.1",
+        "SVA-6-05.2",
+        "SVA-6-05.3",
+        "SVA-6-05.4"
+       ],
+       "status": "planerad"
+      }
+     ]
+    },
+    {
+     "id": "SVA-6-06",
+     "titel": "Rätt ton: formellt och informellt",
+     "termin": "vt",
+     "veckor": 3,
+     "laroplan": [
+      "SVA.4-6.3.6",
+      "SVA.4-6.4.5"
+     ],
+     "mal": [
+      {
+       "id": "SVA-6-06.1",
+       "text": "Jag kan skilja på formellt och informellt språk."
+      },
+      {
+       "id": "SVA-6-06.2",
+       "text": "Jag kan välja hälsning, tilltal och avslut efter mottagare."
+      },
+      {
+       "id": "SVA-6-06.3",
+       "text": "Jag kan skriva ett mejl till en vuxen jag inte känner."
+      },
+      {
+       "id": "SVA-6-06.4",
+       "text": "Jag kan resonera om ansvar när man skriver och delar på nätet."
+      }
+     ],
+     "missuppfattningar": [
+      "Du är oartigt till vuxna i Sverige.",
+      "Formellt betyder långa och krångliga meningar.",
+      "Artighet uttrycks likadant i alla språk.",
+      "Det jag skriver i en chatt försvinner."
+     ],
+     "blad": [
+      {
+       "id": "SVA-6-06-01",
+       "typ": "las",
+       "titel": "Tre meddelanden om samma sak",
+       "mal": [
+        "SVA-6-06.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-6-06-02",
+       "typ": "teori",
+       "titel": "Formellt och informellt",
+       "mal": [
+        "SVA-6-06.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-6-06-03",
+       "typ": "ovning",
+       "titel": "Sortera fraserna",
+       "mal": [
+        "SVA-6-06.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-6-06-04",
+       "typ": "teori",
+       "titel": "Hälsa, tilltala och avsluta",
+       "mal": [
+        "SVA-6-06.2"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-6-06-05",
+       "typ": "skriv",
+       "titel": "Skriv ett mejl till skolbibliotekarien",
+       "mal": [
+        "SVA-6-06.3"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-6-06-06",
+       "typ": "teori",
+       "titel": "Tonen på nätet",
+       "mal": [
+        "SVA-6-06.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-6-06-07",
+       "typ": "ovning",
+       "titel": "Vad gör du? Fyra dilemman",
+       "mal": [
+        "SVA-6-06.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-6-06-08",
+       "typ": "sammanfattning",
+       "titel": "Rätt ton på en sida",
+       "mal": [
+        "SVA-6-06.1",
+        "SVA-6-06.2",
+        "SVA-6-06.3",
+        "SVA-6-06.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-6-06-09",
+       "typ": "diagnos",
+       "titel": "Diagnos: Rätt ton",
+       "mal": [
+        "SVA-6-06.1",
+        "SVA-6-06.2",
+        "SVA-6-06.3",
+        "SVA-6-06.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-6-06-10",
+       "typ": "repetition",
+       "titel": "Repetition: Hälsning och avslut",
+       "mal": [
+        "SVA-6-06.1",
+        "SVA-6-06.2",
+        "SVA-6-06.3",
+        "SVA-6-06.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-6-06-11",
+       "typ": "utmaning",
+       "titel": "Utmaning: Samma ärende, tre mottagare",
+       "mal": [
+        "SVA-6-06.1",
+        "SVA-6-06.2",
+        "SVA-6-06.3",
+        "SVA-6-06.4"
+       ],
+       "status": "planerad"
+      }
+     ]
+    },
+    {
+     "id": "SVA-6-07",
+     "titel": "Granska källor",
+     "termin": "vt",
+     "veckor": 3,
+     "laroplan": [
+      "SVA.4-6.3.6",
+      "SVA.4-6.5.1",
+      "SVA.4-6.5.2"
+     ],
+     "forkunskaper": [
+      "SVA-5-07"
+     ],
+     "mal": [
+      {
+       "id": "SVA-6-07.1",
+       "text": "Jag kan göra om en fråga till sökord."
+      },
+      {
+       "id": "SVA-6-07.2",
+       "text": "Jag kan ställa källkritikens frågor: vem, vad, varför och när."
+      },
+      {
+       "id": "SVA-6-07.3",
+       "text": "Jag kan jämföra två källor – också på olika språk – och resonera om vilken som är mest användbar."
+      },
+      {
+       "id": "SVA-6-07.4",
+       "text": "Jag kan presentera fakta med egna ord och säga var jag hittade dem."
+      }
+     ],
+     "missuppfattningar": [
+      "Den första träffen är den bästa.",
+      "En källa på mitt modersmål räknas inte.",
+      "Allt med bilder och siffror är sant.",
+      "Källkritik är att inte lita på någon."
+     ],
+     "blad": [
+      {
+       "id": "SVA-6-07-01",
+       "typ": "las",
+       "titel": "Bilden som alla delade",
+       "mal": [
+        "SVA-6-07.2"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-6-07-02",
+       "typ": "teori",
+       "titel": "Från fråga till sökord",
+       "mal": [
+        "SVA-6-07.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-6-07-03",
+       "typ": "ovning",
+       "titel": "Sökord",
+       "mal": [
+        "SVA-6-07.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-6-07-04",
+       "typ": "teori",
+       "titel": "Källkritikens fyra frågor",
+       "mal": [
+        "SVA-6-07.2"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-6-07-05",
+       "typ": "ovning",
+       "titel": "Granska källan",
+       "mal": [
+        "SVA-6-07.2"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-6-07-06",
+       "typ": "teori",
+       "titel": "Jämför två källor",
+       "mal": [
+        "SVA-6-07.3"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-6-07-07",
+       "typ": "ovning",
+       "titel": "Vilken källa är mest användbar?",
+       "mal": [
+        "SVA-6-07.3"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-6-07-08",
+       "typ": "skriv",
+       "titel": "Faktatext med källor",
+       "mal": [
+        "SVA-6-07.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-6-07-09",
+       "typ": "sammanfattning",
+       "titel": "Granska källor på en sida",
+       "mal": [
+        "SVA-6-07.1",
+        "SVA-6-07.2",
+        "SVA-6-07.3",
+        "SVA-6-07.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-6-07-10",
+       "typ": "diagnos",
+       "titel": "Diagnos: Granska källor",
+       "mal": [
+        "SVA-6-07.1",
+        "SVA-6-07.2",
+        "SVA-6-07.3",
+        "SVA-6-07.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-6-07-11",
+       "typ": "repetition",
+       "titel": "Repetition: Vem, vad, varför och när?",
+       "mal": [
+        "SVA-6-07.1",
+        "SVA-6-07.2",
+        "SVA-6-07.3",
+        "SVA-6-07.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-6-07-12",
+       "typ": "utmaning",
+       "titel": "Utmaning: Sant eller falskt?",
+       "mal": [
+        "SVA-6-07.1",
+        "SVA-6-07.2",
+        "SVA-6-07.3",
+        "SVA-6-07.4"
+       ],
+       "status": "planerad"
+      }
+     ]
+    },
+    {
+     "id": "SVA-6-08",
+     "titel": "Böcker, dikter och berättare",
+     "termin": "vt",
+     "veckor": 4,
+     "laroplan": [
+      "SVA.4-6.3.1",
+      "SVA.4-6.3.3",
+      "SVA.4-6.3.5"
+     ],
+     "mal": [
+      {
+       "id": "SVA-6-08.1",
+       "text": "Jag kan berätta om några betydelsefulla barn- och ungdomsboksförfattare och deras verk."
+      },
+      {
+       "id": "SVA-6-08.2",
+       "text": "Jag kan känna igen saga, myt, dikt och pjäs."
+      },
+      {
+       "id": "SVA-6-08.3",
+       "text": "Jag kan förstå bildspråk i en dikt."
+      },
+      {
+       "id": "SVA-6-08.4",
+       "text": "Jag kan presentera en bok jag har läst eller lyssnat på."
+      }
+     ],
+     "missuppfattningar": [
+      "Sagor och myter finns bara i Sverige och Norden.",
+      "En dikt måste rimma.",
+      "Att lyssna på en inläst bok är inte att läsa.",
+      "Jag kan inte ha en åsikt om en bok om jag inte förstod varje ord."
+     ],
+     "blad": [
+      {
+       "id": "SVA-6-08-01",
+       "typ": "las",
+       "titel": "Astrid Lindgren och Tove Jansson",
+       "mal": [
+        "SVA-6-08.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-6-08-02",
+       "typ": "las",
+       "titel": "Sagor som reser mellan länder",
+       "mal": [
+        "SVA-6-08.2"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-6-08-03",
+       "typ": "teori",
+       "titel": "Saga, myt, dikt och pjäs",
+       "mal": [
+        "SVA-6-08.2"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-6-08-04",
+       "typ": "ovning",
+       "titel": "Vilken sorts text?",
+       "mal": [
+        "SVA-6-08.2"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-6-08-05",
+       "typ": "las",
+       "titel": "Tre dikter",
+       "mal": [
+        "SVA-6-08.3"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-6-08-06",
+       "typ": "teori",
+       "titel": "Bildspråk i dikter",
+       "mal": [
+        "SVA-6-08.3"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-6-08-07",
+       "typ": "ovning",
+       "titel": "Lyssna på en inläst bok",
+       "mal": [
+        "SVA-6-08.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-6-08-08",
+       "typ": "skriv",
+       "titel": "Presentera en bok",
+       "mal": [
+        "SVA-6-08.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-6-08-09",
+       "typ": "sammanfattning",
+       "titel": "Böcker, dikter och berättare på en sida",
+       "mal": [
+        "SVA-6-08.1",
+        "SVA-6-08.2",
+        "SVA-6-08.3",
+        "SVA-6-08.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-6-08-10",
+       "typ": "diagnos",
+       "titel": "Diagnos: Böcker, dikter och berättare",
+       "mal": [
+        "SVA-6-08.1",
+        "SVA-6-08.2",
+        "SVA-6-08.3",
+        "SVA-6-08.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-6-08-11",
+       "typ": "repetition",
+       "titel": "Repetition: Texttyper och bildspråk",
+       "mal": [
+        "SVA-6-08.1",
+        "SVA-6-08.2",
+        "SVA-6-08.3",
+        "SVA-6-08.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SVA-6-08-12",
+       "typ": "utmaning",
+       "titel": "Utmaning: Sagan från mitt andra språk",
+       "mal": [
+        "SVA-6-08.1",
+        "SVA-6-08.2",
+        "SVA-6-08.3",
+        "SVA-6-08.4"
+       ],
+       "status": "planerad"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
