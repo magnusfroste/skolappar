@@ -330,18 +330,18 @@
           "Staplarna kan vara olika breda och axeln behöver inte börja på noll."
         ],
         "blad": [
-          {"id":"MA-4-10-01","typ":"teori","titel":"Läs diagrammet rätt","mal":["MA-4-10.1"],"status":"planerad"},
-          {"id":"MA-4-10-02","typ":"ovning","titel":"Stapeldiagram","mal":["MA-4-10.1"],"status":"planerad"},
-          {"id":"MA-4-10-03","typ":"ovning","titel":"Tabeller: läs och jämför","mal":["MA-4-10.1"],"status":"planerad"},
-          {"id":"MA-4-10-04","typ":"teori","titel":"Från fråga till diagram","mal":["MA-4-10.2"],"status":"planerad"},
-          {"id":"MA-4-10-05","typ":"laboration","titel":"Klassens undersökning","mal":["MA-4-10.2"],"status":"planerad"},
-          {"id":"MA-4-10-06","typ":"ovning","titel":"Rita ett stapeldiagram","mal":["MA-4-10.2"],"status":"planerad"},
-          {"id":"MA-4-10-07","typ":"teori","titel":"Under noll – termometern","mal":["MA-4-10.3"],"status":"planerad"},
-          {"id":"MA-4-10-08","typ":"ovning","titel":"Plusgrader och minusgrader","mal":["MA-4-10.3"],"status":"planerad"},
-          {"id":"MA-4-10-09","typ":"sammanfattning","titel":"Tabeller, diagram och temperatur på en sida","mal":["MA-4-10.1","MA-4-10.2","MA-4-10.3"],"status":"planerad"},
-          {"id":"MA-4-10-10","typ":"diagnos","titel":"Diagnos: tabeller, diagram och temperatur","mal":["MA-4-10.1","MA-4-10.2","MA-4-10.3"],"status":"planerad"},
-          {"id":"MA-4-10-11","typ":"repetition","titel":"Repetition: diagram och temperatur","mal":["MA-4-10.1","MA-4-10.3"],"status":"planerad"},
-          {"id":"MA-4-10-12","typ":"utmaning","titel":"Utmaning: väderstationen","mal":["MA-4-10.1","MA-4-10.2","MA-4-10.3"],"status":"planerad"}
+          {"id":"MA-4-10-01","typ":"teori","titel":"Läs diagrammet rätt","mal":["MA-4-10.1"],"status":"utkast"},
+          {"id":"MA-4-10-02","typ":"ovning","titel":"Stapeldiagram","mal":["MA-4-10.1"],"status":"utkast"},
+          {"id":"MA-4-10-03","typ":"ovning","titel":"Tabeller: läs och jämför","mal":["MA-4-10.1"],"status":"utkast"},
+          {"id":"MA-4-10-04","typ":"teori","titel":"Från fråga till diagram","mal":["MA-4-10.2"],"status":"utkast"},
+          {"id":"MA-4-10-05","typ":"laboration","titel":"Klassens undersökning","mal":["MA-4-10.2"],"status":"utkast"},
+          {"id":"MA-4-10-06","typ":"ovning","titel":"Rita ett stapeldiagram","mal":["MA-4-10.2"],"status":"utkast"},
+          {"id":"MA-4-10-07","typ":"teori","titel":"Under noll – termometern","mal":["MA-4-10.3"],"status":"utkast"},
+          {"id":"MA-4-10-08","typ":"ovning","titel":"Plusgrader och minusgrader","mal":["MA-4-10.3"],"status":"utkast"},
+          {"id":"MA-4-10-09","typ":"sammanfattning","titel":"Tabeller, diagram och temperatur på en sida","mal":["MA-4-10.1","MA-4-10.2","MA-4-10.3"],"status":"utkast"},
+          {"id":"MA-4-10-10","typ":"diagnos","titel":"Diagnos: tabeller, diagram och temperatur","mal":["MA-4-10.1","MA-4-10.2","MA-4-10.3"],"status":"utkast"},
+          {"id":"MA-4-10-11","typ":"repetition","titel":"Repetition: diagram och temperatur","mal":["MA-4-10.1","MA-4-10.3"],"status":"utkast"},
+          {"id":"MA-4-10-12","typ":"utmaning","titel":"Utmaning: väderstationen","mal":["MA-4-10.1","MA-4-10.2","MA-4-10.3"],"status":"utkast"}
         ]
       },
       { "id": "MA-4-11", "titel": "Mönster och likheter", "termin": "vt", "veckor": 2,
