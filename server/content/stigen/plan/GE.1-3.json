@@ -224,21 +224,21 @@
       "Landskapet har alltid sett ut som det gör nu."
      ],
      "blad": [
-      { "id": "GE-2-03-01", "typ": "teori", "titel": "Vad är ett landskap?", "mal": ["GE-2-03.1"], "status": "planerad" },
-      { "id": "GE-2-03-02", "typ": "ovning", "titel": "Beskriv landskapet", "mal": ["GE-2-03.1"], "status": "planerad" },
-      { "id": "GE-2-03-03", "typ": "teori", "titel": "Naturlandskap och kulturlandskap", "mal": ["GE-2-03.2"], "status": "planerad" },
-      { "id": "GE-2-03-04", "typ": "ovning", "titel": "Natur eller kultur?", "mal": ["GE-2-03.2"], "status": "planerad" },
-      { "id": "GE-2-03-05", "typ": "teori", "titel": "När isen låg över landet", "mal": ["GE-2-03.3"], "status": "planerad" },
-      { "id": "GE-2-03-06", "typ": "teori", "titel": "Spår efter isen", "mal": ["GE-2-03.3"], "status": "planerad" },
-      { "id": "GE-2-03-07", "typ": "ovning", "titel": "Isens spår", "mal": ["GE-2-03.3"], "status": "planerad" },
-      { "id": "GE-2-03-08", "typ": "laboration", "titel": "Isbiten som hyvlar", "mal": ["GE-2-03.3"], "status": "planerad" },
-      { "id": "GE-2-03-09", "typ": "teori", "titel": "Människan formar landskapet", "mal": ["GE-2-03.4"], "status": "planerad" },
-      { "id": "GE-2-03-10", "typ": "ovning", "titel": "Före och efter", "mal": ["GE-2-03.4"], "status": "planerad" },
-      { "id": "GE-2-03-11", "typ": "laboration", "titel": "Landskapsspaning", "mal": ["GE-2-03.1", "GE-2-03.2"], "status": "planerad" },
-      { "id": "GE-2-03-12", "typ": "sammanfattning", "titel": "Sammanfattning: Landskapet omkring oss", "mal": ["GE-2-03.1", "GE-2-03.2", "GE-2-03.3", "GE-2-03.4"], "status": "planerad" },
-      { "id": "GE-2-03-13", "typ": "diagnos", "titel": "Diagnos: Landskapet omkring oss", "mal": ["GE-2-03.1", "GE-2-03.2", "GE-2-03.3", "GE-2-03.4"], "status": "planerad" },
-      { "id": "GE-2-03-14", "typ": "repetition", "titel": "En gång till: landskapet och isen", "mal": ["GE-2-03.1", "GE-2-03.2", "GE-2-03.3", "GE-2-03.4"], "status": "planerad" },
-      { "id": "GE-2-03-15", "typ": "utmaning", "titel": "Utmaning: Jättens sten – saga eller is?", "mal": ["GE-2-03.1", "GE-2-03.2", "GE-2-03.3", "GE-2-03.4"], "status": "planerad" }
+      { "id": "GE-2-03-01", "typ": "teori", "titel": "Vad är ett landskap?", "mal": ["GE-2-03.1"], "status": "utkast" },
+      { "id": "GE-2-03-02", "typ": "ovning", "titel": "Beskriv landskapet", "mal": ["GE-2-03.1"], "status": "utkast" },
+      { "id": "GE-2-03-03", "typ": "teori", "titel": "Naturlandskap och kulturlandskap", "mal": ["GE-2-03.2"], "status": "utkast" },
+      { "id": "GE-2-03-04", "typ": "ovning", "titel": "Natur eller kultur?", "mal": ["GE-2-03.2"], "status": "utkast" },
+      { "id": "GE-2-03-05", "typ": "teori", "titel": "När isen låg över landet", "mal": ["GE-2-03.3"], "status": "utkast" },
+      { "id": "GE-2-03-06", "typ": "teori", "titel": "Spår efter isen", "mal": ["GE-2-03.3"], "status": "utkast" },
+      { "id": "GE-2-03-07", "typ": "ovning", "titel": "Isens spår", "mal": ["GE-2-03.3"], "status": "utkast" },
+      { "id": "GE-2-03-08", "typ": "laboration", "titel": "Isbiten som hyvlar", "mal": ["GE-2-03.3"], "status": "utkast" },
+      { "id": "GE-2-03-09", "typ": "teori", "titel": "Människan formar landskapet", "mal": ["GE-2-03.4"], "status": "utkast" },
+      { "id": "GE-2-03-10", "typ": "ovning", "titel": "Före och efter", "mal": ["GE-2-03.4"], "status": "utkast" },
+      { "id": "GE-2-03-11", "typ": "laboration", "titel": "Landskapsspaning", "mal": ["GE-2-03.1", "GE-2-03.2"], "status": "utkast" },
+      { "id": "GE-2-03-12", "typ": "sammanfattning", "titel": "Sammanfattning: Landskapet omkring oss", "mal": ["GE-2-03.1", "GE-2-03.2", "GE-2-03.3", "GE-2-03.4"], "status": "utkast" },
+      { "id": "GE-2-03-13", "typ": "diagnos", "titel": "Diagnos: Landskapet omkring oss", "mal": ["GE-2-03.1", "GE-2-03.2", "GE-2-03.3", "GE-2-03.4"], "status": "utkast" },
+      { "id": "GE-2-03-14", "typ": "repetition", "titel": "En gång till: landskapet och isen", "mal": ["GE-2-03.1", "GE-2-03.2", "GE-2-03.3", "GE-2-03.4"], "status": "utkast" },
+      { "id": "GE-2-03-15", "typ": "utmaning", "titel": "Utmaning: Jättens sten – saga eller is?", "mal": ["GE-2-03.1", "GE-2-03.2", "GE-2-03.3", "GE-2-03.4"], "status": "utkast" }
      ]
     }
    ]
