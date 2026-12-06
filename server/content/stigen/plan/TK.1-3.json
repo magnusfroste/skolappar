@@ -142,16 +142,16 @@
             "En surfplatta är ingen dator."
           ],
           "blad": [
-            { "id": "TK-2-02-01", "typ": "teori", "titel": "Vad gör en dator?", "mal": ["TK-2-02.1"], "status": "planerad" },
-            { "id": "TK-2-02-02", "typ": "teori", "titel": "In, ut och spara", "mal": ["TK-2-02.2"], "status": "planerad" },
-            { "id": "TK-2-02-03", "typ": "ovning", "titel": "Inmatning eller utmatning?", "mal": ["TK-2-02.2"], "status": "planerad" },
-            { "id": "TK-2-02-04", "typ": "laboration", "titel": "Rita en dator och märk delarna", "mal": ["TK-2-02.2"], "status": "planerad" },
-            { "id": "TK-2-02-05", "typ": "teori", "titel": "Datorer som gömmer sig", "mal": ["TK-2-02.3"], "status": "planerad" },
-            { "id": "TK-2-02-06", "typ": "ovning", "titel": "Var finns datorn?", "mal": ["TK-2-02.1","TK-2-02.3"], "status": "planerad" },
-            { "id": "TK-2-02-07", "typ": "sammanfattning", "titel": "Sammanfattning: datorn", "mal": ["TK-2-02.1","TK-2-02.2","TK-2-02.3"], "status": "planerad" },
-            { "id": "TK-2-02-08", "typ": "diagnos", "titel": "Diagnos: datorn", "mal": ["TK-2-02.1","TK-2-02.2","TK-2-02.3"], "status": "planerad" },
-            { "id": "TK-2-02-09", "typ": "repetition", "titel": "En gång till: in, ut och spara", "mal": ["TK-2-02.1","TK-2-02.2","TK-2-02.3"], "status": "planerad" },
-            { "id": "TK-2-02-10", "typ": "utmaning", "titel": "Utmaning: uppfinn en maskin med dator", "mal": ["TK-2-02.1","TK-2-02.2","TK-2-02.3"], "status": "planerad" }
+            { "id": "TK-2-02-01", "typ": "teori", "titel": "Vad gör en dator?", "mal": ["TK-2-02.1"], "status": "utkast" },
+            { "id": "TK-2-02-02", "typ": "teori", "titel": "In, ut och spara", "mal": ["TK-2-02.2"], "status": "utkast" },
+            { "id": "TK-2-02-03", "typ": "ovning", "titel": "Inmatning eller utmatning?", "mal": ["TK-2-02.2"], "status": "utkast" },
+            { "id": "TK-2-02-04", "typ": "laboration", "titel": "Rita en dator och märk delarna", "mal": ["TK-2-02.2"], "status": "utkast" },
+            { "id": "TK-2-02-05", "typ": "teori", "titel": "Datorer som gömmer sig", "mal": ["TK-2-02.3"], "status": "utkast" },
+            { "id": "TK-2-02-06", "typ": "ovning", "titel": "Var finns datorn?", "mal": ["TK-2-02.1","TK-2-02.3"], "status": "utkast" },
+            { "id": "TK-2-02-07", "typ": "sammanfattning", "titel": "Sammanfattning: datorn", "mal": ["TK-2-02.1","TK-2-02.2","TK-2-02.3"], "status": "utkast" },
+            { "id": "TK-2-02-08", "typ": "diagnos", "titel": "Diagnos: datorn", "mal": ["TK-2-02.1","TK-2-02.2","TK-2-02.3"], "status": "utkast" },
+            { "id": "TK-2-02-09", "typ": "repetition", "titel": "En gång till: in, ut och spara", "mal": ["TK-2-02.1","TK-2-02.2","TK-2-02.3"], "status": "utkast" },
+            { "id": "TK-2-02-10", "typ": "utmaning", "titel": "Utmaning: uppfinn en maskin med dator", "mal": ["TK-2-02.1","TK-2-02.2","TK-2-02.3"], "status": "utkast" }
           ] },
         { "id": "TK-2-03", "titel": "Programmera steg för steg", "termin": "vt", "veckor": 3,
           "laroplan": ["TK.1-3.3.3","TK.1-3.2.2"],
