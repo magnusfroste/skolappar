@@ -446,17 +446,17 @@
             "Höger och vänster är samma håll för den som står mitt emot."
           ],
           "blad": [
-            { "id": "SVA-3-02-01", "typ": "teori", "titel": "I, på, under – var är musen?", "mal": ["SVA-3-02.1"], "status": "planerad" },
-            { "id": "SVA-3-02-02", "typ": "ovning", "titel": "Rita där det står", "mal": ["SVA-3-02.1"], "status": "planerad" },
-            { "id": "SVA-3-02-03", "typ": "teori", "titel": "På måndag, i mars, klockan tre", "mal": ["SVA-3-02.2"], "status": "planerad" },
-            { "id": "SVA-3-02-04", "typ": "ovning", "titel": "Välj i, på eller klockan", "mal": ["SVA-3-02.2"], "status": "planerad" },
-            { "id": "SVA-3-02-05", "typ": "teori", "titel": "Gå rakt fram, sväng till höger", "mal": ["SVA-3-02.3"], "status": "planerad" },
-            { "id": "SVA-3-02-06", "typ": "ovning", "titel": "Hitta skatten på kartan", "mal": ["SVA-3-02.3"], "status": "planerad" },
-            { "id": "SVA-3-02-07", "typ": "laboration", "titel": "Vägvisaren: led en kompis", "mal": ["SVA-3-02.3"], "status": "planerad" },
-            { "id": "SVA-3-02-08", "typ": "sammanfattning", "titel": "Det här kan jag: var och när", "mal": ["SVA-3-02.1","SVA-3-02.2","SVA-3-02.3"], "status": "planerad" },
-            { "id": "SVA-3-02-09", "typ": "diagnos", "titel": "Diagnos: var och när", "mal": ["SVA-3-02.1","SVA-3-02.2","SVA-3-02.3"], "status": "planerad" },
-            { "id": "SVA-3-02-10", "typ": "repetition", "titel": "Träna mer: var och när", "mal": ["SVA-3-02.1","SVA-3-02.2","SVA-3-02.3"], "status": "planerad" },
-            { "id": "SVA-3-02-11", "typ": "utmaning", "titel": "Utmaning: skattkartan", "mal": ["SVA-3-02.1","SVA-3-02.2","SVA-3-02.3"], "status": "planerad" }
+            { "id": "SVA-3-02-01", "typ": "teori", "titel": "I, på, under – var är musen?", "mal": ["SVA-3-02.1"], "status": "utkast" },
+            { "id": "SVA-3-02-02", "typ": "ovning", "titel": "Rita där det står", "mal": ["SVA-3-02.1"], "status": "utkast" },
+            { "id": "SVA-3-02-03", "typ": "teori", "titel": "På måndag, i mars, klockan tre", "mal": ["SVA-3-02.2"], "status": "utkast" },
+            { "id": "SVA-3-02-04", "typ": "ovning", "titel": "Välj i, på eller klockan", "mal": ["SVA-3-02.2"], "status": "utkast" },
+            { "id": "SVA-3-02-05", "typ": "teori", "titel": "Gå rakt fram, sväng till höger", "mal": ["SVA-3-02.3"], "status": "utkast" },
+            { "id": "SVA-3-02-06", "typ": "ovning", "titel": "Hitta skatten på kartan", "mal": ["SVA-3-02.3"], "status": "utkast" },
+            { "id": "SVA-3-02-07", "typ": "laboration", "titel": "Vägvisaren: led en kompis", "mal": ["SVA-3-02.3"], "status": "utkast" },
+            { "id": "SVA-3-02-08", "typ": "sammanfattning", "titel": "Det här kan jag: var och när", "mal": ["SVA-3-02.1","SVA-3-02.2","SVA-3-02.3"], "status": "utkast" },
+            { "id": "SVA-3-02-09", "typ": "diagnos", "titel": "Diagnos: var och när", "mal": ["SVA-3-02.1","SVA-3-02.2","SVA-3-02.3"], "status": "utkast" },
+            { "id": "SVA-3-02-10", "typ": "repetition", "titel": "Träna mer: var och när", "mal": ["SVA-3-02.1","SVA-3-02.2","SVA-3-02.3"], "status": "utkast" },
+            { "id": "SVA-3-02-11", "typ": "utmaning", "titel": "Utmaning: skattkartan", "mal": ["SVA-3-02.1","SVA-3-02.2","SVA-3-02.3"], "status": "utkast" }
           ] },
         { "id": "SVA-3-03", "titel": "Uttal: betoning och melodi", "termin": "ht", "veckor": 3,
           "laroplan": ["SVA.1-3.2.6","SVA.1-3.4.6"], "forkunskaper": ["SVA-2-03"],
