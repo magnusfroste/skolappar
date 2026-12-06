@@ -615,7 +615,7 @@
        "mal": [
         "SV-2-04.1"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-2-04-02",
@@ -624,7 +624,7 @@
        "mal": [
         "SV-2-04.1"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-2-04-03",
@@ -633,7 +633,7 @@
        "mal": [
         "SV-2-04.1"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-2-04-04",
@@ -642,7 +642,7 @@
        "mal": [
         "SV-2-04.2"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-2-04-05",
@@ -651,7 +651,7 @@
        "mal": [
         "SV-2-04.2"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-2-04-06",
@@ -661,7 +661,7 @@
         "SV-2-04.1",
         "SV-2-04.2"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-2-04-07",
@@ -670,7 +670,7 @@
        "mal": [
         "SV-2-04.3"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-2-04-08",
@@ -679,7 +679,7 @@
        "mal": [
         "SV-2-04.3"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-2-04-09",
@@ -689,7 +689,7 @@
         "SV-2-04.3",
         "SV-2-04.4"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-2-04-10",
@@ -698,7 +698,7 @@
        "mal": [
         "SV-2-04.4"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-2-04-11",
@@ -707,7 +707,7 @@
        "mal": [
         "SV-2-04.4"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-2-04-12",
@@ -719,7 +719,7 @@
         "SV-2-04.3",
         "SV-2-04.4"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-2-04-13",
@@ -731,7 +731,7 @@
         "SV-2-04.3",
         "SV-2-04.4"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-2-04-14",
@@ -743,7 +743,7 @@
         "SV-2-04.3",
         "SV-2-04.4"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-2-04-15",
@@ -755,7 +755,7 @@
         "SV-2-04.3",
         "SV-2-04.4"
        ],
-       "status": "planerad"
+       "status": "utkast"
       }
      ]
     },
