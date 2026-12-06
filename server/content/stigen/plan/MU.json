@@ -476,17 +476,17 @@
           ],
           "missuppfattningar": ["Improvisera betyder att spela vad som helst.","Grafisk notation är slarviga noter – den behöver ingen förklaring."],
           "blad": [
-            { "id": "MU-5-04-01", "typ": "teori", "titel": "Rytmkomp i lager", "mal": ["MU-5-04.1"], "status": "planerad" },
-            { "id": "MU-5-04-02", "typ": "ovning", "titel": "Rutnätet: skriv ett komp", "mal": ["MU-5-04.1"], "status": "planerad" },
-            { "id": "MU-5-04-03", "typ": "teori", "titel": "Grafisk notation", "mal": ["MU-5-04.2"], "status": "planerad" },
-            { "id": "MU-5-04-04", "typ": "ovning", "titel": "Tolka partituret", "mal": ["MU-5-04.2"], "status": "planerad" },
-            { "id": "MU-5-04-05", "typ": "teori", "titel": "Improvisera: fråga och svar", "mal": ["MU-5-04.3"], "status": "planerad" },
-            { "id": "MU-5-04-06", "typ": "projekt", "titel": "Vår komposition: plan", "mal": ["MU-5-04.1","MU-5-04.2"], "status": "planerad" },
-            { "id": "MU-5-04-07", "typ": "projekt", "titel": "Vår komposition: respons och utvärdering", "mal": ["MU-5-04.4"], "status": "planerad" },
-            { "id": "MU-5-04-08", "typ": "sammanfattning", "titel": "Sammanfattning: Skapa: rytmkomp och grafisk notation", "mal": ["MU-5-04.1","MU-5-04.2","MU-5-04.3","MU-5-04.4"], "status": "planerad" },
-            { "id": "MU-5-04-09", "typ": "diagnos", "titel": "Diagnos: Skapa: rytmkomp och grafisk notation", "mal": ["MU-5-04.1","MU-5-04.2","MU-5-04.3","MU-5-04.4"], "status": "planerad" },
-            { "id": "MU-5-04-10", "typ": "repetition", "titel": "En gång till: Skapa: rytmkomp och grafisk notation", "mal": ["MU-5-04.1","MU-5-04.2","MU-5-04.3","MU-5-04.4"], "status": "planerad" },
-            { "id": "MU-5-04-11", "typ": "utmaning", "titel": "Utmaning: Skapa: rytmkomp och grafisk notation", "mal": ["MU-5-04.1","MU-5-04.2","MU-5-04.3","MU-5-04.4"], "status": "planerad" }
+            { "id": "MU-5-04-01", "typ": "teori", "titel": "Rytmkomp i lager", "mal": ["MU-5-04.1"], "status": "utkast" },
+            { "id": "MU-5-04-02", "typ": "ovning", "titel": "Rutnätet: skriv ett komp", "mal": ["MU-5-04.1"], "status": "utkast" },
+            { "id": "MU-5-04-03", "typ": "teori", "titel": "Grafisk notation", "mal": ["MU-5-04.2"], "status": "utkast" },
+            { "id": "MU-5-04-04", "typ": "ovning", "titel": "Tolka partituret", "mal": ["MU-5-04.2"], "status": "utkast" },
+            { "id": "MU-5-04-05", "typ": "teori", "titel": "Improvisera: fråga och svar", "mal": ["MU-5-04.3"], "status": "utkast" },
+            { "id": "MU-5-04-06", "typ": "projekt", "titel": "Vår komposition: plan", "mal": ["MU-5-04.1","MU-5-04.2"], "status": "utkast" },
+            { "id": "MU-5-04-07", "typ": "projekt", "titel": "Vår komposition: respons och utvärdering", "mal": ["MU-5-04.4"], "status": "utkast" },
+            { "id": "MU-5-04-08", "typ": "sammanfattning", "titel": "Sammanfattning: Skapa: rytmkomp och grafisk notation", "mal": ["MU-5-04.1","MU-5-04.2","MU-5-04.3","MU-5-04.4"], "status": "utkast" },
+            { "id": "MU-5-04-09", "typ": "diagnos", "titel": "Diagnos: Skapa: rytmkomp och grafisk notation", "mal": ["MU-5-04.1","MU-5-04.2","MU-5-04.3","MU-5-04.4"], "status": "utkast" },
+            { "id": "MU-5-04-10", "typ": "repetition", "titel": "En gång till: Skapa: rytmkomp och grafisk notation", "mal": ["MU-5-04.1","MU-5-04.2","MU-5-04.3","MU-5-04.4"], "status": "utkast" },
+            { "id": "MU-5-04-11", "typ": "utmaning", "titel": "Utmaning: Skapa: rytmkomp och grafisk notation", "mal": ["MU-5-04.1","MU-5-04.2","MU-5-04.3","MU-5-04.4"], "status": "utkast" }
           ] }
       ] },
     { "ak": "6",
