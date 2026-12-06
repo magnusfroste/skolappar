@@ -385,16 +385,16 @@
           ],
           "missuppfattningar": ["En formel räcker som förklaring.","Ett svar utan enhet är ett svar.","Felkällor betyder att jag gjorde fel."],
           "blad": [
-            { "id": "FY-9-05-01", "typ": "teori", "titel": "De tre förmågorna: så bedöms du", "mal": ["FY-9-05.1","FY-9-05.2","FY-9-05.3"], "status": "planerad" },
-            { "id": "FY-9-05-02", "typ": "ovning", "titel": "Formelsamlingen: välj rätt formel", "mal": ["FY-9-05.1"], "status": "planerad" },
-            { "id": "FY-9-05-03", "typ": "ovning", "titel": "Förklara med modeller", "mal": ["FY-9-05.1"], "status": "planerad" },
-            { "id": "FY-9-05-04", "typ": "ovning", "titel": "Granska och argumentera", "mal": ["FY-9-05.2"], "status": "planerad" },
-            { "id": "FY-9-05-05", "typ": "laboration", "titel": "Planera en egen undersökning", "mal": ["FY-9-05.3"], "status": "planerad" },
-            { "id": "FY-9-05-06", "typ": "ovning", "titel": "Värdera en undersökning", "mal": ["FY-9-05.3"], "status": "planerad" },
-            { "id": "FY-9-05-07", "typ": "sammanfattning", "titel": "Sammanfattning: fysiken åk 7–9", "mal": ["FY-9-05.1","FY-9-05.2","FY-9-05.3"], "status": "planerad" },
-            { "id": "FY-9-05-08", "typ": "diagnos", "titel": "Diagnos: fysikens tre förmågor", "mal": ["FY-9-05.1","FY-9-05.2","FY-9-05.3"], "status": "planerad" },
-            { "id": "FY-9-05-09", "typ": "repetition", "titel": "En gång till: de stora modellerna", "mal": ["FY-9-05.1","FY-9-05.2","FY-9-05.3"], "status": "planerad" },
-            { "id": "FY-9-05-10", "typ": "utmaning", "titel": "Utmaning: ett svar på A-nivå", "mal": ["FY-9-05.1","FY-9-05.2","FY-9-05.3"], "status": "planerad" }
+            { "id": "FY-9-05-01", "typ": "teori", "titel": "De tre förmågorna: så bedöms du", "mal": ["FY-9-05.1","FY-9-05.2","FY-9-05.3"], "status": "utkast" },
+            { "id": "FY-9-05-02", "typ": "ovning", "titel": "Formelsamlingen: välj rätt formel", "mal": ["FY-9-05.1"], "status": "utkast" },
+            { "id": "FY-9-05-03", "typ": "ovning", "titel": "Förklara med modeller", "mal": ["FY-9-05.1"], "status": "utkast" },
+            { "id": "FY-9-05-04", "typ": "ovning", "titel": "Granska och argumentera", "mal": ["FY-9-05.2"], "status": "utkast" },
+            { "id": "FY-9-05-05", "typ": "laboration", "titel": "Planera en egen undersökning", "mal": ["FY-9-05.3"], "status": "utkast" },
+            { "id": "FY-9-05-06", "typ": "ovning", "titel": "Värdera en undersökning", "mal": ["FY-9-05.3"], "status": "utkast" },
+            { "id": "FY-9-05-07", "typ": "sammanfattning", "titel": "Sammanfattning: fysiken åk 7–9", "mal": ["FY-9-05.1","FY-9-05.2","FY-9-05.3"], "status": "utkast" },
+            { "id": "FY-9-05-08", "typ": "diagnos", "titel": "Diagnos: fysikens tre förmågor", "mal": ["FY-9-05.1","FY-9-05.2","FY-9-05.3"], "status": "utkast" },
+            { "id": "FY-9-05-09", "typ": "repetition", "titel": "En gång till: de stora modellerna", "mal": ["FY-9-05.1","FY-9-05.2","FY-9-05.3"], "status": "utkast" },
+            { "id": "FY-9-05-10", "typ": "utmaning", "titel": "Utmaning: ett svar på A-nivå", "mal": ["FY-9-05.1","FY-9-05.2","FY-9-05.3"], "status": "utkast" }
           ] }
       ] }
   ]
