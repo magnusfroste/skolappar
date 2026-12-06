@@ -265,20 +265,20 @@
             "En religion har ett enda svar på varje livsfråga."
           ],
           "blad": [
-            { "id": "RE-8-03-01", "typ": "teori", "titel": "Frågor utan facit", "mal": ["RE-8-03.1"], "status": "planerad" },
-            { "id": "RE-8-03-02", "typ": "ovning", "titel": "Livsfråga eller faktafråga?", "mal": ["RE-8-03.1"], "status": "planerad" },
-            { "id": "RE-8-03-03", "typ": "teori", "titel": "Vem är jag? Identitetens många delar", "mal": ["RE-8-03.2"], "status": "planerad" },
-            { "id": "RE-8-03-04", "typ": "ovning", "titel": "Identitetskartan för en påhittad person", "mal": ["RE-8-03.2"], "status": "planerad" },
-            { "id": "RE-8-03-05", "typ": "teori", "titel": "Meningen med livet: fem svar", "mal": ["RE-8-03.3"], "status": "planerad" },
-            { "id": "RE-8-03-06", "typ": "teori", "titel": "Vad händer när vi dör?", "mal": ["RE-8-03.3"], "status": "planerad" },
-            { "id": "RE-8-03-07", "typ": "teori", "titel": "Kärlek och sexualitet: olika synsätt", "mal": ["RE-8-03.3"], "status": "planerad" },
-            { "id": "RE-8-03-08", "typ": "ovning", "titel": "Jämför svaren", "mal": ["RE-8-03.3"], "status": "planerad" },
-            { "id": "RE-8-03-09", "typ": "las", "titel": "Tre röster om lidandet", "mal": ["RE-8-03.3"], "status": "planerad" },
-            { "id": "RE-8-03-10", "typ": "skriv", "titel": "Skriv om en livsfråga – utan att lämna ut dig själv", "mal": ["RE-8-03.1", "RE-8-03.3"], "status": "planerad" },
-            { "id": "RE-8-03-11", "typ": "sammanfattning", "titel": "Sammanfattning: livsfrågor", "mal": ["RE-8-03.1", "RE-8-03.2", "RE-8-03.3"], "status": "planerad" },
-            { "id": "RE-8-03-12", "typ": "diagnos", "titel": "Diagnos: livsfrågor", "mal": ["RE-8-03.1", "RE-8-03.2", "RE-8-03.3"], "status": "planerad" },
-            { "id": "RE-8-03-13", "typ": "repetition", "titel": "En gång till: livsfrågor och svar", "mal": ["RE-8-03.1", "RE-8-03.2", "RE-8-03.3"], "status": "planerad" },
-            { "id": "RE-8-03-14", "typ": "utmaning", "titel": "Brev till en filosof", "mal": ["RE-8-03.1", "RE-8-03.2", "RE-8-03.3"], "status": "planerad" }
+            { "id": "RE-8-03-01", "typ": "teori", "titel": "Frågor utan facit", "mal": ["RE-8-03.1"], "status": "utkast" },
+            { "id": "RE-8-03-02", "typ": "ovning", "titel": "Livsfråga eller faktafråga?", "mal": ["RE-8-03.1"], "status": "utkast" },
+            { "id": "RE-8-03-03", "typ": "teori", "titel": "Vem är jag? Identitetens många delar", "mal": ["RE-8-03.2"], "status": "utkast" },
+            { "id": "RE-8-03-04", "typ": "ovning", "titel": "Identitetskartan för en påhittad person", "mal": ["RE-8-03.2"], "status": "utkast" },
+            { "id": "RE-8-03-05", "typ": "teori", "titel": "Meningen med livet: fem svar", "mal": ["RE-8-03.3"], "status": "utkast" },
+            { "id": "RE-8-03-06", "typ": "teori", "titel": "Vad händer när vi dör?", "mal": ["RE-8-03.3"], "status": "utkast" },
+            { "id": "RE-8-03-07", "typ": "teori", "titel": "Kärlek och sexualitet: olika synsätt", "mal": ["RE-8-03.3"], "status": "utkast" },
+            { "id": "RE-8-03-08", "typ": "ovning", "titel": "Jämför svaren", "mal": ["RE-8-03.3"], "status": "utkast" },
+            { "id": "RE-8-03-09", "typ": "las", "titel": "Tre röster om lidandet", "mal": ["RE-8-03.3"], "status": "utkast" },
+            { "id": "RE-8-03-10", "typ": "skriv", "titel": "Skriv om en livsfråga – utan att lämna ut dig själv", "mal": ["RE-8-03.1", "RE-8-03.3"], "status": "utkast" },
+            { "id": "RE-8-03-11", "typ": "sammanfattning", "titel": "Sammanfattning: livsfrågor", "mal": ["RE-8-03.1", "RE-8-03.2", "RE-8-03.3"], "status": "utkast" },
+            { "id": "RE-8-03-12", "typ": "diagnos", "titel": "Diagnos: livsfrågor", "mal": ["RE-8-03.1", "RE-8-03.2", "RE-8-03.3"], "status": "utkast" },
+            { "id": "RE-8-03-13", "typ": "repetition", "titel": "En gång till: livsfrågor och svar", "mal": ["RE-8-03.1", "RE-8-03.2", "RE-8-03.3"], "status": "utkast" },
+            { "id": "RE-8-03-14", "typ": "utmaning", "titel": "Brev till en filosof", "mal": ["RE-8-03.1", "RE-8-03.2", "RE-8-03.3"], "status": "utkast" }
           ]
         }
       ]
