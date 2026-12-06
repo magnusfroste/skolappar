@@ -387,20 +387,20 @@
           "Ordningen på stegen i en instruktion spelar ingen roll."
         ],
         "blad": [
-          {"id":"MA-4-12-01","typ":"teori","titel":"Fyra steg till lösningen","mal":["MA-4-12.1"],"status":"planerad"},
-          {"id":"MA-4-12-02","typ":"ovning","titel":"Lös i fyra steg","mal":["MA-4-12.1"],"status":"planerad"},
-          {"id":"MA-4-12-03","typ":"teori","titel":"Rita, pröva eller gör en tabell","mal":["MA-4-12.2"],"status":"planerad"},
-          {"id":"MA-4-12-04","typ":"ovning","titel":"Välj din strategi","mal":["MA-4-12.2"],"status":"planerad"},
-          {"id":"MA-4-12-05","typ":"teori","titel":"Vad är en bra mattefråga?","mal":["MA-4-12.3"],"status":"planerad"},
-          {"id":"MA-4-12-06","typ":"ovning","titel":"Skriv egna räknehändelser","mal":["MA-4-12.3"],"status":"planerad"},
-          {"id":"MA-4-12-07","typ":"teori","titel":"Algoritmer – instruktioner steg för steg","mal":["MA-4-12.4"],"status":"planerad"},
-          {"id":"MA-4-12-08","typ":"ovning","titel":"Styr roboten på rutnätet","mal":["MA-4-12.4"],"status":"planerad"},
-          {"id":"MA-4-12-09","typ":"ovning","titel":"Hitta buggen","mal":["MA-4-12.4"],"status":"planerad"},
-          {"id":"MA-4-12-10","typ":"laboration","titel":"Programmera en kompis","mal":["MA-4-12.4"],"status":"planerad"},
-          {"id":"MA-4-12-11","typ":"sammanfattning","titel":"Problemlösning och programmering på en sida","mal":["MA-4-12.1","MA-4-12.2","MA-4-12.3","MA-4-12.4"],"status":"planerad"},
-          {"id":"MA-4-12-12","typ":"diagnos","titel":"Diagnos: problemlösning och programmering","mal":["MA-4-12.1","MA-4-12.2","MA-4-12.3","MA-4-12.4"],"status":"planerad"},
-          {"id":"MA-4-12-13","typ":"repetition","titel":"Repetition: problemlösning och programmering","mal":["MA-4-12.1","MA-4-12.2","MA-4-12.4"],"status":"planerad"},
-          {"id":"MA-4-12-14","typ":"utmaning","titel":"Utmaning: kluringar och robotbanor","mal":["MA-4-12.1","MA-4-12.2","MA-4-12.4"],"status":"planerad"}
+          {"id":"MA-4-12-01","typ":"teori","titel":"Fyra steg till lösningen","mal":["MA-4-12.1"],"status":"utkast"},
+          {"id":"MA-4-12-02","typ":"ovning","titel":"Lös i fyra steg","mal":["MA-4-12.1"],"status":"utkast"},
+          {"id":"MA-4-12-03","typ":"teori","titel":"Rita, pröva eller gör en tabell","mal":["MA-4-12.2"],"status":"utkast"},
+          {"id":"MA-4-12-04","typ":"ovning","titel":"Välj din strategi","mal":["MA-4-12.2"],"status":"utkast"},
+          {"id":"MA-4-12-05","typ":"teori","titel":"Vad är en bra mattefråga?","mal":["MA-4-12.3"],"status":"utkast"},
+          {"id":"MA-4-12-06","typ":"ovning","titel":"Skriv egna räknehändelser","mal":["MA-4-12.3"],"status":"utkast"},
+          {"id":"MA-4-12-07","typ":"teori","titel":"Algoritmer – instruktioner steg för steg","mal":["MA-4-12.4"],"status":"utkast"},
+          {"id":"MA-4-12-08","typ":"ovning","titel":"Styr roboten på rutnätet","mal":["MA-4-12.4"],"status":"utkast"},
+          {"id":"MA-4-12-09","typ":"ovning","titel":"Hitta buggen","mal":["MA-4-12.4"],"status":"utkast"},
+          {"id":"MA-4-12-10","typ":"laboration","titel":"Programmera en kompis","mal":["MA-4-12.4"],"status":"utkast"},
+          {"id":"MA-4-12-11","typ":"sammanfattning","titel":"Problemlösning och programmering på en sida","mal":["MA-4-12.1","MA-4-12.2","MA-4-12.3","MA-4-12.4"],"status":"utkast"},
+          {"id":"MA-4-12-12","typ":"diagnos","titel":"Diagnos: problemlösning och programmering","mal":["MA-4-12.1","MA-4-12.2","MA-4-12.3","MA-4-12.4"],"status":"utkast"},
+          {"id":"MA-4-12-13","typ":"repetition","titel":"Repetition: problemlösning och programmering","mal":["MA-4-12.1","MA-4-12.2","MA-4-12.4"],"status":"utkast"},
+          {"id":"MA-4-12-14","typ":"utmaning","titel":"Utmaning: kluringar och robotbanor","mal":["MA-4-12.1","MA-4-12.2","MA-4-12.4"],"status":"utkast"}
         ]
       }
     ]
