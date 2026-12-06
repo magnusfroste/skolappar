@@ -76,11 +76,13 @@ export const plusMinus: TemplateDef = {
     }, (w) => w.answer, taken);
     const grid = (k: number, missing = false) => distinct(rng, k, () => task(missing), (t) => t.answer, taken);
 
+    // åk 4–6 write smaller and get more tasks: the page has the room
+    const more = grade >= 4 ? 3 : 0;
     const blocks: Block[] = variant === 0
-      ? [{ stage: 'ova', kind: 'grid', title: 'Räkna', cols: 3, items: grid(6) }, { stage: 'prova', kind: 'words', title: 'Läs och räkna', items: words(2) }]
+      ? [{ stage: 'ova', kind: 'grid', title: 'Räkna', cols: 3, items: grid(6 + more) }, { stage: 'prova', kind: 'words', title: 'Läs och räkna', items: words(2) }]
       : variant === 1
-        ? [{ stage: 'ova', kind: 'grid', title: 'Räkna', cols: 3, items: grid(6) }, { stage: 'prova', kind: 'grid', title: 'Vilket tal fattas?', cols: 3, items: grid(3, true) }, { stage: 'prova', kind: 'words', title: 'Läs och räkna', items: words(1) }]
-        : [{ stage: 'ova', kind: 'grid', title: 'Räkna', cols: 3, items: grid(d === 1 ? 6 : 9) }, { stage: 'prova', kind: 'words', title: 'Läs och räkna', items: words(1) }];
+        ? [{ stage: 'ova', kind: 'grid', title: 'Räkna', cols: 3, items: grid(6 + more) }, { stage: 'prova', kind: 'grid', title: 'Vilket tal fattas?', cols: 3, items: grid(3, true) }, { stage: 'prova', kind: 'words', title: 'Läs och räkna', items: words(1 + more / 3) }]
+        : [{ stage: 'ova', kind: 'grid', title: 'Räkna', cols: 3, items: grid(d === 1 ? 6 : 9 + more) }, { stage: 'prova', kind: 'words', title: 'Läs och räkna', items: words(1 + more / 3) }];
 
     // the worked example: always a plus, shown in steps
     const ex = crossing(rng, d, '+');
@@ -171,11 +173,13 @@ export const gangertabellen: TemplateDef = {
       };
     }, (w) => w.answer, taken);
 
+    // åk 4–6 write smaller and get more tasks: the page has the room
+    const more = grade >= 4 ? 3 : 0;
     const blocks: Block[] = variant === 0
-      ? [{ stage: 'ova', kind: 'grid', title: 'Räkna', cols: 3, items: plain(6) }, { stage: 'prova', kind: 'words', title: 'Läs och räkna', items: words(2) }]
+      ? [{ stage: 'ova', kind: 'grid', title: 'Räkna', cols: 3, items: plain(6 + more) }, { stage: 'prova', kind: 'words', title: 'Läs och räkna', items: words(2) }]
       : variant === 1
-        ? [{ stage: 'ova', kind: 'grid', title: 'Räkna', cols: 3, items: plain(6) }, { stage: 'prova', kind: 'grid', title: 'Vilket tal fattas?', cols: 3, items: missing(3) }, { stage: 'prova', kind: 'words', title: 'Läs och räkna', items: words(1) }]
-        : [{ stage: 'ova', kind: 'grid', title: 'Räkna', cols: 3, items: plain(pics ? 6 : 9) }, { stage: 'prova', kind: 'words', title: 'Läs och räkna', items: words(1) }];
+        ? [{ stage: 'ova', kind: 'grid', title: 'Räkna', cols: 3, items: plain(6 + more) }, { stage: 'prova', kind: 'grid', title: 'Vilket tal fattas?', cols: 3, items: missing(3) }, { stage: 'prova', kind: 'words', title: 'Läs och räkna', items: words(1 + more / 3) }]
+        : [{ stage: 'ova', kind: 'grid', title: 'Räkna', cols: 3, items: plain(pics ? 6 : 9 + more) }, { stage: 'prova', kind: 'words', title: 'Läs och räkna', items: words(1 + more / 3) }];
 
     const ea = rng.pick(tables.filter((t) => t !== 10)) || 4;
     const eb = rng.int(3, 4);
@@ -230,10 +234,10 @@ export const division: TemplateDef = {
       return { n: d * q + r, d, q, r };
     };
     const fmt = (q: number, r: number) => (r ? `${q} rest ${r}` : String(q));
-    const grid = (k: number, rest: boolean): GridItem[] => distinct(rng, k, () => {
+    const grid = (k: number, rest: boolean, used = taken): GridItem[] => distinct(rng, k, () => {
       const x = make(rest);
       return { prompt: rest ? `${x.n} / ${x.d} = □ rest □` : `${x.n} / ${x.d} = □`, answer: fmt(x.q, x.r), pic: level === 1 && x.n <= 20 ? { kind: 'dots' as const, n: x.n } : undefined };
-    }, (t) => t.answer, taken);
+    }, (t) => t.answer, used);
     const backwards = (k: number): GridItem[] => distinct(rng, k, () => {
       const x = make(false);
       return { prompt: `${x.d} · □ = ${x.n}   så   ${x.n} / ${x.d} = □`, answer: String(x.q) };
@@ -251,12 +255,13 @@ export const division: TemplateDef = {
     }, (w) => w.answer, taken);
 
     const title = withRest ? 'Dela – hur mycket blir över?' : 'Dela';
+    const restCols = withRest ? 2 : 3; // "□ rest □" is two boxes: two tasks on a row
     const blocks: Block[] = variant === 0
-      ? [{ stage: 'ova', kind: 'grid', title, cols: 3, items: grid(6, withRest) }, { stage: 'prova', kind: 'words', title: 'Läs och räkna', items: words(2) }]
+      ? [{ stage: 'ova', kind: 'grid', title, cols: restCols, items: grid(6, withRest) }, { stage: 'prova', kind: 'words', title: 'Läs och räkna', items: words(2) }]
       : variant === 1
-        ? [{ stage: 'ova', kind: 'grid', title, cols: 3, items: grid(6, withRest) }, { stage: 'prova', kind: 'grid', title: 'Gångertabellen hjälper', cols: 2, items: backwards(2) }, { stage: 'prova', kind: 'words', title: 'Läs och räkna', items: words(1) }]
+        ? [{ stage: 'ova', kind: 'grid', title, cols: restCols, items: grid(6, withRest) }, { stage: 'prova', kind: 'grid', title: 'Gångertabellen hjälper', cols: 2, items: backwards(2) }, { stage: 'prova', kind: 'words', title: 'Läs och räkna', items: words(1) }]
         : withRest
-          ? [{ stage: 'ova', kind: 'grid', title: 'Dela utan rest', cols: 3, items: grid(3, false) }, { stage: 'ova', kind: 'grid', title: 'Dela med rest', cols: 3, items: grid(3, true) }, { stage: 'prova', kind: 'words', title: 'Läs och räkna', items: words(2) }]
+          ? [{ stage: 'ova', kind: 'grid', title: 'Dela utan rest', cols: 3, items: grid(3, false) }, { stage: 'ova', kind: 'grid', title: 'Dela med rest', cols: 2, items: grid(grade <= 3 ? 2 : 4, true) }, { stage: 'prova', kind: 'words', title: 'Läs och räkna', items: words(1) }]
           : [{ stage: 'ova', kind: 'grid', title: 'Gångertabellen hjälper', cols: 2, items: backwards(4) }, { stage: 'prova', kind: 'grid', title: 'Dela', cols: 3, items: grid(3, false) }, { stage: 'prova', kind: 'words', title: 'Läs och räkna', items: words(1) }];
 
     const ed = rng.pick(divisors.filter((d) => d <= 5).length ? divisors.filter((d) => d <= 5) : divisors);
@@ -292,7 +297,8 @@ export const division: TemplateDef = {
       ]),
       blocks,
       challenge: { text: `Jag tänker på ett tal. Delar jag det med ${cd} blir det ${cq} rest ${cr}. Vilket tal tänker jag på?`, answer: String(cd * cq + cr) },
-      exit: grid(2, withRest).map((t) => ({ q: t.prompt, answer: t.answer })),
+      // the slip's two tasks differ from each other, not from the sheet: the quotients without a rest are few
+      exit: grid(2, withRest, new Set()).map((t) => ({ q: t.prompt, answer: t.answer })),
     };
   },
 };
@@ -365,7 +371,12 @@ export const monster: TemplateDef = {
     const s0 = rng.int(1, 5);
     const grow = [s0];
     for (let i = 0; i < 7; i++) grow.push(grow[i] + i + 1);
-    const exit = numeric(2);
+    // the exit slip and "Minns du?" get short sequences with one hole: they must fit a narrow box on one line
+    const exit: SequenceItem[] = distinct(rng, 2, () => {
+      const { seq } = sequence(grade, Math.min(level, 2), rng, 5);
+      const hole = rng.int(2, 4);
+      return { seq: seq.map((x, i) => (i === hole ? null : x)), answer: sv(seq[hole]) };
+    }, (t) => t.answer, taken);
     // "Vem har rätt?": looking only at the first step
     const m0 = rng.int(2, 5);
     const doubling = [m0, m0 * 2, m0 * 4, m0 * 8];

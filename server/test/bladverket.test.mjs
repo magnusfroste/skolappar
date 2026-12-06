@@ -7,6 +7,7 @@ import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { makeSheet, parseQuery, SHEET_TEMPLATES, THEMES, CURRICULUM, variantOf } from '../../src/lib/bladverket/index.ts';
 import { curriculumPoint, stageOf } from '../content/bladverket.mjs';
+import { mathRuns } from '../../src/lib/bladverket/text.ts';
 import { loadCurriculum } from '../curriculum.mjs';
 import { startServer } from './helpers.mjs';
 
@@ -144,7 +145,7 @@ function checkWords(text, answer, sheet, block) {
     const q = Math.floor(n(m[1]) / n(m[2])), r = n(m[1]) % n(m[2]);
     return assert.equal(answer, m[3] ? `${q} i varje, ${r} över` : String(q), text);
   }
-  if ((m = /från klockan (.+?)\. .*? stannar i (.+?)\. /.exec(text))) return assert.equal(clockWords(answer), (clockWords(m[1]) + durationOf(m[2])) % 720, text);
+  if ((m = /från klockan (.+?) och stannar i (.+?)\. /.exec(text))) return assert.equal(clockWords(answer), (clockWords(m[1]) + durationOf(m[2])) % 720, text);
   if ((m = /köper .*? för (\d+) kr och .*? för (\d+) kr\. Hur mycket kostar det tillsammans\?$/.exec(text))) return assert.equal(kr(answer), n(m[1]) + n(m[2]), text);
   if ((m = /kostar (\d+) kr\. Du betalar med (\d+) kr\. Hur mycket får du tillbaka\?$/.exec(text))) return assert.equal(kr(answer), n(m[2]) - n(m[1]), text);
   if ((m = /har (\d+) .*?\. \{(\d+)\/(\d+)\} av dem är .*?\. Hur många är det\?$/.exec(text))) return assert.equal(n(answer), (n(m[1]) / n(m[3])) * n(m[2]), text);
@@ -170,9 +171,9 @@ function checkWords(text, answer, sheet, block) {
     assert.equal(Number(nr), byLength[0].n, text);
     return assert.equal(length(diff), byLength[0].mm - byLength[byLength.length - 1].mm, text);
   }
-  if ((m = /^Hur många fler har (.+) än (.+)\?$/.exec(text))) return assert.equal(n(answer), bar(m[1]).value - bar(m[2]).value, text);
-  if ((m = /^Hur många har (.+) och (.+) tillsammans\?$/.exec(text))) return assert.equal(n(answer), bar(m[1]).value + bar(m[2]).value, text);
-  if ((m = /^Hur många fler behöver (.+) för att komma ikapp (.+)\?$/.exec(text))) return assert.equal(n(answer), bar(m[2]).value - bar(m[1]).value, text);
+  if ((m = /^Hur mycket högre är stapeln (.+) än stapeln (.+)\?$/.exec(text))) return assert.equal(n(answer), bar(m[1]).value - bar(m[2]).value, text);
+  if ((m = /^Hur mycket är (.+) och (.+) tillsammans\?$/.exec(text))) return assert.equal(n(answer), bar(m[1]).value + bar(m[2]).value, text);
+  if ((m = /^Hur mycket ska stapeln (.+) växa för att bli lika hög som (.+)\?$/.exec(text))) return assert.equal(n(answer), bar(m[2]).value - bar(m[1]).value, text);
   if (/^Vilken stapel är dubbelt så hög som en annan\?$/.test(text)) return assert.ok(bars.some((b) => b.value * 2 === bar(answer).value), text);
   if (block?.items.find((i) => i.text === text)?.codable === false) return; // a question without one answer ("Skriv en egen fråga")
   assert.fail(`no second calculation for: ${text} (${sheet.template})`);
@@ -181,7 +182,7 @@ function checkWords(text, answer, sheet, block) {
 function checkChartQuestion(q, answer, chart) {
   const bars = chart.bars;
   let m;
-  if ((m = /^Hur många .*? har (.+)\?$/.exec(q))) return assert.equal(num(answer), bars.find((b) => b.label.toLocaleLowerCase('sv') === m[1]).value, q);
+  if ((m = /^Hur många .*? visar stapeln (.+)\?$/.exec(q))) return assert.equal(num(answer), bars.find((b) => b.label === m[1]).value, q);
   const values = bars.map((b) => b.value);
   if (/högst\?$/.test(q)) return assert.equal(bars.find((b) => b.label === answer).value, Math.max(...values), q);
   if (/lägst\?$/.test(q)) return assert.equal(bars.find((b) => b.label === answer).value, Math.min(...values), q);
@@ -209,7 +210,7 @@ function checkItem(block, it, sheet) {
       assert.ok(it.start + it.mm <= 140, 'the pencil ends on the 14 cm ruler');
       return assert.equal(length(it.answer), it.mm, `${it.mm} mm is ${it.answer}`);
     case 'shapes': {
-      const ask = /^Omkretsen är (\d+) cm\. Hur lång är den korta sidan\?$/.exec(it.ask || '');
+      const ask = /^Omkretsen är (\d+) cm$/.exec(it.ask || '');
       if (ask) return assert.equal(length(it.answer), (Number(ask[1]) / 2 - it.w) * 10, it.ask);
       return assert.equal(length(it.answer), perimeter(it) * 10, JSON.stringify(it));
     }
@@ -322,6 +323,50 @@ describe('Bladverket sheets', () => {
       assert.deepEqual(stages, [...stages].sort((a, b) => (a === b ? 0 : a === 'ova' ? -1 : 1)));
       assert.ok(stages.includes('prova'), `${sheet.template}: a Pröva part`);
     }
+  });
+
+  test('every sheet has its two exit questions and two tasks to remember', () => {
+    for (const sheet of sheets(SEEDS.slice(0, 20))) {
+      const where = `${sheet.template} ${sheet.grade}/${sheet.level}/${sheet.seed}`;
+      assert.equal(sheet.exit.length, 2, `exit slip of ${where}`);
+      assert.equal(sheet.recall.items.length, 2, `"Minns du?" of ${where} (${sheet.recall.from})`);
+      for (const it of [...sheet.exit, ...sheet.recall.items]) assert.ok(it.q && it.answer, where);
+      // a sequence to remember is short: it has to fit a narrow box on one line
+      for (const it of sheet.recall.items) if (/^[\d\s,□−]+$/.test(it.q)) assert.ok(it.q.split(', ').length <= 5, it.q);
+    }
+  });
+
+  test('a calculation or a number sequence is one unit that the page never breaks', () => {
+    const units = (text) => mathRuns(text).filter((r) => r.math).map((r) => r.text);
+    assert.deepEqual(units('Hitta så många sätt du kan: □ · □ = 30'), ['□ · □ = 30']);
+    assert.deepEqual(units('115, 120, □, 130, 135'), ['115, 120, □, 130, 135']);
+    assert.deepEqual(units('Gör först en hel tia: 47 + 3 = 50'), ['47 + 3 = 50']);
+    assert.deepEqual(units('33 / 4 = □ rest □'), ['33 / 4 = □ rest □']);
+    assert.deepEqual(units('{1/4} av 12 = □'), ['{1/4} av 12 = □']);
+    assert.deepEqual(units('Fortsätt mönstret: 3, 4, 6, 9, 13, … Vilket är det 8:e talet?'), ['3, 4, 6, 9, 13, …']);
+    assert.deepEqual(units('Omkretsen är 12 cm, för 3 · 4 = 12.'), ['3 · 4 = 12.']);
+    assert.deepEqual(units('Noah har 12 kulor. {1/4} av dem är blå. Hur många är det?'), []);
+    assert.deepEqual(units('En penna är 12 cm och en annan 7 cm.'), []);
+    // nothing is lost or reordered, whatever the text
+    for (const sheet of sheets(SEEDS.slice(0, 5))) {
+      const texts = [sheet.challenge.text, sheet.hint, ...sheet.howto.steps, ...sheet.exit.map((e) => e.q), ...sheet.recall.items.map((e) => e.q), ...sheet.misconception.claims.map((c) => c.says)];
+      for (const t of texts) assert.equal(mathRuns(t).map((r) => r.text).join(' '), t.split(/ +/).join(' '));
+      // the grid tasks are calculations from end to end, apart from a word between two of them
+      for (const b of sheet.blocks.filter((x) => x.kind === 'grid')) for (const it of b.items) assert.ok(mathRuns(it.prompt).some((r) => r.math), it.prompt);
+    }
+  });
+
+  test('a sheet shrinks one step at most, and a ruler never', () => {
+    const css = readFileSync(join(root, 'src/components/bladverket/sheet.css'), 'utf8');
+    const steps = [...css.matchAll(/\.st-(young|older)\[data-fit="(\d)"\][^{]*\{\s*zoom:\s*([\d.]+)/g)];
+    assert.deepEqual(steps.map((m) => `${m[1]} ${m[2]}`), ['young 1', 'older 1'], 'one step for åk 1–3 and one for åk 4–6');
+    assert.equal((css.match(/data-fit=/g) || []).length, 2, 'no other step');
+    const size = (cls) => Number(new RegExp(`\\.st-sheet${cls} \\{[^}]*font-size: ([\\d.]+)pt`).exec(css)[1]);
+    const zoom = (cls) => Number(steps.find((m) => m[0].includes(cls))[3]);
+    assert.ok(16 * zoom('.st-young') >= 15 && size('.st-young') === 16, 'åk 1–3 never below 15 pt');
+    assert.ok(12.5 * zoom('.st-older') >= 12 && size('') === 12.5, 'åk 4–6 never below 12 pt');
+    for (const m of steps) assert.match(m[0], /:not\(\.st-block-rulers, \.st-block-draw\)/, 'rulers and centimetre squares keep their size');
+    assert.doesNotMatch(readFileSync(join(root, 'src/components/bladverket/Sheet.tsx'), 'utf8'), /dataset\.fit = (?!'0'|'1')/);
   });
 
   test('the secret code can always be solved: the answers lead to the word', () => {

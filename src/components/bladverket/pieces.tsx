@@ -4,6 +4,7 @@
 // is pastel in colour and outlines with light hatching in black and white.
 import { Fragment, type ReactNode } from 'react';
 import type { Chart, ShapeItem } from '@/lib/bladverket/types';
+import { mathRuns } from '@/lib/bladverket/text';
 
 const mm = (x: number) => `${x}mm`;
 
@@ -29,16 +30,19 @@ export function SheetDefs() {
 
 /** "{3/4} av 12 = □" -> a stacked fraction and a box. `box` sets the width of the boxes. */
 export function Rich({ text, box = 12, answer }: { text: string; box?: number; answer?: string }) {
-  const parts = text.split(/(\{\d+\/\d+\}|□)/g).filter((p) => p !== '');
+  const piece = (run: string) => run.split(/(\{\d+\/\d+\}|□)/g).filter((p) => p !== '').map((p, i) => {
+    const f = /^\{(\d+)\/(\d+)\}$/.exec(p);
+    if (f) return <Frac key={i} a={f[1]} b={f[2]} />;
+    if (p === '□') return answer != null ? <span key={i} className="st-filled">{answer}</span> : <span key={i} className="st-box" style={{ width: mm(box) }} />;
+    // a number keeps its unit on the same line: 50 %, 12 kr, 4 cm
+    return <Fragment key={i}>{p.replace(/(\d) (?=(?:%|kr|cm|mm|km|m²|m)(?![\wåäö]))/g, '$1\u00a0')}</Fragment>;
+  });
+  // a calculation or a number sequence is never broken over two lines
   return (
     <>
-      {parts.map((p, i) => {
-        const f = /^\{(\d+)\/(\d+)\}$/.exec(p);
-        if (f) return <Frac key={i} a={f[1]} b={f[2]} />;
-        if (p === '□') return answer != null ? <span key={i} className="st-filled">{answer}</span> : <span key={i} className="st-box" style={{ width: mm(box) }} />;
-        // a number keeps its unit on the same line: 50 %, 12 kr, 4 cm
-        return <Fragment key={i}>{p.replace(/(\d) (?=(?:%|kr|cm|mm|km|m²|m)(?![\wåäö]))/g, '$1\u00a0')}</Fragment>;
-      })}
+      {mathRuns(text).map((r, i) => (
+        <Fragment key={i}>{i > 0 && ' '}{r.math ? <span className="st-nw">{piece(r.text)}</span> : piece(r.text)}</Fragment>
+      ))}
     </>
   );
 }
@@ -147,7 +151,7 @@ export function Ruler({ mm: length, start = 0, cm = 15, label }: { mm: number; s
   const x0 = zero + start, x1 = zero + start + length;
   const tip = Math.min(7, length / 4);
   return (
-    <svg viewBox={`0 0 ${w} 23`} style={{ width: mm(w), height: mm(23) }} className="st-svg st-ruler" aria-hidden="true">
+    <svg viewBox={`0 3.4 ${w} 19.6`} style={{ width: mm(w), height: mm(19.6) }} className="st-svg st-ruler" aria-hidden="true">
       {/* the thing to measure: a pencil */}
       <path d={`M${x0} 4.2 H${x1 - tip} L${x1} 7 L${x1 - tip} 9.8 H${x0} Z`} className="st-pencil" />
       <line x1={x0 + 2.2} y1="4.2" x2={x0 + 2.2} y2="9.8" className="st-ink" strokeWidth="0.25" />
@@ -221,7 +225,7 @@ export function ShapeFigure({ item, width = 50, height = 36, answers = false }: 
   const P = pts.map(([x, y]) => [px + (x - minX) * k + ((width * 2 - px * 2) - (maxX - minX) * k) / 2, py + (y - minY) * k + ((height * 2 - py * 2) - (maxY - minY) * k) / 2] as [number, number]);
   const cx = P.reduce((s, p) => s + p[0], 0) / P.length, cy = P.reduce((s, p) => s + p[1], 0) / P.length;
   // the side whose length the pupil must find (the "missing side" task): the right side of a rectangle
-  const missing = item.ask && /saknas|Hur lång är den korta/.test(item.ask) ? 1 : -1;
+  const missing = item.ask && /^Omkretsen är/.test(item.ask) ? 1 : -1;
   const equal = item.shape === 'square' || item.shape === 'pentagon' || item.shape === 'hexagon';
   return (
     <svg viewBox={`0 0 ${width * 2} ${height * 2}`} style={{ width: mm(width), height: mm(height) }} className="st-svg" aria-hidden="true">
@@ -235,6 +239,9 @@ export function ShapeFigure({ item, width = 50, height = 36, answers = false }: 
         const len = Math.hypot(dx, dy) || 1;
         let ox = dy / len, oy = -dx / len;
         if (ox * nx + oy * ny < 0) { ox = -ox; oy = -oy; }
+        // the notch of an L opens to the right and upwards, whatever side of the middle it is on
+        if (item.shape === 'lshape' && i === 1) { ox = 1; oy = 0; }
+        if (item.shape === 'lshape' && i === 2) { ox = 0; oy = -1; }
         nx = ox; ny = oy;
         const v = item.sides[i];
         const text = v != null ? `${v} cm` : i === missing ? '?' : '';
@@ -242,7 +249,8 @@ export function ShapeFigure({ item, width = 50, height = 36, answers = false }: 
           <g key={i}>
             {equal && <line x1={mx - nx * 2.6} y1={my - ny * 2.6} x2={mx + nx * 2.6} y2={my + ny * 2.6} className="st-ink" strokeWidth="1.1" />}
             {text && (Math.abs(nx) > 0.75
-              ? <text x={mx + nx * 3.2} y={my + 3} textAnchor={nx > 0 ? 'start' : 'end'} className={i === missing ? 'st-side st-side-q' : 'st-side'}>{text}</text>
+              // beside an upright side; the notch of an L has its depth written to the right of the whole figure, clear of the other labels
+              ? <text x={(item.shape === 'lshape' && i === 1 ? Math.max(...P.map((c) => c[0])) : mx) + nx * 3.2} y={my + 3} textAnchor={nx > 0 ? 'start' : 'end'} className={i === missing ? 'st-side st-side-q' : 'st-side'}>{text}</text>
               : <text x={mx + nx * 3.4} y={my + ny * 3.4 + (ny > 0 ? 6.6 : -1.2)} textAnchor={Math.abs(nx) > 0.3 ? (nx > 0 ? 'start' : 'end') : 'middle'} className={i === missing ? 'st-side st-side-q' : 'st-side'}>{text}</text>)}
           </g>
         );

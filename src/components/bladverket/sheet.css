@@ -100,11 +100,11 @@
 .st-stage { display: flex; flex-direction: column; gap: 2mm; }
 .st-stage-ova { flex: 1.15 1 auto; }
 .st-stage-prova { flex: 1 1 auto; }
-/* a step smaller when the tasks would not fit (set by the sheet after measuring) */
-.st-sheet[data-fit="1"] .st-stage { zoom: 0.94; }
-.st-sheet[data-fit="2"] .st-stage { zoom: 0.88; }
-.st-sheet[data-fit="3"] .st-stage { zoom: 0.82; }
-.st-sheet[data-fit="4"] .st-stage { zoom: 0.76; }
+/* the last resort when the tasks would not fit (set by the sheet after measuring): one step smaller, never
+   more – åk 1–3 stays at 15 pt, åk 4–6 at 12 pt. A ruler and centimetre squares are never scaled: they
+   are true to size. scripts/bladverket-sweep.mjs fails when a sheet needs more than this. */
+.st-young[data-fit="1"] .st-block:not(.st-block-rulers, .st-block-draw) { zoom: 0.94; }
+.st-older[data-fit="1"] .st-block:not(.st-block-rulers, .st-block-draw) { zoom: 0.96; }
 .st-block { flex: 1 1 auto; display: flex; flex-direction: column; min-height: 0; }
 .st-block h3, .st-who h3, .st-recall h3, .st-challenge h3, .st-code h3 { display: flex; align-items: center; gap: 2mm; font-size: 12pt; font-weight: 900; color: var(--ink); margin-bottom: 1.2mm; line-height: 1.2; }
 .st-young .st-block h3 { font-size: 13pt; }
@@ -118,6 +118,7 @@
 .st-grid { flex: 1; display: grid; align-content: space-evenly; column-gap: 4mm; row-gap: 3mm; }
 .st-cell-item { display: flex; align-items: center; gap: 2.4mm; }
 .st-cell-body { display: flex; flex-direction: column; gap: 1mm; min-width: 0; }
+.st-nw { white-space: nowrap; }
 .st-expr { white-space: nowrap; font-weight: 700; font-variant-numeric: tabular-nums; }
 .st-box { display: inline-block; height: 1.45em; vertical-align: middle; border: 0.35mm solid var(--line); border-radius: 1.6mm; background: #fff; margin: 0 0.6mm; }
 .st-box-sm { width: 8mm; height: 7mm; }
@@ -142,6 +143,9 @@
 .st-fig-top { display: flex; align-items: center; gap: 2mm; align-self: flex-start; min-height: 6.6mm; }
 .st-fig-top-bare { position: absolute; left: 0; top: 0; min-height: 0; }
 .st-fig:has(> .st-fig-top-bare) { padding-left: 8mm; }
+.st-fig-side { flex-direction: row; align-items: center; gap: 1.6mm; }
+.st-fig-side:has(> .st-fig-top-bare) { padding-left: 7.4mm; }
+.st-fig-side > .st-fig-top-bare { top: 50%; transform: translateY(-50%); }
 .st-fig-label { font-weight: 800; }
 .st-fig-small { font-size: 0.8em; font-weight: 700; color: var(--muted); line-height: 1.15; }
 .st-fig figcaption { font-weight: 700; }
@@ -162,15 +166,16 @@
 .st-coins-ans { margin-left: auto; white-space: nowrap; }
 .st-money { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 1.4mm; }
 .st-word { display: flex; gap: 2.4mm; align-items: flex-start; }
-/* the answer stays on the question's line when there is room, else it goes to the right below it */
+/* the answer ends the question's last line when there is room, else it goes to the right below it */
 .st-word-body { flex: 1; display: flex; flex-wrap: wrap; align-items: flex-end; column-gap: 5mm; row-gap: 1.6mm; }
-.st-word-body p { flex: 0 1 auto; font-weight: 600; }
+.st-word-body p { flex: 1 1 100%; font-weight: 600; display: flow-root; }
+.st-word-body p > .st-word-answer { float: right; margin-left: 5mm; }
 .st-word-answer:has(.st-lines) { flex: 1 0 100%; }
 .st-word-answer { margin-left: auto; display: flex; align-items: flex-end; justify-content: flex-end; gap: 1.6mm; font-weight: 800; }
 .st-word-body > .st-draw-line, .st-word-body > .st-draw-grid, .st-word-body > .st-lines { flex: 1 0 100%; }
 .st-lines { flex: 1; display: flex; flex-direction: column; gap: 6mm; }
 .st-lines > span { border-bottom: 0.3mm solid var(--line); }
-.st-draw-line { position: relative; height: 9mm; border-bottom: 0.25mm dashed color-mix(in srgb, var(--line) 50%, #fff); }
+.st-draw-line { position: relative; height: 7mm; border-bottom: 0.25mm dashed color-mix(in srgb, var(--line) 50%, #fff); }
 .st-draw-dot { position: absolute; left: 4mm; bottom: -1.6mm; width: 3.2mm; height: 3.2mm; border-radius: 50%; background: var(--ink); }
 .st-draw-ans { position: absolute; left: 5.6mm; bottom: -0.2mm; border-bottom: 0.6mm solid var(--main); }
 .st-draw-grid { height: 30.4mm; border: 0.3mm solid var(--line); border-radius: 1mm;
@@ -180,7 +185,7 @@
 
 .st-chart-block { flex: 1; display: grid; grid-template-columns: auto 1fr; gap: 5mm; align-items: center; }
 .st-chart figcaption { font-weight: 800; font-size: 0.82em; color: var(--main); margin-bottom: 1mm; }
-.st-chart-qs { display: flex; flex-direction: column; gap: 3mm; }
+.st-chart-qs { display: flex; flex-direction: column; gap: 2.4mm; }
 .st-chart-qs li { display: flex; gap: 2mm; align-items: flex-start; }
 .st-q { font-weight: 600; }
 .st-table { border-collapse: collapse; font-weight: 700; font-size: 11.5pt; line-height: 1.2; }
@@ -204,8 +209,8 @@
 .st-explain .st-line { margin-bottom: 1mm; }
 
 /* ---------- Minns du? + Utmaningen ---------- */
-.st-pair { display: grid; grid-template-columns: 1fr 1.25fr; gap: 3mm; }
-.st-pair-qr { grid-template-columns: 1fr 1.25fr auto; }
+.st-pair { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); gap: 3mm; }
+.st-pair-qr { grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr) auto; }
 .st-recall, .st-challenge { border-radius: 4mm; padding: 2mm 3.2mm 2.2mm; }
 .st-recall { border: 0.35mm solid var(--line); }
 .st-recall p { display: flex; gap: 2mm; align-items: center; font-weight: 700; margin-top: 1mm; font-size: 12pt; }
@@ -222,10 +227,11 @@
 /* ---------- Hemlig kod ---------- */
 .st-code { border: 0.45mm solid var(--main); border-radius: 4mm; padding: 2mm 3.5mm 2.2mm; }
 .st-code-body { display: flex; align-items: center; gap: 4mm; }
-.st-code-word { flex: none; display: flex; gap: 1.4mm; max-width: 96mm; flex-wrap: wrap; }
-.st-code-slot { position: relative; display: flex; }
+/* a long word gets narrower boxes: the letters stay on one row */
+.st-code-word { flex: none; display: flex; gap: 1.4mm; }
+.st-code-slot { position: relative; display: flex; flex: 1 1 0; min-width: 0; }
 .st-code-n { position: absolute; left: 1.1mm; top: 0.5mm; font-size: 7pt; line-height: 1; font-weight: 900; color: var(--main); }
-.st-code-box { width: 10.5mm; height: 10.5mm; border: 0.45mm solid var(--main); border-radius: 2mm; background: var(--soft); }
+.st-code-box { width: 100%; height: 10.5mm; border: 0.45mm solid var(--main); border-radius: 2mm; background: var(--soft); }
 .st-code-key { flex: 1; min-width: 0; display: flex; flex-wrap: wrap; gap: 1.2mm; }
 .st-key { display: inline-flex; align-items: stretch; border: 0.3mm solid var(--line); border-radius: 1.6mm; overflow: hidden; font-size: 10pt; font-weight: 800; }
 .st-key-a { padding: 0.5mm 1.8mm; background: #fff; white-space: nowrap; display: inline-flex; align-items: center; }
@@ -301,7 +307,8 @@
 
 .st-figure { fill: var(--soft); stroke: var(--main); stroke-width: 1.6; stroke-linejoin: round; }
 .st-sheet[data-ink="bw"] .st-figure { fill: #fff; stroke: #222; }
-.st-side { font: 800 9px "Nunito", system-ui, sans-serif; fill: var(--ink); }
+.st-side-ask { font-weight: 900; color: var(--main); }
+.st-side { font: 800 8.5px "Nunito", system-ui, sans-serif; fill: var(--ink); }
 .st-side-q { font-size: 11px; fill: var(--main); }
 
 .st-sym { stroke: var(--ink); stroke-width: 1.2; stroke-linejoin: round; }

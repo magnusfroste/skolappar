@@ -11,6 +11,7 @@
     "start": "node server/index.mjs",
     "test": "node --test",
     "lint": "eslint .",
+    "bladverket:sweep": "node scripts/bladverket-sweep.mjs",
     "preview": "vite preview"
   },
   "dependencies": {

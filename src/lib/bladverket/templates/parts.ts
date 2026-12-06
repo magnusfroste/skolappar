@@ -34,7 +34,7 @@ export const brak: TemplateDef = {
       return { prompt: `${frac(a, b)} av ${whole} = □`, answer: String((whole / b) * a) };
     }, (g) => g.answer, taken);
     const compare = (k: number): CompareItem[] => distinct(rng, k, () => {
-      const kind = rng.int(0, 2);
+      const kind = rng.int(0, L === 1 ? 1 : 2); // equal fractions with other numbers ({1/2} and {2/4}) wait for the second level
       let a1: number, b1: number, a2: number, b2: number;
       // the same fraction on both sides is no question; "=" comes from equal fractions with other numbers (kind 2)
       const big = partsFor.filter((p) => p > 2);
@@ -56,7 +56,7 @@ export const brak: TemplateDef = {
     const blocks: Block[] = variant === 0
       ? [ova, { stage: 'prova', kind: 'fractions', title: 'Färga', items: shade(4) }]
       : variant === 1
-        ? [ova, L === 1 ? { stage: 'prova', kind: 'words', title: 'Läs och räkna', items: words(1) } : { stage: 'prova', kind: 'grid', title: 'Bråk av ett antal', cols: 3, items: ofNumber(3) }]
+        ? [ova, L === 1 ? { stage: 'prova', kind: 'words', title: 'Läs och räkna', items: words(1) } : { stage: 'prova', kind: 'grid', title: 'Bråk av ett antal', cols: 3, items: ofNumber(grade >= 4 ? 6 : 3) }]
         : [ova, { stage: 'prova', kind: 'compare', title: 'Vilket är störst? Skriv < > eller =', cols: 3, items: compare(3) }, { stage: 'prova', kind: 'words', title: 'Läs och räkna', items: words(1) }];
 
     const eb = byLevel(L, [4, 6, 8]), ea = byLevel(L, [3, 5, 3]);
@@ -65,7 +65,7 @@ export const brak: TemplateDef = {
     const [mb1, mb2] = rng.shuffle([2, 3, 4, 5, 6, 8]).slice(0, 2).sort((a, b) => a - b);
     const du = duel(rng, `${frac(1, mb2)} är större än ${frac(1, mb1)}, för ${mb2} är större än ${mb1}.`, `${frac(1, mb1)} är större än ${frac(1, mb2)}.`);
     return {
-      goal: byLevel(L, ['Jag kan visa och skriva halvor, tredjedelar och fjärdedelar.', 'Jag kan skriva bråk som delar av en helhet.', 'Jag kan räkna bråk av ett antal och jämföra bråk.']),
+      goal: byLevel(L, ['Jag kan skriva halvor, tredjedelar och fjärdedelar.', 'Jag kan skriva bråk som delar av en helhet.', 'Jag kan räkna bråk av ett antal och jämföra bråk.']),
       misconception: {
         claims: du.claims, ask: ASK, answer: `${du.rightWho}: ${frac(1, mb1)} är större`,
         wrong: `Svarar eleven att ${frac(1, mb2)} är störst har hen troligen jämfört talen under strecket som vanliga tal. Fler delar betyder mindre bitar.`,
