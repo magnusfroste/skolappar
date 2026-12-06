@@ -547,17 +547,17 @@
           ],
           "missuppfattningar": ["Design är bara hur något ser ut.","Mode bestäms av några få designer och sprids uppifrån."],
           "blad": [
-            { "id": "SL-8-03-01", "typ": "teori", "titel": "Form följer funktion: design under 1900-talet", "mal": ["SL-8-03.1"], "status": "planerad" },
-            { "id": "SL-8-03-02", "typ": "ovning", "titel": "Vilken stil?", "mal": ["SL-8-03.1"], "status": "planerad" },
-            { "id": "SL-8-03-03", "typ": "teori", "titel": "Modets kretslopp", "mal": ["SL-8-03.2"], "status": "planerad" },
-            { "id": "SL-8-03-04", "typ": "teori", "titel": "Hemslöjd och konsthantverk", "mal": ["SL-8-03.3"], "status": "planerad" },
-            { "id": "SL-8-03-05", "typ": "ovning", "titel": "Hantverk, design eller industri?", "mal": ["SL-8-03.3"], "status": "planerad" },
-            { "id": "SL-8-03-06", "typ": "teori", "titel": "Personligt uttryck: moodboard", "mal": ["SL-8-03.4"], "status": "planerad" },
-            { "id": "SL-8-03-07", "typ": "projekt", "titel": "Från moodboard till skiss", "mal": ["SL-8-03.4"], "status": "planerad" },
-            { "id": "SL-8-03-08", "typ": "sammanfattning", "titel": "Sammanfattning: Design, mode och hemslöjd", "mal": ["SL-8-03.1","SL-8-03.2","SL-8-03.3","SL-8-03.4"], "status": "planerad" },
-            { "id": "SL-8-03-09", "typ": "diagnos", "titel": "Diagnos: Design, mode och hemslöjd", "mal": ["SL-8-03.1","SL-8-03.2","SL-8-03.3","SL-8-03.4"], "status": "planerad" },
-            { "id": "SL-8-03-10", "typ": "repetition", "titel": "En gång till: Design, mode och hemslöjd", "mal": ["SL-8-03.1","SL-8-03.2","SL-8-03.3","SL-8-03.4"], "status": "planerad" },
-            { "id": "SL-8-03-11", "typ": "utmaning", "titel": "Utmaning: Design, mode och hemslöjd", "mal": ["SL-8-03.1","SL-8-03.2","SL-8-03.3","SL-8-03.4"], "status": "planerad" }
+            { "id": "SL-8-03-01", "typ": "teori", "titel": "Form följer funktion: design under 1900-talet", "mal": ["SL-8-03.1"], "status": "utkast" },
+            { "id": "SL-8-03-02", "typ": "ovning", "titel": "Vilken stil?", "mal": ["SL-8-03.1"], "status": "utkast" },
+            { "id": "SL-8-03-03", "typ": "teori", "titel": "Modets kretslopp", "mal": ["SL-8-03.2"], "status": "utkast" },
+            { "id": "SL-8-03-04", "typ": "teori", "titel": "Hemslöjd och konsthantverk", "mal": ["SL-8-03.3"], "status": "utkast" },
+            { "id": "SL-8-03-05", "typ": "ovning", "titel": "Hantverk, design eller industri?", "mal": ["SL-8-03.3"], "status": "utkast" },
+            { "id": "SL-8-03-06", "typ": "teori", "titel": "Personligt uttryck: moodboard", "mal": ["SL-8-03.4"], "status": "utkast" },
+            { "id": "SL-8-03-07", "typ": "projekt", "titel": "Från moodboard till skiss", "mal": ["SL-8-03.4"], "status": "utkast" },
+            { "id": "SL-8-03-08", "typ": "sammanfattning", "titel": "Sammanfattning: Design, mode och hemslöjd", "mal": ["SL-8-03.1","SL-8-03.2","SL-8-03.3","SL-8-03.4"], "status": "utkast" },
+            { "id": "SL-8-03-09", "typ": "diagnos", "titel": "Diagnos: Design, mode och hemslöjd", "mal": ["SL-8-03.1","SL-8-03.2","SL-8-03.3","SL-8-03.4"], "status": "utkast" },
+            { "id": "SL-8-03-10", "typ": "repetition", "titel": "En gång till: Design, mode och hemslöjd", "mal": ["SL-8-03.1","SL-8-03.2","SL-8-03.3","SL-8-03.4"], "status": "utkast" },
+            { "id": "SL-8-03-11", "typ": "utmaning", "titel": "Utmaning: Design, mode och hemslöjd", "mal": ["SL-8-03.1","SL-8-03.2","SL-8-03.3","SL-8-03.4"], "status": "utkast" }
           ] }
       ] },
     { "ak": "9",
