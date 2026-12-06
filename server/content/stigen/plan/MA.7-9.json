@@ -58,17 +58,17 @@
             "Man kan inte dra ett större tal från ett mindre."
           ],
           "blad": [
-            {"id":"MA-7-02-01","typ":"teori","titel":"Tal under noll","mal":["MA-7-02.1","MA-7-02.4"],"status":"planerad"},
-            {"id":"MA-7-02-02","typ":"ovning","titel":"Tallinjen och termometern","mal":["MA-7-02.1","MA-7-02.4"],"status":"planerad"},
-            {"id":"MA-7-02-03","typ":"teori","titel":"Addera och subtrahera med negativa tal","mal":["MA-7-02.2"],"status":"planerad"},
-            {"id":"MA-7-02-04","typ":"ovning","titel":"Plus och minus med negativa tal","mal":["MA-7-02.2"],"status":"planerad"},
-            {"id":"MA-7-02-05","typ":"laboration","titel":"Kortspelet Skuld och tillgång","mal":["MA-7-02.2"],"status":"planerad"},
-            {"id":"MA-7-02-06","typ":"teori","titel":"Minus gånger minus","mal":["MA-7-02.3"],"status":"planerad"},
-            {"id":"MA-7-02-07","typ":"ovning","titel":"Multiplikation och division med negativa tal","mal":["MA-7-02.3"],"status":"planerad"},
-            {"id":"MA-7-02-08","typ":"sammanfattning","titel":"Sammanfattning: negativa tal","mal":["MA-7-02.1","MA-7-02.2","MA-7-02.3","MA-7-02.4"],"status":"planerad"},
-            {"id":"MA-7-02-09","typ":"diagnos","titel":"Diagnos: negativa tal","mal":["MA-7-02.1","MA-7-02.2","MA-7-02.3","MA-7-02.4"],"status":"planerad"},
-            {"id":"MA-7-02-10","typ":"repetition","titel":"Repetition: negativa tal","mal":["MA-7-02.1","MA-7-02.2","MA-7-02.3","MA-7-02.4"],"status":"planerad"},
-            {"id":"MA-7-02-11","typ":"utmaning","titel":"Utmaning: negativa tal","mal":["MA-7-02.1","MA-7-02.2","MA-7-02.3","MA-7-02.4"],"status":"planerad"}
+            {"id":"MA-7-02-01","typ":"teori","titel":"Tal under noll","mal":["MA-7-02.1","MA-7-02.4"],"status":"utkast"},
+            {"id":"MA-7-02-02","typ":"ovning","titel":"Tallinjen och termometern","mal":["MA-7-02.1","MA-7-02.4"],"status":"utkast"},
+            {"id":"MA-7-02-03","typ":"teori","titel":"Addera och subtrahera med negativa tal","mal":["MA-7-02.2"],"status":"utkast"},
+            {"id":"MA-7-02-04","typ":"ovning","titel":"Plus och minus med negativa tal","mal":["MA-7-02.2"],"status":"utkast"},
+            {"id":"MA-7-02-05","typ":"laboration","titel":"Kortspelet Skuld och tillgång","mal":["MA-7-02.2"],"status":"utkast"},
+            {"id":"MA-7-02-06","typ":"teori","titel":"Minus gånger minus","mal":["MA-7-02.3"],"status":"utkast"},
+            {"id":"MA-7-02-07","typ":"ovning","titel":"Multiplikation och division med negativa tal","mal":["MA-7-02.3"],"status":"utkast"},
+            {"id":"MA-7-02-08","typ":"sammanfattning","titel":"Sammanfattning: negativa tal","mal":["MA-7-02.1","MA-7-02.2","MA-7-02.3","MA-7-02.4"],"status":"utkast"},
+            {"id":"MA-7-02-09","typ":"diagnos","titel":"Diagnos: negativa tal","mal":["MA-7-02.1","MA-7-02.2","MA-7-02.3","MA-7-02.4"],"status":"utkast"},
+            {"id":"MA-7-02-10","typ":"repetition","titel":"Repetition: negativa tal","mal":["MA-7-02.1","MA-7-02.2","MA-7-02.3","MA-7-02.4"],"status":"utkast"},
+            {"id":"MA-7-02-11","typ":"utmaning","titel":"Utmaning: negativa tal","mal":["MA-7-02.1","MA-7-02.2","MA-7-02.3","MA-7-02.4"],"status":"utkast"}
           ] },
         { "id": "MA-7-03", "titel": "Bråk", "termin": "ht", "veckor": 3,
           "laroplan": ["MA.7-9.1.4","MA.7-9.1.5"], "forkunskaper": ["MA-7-01"],
