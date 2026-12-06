@@ -361,16 +361,16 @@
       "Mänskliga rättigheter följs i alla länder som har skrivit under."
      ],
      "blad": [
-      { "id": "SH-6-02-01", "typ": "teori", "titel": "Trettio artiklar för alla människor", "mal": ["SH-6-02.1"], "status": "planerad" },
-      { "id": "SH-6-02-02", "typ": "ovning", "titel": "Vilken rättighet?", "mal": ["SH-6-02.1"], "status": "planerad" },
-      { "id": "SH-6-02-03", "typ": "teori", "titel": "Likabehandling och diskriminering", "mal": ["SH-6-02.2"], "status": "planerad" },
-      { "id": "SH-6-02-04", "typ": "ovning", "titel": "Diskriminering eller inte?", "mal": ["SH-6-02.2"], "status": "planerad" },
-      { "id": "SH-6-02-05", "typ": "teori", "titel": "Barns villkor i världen", "mal": ["SH-6-02.3"], "status": "planerad" },
-      { "id": "SH-6-02-06", "typ": "ovning", "titel": "Rättigheter på pappret och i verkligheten", "mal": ["SH-6-02.3"], "status": "planerad" },
-      { "id": "SH-6-02-07", "typ": "sammanfattning", "titel": "Sammanfattning: Mänskliga rättigheter och likabehandling", "mal": ["SH-6-02.1", "SH-6-02.2", "SH-6-02.3"], "status": "planerad" },
-      { "id": "SH-6-02-08", "typ": "diagnos", "titel": "Diagnos: Mänskliga rättigheter och likabehandling", "mal": ["SH-6-02.1", "SH-6-02.2", "SH-6-02.3"], "status": "planerad" },
-      { "id": "SH-6-02-09", "typ": "repetition", "titel": "En gång till: rättigheter och likabehandling", "mal": ["SH-6-02.1", "SH-6-02.2", "SH-6-02.3"], "status": "planerad" },
-      { "id": "SH-6-02-10", "typ": "utmaning", "titel": "Utmaning: Rättighetsreportern", "mal": ["SH-6-02.1", "SH-6-02.2", "SH-6-02.3"], "status": "planerad" }
+      { "id": "SH-6-02-01", "typ": "teori", "titel": "Trettio artiklar för alla människor", "mal": ["SH-6-02.1"], "status": "utkast" },
+      { "id": "SH-6-02-02", "typ": "ovning", "titel": "Vilken rättighet?", "mal": ["SH-6-02.1"], "status": "utkast" },
+      { "id": "SH-6-02-03", "typ": "teori", "titel": "Likabehandling och diskriminering", "mal": ["SH-6-02.2"], "status": "utkast" },
+      { "id": "SH-6-02-04", "typ": "ovning", "titel": "Diskriminering eller inte?", "mal": ["SH-6-02.2"], "status": "utkast" },
+      { "id": "SH-6-02-05", "typ": "teori", "titel": "Barns villkor i världen", "mal": ["SH-6-02.3"], "status": "utkast" },
+      { "id": "SH-6-02-06", "typ": "ovning", "titel": "Rättigheter på pappret och i verkligheten", "mal": ["SH-6-02.3"], "status": "utkast" },
+      { "id": "SH-6-02-07", "typ": "sammanfattning", "titel": "Sammanfattning: Mänskliga rättigheter och likabehandling", "mal": ["SH-6-02.1", "SH-6-02.2", "SH-6-02.3"], "status": "utkast" },
+      { "id": "SH-6-02-08", "typ": "diagnos", "titel": "Diagnos: Mänskliga rättigheter och likabehandling", "mal": ["SH-6-02.1", "SH-6-02.2", "SH-6-02.3"], "status": "utkast" },
+      { "id": "SH-6-02-09", "typ": "repetition", "titel": "En gång till: rättigheter och likabehandling", "mal": ["SH-6-02.1", "SH-6-02.2", "SH-6-02.3"], "status": "utkast" },
+      { "id": "SH-6-02-10", "typ": "utmaning", "titel": "Utmaning: Rättighetsreportern", "mal": ["SH-6-02.1", "SH-6-02.2", "SH-6-02.3"], "status": "utkast" }
      ]
     },
     {
