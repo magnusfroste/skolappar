@@ -667,17 +667,17 @@
           "1 cm på kartan i skala 1:10 000 är 10 000 m i verkligheten – enheterna blandas ihop."
         ],
         "blad": [
-          {"id":"MA-5-08-01","typ":"teori","titel":"Skala – större eller mindre än verkligheten","mal":["MA-5-08.1"],"status":"planerad"},
-          {"id":"MA-5-08-02","typ":"ovning","titel":"Förminskning eller förstoring?","mal":["MA-5-08.1"],"status":"planerad"},
-          {"id":"MA-5-08-03","typ":"teori","titel":"Från karta till verklighet","mal":["MA-5-08.2"],"status":"planerad"},
-          {"id":"MA-5-08-04","typ":"ovning","titel":"Hur långt är det i verkligheten?","mal":["MA-5-08.2"],"status":"planerad"},
-          {"id":"MA-5-08-05","typ":"teori","titel":"Rita i skala","mal":["MA-5-08.3"],"status":"planerad"},
-          {"id":"MA-5-08-06","typ":"ovning","titel":"Rita i skala 1:2 och 2:1","mal":["MA-5-08.3"],"status":"planerad"},
-          {"id":"MA-5-08-07","typ":"laboration","titel":"Rita ditt drömrum i skala 1:50","mal":["MA-5-08.3","MA-5-08.2"],"status":"planerad"},
-          {"id":"MA-5-08-08","typ":"sammanfattning","titel":"Skala på en sida","mal":["MA-5-08.1","MA-5-08.2","MA-5-08.3"],"status":"planerad"},
-          {"id":"MA-5-08-09","typ":"diagnos","titel":"Diagnos: skala","mal":["MA-5-08.1","MA-5-08.2","MA-5-08.3"],"status":"planerad"},
-          {"id":"MA-5-08-10","typ":"repetition","titel":"Repetition: skala","mal":["MA-5-08.1","MA-5-08.2","MA-5-08.3"],"status":"planerad"},
-          {"id":"MA-5-08-11","typ":"utmaning","titel":"Utmaning: kartläsarens uppdrag","mal":["MA-5-08.1","MA-5-08.2","MA-5-08.3"],"status":"planerad"}
+          {"id":"MA-5-08-01","typ":"teori","titel":"Skala – större eller mindre än verkligheten","mal":["MA-5-08.1"],"status":"utkast"},
+          {"id":"MA-5-08-02","typ":"ovning","titel":"Förminskning eller förstoring?","mal":["MA-5-08.1"],"status":"utkast"},
+          {"id":"MA-5-08-03","typ":"teori","titel":"Från karta till verklighet","mal":["MA-5-08.2"],"status":"utkast"},
+          {"id":"MA-5-08-04","typ":"ovning","titel":"Hur långt är det i verkligheten?","mal":["MA-5-08.2"],"status":"utkast"},
+          {"id":"MA-5-08-05","typ":"teori","titel":"Rita i skala","mal":["MA-5-08.3"],"status":"utkast"},
+          {"id":"MA-5-08-06","typ":"ovning","titel":"Rita i skala 1:2 och 2:1","mal":["MA-5-08.3"],"status":"utkast"},
+          {"id":"MA-5-08-07","typ":"laboration","titel":"Rita ditt drömrum i skala 1:50","mal":["MA-5-08.3","MA-5-08.2"],"status":"utkast"},
+          {"id":"MA-5-08-08","typ":"sammanfattning","titel":"Skala på en sida","mal":["MA-5-08.1","MA-5-08.2","MA-5-08.3"],"status":"utkast"},
+          {"id":"MA-5-08-09","typ":"diagnos","titel":"Diagnos: skala","mal":["MA-5-08.1","MA-5-08.2","MA-5-08.3"],"status":"utkast"},
+          {"id":"MA-5-08-10","typ":"repetition","titel":"Repetition: skala","mal":["MA-5-08.1","MA-5-08.2","MA-5-08.3"],"status":"utkast"},
+          {"id":"MA-5-08-11","typ":"utmaning","titel":"Utmaning: kartläsarens uppdrag","mal":["MA-5-08.1","MA-5-08.2","MA-5-08.3"],"status":"utkast"}
         ]
       },
       { "id": "MA-5-09", "titel": "Koordinatsystem och diagram", "termin": "vt", "veckor": 3,
