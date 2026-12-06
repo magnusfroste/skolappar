@@ -152,17 +152,17 @@
             "Det spelar ingen roll om man ändrar flera saker samtidigt i ett test."
           ],
           "blad": [
-            { "id": "FY-2-03-01", "typ": "teori", "titel": "Varför stannar bollen?", "mal": ["FY-2-03.1"], "status": "planerad" },
-            { "id": "FY-2-03-02", "typ": "laboration", "titel": "Dra skon över golvet", "mal": ["FY-2-03.1","FY-2-03.3"], "status": "planerad" },
-            { "id": "FY-2-03-03", "typ": "ovning", "titel": "Strävt eller halt?", "mal": ["FY-2-03.1"], "status": "planerad" },
-            { "id": "FY-2-03-04", "typ": "teori", "titel": "Bra friktion, besvärlig friktion", "mal": ["FY-2-03.2"], "status": "planerad" },
-            { "id": "FY-2-03-05", "typ": "ovning", "titel": "Mer eller mindre friktion?", "mal": ["FY-2-03.2"], "status": "planerad" },
-            { "id": "FY-2-03-06", "typ": "teori", "titel": "Ett rättvist test", "mal": ["FY-2-03.3"], "status": "planerad" },
-            { "id": "FY-2-03-07", "typ": "laboration", "titel": "Bilbanan: vilket underlag bromsar mest?", "mal": ["FY-2-03.3"], "status": "planerad" },
-            { "id": "FY-2-03-08", "typ": "sammanfattning", "titel": "Sammanfattning: friktion", "mal": ["FY-2-03.1","FY-2-03.2","FY-2-03.3"], "status": "planerad" },
-            { "id": "FY-2-03-09", "typ": "diagnos", "titel": "Diagnos: friktion", "mal": ["FY-2-03.1","FY-2-03.2","FY-2-03.3"], "status": "planerad" },
-            { "id": "FY-2-03-10", "typ": "repetition", "titel": "En gång till: friktion", "mal": ["FY-2-03.1","FY-2-03.2","FY-2-03.3"], "status": "planerad" },
-            { "id": "FY-2-03-11", "typ": "utmaning", "titel": "Utmaning: pulkabacken", "mal": ["FY-2-03.1","FY-2-03.2","FY-2-03.3"], "status": "planerad" }
+            { "id": "FY-2-03-01", "typ": "teori", "titel": "Varför stannar bollen?", "mal": ["FY-2-03.1"], "status": "utkast" },
+            { "id": "FY-2-03-02", "typ": "laboration", "titel": "Dra skon över golvet", "mal": ["FY-2-03.1","FY-2-03.3"], "status": "utkast" },
+            { "id": "FY-2-03-03", "typ": "ovning", "titel": "Strävt eller halt?", "mal": ["FY-2-03.1"], "status": "utkast" },
+            { "id": "FY-2-03-04", "typ": "teori", "titel": "Bra friktion, besvärlig friktion", "mal": ["FY-2-03.2"], "status": "utkast" },
+            { "id": "FY-2-03-05", "typ": "ovning", "titel": "Mer eller mindre friktion?", "mal": ["FY-2-03.2"], "status": "utkast" },
+            { "id": "FY-2-03-06", "typ": "teori", "titel": "Ett rättvist test", "mal": ["FY-2-03.3"], "status": "utkast" },
+            { "id": "FY-2-03-07", "typ": "laboration", "titel": "Bilbanan: vilket underlag bromsar mest?", "mal": ["FY-2-03.3"], "status": "utkast" },
+            { "id": "FY-2-03-08", "typ": "sammanfattning", "titel": "Sammanfattning: friktion", "mal": ["FY-2-03.1","FY-2-03.2","FY-2-03.3"], "status": "utkast" },
+            { "id": "FY-2-03-09", "typ": "diagnos", "titel": "Diagnos: friktion", "mal": ["FY-2-03.1","FY-2-03.2","FY-2-03.3"], "status": "utkast" },
+            { "id": "FY-2-03-10", "typ": "repetition", "titel": "En gång till: friktion", "mal": ["FY-2-03.1","FY-2-03.2","FY-2-03.3"], "status": "utkast" },
+            { "id": "FY-2-03-11", "typ": "utmaning", "titel": "Utmaning: pulkabacken", "mal": ["FY-2-03.1","FY-2-03.2","FY-2-03.3"], "status": "utkast" }
           ] }
       ] },
     { "ak": "3",
