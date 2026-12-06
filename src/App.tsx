@@ -36,6 +36,9 @@ const ClassJoin = lazy(() => import("./pages/ClassJoin"));
 const Bladverket = lazy(() => import("./pages/Bladverket"));
 const BladverketSheet = lazy(() => import("./pages/BladverketSheet"));
 const WhatToKnow = lazy(() => import("./pages/WhatToKnow"));
+const Stigen = lazy(() => import("./pages/Stigen"));
+const StigenSheet = lazy(() => import("./pages/StigenSheet"));
+const StigenBooklet = lazy(() => import("./pages/StigenBooklet"));
 
 
 const queryClient = new QueryClient({
@@ -84,6 +87,13 @@ const App = () => (
             <Route path="/vad-ska-man-kunna" element={<WhatToKnow />} />
             <Route path="/vad-ska-man-kunna/:subject" element={<WhatToKnow />} />
             <Route path="/vad-ska-man-kunna/:subject/:grade" element={<WhatToKnow />} />
+            <Route path="/stigen" element={<Stigen />} />
+            <Route path="/stigen/tackning" element={<Stigen />} />
+            <Route path="/stigen/blad/:id" element={<StigenSheet />} />
+            <Route path="/stigen/enhet/:id" element={<Stigen />} />
+            <Route path="/stigen/enhet/:id/hafte" element={<StigenBooklet />} />
+            <Route path="/stigen/:subject" element={<Stigen />} />
+            <Route path="/stigen/:subject/:grade" element={<Stigen />} />
             <Route path="/stenciler" element={<Navigate to="/bladverket" replace />} />
             <Route path="/stenciler/*" element={<Navigate to="/bladverket" replace />} />
 

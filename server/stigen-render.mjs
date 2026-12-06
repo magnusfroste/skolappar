@@ -34,7 +34,9 @@ function markdown(md, { math = false } = {}) {
 }
 
 const tag = (text, soft = false) => `<span class="st-stage-tag${soft ? ' st-tag-soft' : ''}">${esc(text)}</span>`;
-const lines = (n) => `<div class="sg-lines" data-n="${n}">${'<span></span>'.repeat(n)}</div>`;
+// lines to write on: `n` of them, and a few spare ones that only show when the page has room left for the part
+const SPARE_LINES = 4;
+const lines = (n) => `<div class="sg-lines" data-n="${n}" style="--n:${n}"><div class="sg-lines-in">${'<span></span>'.repeat(n + SPARE_LINES)}</div></div>`;
 const answerLine = (w = 34) => `<div class="st-word-answer">Svar: <span class="st-answer"><span class="st-line" style="width:${w}mm"></span></span></div>`;
 const example = (svar) => { const m = /^\(exempel\)\s*/i.exec(svar); return m ? `<em>Till exempel:</em> ${svar.slice(m[0].length)}` : svar; };
 
@@ -123,8 +125,10 @@ export function renderSheet(sheet, ctx) {
         }
         figures.push({ n: fig, caption: title });
         const [, , w, h] = safe.viewBox.split(' ').map(Number);
-        // drawn at about the size it was written for: a viewBox unit is a pixel and a quarter (one and a half for the youngest)
-        push('figur', `<figure class="sg-figur"><div class="sg-svg" style="width:min(100%, ${Math.round(w * (young ? 1.5 : 1.25))}px); aspect-ratio:${w} / ${h}">${safe.svg}</div>${caption}</figure>`);
+        // drawn at the size it was written for – a viewBox unit is a CSS pixel (a fifth more for the youngest) – but
+        // never taller than about a quarter of the page
+        const width = Math.round(Math.min(w * (young ? 1.2 : 1), (FIGURE_MAX_HEIGHT * w) / h));
+        push('figur', `<figure class="sg-figur"><div class="sg-svg" style="width:min(100%, ${width}px); aspect-ratio:${w} / ${h}">${safe.svg}</div>${caption}</figure>`, { figure: { width, ratio: Math.round((w / h) * 100) / 100 } });
         break;
       }
       case 'uppgifter': {
@@ -203,7 +207,36 @@ export function renderSheet(sheet, ctx) {
         push(part.name, `<section class="sg-box"><h3>${inline(title || part.name)}</h3><div class="sg-md">${markdown(body, { math })}</div></section>`);
     }
   }
-  return { parts, facit, figures, unknown, removed, generators, tasks: taskCount };
+  return { parts: beside(parts), facit, figures, unknown, removed, generators, tasks: taskCount };
+}
+
+const FIGURE_MAX_HEIGHT = 280;   // px: 74 mm
+const BESIDE_MAX_WIDTH = 420;    // px: a figure this narrow (and not a wide strip) leaves room for text next to it
+const BESIDE_MAX_RATIO = 1.8;
+
+/**
+ * A narrow figure shares its lines with the text it belongs to, as in a book: the fact box and the word list
+ * that follow it, or else the paragraphs just before it. The figure stands to the right. One part, so it
+ * stays on one page.
+ */
+function beside(parts) {
+  const out = [];
+  for (let i = 0; i < parts.length; i++) {
+    const p = parts[i];
+    if (!(p.kind === 'html' && p.block === 'figur' && p.figure && p.figure.width <= BESIDE_MAX_WIDTH && p.figure.ratio <= BESIDE_MAX_RATIO)) { out.push(p); continue; }
+    let text = [];
+    let j = i + 1;
+    while (j < parts.length && text.length < 3 && parts[j].kind === 'html' && ['fakta', 'begrepp'].includes(parts[j].block)) text.push(parts[j++]);
+    if (text.length) i = j - 1;
+    else {
+      // the paragraphs before it (not a task, not a box, and not more than two)
+      while (out.length && text.length < 2 && out.at(-1).kind === 'html' && out.at(-1).block === 'prose' && !out.at(-1).figure) text.unshift(out.pop());
+    }
+    if (!text.length) { out.push(p); continue; }
+    out.push({ kind: 'html', block: 'figur', figure: p.figure, with: text.map((t) => t.block),
+      html: `<div class="sg-beside" style="grid-template-columns:minmax(0, 1fr) min(46%, ${p.figure.width}px)"><div class="sg-beside-text">${text.map((t) => t.html).join('')}</div>${p.html}</div>` });
+  }
+  return out;
 }
 
 /** The pupil's text of a sheet without markup (for search engines and descriptions). */

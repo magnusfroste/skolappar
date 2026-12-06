@@ -208,7 +208,7 @@ describe('Stigen: a plan and its sheets from files (a small tree of its own)', (
     assert.match(all, /<span class="st-num">1<\/span><div class="sg-task-body"><p>Hur många fjärdedelar är en hel\?<\/p><div class="st-word-answer">/);
     assert.equal((html[9].match(/sg-ring/g) || []).length, 3);
     assert.match(html[10], /en halv är <span class="sg-blank"><\/span> fjärdedelar\.<\/p><\/div>/);
-    assert.match(html[11], /Skriv så att en kompis förstår\.<\/p><div class="sg-lines" data-n="3">/);
+    assert.match(html[11], /Skriv så att en kompis förstår\.<\/p><div class="sg-lines" data-n="3" style="--n:3">/);
     assert.match(html[12], /<div class="sg-draw"><\/div>/);
     assert.match(all, /<span class="st-claim-who">Nora<\/span><p class="st-claim-says">/);
     assert.match(all, /Jag tycker att/);

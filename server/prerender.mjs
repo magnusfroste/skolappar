@@ -71,7 +71,8 @@ export function pageFor(path, { store, siteUrl, laroplan, stigen }) {
       status: 200, canonical: canonical('/'), title: fullTitle(),
       description: 'Bygg appar med barnen – dela och inspireras. Med en AI-agent som hjälpreda. Gratis pedagogiska appar efter svensk läroplan, utan inloggning och utan reklam.',
       body: `<h1>Bygg appar med barnen – dela och inspireras</h1><p>Barnet har idén, ni bygger den med en AI-agent som hjälpreda. Sen hamnar den här, gratis för alla barn att spela. Efter svensk läroplan.</p>` +
-        `<h2>Appar</h2>${appList(apps, siteUrl, 30)}<p><a href="/apps">Alla appar</a> · <a href="/bygg">Så bygger du</a> · <a href="/resurser">Resurser</a></p>`,
+        `<h2>Appar</h2>${appList(apps, siteUrl, 30)}<p><a href="/apps">Alla appar</a> · <a href="/bygg">Så bygger du</a> · <a href="/resurser">Resurser</a></p>` +
+        `<p>För lärare: <a href="/klass">Klassläget</a> · <a href="/bladverket">Bladverket – arbetsblad med facit</a> · <a href="${STIGEN_BASE}">Stigen – studieplan F–9 med blad att skriva ut</a></p>`,
     };
   }
 
@@ -207,7 +208,8 @@ export function pageFor(path, { store, siteUrl, laroplan, stigen }) {
   if (p === '/bladverket') {
     return { status: 200, canonical: canonical(p), title: fullTitle(`${BLADVERKET_TITLE} – ${BLADVERKET_SUBTITLE}`), description: BLADVERKET_DESCRIPTION,
       body: `<h1>${esc(BLADVERKET_TITLE)} – ${esc(BLADVERKET_SUBTITLE)}</h1><p>${esc(BLADVERKET_DESCRIPTION)}</p>` +
-        `<ul>${SHEET_TEMPLATES.map((t) => `<li><a href="/bladverket/${t.id}">${esc(t.title)}</a> – ${esc(t.subtitle)}, ${esc(gradeSpan(t))}</li>`).join('')}</ul>` };
+        `<ul>${SHEET_TEMPLATES.map((t) => `<li><a href="/bladverket/${t.id}">${esc(t.title)}</a> – ${esc(t.subtitle)}, ${esc(gradeSpan(t))}</li>`).join('')}</ul>` +
+        `<p><a href="${STIGEN_BASE}">Stigen – studieplan från förskoleklass till åk 9 med blad att skriva ut</a></p>` };
   }
   const sheet = /^\/bladverket\/([a-z-]+)$/.exec(p);
   if (sheet) {

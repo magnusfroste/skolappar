@@ -1,0 +1,208 @@
+/* Stigen: a sheet of the study plan on A4. The page, its header, the lines to write on and the print rules
+   are Bladverket's (../bladverket/sheet.css, classes st-); this file adds what a sheet with running text
+   needs (classes sg-): prose, fact boxes, figures, written tasks, a lab protocol – and pages that follow
+   each other. Black and white is the default; the type grows with the age band. */
+
+article.st-sheet.sg-sheet {
+  --main: #1e5a8c;
+  --soft: #e3eef8;
+  --mid: #b9d3ea;
+  --accent: #d9822b;
+  --sg-base: 12pt;
+  --sg-fit: 1;
+  font-size: calc(var(--sg-base) * var(--sg-fit));
+  line-height: 1.38;
+  padding: 9mm 14mm 7mm;
+  --sg-gap: calc(2.6mm * var(--sg-fit));
+  --sg-line: 8.6mm;
+  --sg-rule: var(--line);
+  gap: var(--sg-gap);
+}
+article.st-sheet.sg-sheet[data-band="f-1"] { --sg-base: 16pt; --sg-line: 12mm; line-height: 1.34; }
+article.st-sheet.sg-sheet[data-band="2-3"] { --sg-base: 14pt; --sg-line: 10.5mm; line-height: 1.36; }
+article.st-sheet.sg-sheet[data-band="4-6"] { --sg-base: 12pt; }
+article.st-sheet.sg-sheet[data-band="7-9"] { --sg-base: 11pt; --sg-line: 8mm; }
+article.st-sheet.sg-sheet[data-ink="bw"] { --sg-rule: #777; }
+/* a step smaller when the sheet would not fit the pages it says it has (set after measuring) */
+article.st-sheet.sg-sheet[data-fit="1"] { --sg-fit: 0.95; }
+article.st-sheet.sg-sheet[data-fit="2"] { --sg-fit: 0.9; }
+article.st-sheet.sg-sheet[data-fit="3"] { --sg-fit: 0.85; }
+:where(.sg-sheet) :where(h4, ul, dl, dd, blockquote) { margin: 0; padding: 0; }
+.sg-sheet a { color: inherit; text-decoration: underline; text-underline-offset: 0.15em; }
+
+/* measured off-screen at true size, then laid out page by page */
+.sg-paper { position: relative; }
+.sg-measure { position: absolute; left: -10000px; top: 0; width: 210mm; height: 0; overflow: hidden; visibility: hidden; pointer-events: none; }
+.sg-measure .sg-flow { height: auto; overflow: visible; }
+.sg-measure .sg-flow .sg-body { flex: none; }
+.sg-pages { display: flex; flex-direction: column; gap: 1.25rem; }
+
+/* ---------- header, name line, footer ---------- */
+.sg-sheet .st-head { padding: 2mm 4mm 2.2mm 5mm; }
+.sg-sheet .st-title { font-size: 21pt; line-height: 1.05; margin: 0.2mm 0 0.6mm; text-wrap: balance; }
+.sg-sheet .st-goal { font-size: 11.5pt; align-items: flex-start; line-height: 1.25; }
+.sg-sheet[data-band="f-1"] .st-goal, .sg-sheet[data-band="2-3"] .st-goal { font-size: 13pt; }
+.sg-sheet .st-goal-box { margin-top: 0.3mm; width: 4.6mm; height: 4.6mm; }
+.sg-goals { display: flex; flex-direction: column; gap: 1mm; }
+.sg-head-side { flex: none; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1mm; min-width: 24mm; padding-left: 3mm; border-left: 0.3mm solid var(--line); font-size: 8.5pt; font-weight: 800; color: var(--muted); text-align: center; line-height: 1.2; }
+.sg-type-icon { width: 11mm; height: 11mm; border-radius: 50%; border: 0.45mm solid var(--main); display: flex; align-items: center; justify-content: center; color: var(--main); background: #fff; }
+.sg-type-icon svg { width: 6mm; height: 6mm; }
+.sg-head-side b { color: var(--ink); font-weight: 900; }
+.sg-next-head { display: flex; align-items: flex-end; gap: 3mm; font-size: 9pt; font-weight: 800; color: var(--muted); border-bottom: 0.3mm solid var(--line); padding-bottom: 1.4mm; }
+.sg-next-head b { color: var(--main); font-weight: 900; letter-spacing: 0.04em; text-transform: uppercase; }
+.sg-next-head .st-line { margin-bottom: 0.6mm; }
+.sg-foot { margin-top: auto; display: flex; align-items: baseline; justify-content: space-between; gap: 4mm; font-size: 7.5pt; font-weight: 700; color: var(--muted); border-top: 0.25mm solid var(--line); padding-top: 1.2mm; line-height: 1.25; }
+.sg-foot span:last-child { text-align: right; flex: none; }
+.sg-foot .sg-foot-draft { color: var(--ink); font-weight: 900; }
+
+/* ---------- the body: parts under each other ---------- */
+.sg-body { flex: 1 1 auto; min-height: 0; display: flex; flex-direction: column; gap: var(--sg-gap); }
+.sg-part[data-tight] { margin-top: calc(-1 * var(--sg-gap)); }
+.sg-part { min-width: 0; display: flex; flex-direction: column; }
+.sg-part > * { min-width: 0; }
+.sg-part[data-grow] > :last-child { flex: 1 1 auto; }
+
+.sg-prose h2 { font-size: 1.32em; line-height: 1.15; font-weight: 900; color: var(--main); margin-bottom: 1.2mm; }
+.sg-prose h3 { font-size: 1.12em; line-height: 1.2; font-weight: 900; margin-bottom: 0.8mm; }
+.sg-prose h4 { font-size: 1em; font-weight: 900; }
+.sg-prose p + p, .sg-md p + p, .sg-prose p + ul, .sg-prose p + ol, .sg-md p + ul, .sg-md p + ol, .sg-md ul + p, .sg-md ol + p { margin-top: 1.4mm; }
+.sg-prose ul, .sg-md ul, .sg-diskutera ul { list-style: disc; padding-left: 5.5mm; }
+.sg-prose ol, .sg-md ol { list-style: decimal; padding-left: 6.5mm; }
+.sg-prose li + li, .sg-md li + li, .sg-diskutera li + li { margin-top: 0.7mm; }
+.sg-prose li:has(> .sg-check), .sg-md li:has(> .sg-check) { list-style: none; margin-left: -5.5mm; }
+.sg-prose strong, .sg-md strong { font-weight: 900; }
+.sg-prose table, .sg-md table { border-collapse: collapse; font-size: 0.95em; }
+.sg-prose th, .sg-prose td, .sg-md th, .sg-md td { border: 0.3mm solid var(--line); padding: 0.8mm 2.6mm; text-align: left; }
+.sg-prose blockquote, .sg-md blockquote { border-left: 1mm solid var(--line); padding-left: 3mm; }
+.sg-check { display: inline-block; flex: none; width: 4.2mm; height: 4.2mm; border: 0.4mm solid var(--main); border-radius: 1mm; background: #fff; vertical-align: -0.7mm; margin-right: 2mm; }
+.sg-blank { display: inline-block; width: 26mm; height: 1em; border-bottom: 0.35mm solid var(--ink); margin: 0 1mm; vertical-align: baseline; }
+
+.sg-box { border: 0.4mm solid var(--line); border-radius: 4mm; padding: 2.2mm 4mm 2.6mm; background: var(--tint); }
+.sg-sheet[data-ink="bw"] .sg-box { border-color: #555; }
+.sg-box h3, .sg-begrepp h3, .sg-lab h3 { display: flex; align-items: center; gap: 2mm; font-size: 0.82em; font-weight: 900; letter-spacing: 0.06em; text-transform: uppercase; color: var(--main); margin-bottom: 1mm; line-height: 1.25; }
+.sg-box h3 > span:not(.st-stage-tag), .sg-lab h3 > span:not(.st-stage-tag) { text-transform: none; letter-spacing: 0; font-size: 1.2em; color: var(--ink); }
+.sg-fakta { border-width: 0.4mm 0.4mm 0.4mm 1.6mm; border-color: var(--main); border-radius: 1mm 4mm 4mm 1mm; }
+.sg-sheet[data-ink="bw"] .sg-fakta { border-color: #222; }
+.sg-exempel { padding: 2.2mm 4mm 2.6mm; }
+.sg-exempel .sg-md { font-size: 0.96em; }
+.sg-diskutera { border-style: dashed; }
+.sg-begrepp dl { display: grid; grid-template-columns: max-content 1fr; gap: 0.8mm 4mm; border-top: 0.3mm solid var(--line); padding-top: 1.2mm; }
+.sg-begrepp dl > div { display: contents; }
+.sg-begrepp dt { font-weight: 900; }
+
+.sg-figur { display: flex; flex-direction: column; align-items: center; gap: 1.2mm; }
+.sg-beside { display: grid; column-gap: 5mm; align-items: center; }
+.sg-beside-text { min-width: 0; display: flex; flex-direction: column; gap: var(--sg-gap); }
+.sg-beside .sg-svg { width: 100% !important; }
+.sg-svg { max-width: 100%; zoom: var(--sg-fit); }
+.sg-svg svg { display: block; width: 100%; height: 100%; overflow: visible; }
+.sg-figur figcaption { font-size: 0.85em; font-weight: 700; color: var(--muted); text-align: center; }
+.sg-rita-box { width: 100%; height: 46mm; border: 0.4mm dashed #777; border-radius: 3mm; display: flex; align-items: center; justify-content: center; padding: 4mm 10mm; }
+.sg-screen { font-size: 9.5pt; line-height: 1.35; color: var(--muted); text-align: center; }
+
+/* ---------- tasks ---------- */
+.sg-tasks-head { display: flex; align-items: center; gap: 2mm; margin-bottom: 1.8mm; line-height: 1.2; }
+.sg-task { display: flex; align-items: stretch; gap: 2.6mm; }
+.sg-task > .st-num { margin-top: 0.2mm; }
+.sg-task-body { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 1.4mm; }
+.sg-task-body > p { font-weight: 600; }
+.sg-task-short .sg-task-body { flex-direction: row; flex-wrap: wrap; align-items: flex-end; column-gap: 5mm; }
+.sg-task-short .sg-task-body > p { flex: 1 1 60%; }
+.sg-sheet .st-word-answer { margin-left: auto; }
+/* lines to write on: as many as the task asks for (--n); spare ones wait above them and show when the part
+   gets more room on its page, so more room means more lines, not wider ones */
+.sg-lines { position: relative; flex: 1 0 calc(var(--n, 1) * var(--sg-line)); min-height: calc(var(--n, 1) * var(--sg-line)); overflow: hidden; }
+/* out of the flow: a printer's layout must never count the spare lines into the height of their part */
+.sg-lines-in { position: absolute; left: 0; right: 0; bottom: 0; display: flex; flex-direction: column; }
+.sg-lines-in > span { flex: none; height: var(--sg-line); border-bottom: 0.3mm solid var(--sg-rule); }
+.sg-draw { flex: 1 1 auto; min-height: 40mm; border: 0.35mm solid var(--line); border-radius: 2.5mm; background: #fff; }
+.sg-draw-small { min-height: 24mm; flex: none; margin-bottom: 1mm; }
+.sg-sheet[data-ink="bw"] .sg-draw { border-color: #777; }
+.sg-val { list-style: none; display: flex; flex-wrap: wrap; gap: 1.6mm 8mm; }
+.sg-val li { display: flex; align-items: center; gap: 1.8mm; font-weight: 700; }
+.sg-ring { flex: none; width: 4.8mm; height: 4.8mm; border-radius: 50%; border: 0.4mm solid var(--main); background: #fff; }
+
+.sg-who { display: flex; flex-direction: column; }
+.sg-who h3 { display: flex; align-items: center; gap: 2mm; font-size: 1em; font-weight: 900; margin-bottom: 1.6mm; line-height: 1.2; }
+.sg-who .st-claim-says { font-size: 1em; }
+.sg-who .st-who-ask { font-size: 0.92em; }
+
+.sg-lab { border: 0.45mm solid var(--main); border-radius: 4mm; padding: 2.4mm 4mm 3mm; }
+.sg-lab h4, .sg-protocol h4 { font-size: 0.8em; font-weight: 900; letter-spacing: 0.06em; text-transform: uppercase; color: var(--main); margin-bottom: 0.8mm; }
+.sg-lab-note { font-size: 0.95em; margin-bottom: 1mm; }
+.sg-lab-grid { display: grid; grid-template-columns: 1fr 1.7fr; gap: 6mm; margin-top: 1mm; }
+.sg-lab-grid > :only-child { grid-column: 1 / -1; }
+.sg-lab-material ul { list-style: none; display: flex; flex-direction: column; gap: 0.8mm; }
+.sg-lab-material li { display: flex; align-items: flex-start; }
+.sg-lab-material .sg-check { margin-top: 0.35em; }
+.sg-lab-steps ol { counter-reset: sgstep; display: flex; flex-direction: column; gap: 1mm; }
+.sg-lab-steps li { counter-increment: sgstep; position: relative; padding-left: 7mm; }
+.sg-lab-steps li::before { content: counter(sgstep); position: absolute; left: 0; top: 0.15em; width: 5mm; height: 5mm; border-radius: 50%; border: 0.3mm solid var(--main); color: var(--main); background: #fff; font-size: 8.5pt; font-weight: 900; line-height: 4.5mm; text-align: center; }
+.sg-protocol { border: 0.45mm solid var(--main); border-radius: 4mm; padding: 2.4mm 4mm 3.4mm; display: flex; flex-direction: column; gap: 1.6mm; }
+.sg-protocol-row { flex: 1 1 auto; display: flex; flex-direction: column; }
+.sg-protocol-row > p { font-weight: 700; }
+
+.sg-nasta ul { list-style: none; display: flex; flex-direction: column; gap: 1.4mm; }
+.sg-nasta li { display: flex; align-items: center; gap: 1.5mm; }
+.sg-arrow { margin: 0 1mm; font-weight: 900; }
+
+/* Bladverket's generated tasks inside a Stigen sheet */
+.sg-gen { display: flex; flex-direction: column; gap: 2.2mm; }
+.sg-gen .st-block { flex: 1 1 auto; }
+.sg-gen .st-block h3 { font-size: 1em; }
+.sg-gen .st-grid { row-gap: 3.6mm; }
+.sg-gen-missing { border: 0.4mm dashed #777; border-radius: 3mm; padding: 3mm 4mm; font-size: 10pt; color: var(--muted); }
+
+/* ---------- the answer page ---------- */
+article.st-sheet.sg-sheet.sg-facit { --sg-base: 10.5pt; --sg-gap: calc(3.4mm * var(--sg-fit)); line-height: 1.38; }
+.sg-facit .st-title { font-size: 20pt; }
+.sg-facit .st-facit-head { padding-bottom: 2.4mm; }
+.sg-facit .st-facit-head > .sg-head-side { flex: none; }
+.sg-sheet .st-kicker > span { white-space: nowrap; }
+.sg-key h3, .sg-facit .st-facit-block h3 { display: flex; align-items: center; gap: 2mm; font-size: 1em; font-weight: 900; margin-bottom: 1.4mm; line-height: 1.2; }
+.sg-key-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(78mm, 1fr)); gap: 1.4mm 6mm; }
+.sg-key-list li { display: flex; align-items: flex-start; gap: 2mm; }
+.sg-key-list .st-num { width: 5.4mm; height: 5.4mm; font-size: 8.5pt; }
+.sg-key-list li > span:last-child { padding-top: 0.2mm; }
+.sg-facit .st-teacher p { font-size: 1em; }
+.sg-facit .st-typical { font-size: 0.96em; }
+.sg-gen-key ol { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.2mm 4mm; }
+.sg-gen-key li { display: flex; align-items: center; gap: 1.6mm; }
+.sg-gen-key .st-facit-figs { margin-top: 1mm; }
+.sg-gen-key + .sg-gen-key { margin-top: 2.6mm; }
+.sg-letter { flex: none; min-width: 5mm; font-weight: 900; color: var(--main); }
+.sg-source { border-top: 0.3mm solid var(--line); padding-top: 2.2mm; font-size: 8.5pt; line-height: 1.4; display: flex; flex-direction: column; gap: 1mm; }
+.sg-source blockquote { border-left: 0.8mm solid var(--line); padding-left: 2.4mm; }
+.sg-source ul { list-style: none; }
+
+/* ---------- a booklet's cover ---------- */
+article.st-sheet.sg-sheet.sg-cover { padding: 16mm 16mm 8mm; gap: 6mm; }
+.sg-cover .st-kicker { font-size: 10pt; }
+.sg-cover-title { font-size: 34pt; line-height: 1.04; font-weight: 900; color: var(--main); letter-spacing: -0.01em; text-wrap: balance; }
+.sg-cover-names { display: flex; align-items: flex-end; gap: 3mm; font-size: 12pt; font-weight: 700; color: var(--muted); }
+.sg-cover-names .st-line { margin-bottom: 0.8mm; }
+.sg-cover h2 { font-size: 11pt; font-weight: 900; letter-spacing: 0.06em; text-transform: uppercase; color: var(--main); margin-bottom: 2mm; }
+.sg-cover-goals { border: 0.5mm solid var(--main); border-radius: 5mm; padding: 4mm 6mm 5mm; }
+.sg-cover-goals ul { list-style: none; display: flex; flex-direction: column; gap: 2.6mm; }
+.sg-cover-goals li { display: flex; align-items: flex-start; gap: 3mm; font-size: 13pt; font-weight: 700; line-height: 1.3; }
+.sg-cover-goals .sg-check { width: 6mm; height: 6mm; border-radius: 1.4mm; margin: 0.2mm 0 0; }
+.sg-cover-goals p { font-size: 9.5pt; color: var(--muted); margin-top: 3mm; }
+.sg-cover-list { display: flex; flex-direction: column; font-size: 11pt; }
+.sg-cover-list li { display: flex; align-items: baseline; gap: 2.5mm; padding: 1.1mm 0; border-bottom: 0.25mm dotted #888; }
+.sg-cover-list li > span:nth-child(2) { flex: 1; font-weight: 700; }
+.sg-cover-list .sg-cover-type { flex: none; width: 30mm; font-size: 9pt; font-weight: 800; letter-spacing: 0.04em; text-transform: uppercase; color: var(--muted); }
+.sg-cover-list .sg-cover-page { flex: none; font-weight: 900; font-variant-numeric: tabular-nums; }
+.sg-cover-list .sg-cover-planned { color: var(--muted); font-weight: 600; font-style: italic; }
+.sg-cover-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 6mm; font-size: 10.5pt; }
+.sg-cover-cols ul { list-style: disc; padding-left: 5mm; display: flex; flex-direction: column; gap: 1mm; }
+
+.sg-teacher-list { list-style: none; display: flex; flex-direction: column; gap: 1mm; }
+.sg-teacher-dots { list-style: disc; padding-left: 5mm; }
+.sg-facit .sg-cover-list { font-size: 1em; }
+.sg-facit .sg-cover-list .sg-cover-type { width: 44mm; }
+
+@media print {
+  .sg-measure { display: none; }
+  .sg-screen { display: none; }
+  .bv-print .sg-pages, .bv-print .sg-paper, .bv-print .sg-cols, .bv-print .sg-col:not(.st-print-skip) { display: block !important; padding: 0 !important; margin: 0 !important; gap: 0 !important; }
+}

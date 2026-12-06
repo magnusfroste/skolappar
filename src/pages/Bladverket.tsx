@@ -172,6 +172,10 @@ export default function Bladverket() {
               </div>
             ))}
           </div>
+          <p className="mt-6 text-sm text-muted-foreground">
+            Fler ämnen, teori och hela arbetsområden?{' '}
+            <Link to="/stigen" className="font-semibold text-primary underline underline-offset-4">Stigen – studieplan från förskoleklass till åk 9 med blad att skriva ut</Link>
+          </p>
         </section>
       </main>
 

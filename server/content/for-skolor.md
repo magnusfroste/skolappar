@@ -75,10 +75,11 @@ En automatisk kontroll läser varje app när den skickas in. Den letar bland ann
 - Varje app har en egen sida med en QR-kod. Eleverna öppnar appen direkt, utan konto.
 - [Vad ska man kunna?](/vad-ska-man-kunna) – läroplanen per ämne och årskurs, citerad ordagrant med källa: centralt innehåll, vad som bedöms och frågor inför utvecklingssamtalet. Går att dela med föräldrar.
 - [Bladverket](/bladverket) – arbetsblad i matte för åk 1–6, rakt ur läroplanen: skriv vad klassen ska träna och välj bland tre blad, med facit på egen sida. Svartvitt eller färg. Inget sparas.
+- [Stigen](/stigen) – en studieplan från förskoleklass till åk 9, ämne för ämne: arbetsområden med mål och milstolpar, och blad att skriva ut med teori, övningar och facit. Den byggs ut efter hand; blad märkta Utkast är inte granskade av en lärare än, och [sidan om hur långt vi har kommit](/stigen/tackning) visar siffrorna. Ingen inloggning, och inget sparas om eleverna – målen bockas av på papperet.
 - [Klassläget](/klass) – ge klassen en eller flera appar med en kod och följ live hur det går. Du ser bara klassens summor, aldrig vem som gjort vad, och allt raderas ett dygn efter lektionen.
 
 ## Kontakt
 
 Frågor från skolor, IT eller dataskyddsombud: [info@skolappar.org](mailto:info@skolappar.org).
 
-Senast uppdaterad 2026-12-05.
+Senast uppdaterad 2026-12-06.
