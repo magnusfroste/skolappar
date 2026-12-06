@@ -417,20 +417,20 @@
       "Det största myntet är alltid värt mest."
      ],
      "blad": [
-      { "id": "SH-2-03-01", "typ": "teori", "titel": "Varför finns pengar?", "mal": ["SH-2-03.1"], "status": "planerad" },
-      { "id": "SH-2-03-02", "typ": "teori", "titel": "Mynt och sedlar", "mal": ["SH-2-03.1"], "status": "planerad" },
-      { "id": "SH-2-03-03", "typ": "ovning", "titel": "Räkna mynt och sedlar", "mal": ["SH-2-03.1"], "status": "planerad" },
-      { "id": "SH-2-03-04", "typ": "teori", "titel": "Betala på olika sätt", "mal": ["SH-2-03.2"], "status": "planerad" },
-      { "id": "SH-2-03-05", "typ": "ovning", "titel": "Kontanter, kort eller mobil?", "mal": ["SH-2-03.2"], "status": "planerad" },
-      { "id": "SH-2-03-06", "typ": "teori", "titel": "Vad kostar det?", "mal": ["SH-2-03.3"], "status": "planerad" },
-      { "id": "SH-2-03-07", "typ": "ovning", "titel": "Billigast och dyrast", "mal": ["SH-2-03.3"], "status": "planerad" },
-      { "id": "SH-2-03-08", "typ": "laboration", "titel": "Klassens affär", "mal": ["SH-2-03.3"], "status": "planerad" },
-      { "id": "SH-2-03-09", "typ": "teori", "titel": "Spara till något", "mal": ["SH-2-03.4"], "status": "planerad" },
-      { "id": "SH-2-03-10", "typ": "ovning", "titel": "Sparplanen", "mal": ["SH-2-03.4"], "status": "planerad" },
-      { "id": "SH-2-03-11", "typ": "sammanfattning", "titel": "Sammanfattning: Pengar", "mal": ["SH-2-03.1", "SH-2-03.2", "SH-2-03.3", "SH-2-03.4"], "status": "planerad" },
-      { "id": "SH-2-03-12", "typ": "diagnos", "titel": "Diagnos: Pengar", "mal": ["SH-2-03.1", "SH-2-03.2", "SH-2-03.3", "SH-2-03.4"], "status": "planerad" },
-      { "id": "SH-2-03-13", "typ": "repetition", "titel": "En gång till: pengar", "mal": ["SH-2-03.1", "SH-2-03.2", "SH-2-03.3", "SH-2-03.4"], "status": "planerad" },
-      { "id": "SH-2-03-14", "typ": "utmaning", "titel": "Utmaning: Loppisen", "mal": ["SH-2-03.1", "SH-2-03.2", "SH-2-03.3", "SH-2-03.4"], "status": "planerad" }
+      { "id": "SH-2-03-01", "typ": "teori", "titel": "Varför finns pengar?", "mal": ["SH-2-03.1"], "status": "utkast" },
+      { "id": "SH-2-03-02", "typ": "teori", "titel": "Mynt och sedlar", "mal": ["SH-2-03.1"], "status": "utkast" },
+      { "id": "SH-2-03-03", "typ": "ovning", "titel": "Räkna mynt och sedlar", "mal": ["SH-2-03.1"], "status": "utkast" },
+      { "id": "SH-2-03-04", "typ": "teori", "titel": "Betala på olika sätt", "mal": ["SH-2-03.2"], "status": "utkast" },
+      { "id": "SH-2-03-05", "typ": "ovning", "titel": "Kontanter, kort eller mobil?", "mal": ["SH-2-03.2"], "status": "utkast" },
+      { "id": "SH-2-03-06", "typ": "teori", "titel": "Vad kostar det?", "mal": ["SH-2-03.3"], "status": "utkast" },
+      { "id": "SH-2-03-07", "typ": "ovning", "titel": "Billigast och dyrast", "mal": ["SH-2-03.3"], "status": "utkast" },
+      { "id": "SH-2-03-08", "typ": "laboration", "titel": "Klassens affär", "mal": ["SH-2-03.3"], "status": "utkast" },
+      { "id": "SH-2-03-09", "typ": "teori", "titel": "Spara till något", "mal": ["SH-2-03.4"], "status": "utkast" },
+      { "id": "SH-2-03-10", "typ": "ovning", "titel": "Sparplanen", "mal": ["SH-2-03.4"], "status": "utkast" },
+      { "id": "SH-2-03-11", "typ": "sammanfattning", "titel": "Sammanfattning: Pengar", "mal": ["SH-2-03.1", "SH-2-03.2", "SH-2-03.3", "SH-2-03.4"], "status": "utkast" },
+      { "id": "SH-2-03-12", "typ": "diagnos", "titel": "Diagnos: Pengar", "mal": ["SH-2-03.1", "SH-2-03.2", "SH-2-03.3", "SH-2-03.4"], "status": "utkast" },
+      { "id": "SH-2-03-13", "typ": "repetition", "titel": "En gång till: pengar", "mal": ["SH-2-03.1", "SH-2-03.2", "SH-2-03.3", "SH-2-03.4"], "status": "utkast" },
+      { "id": "SH-2-03-14", "typ": "utmaning", "titel": "Utmaning: Loppisen", "mal": ["SH-2-03.1", "SH-2-03.2", "SH-2-03.3", "SH-2-03.4"], "status": "utkast" }
      ]
     },
     {
