@@ -245,15 +245,15 @@
             "Det som forskare trodde förr var bara dumheter."
           ],
           "blad": [
-            { "id": "KE-3-03-01", "typ": "las", "titel": "Saltets långa resa", "mal": ["KE-3-03.1"], "status": "planerad" },
-            { "id": "KE-3-03-02", "typ": "las", "titel": "Fyra element – en gammal idé som fick ge sig", "mal": ["KE-3-03.1"], "status": "planerad" },
-            { "id": "KE-3-03-03", "typ": "teori", "titel": "Material kan gå runt, runt", "mal": ["KE-3-03.2"], "status": "planerad" },
-            { "id": "KE-3-03-04", "typ": "ovning", "titel": "Sortera efter egenskaper", "mal": ["KE-3-03.2"], "status": "planerad" },
-            { "id": "KE-3-03-05", "typ": "laboration", "titel": "Magneten på återvinningen", "mal": ["KE-3-03.2"], "status": "planerad" },
-            { "id": "KE-3-03-06", "typ": "sammanfattning", "titel": "Sammanfattning: material förr och nu", "mal": ["KE-3-03.1","KE-3-03.2"], "status": "planerad" },
-            { "id": "KE-3-03-07", "typ": "diagnos", "titel": "Diagnos: material förr och nu", "mal": ["KE-3-03.1","KE-3-03.2"], "status": "planerad" },
-            { "id": "KE-3-03-08", "typ": "repetition", "titel": "En gång till: material och återvinning", "mal": ["KE-3-03.1","KE-3-03.2"], "status": "planerad" },
-            { "id": "KE-3-03-09", "typ": "utmaning", "titel": "Utmaning: framtidens material", "mal": ["KE-3-03.1","KE-3-03.2"], "status": "planerad" }
+            { "id": "KE-3-03-01", "typ": "las", "titel": "Saltets långa resa", "mal": ["KE-3-03.1"], "status": "utkast" },
+            { "id": "KE-3-03-02", "typ": "las", "titel": "Fyra element – en gammal idé som fick ge sig", "mal": ["KE-3-03.1"], "status": "utkast" },
+            { "id": "KE-3-03-03", "typ": "teori", "titel": "Material kan gå runt, runt", "mal": ["KE-3-03.2"], "status": "utkast" },
+            { "id": "KE-3-03-04", "typ": "ovning", "titel": "Sortera efter egenskaper", "mal": ["KE-3-03.2"], "status": "utkast" },
+            { "id": "KE-3-03-05", "typ": "laboration", "titel": "Magneten på återvinningen", "mal": ["KE-3-03.2"], "status": "utkast" },
+            { "id": "KE-3-03-06", "typ": "sammanfattning", "titel": "Sammanfattning: material förr och nu", "mal": ["KE-3-03.1","KE-3-03.2"], "status": "utkast" },
+            { "id": "KE-3-03-07", "typ": "diagnos", "titel": "Diagnos: material förr och nu", "mal": ["KE-3-03.1","KE-3-03.2"], "status": "utkast" },
+            { "id": "KE-3-03-08", "typ": "repetition", "titel": "En gång till: material och återvinning", "mal": ["KE-3-03.1","KE-3-03.2"], "status": "utkast" },
+            { "id": "KE-3-03-09", "typ": "utmaning", "titel": "Utmaning: framtidens material", "mal": ["KE-3-03.1","KE-3-03.2"], "status": "utkast" }
           ] }
       ] }
   ]
