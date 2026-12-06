@@ -58,7 +58,7 @@
         "SVA-4-01.1",
         "SVA-4-01.2"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SVA-4-01-02",
@@ -67,7 +67,7 @@
        "mal": [
         "SVA-4-01.1"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SVA-4-01-03",
@@ -76,7 +76,7 @@
        "mal": [
         "SVA-4-01.1"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SVA-4-01-04",
@@ -85,7 +85,7 @@
        "mal": [
         "SVA-4-01.2"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SVA-4-01-05",
@@ -94,7 +94,7 @@
        "mal": [
         "SVA-4-01.2"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SVA-4-01-06",
@@ -103,7 +103,7 @@
        "mal": [
         "SVA-4-01.3"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SVA-4-01-07",
@@ -112,7 +112,7 @@
        "mal": [
         "SVA-4-01.3"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SVA-4-01-08",
@@ -121,7 +121,7 @@
        "mal": [
         "SVA-4-01.4"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SVA-4-01-09",
@@ -133,7 +133,7 @@
         "SVA-4-01.3",
         "SVA-4-01.4"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SVA-4-01-10",
@@ -145,7 +145,7 @@
         "SVA-4-01.3",
         "SVA-4-01.4"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SVA-4-01-11",
@@ -157,7 +157,7 @@
         "SVA-4-01.3",
         "SVA-4-01.4"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SVA-4-01-12",
@@ -169,7 +169,7 @@
         "SVA-4-01.3",
         "SVA-4-01.4"
        ],
-       "status": "planerad"
+       "status": "utkast"
       }
      ]
     },
