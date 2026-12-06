@@ -400,20 +400,20 @@
             "Den som argumenterar bäst har rätt."
           ],
           "blad": [
-            { "id": "RE-9-03-01", "typ": "teori", "titel": "Fyra modeller på en sida", "mal": ["RE-9-03.1"], "status": "planerad" },
-            { "id": "RE-9-03-02", "typ": "ovning", "titel": "Känn igen modellen", "mal": ["RE-9-03.1"], "status": "planerad" },
-            { "id": "RE-9-03-03", "typ": "teori", "titel": "Spårvagnen: när modellerna krockar", "mal": ["RE-9-03.2"], "status": "planerad" },
-            { "id": "RE-9-03-04", "typ": "ovning", "titel": "Styrkor och svagheter", "mal": ["RE-9-03.2"], "status": "planerad" },
-            { "id": "RE-9-03-05", "typ": "teori", "titel": "Rättvisa: lika, efter behov eller efter prestation?", "mal": ["RE-9-03.3"], "status": "planerad" },
-            { "id": "RE-9-03-06", "typ": "teori", "titel": "Frihet och ansvar", "mal": ["RE-9-03.3"], "status": "planerad" },
-            { "id": "RE-9-03-07", "typ": "teori", "titel": "Solidaritet: hur långt sträcker sig vårt ansvar?", "mal": ["RE-9-03.3"], "status": "planerad" },
-            { "id": "RE-9-03-08", "typ": "ovning", "titel": "Dilemmakort: de svåra frågorna", "mal": ["RE-9-03.3"], "status": "planerad" },
-            { "id": "RE-9-03-09", "typ": "teori", "titel": "Vad säger religionerna? Etik i fem traditioner", "mal": ["RE-9-03.3"], "status": "planerad" },
-            { "id": "RE-9-03-10", "typ": "skriv", "titel": "Etisk analys på E-, C- och A-nivå", "mal": ["RE-9-03.2", "RE-9-03.3"], "status": "planerad" },
-            { "id": "RE-9-03-11", "typ": "sammanfattning", "titel": "Sammanfattning: etiska modeller", "mal": ["RE-9-03.1", "RE-9-03.2", "RE-9-03.3"], "status": "planerad" },
-            { "id": "RE-9-03-12", "typ": "diagnos", "titel": "Diagnos: etiska modeller", "mal": ["RE-9-03.1", "RE-9-03.2", "RE-9-03.3"], "status": "planerad" },
-            { "id": "RE-9-03-13", "typ": "repetition", "titel": "En gång till: fyra modeller", "mal": ["RE-9-03.1", "RE-9-03.2", "RE-9-03.3"], "status": "planerad" },
-            { "id": "RE-9-03-14", "typ": "utmaning", "titel": "Den självkörande bilen", "mal": ["RE-9-03.1", "RE-9-03.2", "RE-9-03.3"], "status": "planerad" }
+            { "id": "RE-9-03-01", "typ": "teori", "titel": "Fyra modeller på en sida", "mal": ["RE-9-03.1"], "status": "utkast" },
+            { "id": "RE-9-03-02", "typ": "ovning", "titel": "Känn igen modellen", "mal": ["RE-9-03.1"], "status": "utkast" },
+            { "id": "RE-9-03-03", "typ": "teori", "titel": "Spårvagnen: när modellerna krockar", "mal": ["RE-9-03.2"], "status": "utkast" },
+            { "id": "RE-9-03-04", "typ": "ovning", "titel": "Styrkor och svagheter", "mal": ["RE-9-03.2"], "status": "utkast" },
+            { "id": "RE-9-03-05", "typ": "teori", "titel": "Rättvisa: lika, efter behov eller efter prestation?", "mal": ["RE-9-03.3"], "status": "utkast" },
+            { "id": "RE-9-03-06", "typ": "teori", "titel": "Frihet och ansvar", "mal": ["RE-9-03.3"], "status": "utkast" },
+            { "id": "RE-9-03-07", "typ": "teori", "titel": "Solidaritet: hur långt sträcker sig vårt ansvar?", "mal": ["RE-9-03.3"], "status": "utkast" },
+            { "id": "RE-9-03-08", "typ": "ovning", "titel": "Dilemmakort: de svåra frågorna", "mal": ["RE-9-03.3"], "status": "utkast" },
+            { "id": "RE-9-03-09", "typ": "teori", "titel": "Vad säger religionerna? Etik i fem traditioner", "mal": ["RE-9-03.3"], "status": "utkast" },
+            { "id": "RE-9-03-10", "typ": "skriv", "titel": "Etisk analys på E-, C- och A-nivå", "mal": ["RE-9-03.2", "RE-9-03.3"], "status": "utkast" },
+            { "id": "RE-9-03-11", "typ": "sammanfattning", "titel": "Sammanfattning: etiska modeller", "mal": ["RE-9-03.1", "RE-9-03.2", "RE-9-03.3"], "status": "utkast" },
+            { "id": "RE-9-03-12", "typ": "diagnos", "titel": "Diagnos: etiska modeller", "mal": ["RE-9-03.1", "RE-9-03.2", "RE-9-03.3"], "status": "utkast" },
+            { "id": "RE-9-03-13", "typ": "repetition", "titel": "En gång till: fyra modeller", "mal": ["RE-9-03.1", "RE-9-03.2", "RE-9-03.3"], "status": "utkast" },
+            { "id": "RE-9-03-14", "typ": "utmaning", "titel": "Den självkörande bilen", "mal": ["RE-9-03.1", "RE-9-03.2", "RE-9-03.3"], "status": "utkast" }
           ]
         },
         {
@@ -443,20 +443,20 @@
             "Att jämföra religioner är att rangordna dem."
           ],
           "blad": [
-            { "id": "RE-9-04-01", "typ": "teori", "titel": "Fem religioner – en jämförelse", "mal": ["RE-9-04.1"], "status": "planerad" },
-            { "id": "RE-9-04-02", "typ": "ovning", "titel": "Jämförelsetabellen", "mal": ["RE-9-04.1"], "status": "planerad" },
-            { "id": "RE-9-04-03", "typ": "teori", "titel": "Mångfalden inuti: levd religion", "mal": ["RE-9-04.2"], "status": "planerad" },
-            { "id": "RE-9-04-04", "typ": "ovning", "titel": "Tre troende, en religion", "mal": ["RE-9-04.2"], "status": "planerad" },
-            { "id": "RE-9-04-05", "typ": "teori", "titel": "Att tolka en urkund: bokstavligt, historiskt, symboliskt", "mal": ["RE-9-04.3"], "status": "planerad" },
-            { "id": "RE-9-04-06", "typ": "las", "titel": "Tolka texter ur tre urkunder", "mal": ["RE-9-04.3"], "status": "planerad" },
-            { "id": "RE-9-04-07", "typ": "ovning", "titel": "Tolkningsverkstad", "mal": ["RE-9-04.3"], "status": "planerad" },
-            { "id": "RE-9-04-08", "typ": "teori", "titel": "Frälsning, befrielse, mening: vart är människan på väg?", "mal": ["RE-9-04.4"], "status": "planerad" },
-            { "id": "RE-9-04-09", "typ": "ovning", "titel": "Begreppskarta: religionerna", "mal": ["RE-9-04.1", "RE-9-04.4"], "status": "planerad" },
-            { "id": "RE-9-04-10", "typ": "skriv", "titel": "Slutuppgift åk 9: likheter och skillnader på E-, C- och A-nivå", "mal": ["RE-9-04.1", "RE-9-04.2"], "status": "planerad" },
-            { "id": "RE-9-04-11", "typ": "sammanfattning", "titel": "Sammanfattning: religionerna i jämförelse", "mal": ["RE-9-04.1", "RE-9-04.2", "RE-9-04.3", "RE-9-04.4"], "status": "planerad" },
-            { "id": "RE-9-04-12", "typ": "diagnos", "titel": "Diagnos: religionerna i jämförelse", "mal": ["RE-9-04.1", "RE-9-04.2", "RE-9-04.3", "RE-9-04.4"], "status": "planerad" },
-            { "id": "RE-9-04-13", "typ": "repetition", "titel": "En gång till: de fem religionerna", "mal": ["RE-9-04.1", "RE-9-04.2", "RE-9-04.3", "RE-9-04.4"], "status": "planerad" },
-            { "id": "RE-9-04-14", "typ": "utmaning", "titel": "Samma fråga till fem traditioner", "mal": ["RE-9-04.1", "RE-9-04.2", "RE-9-04.3", "RE-9-04.4"], "status": "planerad" }
+            { "id": "RE-9-04-01", "typ": "teori", "titel": "Fem religioner – en jämförelse", "mal": ["RE-9-04.1"], "status": "utkast" },
+            { "id": "RE-9-04-02", "typ": "ovning", "titel": "Jämförelsetabellen", "mal": ["RE-9-04.1"], "status": "utkast" },
+            { "id": "RE-9-04-03", "typ": "teori", "titel": "Mångfalden inuti: levd religion", "mal": ["RE-9-04.2"], "status": "utkast" },
+            { "id": "RE-9-04-04", "typ": "ovning", "titel": "Tre troende, en religion", "mal": ["RE-9-04.2"], "status": "utkast" },
+            { "id": "RE-9-04-05", "typ": "teori", "titel": "Att tolka en urkund: bokstavligt, historiskt, symboliskt", "mal": ["RE-9-04.3"], "status": "utkast" },
+            { "id": "RE-9-04-06", "typ": "las", "titel": "Tolka texter ur tre urkunder", "mal": ["RE-9-04.3"], "status": "utkast" },
+            { "id": "RE-9-04-07", "typ": "ovning", "titel": "Tolkningsverkstad", "mal": ["RE-9-04.3"], "status": "utkast" },
+            { "id": "RE-9-04-08", "typ": "teori", "titel": "Frälsning, befrielse, mening: vart är människan på väg?", "mal": ["RE-9-04.4"], "status": "utkast" },
+            { "id": "RE-9-04-09", "typ": "ovning", "titel": "Begreppskarta: religionerna", "mal": ["RE-9-04.1", "RE-9-04.4"], "status": "utkast" },
+            { "id": "RE-9-04-10", "typ": "skriv", "titel": "Slutuppgift åk 9: likheter och skillnader på E-, C- och A-nivå", "mal": ["RE-9-04.1", "RE-9-04.2"], "status": "utkast" },
+            { "id": "RE-9-04-11", "typ": "sammanfattning", "titel": "Sammanfattning: religionerna i jämförelse", "mal": ["RE-9-04.1", "RE-9-04.2", "RE-9-04.3", "RE-9-04.4"], "status": "utkast" },
+            { "id": "RE-9-04-12", "typ": "diagnos", "titel": "Diagnos: religionerna i jämförelse", "mal": ["RE-9-04.1", "RE-9-04.2", "RE-9-04.3", "RE-9-04.4"], "status": "utkast" },
+            { "id": "RE-9-04-13", "typ": "repetition", "titel": "En gång till: de fem religionerna", "mal": ["RE-9-04.1", "RE-9-04.2", "RE-9-04.3", "RE-9-04.4"], "status": "utkast" },
+            { "id": "RE-9-04-14", "typ": "utmaning", "titel": "Samma fråga till fem traditioner", "mal": ["RE-9-04.1", "RE-9-04.2", "RE-9-04.3", "RE-9-04.4"], "status": "utkast" }
           ]
         }
       ]
