@@ -162,6 +162,13 @@ article.st-sheet.sg-sheet[data-fit="3"] { --sg-fit: 0.85; --sg-linefit: 0.9; lin
 .sg-gen .st-block { flex: 1 1 auto; }
 .sg-gen .st-block h3 { font-size: 1em; }
 .sg-gen .st-grid { row-gap: 3.6mm; }
+/* Bladverket draws its figures 54mm wide for its own wider page; in a Stigen part three of them
+   share less room, so the columns may shrink and the drawing scales down with them. */
+.sg-gen .st-row2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.sg-gen .st-row3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.sg-gen .st-row4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.sg-gen .st-fig { min-width: 0; max-width: 100%; }
+.sg-gen .st-fig > .st-svg { max-width: 100%; height: auto !important; }
 .sg-gen-missing { border: 0.4mm dashed #777; border-radius: 3mm; padding: 3mm 4mm; font-size: 10pt; color: var(--muted); }
 
 /* ---------- the answer page ---------- */
