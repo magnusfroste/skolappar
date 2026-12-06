@@ -248,22 +248,23 @@
           "missuppfattningar": [
             "\"Inte\" byggs som på svenska: \"I like not fish.\"",
             "\"Please\" behövs inte om man säger \"thank you\" efteråt.",
-            "Alla barn i världen äter lagad skollunch som i Sverige."
+            "Alla barn i världen äter lagad skollunch som i Sverige.",
+            "\"A apple\" – före ett ord som börjar med vokalljud blir a till an: an apple, an orange."
           ],
           "blad": [
-            { "id": "EN-2-04-01", "typ": "teori", "titel": "Fruit: apple, banana, orange, pear", "mal": ["EN-2-04.1"], "status": "planerad" },
-            { "id": "EN-2-04-02", "typ": "teori", "titel": "Lunch: bread, cheese, milk, water …", "mal": ["EN-2-04.1"], "status": "planerad" },
-            { "id": "EN-2-04-03", "typ": "ovning", "titel": "Matord: para ihop och skriv", "mal": ["EN-2-04.1"], "status": "planerad" },
-            { "id": "EN-2-04-04", "typ": "teori", "titel": "I like, I don't like", "mal": ["EN-2-04.2"], "status": "planerad" },
-            { "id": "EN-2-04-05", "typ": "ovning", "titel": "Vad tycker Mia om?", "mal": ["EN-2-04.2"], "status": "planerad" },
-            { "id": "EN-2-04-06", "typ": "las", "titel": "Dialog: At the café", "mal": ["EN-2-04.3"], "status": "planerad" },
-            { "id": "EN-2-04-07", "typ": "teori", "titel": "Can I have …, please?", "mal": ["EN-2-04.3"], "status": "planerad" },
-            { "id": "EN-2-04-08", "typ": "ovning", "titel": "Tala: lek affär med matkort", "mal": ["EN-2-04.1","EN-2-04.3"], "status": "planerad" },
-            { "id": "EN-2-04-09", "typ": "las", "titel": "Läs: A lunch box in England", "mal": ["EN-2-04.1"], "status": "planerad" },
-            { "id": "EN-2-04-10", "typ": "sammanfattning", "titel": "Sammanfattning: Food", "mal": ["EN-2-04.1","EN-2-04.2","EN-2-04.3"], "status": "planerad" },
-            { "id": "EN-2-04-11", "typ": "diagnos", "titel": "Diagnos: Food", "mal": ["EN-2-04.1","EN-2-04.2","EN-2-04.3"], "status": "planerad" },
-            { "id": "EN-2-04-12", "typ": "repetition", "titel": "En gång till: mat och I like", "mal": ["EN-2-04.1","EN-2-04.2","EN-2-04.3"], "status": "planerad" },
-            { "id": "EN-2-04-13", "typ": "utmaning", "titel": "Utmaning: skriv en meny", "mal": ["EN-2-04.1","EN-2-04.2","EN-2-04.3"], "status": "planerad" }
+            { "id": "EN-2-04-01", "typ": "teori", "titel": "Fruit: apple, banana, orange, pear", "mal": ["EN-2-04.1"], "status": "utkast" },
+            { "id": "EN-2-04-02", "typ": "teori", "titel": "Lunch: bread, cheese, milk, water …", "mal": ["EN-2-04.1"], "status": "utkast" },
+            { "id": "EN-2-04-03", "typ": "ovning", "titel": "Matord: para ihop och skriv", "mal": ["EN-2-04.1"], "status": "utkast" },
+            { "id": "EN-2-04-04", "typ": "teori", "titel": "I like, I don't like", "mal": ["EN-2-04.2"], "status": "utkast" },
+            { "id": "EN-2-04-05", "typ": "ovning", "titel": "Vad tycker Mia om?", "mal": ["EN-2-04.2"], "status": "utkast" },
+            { "id": "EN-2-04-06", "typ": "las", "titel": "Dialog: At the café", "mal": ["EN-2-04.3"], "status": "utkast" },
+            { "id": "EN-2-04-07", "typ": "teori", "titel": "Can I have …, please?", "mal": ["EN-2-04.3"], "status": "utkast" },
+            { "id": "EN-2-04-08", "typ": "ovning", "titel": "Tala: lek affär med matkort", "mal": ["EN-2-04.1","EN-2-04.3"], "status": "utkast" },
+            { "id": "EN-2-04-09", "typ": "las", "titel": "Läs: A lunch box in England", "mal": ["EN-2-04.1"], "status": "utkast" },
+            { "id": "EN-2-04-10", "typ": "sammanfattning", "titel": "Sammanfattning: Food", "mal": ["EN-2-04.1","EN-2-04.2","EN-2-04.3"], "status": "utkast" },
+            { "id": "EN-2-04-11", "typ": "diagnos", "titel": "Diagnos: Food", "mal": ["EN-2-04.1","EN-2-04.2","EN-2-04.3"], "status": "utkast" },
+            { "id": "EN-2-04-12", "typ": "repetition", "titel": "En gång till: mat och I like", "mal": ["EN-2-04.1","EN-2-04.2","EN-2-04.3"], "status": "utkast" },
+            { "id": "EN-2-04-13", "typ": "utmaning", "titel": "Utmaning: skriv en meny", "mal": ["EN-2-04.1","EN-2-04.2","EN-2-04.3"], "status": "utkast" }
           ] },
         { "id": "EN-2-05", "titel": "In the classroom – saker och var de är", "termin": "vt", "veckor": 5,
           "laroplan": ["EN.1-3.1.1","EN.1-3.1.2","EN.1-3.2.1","EN.1-3.2.5","EN.1-3.3.1","EN.1-3.3.2"],
