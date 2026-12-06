@@ -603,7 +603,7 @@
         "SV-4-04.2",
         "SV-4-04.3"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-4-04-02",
@@ -612,7 +612,7 @@
        "mal": [
         "SV-4-04.1"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-4-04-03",
@@ -621,7 +621,7 @@
        "mal": [
         "SV-4-04.1"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-4-04-04",
@@ -630,7 +630,7 @@
        "mal": [
         "SV-4-04.1"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-4-04-05",
@@ -639,7 +639,7 @@
        "mal": [
         "SV-4-04.1"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-4-04-06",
@@ -648,7 +648,7 @@
        "mal": [
         "SV-4-04.2"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-4-04-07",
@@ -657,7 +657,7 @@
        "mal": [
         "SV-4-04.2"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-4-04-08",
@@ -666,7 +666,7 @@
        "mal": [
         "SV-4-04.2"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-4-04-09",
@@ -675,7 +675,7 @@
        "mal": [
         "SV-4-04.2"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-4-04-10",
@@ -684,7 +684,7 @@
        "mal": [
         "SV-4-04.3"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-4-04-11",
@@ -693,7 +693,7 @@
        "mal": [
         "SV-4-04.3"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-4-04-12",
@@ -702,7 +702,7 @@
        "mal": [
         "SV-4-04.3"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-4-04-13",
@@ -711,7 +711,7 @@
        "mal": [
         "SV-4-04.3"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-4-04-14",
@@ -720,7 +720,7 @@
        "mal": [
         "SV-4-04.4"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-4-04-15",
@@ -732,7 +732,7 @@
         "SV-4-04.3",
         "SV-4-04.4"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-4-04-16",
@@ -744,7 +744,7 @@
         "SV-4-04.3",
         "SV-4-04.4"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-4-04-17",
@@ -756,7 +756,7 @@
         "SV-4-04.3",
         "SV-4-04.4"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-4-04-18",
@@ -768,7 +768,7 @@
         "SV-4-04.3",
         "SV-4-04.4"
        ],
-       "status": "planerad"
+       "status": "utkast"
       }
      ]
     },
@@ -815,7 +815,7 @@
         "SV-4-05.1",
         "SV-4-05.2"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-4-05-02",
@@ -824,7 +824,7 @@
        "mal": [
         "SV-4-05.1"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-4-05-03",
@@ -833,7 +833,7 @@
        "mal": [
         "SV-4-05.1"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-4-05-04",
@@ -842,7 +842,7 @@
        "mal": [
         "SV-4-05.1"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-4-05-05",
@@ -851,7 +851,7 @@
        "mal": [
         "SV-4-05.1"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-4-05-06",
@@ -860,7 +860,7 @@
        "mal": [
         "SV-4-05.2"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-4-05-07",
@@ -869,7 +869,7 @@
        "mal": [
         "SV-4-05.2"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-4-05-08",
@@ -878,7 +878,7 @@
        "mal": [
         "SV-4-05.2"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-4-05-09",
@@ -887,7 +887,7 @@
        "mal": [
         "SV-4-05.2"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-4-05-10",
@@ -896,7 +896,7 @@
        "mal": [
         "SV-4-05.3"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-4-05-11",
@@ -905,7 +905,7 @@
        "mal": [
         "SV-4-05.3"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-4-05-12",
@@ -914,7 +914,7 @@
        "mal": [
         "SV-4-05.3"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-4-05-13",
@@ -923,7 +923,7 @@
        "mal": [
         "SV-4-05.4"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-4-05-14",
@@ -932,7 +932,7 @@
        "mal": [
         "SV-4-05.4"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-4-05-15",
@@ -944,7 +944,7 @@
         "SV-4-05.3",
         "SV-4-05.4"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-4-05-16",
@@ -956,7 +956,7 @@
         "SV-4-05.3",
         "SV-4-05.4"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-4-05-17",
@@ -968,7 +968,7 @@
         "SV-4-05.3",
         "SV-4-05.4"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-4-05-18",
@@ -980,7 +980,7 @@
         "SV-4-05.3",
         "SV-4-05.4"
        ],
-       "status": "planerad"
+       "status": "utkast"
       }
      ]
     },
@@ -2482,7 +2482,7 @@
        "mal": [
         "SV-5-04.1"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-5-04-02",
@@ -2491,7 +2491,7 @@
        "mal": [
         "SV-5-04.1"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-5-04-03",
@@ -2500,7 +2500,7 @@
        "mal": [
         "SV-5-04.1"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-5-04-04",
@@ -2509,7 +2509,7 @@
        "mal": [
         "SV-5-04.2"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-5-04-05",
@@ -2518,7 +2518,7 @@
        "mal": [
         "SV-5-04.2"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-5-04-06",
@@ -2527,7 +2527,7 @@
        "mal": [
         "SV-5-04.3"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-5-04-07",
@@ -2536,7 +2536,7 @@
        "mal": [
         "SV-5-04.3"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-5-04-08",
@@ -2546,7 +2546,7 @@
         "SV-5-04.1",
         "SV-5-04.2"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-5-04-09",
@@ -2557,7 +2557,7 @@
         "SV-5-04.2",
         "SV-5-04.3"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-5-04-10",
@@ -2568,7 +2568,7 @@
         "SV-5-04.2",
         "SV-5-04.3"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-5-04-11",
@@ -2579,7 +2579,7 @@
         "SV-5-04.2",
         "SV-5-04.3"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-5-04-12",
@@ -2590,7 +2590,7 @@
         "SV-5-04.2",
         "SV-5-04.3"
        ],
-       "status": "planerad"
+       "status": "utkast"
       }
      ]
     },
@@ -2639,7 +2639,7 @@
        "mal": [
         "SV-5-05.1"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-5-05-02",
@@ -2648,7 +2648,7 @@
        "mal": [
         "SV-5-05.1"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-5-05-03",
@@ -2657,7 +2657,7 @@
        "mal": [
         "SV-5-05.1"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-5-05-04",
@@ -2666,7 +2666,7 @@
        "mal": [
         "SV-5-05.2"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-5-05-05",
@@ -2675,7 +2675,7 @@
        "mal": [
         "SV-5-05.2"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-5-05-06",
@@ -2684,7 +2684,7 @@
        "mal": [
         "SV-5-05.3"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-5-05-07",
@@ -2693,7 +2693,7 @@
        "mal": [
         "SV-5-05.3"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-5-05-08",
@@ -2702,7 +2702,7 @@
        "mal": [
         "SV-5-05.4"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-5-05-09",
@@ -2711,7 +2711,7 @@
        "mal": [
         "SV-5-05.4"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-5-05-10",
@@ -2720,7 +2720,7 @@
        "mal": [
         "SV-5-05.3"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-5-05-11",
@@ -2732,7 +2732,7 @@
         "SV-5-05.3",
         "SV-5-05.4"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-5-05-12",
@@ -2744,7 +2744,7 @@
         "SV-5-05.3",
         "SV-5-05.4"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-5-05-13",
@@ -2756,7 +2756,7 @@
         "SV-5-05.3",
         "SV-5-05.4"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-5-05-14",
@@ -2768,7 +2768,7 @@
         "SV-5-05.3",
         "SV-5-05.4"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-5-05-15",
@@ -2780,7 +2780,7 @@
         "SV-5-05.3",
         "SV-5-05.4"
        ],
-       "status": "planerad"
+       "status": "utkast"
       }
      ]
     },
@@ -4300,7 +4300,7 @@
         "SV-6-04.1",
         "SV-6-04.2"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-6-04-02",
@@ -4309,7 +4309,7 @@
        "mal": [
         "SV-6-04.1"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-6-04-03",
@@ -4318,7 +4318,7 @@
        "mal": [
         "SV-6-04.1"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-6-04-04",
@@ -4327,7 +4327,7 @@
        "mal": [
         "SV-6-04.2"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-6-04-05",
@@ -4336,7 +4336,7 @@
        "mal": [
         "SV-6-04.2"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-6-04-06",
@@ -4345,7 +4345,7 @@
        "mal": [
         "SV-6-04.3"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-6-04-07",
@@ -4354,7 +4354,7 @@
        "mal": [
         "SV-6-04.3"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-6-04-08",
@@ -4364,7 +4364,7 @@
         "SV-6-04.1",
         "SV-6-04.2"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-6-04-09",
@@ -4375,7 +4375,7 @@
         "SV-6-04.2",
         "SV-6-04.3"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-6-04-10",
@@ -4384,7 +4384,7 @@
        "mal": [
         "SV-6-04.4"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-6-04-11",
@@ -4393,7 +4393,7 @@
        "mal": [
         "SV-6-04.4"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-6-04-12",
@@ -4405,7 +4405,7 @@
         "SV-6-04.3",
         "SV-6-04.4"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-6-04-13",
@@ -4417,7 +4417,7 @@
         "SV-6-04.3",
         "SV-6-04.4"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-6-04-14",
@@ -4429,7 +4429,7 @@
         "SV-6-04.3",
         "SV-6-04.4"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-6-04-15",
@@ -4441,7 +4441,7 @@
         "SV-6-04.3",
         "SV-6-04.4"
        ],
-       "status": "planerad"
+       "status": "utkast"
       }
      ]
     },
@@ -4489,7 +4489,7 @@
        "mal": [
         "SV-6-05.1"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-6-05-02",
@@ -4498,7 +4498,7 @@
        "mal": [
         "SV-6-05.1"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-6-05-03",
@@ -4507,7 +4507,7 @@
        "mal": [
         "SV-6-05.1"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-6-05-04",
@@ -4516,7 +4516,7 @@
        "mal": [
         "SV-6-05.1"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-6-05-05",
@@ -4525,7 +4525,7 @@
        "mal": [
         "SV-6-05.1"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-6-05-06",
@@ -4534,7 +4534,7 @@
        "mal": [
         "SV-6-05.2"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-6-05-07",
@@ -4543,7 +4543,7 @@
        "mal": [
         "SV-6-05.2"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-6-05-08",
@@ -4552,7 +4552,7 @@
        "mal": [
         "SV-6-05.3"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-6-05-09",
@@ -4561,7 +4561,7 @@
        "mal": [
         "SV-6-05.3"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-6-05-10",
@@ -4570,7 +4570,7 @@
        "mal": [
         "SV-6-05.4"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-6-05-11",
@@ -4579,7 +4579,7 @@
        "mal": [
         "SV-6-05.4"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-6-05-12",
@@ -4591,7 +4591,7 @@
         "SV-6-05.3",
         "SV-6-05.4"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-6-05-13",
@@ -4603,7 +4603,7 @@
         "SV-6-05.3",
         "SV-6-05.4"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-6-05-14",
@@ -4615,7 +4615,7 @@
         "SV-6-05.3",
         "SV-6-05.4"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-6-05-15",
@@ -4627,7 +4627,7 @@
         "SV-6-05.3",
         "SV-6-05.4"
        ],
-       "status": "planerad"
+       "status": "utkast"
       }
      ]
     },
