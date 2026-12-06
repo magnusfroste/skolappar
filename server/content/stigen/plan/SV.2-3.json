@@ -3709,7 +3709,7 @@
        "mal": [
         "SV-3-11.2"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-3-11-02",
@@ -3718,7 +3718,7 @@
        "mal": [
         "SV-3-11.2"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-3-11-03",
@@ -3727,7 +3727,7 @@
        "mal": [
         "SV-3-11.2"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-3-11-04",
@@ -3737,7 +3737,7 @@
         "SV-3-11.1",
         "SV-3-11.4"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-3-11-05",
@@ -3747,7 +3747,7 @@
         "SV-3-11.1",
         "SV-3-11.4"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-3-11-06",
@@ -3757,7 +3757,7 @@
         "SV-3-11.1",
         "SV-3-11.4"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-3-11-07",
@@ -3767,7 +3767,7 @@
         "SV-3-11.1",
         "SV-3-11.4"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-3-11-08",
@@ -3776,7 +3776,7 @@
        "mal": [
         "SV-3-11.3"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-3-11-09",
@@ -3785,7 +3785,7 @@
        "mal": [
         "SV-3-11.3"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-3-11-10",
@@ -3796,7 +3796,7 @@
         "SV-3-11.2",
         "SV-3-11.3"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-3-11-11",
@@ -3808,7 +3808,7 @@
         "SV-3-11.3",
         "SV-3-11.4"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-3-11-12",
@@ -3820,7 +3820,7 @@
         "SV-3-11.3",
         "SV-3-11.4"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-3-11-13",
@@ -3832,7 +3832,7 @@
         "SV-3-11.3",
         "SV-3-11.4"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-3-11-14",
@@ -3844,7 +3844,7 @@
         "SV-3-11.3",
         "SV-3-11.4"
        ],
-       "status": "planerad"
+       "status": "utkast"
       }
      ]
     }
