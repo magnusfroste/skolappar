@@ -2443,7 +2443,8 @@
      "missuppfattningar": [
       "Man stavar alltid som det låter.",
       "Två ord som hör ihop skrivs var för sig (glass pinne).",
-      "J-ljudet stavas alltid j."
+      "J-ljudet stavas alltid j.",
+      "Efter kort vokal blir konsonanten alltid dubbel (hann, menn, rumm)."
      ],
      "blad": [
       {
@@ -2453,7 +2454,7 @@
        "mal": [
         "SV-3-04.1"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-3-04-02",
@@ -2462,7 +2463,25 @@
        "mal": [
         "SV-3-04.1"
        ],
-       "status": "planerad"
+       "status": "utkast"
+      },
+      {
+       "id": "SV-3-04-15",
+       "typ": "teori",
+       "titel": "Korta ord med bara en konsonant: han, men, rum",
+       "mal": [
+        "SV-3-04.1"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-3-04-16",
+       "typ": "ovning",
+       "titel": "Han hann: en eller två?",
+       "mal": [
+        "SV-3-04.1"
+       ],
+       "status": "utkast"
       },
       {
        "id": "SV-3-04-03",
@@ -2471,7 +2490,7 @@
        "mal": [
         "SV-3-04.2"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-3-04-04",
@@ -2480,7 +2499,7 @@
        "mal": [
         "SV-3-04.2"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-3-04-05",
@@ -2489,7 +2508,7 @@
        "mal": [
         "SV-3-04.2"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-3-04-06",
@@ -2498,7 +2517,7 @@
        "mal": [
         "SV-3-04.3"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-3-04-07",
@@ -2507,7 +2526,7 @@
        "mal": [
         "SV-3-04.3"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-3-04-08",
@@ -2516,7 +2535,7 @@
        "mal": [
         "SV-3-04.4"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-3-04-09",
@@ -2525,7 +2544,7 @@
        "mal": [
         "SV-3-04.4"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-3-04-10",
@@ -2536,7 +2555,7 @@
         "SV-3-04.2",
         "SV-3-04.3"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-3-04-11",
@@ -2548,7 +2567,7 @@
         "SV-3-04.3",
         "SV-3-04.4"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-3-04-12",
@@ -2560,7 +2579,7 @@
         "SV-3-04.3",
         "SV-3-04.4"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-3-04-13",
@@ -2572,7 +2591,7 @@
         "SV-3-04.3",
         "SV-3-04.4"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-3-04-14",
@@ -2584,7 +2603,7 @@
         "SV-3-04.3",
         "SV-3-04.4"
        ],
-       "status": "planerad"
+       "status": "utkast"
       }
      ]
     },
