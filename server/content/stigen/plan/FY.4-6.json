@@ -1,0 +1,401 @@
+{
+  "amne": "FY", "namn": "Fysik", "laroplan": "LGR22",
+  "ide": "På mellanstadiet får fysiken sina verktyg: modeller (sol–jord–måne, kraftpilar, kopplingsscheman, ljusstrålar), mätningar med enheter och rättvisa tester. Åk 4 tar jordens rörelser, krafter, mätning och ljud; åk 5 elektricitet, magnetism, ljus och väder; åk 6 energi, energikällor, värme och till sist upptäckter, en egen undersökning och granskning av information. Varje enhet växlar mellan teorisida, övning och laboration med saker som finns i ett klassrum.",
+  "arskurser": [
+    { "ak": "4",
+      "oversikt": "Mellanstadiets fysik börjar i rymden och landar i vardagen: jordens rörelser förklarar dag, natt och årstider. Sedan krafter och rörelse – med kraftpilar, newton och fart – hantverket att mäta, och ljudets fysik.",
+      "milstolpar": [
+        "Efter åk 4 kan eleven förklara dag, natt, årstider och månens faser med en modell av solen, jorden och månen.",
+        "Efter åk 4 kan eleven rita krafter som pilar, mäta en kraft i newton och räkna ut en medelhastighet.",
+        "Efter åk 4 kan eleven välja instrument och enhet, läsa av en skala och räkna medelvärde av flera mätningar.",
+        "Efter åk 4 kan eleven förklara ljud som vibrationer som breder ut sig, och eko som reflektion.",
+        "Efter åk 4 kan eleven planera ett rättvist test med en sak som ändras och en som mäts."
+      ],
+      "enheter": [
+        { "id": "FY-4-01", "titel": "Dag, natt, år och årstider", "termin": "ht", "veckor": 3,
+          "laroplan": ["FY.4-6.1.1"],
+          "forkunskaper": ["FY-3-01"],
+          "mal": [
+            { "id": "FY-4-01.1", "text": "Jag kan förklara dag och natt med jordens rotation." },
+            { "id": "FY-4-01.2", "text": "Jag kan förklara årstiderna med jordaxelns lutning." },
+            { "id": "FY-4-01.3", "text": "Jag kan förklara månens faser och varför vi har skottår." },
+            { "id": "FY-4-01.4", "text": "Jag kan använda en modell för att förklara och säga vad modellen inte visar." }
+          ],
+          "missuppfattningar": [
+            "Det är sommar när jorden är närmast solen.",
+            "Månens faser är jordens skugga på månen.",
+            "Det är samma årstid på hela jorden samtidigt."
+          ],
+          "blad": [
+            { "id": "FY-4-01-01", "typ": "teori", "titel": "Jorden roterar", "mal": ["FY-4-01.1"], "status": "planerad" },
+            { "id": "FY-4-01-02", "typ": "ovning", "titel": "Skuggor och klockslag", "mal": ["FY-4-01.1"], "status": "planerad" },
+            { "id": "FY-4-01-03", "typ": "teori", "titel": "Varför blir det sommar och vinter?", "mal": ["FY-4-01.2"], "status": "planerad" },
+            { "id": "FY-4-01-04", "typ": "laboration", "titel": "Ficklampan och rutpappret", "mal": ["FY-4-01.2","FY-4-01.4"], "status": "planerad" },
+            { "id": "FY-4-01-05", "typ": "ovning", "titel": "Årstider i norr och söder", "mal": ["FY-4-01.2"], "status": "planerad" },
+            { "id": "FY-4-01-06", "typ": "teori", "titel": "Midnattssol och polarnatt", "mal": ["FY-4-01.2"], "status": "planerad" },
+            { "id": "FY-4-01-07", "typ": "teori", "titel": "Månens faser – halva månen är alltid belyst", "mal": ["FY-4-01.3"], "status": "planerad" },
+            { "id": "FY-4-01-08", "typ": "laboration", "titel": "Månen på en pinne", "mal": ["FY-4-01.3","FY-4-01.4"], "status": "planerad" },
+            { "id": "FY-4-01-09", "typ": "teori", "titel": "År, skottår och kalendern", "mal": ["FY-4-01.3"], "status": "planerad" },
+            { "id": "FY-4-01-10", "typ": "ovning", "titel": "Sol, jord och måne", "mal": ["FY-4-01.1","FY-4-01.2","FY-4-01.3"], "status": "planerad" },
+            { "id": "FY-4-01-11", "typ": "sammanfattning", "titel": "Sammanfattning: dag, natt och årstider", "mal": ["FY-4-01.1","FY-4-01.2","FY-4-01.3","FY-4-01.4"], "status": "planerad" },
+            { "id": "FY-4-01-12", "typ": "diagnos", "titel": "Diagnos: dag, natt och årstider", "mal": ["FY-4-01.1","FY-4-01.2","FY-4-01.3","FY-4-01.4"], "status": "planerad" },
+            { "id": "FY-4-01-13", "typ": "repetition", "titel": "En gång till: lutningen förklarar", "mal": ["FY-4-01.1","FY-4-01.2","FY-4-01.3","FY-4-01.4"], "status": "planerad" },
+            { "id": "FY-4-01-14", "typ": "utmaning", "titel": "Utmaning: planeten utan lutning", "mal": ["FY-4-01.1","FY-4-01.2","FY-4-01.3","FY-4-01.4"], "status": "planerad" }
+          ] },
+        { "id": "FY-4-02", "titel": "Krafter och rörelse", "termin": "ht", "veckor": 4,
+          "laroplan": ["FY.4-6.1.7","FY.4-6.1.8","FY.4-6.2.1"],
+          "forkunskaper": ["FY-3-03"],
+          "mal": [
+            { "id": "FY-4-02.1", "text": "Jag kan beskriva en kraft med storlek och riktning och rita den som en pil." },
+            { "id": "FY-4-02.2", "text": "Jag kan förklara tyngdkraft, friktion och luftmotstånd." },
+            { "id": "FY-4-02.3", "text": "Jag kan mäta en kraft i newton med en dynamometer." },
+            { "id": "FY-4-02.4", "text": "Jag kan räkna ut medelhastighet: sträcka delat med tid." },
+            { "id": "FY-4-02.5", "text": "Jag kan planera ett rättvist test." }
+          ],
+          "missuppfattningar": [
+            "Det behövs en kraft hela tiden för att något ska fortsätta röra sig.",
+            "Tyngre föremål faller fortare.",
+            "Massa och tyngd är samma sak.",
+            "Friktion finns bara när något rör sig."
+          ],
+          "blad": [
+            { "id": "FY-4-02-01", "typ": "teori", "titel": "Vad är en kraft?", "mal": ["FY-4-02.1"], "status": "planerad" },
+            { "id": "FY-4-02-02", "typ": "ovning", "titel": "Rita kraftpilar", "mal": ["FY-4-02.1"], "status": "planerad" },
+            { "id": "FY-4-02-03", "typ": "teori", "titel": "Tyngdkraft och tyngd", "mal": ["FY-4-02.2"], "status": "planerad" },
+            { "id": "FY-4-02-04", "typ": "teori", "titel": "Friktion", "mal": ["FY-4-02.2"], "status": "planerad" },
+            { "id": "FY-4-02-05", "typ": "laboration", "titel": "Dra klossen: friktion på olika underlag", "mal": ["FY-4-02.2","FY-4-02.3","FY-4-02.5"], "status": "planerad" },
+            { "id": "FY-4-02-06", "typ": "teori", "titel": "Luftmotstånd", "mal": ["FY-4-02.2"], "status": "planerad" },
+            { "id": "FY-4-02-07", "typ": "laboration", "titel": "Pappershelikoptern", "mal": ["FY-4-02.2","FY-4-02.5"], "status": "planerad" },
+            { "id": "FY-4-02-08", "typ": "teori", "titel": "Dynamometern och newton", "mal": ["FY-4-02.3"], "status": "planerad" },
+            { "id": "FY-4-02-09", "typ": "ovning", "titel": "Läs av dynamometern", "mal": ["FY-4-02.3"], "status": "planerad" },
+            { "id": "FY-4-02-10", "typ": "teori", "titel": "Fart: hur långt på hur lång tid?", "mal": ["FY-4-02.4"], "status": "planerad" },
+            { "id": "FY-4-02-11", "typ": "ovning", "titel": "Räkna med fart", "mal": ["FY-4-02.4"], "status": "planerad" },
+            { "id": "FY-4-02-12", "typ": "laboration", "titel": "Hur fort går du?", "mal": ["FY-4-02.4"], "status": "planerad" },
+            { "id": "FY-4-02-13", "typ": "sammanfattning", "titel": "Sammanfattning: krafter och rörelse", "mal": ["FY-4-02.1","FY-4-02.2","FY-4-02.3","FY-4-02.4","FY-4-02.5"], "status": "planerad" },
+            { "id": "FY-4-02-14", "typ": "diagnos", "titel": "Diagnos: krafter och rörelse", "mal": ["FY-4-02.1","FY-4-02.2","FY-4-02.3","FY-4-02.4","FY-4-02.5"], "status": "planerad" },
+            { "id": "FY-4-02-15", "typ": "repetition", "titel": "En gång till: krafter och fart", "mal": ["FY-4-02.1","FY-4-02.2","FY-4-02.3","FY-4-02.4","FY-4-02.5"], "status": "planerad" },
+            { "id": "FY-4-02-16", "typ": "utmaning", "titel": "Utmaning: cykelturen", "mal": ["FY-4-02.1","FY-4-02.2","FY-4-02.3","FY-4-02.4","FY-4-02.5"], "status": "planerad" }
+          ] },
+        { "id": "FY-4-03", "titel": "Mäta som en fysiker", "termin": "vt", "veckor": 2,
+          "laroplan": ["FY.4-6.1.8","FY.4-6.2.1"],
+          "forkunskaper": ["FY-4-02"],
+          "mal": [
+            { "id": "FY-4-03.1", "text": "Jag kan välja rätt instrument och enhet för längd, massa, tid, temperatur och volym." },
+            { "id": "FY-4-03.2", "text": "Jag kan läsa av en skala noggrant." },
+            { "id": "FY-4-03.3", "text": "Jag kan göra flera mätningar, räkna medelvärde och förklara varför." }
+          ],
+          "missuppfattningar": [
+            "En enda mätning ger det sanna värdet.",
+            "Digitala instrument visar alltid rätt.",
+            "Massa och volym är samma sak."
+          ],
+          "blad": [
+            { "id": "FY-4-03-01", "typ": "teori", "titel": "Storheter, enheter och instrument", "mal": ["FY-4-03.1"], "status": "planerad" },
+            { "id": "FY-4-03-02", "typ": "ovning", "titel": "Rätt instrument och rätt enhet", "mal": ["FY-4-03.1"], "status": "planerad" },
+            { "id": "FY-4-03-03", "typ": "teori", "titel": "Läs av skalan", "mal": ["FY-4-03.2"], "status": "planerad" },
+            { "id": "FY-4-03-04", "typ": "ovning", "titel": "Avläsning", "mal": ["FY-4-03.2"], "status": "planerad" },
+            { "id": "FY-4-03-05", "typ": "teori", "titel": "Medelvärde och mätfel", "mal": ["FY-4-03.3"], "status": "planerad" },
+            { "id": "FY-4-03-06", "typ": "laboration", "titel": "Pendelns tid – mät tre gånger", "mal": ["FY-4-03.3"], "status": "planerad" },
+            { "id": "FY-4-03-07", "typ": "sammanfattning", "titel": "Sammanfattning: mäta", "mal": ["FY-4-03.1","FY-4-03.2","FY-4-03.3"], "status": "planerad" },
+            { "id": "FY-4-03-08", "typ": "diagnos", "titel": "Diagnos: mäta", "mal": ["FY-4-03.1","FY-4-03.2","FY-4-03.3"], "status": "planerad" },
+            { "id": "FY-4-03-09", "typ": "repetition", "titel": "En gång till: skalor och medelvärde", "mal": ["FY-4-03.1","FY-4-03.2","FY-4-03.3"], "status": "planerad" },
+            { "id": "FY-4-03-10", "typ": "utmaning", "titel": "Utmaning: mät det omätbara", "mal": ["FY-4-03.1","FY-4-03.2","FY-4-03.3"], "status": "planerad" }
+          ] },
+        { "id": "FY-4-04", "titel": "Ljud", "termin": "vt", "veckor": 3,
+          "laroplan": ["FY.4-6.1.5","FY.4-6.2.1"],
+          "forkunskaper": ["FY-2-01"],
+          "mal": [
+            { "id": "FY-4-04.1", "text": "Jag kan förklara att ljud är vibrationer som breder ut sig som vågor." },
+            { "id": "FY-4-04.2", "text": "Jag kan förklara varför ljud behöver ett ämne att färdas i." },
+            { "id": "FY-4-04.3", "text": "Jag kan förklara eko som reflekterat ljud." },
+            { "id": "FY-4-04.4", "text": "Jag kan skilja på tonhöjd och ljudstyrka och vet hur man skyddar hörseln." }
+          ],
+          "missuppfattningar": [
+            "Ljud går fortare i luft än i vatten och fasta ämnen.",
+            "En hög ton är samma sak som ett starkt ljud.",
+            "Ljud kan höras i rymden."
+          ],
+          "blad": [
+            { "id": "FY-4-04-01", "typ": "teori", "titel": "Ljud är vibrationer", "mal": ["FY-4-04.1"], "status": "planerad" },
+            { "id": "FY-4-04-02", "typ": "laboration", "titel": "Se ljudet", "mal": ["FY-4-04.1"], "status": "planerad" },
+            { "id": "FY-4-04-03", "typ": "teori", "titel": "Ljudet behöver något att färdas i", "mal": ["FY-4-04.2"], "status": "planerad" },
+            { "id": "FY-4-04-04", "typ": "laboration", "titel": "Snörtelefonen och bordsörat", "mal": ["FY-4-04.2"], "status": "planerad" },
+            { "id": "FY-4-04-05", "typ": "ovning", "titel": "Ljudets väg", "mal": ["FY-4-04.1","FY-4-04.2"], "status": "planerad" },
+            { "id": "FY-4-04-06", "typ": "teori", "titel": "Eko – ljud som studsar", "mal": ["FY-4-04.3"], "status": "planerad" },
+            { "id": "FY-4-04-07", "typ": "ovning", "titel": "Räkna på eko och åska", "mal": ["FY-4-04.3"], "status": "planerad" },
+            { "id": "FY-4-04-08", "typ": "teori", "titel": "Höga och låga toner, starka och svaga ljud", "mal": ["FY-4-04.4"], "status": "planerad" },
+            { "id": "FY-4-04-09", "typ": "laboration", "titel": "Flaskorgeln", "mal": ["FY-4-04.4"], "status": "planerad" },
+            { "id": "FY-4-04-10", "typ": "teori", "titel": "Var rädd om hörseln", "mal": ["FY-4-04.4"], "status": "planerad" },
+            { "id": "FY-4-04-11", "typ": "ovning", "titel": "Decibel i vardagen", "mal": ["FY-4-04.4"], "status": "planerad" },
+            { "id": "FY-4-04-12", "typ": "sammanfattning", "titel": "Sammanfattning: ljud", "mal": ["FY-4-04.1","FY-4-04.2","FY-4-04.3","FY-4-04.4"], "status": "planerad" },
+            { "id": "FY-4-04-13", "typ": "diagnos", "titel": "Diagnos: ljud", "mal": ["FY-4-04.1","FY-4-04.2","FY-4-04.3","FY-4-04.4"], "status": "planerad" },
+            { "id": "FY-4-04-14", "typ": "repetition", "titel": "En gång till: ljudets väg och eko", "mal": ["FY-4-04.1","FY-4-04.2","FY-4-04.3","FY-4-04.4"], "status": "planerad" },
+            { "id": "FY-4-04-15", "typ": "utmaning", "titel": "Utmaning: fladdermusens knep", "mal": ["FY-4-04.1","FY-4-04.2","FY-4-04.3","FY-4-04.4"], "status": "planerad" }
+          ] }
+      ] },
+    { "ak": "5",
+      "oversikt": "Året är elens, ljusets och vädrets: vi kopplar kretsar med batterier och ritar scheman, bygger elektromagneter, följer ljusstrålar mot speglar och genom vatten, och förklarar vind, moln, regn och åska.",
+      "milstolpar": [
+        "Efter åk 5 kan eleven koppla och rita en sluten krets, skilja på serie- och parallellkoppling och på ledare och isolatorer.",
+        "Efter åk 5 kan eleven beskriva magnetfält, kompassen och elektromagneten.",
+        "Efter åk 5 kan eleven förklara hur ljus breder ut sig, reflekteras och bryts, och hur vi ser.",
+        "Efter åk 5 kan eleven förklara hur vind, moln, nederbörd och åska uppstår och mäta väder med enkla instrument."
+      ],
+      "enheter": [
+        { "id": "FY-5-01", "titel": "Elektricitet: kretsar med batterier", "termin": "ht", "veckor": 4,
+          "laroplan": ["FY.4-6.1.6","FY.4-6.2.1"],
+          "forkunskaper": [],
+          "mal": [
+            { "id": "FY-5-01.1", "text": "Jag kan koppla en sluten krets och förklara varför lampan lyser." },
+            { "id": "FY-5-01.2", "text": "Jag kan rita ett kopplingsschema med symboler." },
+            { "id": "FY-5-01.3", "text": "Jag kan skilja på ledare och isolatorer." },
+            { "id": "FY-5-01.4", "text": "Jag kan förklara skillnaden mellan seriekoppling och parallellkoppling." },
+            { "id": "FY-5-01.5", "text": "Jag kan ge exempel på kretsar i vardagen och vet hur man är säker med el." }
+          ],
+          "missuppfattningar": [
+            "Strömmen tar slut i lampan – den förbrukas.",
+            "Det räcker med en sladd från batteriet till lampan.",
+            "Batteriet är fullt av el som rinner ut.",
+            "Det är ofarligt att peta i ett vägguttag om man bara använder en hand."
+          ],
+          "blad": [
+            { "id": "FY-5-01-01", "typ": "teori", "titel": "Den slutna kretsen", "mal": ["FY-5-01.1"], "status": "utkast" },
+            { "id": "FY-5-01-02", "typ": "laboration", "titel": "Få lampan att lysa", "mal": ["FY-5-01.1"], "status": "utkast" },
+            { "id": "FY-5-01-03", "typ": "ovning", "titel": "Lyser lampan?", "mal": ["FY-5-01.1"], "status": "utkast" },
+            { "id": "FY-5-01-04", "typ": "teori", "titel": "Kopplingsschemat – elens ritning", "mal": ["FY-5-01.2"], "status": "utkast" },
+            { "id": "FY-5-01-05", "typ": "ovning", "titel": "Rita och läs scheman", "mal": ["FY-5-01.2"], "status": "utkast" },
+            { "id": "FY-5-01-06", "typ": "teori", "titel": "Ledare och isolatorer", "mal": ["FY-5-01.3"], "status": "utkast" },
+            { "id": "FY-5-01-07", "typ": "laboration", "titel": "Ledartestaren", "mal": ["FY-5-01.3"], "status": "utkast" },
+            { "id": "FY-5-01-08", "typ": "teori", "titel": "Seriekoppling och parallellkoppling", "mal": ["FY-5-01.4"], "status": "utkast" },
+            { "id": "FY-5-01-09", "typ": "laboration", "titel": "Två lampor på två sätt", "mal": ["FY-5-01.4"], "status": "utkast" },
+            { "id": "FY-5-01-10", "typ": "ovning", "titel": "Serie eller parallell?", "mal": ["FY-5-01.4"], "status": "utkast" },
+            { "id": "FY-5-01-11", "typ": "teori", "titel": "Ficklampan och strömbrytaren", "mal": ["FY-5-01.5"], "status": "utkast" },
+            { "id": "FY-5-01-12", "typ": "teori", "titel": "Säker med el", "mal": ["FY-5-01.5"], "status": "utkast" },
+            { "id": "FY-5-01-13", "typ": "ovning", "titel": "El i vardagen", "mal": ["FY-5-01.5"], "status": "utkast" },
+            { "id": "FY-5-01-14", "typ": "sammanfattning", "titel": "Sammanfattning: elektriska kretsar", "mal": ["FY-5-01.1","FY-5-01.2","FY-5-01.3","FY-5-01.4","FY-5-01.5"], "status": "utkast" },
+            { "id": "FY-5-01-15", "typ": "diagnos", "titel": "Diagnos: elektriska kretsar", "mal": ["FY-5-01.1","FY-5-01.2","FY-5-01.3","FY-5-01.4","FY-5-01.5"], "status": "utkast" },
+            { "id": "FY-5-01-16", "typ": "repetition", "titel": "En gång till: kretsen måste vara sluten", "mal": ["FY-5-01.1","FY-5-01.2","FY-5-01.3","FY-5-01.4","FY-5-01.5"], "status": "utkast" },
+            { "id": "FY-5-01-17", "typ": "utmaning", "titel": "Utmaning: den hemliga lådan", "mal": ["FY-5-01.1","FY-5-01.2","FY-5-01.3","FY-5-01.4","FY-5-01.5"], "status": "utkast" }
+          ] },
+        { "id": "FY-5-02", "titel": "Magnetism och elektromagneter", "termin": "ht", "veckor": 2,
+          "laroplan": ["FY.4-6.1.6","FY.4-6.1.7"],
+          "forkunskaper": ["FY-2-02","FY-5-01"],
+          "mal": [
+            { "id": "FY-5-02.1", "text": "Jag kan beskriva magnetens poler och magnetfält." },
+            { "id": "FY-5-02.2", "text": "Jag kan förklara hur en kompass fungerar." },
+            { "id": "FY-5-02.3", "text": "Jag kan bygga en elektromagnet och förklara vad som gör den starkare." }
+          ],
+          "missuppfattningar": [
+            "Alla metaller dras till magneter.",
+            "Magnetfältet finns bara precis vid magneten.",
+            "En elektromagnet är magnetisk även när strömmen är av."
+          ],
+          "blad": [
+            { "id": "FY-5-02-01", "typ": "teori", "titel": "Magneter och magnetfält", "mal": ["FY-5-02.1"], "status": "planerad" },
+            { "id": "FY-5-02-02", "typ": "laboration", "titel": "Gör magnetfältet synligt", "mal": ["FY-5-02.1"], "status": "planerad" },
+            { "id": "FY-5-02-03", "typ": "teori", "titel": "Jorden är en magnet", "mal": ["FY-5-02.2"], "status": "planerad" },
+            { "id": "FY-5-02-04", "typ": "ovning", "titel": "Poler, fält och kompass", "mal": ["FY-5-02.1","FY-5-02.2"], "status": "planerad" },
+            { "id": "FY-5-02-05", "typ": "teori", "titel": "Elektromagneten", "mal": ["FY-5-02.3"], "status": "planerad" },
+            { "id": "FY-5-02-06", "typ": "laboration", "titel": "Spikmagneten", "mal": ["FY-5-02.3"], "status": "planerad" },
+            { "id": "FY-5-02-07", "typ": "sammanfattning", "titel": "Sammanfattning: magnetism", "mal": ["FY-5-02.1","FY-5-02.2","FY-5-02.3"], "status": "planerad" },
+            { "id": "FY-5-02-08", "typ": "diagnos", "titel": "Diagnos: magnetism", "mal": ["FY-5-02.1","FY-5-02.2","FY-5-02.3"], "status": "planerad" },
+            { "id": "FY-5-02-09", "typ": "repetition", "titel": "En gång till: poler och fält", "mal": ["FY-5-02.1","FY-5-02.2","FY-5-02.3"], "status": "planerad" },
+            { "id": "FY-5-02-10", "typ": "utmaning", "titel": "Utmaning: skrotgårdens kran", "mal": ["FY-5-02.1","FY-5-02.2","FY-5-02.3"], "status": "planerad" }
+          ] },
+        { "id": "FY-5-03", "titel": "Ljus", "termin": "vt", "veckor": 3,
+          "laroplan": ["FY.4-6.1.5","FY.4-6.2.1"],
+          "forkunskaper": ["FY-2-01"],
+          "mal": [
+            { "id": "FY-5-03.1", "text": "Jag kan förklara att ljus går rakt och hur skuggor uppstår." },
+            { "id": "FY-5-03.2", "text": "Jag kan förklara reflektion och rita hur ljus studsar i en spegel." },
+            { "id": "FY-5-03.3", "text": "Jag kan förklara hur vi ser saker." },
+            { "id": "FY-5-03.4", "text": "Jag kan ge exempel på brytning och förklara regnbågens färger." }
+          ],
+          "missuppfattningar": [
+            "Vi ser genom att ögat skickar ut strålar.",
+            "Bara speglar reflekterar ljus.",
+            "Vitt ljus har ingen färg."
+          ],
+          "blad": [
+            { "id": "FY-5-03-01", "typ": "teori", "titel": "Ljus går rakt fram", "mal": ["FY-5-03.1"], "status": "planerad" },
+            { "id": "FY-5-03-02", "typ": "laboration", "titel": "Tre kort med hål", "mal": ["FY-5-03.1"], "status": "planerad" },
+            { "id": "FY-5-03-03", "typ": "ovning", "titel": "Skuggor", "mal": ["FY-5-03.1"], "status": "planerad" },
+            { "id": "FY-5-03-04", "typ": "teori", "titel": "Reflektion – ljus studsar", "mal": ["FY-5-03.2"], "status": "planerad" },
+            { "id": "FY-5-03-05", "typ": "laboration", "titel": "Spegeln och vinklarna", "mal": ["FY-5-03.2"], "status": "planerad" },
+            { "id": "FY-5-03-06", "typ": "ovning", "titel": "Rita strålarna", "mal": ["FY-5-03.2"], "status": "planerad" },
+            { "id": "FY-5-03-07", "typ": "teori", "titel": "Hur ser vi?", "mal": ["FY-5-03.3"], "status": "planerad" },
+            { "id": "FY-5-03-08", "typ": "teori", "titel": "Ljus som bryts", "mal": ["FY-5-03.4"], "status": "planerad" },
+            { "id": "FY-5-03-09", "typ": "laboration", "titel": "Pennan i vattenglaset", "mal": ["FY-5-03.4"], "status": "planerad" },
+            { "id": "FY-5-03-10", "typ": "teori", "titel": "Vitt ljus är alla färger", "mal": ["FY-5-03.4"], "status": "planerad" },
+            { "id": "FY-5-03-11", "typ": "ovning", "titel": "Ljusets vägar", "mal": ["FY-5-03.3","FY-5-03.4"], "status": "planerad" },
+            { "id": "FY-5-03-12", "typ": "sammanfattning", "titel": "Sammanfattning: ljus", "mal": ["FY-5-03.1","FY-5-03.2","FY-5-03.3","FY-5-03.4"], "status": "planerad" },
+            { "id": "FY-5-03-13", "typ": "diagnos", "titel": "Diagnos: ljus", "mal": ["FY-5-03.1","FY-5-03.2","FY-5-03.3","FY-5-03.4"], "status": "planerad" },
+            { "id": "FY-5-03-14", "typ": "repetition", "titel": "En gång till: strålar och speglar", "mal": ["FY-5-03.1","FY-5-03.2","FY-5-03.3","FY-5-03.4"], "status": "planerad" },
+            { "id": "FY-5-03-15", "typ": "utmaning", "titel": "Utmaning: periskopet", "mal": ["FY-5-03.1","FY-5-03.2","FY-5-03.3","FY-5-03.4"], "status": "planerad" }
+          ] },
+        { "id": "FY-5-04", "titel": "Väder: vind, moln och nederbörd", "termin": "vt", "veckor": 3,
+          "laroplan": ["FY.4-6.1.2","FY.4-6.1.8","FY.4-6.2.1"],
+          "forkunskaper": ["FY-1-01","KE-4-02"],
+          "mal": [
+            { "id": "FY-5-04.1", "text": "Jag kan förklara hur vind uppstår." },
+            { "id": "FY-5-04.2", "text": "Jag kan förklara hur moln och nederbörd bildas." },
+            { "id": "FY-5-04.3", "text": "Jag kan förklara åska och hur man skyddar sig." },
+            { "id": "FY-5-04.4", "text": "Jag kan mäta väder och läsa en väderprognos." }
+          ],
+          "missuppfattningar": [
+            "Moln består av vattenånga.",
+            "Vinden är luft som träden sätter i rörelse.",
+            "Åska är moln som krockar.",
+            "Det regnar när molnen spricker."
+          ],
+          "blad": [
+            { "id": "FY-5-04-01", "typ": "teori", "titel": "Varm luft stiger", "mal": ["FY-5-04.1"], "status": "planerad" },
+            { "id": "FY-5-04-02", "typ": "laboration", "titel": "Spiralen över elementet", "mal": ["FY-5-04.1"], "status": "planerad" },
+            { "id": "FY-5-04-03", "typ": "teori", "titel": "Så uppstår vinden", "mal": ["FY-5-04.1"], "status": "planerad" },
+            { "id": "FY-5-04-04", "typ": "ovning", "titel": "Sjöbris", "mal": ["FY-5-04.1"], "status": "planerad" },
+            { "id": "FY-5-04-05", "typ": "teori", "titel": "Moln – små droppar som svävar", "mal": ["FY-5-04.2"], "status": "planerad" },
+            { "id": "FY-5-04-06", "typ": "laboration", "titel": "Kondens på glaset", "mal": ["FY-5-04.2"], "status": "planerad" },
+            { "id": "FY-5-04-07", "typ": "teori", "titel": "Regn, snö och hagel", "mal": ["FY-5-04.2"], "status": "planerad" },
+            { "id": "FY-5-04-08", "typ": "ovning", "titel": "Vattnets väg i vädret", "mal": ["FY-5-04.2"], "status": "planerad" },
+            { "id": "FY-5-04-09", "typ": "teori", "titel": "Åska", "mal": ["FY-5-04.3"], "status": "planerad" },
+            { "id": "FY-5-04-10", "typ": "ovning", "titel": "Hur långt bort slog blixten ner?", "mal": ["FY-5-04.3"], "status": "planerad" },
+            { "id": "FY-5-04-11", "typ": "teori", "titel": "Mäta väder", "mal": ["FY-5-04.4"], "status": "planerad" },
+            { "id": "FY-5-04-12", "typ": "laboration", "titel": "Bygg en regnmätare och en vindflöjel", "mal": ["FY-5-04.4"], "status": "planerad" },
+            { "id": "FY-5-04-13", "typ": "ovning", "titel": "Läs prognosen", "mal": ["FY-5-04.4"], "status": "planerad" },
+            { "id": "FY-5-04-14", "typ": "sammanfattning", "titel": "Sammanfattning: väder", "mal": ["FY-5-04.1","FY-5-04.2","FY-5-04.3","FY-5-04.4"], "status": "planerad" },
+            { "id": "FY-5-04-15", "typ": "diagnos", "titel": "Diagnos: väder", "mal": ["FY-5-04.1","FY-5-04.2","FY-5-04.3","FY-5-04.4"], "status": "planerad" },
+            { "id": "FY-5-04-16", "typ": "repetition", "titel": "En gång till: vind och moln", "mal": ["FY-5-04.1","FY-5-04.2","FY-5-04.3","FY-5-04.4"], "status": "planerad" },
+            { "id": "FY-5-04-17", "typ": "utmaning", "titel": "Utmaning: meteorologen", "mal": ["FY-5-04.1","FY-5-04.2","FY-5-04.3","FY-5-04.4"], "status": "planerad" }
+          ] }
+      ] },
+    { "ak": "6",
+      "oversikt": "Energi är årets röda tråd: dess former och omvandlingar, var vi hämtar den och vad det kostar miljön, och hur värme flyttar sig och kan stängas inne. Året avslutas med fysikens upptäckter, en egen undersökning och granskning av påståenden.",
+      "milstolpar": [
+        "Efter åk 6 visar eleven grundläggande kunskaper om fysikens begrepp och förklaringsmodeller – energi, kraft, ljus, ljud, elektriska kretsar, jordens rörelser – och använder dem för att beskriva enkla fysikaliska fenomen i naturen och samhället (bedöms i slutet av åk 6).",
+        "Efter åk 6 använder eleven information som rör fysik för att föra resonemang med naturvetenskaplig underbyggnad i frågor om energi, teknik och miljö, till exempel val av energikälla (bedöms i slutet av åk 6).",
+        "Efter åk 6 söker eleven svar på frågor genom systematiska undersökningar på ett säkert och fungerande sätt, värderar resultaten och beskriver undersökningarna (bedöms i slutet av åk 6).",
+        "Efter åk 6 kan eleven beskriva energikedjor och förklara att energi inte förbrukas utan omvandlas.",
+        "Efter åk 6 kan eleven berätta om några fysikupptäckter och granska ett påstående om energi eller teknik."
+      ],
+      "enheter": [
+        { "id": "FY-6-01", "titel": "Energi – former och omvandlingar", "termin": "ht", "veckor": 3,
+          "laroplan": ["FY.4-6.1.3"],
+          "forkunskaper": ["FY-4-02"],
+          "mal": [
+            { "id": "FY-6-01.1", "text": "Jag kan namnge energiformer och ge exempel." },
+            { "id": "FY-6-01.2", "text": "Jag kan beskriva en energikedja." },
+            { "id": "FY-6-01.3", "text": "Jag kan förklara energiprincipen: energi försvinner inte, den omvandlas." },
+            { "id": "FY-6-01.4", "text": "Jag kan förklara vad som menas med att energi går förlorad som värme." }
+          ],
+          "missuppfattningar": [
+            "Energi tar slut när den används.",
+            "Energi och kraft är samma sak.",
+            "Bara saker som rör sig har energi."
+          ],
+          "blad": [
+            { "id": "FY-6-01-01", "typ": "teori", "titel": "Vad är energi?", "mal": ["FY-6-01.1"], "status": "planerad" },
+            { "id": "FY-6-01-02", "typ": "teori", "titel": "Energins former", "mal": ["FY-6-01.1"], "status": "planerad" },
+            { "id": "FY-6-01-03", "typ": "ovning", "titel": "Vilken energiform?", "mal": ["FY-6-01.1"], "status": "planerad" },
+            { "id": "FY-6-01-04", "typ": "teori", "titel": "Energi omvandlas – energikedjor", "mal": ["FY-6-01.2"], "status": "planerad" },
+            { "id": "FY-6-01-05", "typ": "ovning", "titel": "Bygg energikedjor", "mal": ["FY-6-01.2"], "status": "planerad" },
+            { "id": "FY-6-01-06", "typ": "laboration", "titel": "Studsbollen: vart tar energin vägen?", "mal": ["FY-6-01.3","FY-6-01.4"], "status": "planerad" },
+            { "id": "FY-6-01-07", "typ": "teori", "titel": "Energi kan inte ta slut", "mal": ["FY-6-01.3"], "status": "planerad" },
+            { "id": "FY-6-01-08", "typ": "teori", "titel": "Spillvärme", "mal": ["FY-6-01.4"], "status": "planerad" },
+            { "id": "FY-6-01-09", "typ": "ovning", "titel": "Energiprincipen", "mal": ["FY-6-01.3","FY-6-01.4"], "status": "planerad" },
+            { "id": "FY-6-01-10", "typ": "sammanfattning", "titel": "Sammanfattning: energi", "mal": ["FY-6-01.1","FY-6-01.2","FY-6-01.3","FY-6-01.4"], "status": "planerad" },
+            { "id": "FY-6-01-11", "typ": "diagnos", "titel": "Diagnos: energi", "mal": ["FY-6-01.1","FY-6-01.2","FY-6-01.3","FY-6-01.4"], "status": "planerad" },
+            { "id": "FY-6-01-12", "typ": "repetition", "titel": "En gång till: former och kedjor", "mal": ["FY-6-01.1","FY-6-01.2","FY-6-01.3","FY-6-01.4"], "status": "planerad" },
+            { "id": "FY-6-01-13", "typ": "utmaning", "titel": "Utmaning: berg- och dalbanan", "mal": ["FY-6-01.1","FY-6-01.2","FY-6-01.3","FY-6-01.4"], "status": "planerad" }
+          ] },
+        { "id": "FY-6-02", "titel": "Energikällor och miljön", "termin": "ht", "veckor": 3,
+          "laroplan": ["FY.4-6.1.3","FY.4-6.2.3"],
+          "forkunskaper": ["FY-6-01"],
+          "mal": [
+            { "id": "FY-6-02.1", "text": "Jag kan skilja på förnybara och icke förnybara energikällor." },
+            { "id": "FY-6-02.2", "text": "Jag kan beskriva hur el görs med vattenkraft, vindkraft, solceller och kärnkraft." },
+            { "id": "FY-6-02.3", "text": "Jag kan jämföra energikällors påverkan på miljön." },
+            { "id": "FY-6-02.4", "text": "Jag kan granska ett påstående om energi." }
+          ],
+          "missuppfattningar": [
+            "Förnybar energi påverkar inte miljön alls.",
+            "El är en energikälla.",
+            "Kärnkraft släpper ut mycket koldioxid när den är i drift."
+          ],
+          "blad": [
+            { "id": "FY-6-02-01", "typ": "teori", "titel": "Var kommer energin ifrån?", "mal": ["FY-6-02.1"], "status": "planerad" },
+            { "id": "FY-6-02-02", "typ": "ovning", "titel": "Förnybar eller inte?", "mal": ["FY-6-02.1"], "status": "planerad" },
+            { "id": "FY-6-02-03", "typ": "teori", "titel": "Generatorn – rörelse blir el", "mal": ["FY-6-02.2"], "status": "planerad" },
+            { "id": "FY-6-02-04", "typ": "teori", "titel": "Vatten, vind och sol", "mal": ["FY-6-02.2"], "status": "planerad" },
+            { "id": "FY-6-02-05", "typ": "teori", "titel": "Kärnkraft och fossila bränslen", "mal": ["FY-6-02.2"], "status": "planerad" },
+            { "id": "FY-6-02-06", "typ": "ovning", "titel": "Från källa till vägguttag", "mal": ["FY-6-02.2"], "status": "planerad" },
+            { "id": "FY-6-02-07", "typ": "teori", "titel": "Sveriges el", "mal": ["FY-6-02.2"], "status": "planerad" },
+            { "id": "FY-6-02-08", "typ": "laboration", "titel": "Solfångaren", "mal": ["FY-6-02.1"], "status": "planerad" },
+            { "id": "FY-6-02-09", "typ": "teori", "titel": "Varje energikälla har ett pris", "mal": ["FY-6-02.3"], "status": "planerad" },
+            { "id": "FY-6-02-10", "typ": "ovning", "titel": "Jämför energikällor", "mal": ["FY-6-02.3"], "status": "planerad" },
+            { "id": "FY-6-02-11", "typ": "teori", "titel": "Granska påståenden om energi", "mal": ["FY-6-02.4"], "status": "planerad" },
+            { "id": "FY-6-02-12", "typ": "skriv", "titel": "Debatt: var ska vindkraftverken stå?", "mal": ["FY-6-02.3","FY-6-02.4"], "status": "planerad" },
+            { "id": "FY-6-02-13", "typ": "sammanfattning", "titel": "Sammanfattning: energikällor", "mal": ["FY-6-02.1","FY-6-02.2","FY-6-02.3","FY-6-02.4"], "status": "planerad" },
+            { "id": "FY-6-02-14", "typ": "diagnos", "titel": "Diagnos: energikällor", "mal": ["FY-6-02.1","FY-6-02.2","FY-6-02.3","FY-6-02.4"], "status": "planerad" },
+            { "id": "FY-6-02-15", "typ": "repetition", "titel": "En gång till: källor och miljö", "mal": ["FY-6-02.1","FY-6-02.2","FY-6-02.3","FY-6-02.4"], "status": "planerad" },
+            { "id": "FY-6-02-16", "typ": "utmaning", "titel": "Utmaning: ön som ska klara sig själv", "mal": ["FY-6-02.1","FY-6-02.2","FY-6-02.3","FY-6-02.4"], "status": "planerad" }
+          ] },
+        { "id": "FY-6-03", "titel": "Värme: ledning, strömning och isolering", "termin": "vt", "veckor": 3,
+          "laroplan": ["FY.4-6.1.4","FY.4-6.1.8","FY.4-6.2.1"],
+          "forkunskaper": ["FY-6-01","KE-4-01"],
+          "mal": [
+            { "id": "FY-6-03.1", "text": "Jag kan förklara att värme går från varmt till kallt." },
+            { "id": "FY-6-03.2", "text": "Jag kan beskriva ledning, strömning och strålning." },
+            { "id": "FY-6-03.3", "text": "Jag kan sortera material i värmeledare och isolatorer." },
+            { "id": "FY-6-03.4", "text": "Jag kan planera och göra ett isoleringstest med termometer och tabell." }
+          ],
+          "missuppfattningar": [
+            "Kyla strömmar in i huset.",
+            "En tröja eller ett täcke gör värme.",
+            "Metall är kallare än trä i samma rum."
+          ],
+          "blad": [
+            { "id": "FY-6-03-01", "typ": "teori", "titel": "Värme flyttar sig – alltid från varmt till kallt", "mal": ["FY-6-03.1"], "status": "planerad" },
+            { "id": "FY-6-03-02", "typ": "ovning", "titel": "Vart går värmen?", "mal": ["FY-6-03.1"], "status": "planerad" },
+            { "id": "FY-6-03-03", "typ": "teori", "titel": "Ledning, strömning och strålning", "mal": ["FY-6-03.2"], "status": "planerad" },
+            { "id": "FY-6-03-04", "typ": "laboration", "titel": "Tre skedar i varmt vatten", "mal": ["FY-6-03.2","FY-6-03.3"], "status": "planerad" },
+            { "id": "FY-6-03-05", "typ": "ovning", "titel": "Ledning, strömning eller strålning?", "mal": ["FY-6-03.2"], "status": "planerad" },
+            { "id": "FY-6-03-06", "typ": "teori", "titel": "Värmeledare och isolatorer", "mal": ["FY-6-03.3"], "status": "planerad" },
+            { "id": "FY-6-03-07", "typ": "teori", "titel": "Termosen och det välisolerade huset", "mal": ["FY-6-03.3"], "status": "planerad" },
+            { "id": "FY-6-03-08", "typ": "laboration", "titel": "Håll värmen: isoleringstävlingen", "mal": ["FY-6-03.4"], "status": "planerad" },
+            { "id": "FY-6-03-09", "typ": "ovning", "titel": "Läs diagrammet: vilken mugg vann?", "mal": ["FY-6-03.4"], "status": "planerad" },
+            { "id": "FY-6-03-10", "typ": "sammanfattning", "titel": "Sammanfattning: värme", "mal": ["FY-6-03.1","FY-6-03.2","FY-6-03.3","FY-6-03.4"], "status": "planerad" },
+            { "id": "FY-6-03-11", "typ": "diagnos", "titel": "Diagnos: värme", "mal": ["FY-6-03.1","FY-6-03.2","FY-6-03.3","FY-6-03.4"], "status": "planerad" },
+            { "id": "FY-6-03-12", "typ": "repetition", "titel": "En gång till: värmens tre vägar", "mal": ["FY-6-03.1","FY-6-03.2","FY-6-03.3","FY-6-03.4"], "status": "planerad" },
+            { "id": "FY-6-03-13", "typ": "utmaning", "titel": "Utmaning: isbjörnen och pingvinen", "mal": ["FY-6-03.1","FY-6-03.2","FY-6-03.3","FY-6-03.4"], "status": "planerad" }
+          ] },
+        { "id": "FY-6-04", "titel": "Fysikens upptäckter – undersöka och granska", "termin": "vt", "veckor": 3,
+          "laroplan": ["FY.4-6.2.1","FY.4-6.2.2","FY.4-6.2.3","FY.4-6.1.7"],
+          "forkunskaper": ["FY-4-03"],
+          "mal": [
+            { "id": "FY-6-04.1", "text": "Jag kan planera, genomföra och värdera en egen undersökning." },
+            { "id": "FY-6-04.2", "text": "Jag kan berätta om några fysikupptäckter och vad de har betytt." },
+            { "id": "FY-6-04.3", "text": "Jag kan granska information om fysik och teknik kritiskt." }
+          ],
+          "missuppfattningar": [
+            "Upptäckter görs av ensamma genier på en dag.",
+            "Ett experiment bevisar något för alltid.",
+            "En tyngre pendel svänger fortare."
+          ],
+          "blad": [
+            { "id": "FY-6-04-01", "typ": "teori", "titel": "Variabler: det du ändrar, det du mäter, det du håller lika", "mal": ["FY-6-04.1"], "status": "planerad" },
+            { "id": "FY-6-04-02", "typ": "laboration", "titel": "Pendeln: vad bestämmer svängningstiden?", "mal": ["FY-6-04.1"], "status": "planerad" },
+            { "id": "FY-6-04-03", "typ": "ovning", "titel": "Värdera och förbättra", "mal": ["FY-6-04.1"], "status": "planerad" },
+            { "id": "FY-6-04-04", "typ": "las", "titel": "Celsius och termometern", "mal": ["FY-6-04.2"], "status": "planerad" },
+            { "id": "FY-6-04-05", "typ": "las", "titel": "Volta och det första batteriet", "mal": ["FY-6-04.2"], "status": "planerad" },
+            { "id": "FY-6-04-06", "typ": "las", "titel": "Galilei, Newton och tyngdkraften", "mal": ["FY-6-04.2"], "status": "planerad" },
+            { "id": "FY-6-04-07", "typ": "ovning", "titel": "Upptäckter på tidslinjen", "mal": ["FY-6-04.2"], "status": "planerad" },
+            { "id": "FY-6-04-08", "typ": "teori", "titel": "Evighetsmaskinen som aldrig fungerar", "mal": ["FY-6-04.3"], "status": "planerad" },
+            { "id": "FY-6-04-09", "typ": "ovning", "titel": "Källkoll: fysik", "mal": ["FY-6-04.3"], "status": "planerad" },
+            { "id": "FY-6-04-10", "typ": "sammanfattning", "titel": "Sammanfattning: undersöka och granska", "mal": ["FY-6-04.1","FY-6-04.2","FY-6-04.3"], "status": "planerad" },
+            { "id": "FY-6-04-11", "typ": "diagnos", "titel": "Diagnos: undersöka och granska", "mal": ["FY-6-04.1","FY-6-04.2","FY-6-04.3"], "status": "planerad" },
+            { "id": "FY-6-04-12", "typ": "repetition", "titel": "En gång till: variabler och felkällor", "mal": ["FY-6-04.1","FY-6-04.2","FY-6-04.3"], "status": "planerad" },
+            { "id": "FY-6-04-13", "typ": "utmaning", "titel": "Utmaning: granska experimentet", "mal": ["FY-6-04.1","FY-6-04.2","FY-6-04.3"], "status": "planerad" }
+          ] }
+      ] }
+  ]
+}

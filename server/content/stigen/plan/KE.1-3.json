@@ -1,0 +1,260 @@
+{
+  "amne": "KE", "namn": "Kemi", "laroplan": "LGR22",
+  "ide": "I åk 1–3 delar kemi, biologi och fysik ett gemensamt centralt innehåll. Kemin tar temat material och ämnen: vad saker är gjorda av och hur material sorteras och återvinns, vattnets former, luft, blandningar och hur de delas upp. Arter, kropp och hälsa ligger i biologins plan; kraft, rörelse, magneter och rymden i fysikens. Allt görs med saker från köket och klassrummet, och varje undersökning har samma enkla gång: vad tror jag, vad gjorde jag, vad hände, varför?",
+  "arskurser": [
+    { "ak": "1",
+      "oversikt": "Kemin börjar med händerna: vad är saker gjorda av, hur känns materialen, vad flyter och vad sjunker? Sedan vattnet, som kan vara is, vatten och ånga.",
+      "milstolpar": [
+        "Efter åk 1 kan eleven skilja på en sak och materialet den är gjord av och namnge sju vanliga material.",
+        "Efter åk 1 kan eleven sortera saker efter egenskaper och undersöka vad som flyter och sjunker.",
+        "Efter åk 1 kan eleven berätta om vattnets tre former och använda orden smälta och frysa.",
+        "Efter åk 1 har eleven gissat, prövat och ritat resultatet i flera små experiment."
+      ],
+      "enheter": [
+        { "id": "KE-1-01", "titel": "Vad är det gjort av? Sortera material", "termin": "ht", "veckor": 4,
+          "laroplan": ["KE.1-3.4.1","KE.1-3.5.1","BI.1-3.4.1","FY.1-3.4.1","BI.1-3.5.1","FY.1-3.5.1"],
+          "forkunskaper": [],
+          "mal": [
+            { "id": "KE-1-01.1", "text": "Jag kan namnge materialen trä, metall, plast, glas, papper, tyg och sten." },
+            { "id": "KE-1-01.2", "text": "Jag kan sortera saker efter egenskaper: hårt eller mjukt, böjligt eller styvt, genomskinligt eller inte." },
+            { "id": "KE-1-01.3", "text": "Jag kan undersöka vad som flyter och vad som sjunker." },
+            { "id": "KE-1-01.4", "text": "Jag kan berätta varför en sak är gjord av just det materialet." }
+          ],
+          "missuppfattningar": [
+            "Saken och materialet är samma sak – en sked är \"sked\", inte metall.",
+            "Tunga saker sjunker alltid och lätta flyter alltid.",
+            "Stora saker sjunker, små flyter."
+          ],
+          "blad": [
+            { "id": "KE-1-01-01", "typ": "teori", "titel": "Sak och material", "mal": ["KE-1-01.1"], "status": "utkast" },
+            { "id": "KE-1-01-02", "typ": "ovning", "titel": "Vad är den gjord av?", "mal": ["KE-1-01.1"], "status": "utkast" },
+            { "id": "KE-1-01-03", "typ": "teori", "titel": "Hårt, mjukt, böjligt, genomskinligt", "mal": ["KE-1-01.2"], "status": "utkast" },
+            { "id": "KE-1-01-04", "typ": "laboration", "titel": "Materialjakten i klassrummet", "mal": ["KE-1-01.1","KE-1-01.2"], "status": "utkast" },
+            { "id": "KE-1-01-05", "typ": "ovning", "titel": "Sortera på tre sätt", "mal": ["KE-1-01.2"], "status": "utkast" },
+            { "id": "KE-1-01-06", "typ": "teori", "titel": "Flyter eller sjunker?", "mal": ["KE-1-01.3"], "status": "utkast" },
+            { "id": "KE-1-01-07", "typ": "laboration", "titel": "Flyt- och sjunktestet", "mal": ["KE-1-01.3"], "status": "utkast" },
+            { "id": "KE-1-01-08", "typ": "laboration", "titel": "Lerklumpen som blev en båt", "mal": ["KE-1-01.3"], "status": "utkast" },
+            { "id": "KE-1-01-09", "typ": "teori", "titel": "Rätt material på rätt plats", "mal": ["KE-1-01.4"], "status": "utkast" },
+            { "id": "KE-1-01-10", "typ": "ovning", "titel": "Ett paraply av papper?", "mal": ["KE-1-01.4"], "status": "utkast" },
+            { "id": "KE-1-01-11", "typ": "sammanfattning", "titel": "Sammanfattning: material", "mal": ["KE-1-01.1","KE-1-01.2","KE-1-01.3","KE-1-01.4"], "status": "utkast" },
+            { "id": "KE-1-01-12", "typ": "diagnos", "titel": "Diagnos: material", "mal": ["KE-1-01.1","KE-1-01.2","KE-1-01.3","KE-1-01.4"], "status": "utkast" },
+            { "id": "KE-1-01-13", "typ": "repetition", "titel": "En gång till: material och egenskaper", "mal": ["KE-1-01.1","KE-1-01.2","KE-1-01.3","KE-1-01.4"], "status": "utkast" },
+            { "id": "KE-1-01-14", "typ": "utmaning", "titel": "Utmaning: materialdetektiven", "mal": ["KE-1-01.1","KE-1-01.2","KE-1-01.3","KE-1-01.4"], "status": "utkast" }
+          ] },
+        { "id": "KE-1-02", "titel": "Vatten: is, vatten och ånga", "termin": "vt", "veckor": 3,
+          "laroplan": ["KE.1-3.4.3","KE.1-3.5.1","BI.1-3.4.3","FY.1-3.4.3","BI.1-3.5.1","FY.1-3.5.1"],
+          "forkunskaper": ["BI-F-03"],
+          "mal": [
+            { "id": "KE-1-02.1", "text": "Jag kan berätta att vatten finns i tre former: fast, flytande och gas." },
+            { "id": "KE-1-02.2", "text": "Jag kan använda orden smälta och frysa." },
+            { "id": "KE-1-02.3", "text": "Jag kan berätta vad som händer med vattnet när en pöl torkar." }
+          ],
+          "missuppfattningar": [
+            "Vattnet försvinner när pölen torkar.",
+            "Is och vatten är olika ämnen.",
+            "Det vita som syns ovanför kastrullen är vattenånga."
+          ],
+          "blad": [
+            { "id": "KE-1-02-01", "typ": "teori", "titel": "Vattnets tre former", "mal": ["KE-1-02.1"], "status": "planerad" },
+            { "id": "KE-1-02-02", "typ": "ovning", "titel": "Fast, flytande eller gas?", "mal": ["KE-1-02.1"], "status": "planerad" },
+            { "id": "KE-1-02-03", "typ": "teori", "titel": "Smälta och frysa", "mal": ["KE-1-02.2"], "status": "planerad" },
+            { "id": "KE-1-02-04", "typ": "laboration", "titel": "Isbiten på fatet", "mal": ["KE-1-02.2"], "status": "planerad" },
+            { "id": "KE-1-02-05", "typ": "laboration", "titel": "Muggen i frysen", "mal": ["KE-1-02.2"], "status": "planerad" },
+            { "id": "KE-1-02-06", "typ": "teori", "titel": "Vart tog pölen vägen?", "mal": ["KE-1-02.3"], "status": "planerad" },
+            { "id": "KE-1-02-07", "typ": "laboration", "titel": "Två fat – ett i solen, ett i skuggan", "mal": ["KE-1-02.3"], "status": "planerad" },
+            { "id": "KE-1-02-08", "typ": "ovning", "titel": "Vattnets förvandlingar", "mal": ["KE-1-02.2","KE-1-02.3"], "status": "planerad" },
+            { "id": "KE-1-02-09", "typ": "sammanfattning", "titel": "Sammanfattning: vattnets tre former", "mal": ["KE-1-02.1","KE-1-02.2","KE-1-02.3"], "status": "planerad" },
+            { "id": "KE-1-02-10", "typ": "diagnos", "titel": "Diagnos: vattnets tre former", "mal": ["KE-1-02.1","KE-1-02.2","KE-1-02.3"], "status": "planerad" },
+            { "id": "KE-1-02-11", "typ": "repetition", "titel": "En gång till: is, vatten, ånga", "mal": ["KE-1-02.1","KE-1-02.2","KE-1-02.3"], "status": "planerad" },
+            { "id": "KE-1-02-12", "typ": "utmaning", "titel": "Utmaning: den försvunna snögubben", "mal": ["KE-1-02.1","KE-1-02.2","KE-1-02.3"], "status": "planerad" }
+          ] }
+      ] },
+    { "ak": "2",
+      "oversikt": "Vi blandar och löser: vad händer med sockret i teet, och går det att få isär en blandning igen? Sedan luften, som finns fast den inte syns, och till sist vad som händer med det vi slänger.",
+      "milstolpar": [
+        "Efter åk 2 kan eleven ge exempel på blandningar och undersöka vad som löser sig i vatten.",
+        "Efter åk 2 kan eleven dela upp enkla blandningar genom att plocka, sila och filtrera.",
+        "Efter åk 2 kan eleven visa att luft tar plats och berätta att luft är en gas.",
+        "Efter åk 2 kan eleven sortera förpackningar efter material och berätta vad återvinning är."
+      ],
+      "enheter": [
+        { "id": "KE-2-01", "titel": "Blanda och lösa", "termin": "ht", "veckor": 4,
+          "laroplan": ["KE.1-3.4.2","KE.1-3.5.1","BI.1-3.4.2","FY.1-3.4.2","BI.1-3.5.1","FY.1-3.5.1"],
+          "forkunskaper": ["KE-1-01"],
+          "mal": [
+            { "id": "KE-2-01.1", "text": "Jag kan berätta vad en blandning är och ge exempel." },
+            { "id": "KE-2-01.2", "text": "Jag kan undersöka vad som löser sig i vatten." },
+            { "id": "KE-2-01.3", "text": "Jag kan dela upp en blandning genom att plocka, sila eller filtrera." },
+            { "id": "KE-2-01.4", "text": "Jag kan berätta att saltet finns kvar i vattnet fast det inte syns." }
+          ],
+          "missuppfattningar": [
+            "Sockret försvinner när det löser sig.",
+            "Smälta och lösa sig är samma sak.",
+            "En blandning kan aldrig delas upp igen."
+          ],
+          "blad": [
+            { "id": "KE-2-01-01", "typ": "teori", "titel": "Vad är en blandning?", "mal": ["KE-2-01.1"], "status": "utkast" },
+            { "id": "KE-2-01-02", "typ": "ovning", "titel": "Blandningar omkring oss", "mal": ["KE-2-01.1"], "status": "utkast" },
+            { "id": "KE-2-01-03", "typ": "teori", "titel": "Lösa sig – finns kvar fast det inte syns", "mal": ["KE-2-01.2","KE-2-01.4"], "status": "utkast" },
+            { "id": "KE-2-01-04", "typ": "laboration", "titel": "Löser det sig?", "mal": ["KE-2-01.2"], "status": "utkast" },
+            { "id": "KE-2-01-05", "typ": "ovning", "titel": "Löser sig eller inte?", "mal": ["KE-2-01.2"], "status": "utkast" },
+            { "id": "KE-2-01-06", "typ": "teori", "titel": "Olja och vatten", "mal": ["KE-2-01.2"], "status": "utkast" },
+            { "id": "KE-2-01-07", "typ": "laboration", "titel": "Olja, vatten och färg i en flaska", "mal": ["KE-2-01.2"], "status": "utkast" },
+            { "id": "KE-2-01-08", "typ": "teori", "titel": "Plocka, sila, filtrera", "mal": ["KE-2-01.3"], "status": "utkast" },
+            { "id": "KE-2-01-09", "typ": "laboration", "titel": "Rena smutsvatten med filter", "mal": ["KE-2-01.3"], "status": "utkast" },
+            { "id": "KE-2-01-10", "typ": "laboration", "titel": "Saltet kommer tillbaka", "mal": ["KE-2-01.4"], "status": "utkast" },
+            { "id": "KE-2-01-11", "typ": "ovning", "titel": "Blanda och dela upp", "mal": ["KE-2-01.3","KE-2-01.4"], "status": "utkast" },
+            { "id": "KE-2-01-12", "typ": "sammanfattning", "titel": "Sammanfattning: blanda och lösa", "mal": ["KE-2-01.1","KE-2-01.2","KE-2-01.3","KE-2-01.4"], "status": "utkast" },
+            { "id": "KE-2-01-13", "typ": "diagnos", "titel": "Diagnos: blanda och lösa", "mal": ["KE-2-01.1","KE-2-01.2","KE-2-01.3","KE-2-01.4"], "status": "utkast" },
+            { "id": "KE-2-01-14", "typ": "repetition", "titel": "En gång till: blandning och lösning", "mal": ["KE-2-01.1","KE-2-01.2","KE-2-01.3","KE-2-01.4"], "status": "utkast" },
+            { "id": "KE-2-01-15", "typ": "utmaning", "titel": "Utmaning: kockens misstag", "mal": ["KE-2-01.1","KE-2-01.2","KE-2-01.3","KE-2-01.4"], "status": "utkast" }
+          ] },
+        { "id": "KE-2-02", "titel": "Luft finns – fast den inte syns", "termin": "vt", "veckor": 2,
+          "laroplan": ["KE.1-3.4.3","KE.1-3.5.1","BI.1-3.4.3","FY.1-3.4.3","BI.1-3.5.1","FY.1-3.5.1"],
+          "forkunskaper": ["KE-1-02"],
+          "mal": [
+            { "id": "KE-2-02.1", "text": "Jag kan visa att luft tar plats." },
+            { "id": "KE-2-02.2", "text": "Jag kan berätta att luft är en gas och att vind är luft som rör sig." },
+            { "id": "KE-2-02.3", "text": "Jag kan berätta att det finns vatten i luften som vi inte ser." }
+          ],
+          "missuppfattningar": [
+            "Ett tomt glas är alldeles tomt.",
+            "Luft väger ingenting.",
+            "Luft och vind är två olika saker."
+          ],
+          "blad": [
+            { "id": "KE-2-02-01", "typ": "teori", "titel": "Är glaset tomt?", "mal": ["KE-2-02.1"], "status": "planerad" },
+            { "id": "KE-2-02-02", "typ": "laboration", "titel": "Pappret som inte blev blött", "mal": ["KE-2-02.1"], "status": "planerad" },
+            { "id": "KE-2-02-03", "typ": "laboration", "titel": "Ballongen i flaskan", "mal": ["KE-2-02.1"], "status": "planerad" },
+            { "id": "KE-2-02-04", "typ": "teori", "titel": "Luft är en gas", "mal": ["KE-2-02.2"], "status": "planerad" },
+            { "id": "KE-2-02-05", "typ": "ovning", "titel": "Luft överallt", "mal": ["KE-2-02.1","KE-2-02.2"], "status": "planerad" },
+            { "id": "KE-2-02-06", "typ": "teori", "titel": "Vatten i luften", "mal": ["KE-2-02.3"], "status": "planerad" },
+            { "id": "KE-2-02-07", "typ": "laboration", "titel": "Imma på burken", "mal": ["KE-2-02.3"], "status": "planerad" },
+            { "id": "KE-2-02-08", "typ": "sammanfattning", "titel": "Sammanfattning: luft", "mal": ["KE-2-02.1","KE-2-02.2","KE-2-02.3"], "status": "planerad" },
+            { "id": "KE-2-02-09", "typ": "diagnos", "titel": "Diagnos: luft", "mal": ["KE-2-02.1","KE-2-02.2","KE-2-02.3"], "status": "planerad" },
+            { "id": "KE-2-02-10", "typ": "repetition", "titel": "En gång till: luft tar plats", "mal": ["KE-2-02.1","KE-2-02.2","KE-2-02.3"], "status": "planerad" },
+            { "id": "KE-2-02-11", "typ": "utmaning", "titel": "Utmaning: dykarklockan", "mal": ["KE-2-02.1","KE-2-02.2","KE-2-02.3"], "status": "planerad" }
+          ] },
+        { "id": "KE-2-03", "titel": "Sopsortering och återvinning", "termin": "vt", "veckor": 2,
+          "laroplan": ["KE.1-3.4.1","BI.1-3.4.1","FY.1-3.4.1"],
+          "forkunskaper": ["KE-1-01","BI-F-06"],
+          "mal": [
+            { "id": "KE-2-03.1", "text": "Jag kan sortera förpackningar efter material." },
+            { "id": "KE-2-03.2", "text": "Jag kan berätta vad återvinning är och ge exempel på vad gammalt material kan bli." },
+            { "id": "KE-2-03.3", "text": "Jag kan berätta vad pant är och vad som räknas som farligt avfall." }
+          ],
+          "missuppfattningar": [
+            "Det som slängs försvinner.",
+            "Återvinna och återanvända är samma sak.",
+            "Batterier kan slängas i vanliga soppåsen."
+          ],
+          "blad": [
+            { "id": "KE-2-03-01", "typ": "teori", "titel": "Skräp eller material?", "mal": ["KE-2-03.1"], "status": "planerad" },
+            { "id": "KE-2-03-02", "typ": "ovning", "titel": "Sortera förpackningarna", "mal": ["KE-2-03.1"], "status": "planerad" },
+            { "id": "KE-2-03-03", "typ": "teori", "titel": "Återvinning – gammalt blir nytt", "mal": ["KE-2-03.2"], "status": "planerad" },
+            { "id": "KE-2-03-04", "typ": "ovning", "titel": "Vad blir det sen?", "mal": ["KE-2-03.2"], "status": "planerad" },
+            { "id": "KE-2-03-05", "typ": "laboration", "titel": "Gör eget papper", "mal": ["KE-2-03.2"], "status": "planerad" },
+            { "id": "KE-2-03-06", "typ": "teori", "titel": "Pant och farligt avfall", "mal": ["KE-2-03.3"], "status": "planerad" },
+            { "id": "KE-2-03-07", "typ": "ovning", "titel": "Var slänger jag det?", "mal": ["KE-2-03.3"], "status": "planerad" },
+            { "id": "KE-2-03-08", "typ": "sammanfattning", "titel": "Sammanfattning: sortera och återvinna", "mal": ["KE-2-03.1","KE-2-03.2","KE-2-03.3"], "status": "planerad" },
+            { "id": "KE-2-03-09", "typ": "diagnos", "titel": "Diagnos: sortera och återvinna", "mal": ["KE-2-03.1","KE-2-03.2","KE-2-03.3"], "status": "planerad" },
+            { "id": "KE-2-03-10", "typ": "repetition", "titel": "En gång till: sortera rätt", "mal": ["KE-2-03.1","KE-2-03.2","KE-2-03.3"], "status": "planerad" },
+            { "id": "KE-2-03-11", "typ": "utmaning", "titel": "Utmaning: klassens sopspaning", "mal": ["KE-2-03.1","KE-2-03.2","KE-2-03.3"], "status": "planerad" }
+          ] }
+      ] },
+    { "ak": "3",
+      "oversikt": "Vattnets förvandlingar får sina riktiga namn och sätts ihop till ett kretslopp. Blandningar delas upp med filter och avdunstning i undersökningar i flera steg. Året slutar med berättelser om hur människor lärt sig om ämnen, och material som går runt.",
+      "milstolpar": [
+        "Efter åk 3 visar eleven grundläggande kunskaper om material och ämnen: hur material sorteras efter egenskaper och återvinns, blandningar och hur de delas upp, och vattnets former (bedöms i slutet av åk 3).",
+        "Efter åk 3 kan eleven använda orden avdunstning, kokning, kondensering, smältning och stelning och beskriva vattnets kretslopp.",
+        "Efter åk 3 beskriver eleven enkla naturvetenskapliga samband utifrån egna upplevelser, till exempel varför tvätten torkar och varför spegeln immar (bedöms i slutet av åk 3).",
+        "Efter åk 3 utför eleven enkla observationer och experiment efter tydliga instruktioner och dokumenterar dem med ord, bild och tabell (bedöms i slutet av åk 3).",
+        "Efter åk 3 kan eleven återge en berättelse om hur kunskap om ämnen och material har vuxit fram."
+      ],
+      "enheter": [
+        { "id": "KE-3-01", "titel": "Vattnets former och kretslopp", "termin": "ht", "veckor": 4,
+          "laroplan": ["KE.1-3.4.3","KE.1-3.5.1","BI.1-3.4.3","FY.1-3.4.3","BI.1-3.5.1","FY.1-3.5.1"],
+          "forkunskaper": ["KE-1-02","KE-2-02"],
+          "mal": [
+            { "id": "KE-3-01.1", "text": "Jag kan använda orden avdunstning, kokning, kondensering, smältning och stelning." },
+            { "id": "KE-3-01.2", "text": "Jag kan berätta vid vilka temperaturer vatten fryser och kokar." },
+            { "id": "KE-3-01.3", "text": "Jag kan beskriva vattnets kretslopp." },
+            { "id": "KE-3-01.4", "text": "Jag kan göra ett experiment och förklara resultatet." }
+          ],
+          "missuppfattningar": [
+            "Vatten avdunstar bara när det kokar.",
+            "Bubblorna i kokande vatten är luft.",
+            "Moln är rök.",
+            "Regnet är nytt vatten som aldrig funnits förut."
+          ],
+          "blad": [
+            { "id": "KE-3-01-01", "typ": "teori", "titel": "Fem ord för vattnets förvandlingar", "mal": ["KE-3-01.1"], "status": "planerad" },
+            { "id": "KE-3-01-02", "typ": "ovning", "titel": "Vad heter förvandlingen?", "mal": ["KE-3-01.1"], "status": "planerad" },
+            { "id": "KE-3-01-03", "typ": "teori", "titel": "Noll och hundra grader", "mal": ["KE-3-01.2"], "status": "planerad" },
+            { "id": "KE-3-01-04", "typ": "laboration", "titel": "Mät isvatten och kranvatten", "mal": ["KE-3-01.2","KE-3-01.4"], "status": "planerad" },
+            { "id": "KE-3-01-05", "typ": "teori", "titel": "Avdunsta är inte att koka", "mal": ["KE-3-01.1"], "status": "planerad" },
+            { "id": "KE-3-01-06", "typ": "laboration", "titel": "Var torkar tyget fortast?", "mal": ["KE-3-01.1","KE-3-01.4"], "status": "planerad" },
+            { "id": "KE-3-01-07", "typ": "teori", "titel": "Kondensering – ånga blir droppar", "mal": ["KE-3-01.1"], "status": "planerad" },
+            { "id": "KE-3-01-08", "typ": "teori", "titel": "Vattnets kretslopp", "mal": ["KE-3-01.3"], "status": "planerad" },
+            { "id": "KE-3-01-09", "typ": "laboration", "titel": "Kretslopp i en påse", "mal": ["KE-3-01.3","KE-3-01.4"], "status": "planerad" },
+            { "id": "KE-3-01-10", "typ": "ovning", "titel": "Följ en vattendroppe", "mal": ["KE-3-01.3"], "status": "planerad" },
+            { "id": "KE-3-01-11", "typ": "skriv", "titel": "Droppens resa", "mal": ["KE-3-01.3"], "status": "planerad" },
+            { "id": "KE-3-01-12", "typ": "sammanfattning", "titel": "Sammanfattning: vattnets kretslopp", "mal": ["KE-3-01.1","KE-3-01.2","KE-3-01.3","KE-3-01.4"], "status": "planerad" },
+            { "id": "KE-3-01-13", "typ": "diagnos", "titel": "Diagnos: vattnets kretslopp", "mal": ["KE-3-01.1","KE-3-01.2","KE-3-01.3","KE-3-01.4"], "status": "planerad" },
+            { "id": "KE-3-01-14", "typ": "repetition", "titel": "En gång till: förvandlingarnas namn", "mal": ["KE-3-01.1","KE-3-01.2","KE-3-01.3","KE-3-01.4"], "status": "planerad" },
+            { "id": "KE-3-01-15", "typ": "utmaning", "titel": "Utmaning: dinosauriens vatten", "mal": ["KE-3-01.1","KE-3-01.2","KE-3-01.3","KE-3-01.4"], "status": "planerad" }
+          ] },
+        { "id": "KE-3-02", "titel": "Dela upp blandningar", "termin": "vt", "veckor": 3,
+          "laroplan": ["KE.1-3.4.2","KE.1-3.4.1","KE.1-3.5.1","BI.1-3.4.2","FY.1-3.4.2","BI.1-3.4.1","FY.1-3.4.1","BI.1-3.5.1","FY.1-3.5.1"],
+          "forkunskaper": ["KE-2-01","FY-2-02"],
+          "mal": [
+            { "id": "KE-3-02.1", "text": "Jag kan välja metod för att dela upp en blandning: plocka, sila, använda magnet, filtrera eller avdunsta." },
+            { "id": "KE-3-02.2", "text": "Jag kan förklara hur filtrering och avdunstning fungerar." },
+            { "id": "KE-3-02.3", "text": "Jag kan planera en undersökning i flera steg och dokumentera den." }
+          ],
+          "missuppfattningar": [
+            "Ett filter tar bort allt – även salt som löst sig.",
+            "Ett löst ämne går inte att få tillbaka.",
+            "Vatten som är klart är rent."
+          ],
+          "blad": [
+            { "id": "KE-3-02-01", "typ": "teori", "titel": "Fem sätt att dela upp", "mal": ["KE-3-02.1"], "status": "planerad" },
+            { "id": "KE-3-02-02", "typ": "ovning", "titel": "Vilken metod passar?", "mal": ["KE-3-02.1"], "status": "planerad" },
+            { "id": "KE-3-02-03", "typ": "teori", "titel": "Filtrering – hål som släpper igenom", "mal": ["KE-3-02.2"], "status": "planerad" },
+            { "id": "KE-3-02-04", "typ": "laboration", "titel": "Bästa filtret", "mal": ["KE-3-02.2","KE-3-02.3"], "status": "planerad" },
+            { "id": "KE-3-02-05", "typ": "teori", "titel": "Avdunstning – vattnet går, saltet stannar", "mal": ["KE-3-02.2"], "status": "planerad" },
+            { "id": "KE-3-02-06", "typ": "laboration", "titel": "Saltkristaller på fatet", "mal": ["KE-3-02.2"], "status": "planerad" },
+            { "id": "KE-3-02-07", "typ": "laboration", "titel": "Uppdraget: sand, salt, gem och pärlor", "mal": ["KE-3-02.1","KE-3-02.3"], "status": "planerad" },
+            { "id": "KE-3-02-08", "typ": "ovning", "titel": "Steg för steg", "mal": ["KE-3-02.1","KE-3-02.3"], "status": "planerad" },
+            { "id": "KE-3-02-09", "typ": "teori", "titel": "Klart men inte rent", "mal": ["KE-3-02.2"], "status": "planerad" },
+            { "id": "KE-3-02-10", "typ": "sammanfattning", "titel": "Sammanfattning: dela upp blandningar", "mal": ["KE-3-02.1","KE-3-02.2","KE-3-02.3"], "status": "planerad" },
+            { "id": "KE-3-02-11", "typ": "diagnos", "titel": "Diagnos: dela upp blandningar", "mal": ["KE-3-02.1","KE-3-02.2","KE-3-02.3"], "status": "planerad" },
+            { "id": "KE-3-02-12", "typ": "repetition", "titel": "En gång till: välj metod", "mal": ["KE-3-02.1","KE-3-02.2","KE-3-02.3"], "status": "planerad" },
+            { "id": "KE-3-02-13", "typ": "utmaning", "titel": "Utmaning: skeppsbrottet", "mal": ["KE-3-02.1","KE-3-02.2","KE-3-02.3"], "status": "planerad" }
+          ] },
+        { "id": "KE-3-03", "titel": "Material förr och nu – berättelser och kretslopp", "termin": "vt", "veckor": 2,
+          "laroplan": ["KE.1-3.5.2","KE.1-3.4.1","BI.1-3.5.2","FY.1-3.5.2","BI.1-3.4.1","FY.1-3.4.1"],
+          "forkunskaper": ["KE-2-03"],
+          "mal": [
+            { "id": "KE-3-03.1", "text": "Jag kan berätta en berättelse om hur människor lärt sig något om ämnen och material." },
+            { "id": "KE-3-03.2", "text": "Jag kan sortera material efter egenskaper – också om de är magnetiska – och förklara hur de återvinns." }
+          ],
+          "missuppfattningar": [
+            "Plast har alltid funnits.",
+            "Allt av metall är magnetiskt.",
+            "Det som forskare trodde förr var bara dumheter."
+          ],
+          "blad": [
+            { "id": "KE-3-03-01", "typ": "las", "titel": "Saltets långa resa", "mal": ["KE-3-03.1"], "status": "planerad" },
+            { "id": "KE-3-03-02", "typ": "las", "titel": "Fyra element – en gammal idé som fick ge sig", "mal": ["KE-3-03.1"], "status": "planerad" },
+            { "id": "KE-3-03-03", "typ": "teori", "titel": "Material kan gå runt, runt", "mal": ["KE-3-03.2"], "status": "planerad" },
+            { "id": "KE-3-03-04", "typ": "ovning", "titel": "Sortera efter egenskaper", "mal": ["KE-3-03.2"], "status": "planerad" },
+            { "id": "KE-3-03-05", "typ": "laboration", "titel": "Magneten på återvinningen", "mal": ["KE-3-03.2"], "status": "planerad" },
+            { "id": "KE-3-03-06", "typ": "sammanfattning", "titel": "Sammanfattning: material förr och nu", "mal": ["KE-3-03.1","KE-3-03.2"], "status": "planerad" },
+            { "id": "KE-3-03-07", "typ": "diagnos", "titel": "Diagnos: material förr och nu", "mal": ["KE-3-03.1","KE-3-03.2"], "status": "planerad" },
+            { "id": "KE-3-03-08", "typ": "repetition", "titel": "En gång till: material och återvinning", "mal": ["KE-3-03.1","KE-3-03.2"], "status": "planerad" },
+            { "id": "KE-3-03-09", "typ": "utmaning", "titel": "Utmaning: framtidens material", "mal": ["KE-3-03.1","KE-3-03.2"], "status": "planerad" }
+          ] }
+      ] }
+  ]
+}
