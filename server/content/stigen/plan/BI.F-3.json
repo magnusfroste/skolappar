@@ -559,17 +559,17 @@
             "Kunskap om naturen har alltid funnits i böcker."
           ],
           "blad": [
-            { "id": "BI-3-05-01", "typ": "teori", "titel": "Så arbetar en naturforskare", "mal": ["BI-3-05.1"], "status": "planerad" },
-            { "id": "BI-3-05-02", "typ": "laboration", "titel": "Min ruta på skolgården", "mal": ["BI-3-05.1","BI-3-05.2"], "status": "planerad" },
-            { "id": "BI-3-05-03", "typ": "ovning", "titel": "Från anteckning till tabell", "mal": ["BI-3-05.1"], "status": "planerad" },
-            { "id": "BI-3-05-04", "typ": "las", "titel": "Linné – pojken som älskade blommor", "mal": ["BI-3-05.3"], "status": "planerad" },
-            { "id": "BI-3-05-05", "typ": "las", "titel": "Hur vet vi vart fåglarna flyger?", "mal": ["BI-3-05.3"], "status": "planerad" },
-            { "id": "BI-3-05-06", "typ": "ovning", "titel": "Artbingo", "mal": ["BI-3-05.2"], "status": "planerad" },
-            { "id": "BI-3-05-07", "typ": "skriv", "titel": "Min forskarrapport", "mal": ["BI-3-05.1"], "status": "planerad" },
-            { "id": "BI-3-05-08", "typ": "sammanfattning", "titel": "Sammanfattning: naturforskaren", "mal": ["BI-3-05.1","BI-3-05.2","BI-3-05.3"], "status": "planerad" },
-            { "id": "BI-3-05-09", "typ": "diagnos", "titel": "Diagnos: naturforskaren", "mal": ["BI-3-05.1","BI-3-05.2","BI-3-05.3"], "status": "planerad" },
-            { "id": "BI-3-05-10", "typ": "repetition", "titel": "En gång till: observera och dokumentera", "mal": ["BI-3-05.1","BI-3-05.2","BI-3-05.3"], "status": "planerad" },
-            { "id": "BI-3-05-11", "typ": "utmaning", "titel": "Utmaning: forskarfrågan", "mal": ["BI-3-05.1","BI-3-05.2","BI-3-05.3"], "status": "planerad" }
+            { "id": "BI-3-05-01", "typ": "teori", "titel": "Så arbetar en naturforskare", "mal": ["BI-3-05.1"], "status": "utkast" },
+            { "id": "BI-3-05-02", "typ": "laboration", "titel": "Min ruta på skolgården", "mal": ["BI-3-05.1","BI-3-05.2"], "status": "utkast" },
+            { "id": "BI-3-05-03", "typ": "ovning", "titel": "Från anteckning till tabell", "mal": ["BI-3-05.1"], "status": "utkast" },
+            { "id": "BI-3-05-04", "typ": "las", "titel": "Linné – pojken som älskade blommor", "mal": ["BI-3-05.3"], "status": "utkast" },
+            { "id": "BI-3-05-05", "typ": "las", "titel": "Hur vet vi vart fåglarna flyger?", "mal": ["BI-3-05.3"], "status": "utkast" },
+            { "id": "BI-3-05-06", "typ": "ovning", "titel": "Artbingo", "mal": ["BI-3-05.2"], "status": "utkast" },
+            { "id": "BI-3-05-07", "typ": "skriv", "titel": "Min forskarrapport", "mal": ["BI-3-05.1"], "status": "utkast" },
+            { "id": "BI-3-05-08", "typ": "sammanfattning", "titel": "Sammanfattning: naturforskaren", "mal": ["BI-3-05.1","BI-3-05.2","BI-3-05.3"], "status": "utkast" },
+            { "id": "BI-3-05-09", "typ": "diagnos", "titel": "Diagnos: naturforskaren", "mal": ["BI-3-05.1","BI-3-05.2","BI-3-05.3"], "status": "utkast" },
+            { "id": "BI-3-05-10", "typ": "repetition", "titel": "En gång till: observera och dokumentera", "mal": ["BI-3-05.1","BI-3-05.2","BI-3-05.3"], "status": "utkast" },
+            { "id": "BI-3-05-11", "typ": "utmaning", "titel": "Utmaning: forskarfrågan", "mal": ["BI-3-05.1","BI-3-05.2","BI-3-05.3"], "status": "utkast" }
           ] }
       ] }
   ]
