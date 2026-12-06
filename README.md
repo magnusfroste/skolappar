@@ -188,4 +188,5 @@ again. `JOURNEY=off` stops it.
 
 ## License
 
-MIT
+The code is MIT (`LICENSE`), copyright Skolappar. Kotten, the Skolappar name, recorded voices and pictures are
+not covered by it: `LICENSE-MEDIA.md`.
