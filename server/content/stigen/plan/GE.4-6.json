@@ -1,0 +1,424 @@
+{
+ "amne": "GE",
+ "namn": "Geografi",
+ "laroplan": "LGR22",
+ "ide": "I åk 4–6 blir geografin en lärobok om jorden i tre steg: Sverige (åk 4), Norden och jordens krafter och resurser (åk 5), Europa, klimatet och en hållbar värld (åk 6). Varje år har tre trådar som återkommer och fördjupas: kartan som verktyg (symboler och skala → jämföra länder → gradnät och tematiska kartor), landskapet och processerna som formar det (isen och vattnet → plattor och vulkaner → klimat- och vegetationszoner) och människan i landskapet (var vi bor → hur vi använder naturresurser → hållbar utveckling och levnadsvillkor i världen). Namn och läge övas varje år med blindkartor.",
+ "arskurser": [
+  {
+   "ak": "4",
+   "oversikt": "Åk 4 handlar om Sverige. Vi lär oss läsa kartan på riktigt – symboler, färger och skala – lär känna Sveriges landskap från fjäll till skärgård och förstår hur is, vatten och vind har format landet.",
+   "milstolpar": [
+    "Efter åk 4 kan eleven läsa en karta med hjälp av teckenförklaring, väderstreck och skala.",
+    "Efter åk 4 kan eleven namn och läge på Sveriges landsdelar och på ett urval av hav, sjöar, älvar, berg, öar och städer.",
+    "Efter åk 4 kan eleven beskriva Sveriges naturtyper och ge exempel på hur naturen påverkar var människor bor och arbetar.",
+    "Efter åk 4 kan eleven berätta hur inlandsisen, landhöjningen och rinnande vatten har format landskapet och göra en enkel fältstudie."
+   ],
+   "enheter": [
+    {
+     "id": "GE-4-01",
+     "titel": "Kartan – så läser du den",
+     "termin": "ht",
+     "veckor": 3,
+     "laroplan": [
+      "GE.4-6.3.1",
+      "GE.4-6.3.3"
+     ],
+     "forkunskaper": [
+      "GE-2-01",
+      "GE-3-01"
+     ],
+     "mal": [
+      { "id": "GE-4-01.1", "text": "Jag kan läsa kartans färger och symboler med hjälp av teckenförklaringen." },
+      { "id": "GE-4-01.2", "text": "Jag kan använda väderstreck och mellanväderstreck för att beskriva läge." },
+      { "id": "GE-4-01.3", "text": "Jag kan använda skalan för att räkna ut ett avstånd i verkligheten." },
+      { "id": "GE-4-01.4", "text": "Jag kan förklara skillnaden mellan en topografisk och en tematisk karta." }
+     ],
+     "missuppfattningar": [
+      "Ett större tal i skalan betyder en större och mer detaljerad karta.",
+      "Grönt på kartan betyder alltid skog."
+     ],
+     "blad": [
+      { "id": "GE-4-01-01", "typ": "teori", "titel": "Vad är en karta?", "mal": ["GE-4-01.1"], "status": "utkast" },
+      { "id": "GE-4-01-02", "typ": "teori", "titel": "Färger och symboler", "mal": ["GE-4-01.1"], "status": "utkast" },
+      { "id": "GE-4-01-03", "typ": "ovning", "titel": "Läs teckenförklaringen", "mal": ["GE-4-01.1"], "status": "utkast" },
+      { "id": "GE-4-01-04", "typ": "teori", "titel": "Åtta väderstreck", "mal": ["GE-4-01.2"], "status": "utkast" },
+      { "id": "GE-4-01-05", "typ": "ovning", "titel": "Var ligger det?", "mal": ["GE-4-01.2"], "status": "utkast" },
+      { "id": "GE-4-01-06", "typ": "teori", "titel": "Skala – hur långt är det på riktigt?", "mal": ["GE-4-01.3"], "status": "utkast" },
+      { "id": "GE-4-01-07", "typ": "ovning", "titel": "Räkna med skala", "mal": ["GE-4-01.3"], "status": "utkast" },
+      { "id": "GE-4-01-08", "typ": "ovning", "titel": "Mät med skalstocken", "mal": ["GE-4-01.3"], "status": "utkast" },
+      { "id": "GE-4-01-09", "typ": "teori", "titel": "Topografiska och tematiska kartor", "mal": ["GE-4-01.4"], "status": "utkast" },
+      { "id": "GE-4-01-10", "typ": "ovning", "titel": "Vilken karta behöver du?", "mal": ["GE-4-01.4"], "status": "utkast" },
+      { "id": "GE-4-01-11", "typ": "laboration", "titel": "Kartlägg skolgården i skala", "mal": ["GE-4-01.1", "GE-4-01.3"], "status": "utkast" },
+      { "id": "GE-4-01-12", "typ": "sammanfattning", "titel": "Sammanfattning: Kartan – så läser du den", "mal": ["GE-4-01.1", "GE-4-01.2", "GE-4-01.3", "GE-4-01.4"], "status": "utkast" },
+      { "id": "GE-4-01-13", "typ": "diagnos", "titel": "Diagnos: Kartan – så läser du den", "mal": ["GE-4-01.1", "GE-4-01.2", "GE-4-01.3", "GE-4-01.4"], "status": "utkast" },
+      { "id": "GE-4-01-14", "typ": "repetition", "titel": "En gång till: kartans språk", "mal": ["GE-4-01.1", "GE-4-01.2", "GE-4-01.3", "GE-4-01.4"], "status": "utkast" },
+      { "id": "GE-4-01-15", "typ": "utmaning", "titel": "Utmaning: Ön som inte finns", "mal": ["GE-4-01.1", "GE-4-01.2", "GE-4-01.3", "GE-4-01.4"], "status": "utkast" }
+     ]
+    },
+    {
+     "id": "GE-4-02",
+     "titel": "Sveriges natur och landskap",
+     "termin": "ht",
+     "veckor": 4,
+     "laroplan": [
+      "GE.4-6.1.4",
+      "GE.4-6.1.5",
+      "GE.4-6.3.3"
+     ],
+     "forkunskaper": [
+      "GE-2-02",
+      "GE-4-01"
+     ],
+     "mal": [
+      { "id": "GE-4-02.1", "text": "Jag kan namn och läge på Sveriges landsdelar och på viktiga hav, sjöar, älvar, berg, öar och städer." },
+      { "id": "GE-4-02.2", "text": "Jag kan beskriva fjäll, skogsland, slättbygd, kust och skärgård." },
+      { "id": "GE-4-02.3", "text": "Jag kan förklara hur naturen påverkar var människor bor och vad de arbetar med." },
+      { "id": "GE-4-02.4", "text": "Jag kan beskriva en plats i Sverige med hjälp av kartan." }
+     ],
+     "missuppfattningar": [
+      "Nästan ingen bor i Norrland, och där finns bara fjäll.",
+      "Det är samma klimat i hela Sverige."
+     ],
+     "blad": [
+      { "id": "GE-4-02-01", "typ": "teori", "titel": "Sverige – ett avlångt land", "mal": ["GE-4-02.1"], "status": "planerad" },
+      { "id": "GE-4-02-02", "typ": "ovning", "titel": "Blindkartan: landsdelar, hav och grannar", "mal": ["GE-4-02.1"], "status": "planerad" },
+      { "id": "GE-4-02-03", "typ": "teori", "titel": "Fjällen", "mal": ["GE-4-02.2"], "status": "planerad" },
+      { "id": "GE-4-02-04", "typ": "teori", "titel": "Skogslandet", "mal": ["GE-4-02.2"], "status": "planerad" },
+      { "id": "GE-4-02-05", "typ": "ovning", "titel": "Fjäll och skog", "mal": ["GE-4-02.2"], "status": "planerad" },
+      { "id": "GE-4-02-06", "typ": "teori", "titel": "Slätterna", "mal": ["GE-4-02.2"], "status": "planerad" },
+      { "id": "GE-4-02-07", "typ": "teori", "titel": "Kust och skärgård", "mal": ["GE-4-02.2"], "status": "planerad" },
+      { "id": "GE-4-02-08", "typ": "ovning", "titel": "Fyra landskap", "mal": ["GE-4-02.2"], "status": "planerad" },
+      { "id": "GE-4-02-09", "typ": "teori", "titel": "Sjöar och älvar", "mal": ["GE-4-02.1"], "status": "planerad" },
+      { "id": "GE-4-02-10", "typ": "ovning", "titel": "Blindkartan: sjöar, älvar, öar och städer", "mal": ["GE-4-02.1"], "status": "planerad" },
+      { "id": "GE-4-02-11", "typ": "teori", "titel": "Var bor svenskarna?", "mal": ["GE-4-02.3"], "status": "planerad" },
+      { "id": "GE-4-02-12", "typ": "ovning", "titel": "Naturen och jobben", "mal": ["GE-4-02.3"], "status": "planerad" },
+      { "id": "GE-4-02-13", "typ": "teori", "titel": "Så beskriver du en plats", "mal": ["GE-4-02.4"], "status": "planerad" },
+      { "id": "GE-4-02-14", "typ": "skriv", "titel": "Beskriv en plats i Sverige", "mal": ["GE-4-02.4"], "status": "planerad" },
+      { "id": "GE-4-02-15", "typ": "ovning", "titel": "Platsen på kartan", "mal": ["GE-4-02.4"], "status": "planerad" },
+      { "id": "GE-4-02-16", "typ": "sammanfattning", "titel": "Sammanfattning: Sveriges natur och landskap", "mal": ["GE-4-02.1", "GE-4-02.2", "GE-4-02.3", "GE-4-02.4"], "status": "planerad" },
+      { "id": "GE-4-02-17", "typ": "diagnos", "titel": "Diagnos: Sveriges natur och landskap", "mal": ["GE-4-02.1", "GE-4-02.2", "GE-4-02.3", "GE-4-02.4"], "status": "planerad" },
+      { "id": "GE-4-02-18", "typ": "repetition", "titel": "En gång till: Sverige från fjäll till kust", "mal": ["GE-4-02.1", "GE-4-02.2", "GE-4-02.3", "GE-4-02.4"], "status": "planerad" },
+      { "id": "GE-4-02-19", "typ": "utmaning", "titel": "Utmaning: Den hemliga resan", "mal": ["GE-4-02.1", "GE-4-02.2", "GE-4-02.3", "GE-4-02.4"], "status": "planerad" }
+     ]
+    },
+    {
+     "id": "GE-4-03",
+     "titel": "Så formades landskapet",
+     "termin": "vt",
+     "veckor": 3,
+     "laroplan": [
+      "GE.4-6.1.1",
+      "GE.4-6.3.2",
+      "GE.4-6.1.4"
+     ],
+     "forkunskaper": [
+      "GE-2-03"
+     ],
+     "mal": [
+      { "id": "GE-4-03.1", "text": "Jag kan berätta hur inlandsisen formade landskapet och känna igen dess spår." },
+      { "id": "GE-4-03.2", "text": "Jag kan förklara vad landhöjning är och vad den har betytt." },
+      { "id": "GE-4-03.3", "text": "Jag kan förklara hur vatten, vind och frost nöter på landskapet." },
+      { "id": "GE-4-03.4", "text": "Jag kan göra en enkel fältstudie och berätta vad jag har sett." }
+     ],
+     "missuppfattningar": [
+      "Berg och landskap förändras aldrig.",
+      "Landet höjer sig för att havet sjunker."
+     ],
+     "blad": [
+      { "id": "GE-4-03-01", "typ": "teori", "titel": "Tre kilometer is", "mal": ["GE-4-03.1"], "status": "planerad" },
+      { "id": "GE-4-03-02", "typ": "teori", "titel": "Åsar, flyttblock och sjöar – isens spår", "mal": ["GE-4-03.1"], "status": "planerad" },
+      { "id": "GE-4-03-03", "typ": "ovning", "titel": "Isens spår", "mal": ["GE-4-03.1"], "status": "planerad" },
+      { "id": "GE-4-03-04", "typ": "teori", "titel": "Landet som reser sig", "mal": ["GE-4-03.2"], "status": "planerad" },
+      { "id": "GE-4-03-05", "typ": "ovning", "titel": "Var låg stranden?", "mal": ["GE-4-03.2"], "status": "planerad" },
+      { "id": "GE-4-03-06", "typ": "teori", "titel": "Vatten, vind och frost nöter", "mal": ["GE-4-03.3"], "status": "planerad" },
+      { "id": "GE-4-03-07", "typ": "laboration", "titel": "Floden i sandlådan", "mal": ["GE-4-03.3"], "status": "planerad" },
+      { "id": "GE-4-03-08", "typ": "ovning", "titel": "Vittring och erosion", "mal": ["GE-4-03.3"], "status": "planerad" },
+      { "id": "GE-4-03-09", "typ": "teori", "titel": "Så gör du en fältstudie", "mal": ["GE-4-03.4"], "status": "planerad" },
+      { "id": "GE-4-03-10", "typ": "laboration", "titel": "Fältstudie: läs landskapet", "mal": ["GE-4-03.4"], "status": "planerad" },
+      { "id": "GE-4-03-11", "typ": "ovning", "titel": "Från anteckning till slutsats", "mal": ["GE-4-03.4"], "status": "planerad" },
+      { "id": "GE-4-03-12", "typ": "sammanfattning", "titel": "Sammanfattning: Så formades landskapet", "mal": ["GE-4-03.1", "GE-4-03.2", "GE-4-03.3", "GE-4-03.4"], "status": "planerad" },
+      { "id": "GE-4-03-13", "typ": "diagnos", "titel": "Diagnos: Så formades landskapet", "mal": ["GE-4-03.1", "GE-4-03.2", "GE-4-03.3", "GE-4-03.4"], "status": "planerad" },
+      { "id": "GE-4-03-14", "typ": "repetition", "titel": "En gång till: krafterna som formar landet", "mal": ["GE-4-03.1", "GE-4-03.2", "GE-4-03.3", "GE-4-03.4"], "status": "planerad" },
+      { "id": "GE-4-03-15", "typ": "utmaning", "titel": "Utmaning: Landskapsdetektiven", "mal": ["GE-4-03.1", "GE-4-03.2", "GE-4-03.3", "GE-4-03.4"], "status": "planerad" }
+     ]
+    }
+   ]
+  },
+  {
+   "ak": "5",
+   "oversikt": "Åk 5 vidgar kartan till Norden: fem länder och tre självstyrande områden med fjordar, sjöar, slätter och vulkaner. Vulkanerna leder till jordens inre krafter, och året slutar med naturresurserna – vatten, skog, mark och malm – och hur vi använder dem.",
+   "milstolpar": [
+    "Efter åk 5 kan eleven namn och läge på Nordens länder, huvudstäder, självstyrande områden och ett urval av hav, berg och öar.",
+    "Efter åk 5 kan eleven jämföra natur och försörjning i de nordiska länderna med hjälp av kartor och tabeller.",
+    "Efter åk 5 kan eleven förklara hur jordens plattor ger jordbävningar, vulkaner och bergskedjor och skilja på inre och yttre krafter.",
+    "Efter åk 5 kan eleven ge exempel på naturresurser, var de finns och hur användningen påverkar landskapet och människors livsmiljöer."
+   ],
+   "enheter": [
+    {
+     "id": "GE-5-01",
+     "titel": "Norden",
+     "termin": "ht",
+     "veckor": 4,
+     "laroplan": [
+      "GE.4-6.1.4",
+      "GE.4-6.1.5",
+      "GE.4-6.3.3"
+     ],
+     "forkunskaper": [
+      "GE-4-02"
+     ],
+     "mal": [
+      { "id": "GE-5-01.1", "text": "Jag kan namn och läge på Nordens länder, huvudstäder och självstyrande områden." },
+      { "id": "GE-5-01.2", "text": "Jag kan beskriva naturen i de nordiska länderna och säga vad som är utmärkande för varje land." },
+      { "id": "GE-5-01.3", "text": "Jag kan ge exempel på vad människor i Norden arbetar med och koppla det till naturen." },
+      { "id": "GE-5-01.4", "text": "Jag kan jämföra två nordiska länder med hjälp av kartor och tabeller." }
+     ],
+     "missuppfattningar": [
+      "Norden och Skandinavien är samma sak.",
+      "Grönland är ett eget land som inte hör till Norden."
+     ],
+     "blad": [
+      { "id": "GE-5-01-01", "typ": "teori", "titel": "Norden – fem länder och tre självstyrande områden", "mal": ["GE-5-01.1"], "status": "utkast" },
+      { "id": "GE-5-01-02", "typ": "ovning", "titel": "Blindkartan: Norden", "mal": ["GE-5-01.1"], "status": "utkast" },
+      { "id": "GE-5-01-03", "typ": "teori", "titel": "Danmark – det platta landet", "mal": ["GE-5-01.2"], "status": "utkast" },
+      { "id": "GE-5-01-04", "typ": "teori", "titel": "Norge – fjordar och fjäll", "mal": ["GE-5-01.2"], "status": "utkast" },
+      { "id": "GE-5-01-05", "typ": "ovning", "titel": "Danmark och Norge", "mal": ["GE-5-01.2"], "status": "utkast" },
+      { "id": "GE-5-01-06", "typ": "teori", "titel": "Finland – de tusen sjöarnas land", "mal": ["GE-5-01.2"], "status": "utkast" },
+      { "id": "GE-5-01-07", "typ": "teori", "titel": "Island – eld och is", "mal": ["GE-5-01.2"], "status": "utkast" },
+      { "id": "GE-5-01-08", "typ": "ovning", "titel": "Finland och Island", "mal": ["GE-5-01.2"], "status": "utkast" },
+      { "id": "GE-5-01-09", "typ": "teori", "titel": "Färöarna, Grönland och Åland", "mal": ["GE-5-01.1"], "status": "utkast" },
+      { "id": "GE-5-01-10", "typ": "teori", "titel": "Vad lever man av i Norden?", "mal": ["GE-5-01.3"], "status": "utkast" },
+      { "id": "GE-5-01-11", "typ": "ovning", "titel": "Natur och näringar", "mal": ["GE-5-01.3"], "status": "utkast" },
+      { "id": "GE-5-01-12", "typ": "teori", "titel": "Jämför med karta och tabell", "mal": ["GE-5-01.4"], "status": "utkast" },
+      { "id": "GE-5-01-13", "typ": "ovning", "titel": "Två länder sida vid sida", "mal": ["GE-5-01.4"], "status": "utkast" },
+      { "id": "GE-5-01-14", "typ": "skriv", "titel": "Resebrev från Norden", "mal": ["GE-5-01.2", "GE-5-01.3"], "status": "utkast" },
+      { "id": "GE-5-01-15", "typ": "sammanfattning", "titel": "Sammanfattning: Norden", "mal": ["GE-5-01.1", "GE-5-01.2", "GE-5-01.3", "GE-5-01.4"], "status": "utkast" },
+      { "id": "GE-5-01-16", "typ": "diagnos", "titel": "Diagnos: Norden", "mal": ["GE-5-01.1", "GE-5-01.2", "GE-5-01.3", "GE-5-01.4"], "status": "utkast" },
+      { "id": "GE-5-01-17", "typ": "repetition", "titel": "En gång till: Norden", "mal": ["GE-5-01.1", "GE-5-01.2", "GE-5-01.3", "GE-5-01.4"], "status": "utkast" },
+      { "id": "GE-5-01-18", "typ": "utmaning", "titel": "Utmaning: Nordiska mästerskapet i kartläsning", "mal": ["GE-5-01.1", "GE-5-01.2", "GE-5-01.3", "GE-5-01.4"], "status": "utkast" }
+     ]
+    },
+    {
+     "id": "GE-5-02",
+     "titel": "Jordens inre krafter",
+     "termin": "vt",
+     "veckor": 2,
+     "laroplan": [
+      "GE.4-6.1.1"
+     ],
+     "forkunskaper": [
+      "GE-4-03"
+     ],
+     "mal": [
+      { "id": "GE-5-02.1", "text": "Jag kan beskriva hur jorden är uppbyggd inuti." },
+      { "id": "GE-5-02.2", "text": "Jag kan förklara att jordskorpan består av plattor som rör sig och vad som händer där de möts." },
+      { "id": "GE-5-02.3", "text": "Jag kan förklara hur vulkanutbrott och jordbävningar uppstår." },
+      { "id": "GE-5-02.4", "text": "Jag kan skilja på inre och yttre krafter och ge exempel på båda." }
+     ],
+     "missuppfattningar": [
+      "Vulkaner finns där klimatet är varmt.",
+      "Plattorna flyter omkring på ett hav av flytande lava."
+     ],
+     "blad": [
+      { "id": "GE-5-02-01", "typ": "teori", "titel": "Resan mot jordens mitt", "mal": ["GE-5-02.1"], "status": "planerad" },
+      { "id": "GE-5-02-02", "typ": "ovning", "titel": "Skorpa, mantel och kärna", "mal": ["GE-5-02.1"], "status": "planerad" },
+      { "id": "GE-5-02-03", "typ": "teori", "titel": "Plattor som rör sig", "mal": ["GE-5-02.2"], "status": "planerad" },
+      { "id": "GE-5-02-04", "typ": "laboration", "titel": "Plattgränser av papper", "mal": ["GE-5-02.2"], "status": "planerad" },
+      { "id": "GE-5-02-05", "typ": "ovning", "titel": "Var möts plattorna?", "mal": ["GE-5-02.2"], "status": "planerad" },
+      { "id": "GE-5-02-06", "typ": "teori", "titel": "Vulkaner", "mal": ["GE-5-02.3"], "status": "planerad" },
+      { "id": "GE-5-02-07", "typ": "teori", "titel": "Jordbävningar och tsunamier", "mal": ["GE-5-02.3"], "status": "planerad" },
+      { "id": "GE-5-02-08", "typ": "ovning", "titel": "Utbrott och skalv", "mal": ["GE-5-02.3"], "status": "planerad" },
+      { "id": "GE-5-02-09", "typ": "teori", "titel": "Inre och yttre krafter", "mal": ["GE-5-02.4"], "status": "planerad" },
+      { "id": "GE-5-02-10", "typ": "ovning", "titel": "Bygger upp eller nöter ner?", "mal": ["GE-5-02.4"], "status": "planerad" },
+      { "id": "GE-5-02-11", "typ": "sammanfattning", "titel": "Sammanfattning: Jordens inre krafter", "mal": ["GE-5-02.1", "GE-5-02.2", "GE-5-02.3", "GE-5-02.4"], "status": "planerad" },
+      { "id": "GE-5-02-12", "typ": "diagnos", "titel": "Diagnos: Jordens inre krafter", "mal": ["GE-5-02.1", "GE-5-02.2", "GE-5-02.3", "GE-5-02.4"], "status": "planerad" },
+      { "id": "GE-5-02-13", "typ": "repetition", "titel": "En gång till: jordens inre krafter", "mal": ["GE-5-02.1", "GE-5-02.2", "GE-5-02.3", "GE-5-02.4"], "status": "planerad" },
+      { "id": "GE-5-02-14", "typ": "utmaning", "titel": "Utmaning: Varför har Sverige inga vulkaner?", "mal": ["GE-5-02.1", "GE-5-02.2", "GE-5-02.3", "GE-5-02.4"], "status": "planerad" }
+     ]
+    },
+    {
+     "id": "GE-5-03",
+     "titel": "Naturresurser",
+     "termin": "vt",
+     "veckor": 3,
+     "laroplan": [
+      "GE.4-6.1.2",
+      "GE.4-6.2.1"
+     ],
+     "forkunskaper": [],
+     "mal": [
+      { "id": "GE-5-03.1", "text": "Jag kan förklara vad en naturresurs är och skilja på förnybara och icke förnybara resurser." },
+      { "id": "GE-5-03.2", "text": "Jag kan berätta var vatten, skog, odlingsmark och malm finns i Sverige och i världen." },
+      { "id": "GE-5-03.3", "text": "Jag kan beskriva hur användningen av en naturresurs förändrar landskapet och människors livsmiljö." },
+      { "id": "GE-5-03.4", "text": "Jag kan resonera om hur en naturresurs kan användas hållbart." }
+     ],
+     "missuppfattningar": [
+      "En förnybar resurs kan aldrig ta slut.",
+      "Vattnet på jorden håller på att försvinna."
+     ],
+     "blad": [
+      { "id": "GE-5-03-01", "typ": "teori", "titel": "Vad är en naturresurs?", "mal": ["GE-5-03.1"], "status": "planerad" },
+      { "id": "GE-5-03-02", "typ": "ovning", "titel": "Förnybar eller inte?", "mal": ["GE-5-03.1"], "status": "planerad" },
+      { "id": "GE-5-03-03", "typ": "teori", "titel": "Vatten – den viktigaste resursen", "mal": ["GE-5-03.2"], "status": "planerad" },
+      { "id": "GE-5-03-04", "typ": "ovning", "titel": "Vattnets väg och vattnets brist", "mal": ["GE-5-03.2"], "status": "planerad" },
+      { "id": "GE-5-03-05", "typ": "teori", "titel": "Skogen", "mal": ["GE-5-03.2"], "status": "planerad" },
+      { "id": "GE-5-03-06", "typ": "teori", "titel": "Malm och mineral", "mal": ["GE-5-03.2"], "status": "planerad" },
+      { "id": "GE-5-03-07", "typ": "ovning", "titel": "Var finns resurserna?", "mal": ["GE-5-03.2"], "status": "planerad" },
+      { "id": "GE-5-03-08", "typ": "teori", "titel": "Odlingsmarken", "mal": ["GE-5-03.3"], "status": "planerad" },
+      { "id": "GE-5-03-09", "typ": "teori", "titel": "När resursen förändrar landskapet", "mal": ["GE-5-03.3"], "status": "planerad" },
+      { "id": "GE-5-03-10", "typ": "ovning", "titel": "Före och efter gruvan", "mal": ["GE-5-03.3"], "status": "planerad" },
+      { "id": "GE-5-03-11", "typ": "teori", "titel": "Använda utan att förbruka", "mal": ["GE-5-03.4"], "status": "planerad" },
+      { "id": "GE-5-03-12", "typ": "ovning", "titel": "Hållbart eller inte?", "mal": ["GE-5-03.4"], "status": "planerad" },
+      { "id": "GE-5-03-13", "typ": "laboration", "titel": "Rollkort: gruvan utanför byn", "mal": ["GE-5-03.3", "GE-5-03.4"], "status": "planerad" },
+      { "id": "GE-5-03-14", "typ": "sammanfattning", "titel": "Sammanfattning: Naturresurser", "mal": ["GE-5-03.1", "GE-5-03.2", "GE-5-03.3", "GE-5-03.4"], "status": "planerad" },
+      { "id": "GE-5-03-15", "typ": "diagnos", "titel": "Diagnos: Naturresurser", "mal": ["GE-5-03.1", "GE-5-03.2", "GE-5-03.3", "GE-5-03.4"], "status": "planerad" },
+      { "id": "GE-5-03-16", "typ": "repetition", "titel": "En gång till: naturresurser", "mal": ["GE-5-03.1", "GE-5-03.2", "GE-5-03.3", "GE-5-03.4"], "status": "planerad" },
+      { "id": "GE-5-03-17", "typ": "utmaning", "titel": "Utmaning: Öns resurser", "mal": ["GE-5-03.1", "GE-5-03.2", "GE-5-03.3", "GE-5-03.4"], "status": "planerad" }
+     ]
+    }
+   ]
+  },
+  {
+   "ak": "6",
+   "oversikt": "Åk 6 lyfter blicken till Europa och världen. Vi lär oss gradnätet, Europas natur och länder, varför jorden har olika klimat och växtlighet och hur klimatet styr människors liv. Året slutar med de stora frågorna: fattigdom, hälsa, vatten och en hållbar utveckling.",
+   "milstolpar": [
+    "Efter åk 6 visar eleven grundläggande kunskaper om namn och lägen på platser och regioner i Sverige, Europa och världen (bedöms i slutet av åk 6).",
+    "Efter åk 6 visar eleven grundläggande kunskaper om geografiska förhållanden, mönster och processer och för enkla resonemang om hur naturens processer och människors verksamheter formar och förändrar landskap och livsmiljöer (bedöms i slutet av åk 6).",
+    "Efter åk 6 visar eleven grundläggande kunskaper om miljö- och utvecklingsfrågor och för enkla resonemang om åtgärder som rör hållbar utveckling (bedöms i slutet av åk 6).",
+    "Efter åk 6 använder eleven kartor, gradnät, diagram och fältstudier för att beskriva och förklara förhållanden på olika platser och i olika regioner (bedöms i slutet av åk 6)."
+   ],
+   "enheter": [
+    {
+     "id": "GE-6-01",
+     "titel": "Europa",
+     "termin": "ht",
+     "veckor": 4,
+     "laroplan": [
+      "GE.4-6.1.4",
+      "GE.4-6.1.5",
+      "GE.4-6.3.1",
+      "GE.4-6.3.3"
+     ],
+     "forkunskaper": [
+      "GE-5-01"
+     ],
+     "mal": [
+      { "id": "GE-6-01.1", "text": "Jag kan namn och läge på ett urval av Europas länder, huvudstäder, hav, floder och bergskedjor." },
+      { "id": "GE-6-01.2", "text": "Jag kan ange och hitta en plats med hjälp av gradnätet." },
+      { "id": "GE-6-01.3", "text": "Jag kan beskriva Europas naturlandskap och ge exempel på kulturlandskap." },
+      { "id": "GE-6-01.4", "text": "Jag kan använda tematiska kartor för att beskriva och jämföra regioner i Europa." }
+     ],
+     "missuppfattningar": [
+      "Europa och EU är samma sak.",
+      "England, Storbritannien och Förenade kungariket är tre namn på samma sak."
+     ],
+     "blad": [
+      { "id": "GE-6-01-01", "typ": "teori", "titel": "Världsdelen Europa", "mal": ["GE-6-01.1"], "status": "planerad" },
+      { "id": "GE-6-01-02", "typ": "ovning", "titel": "Blindkartan: Europas hav, halvöar och öar", "mal": ["GE-6-01.1"], "status": "planerad" },
+      { "id": "GE-6-01-03", "typ": "teori", "titel": "Gradnätet – jordens adresser", "mal": ["GE-6-01.2"], "status": "planerad" },
+      { "id": "GE-6-01-04", "typ": "ovning", "titel": "Latitud och longitud", "mal": ["GE-6-01.2"], "status": "planerad" },
+      { "id": "GE-6-01-05", "typ": "teori", "titel": "Berg, slätter och floder", "mal": ["GE-6-01.3"], "status": "planerad" },
+      { "id": "GE-6-01-06", "typ": "ovning", "titel": "Blindkartan: berg och floder", "mal": ["GE-6-01.3"], "status": "planerad" },
+      { "id": "GE-6-01-07", "typ": "teori", "titel": "Runt Medelhavet", "mal": ["GE-6-01.3"], "status": "planerad" },
+      { "id": "GE-6-01-08", "typ": "teori", "titel": "Europas länder och regioner", "mal": ["GE-6-01.1"], "status": "planerad" },
+      { "id": "GE-6-01-09", "typ": "ovning", "titel": "Blindkartan: länder och huvudstäder", "mal": ["GE-6-01.1"], "status": "planerad" },
+      { "id": "GE-6-01-10", "typ": "teori", "titel": "Var bor européerna?", "mal": ["GE-6-01.4"], "status": "planerad" },
+      { "id": "GE-6-01-11", "typ": "ovning", "titel": "Läs en tematisk karta", "mal": ["GE-6-01.4"], "status": "planerad" },
+      { "id": "GE-6-01-12", "typ": "teori", "titel": "EU – länder som samarbetar", "mal": ["GE-6-01.1"], "status": "planerad" },
+      { "id": "GE-6-01-13", "typ": "skriv", "titel": "Analysera ett land i Europa", "mal": ["GE-6-01.4"], "status": "planerad" },
+      { "id": "GE-6-01-14", "typ": "sammanfattning", "titel": "Sammanfattning: Europa", "mal": ["GE-6-01.1", "GE-6-01.2", "GE-6-01.3", "GE-6-01.4"], "status": "planerad" },
+      { "id": "GE-6-01-15", "typ": "diagnos", "titel": "Diagnos: Europa", "mal": ["GE-6-01.1", "GE-6-01.2", "GE-6-01.3", "GE-6-01.4"], "status": "planerad" },
+      { "id": "GE-6-01-16", "typ": "repetition", "titel": "En gång till: Europa", "mal": ["GE-6-01.1", "GE-6-01.2", "GE-6-01.3", "GE-6-01.4"], "status": "planerad" },
+      { "id": "GE-6-01-17", "typ": "utmaning", "titel": "Utmaning: Tågluffen", "mal": ["GE-6-01.1", "GE-6-01.2", "GE-6-01.3", "GE-6-01.4"], "status": "planerad" }
+     ]
+    },
+    {
+     "id": "GE-6-02",
+     "titel": "Klimat och växtlighet",
+     "termin": "ht",
+     "veckor": 3,
+     "laroplan": [
+      "GE.4-6.1.3"
+     ],
+     "forkunskaper": [
+      "GE-6-01"
+     ],
+     "mal": [
+      { "id": "GE-6-02.1", "text": "Jag kan förklara skillnaden mellan väder och klimat." },
+      { "id": "GE-6-02.2", "text": "Jag kan förklara varför det är varmast vid ekvatorn och kallast vid polerna." },
+      { "id": "GE-6-02.3", "text": "Jag kan namnge jordens klimatzoner och vegetationszoner och visa var de ligger." },
+      { "id": "GE-6-02.4", "text": "Jag kan läsa ett klimatdiagram." },
+      { "id": "GE-6-02.5", "text": "Jag kan ge exempel på hur klimatet påverkar hur människor bor och lever." }
+     ],
+     "missuppfattningar": [
+      "Det är varmt vid ekvatorn för att den ligger närmare solen.",
+      "En öken är alltid het och full av sand."
+     ],
+     "blad": [
+      { "id": "GE-6-02-01", "typ": "teori", "titel": "Väder eller klimat?", "mal": ["GE-6-02.1"], "status": "planerad" },
+      { "id": "GE-6-02-02", "typ": "ovning", "titel": "Väder och klimat", "mal": ["GE-6-02.1"], "status": "planerad" },
+      { "id": "GE-6-02-03", "typ": "teori", "titel": "Varför är det varmt vid ekvatorn?", "mal": ["GE-6-02.2"], "status": "planerad" },
+      { "id": "GE-6-02-04", "typ": "laboration", "titel": "Ficklampan och globen", "mal": ["GE-6-02.2"], "status": "planerad" },
+      { "id": "GE-6-02-05", "typ": "ovning", "titel": "Solens strålar", "mal": ["GE-6-02.2"], "status": "planerad" },
+      { "id": "GE-6-02-06", "typ": "teori", "titel": "Fyra klimatzoner", "mal": ["GE-6-02.3"], "status": "planerad" },
+      { "id": "GE-6-02-07", "typ": "ovning", "titel": "Zonerna på kartan", "mal": ["GE-6-02.3"], "status": "planerad" },
+      { "id": "GE-6-02-08", "typ": "teori", "titel": "Från regnskog till tundra", "mal": ["GE-6-02.3"], "status": "planerad" },
+      { "id": "GE-6-02-09", "typ": "ovning", "titel": "Vilken vegetationszon?", "mal": ["GE-6-02.3"], "status": "planerad" },
+      { "id": "GE-6-02-10", "typ": "teori", "titel": "Så läser du ett klimatdiagram", "mal": ["GE-6-02.4"], "status": "planerad" },
+      { "id": "GE-6-02-11", "typ": "ovning", "titel": "Tre klimatdiagram", "mal": ["GE-6-02.4"], "status": "planerad" },
+      { "id": "GE-6-02-12", "typ": "teori", "titel": "Leva i olika klimat", "mal": ["GE-6-02.5"], "status": "planerad" },
+      { "id": "GE-6-02-13", "typ": "ovning", "titel": "Klimatet och människan", "mal": ["GE-6-02.5"], "status": "planerad" },
+      { "id": "GE-6-02-14", "typ": "sammanfattning", "titel": "Sammanfattning: Klimat och växtlighet", "mal": ["GE-6-02.1", "GE-6-02.2", "GE-6-02.3", "GE-6-02.4", "GE-6-02.5"], "status": "planerad" },
+      { "id": "GE-6-02-15", "typ": "diagnos", "titel": "Diagnos: Klimat och växtlighet", "mal": ["GE-6-02.1", "GE-6-02.2", "GE-6-02.3", "GE-6-02.4", "GE-6-02.5"], "status": "planerad" },
+      { "id": "GE-6-02-16", "typ": "repetition", "titel": "En gång till: klimat och växtlighet", "mal": ["GE-6-02.1", "GE-6-02.2", "GE-6-02.3", "GE-6-02.4", "GE-6-02.5"], "status": "planerad" },
+      { "id": "GE-6-02-17", "typ": "utmaning", "titel": "Utmaning: Klimatmysteriet", "mal": ["GE-6-02.1", "GE-6-02.2", "GE-6-02.3", "GE-6-02.4", "GE-6-02.5"], "status": "planerad" }
+     ]
+    },
+    {
+     "id": "GE-6-03",
+     "titel": "En hållbar värld",
+     "termin": "vt",
+     "veckor": 3,
+     "laroplan": [
+      "GE.4-6.2.1",
+      "GE.4-6.2.2",
+      "GE.4-6.1.5",
+      "GE.4-6.1.2"
+     ],
+     "forkunskaper": [
+      "GE-5-03"
+     ],
+     "mal": [
+      { "id": "GE-6-03.1", "text": "Jag kan namn och läge på världsdelar, världshav och ett urval av länder, berg, floder och öknar i världen." },
+      { "id": "GE-6-03.2", "text": "Jag kan förklara vad hållbar utveckling betyder." },
+      { "id": "GE-6-03.3", "text": "Jag kan ge exempel på orsaker till och följder av fattigdom och ohälsa." },
+      { "id": "GE-6-03.4", "text": "Jag kan berätta hur FN och andra arbetar för bättre levnadsvillkor." },
+      { "id": "GE-6-03.5", "text": "Jag kan resonera om hur val som människor och samhällen gör påverkar miljön." }
+     ],
+     "missuppfattningar": [
+      "Det blir bara sämre i världen.",
+      "Det spelar ingen roll vad en enskild människa gör."
+     ],
+     "blad": [
+      { "id": "GE-6-03-01", "typ": "teori", "titel": "Världen på kartan", "mal": ["GE-6-03.1"], "status": "planerad" },
+      { "id": "GE-6-03-02", "typ": "ovning", "titel": "Blindkartan: världen", "mal": ["GE-6-03.1"], "status": "planerad" },
+      { "id": "GE-6-03-03", "typ": "teori", "titel": "Vad är hållbar utveckling?", "mal": ["GE-6-03.2"], "status": "planerad" },
+      { "id": "GE-6-03-04", "typ": "ovning", "titel": "Tre delar som hänger ihop", "mal": ["GE-6-03.2"], "status": "planerad" },
+      { "id": "GE-6-03-05", "typ": "teori", "titel": "Rent vatten – inte för alla", "mal": ["GE-6-03.3"], "status": "planerad" },
+      { "id": "GE-6-03-06", "typ": "teori", "titel": "Skola och hälsa", "mal": ["GE-6-03.3"], "status": "planerad" },
+      { "id": "GE-6-03-07", "typ": "ovning", "titel": "Orsak och följd", "mal": ["GE-6-03.3"], "status": "planerad" },
+      { "id": "GE-6-03-08", "typ": "teori", "titel": "FN och de globala målen", "mal": ["GE-6-03.4"], "status": "planerad" },
+      { "id": "GE-6-03-09", "typ": "ovning", "titel": "Vilket mål handlar det om?", "mal": ["GE-6-03.4"], "status": "planerad" },
+      { "id": "GE-6-03-10", "typ": "teori", "titel": "Dina val och samhällets val", "mal": ["GE-6-03.5"], "status": "planerad" },
+      { "id": "GE-6-03-11", "typ": "ovning", "titel": "Vem kan göra vad?", "mal": ["GE-6-03.5"], "status": "planerad" },
+      { "id": "GE-6-03-12", "typ": "laboration", "titel": "Rollkort: byn får en miljon", "mal": ["GE-6-03.3", "GE-6-03.5"], "status": "planerad" },
+      { "id": "GE-6-03-13", "typ": "sammanfattning", "titel": "Sammanfattning: En hållbar värld", "mal": ["GE-6-03.1", "GE-6-03.2", "GE-6-03.3", "GE-6-03.4", "GE-6-03.5"], "status": "planerad" },
+      { "id": "GE-6-03-14", "typ": "diagnos", "titel": "Diagnos: En hållbar värld", "mal": ["GE-6-03.1", "GE-6-03.2", "GE-6-03.3", "GE-6-03.4", "GE-6-03.5"], "status": "planerad" },
+      { "id": "GE-6-03-15", "typ": "repetition", "titel": "En gång till: en hållbar värld", "mal": ["GE-6-03.1", "GE-6-03.2", "GE-6-03.3", "GE-6-03.4", "GE-6-03.5"], "status": "planerad" },
+      { "id": "GE-6-03-16", "typ": "utmaning", "titel": "Utmaning: Världen 2050", "mal": ["GE-6-03.1", "GE-6-03.2", "GE-6-03.3", "GE-6-03.4", "GE-6-03.5"], "status": "planerad" }
+     ]
+    }
+   ]
+  }
+ ]
+}

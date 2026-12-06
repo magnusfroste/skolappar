@@ -1,0 +1,391 @@
+{
+ "amne": "RE",
+ "namn": "Religionskunskap",
+ "laroplan": "LGR22",
+ "ide": "I åk 4–6 lär vi oss om de fem världsreligionerna i en fast ordning: först vad religion och livsåskådning är och kristendomen (åk 4), sedan judendomen och islam och en jämförelse av de tre besläktade religionerna (åk 5), och till sist hinduismen och buddhismen, religionen i det svenska samhället förr och nu och livsfrågorna (åk 6). Varje religion beskrivs på samma sätt – berättelser och centrala tankar, ritualer och levnadsregler, heliga platser och rum, olika sätt att vara troende – så att eleven kan jämföra. Etiken återkommer varje år. Texterna är sakliga och allsidiga: vi beskriver vad troende gör och tror, med ord som \"kristna tror att …\", och visar alltid att människor inom samma religion lever på olika sätt.",
+ "arskurser": [
+  {
+   "ak": "4",
+   "oversikt": "Åk 4 börjar med frågan vad religion är och hur tro kan synas i en människas liv. Sedan läser vi kristendomen – Jesus, Bibeln, högtiderna, kyrkorummet och de olika kyrkorna – och övar på att resonera om vad som är rätt.",
+   "milstolpar": [
+    "Efter åk 4 kan eleven förklara begreppen religion och livsåskådning och ge exempel på vad religion kan betyda i människors liv.",
+    "Efter åk 4 kan eleven berätta om centrala tankar, berättelser, ritualer och rum i kristendomen och ge exempel på skillnader mellan kristna kyrkor.",
+    "Efter åk 4 kan eleven resonera om en vardaglig moralisk fråga och ge skäl för sin åsikt."
+   ],
+   "enheter": [
+    {
+     "id": "RE-4-01",
+     "titel": "Vad är religion?",
+     "termin": "ht",
+     "veckor": 2,
+     "laroplan": [
+      "RE.4-6.1.6",
+      "RE.4-6.1.1"
+     ],
+     "forkunskaper": [
+      "RE-3-03"
+     ],
+     "mal": [
+      { "id": "RE-4-01.1", "text": "Jag kan förklara vad en religion och en livsåskådning är." },
+      { "id": "RE-4-01.2", "text": "Jag kan ge exempel på hur tro kan synas i en människas vardag." },
+      { "id": "RE-4-01.3", "text": "Jag kan förklara att människor inom samma religion kan tro och leva på olika sätt." }
+     ],
+     "missuppfattningar": [
+      "Alla som hör till en religion tror och gör likadant.",
+      "Den som inte är religiös har ingen livsåskådning."
+     ],
+     "blad": [
+      { "id": "RE-4-01-01", "typ": "teori", "titel": "Stora frågor – olika svar", "mal": ["RE-4-01.1"], "status": "planerad" },
+      { "id": "RE-4-01-02", "typ": "teori", "titel": "Religion och livsåskådning", "mal": ["RE-4-01.1"], "status": "planerad" },
+      { "id": "RE-4-01-03", "typ": "ovning", "titel": "Religion, livsåskådning eller ingetdera?", "mal": ["RE-4-01.1"], "status": "planerad" },
+      { "id": "RE-4-01-04", "typ": "teori", "titel": "Så kan tron synas", "mal": ["RE-4-01.2"], "status": "planerad" },
+      { "id": "RE-4-01-05", "typ": "ovning", "titel": "Tro i vardagen", "mal": ["RE-4-01.2"], "status": "planerad" },
+      { "id": "RE-4-01-06", "typ": "teori", "titel": "Samma religion – olika sätt", "mal": ["RE-4-01.3"], "status": "planerad" },
+      { "id": "RE-4-01-07", "typ": "ovning", "titel": "Fyra personer berättar", "mal": ["RE-4-01.3"], "status": "planerad" },
+      { "id": "RE-4-01-08", "typ": "sammanfattning", "titel": "Sammanfattning: Vad är religion?", "mal": ["RE-4-01.1", "RE-4-01.2", "RE-4-01.3"], "status": "planerad" },
+      { "id": "RE-4-01-09", "typ": "diagnos", "titel": "Diagnos: Vad är religion?", "mal": ["RE-4-01.1", "RE-4-01.2", "RE-4-01.3"], "status": "planerad" },
+      { "id": "RE-4-01-10", "typ": "repetition", "titel": "En gång till: religion och livsåskådning", "mal": ["RE-4-01.1", "RE-4-01.2", "RE-4-01.3"], "status": "planerad" },
+      { "id": "RE-4-01-11", "typ": "utmaning", "titel": "Utmaning: Besökaren från en annan planet", "mal": ["RE-4-01.1", "RE-4-01.2", "RE-4-01.3"], "status": "planerad" }
+     ]
+    },
+    {
+     "id": "RE-4-02",
+     "titel": "Kristendomen",
+     "termin": "ht",
+     "veckor": 4,
+     "laroplan": [
+      "RE.4-6.1.2",
+      "RE.4-6.1.3",
+      "RE.4-6.1.5"
+     ],
+     "forkunskaper": [
+      "RE-4-01",
+      "RE-2-01"
+     ],
+     "mal": [
+      { "id": "RE-4-02.1", "text": "Jag kan berätta om Jesus och om några centrala tankar i kristendomen." },
+      { "id": "RE-4-02.2", "text": "Jag kan berätta hur Bibeln är uppbyggd och återge en av Jesu liknelser." },
+      { "id": "RE-4-02.3", "text": "Jag kan beskriva kristna högtider och ritualer och förklara vad de betyder för troende." },
+      { "id": "RE-4-02.4", "text": "Jag kan beskriva kyrkorummet och vad som görs där." },
+      { "id": "RE-4-02.5", "text": "Jag kan ge exempel på likheter och skillnader mellan katolska, ortodoxa och protestantiska kyrkor." }
+     ],
+     "missuppfattningar": [
+      "Jesus var kristen.",
+      "Julen är kristendomens viktigaste högtid."
+     ],
+     "blad": [
+      { "id": "RE-4-02-01", "typ": "teori", "titel": "Jesus från Nasaret", "mal": ["RE-4-02.1"], "status": "planerad" },
+      { "id": "RE-4-02-02", "typ": "ovning", "titel": "Jesu liv på en tidslinje", "mal": ["RE-4-02.1"], "status": "planerad" },
+      { "id": "RE-4-02-03", "typ": "teori", "titel": "Kärlek, förlåtelse och en Gud som är tre", "mal": ["RE-4-02.1"], "status": "planerad" },
+      { "id": "RE-4-02-04", "typ": "teori", "titel": "Bibeln – två testamenten", "mal": ["RE-4-02.2"], "status": "planerad" },
+      { "id": "RE-4-02-05", "typ": "las", "titel": "Den förlorade sonen", "mal": ["RE-4-02.2"], "status": "planerad" },
+      { "id": "RE-4-02-06", "typ": "ovning", "titel": "Tolka liknelsen", "mal": ["RE-4-02.2"], "status": "planerad" },
+      { "id": "RE-4-02-07", "typ": "teori", "titel": "Påsken – den viktigaste högtiden", "mal": ["RE-4-02.3"], "status": "planerad" },
+      { "id": "RE-4-02-08", "typ": "teori", "titel": "Från dop till begravning", "mal": ["RE-4-02.3"], "status": "planerad" },
+      { "id": "RE-4-02-09", "typ": "ovning", "titel": "Högtider och ritualer", "mal": ["RE-4-02.3"], "status": "planerad" },
+      { "id": "RE-4-02-10", "typ": "teori", "titel": "Kyrkans rum", "mal": ["RE-4-02.4"], "status": "planerad" },
+      { "id": "RE-4-02-11", "typ": "ovning", "titel": "Hitta i kyrkan", "mal": ["RE-4-02.4"], "status": "planerad" },
+      { "id": "RE-4-02-12", "typ": "teori", "titel": "En tro – många kyrkor", "mal": ["RE-4-02.5"], "status": "planerad" },
+      { "id": "RE-4-02-13", "typ": "ovning", "titel": "Tre grenar", "mal": ["RE-4-02.5"], "status": "planerad" },
+      { "id": "RE-4-02-14", "typ": "sammanfattning", "titel": "Sammanfattning: Kristendomen", "mal": ["RE-4-02.1", "RE-4-02.2", "RE-4-02.3", "RE-4-02.4", "RE-4-02.5"], "status": "planerad" },
+      { "id": "RE-4-02-15", "typ": "diagnos", "titel": "Diagnos: Kristendomen", "mal": ["RE-4-02.1", "RE-4-02.2", "RE-4-02.3", "RE-4-02.4", "RE-4-02.5"], "status": "planerad" },
+      { "id": "RE-4-02-16", "typ": "repetition", "titel": "En gång till: kristendomen", "mal": ["RE-4-02.1", "RE-4-02.2", "RE-4-02.3", "RE-4-02.4", "RE-4-02.5"], "status": "planerad" },
+      { "id": "RE-4-02-17", "typ": "utmaning", "titel": "Utmaning: Kyrkoårets hjul", "mal": ["RE-4-02.1", "RE-4-02.2", "RE-4-02.3", "RE-4-02.4", "RE-4-02.5"], "status": "planerad" }
+     ]
+    },
+    {
+     "id": "RE-4-03",
+     "titel": "Vad är rätt?",
+     "termin": "vt",
+     "veckor": 2,
+     "laroplan": [
+      "RE.4-6.3.1"
+     ],
+     "forkunskaper": [
+      "RE-2-03"
+     ],
+     "mal": [
+      { "id": "RE-4-03.1", "text": "Jag kan förklara orden etik och moral." },
+      { "id": "RE-4-03.2", "text": "Jag kan resonera om ett dilemma och ge skäl för och emot." },
+      { "id": "RE-4-03.3", "text": "Jag kan ge exempel på hur den gyllene regeln uttrycks i olika religioner." }
+     ],
+     "missuppfattningar": [
+      "I en moralisk fråga finns det alltid ett svar som alla håller med om.",
+      "Det som är tillåtet är alltid rätt."
+     ],
+     "blad": [
+      { "id": "RE-4-03-01", "typ": "teori", "titel": "Etik och moral", "mal": ["RE-4-03.1"], "status": "planerad" },
+      { "id": "RE-4-03-02", "typ": "ovning", "titel": "Tanken och handlingen", "mal": ["RE-4-03.1"], "status": "planerad" },
+      { "id": "RE-4-03-03", "typ": "teori", "titel": "Dilemman – när inget svar är lätt", "mal": ["RE-4-03.2"], "status": "planerad" },
+      { "id": "RE-4-03-04", "typ": "ovning", "titel": "Dilemmakorten", "mal": ["RE-4-03.2"], "status": "planerad" },
+      { "id": "RE-4-03-05", "typ": "teori", "titel": "Samma regel i många religioner", "mal": ["RE-4-03.3"], "status": "planerad" },
+      { "id": "RE-4-03-06", "typ": "ovning", "titel": "Gyllene regeln på prov", "mal": ["RE-4-03.3"], "status": "planerad" },
+      { "id": "RE-4-03-07", "typ": "sammanfattning", "titel": "Sammanfattning: Vad är rätt?", "mal": ["RE-4-03.1", "RE-4-03.2", "RE-4-03.3"], "status": "planerad" },
+      { "id": "RE-4-03-08", "typ": "diagnos", "titel": "Diagnos: Vad är rätt?", "mal": ["RE-4-03.1", "RE-4-03.2", "RE-4-03.3"], "status": "planerad" },
+      { "id": "RE-4-03-09", "typ": "repetition", "titel": "En gång till: etik i vardagen", "mal": ["RE-4-03.1", "RE-4-03.2", "RE-4-03.3"], "status": "planerad" },
+      { "id": "RE-4-03-10", "typ": "utmaning", "titel": "Utmaning: Skeppsbrottet", "mal": ["RE-4-03.1", "RE-4-03.2", "RE-4-03.3"], "status": "planerad" }
+     ]
+    }
+   ]
+  },
+  {
+   "ak": "5",
+   "oversikt": "Åk 5 ägnas judendomen och islam: berättelserna, levnadsreglerna, högtiderna och de heliga platserna. Året slutar med att vi jämför judendom, kristendom och islam – tre religioner med samma rötter – och granskar hur religioner framställs i medier.",
+   "milstolpar": [
+    "Efter åk 5 kan eleven berätta om centrala tankar, ritualer, levnadsregler och heliga platser i judendomen och islam.",
+    "Efter åk 5 kan eleven jämföra judendom, kristendom och islam och ge exempel på skillnader också inom en religion.",
+    "Efter åk 5 kan eleven ge exempel på hur bilden av en religion i medier kan påverka hur människor ser på varandra."
+   ],
+   "enheter": [
+    {
+     "id": "RE-5-01",
+     "titel": "Judendomen",
+     "termin": "ht",
+     "veckor": 3,
+     "laroplan": [
+      "RE.4-6.1.2",
+      "RE.4-6.1.3",
+      "RE.4-6.1.5"
+     ],
+     "forkunskaper": [
+      "RE-4-02"
+     ],
+     "mal": [
+      { "id": "RE-5-01.1", "text": "Jag kan berätta om Abraham, Mose och förbundet och om tron på en enda Gud." },
+      { "id": "RE-5-01.2", "text": "Jag kan berätta om Tora och om levnadsregler som sabbat och kosher." },
+      { "id": "RE-5-01.3", "text": "Jag kan beskriva synagogan och förklara varför Jerusalem är en helig plats." },
+      { "id": "RE-5-01.4", "text": "Jag kan berätta om några judiska högtider och ritualer i livet." },
+      { "id": "RE-5-01.5", "text": "Jag kan ge exempel på olika sätt att vara jude." }
+     ],
+     "missuppfattningar": [
+      "Judendomen är en gammal religion som inte finns kvar.",
+      "Alla judar följer alla regler på samma sätt."
+     ],
+     "blad": [
+      { "id": "RE-5-01-01", "typ": "teori", "titel": "Abraham, Mose och förbundet", "mal": ["RE-5-01.1"], "status": "planerad" },
+      { "id": "RE-5-01-02", "typ": "ovning", "titel": "Berättelsen om uttåget", "mal": ["RE-5-01.1"], "status": "planerad" },
+      { "id": "RE-5-01-03", "typ": "teori", "titel": "Tora och de många reglerna", "mal": ["RE-5-01.2"], "status": "planerad" },
+      { "id": "RE-5-01-04", "typ": "teori", "titel": "Sabbaten – veckans vilodag", "mal": ["RE-5-01.2"], "status": "planerad" },
+      { "id": "RE-5-01-05", "typ": "ovning", "titel": "Kosher och sabbat", "mal": ["RE-5-01.2"], "status": "planerad" },
+      { "id": "RE-5-01-06", "typ": "teori", "titel": "Synagogan och Jerusalem", "mal": ["RE-5-01.3"], "status": "planerad" },
+      { "id": "RE-5-01-07", "typ": "ovning", "titel": "Hitta i synagogan", "mal": ["RE-5-01.3"], "status": "planerad" },
+      { "id": "RE-5-01-08", "typ": "teori", "titel": "Året och livet: högtider och ritualer", "mal": ["RE-5-01.4"], "status": "planerad" },
+      { "id": "RE-5-01-09", "typ": "ovning", "titel": "Vilken högtid?", "mal": ["RE-5-01.4"], "status": "planerad" },
+      { "id": "RE-5-01-10", "typ": "teori", "titel": "Jude på olika sätt", "mal": ["RE-5-01.5"], "status": "planerad" },
+      { "id": "RE-5-01-11", "typ": "ovning", "titel": "Tre röster", "mal": ["RE-5-01.5"], "status": "planerad" },
+      { "id": "RE-5-01-12", "typ": "sammanfattning", "titel": "Sammanfattning: Judendomen", "mal": ["RE-5-01.1", "RE-5-01.2", "RE-5-01.3", "RE-5-01.4", "RE-5-01.5"], "status": "planerad" },
+      { "id": "RE-5-01-13", "typ": "diagnos", "titel": "Diagnos: Judendomen", "mal": ["RE-5-01.1", "RE-5-01.2", "RE-5-01.3", "RE-5-01.4", "RE-5-01.5"], "status": "planerad" },
+      { "id": "RE-5-01-14", "typ": "repetition", "titel": "En gång till: judendomen", "mal": ["RE-5-01.1", "RE-5-01.2", "RE-5-01.3", "RE-5-01.4", "RE-5-01.5"], "status": "planerad" },
+      { "id": "RE-5-01-15", "typ": "utmaning", "titel": "Utmaning: Sederfatets gåta", "mal": ["RE-5-01.1", "RE-5-01.2", "RE-5-01.3", "RE-5-01.4", "RE-5-01.5"], "status": "planerad" }
+     ]
+    },
+    {
+     "id": "RE-5-02",
+     "titel": "Islam",
+     "termin": "vt",
+     "veckor": 3,
+     "laroplan": [
+      "RE.4-6.1.2",
+      "RE.4-6.1.3",
+      "RE.4-6.1.5"
+     ],
+     "forkunskaper": [
+      "RE-5-01"
+     ],
+     "mal": [
+      { "id": "RE-5-02.1", "text": "Jag kan berätta om Muhammed, Koranen och tron på en enda Gud." },
+      { "id": "RE-5-02.2", "text": "Jag kan förklara islams fem pelare." },
+      { "id": "RE-5-02.3", "text": "Jag kan beskriva moskén och förklara varför Mecka är en helig plats." },
+      { "id": "RE-5-02.4", "text": "Jag kan berätta om ramadan, de två eid-högtiderna och några levnadsregler." },
+      { "id": "RE-5-02.5", "text": "Jag kan ge exempel på olika sätt att vara muslim." }
+     ],
+     "missuppfattningar": [
+      "Allah är en annan gud än den judar och kristna tror på.",
+      "Muslimer tillber Muhammed."
+     ],
+     "blad": [
+      { "id": "RE-5-02-01", "typ": "teori", "titel": "Muhammed och Koranen", "mal": ["RE-5-02.1"], "status": "planerad" },
+      { "id": "RE-5-02-02", "typ": "ovning", "titel": "Ord och begrepp i islam", "mal": ["RE-5-02.1"], "status": "planerad" },
+      { "id": "RE-5-02-03", "typ": "teori", "titel": "De fem pelarna", "mal": ["RE-5-02.2"], "status": "planerad" },
+      { "id": "RE-5-02-04", "typ": "ovning", "titel": "Pelare för pelare", "mal": ["RE-5-02.2"], "status": "planerad" },
+      { "id": "RE-5-02-05", "typ": "teori", "titel": "Moskén och bönen", "mal": ["RE-5-02.3"], "status": "planerad" },
+      { "id": "RE-5-02-06", "typ": "teori", "titel": "Vallfärden till Mecka", "mal": ["RE-5-02.3"], "status": "planerad" },
+      { "id": "RE-5-02-07", "typ": "ovning", "titel": "Hitta i moskén", "mal": ["RE-5-02.3"], "status": "planerad" },
+      { "id": "RE-5-02-08", "typ": "teori", "titel": "Ramadan, eid och levnadsregler", "mal": ["RE-5-02.4"], "status": "planerad" },
+      { "id": "RE-5-02-09", "typ": "ovning", "titel": "Året och vardagen", "mal": ["RE-5-02.4"], "status": "planerad" },
+      { "id": "RE-5-02-10", "typ": "teori", "titel": "Muslim på olika sätt", "mal": ["RE-5-02.5"], "status": "planerad" },
+      { "id": "RE-5-02-11", "typ": "ovning", "titel": "Sunni, shia och många vardagar", "mal": ["RE-5-02.5"], "status": "planerad" },
+      { "id": "RE-5-02-12", "typ": "sammanfattning", "titel": "Sammanfattning: Islam", "mal": ["RE-5-02.1", "RE-5-02.2", "RE-5-02.3", "RE-5-02.4", "RE-5-02.5"], "status": "planerad" },
+      { "id": "RE-5-02-13", "typ": "diagnos", "titel": "Diagnos: Islam", "mal": ["RE-5-02.1", "RE-5-02.2", "RE-5-02.3", "RE-5-02.4", "RE-5-02.5"], "status": "planerad" },
+      { "id": "RE-5-02-14", "typ": "repetition", "titel": "En gång till: islam", "mal": ["RE-5-02.1", "RE-5-02.2", "RE-5-02.3", "RE-5-02.4", "RE-5-02.5"], "status": "planerad" },
+      { "id": "RE-5-02-15", "typ": "utmaning", "titel": "Utmaning: Resan till Mecka", "mal": ["RE-5-02.1", "RE-5-02.2", "RE-5-02.3", "RE-5-02.4", "RE-5-02.5"], "status": "planerad" }
+     ]
+    },
+    {
+     "id": "RE-5-03",
+     "titel": "Tre religioner med samma rötter",
+     "termin": "vt",
+     "veckor": 2,
+     "laroplan": [
+      "RE.4-6.1.5",
+      "RE.4-6.1.3",
+      "RE.4-6.2.1"
+     ],
+     "forkunskaper": [
+      "RE-5-02"
+     ],
+     "mal": [
+      { "id": "RE-5-03.1", "text": "Jag kan beskriva likheter mellan judendom, kristendom och islam." },
+      { "id": "RE-5-03.2", "text": "Jag kan beskriva viktiga skillnader mellan de tre religionerna." },
+      { "id": "RE-5-03.3", "text": "Jag kan ge exempel på hur religioner framställs i medier och hur det kan påverka oss." }
+     ],
+     "missuppfattningar": [
+      "Religionerna har ingenting gemensamt.",
+      "Det medierna visar av en religion är hur alla troende är."
+     ],
+     "blad": [
+      { "id": "RE-5-03-01", "typ": "teori", "titel": "Abrahams barn", "mal": ["RE-5-03.1"], "status": "planerad" },
+      { "id": "RE-5-03-02", "typ": "ovning", "titel": "Lika i tre religioner", "mal": ["RE-5-03.1"], "status": "planerad" },
+      { "id": "RE-5-03-03", "typ": "teori", "titel": "Tre svar på samma frågor", "mal": ["RE-5-03.2"], "status": "planerad" },
+      { "id": "RE-5-03-04", "typ": "ovning", "titel": "Jämför i en tabell", "mal": ["RE-5-03.2"], "status": "planerad" },
+      { "id": "RE-5-03-05", "typ": "teori", "titel": "Jerusalem – helig för tre", "mal": ["RE-5-03.1"], "status": "planerad" },
+      { "id": "RE-5-03-06", "typ": "teori", "titel": "Religioner i medier", "mal": ["RE-5-03.3"], "status": "planerad" },
+      { "id": "RE-5-03-07", "typ": "ovning", "titel": "Källuppgift: rubriken och bilden", "mal": ["RE-5-03.3"], "status": "planerad" },
+      { "id": "RE-5-03-08", "typ": "sammanfattning", "titel": "Sammanfattning: Tre religioner med samma rötter", "mal": ["RE-5-03.1", "RE-5-03.2", "RE-5-03.3"], "status": "planerad" },
+      { "id": "RE-5-03-09", "typ": "diagnos", "titel": "Diagnos: Tre religioner med samma rötter", "mal": ["RE-5-03.1", "RE-5-03.2", "RE-5-03.3"], "status": "planerad" },
+      { "id": "RE-5-03-10", "typ": "repetition", "titel": "En gång till: likheter och skillnader", "mal": ["RE-5-03.1", "RE-5-03.2", "RE-5-03.3"], "status": "planerad" },
+      { "id": "RE-5-03-11", "typ": "utmaning", "titel": "Utmaning: Samtalet vid bordet", "mal": ["RE-5-03.1", "RE-5-03.2", "RE-5-03.3"], "status": "planerad" }
+     ]
+    }
+   ]
+  },
+  {
+   "ak": "6",
+   "oversikt": "Åk 6 möter hinduismen och buddhismen, undersöker hur kristendomen har format Sverige och hur människor i Sverige tror i dag, och avslutar med livets stora frågor: vad är viktigt, vad är rätt och vad händer efter döden?",
+   "milstolpar": [
+    "Efter åk 6 visar eleven grundläggande kunskaper om religioner och för enkla resonemang om likheter och skillnader mellan och inom några religioner samt om vad religion kan betyda för människor (bedöms i slutet av åk 6).",
+    "Efter åk 6 visar eleven grundläggande kunskaper om frågor som rör relationen mellan religion och samhälle (bedöms i slutet av åk 6).",
+    "Efter åk 6 för eleven enkla resonemang om moraliska frågor och livsfrågor (bedöms i slutet av åk 6)."
+   ],
+   "enheter": [
+    {
+     "id": "RE-6-01",
+     "titel": "Hinduism och buddhism",
+     "termin": "ht",
+     "veckor": 4,
+     "laroplan": [
+      "RE.4-6.1.4",
+      "RE.4-6.1.5"
+     ],
+     "forkunskaper": [
+      "RE-5-03"
+     ],
+     "mal": [
+      { "id": "RE-6-01.1", "text": "Jag kan berätta om några huvuddrag i hinduismen: gudar, karma och återfödelse." },
+      { "id": "RE-6-01.2", "text": "Jag kan beskriva hur hinduer kan utöva sin religion hemma, i templet och vid högtider." },
+      { "id": "RE-6-01.3", "text": "Jag kan berätta om Buddha och huvuddragen i hans lära." },
+      { "id": "RE-6-01.4", "text": "Jag kan beskriva hur buddhister kan utöva sin religion." },
+      { "id": "RE-6-01.5", "text": "Jag kan jämföra hinduism och buddhism med varandra och med en annan religion." }
+     ],
+     "missuppfattningar": [
+      "Buddha är buddhismens gud.",
+      "Karma betyder att man får ett straff."
+     ],
+     "blad": [
+      { "id": "RE-6-01-01", "typ": "teori", "titel": "Indiens gamla religion", "mal": ["RE-6-01.1"], "status": "utkast" },
+      { "id": "RE-6-01-02", "typ": "teori", "titel": "En gudom – många gestalter", "mal": ["RE-6-01.1"], "status": "utkast" },
+      { "id": "RE-6-01-03", "typ": "ovning", "titel": "Gudar och begrepp i hinduismen", "mal": ["RE-6-01.1"], "status": "utkast" },
+      { "id": "RE-6-01-04", "typ": "teori", "titel": "Karma och återfödelse", "mal": ["RE-6-01.1"], "status": "utkast" },
+      { "id": "RE-6-01-05", "typ": "teori", "titel": "Puja, Ganges och divali", "mal": ["RE-6-01.2"], "status": "utkast" },
+      { "id": "RE-6-01-06", "typ": "ovning", "titel": "Hinduiskt liv", "mal": ["RE-6-01.2"], "status": "utkast" },
+      { "id": "RE-6-01-07", "typ": "teori", "titel": "Prinsen som blev Buddha", "mal": ["RE-6-01.3"], "status": "utkast" },
+      { "id": "RE-6-01-08", "typ": "teori", "titel": "Buddhas lära", "mal": ["RE-6-01.3"], "status": "utkast" },
+      { "id": "RE-6-01-09", "typ": "ovning", "titel": "Fyra sanningar och en väg", "mal": ["RE-6-01.3"], "status": "utkast" },
+      { "id": "RE-6-01-10", "typ": "teori", "titel": "Att leva som buddhist", "mal": ["RE-6-01.4"], "status": "utkast" },
+      { "id": "RE-6-01-11", "typ": "ovning", "titel": "Tempel, kloster och vardag", "mal": ["RE-6-01.4"], "status": "utkast" },
+      { "id": "RE-6-01-12", "typ": "teori", "titel": "Lika och olika", "mal": ["RE-6-01.5"], "status": "utkast" },
+      { "id": "RE-6-01-13", "typ": "ovning", "titel": "Jämför två religioner", "mal": ["RE-6-01.5"], "status": "utkast" },
+      { "id": "RE-6-01-14", "typ": "sammanfattning", "titel": "Sammanfattning: Hinduism och buddhism", "mal": ["RE-6-01.1", "RE-6-01.2", "RE-6-01.3", "RE-6-01.4", "RE-6-01.5"], "status": "utkast" },
+      { "id": "RE-6-01-15", "typ": "diagnos", "titel": "Diagnos: Hinduism och buddhism", "mal": ["RE-6-01.1", "RE-6-01.2", "RE-6-01.3", "RE-6-01.4", "RE-6-01.5"], "status": "utkast" },
+      { "id": "RE-6-01-16", "typ": "repetition", "titel": "En gång till: hinduism och buddhism", "mal": ["RE-6-01.1", "RE-6-01.2", "RE-6-01.3", "RE-6-01.4", "RE-6-01.5"], "status": "utkast" },
+      { "id": "RE-6-01-17", "typ": "utmaning", "titel": "Utmaning: Fem religioner på en rad", "mal": ["RE-6-01.1", "RE-6-01.2", "RE-6-01.3", "RE-6-01.4", "RE-6-01.5"], "status": "utkast" }
+     ]
+    },
+    {
+     "id": "RE-6-02",
+     "titel": "Religion i Sverige förr och nu",
+     "termin": "vt",
+     "veckor": 3,
+     "laroplan": [
+      "RE.4-6.2.2",
+      "RE.4-6.2.3",
+      "RE.4-6.2.1"
+     ],
+     "forkunskaper": [
+      "RE-3-02"
+     ],
+     "mal": [
+      { "id": "RE-6-02.1", "text": "Jag kan ge exempel på hur kristendomen har format kalender, traditioner och värderingar i Sverige." },
+      { "id": "RE-6-02.2", "text": "Jag kan berätta hur Sverige gick från en enda tillåten kyrka till religionsfrihet." },
+      { "id": "RE-6-02.3", "text": "Jag kan beskriva vilka religioner och livsåskådningar som finns i Sverige i dag." },
+      { "id": "RE-6-02.4", "text": "Jag kan granska hur en religion framställs i en nyhet, en film eller en bild." }
+     ],
+     "missuppfattningar": [
+      "Religionsfrihet betyder bara att man slipper religion.",
+      "Sverige har alltid haft religionsfrihet."
+     ],
+     "blad": [
+      { "id": "RE-6-02-01", "typ": "teori", "titel": "Kristna spår i vardagen", "mal": ["RE-6-02.1"], "status": "planerad" },
+      { "id": "RE-6-02-02", "typ": "ovning", "titel": "Spåren i almanackan", "mal": ["RE-6-02.1"], "status": "planerad" },
+      { "id": "RE-6-02-03", "typ": "teori", "titel": "När alla måste tillhöra kyrkan", "mal": ["RE-6-02.2"], "status": "planerad" },
+      { "id": "RE-6-02-04", "typ": "teori", "titel": "Vägen till religionsfrihet", "mal": ["RE-6-02.2"], "status": "planerad" },
+      { "id": "RE-6-02-05", "typ": "ovning", "titel": "Tidslinje: från tvång till frihet", "mal": ["RE-6-02.2"], "status": "planerad" },
+      { "id": "RE-6-02-06", "typ": "teori", "titel": "Sverige i dag – många sätt att tro", "mal": ["RE-6-02.3"], "status": "planerad" },
+      { "id": "RE-6-02-07", "typ": "ovning", "titel": "Läs diagrammet", "mal": ["RE-6-02.3"], "status": "planerad" },
+      { "id": "RE-6-02-08", "typ": "teori", "titel": "Bilden av religion", "mal": ["RE-6-02.4"], "status": "planerad" },
+      { "id": "RE-6-02-09", "typ": "ovning", "titel": "Källuppgift: tre sätt att visa samma högtid", "mal": ["RE-6-02.4"], "status": "planerad" },
+      { "id": "RE-6-02-10", "typ": "sammanfattning", "titel": "Sammanfattning: Religion i Sverige förr och nu", "mal": ["RE-6-02.1", "RE-6-02.2", "RE-6-02.3", "RE-6-02.4"], "status": "planerad" },
+      { "id": "RE-6-02-11", "typ": "diagnos", "titel": "Diagnos: Religion i Sverige förr och nu", "mal": ["RE-6-02.1", "RE-6-02.2", "RE-6-02.3", "RE-6-02.4"], "status": "planerad" },
+      { "id": "RE-6-02-12", "typ": "repetition", "titel": "En gång till: religion och samhälle", "mal": ["RE-6-02.1", "RE-6-02.2", "RE-6-02.3", "RE-6-02.4"], "status": "planerad" },
+      { "id": "RE-6-02-13", "typ": "utmaning", "titel": "Utmaning: Hemortens religiösa karta", "mal": ["RE-6-02.1", "RE-6-02.2", "RE-6-02.3", "RE-6-02.4"], "status": "planerad" }
+     ]
+    },
+    {
+     "id": "RE-6-03",
+     "titel": "Livets stora frågor",
+     "termin": "vt",
+     "veckor": 2,
+     "laroplan": [
+      "RE.4-6.3.2",
+      "RE.4-6.3.1"
+     ],
+     "forkunskaper": [
+      "RE-4-03"
+     ],
+     "mal": [
+      { "id": "RE-6-03.1", "text": "Jag kan resonera om vad som är viktigt i livet och jämföra olika svar." },
+      { "id": "RE-6-03.2", "text": "Jag kan berätta om olika föreställningar om vad som händer efter döden." },
+      { "id": "RE-6-03.3", "text": "Jag kan resonera om en moralisk fråga med egna argument och med exempel från religioner." }
+     ],
+     "missuppfattningar": [
+      "Alla religioner säger samma sak om livet efter döden.",
+      "En livsfråga kan besvaras med fakta."
+     ],
+     "blad": [
+      { "id": "RE-6-03-01", "typ": "teori", "titel": "Vad är ett gott liv?", "mal": ["RE-6-03.1"], "status": "planerad" },
+      { "id": "RE-6-03-02", "typ": "ovning", "titel": "Viktigast för mig – viktigast för andra", "mal": ["RE-6-03.1"], "status": "planerad" },
+      { "id": "RE-6-03-03", "typ": "teori", "titel": "Vad händer efter döden?", "mal": ["RE-6-03.2"], "status": "planerad" },
+      { "id": "RE-6-03-04", "typ": "ovning", "titel": "Fyra föreställningar", "mal": ["RE-6-03.2"], "status": "planerad" },
+      { "id": "RE-6-03-05", "typ": "teori", "titel": "Ansvar – vems är det?", "mal": ["RE-6-03.3"], "status": "planerad" },
+      { "id": "RE-6-03-06", "typ": "ovning", "titel": "Dilemma: gruppchatten", "mal": ["RE-6-03.3"], "status": "planerad" },
+      { "id": "RE-6-03-07", "typ": "skriv", "titel": "Mitt svar på en stor fråga", "mal": ["RE-6-03.1"], "status": "planerad" },
+      { "id": "RE-6-03-08", "typ": "sammanfattning", "titel": "Sammanfattning: Livets stora frågor", "mal": ["RE-6-03.1", "RE-6-03.2", "RE-6-03.3"], "status": "planerad" },
+      { "id": "RE-6-03-09", "typ": "diagnos", "titel": "Diagnos: Livets stora frågor", "mal": ["RE-6-03.1", "RE-6-03.2", "RE-6-03.3"], "status": "planerad" },
+      { "id": "RE-6-03-10", "typ": "repetition", "titel": "En gång till: livsfrågor och etik", "mal": ["RE-6-03.1", "RE-6-03.2", "RE-6-03.3"], "status": "planerad" },
+      { "id": "RE-6-03-11", "typ": "utmaning", "titel": "Utmaning: Filosofiska rummet", "mal": ["RE-6-03.1", "RE-6-03.2", "RE-6-03.3"], "status": "planerad" }
+     ]
+    }
+   ]
+  }
+ ]
+}

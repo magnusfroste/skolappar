@@ -1,0 +1,915 @@
+{
+  "amne": "BL", "namn": "Bild", "laroplan": "LGR22",
+  "ide": "Bild görs med händerna – bladen ger det papper är bra på: korta teorisidor om bildens byggstenar (linje, form, färg, rum, komposition), prova-på-blad, projektblad med planering och utvärdering, och bildanalys med ord som växer år för år. Tre trådar löper från F till 9: att göra bilder (tekniker och material), att läsa bilder (från \"vad ser du?\" till analys av mediebilder, konst och arkitektur) och att använda bilder med ansvar (från \"fråga först\" till upphovsrätt, yttrandefrihet och integritet). Varje år återkommer trådarna, djupare.",
+  "arskurser": [
+    { "ak": "F",
+      "oversikt": "I förskoleklassen leker vi med linjer, former och färger och berättar om det vi ser i bilder. Bladen är korta, med mycket att rita.",
+      "milstolpar": [
+        "Efter förskoleklassen kan eleven rita olika slags linjer och de vanligaste formerna och säga vad färgerna heter.",
+        "Efter förskoleklassen kan eleven berätta vad som händer i en bild och rita en egen bild till en saga."
+      ],
+      "enheter": [
+        { "id": "BL-F-01", "titel": "Linjer, former och färger", "termin": "ht", "veckor": 4, "del": "forskoleklassen",
+          "laroplan": [],
+          "forkunskaper": [],
+          "mal": [
+            {"id":"BL-F-01.1","text":"Jag kan rita raka, böjda och taggiga linjer."},
+            {"id":"BL-F-01.2","text":"Jag kan hitta och rita cirkel, fyrkant och triangel."},
+            {"id":"BL-F-01.3","text":"Jag kan säga vad färgerna heter."}
+          ],
+          "missuppfattningar": ["Alla runda former är cirklar, alla med hörn är fyrkanter."],
+          "blad": [
+            { "id": "BL-F-01-01", "typ": "teori", "titel": "Linjer kan se olika ut", "mal": ["BL-F-01.1"], "status": "utkast" },
+            { "id": "BL-F-01-02", "typ": "ovning", "titel": "Följ linjen och rita vidare", "mal": ["BL-F-01.1"], "status": "utkast" },
+            { "id": "BL-F-01-03", "typ": "teori", "titel": "Former överallt", "mal": ["BL-F-01.2"], "status": "utkast" },
+            { "id": "BL-F-01-04", "typ": "ovning", "titel": "Jakten på formerna", "mal": ["BL-F-01.2"], "status": "utkast" },
+            { "id": "BL-F-01-05", "typ": "teori", "titel": "Färgernas namn", "mal": ["BL-F-01.3"], "status": "utkast" },
+            { "id": "BL-F-01-06", "typ": "ovning", "titel": "Måla efter färgkoden", "mal": ["BL-F-01.3"], "status": "utkast" },
+            { "id": "BL-F-01-07", "typ": "laboration", "titel": "Bygg en figur av former", "mal": ["BL-F-01.2","BL-F-01.3"], "status": "utkast" },
+            { "id": "BL-F-01-08", "typ": "sammanfattning", "titel": "Sammanfattning: Linjer, former och färger", "mal": ["BL-F-01.1","BL-F-01.2","BL-F-01.3"], "status": "utkast" },
+            { "id": "BL-F-01-09", "typ": "diagnos", "titel": "Diagnos: Linjer, former och färger", "mal": ["BL-F-01.1","BL-F-01.2","BL-F-01.3"], "status": "utkast" },
+            { "id": "BL-F-01-10", "typ": "repetition", "titel": "En gång till: Linjer, former och färger", "mal": ["BL-F-01.1","BL-F-01.2","BL-F-01.3"], "status": "utkast" },
+            { "id": "BL-F-01-11", "typ": "utmaning", "titel": "Utmaning: Linjer, former och färger", "mal": ["BL-F-01.1","BL-F-01.2","BL-F-01.3"], "status": "utkast" }
+          ] },
+        { "id": "BL-F-02", "titel": "Bilder berättar", "termin": "vt", "veckor": 4, "del": "forskoleklassen",
+          "laroplan": [],
+          "forkunskaper": ["BL-F-01"],
+          "mal": [
+            {"id":"BL-F-02.1","text":"Jag kan berätta vad jag ser i en bild."},
+            {"id":"BL-F-02.2","text":"Jag kan rita en bild som visar vad som händer i en saga."},
+            {"id":"BL-F-02.3","text":"Jag kan visa en känsla med en bild."}
+          ],
+          "missuppfattningar": ["En bild visar bara saker – den berättar inget."],
+          "blad": [
+            { "id": "BL-F-02-01", "typ": "teori", "titel": "Vad händer i bilden?", "mal": ["BL-F-02.1"], "status": "planerad" },
+            { "id": "BL-F-02-02", "typ": "ovning", "titel": "Titta noga och berätta", "mal": ["BL-F-02.1"], "status": "planerad" },
+            { "id": "BL-F-02-03", "typ": "las", "titel": "Sagan om räven och den röda bollen", "mal": ["BL-F-02.2"], "status": "planerad" },
+            { "id": "BL-F-02-04", "typ": "ovning", "titel": "Rita vad som händer sen", "mal": ["BL-F-02.2"], "status": "planerad" },
+            { "id": "BL-F-02-05", "typ": "teori", "titel": "Glad, ledsen, arg – ansikten berättar", "mal": ["BL-F-02.3"], "status": "planerad" },
+            { "id": "BL-F-02-06", "typ": "ovning", "titel": "Rita känslan", "mal": ["BL-F-02.3"], "status": "planerad" },
+            { "id": "BL-F-02-07", "typ": "sammanfattning", "titel": "Sammanfattning: Bilder berättar", "mal": ["BL-F-02.1","BL-F-02.2","BL-F-02.3"], "status": "planerad" },
+            { "id": "BL-F-02-08", "typ": "diagnos", "titel": "Diagnos: Bilder berättar", "mal": ["BL-F-02.1","BL-F-02.2","BL-F-02.3"], "status": "planerad" },
+            { "id": "BL-F-02-09", "typ": "repetition", "titel": "En gång till: Bilder berättar", "mal": ["BL-F-02.1","BL-F-02.2","BL-F-02.3"], "status": "planerad" },
+            { "id": "BL-F-02-10", "typ": "utmaning", "titel": "Utmaning: Bilder berättar", "mal": ["BL-F-02.1","BL-F-02.2","BL-F-02.3"], "status": "planerad" }
+          ] }
+      ] },
+    { "ak": "1",
+      "oversikt": "Färgerna står i centrum: grundfärger och blandningar. Vi ritar sagobilder med början, mitt och slut och övar på att titta länge på en bild.",
+      "milstolpar": [
+        "Efter åk 1 kan eleven namnge de tre grundfärgerna och blanda grönt, orange och lila.",
+        "Efter åk 1 kan eleven berätta en händelse i tre bilder och säga vad som är nära och långt bort i en bild.",
+        "Efter åk 1 kan eleven berätta vad en bild föreställer och vad den får en att tänka på."
+      ],
+      "enheter": [
+        { "id": "BL-1-01", "titel": "Färgerna", "termin": "ht", "veckor": 5,
+          "laroplan": ["BL.1-3.2.1","BL.1-3.1.2","BL.1-3.2.2"],
+          "forkunskaper": ["BL-F-01"],
+          "mal": [
+            {"id":"BL-1-01.1","text":"Jag kan säga vilka de tre grundfärgerna är."},
+            {"id":"BL-1-01.2","text":"Jag kan blanda två grundfärger och veta vilken färg det blir."},
+            {"id":"BL-1-01.3","text":"Jag kan göra en färg ljusare och mörkare."}
+          ],
+          "missuppfattningar": ["Grönt är en grundfärg.","Man får mer färg ju mer man blandar – men många färger tillsammans blir bruna."],
+          "blad": [
+            { "id": "BL-1-01-01", "typ": "teori", "titel": "Tre grundfärger", "mal": ["BL-1-01.1"], "status": "planerad" },
+            { "id": "BL-1-01-02", "typ": "ovning", "titel": "Hitta grundfärgerna", "mal": ["BL-1-01.1"], "status": "planerad" },
+            { "id": "BL-1-01-03", "typ": "teori", "titel": "Blanda nya färger", "mal": ["BL-1-01.2"], "status": "planerad" },
+            { "id": "BL-1-01-04", "typ": "laboration", "titel": "Färglabbet: blanda två och två", "mal": ["BL-1-01.2"], "status": "planerad" },
+            { "id": "BL-1-01-05", "typ": "ovning", "titel": "Vilken färg blir det?", "mal": ["BL-1-01.2"], "status": "planerad" },
+            { "id": "BL-1-01-06", "typ": "teori", "titel": "Ljust och mörkt", "mal": ["BL-1-01.3"], "status": "planerad" },
+            { "id": "BL-1-01-07", "typ": "ovning", "titel": "Från ljusast till mörkast", "mal": ["BL-1-01.3"], "status": "planerad" },
+            { "id": "BL-1-01-08", "typ": "projekt", "titel": "Mitt färgmonster", "mal": ["BL-1-01.1","BL-1-01.2","BL-1-01.3"], "status": "planerad" },
+            { "id": "BL-1-01-09", "typ": "sammanfattning", "titel": "Sammanfattning: Färgerna", "mal": ["BL-1-01.1","BL-1-01.2","BL-1-01.3"], "status": "planerad" },
+            { "id": "BL-1-01-10", "typ": "diagnos", "titel": "Diagnos: Färgerna", "mal": ["BL-1-01.1","BL-1-01.2","BL-1-01.3"], "status": "planerad" },
+            { "id": "BL-1-01-11", "typ": "repetition", "titel": "En gång till: Färgerna", "mal": ["BL-1-01.1","BL-1-01.2","BL-1-01.3"], "status": "planerad" },
+            { "id": "BL-1-01-12", "typ": "utmaning", "titel": "Utmaning: Färgerna", "mal": ["BL-1-01.1","BL-1-01.2","BL-1-01.3"], "status": "planerad" }
+          ] },
+        { "id": "BL-1-02", "titel": "Rita en saga", "termin": "vt", "veckor": 5,
+          "laroplan": ["BL.1-3.1.1","BL.1-3.2.1","BL.1-3.2.2"],
+          "forkunskaper": ["BL-F-02"],
+          "mal": [
+            {"id":"BL-1-02.1","text":"Jag kan berätta en händelse i tre bilder: början, mitt och slut."},
+            {"id":"BL-1-02.2","text":"Jag kan visa vad som är nära och vad som är långt bort."},
+            {"id":"BL-1-02.3","text":"Jag kan välja penna, krita eller pensel och säga varför."}
+          ],
+          "missuppfattningar": ["Det som är långt bort ritas lika stort som det som är nära."],
+          "blad": [
+            { "id": "BL-1-02-01", "typ": "teori", "titel": "Början, mitt och slut", "mal": ["BL-1-02.1"], "status": "planerad" },
+            { "id": "BL-1-02-02", "typ": "ovning", "titel": "Sätt bilderna i ordning", "mal": ["BL-1-02.1"], "status": "planerad" },
+            { "id": "BL-1-02-03", "typ": "teori", "titel": "Nära är stort, långt bort är litet", "mal": ["BL-1-02.2"], "status": "planerad" },
+            { "id": "BL-1-02-04", "typ": "ovning", "titel": "Förgrund och bakgrund", "mal": ["BL-1-02.2"], "status": "planerad" },
+            { "id": "BL-1-02-05", "typ": "teori", "titel": "Penna, krita och pensel", "mal": ["BL-1-02.3"], "status": "planerad" },
+            { "id": "BL-1-02-06", "typ": "ovning", "titel": "Vilket verktyg passar?", "mal": ["BL-1-02.3"], "status": "planerad" },
+            { "id": "BL-1-02-07", "typ": "projekt", "titel": "Min sagobild i tre rutor", "mal": ["BL-1-02.1","BL-1-02.2","BL-1-02.3"], "status": "planerad" },
+            { "id": "BL-1-02-08", "typ": "sammanfattning", "titel": "Sammanfattning: Rita en saga", "mal": ["BL-1-02.1","BL-1-02.2","BL-1-02.3"], "status": "planerad" },
+            { "id": "BL-1-02-09", "typ": "diagnos", "titel": "Diagnos: Rita en saga", "mal": ["BL-1-02.1","BL-1-02.2","BL-1-02.3"], "status": "planerad" },
+            { "id": "BL-1-02-10", "typ": "repetition", "titel": "En gång till: Rita en saga", "mal": ["BL-1-02.1","BL-1-02.2","BL-1-02.3"], "status": "planerad" },
+            { "id": "BL-1-02-11", "typ": "utmaning", "titel": "Utmaning: Rita en saga", "mal": ["BL-1-02.1","BL-1-02.2","BL-1-02.3"], "status": "planerad" }
+          ] },
+        { "id": "BL-1-03", "titel": "Titta på bilder", "termin": "vt", "veckor": 4,
+          "laroplan": ["BL.1-3.3.1","BL.1-3.1.2"],
+          "forkunskaper": ["BL-F-02"],
+          "mal": [
+            {"id":"BL-1-03.1","text":"Jag kan berätta vad jag ser i en bild – utan att gissa."},
+            {"id":"BL-1-03.2","text":"Jag kan säga vad bilden får mig att tänka och känna."},
+            {"id":"BL-1-03.3","text":"Jag kan skilja på ett foto, en teckning och en målning."}
+          ],
+          "missuppfattningar": ["Alla ser samma sak i en bild."],
+          "blad": [
+            { "id": "BL-1-03-01", "typ": "teori", "titel": "Jag ser – jag tror – jag undrar", "mal": ["BL-1-03.1","BL-1-03.2"], "status": "planerad" },
+            { "id": "BL-1-03-02", "typ": "ovning", "titel": "Bilddetektiven", "mal": ["BL-1-03.1"], "status": "planerad" },
+            { "id": "BL-1-03-03", "typ": "ovning", "titel": "Vad tänker du på?", "mal": ["BL-1-03.2"], "status": "planerad" },
+            { "id": "BL-1-03-04", "typ": "teori", "titel": "Foto, teckning, målning", "mal": ["BL-1-03.3"], "status": "planerad" },
+            { "id": "BL-1-03-05", "typ": "ovning", "titel": "Sortera bilderna", "mal": ["BL-1-03.3"], "status": "planerad" },
+            { "id": "BL-1-03-06", "typ": "sammanfattning", "titel": "Sammanfattning: Titta på bilder", "mal": ["BL-1-03.1","BL-1-03.2","BL-1-03.3"], "status": "planerad" },
+            { "id": "BL-1-03-07", "typ": "diagnos", "titel": "Diagnos: Titta på bilder", "mal": ["BL-1-03.1","BL-1-03.2","BL-1-03.3"], "status": "planerad" },
+            { "id": "BL-1-03-08", "typ": "repetition", "titel": "En gång till: Titta på bilder", "mal": ["BL-1-03.1","BL-1-03.2","BL-1-03.3"], "status": "planerad" },
+            { "id": "BL-1-03-09", "typ": "utmaning", "titel": "Utmaning: Titta på bilder", "mal": ["BL-1-03.1","BL-1-03.2","BL-1-03.3"], "status": "planerad" }
+          ] }
+      ] },
+    { "ak": "2",
+      "oversikt": "Linjer blir mönster, gamla bilder blir nya i kollage, och bilden lämnar pappret när vi formar i lera och bygger.",
+      "milstolpar": [
+        "Efter åk 2 kan eleven bygga mönster av linjer och former och visa olika ytor (slät, sträv, prickig) i en bild.",
+        "Efter åk 2 kan eleven göra ett kollage av återanvända bilder och berätta vad det visar.",
+        "Efter åk 2 kan eleven forma en enkel figur i lera och bygga en konstruktion som står."
+      ],
+      "enheter": [
+        { "id": "BL-2-01", "titel": "Linjer, mönster och ytor", "termin": "ht", "veckor": 5,
+          "laroplan": ["BL.1-3.2.1","BL.1-3.2.2","BL.1-3.1.2"],
+          "forkunskaper": ["BL-1-01"],
+          "mal": [
+            {"id":"BL-2-01.1","text":"Jag kan göra ett mönster som upprepar sig."},
+            {"id":"BL-2-01.2","text":"Jag kan visa olika ytor med linjer och prickar."},
+            {"id":"BL-2-01.3","text":"Jag kan använda varma och kalla färger."}
+          ],
+          "missuppfattningar": ["Ett mönster är vilken fin bild som helst – det behöver inte upprepa sig."],
+          "blad": [
+            { "id": "BL-2-01-01", "typ": "teori", "titel": "Vad är ett mönster?", "mal": ["BL-2-01.1"], "status": "planerad" },
+            { "id": "BL-2-01-02", "typ": "ovning", "titel": "Fortsätt mönstret", "mal": ["BL-2-01.1"], "status": "planerad" },
+            { "id": "BL-2-01-03", "typ": "teori", "titel": "Ytor: slät, sträv, luddig", "mal": ["BL-2-01.2"], "status": "planerad" },
+            { "id": "BL-2-01-04", "typ": "laboration", "titel": "Gnid fram en yta (frottage)", "mal": ["BL-2-01.2"], "status": "planerad" },
+            { "id": "BL-2-01-05", "typ": "ovning", "titel": "Rita ytan", "mal": ["BL-2-01.2"], "status": "planerad" },
+            { "id": "BL-2-01-06", "typ": "teori", "titel": "Varma och kalla färger", "mal": ["BL-2-01.3"], "status": "planerad" },
+            { "id": "BL-2-01-07", "typ": "ovning", "titel": "Sol eller is?", "mal": ["BL-2-01.3"], "status": "planerad" },
+            { "id": "BL-2-01-08", "typ": "projekt", "titel": "Min mönsterfisk", "mal": ["BL-2-01.1","BL-2-01.2","BL-2-01.3"], "status": "planerad" },
+            { "id": "BL-2-01-09", "typ": "sammanfattning", "titel": "Sammanfattning: Linjer, mönster och ytor", "mal": ["BL-2-01.1","BL-2-01.2","BL-2-01.3"], "status": "planerad" },
+            { "id": "BL-2-01-10", "typ": "diagnos", "titel": "Diagnos: Linjer, mönster och ytor", "mal": ["BL-2-01.1","BL-2-01.2","BL-2-01.3"], "status": "planerad" },
+            { "id": "BL-2-01-11", "typ": "repetition", "titel": "En gång till: Linjer, mönster och ytor", "mal": ["BL-2-01.1","BL-2-01.2","BL-2-01.3"], "status": "planerad" },
+            { "id": "BL-2-01-12", "typ": "utmaning", "titel": "Utmaning: Linjer, mönster och ytor", "mal": ["BL-2-01.1","BL-2-01.2","BL-2-01.3"], "status": "planerad" }
+          ] },
+        { "id": "BL-2-02", "titel": "Kollage – nya bilder av gamla", "termin": "vt", "veckor": 4,
+          "laroplan": ["BL.1-3.1.3","BL.1-3.2.1"],
+          "forkunskaper": ["BL-2-01"],
+          "mal": [
+            {"id":"BL-2-02.1","text":"Jag kan berätta vad ett kollage är."},
+            {"id":"BL-2-02.2","text":"Jag kan klippa, riva och ordna bitar till en ny bild."},
+            {"id":"BL-2-02.3","text":"Jag kan visa för- och bakgrund genom att lägga bitar över varandra."}
+          ],
+          "missuppfattningar": ["Ett kollage är färdigt när pappret är fullt."],
+          "blad": [
+            { "id": "BL-2-02-01", "typ": "teori", "titel": "Vad är ett kollage?", "mal": ["BL-2-02.1"], "status": "planerad" },
+            { "id": "BL-2-02-02", "typ": "ovning", "titel": "Klippa eller riva?", "mal": ["BL-2-02.2"], "status": "planerad" },
+            { "id": "BL-2-02-03", "typ": "teori", "titel": "Lägg över varandra: överlappning", "mal": ["BL-2-02.3"], "status": "planerad" },
+            { "id": "BL-2-02-04", "typ": "ovning", "titel": "Vad ligger framför?", "mal": ["BL-2-02.3"], "status": "planerad" },
+            { "id": "BL-2-02-05", "typ": "projekt", "titel": "Mitt drömrum i kollage", "mal": ["BL-2-02.1","BL-2-02.2","BL-2-02.3"], "status": "planerad" },
+            { "id": "BL-2-02-06", "typ": "sammanfattning", "titel": "Sammanfattning: Kollage – nya bilder av gamla", "mal": ["BL-2-02.1","BL-2-02.2","BL-2-02.3"], "status": "planerad" },
+            { "id": "BL-2-02-07", "typ": "diagnos", "titel": "Diagnos: Kollage – nya bilder av gamla", "mal": ["BL-2-02.1","BL-2-02.2","BL-2-02.3"], "status": "planerad" },
+            { "id": "BL-2-02-08", "typ": "repetition", "titel": "En gång till: Kollage – nya bilder av gamla", "mal": ["BL-2-02.1","BL-2-02.2","BL-2-02.3"], "status": "planerad" },
+            { "id": "BL-2-02-09", "typ": "utmaning", "titel": "Utmaning: Kollage – nya bilder av gamla", "mal": ["BL-2-02.1","BL-2-02.2","BL-2-02.3"], "status": "planerad" }
+          ] },
+        { "id": "BL-2-03", "titel": "Lera och bygge – bilder man kan gå runt", "termin": "vt", "veckor": 5,
+          "laroplan": ["BL.1-3.1.2","BL.1-3.2.2"],
+          "forkunskaper": ["BL-2-01"],
+          "mal": [
+            {"id":"BL-2-03.1","text":"Jag kan forma lera med tummen, rulla och sätta ihop delar."},
+            {"id":"BL-2-03.2","text":"Jag kan bygga något som står stadigt."},
+            {"id":"BL-2-03.3","text":"Jag kan säga skillnaden mellan en platt bild och en form man kan gå runt."}
+          ],
+          "missuppfattningar": ["Lerdelar sitter ihop av sig själva – de behöver inte rispas och fuktas."],
+          "blad": [
+            { "id": "BL-2-03-01", "typ": "teori", "titel": "Platt bild eller form i rummet?", "mal": ["BL-2-03.3"], "status": "planerad" },
+            { "id": "BL-2-03-02", "typ": "ovning", "titel": "Platt eller rund om?", "mal": ["BL-2-03.3"], "status": "planerad" },
+            { "id": "BL-2-03-03", "typ": "teori", "titel": "Så formar du lera", "mal": ["BL-2-03.1"], "status": "planerad" },
+            { "id": "BL-2-03-04", "typ": "ovning", "titel": "Rätt ordning med leran", "mal": ["BL-2-03.1"], "status": "planerad" },
+            { "id": "BL-2-03-05", "typ": "teori", "titel": "Bygg så att det står", "mal": ["BL-2-03.2"], "status": "planerad" },
+            { "id": "BL-2-03-06", "typ": "laboration", "titel": "Tornet av papper", "mal": ["BL-2-03.2"], "status": "planerad" },
+            { "id": "BL-2-03-07", "typ": "projekt", "titel": "Mitt djur i lera", "mal": ["BL-2-03.1","BL-2-03.3"], "status": "planerad" },
+            { "id": "BL-2-03-08", "typ": "sammanfattning", "titel": "Sammanfattning: Lera och bygge – bilder man kan gå runt", "mal": ["BL-2-03.1","BL-2-03.2","BL-2-03.3"], "status": "planerad" },
+            { "id": "BL-2-03-09", "typ": "diagnos", "titel": "Diagnos: Lera och bygge – bilder man kan gå runt", "mal": ["BL-2-03.1","BL-2-03.2","BL-2-03.3"], "status": "planerad" },
+            { "id": "BL-2-03-10", "typ": "repetition", "titel": "En gång till: Lera och bygge – bilder man kan gå runt", "mal": ["BL-2-03.1","BL-2-03.2","BL-2-03.3"], "status": "planerad" },
+            { "id": "BL-2-03-11", "typ": "utmaning", "titel": "Utmaning: Lera och bygge – bilder man kan gå runt", "mal": ["BL-2-03.1","BL-2-03.2","BL-2-03.3"], "status": "planerad" }
+          ] }
+      ] },
+    { "ak": "3",
+      "oversikt": "Kameran blir ett verktyg, bilder från förr får berätta, och vi börjar fråga vem bilden visar – och vem den inte visar.",
+      "milstolpar": [
+        "Efter åk 3 kan eleven ta ett foto med tydligt motiv och välja närbild eller helbild.",
+        "Efter åk 3 kan eleven fråga om lov före fotografering och berätta varför.",
+        "Efter åk 3 kan eleven berätta vad en bild från förr och en bild från nu visar och vad de berättar.",
+        "Efter åk 3 kan eleven ge exempel på hur bilder kan visa pojkar och flickor på ett snävt sätt."
+      ],
+      "enheter": [
+        { "id": "BL-3-01", "titel": "Fota och berätta", "termin": "ht", "veckor": 5,
+          "laroplan": ["BL.1-3.1.4","BL.1-3.1.5","BL.1-3.2.2"],
+          "forkunskaper": ["BL-1-02"],
+          "mal": [
+            {"id":"BL-3-01.1","text":"Jag kan välja motiv och bestämma vad som ska vara med i bilden."},
+            {"id":"BL-3-01.2","text":"Jag kan välja mellan närbild och helbild."},
+            {"id":"BL-3-01.3","text":"Jag vet att jag ska fråga om lov innan jag fotar någon eller visar en bild av någon, och kan förklara varför."},
+            {"id":"BL-3-01.4","text":"Jag kan berätta hur en bild flyttas från kamera till skärm eller papper."}
+          ],
+          "missuppfattningar": ["Den som tar bilden bestämmer själv över den, även om någon annan är med.","Ett foto visar alltid allt som fanns där."],
+          "blad": [
+            { "id": "BL-3-01-01", "typ": "teori", "titel": "Vad ska vara med i bilden?", "mal": ["BL-3-01.1"], "status": "utkast" },
+            { "id": "BL-3-01-02", "typ": "laboration", "titel": "Sökaren: titta genom en ram", "mal": ["BL-3-01.1"], "status": "utkast" },
+            { "id": "BL-3-01-03", "typ": "teori", "titel": "Närbild och helbild", "mal": ["BL-3-01.2"], "status": "utkast" },
+            { "id": "BL-3-01-04", "typ": "ovning", "titel": "Vilken bild passar?", "mal": ["BL-3-01.1","BL-3-01.2"], "status": "utkast" },
+            { "id": "BL-3-01-05", "typ": "teori", "titel": "Fråga först!", "mal": ["BL-3-01.3"], "status": "utkast" },
+            { "id": "BL-3-01-06", "typ": "ovning", "titel": "Får jag fota? Får jag visa?", "mal": ["BL-3-01.3"], "status": "utkast" },
+            { "id": "BL-3-01-07", "typ": "teori", "titel": "Från kamera till skärm", "mal": ["BL-3-01.4"], "status": "utkast" },
+            { "id": "BL-3-01-08", "typ": "ovning", "titel": "Bildens väg", "mal": ["BL-3-01.4"], "status": "utkast" },
+            { "id": "BL-3-01-09", "typ": "projekt", "titel": "Min dag i fem foton", "mal": ["BL-3-01.1","BL-3-01.2","BL-3-01.3"], "status": "utkast" },
+            { "id": "BL-3-01-10", "typ": "sammanfattning", "titel": "Sammanfattning: Fota och berätta", "mal": ["BL-3-01.1","BL-3-01.2","BL-3-01.3","BL-3-01.4"], "status": "utkast" },
+            { "id": "BL-3-01-11", "typ": "diagnos", "titel": "Diagnos: Fota och berätta", "mal": ["BL-3-01.1","BL-3-01.2","BL-3-01.3","BL-3-01.4"], "status": "utkast" },
+            { "id": "BL-3-01-12", "typ": "repetition", "titel": "En gång till: Fota och berätta", "mal": ["BL-3-01.1","BL-3-01.2","BL-3-01.3","BL-3-01.4"], "status": "utkast" },
+            { "id": "BL-3-01-13", "typ": "utmaning", "titel": "Utmaning: Fota och berätta", "mal": ["BL-3-01.1","BL-3-01.2","BL-3-01.3","BL-3-01.4"], "status": "utkast" }
+          ] },
+        { "id": "BL-3-02", "titel": "Bilder förr och nu", "termin": "vt", "veckor": 5,
+          "laroplan": ["BL.1-3.3.1","BL.1-3.1.1"],
+          "forkunskaper": ["BL-1-03"],
+          "mal": [
+            {"id":"BL-3-02.1","text":"Jag kan berätta vad en hällristning och en gammal målning visar."},
+            {"id":"BL-3-02.2","text":"Jag kan säga skillnaden mellan en konstbild och en dokumentär bild."},
+            {"id":"BL-3-02.3","text":"Jag kan jämföra en bild från förr med en bild från nu."}
+          ],
+          "missuppfattningar": ["Gamla bilder är sämre gjorda än nya.","Ett foto är alltid sant och en målning alltid påhittad."],
+          "blad": [
+            { "id": "BL-3-02-01", "typ": "teori", "titel": "Bilder huggna i sten", "mal": ["BL-3-02.1"], "status": "planerad" },
+            { "id": "BL-3-02-02", "typ": "ovning", "titel": "Läs hällristningen", "mal": ["BL-3-02.1"], "status": "planerad" },
+            { "id": "BL-3-02-03", "typ": "teori", "titel": "Måla för att visa – innan kameran fanns", "mal": ["BL-3-02.1","BL-3-02.3"], "status": "planerad" },
+            { "id": "BL-3-02-04", "typ": "teori", "titel": "Konstbild eller dokumentär bild?", "mal": ["BL-3-02.2"], "status": "planerad" },
+            { "id": "BL-3-02-05", "typ": "ovning", "titel": "Sortera: visa eller uttrycka?", "mal": ["BL-3-02.2"], "status": "planerad" },
+            { "id": "BL-3-02-06", "typ": "ovning", "titel": "Förr och nu – jämför", "mal": ["BL-3-02.3"], "status": "planerad" },
+            { "id": "BL-3-02-07", "typ": "projekt", "titel": "Min egen hällristning", "mal": ["BL-3-02.1"], "status": "planerad" },
+            { "id": "BL-3-02-08", "typ": "sammanfattning", "titel": "Sammanfattning: Bilder förr och nu", "mal": ["BL-3-02.1","BL-3-02.2","BL-3-02.3"], "status": "planerad" },
+            { "id": "BL-3-02-09", "typ": "diagnos", "titel": "Diagnos: Bilder förr och nu", "mal": ["BL-3-02.1","BL-3-02.2","BL-3-02.3"], "status": "planerad" },
+            { "id": "BL-3-02-10", "typ": "repetition", "titel": "En gång till: Bilder förr och nu", "mal": ["BL-3-02.1","BL-3-02.2","BL-3-02.3"], "status": "planerad" },
+            { "id": "BL-3-02-11", "typ": "utmaning", "titel": "Utmaning: Bilder förr och nu", "mal": ["BL-3-02.1","BL-3-02.2","BL-3-02.3"], "status": "planerad" }
+          ] },
+        { "id": "BL-3-03", "titel": "Vem är på bilden?", "termin": "vt", "veckor": 4,
+          "laroplan": ["BL.1-3.3.2","BL.1-3.1.1","BL.1-3.1.3"],
+          "forkunskaper": ["BL-1-03"],
+          "mal": [
+            {"id":"BL-3-03.1","text":"Jag kan berätta hur flickor och pojkar ofta visas i bilder för barn."},
+            {"id":"BL-3-03.2","text":"Jag kan förklara vad en stereotyp är med ett exempel."},
+            {"id":"BL-3-03.3","text":"Jag kan göra en bild som visar någon på ett nytt sätt."}
+          ],
+          "missuppfattningar": ["Bilder visar bara hur det är – de påverkar inte hur vi tänker."],
+          "blad": [
+            { "id": "BL-3-03-01", "typ": "teori", "titel": "Rosa och blått – vem bestämde det?", "mal": ["BL-3-03.1"], "status": "planerad" },
+            { "id": "BL-3-03-02", "typ": "ovning", "titel": "Titta på leksakssidan", "mal": ["BL-3-03.1"], "status": "planerad" },
+            { "id": "BL-3-03-03", "typ": "teori", "titel": "Vad är en stereotyp?", "mal": ["BL-3-03.2"], "status": "planerad" },
+            { "id": "BL-3-03-04", "typ": "ovning", "titel": "Stämmer det alltid?", "mal": ["BL-3-03.2"], "status": "planerad" },
+            { "id": "BL-3-03-05", "typ": "projekt", "titel": "Vänd på bilden: en hjälte på nytt sätt", "mal": ["BL-3-03.3"], "status": "planerad" },
+            { "id": "BL-3-03-06", "typ": "sammanfattning", "titel": "Sammanfattning: Vem är på bilden?", "mal": ["BL-3-03.1","BL-3-03.2","BL-3-03.3"], "status": "planerad" },
+            { "id": "BL-3-03-07", "typ": "diagnos", "titel": "Diagnos: Vem är på bilden?", "mal": ["BL-3-03.1","BL-3-03.2","BL-3-03.3"], "status": "planerad" },
+            { "id": "BL-3-03-08", "typ": "repetition", "titel": "En gång till: Vem är på bilden?", "mal": ["BL-3-03.1","BL-3-03.2","BL-3-03.3"], "status": "planerad" },
+            { "id": "BL-3-03-09", "typ": "utmaning", "titel": "Utmaning: Vem är på bilden?", "mal": ["BL-3-03.1","BL-3-03.2","BL-3-03.3"], "status": "planerad" }
+          ] }
+      ] },
+    { "ak": "4",
+      "oversikt": "Färgläran byggs ut till färgcirkeln, berättandet blir serier, en bild blir många i tryck och bildsamtalet får ord.",
+      "milstolpar": [
+        "Efter åk 4 kan eleven använda färgcirkeln: primär-, sekundär- och komplementfärger.",
+        "Efter åk 4 kan eleven berätta en kort historia som serie med rutor, pratbubblor och olika bildutsnitt.",
+        "Efter åk 4 kan eleven göra ett enkelt tryck och förklara varför bilden blir spegelvänd.",
+        "Efter åk 4 kan eleven beskriva en bild med orden motiv, förgrund, bakgrund och färg."
+      ],
+      "enheter": [
+        { "id": "BL-4-01", "titel": "Färgcirkeln", "termin": "ht", "veckor": 5,
+          "laroplan": ["BL.4-6.2.1","BL.4-6.1.2","BL.4-6.2.2"],
+          "forkunskaper": ["BL-1-01","BL-2-01"],
+          "mal": [
+            {"id":"BL-4-01.1","text":"Jag kan placera primär- och sekundärfärgerna i färgcirkeln."},
+            {"id":"BL-4-01.2","text":"Jag kan hitta en färgs komplementfärg och använda den för kontrast."},
+            {"id":"BL-4-01.3","text":"Jag kan blanda en valörskala från ljust till mörkt."},
+            {"id":"BL-4-01.4","text":"Jag kan sköta akvarell- och täckfärg och penslar på rätt sätt."}
+          ],
+          "missuppfattningar": ["Svart och vitt är färger i färgcirkeln.","Komplementfärger \"passar ihop\" för att de liknar varandra."],
+          "blad": [
+            { "id": "BL-4-01-01", "typ": "teori", "titel": "Färgcirkeln – färgernas karta", "mal": ["BL-4-01.1"], "status": "utkast" },
+            { "id": "BL-4-01-02", "typ": "ovning", "titel": "Fyll i färgcirkeln", "mal": ["BL-4-01.1"], "status": "utkast" },
+            { "id": "BL-4-01-03", "typ": "teori", "titel": "Komplementfärger: motsatser som lyser", "mal": ["BL-4-01.2"], "status": "utkast" },
+            { "id": "BL-4-01-04", "typ": "laboration", "titel": "Efterbilden: stirra på rött, se grönt", "mal": ["BL-4-01.2"], "status": "utkast" },
+            { "id": "BL-4-01-05", "typ": "ovning", "titel": "Hitta motsatsen", "mal": ["BL-4-01.2"], "status": "utkast" },
+            { "id": "BL-4-01-06", "typ": "teori", "titel": "Valör: ljust, mörkt och allt emellan", "mal": ["BL-4-01.3"], "status": "utkast" },
+            { "id": "BL-4-01-07", "typ": "ovning", "titel": "Valörtrappan", "mal": ["BL-4-01.3"], "status": "utkast" },
+            { "id": "BL-4-01-08", "typ": "teori", "titel": "Färg och pensel – så sköter du dem", "mal": ["BL-4-01.4"], "status": "utkast" },
+            { "id": "BL-4-01-09", "typ": "ovning", "titel": "Vad gick fel med penseln?", "mal": ["BL-4-01.4"], "status": "utkast" },
+            { "id": "BL-4-01-10", "typ": "projekt", "titel": "Landskap i varmt och kallt", "mal": ["BL-4-01.1","BL-4-01.2","BL-4-01.3"], "status": "utkast" },
+            { "id": "BL-4-01-11", "typ": "sammanfattning", "titel": "Sammanfattning: Färgcirkeln", "mal": ["BL-4-01.1","BL-4-01.2","BL-4-01.3","BL-4-01.4"], "status": "utkast" },
+            { "id": "BL-4-01-12", "typ": "diagnos", "titel": "Diagnos: Färgcirkeln", "mal": ["BL-4-01.1","BL-4-01.2","BL-4-01.3","BL-4-01.4"], "status": "utkast" },
+            { "id": "BL-4-01-13", "typ": "repetition", "titel": "En gång till: Färgcirkeln", "mal": ["BL-4-01.1","BL-4-01.2","BL-4-01.3","BL-4-01.4"], "status": "utkast" },
+            { "id": "BL-4-01-14", "typ": "utmaning", "titel": "Utmaning: Färgcirkeln", "mal": ["BL-4-01.1","BL-4-01.2","BL-4-01.3","BL-4-01.4"], "status": "utkast" }
+          ] },
+        { "id": "BL-4-02", "titel": "Serier – berätta i rutor", "termin": "ht", "veckor": 5,
+          "laroplan": ["BL.4-6.1.1","BL.4-6.2.2","BL.4-6.2.1"],
+          "forkunskaper": ["BL-1-02"],
+          "mal": [
+            {"id":"BL-4-02.1","text":"Jag kan använda seriens delar: ruta, pratbubbla, tankebubbla, textplatta och ljudord."},
+            {"id":"BL-4-02.2","text":"Jag kan välja bildutsnitt: helbild, halvbild och närbild."},
+            {"id":"BL-4-02.3","text":"Jag kan planera en serie med början, vändpunkt och slut."},
+            {"id":"BL-4-02.4","text":"Jag kan visa rörelse och känslor med fartstreck och symboler."}
+          ],
+          "missuppfattningar": ["En serie är bättre ju mer text den har.","Rutorna läses i vilken ordning som helst."],
+          "blad": [
+            { "id": "BL-4-02-01", "typ": "teori", "titel": "Seriens språk", "mal": ["BL-4-02.1"], "status": "planerad" },
+            { "id": "BL-4-02-02", "typ": "ovning", "titel": "Vilken bubbla?", "mal": ["BL-4-02.1"], "status": "planerad" },
+            { "id": "BL-4-02-03", "typ": "teori", "titel": "Helbild, halvbild, närbild", "mal": ["BL-4-02.2"], "status": "planerad" },
+            { "id": "BL-4-02-04", "typ": "ovning", "titel": "Välj utsnitt till rutan", "mal": ["BL-4-02.2"], "status": "planerad" },
+            { "id": "BL-4-02-05", "typ": "teori", "titel": "Fartstreck, svettdroppar och ljudord", "mal": ["BL-4-02.4"], "status": "planerad" },
+            { "id": "BL-4-02-06", "typ": "ovning", "titel": "Rita vad som hörs och känns", "mal": ["BL-4-02.4"], "status": "planerad" },
+            { "id": "BL-4-02-07", "typ": "teori", "titel": "Planera med synopsis och skiss", "mal": ["BL-4-02.3"], "status": "planerad" },
+            { "id": "BL-4-02-08", "typ": "projekt", "titel": "Min serie på en sida", "mal": ["BL-4-02.1","BL-4-02.2","BL-4-02.3","BL-4-02.4"], "status": "planerad" },
+            { "id": "BL-4-02-09", "typ": "sammanfattning", "titel": "Sammanfattning: Serier – berätta i rutor", "mal": ["BL-4-02.1","BL-4-02.2","BL-4-02.3","BL-4-02.4"], "status": "planerad" },
+            { "id": "BL-4-02-10", "typ": "diagnos", "titel": "Diagnos: Serier – berätta i rutor", "mal": ["BL-4-02.1","BL-4-02.2","BL-4-02.3","BL-4-02.4"], "status": "planerad" },
+            { "id": "BL-4-02-11", "typ": "repetition", "titel": "En gång till: Serier – berätta i rutor", "mal": ["BL-4-02.1","BL-4-02.2","BL-4-02.3","BL-4-02.4"], "status": "planerad" },
+            { "id": "BL-4-02-12", "typ": "utmaning", "titel": "Utmaning: Serier – berätta i rutor", "mal": ["BL-4-02.1","BL-4-02.2","BL-4-02.3","BL-4-02.4"], "status": "planerad" }
+          ] },
+        { "id": "BL-4-03", "titel": "Tryck – en bild blir många", "termin": "vt", "veckor": 4,
+          "laroplan": ["BL.4-6.1.2","BL.4-6.2.2"],
+          "forkunskaper": ["BL-2-01"],
+          "mal": [
+            {"id":"BL-4-03.1","text":"Jag kan förklara hur ett högtryck fungerar."},
+            {"id":"BL-4-03.2","text":"Jag kan förklara varför en tryckt bild blir spegelvänd."},
+            {"id":"BL-4-03.3","text":"Jag kan göra ett tryck i flera exemplar och numrera dem."}
+          ],
+          "missuppfattningar": ["Det man skär bort blir svart i trycket."],
+          "blad": [
+            { "id": "BL-4-03-01", "typ": "teori", "titel": "Stämpeln – det enklaste trycket", "mal": ["BL-4-03.1"], "status": "planerad" },
+            { "id": "BL-4-03-02", "typ": "teori", "titel": "Spegelvänt!", "mal": ["BL-4-03.2"], "status": "planerad" },
+            { "id": "BL-4-03-03", "typ": "ovning", "titel": "Hur blir trycket?", "mal": ["BL-4-03.1","BL-4-03.2"], "status": "planerad" },
+            { "id": "BL-4-03-04", "typ": "laboration", "titel": "Tryck med potatis eller sudd", "mal": ["BL-4-03.1","BL-4-03.2"], "status": "planerad" },
+            { "id": "BL-4-03-05", "typ": "teori", "titel": "Från platta till upplaga", "mal": ["BL-4-03.3"], "status": "planerad" },
+            { "id": "BL-4-03-06", "typ": "ovning", "titel": "Rätt ordning i tryckeriet", "mal": ["BL-4-03.3"], "status": "planerad" },
+            { "id": "BL-4-03-07", "typ": "projekt", "titel": "Mitt mönstertryck", "mal": ["BL-4-03.1","BL-4-03.2","BL-4-03.3"], "status": "planerad" },
+            { "id": "BL-4-03-08", "typ": "sammanfattning", "titel": "Sammanfattning: Tryck – en bild blir många", "mal": ["BL-4-03.1","BL-4-03.2","BL-4-03.3"], "status": "planerad" },
+            { "id": "BL-4-03-09", "typ": "diagnos", "titel": "Diagnos: Tryck – en bild blir många", "mal": ["BL-4-03.1","BL-4-03.2","BL-4-03.3"], "status": "planerad" },
+            { "id": "BL-4-03-10", "typ": "repetition", "titel": "En gång till: Tryck – en bild blir många", "mal": ["BL-4-03.1","BL-4-03.2","BL-4-03.3"], "status": "planerad" },
+            { "id": "BL-4-03-11", "typ": "utmaning", "titel": "Utmaning: Tryck – en bild blir många", "mal": ["BL-4-03.1","BL-4-03.2","BL-4-03.3"], "status": "planerad" }
+          ] },
+        { "id": "BL-4-04", "titel": "Läsa en bild", "termin": "vt", "veckor": 4,
+          "laroplan": ["BL.4-6.3.4","BL.4-6.3.1"],
+          "forkunskaper": ["BL-1-03","BL-3-02"],
+          "mal": [
+            {"id":"BL-4-04.1","text":"Jag kan beskriva en bild med orden motiv, förgrund, bakgrund, färg och ljus."},
+            {"id":"BL-4-04.2","text":"Jag kan skilja på vad jag ser och hur jag tolkar det."},
+            {"id":"BL-4-04.3","text":"Jag kan säga vad en bild är till för: berätta, informera, pynta eller sälja."}
+          ],
+          "missuppfattningar": ["Det finns ett enda rätt svar på vad en bild betyder.","Att beskriva och att tycka är samma sak."],
+          "blad": [
+            { "id": "BL-4-04-01", "typ": "teori", "titel": "Beskriv först: vad ser du?", "mal": ["BL-4-04.1"], "status": "planerad" },
+            { "id": "BL-4-04-02", "typ": "ovning", "titel": "Bildbeskrivning steg för steg", "mal": ["BL-4-04.1"], "status": "planerad" },
+            { "id": "BL-4-04-03", "typ": "teori", "titel": "Tolka sen: vad tänker du?", "mal": ["BL-4-04.2"], "status": "planerad" },
+            { "id": "BL-4-04-04", "typ": "ovning", "titel": "Ser eller tolkar?", "mal": ["BL-4-04.2"], "status": "planerad" },
+            { "id": "BL-4-04-05", "typ": "teori", "titel": "Vad är bilden till för?", "mal": ["BL-4-04.3"], "status": "planerad" },
+            { "id": "BL-4-04-06", "typ": "ovning", "titel": "Bildens uppgift", "mal": ["BL-4-04.3"], "status": "planerad" },
+            { "id": "BL-4-04-07", "typ": "skriv", "titel": "Skriv en bildbeskrivning", "mal": ["BL-4-04.1","BL-4-04.2"], "status": "planerad" },
+            { "id": "BL-4-04-08", "typ": "sammanfattning", "titel": "Sammanfattning: Läsa en bild", "mal": ["BL-4-04.1","BL-4-04.2","BL-4-04.3"], "status": "planerad" },
+            { "id": "BL-4-04-09", "typ": "diagnos", "titel": "Diagnos: Läsa en bild", "mal": ["BL-4-04.1","BL-4-04.2","BL-4-04.3"], "status": "planerad" },
+            { "id": "BL-4-04-10", "typ": "repetition", "titel": "En gång till: Läsa en bild", "mal": ["BL-4-04.1","BL-4-04.2","BL-4-04.3"], "status": "planerad" },
+            { "id": "BL-4-04-11", "typ": "utmaning", "titel": "Utmaning: Läsa en bild", "mal": ["BL-4-04.1","BL-4-04.2","BL-4-04.3"], "status": "planerad" }
+          ] }
+      ] },
+    { "ak": "5",
+      "oversikt": "Bilden får djup: vi bygger rum på platt papper, fotograferar med tanke, granskar reklam och nyhetsbilder och reser i konstens och husens historia.",
+      "milstolpar": [
+        "Efter åk 5 kan eleven skapa djup med överlappning, storlek, placering och ett enkelt centralperspektiv.",
+        "Efter åk 5 kan eleven välja kameravinkel och bildutsnitt för ett syfte och förklara valet.",
+        "Efter åk 5 kan eleven beskriva hur en reklambild är byggd för att påverka.",
+        "Efter åk 5 kan eleven ge exempel på konst och byggnader från olika tider och kulturer."
+      ],
+      "enheter": [
+        { "id": "BL-5-01", "titel": "Rum och djup i bilden", "termin": "ht", "veckor": 5,
+          "laroplan": ["BL.4-6.2.1","BL.4-6.1.2","BL.4-6.2.2"],
+          "forkunskaper": ["BL-4-01"],
+          "mal": [
+            {"id":"BL-5-01.1","text":"Jag kan skapa djup med överlappning, storlek och placering."},
+            {"id":"BL-5-01.2","text":"Jag kan rita en väg eller ett rum med horisontlinje och en gränspunkt."},
+            {"id":"BL-5-01.3","text":"Jag kan visa form med ljus och skugga."},
+            {"id":"BL-5-01.4","text":"Jag kan använda blekare färger för det som är långt bort."}
+          ],
+          "missuppfattningar": ["Horisonten ligger alltid mitt i bilden.","Parallella linjer ritas alltid parallella."],
+          "blad": [
+            { "id": "BL-5-01-01", "typ": "teori", "titel": "Tre knep för djup", "mal": ["BL-5-01.1"], "status": "planerad" },
+            { "id": "BL-5-01-02", "typ": "ovning", "titel": "Vad är närmast?", "mal": ["BL-5-01.1"], "status": "planerad" },
+            { "id": "BL-5-01-03", "typ": "teori", "titel": "Horisontlinje och gränspunkt", "mal": ["BL-5-01.2"], "status": "planerad" },
+            { "id": "BL-5-01-04", "typ": "ovning", "titel": "Rita vägen mot horisonten", "mal": ["BL-5-01.2"], "status": "planerad" },
+            { "id": "BL-5-01-05", "typ": "teori", "titel": "Ljus och skugga gör formen rund", "mal": ["BL-5-01.3"], "status": "planerad" },
+            { "id": "BL-5-01-06", "typ": "laboration", "titel": "Lampan och äpplet", "mal": ["BL-5-01.3"], "status": "planerad" },
+            { "id": "BL-5-01-07", "typ": "ovning", "titel": "Skugga klotet, kuben och cylindern", "mal": ["BL-5-01.3"], "status": "planerad" },
+            { "id": "BL-5-01-08", "typ": "teori", "titel": "Luften gör bergen blå", "mal": ["BL-5-01.4"], "status": "planerad" },
+            { "id": "BL-5-01-09", "typ": "projekt", "titel": "Mitt rum i enpunktsperspektiv", "mal": ["BL-5-01.1","BL-5-01.2","BL-5-01.3"], "status": "planerad" },
+            { "id": "BL-5-01-10", "typ": "sammanfattning", "titel": "Sammanfattning: Rum och djup i bilden", "mal": ["BL-5-01.1","BL-5-01.2","BL-5-01.3","BL-5-01.4"], "status": "planerad" },
+            { "id": "BL-5-01-11", "typ": "diagnos", "titel": "Diagnos: Rum och djup i bilden", "mal": ["BL-5-01.1","BL-5-01.2","BL-5-01.3","BL-5-01.4"], "status": "planerad" },
+            { "id": "BL-5-01-12", "typ": "repetition", "titel": "En gång till: Rum och djup i bilden", "mal": ["BL-5-01.1","BL-5-01.2","BL-5-01.3","BL-5-01.4"], "status": "planerad" },
+            { "id": "BL-5-01-13", "typ": "utmaning", "titel": "Utmaning: Rum och djup i bilden", "mal": ["BL-5-01.1","BL-5-01.2","BL-5-01.3","BL-5-01.4"], "status": "planerad" }
+          ] },
+        { "id": "BL-5-02", "titel": "Fotografi – utsnitt och vinklar", "termin": "ht", "veckor": 4,
+          "laroplan": ["BL.4-6.1.4","BL.4-6.2.2","BL.4-6.1.5"],
+          "forkunskaper": ["BL-3-01","BL-4-02"],
+          "mal": [
+            {"id":"BL-5-02.1","text":"Jag kan välja bildutsnitt och kameravinkel för att få fram det jag vill."},
+            {"id":"BL-5-02.2","text":"Jag kan använda tredjedelsregeln när jag komponerar ett foto."},
+            {"id":"BL-5-02.3","text":"Jag kan beskära och justera ett foto och säga vad som ändrades."},
+            {"id":"BL-5-02.4","text":"Jag vet vad som gäller när jag fotar och delar bilder av andra."}
+          ],
+          "missuppfattningar": ["Motivet ska alltid stå mitt i bilden.","En redigerad bild är alltid en falsk bild."],
+          "blad": [
+            { "id": "BL-5-02-01", "typ": "teori", "titel": "Grodperspektiv och fågelperspektiv", "mal": ["BL-5-02.1"], "status": "planerad" },
+            { "id": "BL-5-02-02", "typ": "ovning", "titel": "Vilken vinkel – vilken känsla?", "mal": ["BL-5-02.1"], "status": "planerad" },
+            { "id": "BL-5-02-03", "typ": "teori", "titel": "Tredjedelsregeln", "mal": ["BL-5-02.2"], "status": "planerad" },
+            { "id": "BL-5-02-04", "typ": "laboration", "titel": "Fem foton av samma sak", "mal": ["BL-5-02.1","BL-5-02.2"], "status": "planerad" },
+            { "id": "BL-5-02-05", "typ": "teori", "titel": "Beskära och justera", "mal": ["BL-5-02.3"], "status": "planerad" },
+            { "id": "BL-5-02-06", "typ": "ovning", "titel": "Före och efter", "mal": ["BL-5-02.3"], "status": "planerad" },
+            { "id": "BL-5-02-07", "typ": "teori", "titel": "Fota och dela – vad gäller?", "mal": ["BL-5-02.4"], "status": "planerad" },
+            { "id": "BL-5-02-08", "typ": "ovning", "titel": "Får man lägga upp bilden?", "mal": ["BL-5-02.4"], "status": "planerad" },
+            { "id": "BL-5-02-09", "typ": "sammanfattning", "titel": "Sammanfattning: Fotografi – utsnitt och vinklar", "mal": ["BL-5-02.1","BL-5-02.2","BL-5-02.3","BL-5-02.4"], "status": "planerad" },
+            { "id": "BL-5-02-10", "typ": "diagnos", "titel": "Diagnos: Fotografi – utsnitt och vinklar", "mal": ["BL-5-02.1","BL-5-02.2","BL-5-02.3","BL-5-02.4"], "status": "planerad" },
+            { "id": "BL-5-02-11", "typ": "repetition", "titel": "En gång till: Fotografi – utsnitt och vinklar", "mal": ["BL-5-02.1","BL-5-02.2","BL-5-02.3","BL-5-02.4"], "status": "planerad" },
+            { "id": "BL-5-02-12", "typ": "utmaning", "titel": "Utmaning: Fotografi – utsnitt och vinklar", "mal": ["BL-5-02.1","BL-5-02.2","BL-5-02.3","BL-5-02.4"], "status": "planerad" }
+          ] },
+        { "id": "BL-5-03", "titel": "Reklam och nyhetsbilder", "termin": "vt", "veckor": 5,
+          "laroplan": ["BL.4-6.3.2","BL.4-6.3.4","BL.4-6.1.3"],
+          "forkunskaper": ["BL-4-04"],
+          "mal": [
+            {"id":"BL-5-03.1","text":"Jag kan berätta vem som har gjort en bild och vad den vill att jag ska göra eller tycka."},
+            {"id":"BL-5-03.2","text":"Jag kan visa hur färg, text och utsnitt används i en reklambild."},
+            {"id":"BL-5-03.3","text":"Jag kan förklara hur en nyhetsbild kan ändra betydelse med beskärning och bildtext."},
+            {"id":"BL-5-03.4","text":"Jag kan göra ett bildmontage med ett tydligt budskap."}
+          ],
+          "missuppfattningar": ["Reklam påverkar andra men inte mig.","En nyhetsbild visar alltid hela sanningen."],
+          "blad": [
+            { "id": "BL-5-03-01", "typ": "teori", "titel": "Vem vill vad? Sändare, mottagare, budskap", "mal": ["BL-5-03.1"], "status": "planerad" },
+            { "id": "BL-5-03-02", "typ": "ovning", "titel": "Hitta sändaren", "mal": ["BL-5-03.1"], "status": "planerad" },
+            { "id": "BL-5-03-03", "typ": "teori", "titel": "Så byggs en reklambild", "mal": ["BL-5-03.2"], "status": "planerad" },
+            { "id": "BL-5-03-04", "typ": "ovning", "titel": "Reklamdetektiven", "mal": ["BL-5-03.2"], "status": "planerad" },
+            { "id": "BL-5-03-05", "typ": "teori", "titel": "Samma foto – två berättelser", "mal": ["BL-5-03.3"], "status": "planerad" },
+            { "id": "BL-5-03-06", "typ": "ovning", "titel": "Beskär och skriv ny bildtext", "mal": ["BL-5-03.3"], "status": "planerad" },
+            { "id": "BL-5-03-07", "typ": "teori", "titel": "Bildmontage: klipp ihop ett budskap", "mal": ["BL-5-03.4"], "status": "planerad" },
+            { "id": "BL-5-03-08", "typ": "projekt", "titel": "Min antireklam", "mal": ["BL-5-03.1","BL-5-03.2","BL-5-03.4"], "status": "planerad" },
+            { "id": "BL-5-03-09", "typ": "sammanfattning", "titel": "Sammanfattning: Reklam och nyhetsbilder", "mal": ["BL-5-03.1","BL-5-03.2","BL-5-03.3","BL-5-03.4"], "status": "planerad" },
+            { "id": "BL-5-03-10", "typ": "diagnos", "titel": "Diagnos: Reklam och nyhetsbilder", "mal": ["BL-5-03.1","BL-5-03.2","BL-5-03.3","BL-5-03.4"], "status": "planerad" },
+            { "id": "BL-5-03-11", "typ": "repetition", "titel": "En gång till: Reklam och nyhetsbilder", "mal": ["BL-5-03.1","BL-5-03.2","BL-5-03.3","BL-5-03.4"], "status": "planerad" },
+            { "id": "BL-5-03-12", "typ": "utmaning", "titel": "Utmaning: Reklam och nyhetsbilder", "mal": ["BL-5-03.1","BL-5-03.2","BL-5-03.3","BL-5-03.4"], "status": "planerad" }
+          ] },
+        { "id": "BL-5-04", "titel": "Konst och hus genom tiderna", "termin": "vt", "veckor": 5,
+          "laroplan": ["BL.4-6.3.1","BL.4-6.3.4"],
+          "forkunskaper": ["BL-3-02","BL-4-04"],
+          "mal": [
+            {"id":"BL-5-04.1","text":"Jag kan berätta om bilder och byggnader från forntiden, antiken och medeltiden."},
+            {"id":"BL-5-04.2","text":"Jag kan känna igen några drag i konst från olika kulturer."},
+            {"id":"BL-5-04.3","text":"Jag kan beskriva en byggnad: form, material och vad den används till."},
+            {"id":"BL-5-04.4","text":"Jag kan jämföra två konstbilder från olika tider."}
+          ],
+          "missuppfattningar": ["Konst är bara tavlor.","Äldre tiders konstnärer \"kunde inte rita rätt\"."],
+          "blad": [
+            { "id": "BL-5-04-01", "typ": "teori", "titel": "Grottmålningar och pyramider", "mal": ["BL-5-04.1"], "status": "planerad" },
+            { "id": "BL-5-04-02", "typ": "teori", "titel": "Tempel och katedraler", "mal": ["BL-5-04.1","BL-5-04.3"], "status": "planerad" },
+            { "id": "BL-5-04-03", "typ": "ovning", "titel": "Vilken tid?", "mal": ["BL-5-04.1"], "status": "planerad" },
+            { "id": "BL-5-04-04", "typ": "teori", "titel": "Mönster, masker och tusch – konst i världen", "mal": ["BL-5-04.2"], "status": "planerad" },
+            { "id": "BL-5-04-05", "typ": "ovning", "titel": "Para ihop konst och kultur", "mal": ["BL-5-04.2"], "status": "planerad" },
+            { "id": "BL-5-04-06", "typ": "teori", "titel": "Läs ett hus", "mal": ["BL-5-04.3"], "status": "planerad" },
+            { "id": "BL-5-04-07", "typ": "laboration", "titel": "Husspaning i närmiljön", "mal": ["BL-5-04.3"], "status": "planerad" },
+            { "id": "BL-5-04-08", "typ": "ovning", "titel": "Jämför två bilder", "mal": ["BL-5-04.4"], "status": "planerad" },
+            { "id": "BL-5-04-09", "typ": "sammanfattning", "titel": "Sammanfattning: Konst och hus genom tiderna", "mal": ["BL-5-04.1","BL-5-04.2","BL-5-04.3","BL-5-04.4"], "status": "planerad" },
+            { "id": "BL-5-04-10", "typ": "diagnos", "titel": "Diagnos: Konst och hus genom tiderna", "mal": ["BL-5-04.1","BL-5-04.2","BL-5-04.3","BL-5-04.4"], "status": "planerad" },
+            { "id": "BL-5-04-11", "typ": "repetition", "titel": "En gång till: Konst och hus genom tiderna", "mal": ["BL-5-04.1","BL-5-04.2","BL-5-04.3","BL-5-04.4"], "status": "planerad" },
+            { "id": "BL-5-04-12", "typ": "utmaning", "titel": "Utmaning: Konst och hus genom tiderna", "mal": ["BL-5-04.1","BL-5-04.2","BL-5-04.3","BL-5-04.4"], "status": "planerad" }
+          ] }
+      ] },
+    { "ak": "6",
+      "oversikt": "Året leder fram till betygskriterierna: tredimensionellt arbete, film, bilder om identitet och en informativ affisch där eleven visar hela vägen från idé till färdig bild.",
+      "milstolpar": [
+        "Eleven framställer olika typer av bilder – berättande, informativa, två- och tredimensionella – med delvis genomarbetade uttrycksformer (bedöms i slutet av åk 6).",
+        "Eleven använder olika tekniker, verktyg och material på ett i huvudsak fungerande sätt (bedöms i slutet av åk 6).",
+        "Eleven väljer utifrån syfte och idé ett fungerande tillvägagångssätt och bidrar till att formulera och välja handlingsalternativ under arbetet (bedöms i slutet av åk 6).",
+        "Eleven beskriver bilders innehåll och funktion på ett enkelt sätt, med ord som motiv, komposition, budskap, sändare och mottagare (bedöms i slutet av åk 6)."
+      ],
+      "enheter": [
+        { "id": "BL-6-01", "titel": "Skulptur – form i rummet", "termin": "ht", "veckor": 5,
+          "laroplan": ["BL.4-6.1.2","BL.4-6.2.1","BL.4-6.2.2"],
+          "forkunskaper": ["BL-2-03","BL-5-01"],
+          "mal": [
+            {"id":"BL-6-01.1","text":"Jag kan förklara skillnaden mellan relief och friskulptur."},
+            {"id":"BL-6-01.2","text":"Jag kan bygga en skulptur med stomme som håller."},
+            {"id":"BL-6-01.3","text":"Jag kan beskriva en skulptur med orden volym, yta, balans och rörelse."},
+            {"id":"BL-6-01.4","text":"Jag kan välja material efter vad skulpturen ska uttrycka."}
+          ],
+          "missuppfattningar": ["En skulptur behöver bara se bra ut framifrån.","Tjock lera torkar och bränns lika bra som tunn."],
+          "blad": [
+            { "id": "BL-6-01-01", "typ": "teori", "titel": "Relief och friskulptur", "mal": ["BL-6-01.1"], "status": "planerad" },
+            { "id": "BL-6-01-02", "typ": "ovning", "titel": "Vilken sorts skulptur?", "mal": ["BL-6-01.1"], "status": "planerad" },
+            { "id": "BL-6-01-03", "typ": "teori", "titel": "Stommen – skulpturens skelett", "mal": ["BL-6-01.2"], "status": "planerad" },
+            { "id": "BL-6-01-04", "typ": "laboration", "titel": "Ståltrådsfiguren som står", "mal": ["BL-6-01.2"], "status": "planerad" },
+            { "id": "BL-6-01-05", "typ": "teori", "titel": "Volym, yta, balans, rörelse", "mal": ["BL-6-01.3"], "status": "planerad" },
+            { "id": "BL-6-01-06", "typ": "ovning", "titel": "Beskriv skulpturen", "mal": ["BL-6-01.3"], "status": "planerad" },
+            { "id": "BL-6-01-07", "typ": "teori", "titel": "Lera, papier-maché, gips eller tråd?", "mal": ["BL-6-01.4"], "status": "planerad" },
+            { "id": "BL-6-01-08", "typ": "projekt", "titel": "Min skulptur: en känsla i form", "mal": ["BL-6-01.1","BL-6-01.2","BL-6-01.3","BL-6-01.4"], "status": "planerad" },
+            { "id": "BL-6-01-09", "typ": "sammanfattning", "titel": "Sammanfattning: Skulptur – form i rummet", "mal": ["BL-6-01.1","BL-6-01.2","BL-6-01.3","BL-6-01.4"], "status": "planerad" },
+            { "id": "BL-6-01-10", "typ": "diagnos", "titel": "Diagnos: Skulptur – form i rummet", "mal": ["BL-6-01.1","BL-6-01.2","BL-6-01.3","BL-6-01.4"], "status": "planerad" },
+            { "id": "BL-6-01-11", "typ": "repetition", "titel": "En gång till: Skulptur – form i rummet", "mal": ["BL-6-01.1","BL-6-01.2","BL-6-01.3","BL-6-01.4"], "status": "planerad" },
+            { "id": "BL-6-01-12", "typ": "utmaning", "titel": "Utmaning: Skulptur – form i rummet", "mal": ["BL-6-01.1","BL-6-01.2","BL-6-01.3","BL-6-01.4"], "status": "planerad" }
+          ] },
+        { "id": "BL-6-02", "titel": "Film – berätta med rörlig bild", "termin": "ht", "veckor": 5,
+          "laroplan": ["BL.4-6.1.4","BL.4-6.2.2","BL.4-6.1.1"],
+          "forkunskaper": ["BL-4-02","BL-5-02"],
+          "mal": [
+            {"id":"BL-6-02.1","text":"Jag kan planera en film med bildmanus (storyboard)."},
+            {"id":"BL-6-02.2","text":"Jag kan använda bildutsnitt, kameravinkel och kamerarörelse i en film."},
+            {"id":"BL-6-02.3","text":"Jag kan förklara hur klipp och ljud ändrar en scen."},
+            {"id":"BL-6-02.4","text":"Jag kan göra en kort animation bild för bild."}
+          ],
+          "missuppfattningar": ["En film blir bra om man bara börjar filma – planering behövs inte.","Rörlig bild rör sig \"på riktigt\" – den är inte stillbilder."],
+          "blad": [
+            { "id": "BL-6-02-01", "typ": "teori", "titel": "Bildmanus – filmen på papper", "mal": ["BL-6-02.1"], "status": "planerad" },
+            { "id": "BL-6-02-02", "typ": "ovning", "titel": "Rita bildmanus till en scen", "mal": ["BL-6-02.1"], "status": "planerad" },
+            { "id": "BL-6-02-03", "typ": "teori", "titel": "Kamerans rörelser", "mal": ["BL-6-02.2"], "status": "planerad" },
+            { "id": "BL-6-02-04", "typ": "ovning", "titel": "Utsnitt och vinkel i filmen", "mal": ["BL-6-02.2"], "status": "planerad" },
+            { "id": "BL-6-02-05", "typ": "teori", "titel": "Klipp och ljud", "mal": ["BL-6-02.3"], "status": "planerad" },
+            { "id": "BL-6-02-06", "typ": "ovning", "titel": "Samma scen – nytt ljud", "mal": ["BL-6-02.3"], "status": "planerad" },
+            { "id": "BL-6-02-07", "typ": "teori", "titel": "Så luras ögat: 12 bilder i sekunden", "mal": ["BL-6-02.4"], "status": "planerad" },
+            { "id": "BL-6-02-08", "typ": "laboration", "titel": "Blädderbok", "mal": ["BL-6-02.4"], "status": "planerad" },
+            { "id": "BL-6-02-09", "typ": "projekt", "titel": "Vår kortfilm på en minut", "mal": ["BL-6-02.1","BL-6-02.2","BL-6-02.3"], "status": "planerad" },
+            { "id": "BL-6-02-10", "typ": "sammanfattning", "titel": "Sammanfattning: Film – berätta med rörlig bild", "mal": ["BL-6-02.1","BL-6-02.2","BL-6-02.3","BL-6-02.4"], "status": "planerad" },
+            { "id": "BL-6-02-11", "typ": "diagnos", "titel": "Diagnos: Film – berätta med rörlig bild", "mal": ["BL-6-02.1","BL-6-02.2","BL-6-02.3","BL-6-02.4"], "status": "planerad" },
+            { "id": "BL-6-02-12", "typ": "repetition", "titel": "En gång till: Film – berätta med rörlig bild", "mal": ["BL-6-02.1","BL-6-02.2","BL-6-02.3","BL-6-02.4"], "status": "planerad" },
+            { "id": "BL-6-02-13", "typ": "utmaning", "titel": "Utmaning: Film – berätta med rörlig bild", "mal": ["BL-6-02.1","BL-6-02.2","BL-6-02.3","BL-6-02.4"], "status": "planerad" }
+          ] },
+        { "id": "BL-6-03", "titel": "Bilder, identitet och normer", "termin": "vt", "veckor": 4,
+          "laroplan": ["BL.4-6.3.3","BL.4-6.3.4"],
+          "forkunskaper": ["BL-3-03","BL-5-03"],
+          "mal": [
+            {"id":"BL-6-03.1","text":"Jag kan ge exempel på hur bilder visar vem man är och vilken grupp man hör till."},
+            {"id":"BL-6-03.2","text":"Jag kan förklara vad en norm är och visa hur en bild följer eller bryter den."},
+            {"id":"BL-6-03.3","text":"Jag kan samtala om bilder i min vardag med ord som symbol, stil och budskap."}
+          ],
+          "missuppfattningar": ["Normer är regler som någon har bestämt och skrivit ner.","Bilder jag själv delar säger ingenting om mig."],
+          "blad": [
+            { "id": "BL-6-03-01", "typ": "teori", "titel": "Kläder, märken och symboler säger \"vi\"", "mal": ["BL-6-03.1"], "status": "planerad" },
+            { "id": "BL-6-03-02", "typ": "ovning", "titel": "Vilken grupp? Vilka tecken?", "mal": ["BL-6-03.1"], "status": "planerad" },
+            { "id": "BL-6-03-03", "typ": "teori", "titel": "Vad är en norm?", "mal": ["BL-6-03.2"], "status": "planerad" },
+            { "id": "BL-6-03-04", "typ": "ovning", "titel": "Följer eller bryter bilden normen?", "mal": ["BL-6-03.2"], "status": "planerad" },
+            { "id": "BL-6-03-05", "typ": "teori", "titel": "Profilbilden – bilden av mig", "mal": ["BL-6-03.1","BL-6-03.3"], "status": "planerad" },
+            { "id": "BL-6-03-06", "typ": "ovning", "titel": "Samtalskort: bilder i min vardag", "mal": ["BL-6-03.3"], "status": "planerad" },
+            { "id": "BL-6-03-07", "typ": "projekt", "titel": "Normkritisk bild: byt roller", "mal": ["BL-6-03.2","BL-6-03.3"], "status": "planerad" },
+            { "id": "BL-6-03-08", "typ": "sammanfattning", "titel": "Sammanfattning: Bilder, identitet och normer", "mal": ["BL-6-03.1","BL-6-03.2","BL-6-03.3"], "status": "planerad" },
+            { "id": "BL-6-03-09", "typ": "diagnos", "titel": "Diagnos: Bilder, identitet och normer", "mal": ["BL-6-03.1","BL-6-03.2","BL-6-03.3"], "status": "planerad" },
+            { "id": "BL-6-03-10", "typ": "repetition", "titel": "En gång till: Bilder, identitet och normer", "mal": ["BL-6-03.1","BL-6-03.2","BL-6-03.3"], "status": "planerad" },
+            { "id": "BL-6-03-11", "typ": "utmaning", "titel": "Utmaning: Bilder, identitet och normer", "mal": ["BL-6-03.1","BL-6-03.2","BL-6-03.3"], "status": "planerad" }
+          ] },
+        { "id": "BL-6-04", "titel": "Affisch – en bild som informerar", "termin": "vt", "veckor": 5,
+          "laroplan": ["BL.4-6.1.1","BL.4-6.1.3","BL.4-6.1.5","BL.4-6.3.4"],
+          "forkunskaper": ["BL-5-03","BL-4-04"],
+          "mal": [
+            {"id":"BL-6-04.1","text":"Jag kan göra en informativ bild där det viktigaste syns först."},
+            {"id":"BL-6-04.2","text":"Jag kan kombinera bild och text så att de hjälper varandra."},
+            {"id":"BL-6-04.3","text":"Jag vet när jag får använda andras bilder och hur jag anger källa."},
+            {"id":"BL-6-04.4","text":"Jag kan planera, genomföra och utvärdera ett bildarbete."}
+          ],
+          "missuppfattningar": ["Allt som finns på nätet får användas fritt.","Ju mer som får plats på affischen, desto bättre informerar den."],
+          "blad": [
+            { "id": "BL-6-04-01", "typ": "teori", "titel": "Informativa bilder: skyltar, kartor, instruktioner", "mal": ["BL-6-04.1"], "status": "planerad" },
+            { "id": "BL-6-04-02", "typ": "ovning", "titel": "Vad säger piktogrammet?", "mal": ["BL-6-04.1"], "status": "planerad" },
+            { "id": "BL-6-04-03", "typ": "teori", "titel": "Rubrik, bild, tomrum – affischens layout", "mal": ["BL-6-04.1","BL-6-04.2"], "status": "planerad" },
+            { "id": "BL-6-04-04", "typ": "ovning", "titel": "Laga den röriga affischen", "mal": ["BL-6-04.2"], "status": "planerad" },
+            { "id": "BL-6-04-05", "typ": "teori", "titel": "Får jag låna bilden? Upphovsrätt för nybörjare", "mal": ["BL-6-04.3"], "status": "planerad" },
+            { "id": "BL-6-04-06", "typ": "ovning", "titel": "Får man eller får man inte?", "mal": ["BL-6-04.3"], "status": "planerad" },
+            { "id": "BL-6-04-07", "typ": "projekt", "titel": "Min affisch: planering", "mal": ["BL-6-04.4"], "status": "planerad" },
+            { "id": "BL-6-04-08", "typ": "projekt", "titel": "Min affisch: utvärdering", "mal": ["BL-6-04.4"], "status": "planerad" },
+            { "id": "BL-6-04-09", "typ": "sammanfattning", "titel": "Sammanfattning: Affisch – en bild som informerar", "mal": ["BL-6-04.1","BL-6-04.2","BL-6-04.3","BL-6-04.4"], "status": "planerad" },
+            { "id": "BL-6-04-10", "typ": "diagnos", "titel": "Diagnos: Affisch – en bild som informerar", "mal": ["BL-6-04.1","BL-6-04.2","BL-6-04.3","BL-6-04.4"], "status": "planerad" },
+            { "id": "BL-6-04-11", "typ": "repetition", "titel": "En gång till: Affisch – en bild som informerar", "mal": ["BL-6-04.1","BL-6-04.2","BL-6-04.3","BL-6-04.4"], "status": "planerad" },
+            { "id": "BL-6-04-12", "typ": "utmaning", "titel": "Utmaning: Affisch – en bild som informerar", "mal": ["BL-6-04.1","BL-6-04.2","BL-6-04.3","BL-6-04.4"], "status": "planerad" }
+          ] }
+      ] },
+    { "ak": "7",
+      "oversikt": "Högstadiet börjar med bildspråkets grammatik: komposition och perspektiv, analysens verktyg och konstens första stora epoker.",
+      "milstolpar": [
+        "Efter åk 7 kan eleven komponera en bild medvetet och förklara hur blicken styrs.",
+        "Efter åk 7 kan eleven rita föremål och rum i en- och tvåpunktsperspektiv.",
+        "Efter åk 7 kan eleven analysera en bild i stegen beskrivning, tolkning och sammanhang.",
+        "Efter åk 7 kan eleven placera några verk och byggnader från antiken till renässansen i tid och beskriva deras kännetecken."
+      ],
+      "enheter": [
+        { "id": "BL-7-01", "titel": "Komposition – så styr du blicken", "termin": "ht", "veckor": 5,
+          "laroplan": ["BL.7-9.2.1","BL.7-9.1.2"],
+          "forkunskaper": ["BL-5-02","BL-5-01"],
+          "mal": [
+            {"id":"BL-7-01.1","text":"Jag kan använda tredjedelsregeln, symmetri och asymmetri."},
+            {"id":"BL-7-01.2","text":"Jag kan styra blicken med linjer, kontrast och tomrum."},
+            {"id":"BL-7-01.3","text":"Jag kan förklara hur en komposition ger lugn eller rörelse."},
+            {"id":"BL-7-01.4","text":"Jag kan skissa flera kompositioner innan jag väljer."}
+          ],
+          "missuppfattningar": ["Symmetri är alltid bäst – en bild ska vara \"i balans\" på mitten.","Kompositionen kommer av sig själv när man ritar."],
+          "blad": [
+            { "id": "BL-7-01-01", "typ": "teori", "titel": "Bildytan: mitt, kant och tredjedelar", "mal": ["BL-7-01.1"], "status": "planerad" },
+            { "id": "BL-7-01-02", "typ": "ovning", "titel": "Var hamnar blicken?", "mal": ["BL-7-01.1","BL-7-01.2"], "status": "planerad" },
+            { "id": "BL-7-01-03", "typ": "teori", "titel": "Ledlinjer, kontrast och tomrum", "mal": ["BL-7-01.2"], "status": "planerad" },
+            { "id": "BL-7-01-04", "typ": "teori", "titel": "Lugn eller rörelse: liggande, stående, diagonal", "mal": ["BL-7-01.3"], "status": "planerad" },
+            { "id": "BL-7-01-05", "typ": "ovning", "titel": "Analysera kompositionen", "mal": ["BL-7-01.3"], "status": "planerad" },
+            { "id": "BL-7-01-06", "typ": "laboration", "titel": "Sex tumnagelskisser", "mal": ["BL-7-01.4"], "status": "planerad" },
+            { "id": "BL-7-01-07", "typ": "projekt", "titel": "Stilleben med plan", "mal": ["BL-7-01.1","BL-7-01.2","BL-7-01.3","BL-7-01.4"], "status": "planerad" },
+            { "id": "BL-7-01-08", "typ": "sammanfattning", "titel": "Sammanfattning: Komposition – så styr du blicken", "mal": ["BL-7-01.1","BL-7-01.2","BL-7-01.3","BL-7-01.4"], "status": "planerad" },
+            { "id": "BL-7-01-09", "typ": "diagnos", "titel": "Diagnos: Komposition – så styr du blicken", "mal": ["BL-7-01.1","BL-7-01.2","BL-7-01.3","BL-7-01.4"], "status": "planerad" },
+            { "id": "BL-7-01-10", "typ": "repetition", "titel": "En gång till: Komposition – så styr du blicken", "mal": ["BL-7-01.1","BL-7-01.2","BL-7-01.3","BL-7-01.4"], "status": "planerad" },
+            { "id": "BL-7-01-11", "typ": "utmaning", "titel": "Utmaning: Komposition – så styr du blicken", "mal": ["BL-7-01.1","BL-7-01.2","BL-7-01.3","BL-7-01.4"], "status": "planerad" }
+          ] },
+        { "id": "BL-7-02", "titel": "Perspektiv – en och två gränspunkter", "termin": "ht", "veckor": 5,
+          "laroplan": ["BL.7-9.2.1","BL.7-9.2.2","BL.7-9.1.2"],
+          "forkunskaper": ["BL-5-01"],
+          "mal": [
+            {"id":"BL-7-02.1","text":"Jag kan rita en låda och ett rum i enpunktsperspektiv."},
+            {"id":"BL-7-02.2","text":"Jag kan rita en byggnad i tvåpunktsperspektiv."},
+            {"id":"BL-7-02.3","text":"Jag kan placera människor rätt i ett perspektiv."},
+            {"id":"BL-7-02.4","text":"Jag kan använda linjal, hjälplinjer och rätt blyertshårdhet."}
+          ],
+          "missuppfattningar": ["Gränspunkten kan ligga var som helst – den hör inte ihop med horisonten.","Lodräta linjer lutar också mot gränspunkten."],
+          "blad": [
+            { "id": "BL-7-02-01", "typ": "teori", "titel": "Enpunktsperspektiv: repetition och rum", "mal": ["BL-7-02.1"], "status": "planerad" },
+            { "id": "BL-7-02-02", "typ": "ovning", "titel": "Rita lådor över, på och under horisonten", "mal": ["BL-7-02.1"], "status": "planerad" },
+            { "id": "BL-7-02-03", "typ": "teori", "titel": "Tvåpunktsperspektiv", "mal": ["BL-7-02.2"], "status": "planerad" },
+            { "id": "BL-7-02-04", "typ": "ovning", "titel": "Huset på hörnet", "mal": ["BL-7-02.2"], "status": "planerad" },
+            { "id": "BL-7-02-05", "typ": "teori", "titel": "Människor i perspektiv", "mal": ["BL-7-02.3"], "status": "planerad" },
+            { "id": "BL-7-02-06", "typ": "ovning", "titel": "Var ska figuren stå?", "mal": ["BL-7-02.3"], "status": "planerad" },
+            { "id": "BL-7-02-07", "typ": "teori", "titel": "H, HB, B – blyertsens hårdhet och hjälplinjer", "mal": ["BL-7-02.4"], "status": "planerad" },
+            { "id": "BL-7-02-08", "typ": "projekt", "titel": "Min gata i tvåpunktsperspektiv", "mal": ["BL-7-02.1","BL-7-02.2","BL-7-02.3","BL-7-02.4"], "status": "planerad" },
+            { "id": "BL-7-02-09", "typ": "sammanfattning", "titel": "Sammanfattning: Perspektiv – en och två gränspunkter", "mal": ["BL-7-02.1","BL-7-02.2","BL-7-02.3","BL-7-02.4"], "status": "planerad" },
+            { "id": "BL-7-02-10", "typ": "diagnos", "titel": "Diagnos: Perspektiv – en och två gränspunkter", "mal": ["BL-7-02.1","BL-7-02.2","BL-7-02.3","BL-7-02.4"], "status": "planerad" },
+            { "id": "BL-7-02-11", "typ": "repetition", "titel": "En gång till: Perspektiv – en och två gränspunkter", "mal": ["BL-7-02.1","BL-7-02.2","BL-7-02.3","BL-7-02.4"], "status": "planerad" },
+            { "id": "BL-7-02-12", "typ": "utmaning", "titel": "Utmaning: Perspektiv – en och två gränspunkter", "mal": ["BL-7-02.1","BL-7-02.2","BL-7-02.3","BL-7-02.4"], "status": "planerad" }
+          ] },
+        { "id": "BL-7-03", "titel": "Bildanalys på riktigt", "termin": "vt", "veckor": 5,
+          "laroplan": ["BL.7-9.3.4","BL.7-9.3.2","BL.7-9.3.1"],
+          "forkunskaper": ["BL-4-04","BL-5-03"],
+          "mal": [
+            {"id":"BL-7-03.1","text":"Jag kan skilja på denotation och konnotation."},
+            {"id":"BL-7-03.2","text":"Jag kan analysera sändare, mottagare, syfte och sammanhang."},
+            {"id":"BL-7-03.3","text":"Jag kan beskriva hur bild och text samverkar."},
+            {"id":"BL-7-03.4","text":"Jag kan skriva en bildanalys med begrepp."}
+          ],
+          "missuppfattningar": ["Konnotationer är privata – alla tänker helt olika.","En analys är att säga om bilden är bra eller dålig."],
+          "blad": [
+            { "id": "BL-7-03-01", "typ": "teori", "titel": "Denotation och konnotation", "mal": ["BL-7-03.1"], "status": "planerad" },
+            { "id": "BL-7-03-02", "typ": "ovning", "titel": "Två kolumner: ser och associerar", "mal": ["BL-7-03.1"], "status": "planerad" },
+            { "id": "BL-7-03-03", "typ": "teori", "titel": "Sändare, mottagare, syfte, sammanhang", "mal": ["BL-7-03.2"], "status": "planerad" },
+            { "id": "BL-7-03-04", "typ": "ovning", "titel": "Vem talar till vem?", "mal": ["BL-7-03.2"], "status": "planerad" },
+            { "id": "BL-7-03-05", "typ": "teori", "titel": "Bild och text: förstärka, förklara, säga emot", "mal": ["BL-7-03.3"], "status": "planerad" },
+            { "id": "BL-7-03-06", "typ": "ovning", "titel": "Byt rubrik – byt betydelse", "mal": ["BL-7-03.3"], "status": "planerad" },
+            { "id": "BL-7-03-07", "typ": "skriv", "titel": "Skriv en bildanalys", "mal": ["BL-7-03.1","BL-7-03.2","BL-7-03.3","BL-7-03.4"], "status": "planerad" },
+            { "id": "BL-7-03-08", "typ": "sammanfattning", "titel": "Sammanfattning: Bildanalys på riktigt", "mal": ["BL-7-03.1","BL-7-03.2","BL-7-03.3","BL-7-03.4"], "status": "planerad" },
+            { "id": "BL-7-03-09", "typ": "diagnos", "titel": "Diagnos: Bildanalys på riktigt", "mal": ["BL-7-03.1","BL-7-03.2","BL-7-03.3","BL-7-03.4"], "status": "planerad" },
+            { "id": "BL-7-03-10", "typ": "repetition", "titel": "En gång till: Bildanalys på riktigt", "mal": ["BL-7-03.1","BL-7-03.2","BL-7-03.3","BL-7-03.4"], "status": "planerad" },
+            { "id": "BL-7-03-11", "typ": "utmaning", "titel": "Utmaning: Bildanalys på riktigt", "mal": ["BL-7-03.1","BL-7-03.2","BL-7-03.3","BL-7-03.4"], "status": "planerad" }
+          ] },
+        { "id": "BL-7-04", "titel": "Konsthistoria 1: från grottan till renässansen", "termin": "vt", "veckor": 6,
+          "laroplan": ["BL.7-9.3.1","BL.7-9.3.4"],
+          "forkunskaper": ["BL-5-04"],
+          "mal": [
+            {"id":"BL-7-04.1","text":"Jag kan placera forntid, antiken, medeltiden och renässansen på en tidslinje."},
+            {"id":"BL-7-04.2","text":"Jag kan beskriva kännetecken för konst och arkitektur i varje epok."},
+            {"id":"BL-7-04.3","text":"Jag kan förklara hur konsten hänger ihop med samhället den gjordes i."},
+            {"id":"BL-7-04.4","text":"Jag kan jämföra två verk från olika epoker."}
+          ],
+          "missuppfattningar": ["Konsten blir hela tiden \"bättre\" – historien är en rak utveckling.","Antikens skulpturer var vita från början."],
+          "blad": [
+            { "id": "BL-7-04-01", "typ": "teori", "titel": "Tidslinjen: 40 000 år på en sida", "mal": ["BL-7-04.1"], "status": "planerad" },
+            { "id": "BL-7-04-02", "typ": "teori", "titel": "Antiken: idealet och kolonnerna", "mal": ["BL-7-04.2"], "status": "planerad" },
+            { "id": "BL-7-04-03", "typ": "teori", "titel": "Medeltiden: bilder för dem som inte läste", "mal": ["BL-7-04.2","BL-7-04.3"], "status": "planerad" },
+            { "id": "BL-7-04-04", "typ": "teori", "titel": "Renässansen: människan och perspektivet", "mal": ["BL-7-04.2","BL-7-04.3"], "status": "planerad" },
+            { "id": "BL-7-04-05", "typ": "ovning", "titel": "Vilken epok?", "mal": ["BL-7-04.1","BL-7-04.2"], "status": "planerad" },
+            { "id": "BL-7-04-06", "typ": "ovning", "titel": "Romansk eller gotisk?", "mal": ["BL-7-04.2"], "status": "planerad" },
+            { "id": "BL-7-04-07", "typ": "ovning", "titel": "Jämför två verk", "mal": ["BL-7-04.4"], "status": "planerad" },
+            { "id": "BL-7-04-08", "typ": "laboration", "titel": "Klipp och sortera tidslinjen", "mal": ["BL-7-04.1"], "status": "planerad" },
+            { "id": "BL-7-04-09", "typ": "sammanfattning", "titel": "Sammanfattning: Konsthistoria 1: från grottan till renässansen", "mal": ["BL-7-04.1","BL-7-04.2","BL-7-04.3","BL-7-04.4"], "status": "planerad" },
+            { "id": "BL-7-04-10", "typ": "diagnos", "titel": "Diagnos: Konsthistoria 1: från grottan till renässansen", "mal": ["BL-7-04.1","BL-7-04.2","BL-7-04.3","BL-7-04.4"], "status": "planerad" },
+            { "id": "BL-7-04-11", "typ": "repetition", "titel": "En gång till: Konsthistoria 1: från grottan till renässansen", "mal": ["BL-7-04.1","BL-7-04.2","BL-7-04.3","BL-7-04.4"], "status": "planerad" },
+            { "id": "BL-7-04-12", "typ": "utmaning", "titel": "Utmaning: Konsthistoria 1: från grottan till renässansen", "mal": ["BL-7-04.1","BL-7-04.2","BL-7-04.3","BL-7-04.4"], "status": "planerad" }
+          ] }
+      ] },
+    { "ak": "8",
+      "oversikt": "Uttrycket fördjupas: ljus, skugga och proportioner, färgens betydelser, bilder som vill påverka, konsthistorien fram till modernismen och digital bild.",
+      "milstolpar": [
+        "Efter åk 8 kan eleven teckna med valörer och proportioner och välja färg för ett bestämt uttryck.",
+        "Efter åk 8 kan eleven kritiskt granska reklam, propaganda och nyhetsbilder och göra en egen bild med samhällsbudskap.",
+        "Efter åk 8 kan eleven beskriva huvuddragen i konsten från barocken till modernismen.",
+        "Efter åk 8 kan eleven bearbeta bilder digitalt och förklara pixlar, upplösning och lager."
+      ],
+      "enheter": [
+        { "id": "BL-8-01", "titel": "Ljus, skugga och proportioner", "termin": "ht", "veckor": 5,
+          "laroplan": ["BL.7-9.2.1","BL.7-9.2.2","BL.7-9.1.2"],
+          "forkunskaper": ["BL-5-01","BL-7-01"],
+          "mal": [
+            {"id":"BL-8-01.1","text":"Jag kan teckna en form med egenskugga, slagskugga och högdager."},
+            {"id":"BL-8-01.2","text":"Jag kan använda ansiktets och kroppens proportioner som stöd."},
+            {"id":"BL-8-01.3","text":"Jag kan välja färg efter vad den ska uttrycka och motivera valet."},
+            {"id":"BL-8-01.4","text":"Jag kan välja teckningsmaterial för ett bestämt syfte."}
+          ],
+          "missuppfattningar": ["Ögonen sitter högt upp i ansiktet.","Skuggor är alltid svarta.","En färg betyder samma sak i alla kulturer."],
+          "blad": [
+            { "id": "BL-8-01-01", "typ": "teori", "titel": "Egenskugga, slagskugga, högdager", "mal": ["BL-8-01.1"], "status": "planerad" },
+            { "id": "BL-8-01-02", "typ": "ovning", "titel": "Skugga efter ljuskällan", "mal": ["BL-8-01.1"], "status": "planerad" },
+            { "id": "BL-8-01-03", "typ": "teori", "titel": "Ansiktets proportioner", "mal": ["BL-8-01.2"], "status": "planerad" },
+            { "id": "BL-8-01-04", "typ": "ovning", "titel": "Mät ansiktet", "mal": ["BL-8-01.2"], "status": "planerad" },
+            { "id": "BL-8-01-05", "typ": "teori", "titel": "Kroppens proportioner", "mal": ["BL-8-01.2"], "status": "planerad" },
+            { "id": "BL-8-01-06", "typ": "teori", "titel": "Färgens betydelser", "mal": ["BL-8-01.3"], "status": "planerad" },
+            { "id": "BL-8-01-07", "typ": "ovning", "titel": "Samma bild i tre färgskalor", "mal": ["BL-8-01.3"], "status": "planerad" },
+            { "id": "BL-8-01-08", "typ": "teori", "titel": "Kol, blyerts, tusch – välj för syftet", "mal": ["BL-8-01.4"], "status": "planerad" },
+            { "id": "BL-8-01-09", "typ": "projekt", "titel": "Porträtt med valör", "mal": ["BL-8-01.1","BL-8-01.2","BL-8-01.4"], "status": "planerad" },
+            { "id": "BL-8-01-10", "typ": "sammanfattning", "titel": "Sammanfattning: Ljus, skugga och proportioner", "mal": ["BL-8-01.1","BL-8-01.2","BL-8-01.3","BL-8-01.4"], "status": "planerad" },
+            { "id": "BL-8-01-11", "typ": "diagnos", "titel": "Diagnos: Ljus, skugga och proportioner", "mal": ["BL-8-01.1","BL-8-01.2","BL-8-01.3","BL-8-01.4"], "status": "planerad" },
+            { "id": "BL-8-01-12", "typ": "repetition", "titel": "En gång till: Ljus, skugga och proportioner", "mal": ["BL-8-01.1","BL-8-01.2","BL-8-01.3","BL-8-01.4"], "status": "planerad" },
+            { "id": "BL-8-01-13", "typ": "utmaning", "titel": "Utmaning: Ljus, skugga och proportioner", "mal": ["BL-8-01.1","BL-8-01.2","BL-8-01.3","BL-8-01.4"], "status": "planerad" }
+          ] },
+        { "id": "BL-8-02", "titel": "Bilder som vill påverka", "termin": "ht", "veckor": 5,
+          "laroplan": ["BL.7-9.3.2","BL.7-9.1.1","BL.7-9.1.3"],
+          "forkunskaper": ["BL-7-03","BL-5-03"],
+          "mal": [
+            {"id":"BL-8-02.1","text":"Jag kan känna igen retoriska grepp i reklam och propaganda."},
+            {"id":"BL-8-02.2","text":"Jag kan granska en nyhetsbild: källa, sammanhang, manipulation."},
+            {"id":"BL-8-02.3","text":"Jag kan göra en bild med text om en samhällsfråga som är viktig för mig."},
+            {"id":"BL-8-02.4","text":"Jag kan förklara hur AI-genererade och manipulerade bilder kan kännas igen och varför det är svårt."}
+          ],
+          "missuppfattningar": ["Propaganda finns bara i diktaturer och i historien.","Det går alltid att se om en bild är manipulerad."],
+          "blad": [
+            { "id": "BL-8-02-01", "typ": "teori", "titel": "Ethos, pathos, logos i bild", "mal": ["BL-8-02.1"], "status": "planerad" },
+            { "id": "BL-8-02-02", "typ": "ovning", "titel": "Vilket grepp används?", "mal": ["BL-8-02.1"], "status": "planerad" },
+            { "id": "BL-8-02-03", "typ": "teori", "titel": "Propagandans bildspråk", "mal": ["BL-8-02.1"], "status": "planerad" },
+            { "id": "BL-8-02-04", "typ": "teori", "titel": "Granska en nyhetsbild", "mal": ["BL-8-02.2"], "status": "planerad" },
+            { "id": "BL-8-02-05", "typ": "ovning", "titel": "Källkritik för bilder", "mal": ["BL-8-02.2"], "status": "planerad" },
+            { "id": "BL-8-02-06", "typ": "teori", "titel": "Manipulerade och genererade bilder", "mal": ["BL-8-02.4"], "status": "planerad" },
+            { "id": "BL-8-02-07", "typ": "ovning", "titel": "Äkta, beskuren eller gjord?", "mal": ["BL-8-02.4"], "status": "planerad" },
+            { "id": "BL-8-02-08", "typ": "projekt", "titel": "Min samhällsaffisch", "mal": ["BL-8-02.3"], "status": "planerad" },
+            { "id": "BL-8-02-09", "typ": "sammanfattning", "titel": "Sammanfattning: Bilder som vill påverka", "mal": ["BL-8-02.1","BL-8-02.2","BL-8-02.3","BL-8-02.4"], "status": "planerad" },
+            { "id": "BL-8-02-10", "typ": "diagnos", "titel": "Diagnos: Bilder som vill påverka", "mal": ["BL-8-02.1","BL-8-02.2","BL-8-02.3","BL-8-02.4"], "status": "planerad" },
+            { "id": "BL-8-02-11", "typ": "repetition", "titel": "En gång till: Bilder som vill påverka", "mal": ["BL-8-02.1","BL-8-02.2","BL-8-02.3","BL-8-02.4"], "status": "planerad" },
+            { "id": "BL-8-02-12", "typ": "utmaning", "titel": "Utmaning: Bilder som vill påverka", "mal": ["BL-8-02.1","BL-8-02.2","BL-8-02.3","BL-8-02.4"], "status": "planerad" }
+          ] },
+        { "id": "BL-8-03", "titel": "Konsthistoria 2: från barocken till modernismen", "termin": "vt", "veckor": 6,
+          "laroplan": ["BL.7-9.3.1","BL.7-9.3.4"],
+          "forkunskaper": ["BL-7-04"],
+          "mal": [
+            {"id":"BL-8-03.1","text":"Jag kan placera barock, romantik, realism, impressionism och modernism på en tidslinje."},
+            {"id":"BL-8-03.2","text":"Jag kan beskriva kännetecken för varje stil."},
+            {"id":"BL-8-03.3","text":"Jag kan förklara hur fotografiet och samhällsförändringar ändrade konsten."},
+            {"id":"BL-8-03.4","text":"Jag kan jämföra hur två stilar skildrar samma motiv."}
+          ],
+          "missuppfattningar": ["Modern konst betyder konst som görs nu.","Abstrakt konst är \"sådant som vem som helst kan göra\"."],
+          "blad": [
+            { "id": "BL-8-03-01", "typ": "teori", "titel": "Barocken: ljus, mörker och drama", "mal": ["BL-8-03.2"], "status": "planerad" },
+            { "id": "BL-8-03-02", "typ": "teori", "titel": "Romantik och realism", "mal": ["BL-8-03.2","BL-8-03.3"], "status": "planerad" },
+            { "id": "BL-8-03-03", "typ": "teori", "titel": "Impressionismen: måla ljuset", "mal": ["BL-8-03.2","BL-8-03.3"], "status": "planerad" },
+            { "id": "BL-8-03-04", "typ": "teori", "titel": "Modernismen: expressionism, kubism, surrealism, abstrakt", "mal": ["BL-8-03.2"], "status": "planerad" },
+            { "id": "BL-8-03-05", "typ": "ovning", "titel": "Vilken stil?", "mal": ["BL-8-03.1","BL-8-03.2"], "status": "planerad" },
+            { "id": "BL-8-03-06", "typ": "ovning", "titel": "Tidslinjen 1600–1950", "mal": ["BL-8-03.1"], "status": "planerad" },
+            { "id": "BL-8-03-07", "typ": "ovning", "titel": "Samma motiv – två stilar", "mal": ["BL-8-03.4"], "status": "planerad" },
+            { "id": "BL-8-03-08", "typ": "laboration", "titel": "Måla som en ism", "mal": ["BL-8-03.2"], "status": "planerad" },
+            { "id": "BL-8-03-09", "typ": "sammanfattning", "titel": "Sammanfattning: Konsthistoria 2: från barocken till modernismen", "mal": ["BL-8-03.1","BL-8-03.2","BL-8-03.3","BL-8-03.4"], "status": "planerad" },
+            { "id": "BL-8-03-10", "typ": "diagnos", "titel": "Diagnos: Konsthistoria 2: från barocken till modernismen", "mal": ["BL-8-03.1","BL-8-03.2","BL-8-03.3","BL-8-03.4"], "status": "planerad" },
+            { "id": "BL-8-03-11", "typ": "repetition", "titel": "En gång till: Konsthistoria 2: från barocken till modernismen", "mal": ["BL-8-03.1","BL-8-03.2","BL-8-03.3","BL-8-03.4"], "status": "planerad" },
+            { "id": "BL-8-03-12", "typ": "utmaning", "titel": "Utmaning: Konsthistoria 2: från barocken till modernismen", "mal": ["BL-8-03.1","BL-8-03.2","BL-8-03.3","BL-8-03.4"], "status": "planerad" }
+          ] },
+        { "id": "BL-8-04", "titel": "Digital bild och film", "termin": "vt", "veckor": 5,
+          "laroplan": ["BL.7-9.1.4","BL.7-9.1.3","BL.7-9.2.2"],
+          "forkunskaper": ["BL-6-02","BL-5-02"],
+          "mal": [
+            {"id":"BL-8-04.1","text":"Jag kan förklara pixlar, upplösning och skillnaden mellan pixel- och vektorgrafik."},
+            {"id":"BL-8-04.2","text":"Jag kan arbeta med lager, markering och justering i ett bildprogram."},
+            {"id":"BL-8-04.3","text":"Jag kan kombinera bild, ljud och text i en kort film."},
+            {"id":"BL-8-04.4","text":"Jag kan välja filformat för tryck och för skärm."}
+          ],
+          "missuppfattningar": ["Man kan förstora en liten bild hur mycket som helst utan att den blir sämre.","Fler pixlar ger alltid en bättre bild."],
+          "blad": [
+            { "id": "BL-8-04-01", "typ": "teori", "titel": "Pixlar och upplösning", "mal": ["BL-8-04.1"], "status": "planerad" },
+            { "id": "BL-8-04-02", "typ": "ovning", "titel": "Räkna pixlar", "mal": ["BL-8-04.1"], "status": "planerad" },
+            { "id": "BL-8-04-03", "typ": "teori", "titel": "Pixelgrafik och vektorgrafik", "mal": ["BL-8-04.1"], "status": "planerad" },
+            { "id": "BL-8-04-04", "typ": "teori", "titel": "Lager – genomskinliga blad på varandra", "mal": ["BL-8-04.2"], "status": "planerad" },
+            { "id": "BL-8-04-05", "typ": "ovning", "titel": "I vilken ordning ligger lagren?", "mal": ["BL-8-04.2"], "status": "planerad" },
+            { "id": "BL-8-04-06", "typ": "teori", "titel": "Filformat: JPEG, PNG, SVG", "mal": ["BL-8-04.4"], "status": "planerad" },
+            { "id": "BL-8-04-07", "typ": "ovning", "titel": "Välj format", "mal": ["BL-8-04.4"], "status": "planerad" },
+            { "id": "BL-8-04-08", "typ": "projekt", "titel": "Bild, ljud och text: en minut om min plats", "mal": ["BL-8-04.2","BL-8-04.3"], "status": "planerad" },
+            { "id": "BL-8-04-09", "typ": "sammanfattning", "titel": "Sammanfattning: Digital bild och film", "mal": ["BL-8-04.1","BL-8-04.2","BL-8-04.3","BL-8-04.4"], "status": "planerad" },
+            { "id": "BL-8-04-10", "typ": "diagnos", "titel": "Diagnos: Digital bild och film", "mal": ["BL-8-04.1","BL-8-04.2","BL-8-04.3","BL-8-04.4"], "status": "planerad" },
+            { "id": "BL-8-04-11", "typ": "repetition", "titel": "En gång till: Digital bild och film", "mal": ["BL-8-04.1","BL-8-04.2","BL-8-04.3","BL-8-04.4"], "status": "planerad" },
+            { "id": "BL-8-04-12", "typ": "utmaning", "titel": "Utmaning: Digital bild och film", "mal": ["BL-8-04.1","BL-8-04.2","BL-8-04.3","BL-8-04.4"], "status": "planerad" }
+          ] }
+      ] },
+    { "ak": "9",
+      "oversikt": "Sista året knyter ihop: bilder om identitet och makt, samtidens konst, lagarna kring bilder och ett eget projekt som presenteras från idé till resultat.",
+      "milstolpar": [
+        "Eleven framställer olika typer av bilder med uttrycksformer anpassade till syfte och sammanhang så att budskapet framgår (bedöms i slutet av åk 9).",
+        "Eleven använder tekniker, verktyg och material på ett fungerande sätt och prövar hur de kan kombineras för att skapa olika uttryck (bedöms i slutet av åk 9).",
+        "Eleven utvecklar idéer utifrån inspirationskällor, väljer tillvägagångssätt, motiverar sina val och formulerar handlingsalternativ under arbetet (bedöms i slutet av åk 9).",
+        "Eleven för resonemang om innehåll, uttryck och funktioner i egna och andras bilder, med ämnets begrepp (bedöms i slutet av åk 9)."
+      ],
+      "enheter": [
+        { "id": "BL-9-01", "titel": "Identitet, makt och bilder", "termin": "ht", "veckor": 5,
+          "laroplan": ["BL.7-9.3.3","BL.7-9.3.4","BL.7-9.3.2"],
+          "forkunskaper": ["BL-6-03","BL-7-03"],
+          "mal": [
+            {"id":"BL-9-01.1","text":"Jag kan analysera hur kön, etnicitet och sexualitet gestaltas i bilder."},
+            {"id":"BL-9-01.2","text":"Jag kan förklara begreppen blick, representation och stereotyp."},
+            {"id":"BL-9-01.3","text":"Jag kan visa hur kameravinkel, placering och ljus skapar över- och underläge."},
+            {"id":"BL-9-01.4","text":"Jag kan koppla en bildanalys till egna erfarenheter av visuell kultur."}
+          ],
+          "missuppfattningar": ["Representation handlar bara om hur många som syns – inte hur de visas.","En bild som är \"bara på skoj\" förmedlar inga värderingar."],
+          "blad": [
+            { "id": "BL-9-01-01", "typ": "teori", "titel": "Vem tittar och vem blir tittad på?", "mal": ["BL-9-01.2"], "status": "planerad" },
+            { "id": "BL-9-01-02", "typ": "teori", "titel": "Representation: vilka syns och hur?", "mal": ["BL-9-01.1","BL-9-01.2"], "status": "planerad" },
+            { "id": "BL-9-01-03", "typ": "ovning", "titel": "Räkna och granska: en bildundersökning", "mal": ["BL-9-01.1"], "status": "planerad" },
+            { "id": "BL-9-01-04", "typ": "teori", "titel": "Makt i bild: vinkel, placering, ljus", "mal": ["BL-9-01.3"], "status": "planerad" },
+            { "id": "BL-9-01-05", "typ": "ovning", "titel": "Över- eller underläge?", "mal": ["BL-9-01.3"], "status": "planerad" },
+            { "id": "BL-9-01-06", "typ": "skriv", "titel": "Analys: en bild ur min vardag", "mal": ["BL-9-01.1","BL-9-01.2","BL-9-01.3","BL-9-01.4"], "status": "planerad" },
+            { "id": "BL-9-01-07", "typ": "projekt", "titel": "Omvänd bild: gör om en stereotyp", "mal": ["BL-9-01.1","BL-9-01.3"], "status": "planerad" },
+            { "id": "BL-9-01-08", "typ": "sammanfattning", "titel": "Sammanfattning: Identitet, makt och bilder", "mal": ["BL-9-01.1","BL-9-01.2","BL-9-01.3","BL-9-01.4"], "status": "planerad" },
+            { "id": "BL-9-01-09", "typ": "diagnos", "titel": "Diagnos: Identitet, makt och bilder", "mal": ["BL-9-01.1","BL-9-01.2","BL-9-01.3","BL-9-01.4"], "status": "planerad" },
+            { "id": "BL-9-01-10", "typ": "repetition", "titel": "En gång till: Identitet, makt och bilder", "mal": ["BL-9-01.1","BL-9-01.2","BL-9-01.3","BL-9-01.4"], "status": "planerad" },
+            { "id": "BL-9-01-11", "typ": "utmaning", "titel": "Utmaning: Identitet, makt och bilder", "mal": ["BL-9-01.1","BL-9-01.2","BL-9-01.3","BL-9-01.4"], "status": "planerad" }
+          ] },
+        { "id": "BL-9-02", "titel": "Samtidskonst och arkitektur", "termin": "ht", "veckor": 5,
+          "laroplan": ["BL.7-9.3.1","BL.7-9.1.3","BL.7-9.3.4"],
+          "forkunskaper": ["BL-8-03","BL-7-04"],
+          "mal": [
+            {"id":"BL-9-02.1","text":"Jag kan beskriva installation, performance, videokonst och gatukonst."},
+            {"id":"BL-9-02.2","text":"Jag kan tolka ett samtida konstverk utifrån idé, material och plats."},
+            {"id":"BL-9-02.3","text":"Jag kan beskriva arkitekturens stilar från funktionalism till i dag."},
+            {"id":"BL-9-02.4","text":"Jag kan göra ett verk som kombinerar bild, objekt, ljud eller text."}
+          ],
+          "missuppfattningar": ["Konst måste vara vacker och hållbar.","Om jag inte förstår ett verk direkt är det dåligt."],
+          "blad": [
+            { "id": "BL-9-02-01", "typ": "teori", "titel": "Efter modernismen: popkonst och konceptkonst", "mal": ["BL-9-02.1"], "status": "planerad" },
+            { "id": "BL-9-02-02", "typ": "teori", "titel": "Installation, performance, video, gatukonst", "mal": ["BL-9-02.1"], "status": "planerad" },
+            { "id": "BL-9-02-03", "typ": "ovning", "titel": "Vilken konstform?", "mal": ["BL-9-02.1"], "status": "planerad" },
+            { "id": "BL-9-02-04", "typ": "teori", "titel": "Tolka samtidskonst: idé, material, plats", "mal": ["BL-9-02.2"], "status": "planerad" },
+            { "id": "BL-9-02-05", "typ": "ovning", "titel": "Tre frågor till ett verk", "mal": ["BL-9-02.2"], "status": "planerad" },
+            { "id": "BL-9-02-06", "typ": "teori", "titel": "Arkitektur: funktionalism till nutid", "mal": ["BL-9-02.3"], "status": "planerad" },
+            { "id": "BL-9-02-07", "typ": "ovning", "titel": "Stilspaning: hus från 1900-talet", "mal": ["BL-9-02.3"], "status": "planerad" },
+            { "id": "BL-9-02-08", "typ": "projekt", "titel": "Platsspecifikt verk", "mal": ["BL-9-02.2","BL-9-02.4"], "status": "planerad" },
+            { "id": "BL-9-02-09", "typ": "sammanfattning", "titel": "Sammanfattning: Samtidskonst och arkitektur", "mal": ["BL-9-02.1","BL-9-02.2","BL-9-02.3","BL-9-02.4"], "status": "planerad" },
+            { "id": "BL-9-02-10", "typ": "diagnos", "titel": "Diagnos: Samtidskonst och arkitektur", "mal": ["BL-9-02.1","BL-9-02.2","BL-9-02.3","BL-9-02.4"], "status": "planerad" },
+            { "id": "BL-9-02-11", "typ": "repetition", "titel": "En gång till: Samtidskonst och arkitektur", "mal": ["BL-9-02.1","BL-9-02.2","BL-9-02.3","BL-9-02.4"], "status": "planerad" },
+            { "id": "BL-9-02-12", "typ": "utmaning", "titel": "Utmaning: Samtidskonst och arkitektur", "mal": ["BL-9-02.1","BL-9-02.2","BL-9-02.3","BL-9-02.4"], "status": "planerad" }
+          ] },
+        { "id": "BL-9-03", "titel": "Bilden, lagen och nätet", "termin": "vt", "veckor": 4,
+          "laroplan": ["BL.7-9.1.6","BL.7-9.3.2"],
+          "forkunskaper": ["BL-6-04","BL-5-02"],
+          "mal": [
+            {"id":"BL-9-03.1","text":"Jag kan förklara upphovsrätt, citaträtt och fria licenser för bilder."},
+            {"id":"BL-9-03.2","text":"Jag vet vad lagen säger om att fotografera och sprida bilder av andra."},
+            {"id":"BL-9-03.3","text":"Jag kan resonera om konflikten mellan yttrandefrihet och integritet."},
+            {"id":"BL-9-03.4","text":"Jag kan bedöma ett fall och motivera med lag och etik."}
+          ],
+          "missuppfattningar": ["Det är alltid förbjudet att fotografera människor utan lov.","Om jag anger källan får jag använda vilken bild som helst.","Det som är lagligt är också alltid rätt."],
+          "blad": [
+            { "id": "BL-9-03-01", "typ": "teori", "titel": "Upphovsrätt: vem äger en bild?", "mal": ["BL-9-03.1"], "status": "planerad" },
+            { "id": "BL-9-03-02", "typ": "ovning", "titel": "Får jag använda bilden?", "mal": ["BL-9-03.1"], "status": "planerad" },
+            { "id": "BL-9-03-03", "typ": "teori", "titel": "Fotografera och sprida: var går gränsen?", "mal": ["BL-9-03.2"], "status": "planerad" },
+            { "id": "BL-9-03-04", "typ": "ovning", "titel": "Fem fall om bilder av andra", "mal": ["BL-9-03.2"], "status": "planerad" },
+            { "id": "BL-9-03-05", "typ": "teori", "titel": "Yttrandefrihet möter integritet", "mal": ["BL-9-03.3"], "status": "planerad" },
+            { "id": "BL-9-03-06", "typ": "ovning", "titel": "Debattkort: publicera eller inte?", "mal": ["BL-9-03.3","BL-9-03.4"], "status": "planerad" },
+            { "id": "BL-9-03-07", "typ": "skriv", "titel": "Mitt ställningstagande", "mal": ["BL-9-03.3","BL-9-03.4"], "status": "planerad" },
+            { "id": "BL-9-03-08", "typ": "sammanfattning", "titel": "Sammanfattning: Bilden, lagen och nätet", "mal": ["BL-9-03.1","BL-9-03.2","BL-9-03.3","BL-9-03.4"], "status": "planerad" },
+            { "id": "BL-9-03-09", "typ": "diagnos", "titel": "Diagnos: Bilden, lagen och nätet", "mal": ["BL-9-03.1","BL-9-03.2","BL-9-03.3","BL-9-03.4"], "status": "planerad" },
+            { "id": "BL-9-03-10", "typ": "repetition", "titel": "En gång till: Bilden, lagen och nätet", "mal": ["BL-9-03.1","BL-9-03.2","BL-9-03.3","BL-9-03.4"], "status": "planerad" },
+            { "id": "BL-9-03-11", "typ": "utmaning", "titel": "Utmaning: Bilden, lagen och nätet", "mal": ["BL-9-03.1","BL-9-03.2","BL-9-03.3","BL-9-03.4"], "status": "planerad" }
+          ] },
+        { "id": "BL-9-04", "titel": "Eget projekt: från idé till utställning", "termin": "vt", "veckor": 8,
+          "laroplan": ["BL.7-9.1.5","BL.7-9.1.1","BL.7-9.1.2","BL.7-9.2.2","BL.7-9.2.1"],
+          "forkunskaper": ["BL-7-01","BL-8-01"],
+          "mal": [
+            {"id":"BL-9-04.1","text":"Jag kan utveckla en idé från inspirationskällor till skisser."},
+            {"id":"BL-9-04.2","text":"Jag kan välja teknik och material och motivera valet."},
+            {"id":"BL-9-04.3","text":"Jag kan dokumentera min process och ompröva under arbetet."},
+            {"id":"BL-9-04.4","text":"Jag kan presentera mitt arbete och resonera om uttryck och budskap."}
+          ],
+          "missuppfattningar": ["Processen är mindre viktig än resultatet.","Att ändra sin idé under arbetet är ett misslyckande."],
+          "blad": [
+            { "id": "BL-9-04-01", "typ": "teori", "titel": "Från uppslag till idé: tankekarta och moodboard", "mal": ["BL-9-04.1"], "status": "planerad" },
+            { "id": "BL-9-04-02", "typ": "ovning", "titel": "Tre idéer – välj en", "mal": ["BL-9-04.1"], "status": "planerad" },
+            { "id": "BL-9-04-03", "typ": "teori", "titel": "Välj teknik efter syfte", "mal": ["BL-9-04.2"], "status": "planerad" },
+            { "id": "BL-9-04-04", "typ": "ovning", "titel": "Motivera ditt val", "mal": ["BL-9-04.2"], "status": "planerad" },
+            { "id": "BL-9-04-05", "typ": "teori", "titel": "Processdagbok – så dokumenterar du", "mal": ["BL-9-04.3"], "status": "planerad" },
+            { "id": "BL-9-04-06", "typ": "projekt", "titel": "Projektplan", "mal": ["BL-9-04.1","BL-9-04.2"], "status": "planerad" },
+            { "id": "BL-9-04-07", "typ": "projekt", "titel": "Processdagbok", "mal": ["BL-9-04.3"], "status": "planerad" },
+            { "id": "BL-9-04-08", "typ": "teori", "titel": "Presentera och ge respons", "mal": ["BL-9-04.4"], "status": "planerad" },
+            { "id": "BL-9-04-09", "typ": "skriv", "titel": "Konstnärens text: mitt verk", "mal": ["BL-9-04.4"], "status": "planerad" },
+            { "id": "BL-9-04-10", "typ": "projekt", "titel": "Utvärdering mot kriterierna", "mal": ["BL-9-04.3","BL-9-04.4"], "status": "planerad" },
+            { "id": "BL-9-04-11", "typ": "sammanfattning", "titel": "Sammanfattning: Eget projekt: från idé till utställning", "mal": ["BL-9-04.1","BL-9-04.2","BL-9-04.3","BL-9-04.4"], "status": "planerad" },
+            { "id": "BL-9-04-12", "typ": "diagnos", "titel": "Diagnos: Eget projekt: från idé till utställning", "mal": ["BL-9-04.1","BL-9-04.2","BL-9-04.3","BL-9-04.4"], "status": "planerad" },
+            { "id": "BL-9-04-13", "typ": "repetition", "titel": "En gång till: Eget projekt: från idé till utställning", "mal": ["BL-9-04.1","BL-9-04.2","BL-9-04.3","BL-9-04.4"], "status": "planerad" },
+            { "id": "BL-9-04-14", "typ": "utmaning", "titel": "Utmaning: Eget projekt: från idé till utställning", "mal": ["BL-9-04.1","BL-9-04.2","BL-9-04.3","BL-9-04.4"], "status": "planerad" }
+          ] }
+      ] }
+  ]
+}

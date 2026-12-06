@@ -1,0 +1,647 @@
+{
+  "amne": "SL", "namn": "Slöjd", "laroplan": "LGR22",
+  "ide": "Slöjd lär man sig vid bänken och symaskinen – bladen bär det som ska finnas kvar när händerna är upptagna: materialens egenskaper och ursprung, verktygens namn och säkra användning, teknikerna steg för steg, att läsa skiss, mönster och arbetsritning, och slöjdprocessens fyra delar (idé, överväganden, framställning, reflektion) som planerings- och utvärderingsblad till varje projekt. Åk 1–2 möter materialen, från åk 3 är slöjdsalen arbetsplats, i 4–6 lär man sig grundteknikerna i textil, trä och metall, och i 7–9 kombinerar eleven material, konstruerar själv och resonerar om kvalitet, uttryck och miljö.",
+  "arskurser": [
+    { "ak": "1",
+      "oversikt": "Vi känner, böjer och jämför de tre slöjdmaterialen trä, tyg och metall.",
+      "milstolpar": [
+        "Efter åk 1 kan eleven känna igen trä, textil och metall och berätta något om hur varje material är."
+      ],
+      "enheter": [
+        { "id": "SL-1-01", "titel": "Tre material: trä, tyg och metall", "termin": "vt", "veckor": 4,
+          "laroplan": ["SL.1-3.1.1","SL.1-3.2.2"],
+          "forkunskaper": [],
+          "mal": [
+            {"id":"SL-1-01.1","text":"Jag kan känna igen trä, textil och metall."},
+            {"id":"SL-1-01.2","text":"Jag kan berätta hur ett material är: hårt, mjukt, böjligt, tungt."},
+            {"id":"SL-1-01.3","text":"Jag kan säga varför en sak är gjord av just det materialet."}
+          ],
+          "missuppfattningar": ["Allt som är hårt är metall.","Tyg och trä har inget med växter och djur att göra."],
+          "blad": [
+            { "id": "SL-1-01-01", "typ": "teori", "titel": "Trä, tyg och metall", "mal": ["SL-1-01.1"], "status": "utkast" },
+            { "id": "SL-1-01-02", "typ": "ovning", "titel": "Vad är saken gjord av?", "mal": ["SL-1-01.1"], "status": "utkast" },
+            { "id": "SL-1-01-03", "typ": "teori", "titel": "Hårt, mjukt, böjligt", "mal": ["SL-1-01.2"], "status": "utkast" },
+            { "id": "SL-1-01-04", "typ": "laboration", "titel": "Känn, böj och knacka", "mal": ["SL-1-01.2"], "status": "utkast" },
+            { "id": "SL-1-01-05", "typ": "teori", "titel": "Rätt material till rätt sak", "mal": ["SL-1-01.3"], "status": "utkast" },
+            { "id": "SL-1-01-06", "typ": "ovning", "titel": "En stekpanna av tyg?", "mal": ["SL-1-01.3"], "status": "utkast" },
+            { "id": "SL-1-01-07", "typ": "sammanfattning", "titel": "Sammanfattning: Tre material: trä, tyg och metall", "mal": ["SL-1-01.1","SL-1-01.2","SL-1-01.3"], "status": "utkast" },
+            { "id": "SL-1-01-08", "typ": "diagnos", "titel": "Diagnos: Tre material: trä, tyg och metall", "mal": ["SL-1-01.1","SL-1-01.2","SL-1-01.3"], "status": "utkast" },
+            { "id": "SL-1-01-09", "typ": "repetition", "titel": "En gång till: Tre material: trä, tyg och metall", "mal": ["SL-1-01.1","SL-1-01.2","SL-1-01.3"], "status": "utkast" },
+            { "id": "SL-1-01-10", "typ": "utmaning", "titel": "Utmaning: Tre material: trä, tyg och metall", "mal": ["SL-1-01.1","SL-1-01.2","SL-1-01.3"], "status": "utkast" }
+          ] }
+      ] },
+    { "ak": "2",
+      "oversikt": "Tråd och garn: vi tvinnar, flätar, trär nålen och syr de första stygnen efter en enkel beskrivning.",
+      "milstolpar": [
+        "Efter åk 2 kan eleven tvinna och fläta ett snöre, trä en nål, göra en knut och sy förstygn efter en enkel arbetsbeskrivning."
+      ],
+      "enheter": [
+        { "id": "SL-2-01", "titel": "Tråd och garn: tvinna, fläta, sy", "termin": "vt", "veckor": 5,
+          "laroplan": ["SL.1-3.1.3","SL.1-3.1.2","SL.1-3.1.4"],
+          "forkunskaper": ["SL-1-01"],
+          "mal": [
+            {"id":"SL-2-01.1","text":"Jag kan tvinna och fläta ett snöre."},
+            {"id":"SL-2-01.2","text":"Jag kan trä en nål och göra en knut."},
+            {"id":"SL-2-01.3","text":"Jag kan sy förstygn efter en linje."},
+            {"id":"SL-2-01.4","text":"Jag kan följa en arbetsbeskrivning med bilder steg för steg."}
+          ],
+          "missuppfattningar": ["Tråden håller utan knut.","Ju längre tråd i nålen, desto bättre."],
+          "blad": [
+            { "id": "SL-2-01-01", "typ": "teori", "titel": "Tvinna ett snöre", "mal": ["SL-2-01.1"], "status": "utkast" },
+            { "id": "SL-2-01-02", "typ": "teori", "titel": "Fläta med tre", "mal": ["SL-2-01.1"], "status": "utkast" },
+            { "id": "SL-2-01-03", "typ": "ovning", "titel": "Rätt ordning: tvinna och fläta", "mal": ["SL-2-01.1","SL-2-01.4"], "status": "utkast" },
+            { "id": "SL-2-01-04", "typ": "teori", "titel": "Trä nålen och gör en knut", "mal": ["SL-2-01.2"], "status": "utkast" },
+            { "id": "SL-2-01-05", "typ": "teori", "titel": "Förstygn – upp och ner", "mal": ["SL-2-01.3"], "status": "utkast" },
+            { "id": "SL-2-01-06", "typ": "ovning", "titel": "Följ stygnen", "mal": ["SL-2-01.3"], "status": "utkast" },
+            { "id": "SL-2-01-07", "typ": "projekt", "titel": "Mitt bokmärke i filt", "mal": ["SL-2-01.2","SL-2-01.3","SL-2-01.4"], "status": "utkast" },
+            { "id": "SL-2-01-08", "typ": "sammanfattning", "titel": "Sammanfattning: Tråd och garn: tvinna, fläta, sy", "mal": ["SL-2-01.1","SL-2-01.2","SL-2-01.3","SL-2-01.4"], "status": "utkast" },
+            { "id": "SL-2-01-09", "typ": "diagnos", "titel": "Diagnos: Tråd och garn: tvinna, fläta, sy", "mal": ["SL-2-01.1","SL-2-01.2","SL-2-01.3","SL-2-01.4"], "status": "utkast" },
+            { "id": "SL-2-01-10", "typ": "repetition", "titel": "En gång till: Tråd och garn: tvinna, fläta, sy", "mal": ["SL-2-01.1","SL-2-01.2","SL-2-01.3","SL-2-01.4"], "status": "utkast" },
+            { "id": "SL-2-01-11", "typ": "utmaning", "titel": "Utmaning: Tråd och garn: tvinna, fläta, sy", "mal": ["SL-2-01.1","SL-2-01.2","SL-2-01.3","SL-2-01.4"], "status": "utkast" }
+          ] }
+      ] },
+    { "ak": "3",
+      "oversikt": "Slöjdsalen blir arbetsplats: verktyg och regler, hela vägen från idé till färdig sak, och varifrån materialen kommer.",
+      "milstolpar": [
+        "Efter åk 3 kan eleven namnge och säkert använda de vanligaste handverktygen i textil- och trä- och metallslöjd.",
+        "Efter åk 3 kan eleven beskriva slöjdarbetets delar och följa en enkel skiss och arbetsbeskrivning.",
+        "Efter åk 3 kan eleven berätta varifrån ull, furu och ståltråd kommer och hur man hushållar med material."
+      ],
+      "enheter": [
+        { "id": "SL-3-01", "titel": "Slöjdsalens verktyg och regler", "termin": "ht", "veckor": 5,
+          "laroplan": ["SL.1-3.1.2","SL.1-3.1.3"],
+          "forkunskaper": ["SL-2-01"],
+          "mal": [
+            {"id":"SL-3-01.1","text":"Jag kan namnge de vanligaste verktygen i slöjdsalen."},
+            {"id":"SL-3-01.2","text":"Jag kan förklara hur jag använder såg, fil, sax och nål på ett säkert sätt."},
+            {"id":"SL-3-01.3","text":"Jag kan slöjdsalens regler och förklara varför de finns."},
+            {"id":"SL-3-01.4","text":"Jag kan såga, fila och slipa en träbit."}
+          ],
+          "missuppfattningar": ["En slö kniv eller såg är säkrare än en vass.","Man sågar bäst genom att trycka hårt."],
+          "blad": [
+            { "id": "SL-3-01-01", "typ": "teori", "titel": "Verktyg i träslöjden", "mal": ["SL-3-01.1"], "status": "planerad" },
+            { "id": "SL-3-01-02", "typ": "teori", "titel": "Redskap i textilslöjden", "mal": ["SL-3-01.1"], "status": "planerad" },
+            { "id": "SL-3-01-03", "typ": "ovning", "titel": "Vad heter verktyget?", "mal": ["SL-3-01.1"], "status": "planerad" },
+            { "id": "SL-3-01-04", "typ": "teori", "titel": "Så sågar, filar och slipar du", "mal": ["SL-3-01.2","SL-3-01.4"], "status": "planerad" },
+            { "id": "SL-3-01-05", "typ": "ovning", "titel": "Rätt eller farligt?", "mal": ["SL-3-01.2"], "status": "planerad" },
+            { "id": "SL-3-01-06", "typ": "teori", "titel": "Slöjdsalens regler", "mal": ["SL-3-01.3"], "status": "planerad" },
+            { "id": "SL-3-01-07", "typ": "ovning", "titel": "Varför finns regeln?", "mal": ["SL-3-01.3"], "status": "planerad" },
+            { "id": "SL-3-01-08", "typ": "laboration", "titel": "Slipa slätt: tre sandpapper", "mal": ["SL-3-01.4"], "status": "planerad" },
+            { "id": "SL-3-01-09", "typ": "sammanfattning", "titel": "Sammanfattning: Slöjdsalens verktyg och regler", "mal": ["SL-3-01.1","SL-3-01.2","SL-3-01.3","SL-3-01.4"], "status": "planerad" },
+            { "id": "SL-3-01-10", "typ": "diagnos", "titel": "Diagnos: Slöjdsalens verktyg och regler", "mal": ["SL-3-01.1","SL-3-01.2","SL-3-01.3","SL-3-01.4"], "status": "planerad" },
+            { "id": "SL-3-01-11", "typ": "repetition", "titel": "En gång till: Slöjdsalens verktyg och regler", "mal": ["SL-3-01.1","SL-3-01.2","SL-3-01.3","SL-3-01.4"], "status": "planerad" },
+            { "id": "SL-3-01-12", "typ": "utmaning", "titel": "Utmaning: Slöjdsalens verktyg och regler", "mal": ["SL-3-01.1","SL-3-01.2","SL-3-01.3","SL-3-01.4"], "status": "planerad" }
+          ] },
+        { "id": "SL-3-02", "titel": "Från idé till färdig sak", "termin": "vt", "veckor": 6,
+          "laroplan": ["SL.1-3.2.1","SL.1-3.1.4","SL.1-3.3.1"],
+          "forkunskaper": ["SL-3-01"],
+          "mal": [
+            {"id":"SL-3-02.1","text":"Jag kan berätta om slöjdarbetets fyra delar."},
+            {"id":"SL-3-02.2","text":"Jag kan rita en skiss som visar min idé."},
+            {"id":"SL-3-02.3","text":"Jag kan följa en arbetsbeskrivning."},
+            {"id":"SL-3-02.4","text":"Jag kan berätta vad som gick bra och vad jag skulle göra annorlunda."}
+          ],
+          "missuppfattningar": ["En skiss måste vara en fin teckning.","När saken är klar är arbetet klart – man behöver inte tänka efter."],
+          "blad": [
+            { "id": "SL-3-02-01", "typ": "teori", "titel": "Slöjdens fyra steg", "mal": ["SL-3-02.1"], "status": "planerad" },
+            { "id": "SL-3-02-02", "typ": "ovning", "titel": "Vilket steg?", "mal": ["SL-3-02.1"], "status": "planerad" },
+            { "id": "SL-3-02-03", "typ": "teori", "titel": "Skissen – idén på papper", "mal": ["SL-3-02.2"], "status": "planerad" },
+            { "id": "SL-3-02-04", "typ": "ovning", "titel": "Rita från två håll", "mal": ["SL-3-02.2"], "status": "planerad" },
+            { "id": "SL-3-02-05", "typ": "teori", "titel": "Var kommer idéerna ifrån?", "mal": ["SL-3-02.2"], "status": "planerad" },
+            { "id": "SL-3-02-06", "typ": "teori", "titel": "Läs en arbetsbeskrivning", "mal": ["SL-3-02.3"], "status": "planerad" },
+            { "id": "SL-3-02-07", "typ": "ovning", "titel": "Vad gör jag först?", "mal": ["SL-3-02.3"], "status": "planerad" },
+            { "id": "SL-3-02-08", "typ": "projekt", "titel": "Mitt slöjdarbete: plan", "mal": ["SL-3-02.1","SL-3-02.2","SL-3-02.3"], "status": "planerad" },
+            { "id": "SL-3-02-09", "typ": "projekt", "titel": "Mitt slöjdarbete: hur gick det?", "mal": ["SL-3-02.4"], "status": "planerad" },
+            { "id": "SL-3-02-10", "typ": "sammanfattning", "titel": "Sammanfattning: Från idé till färdig sak", "mal": ["SL-3-02.1","SL-3-02.2","SL-3-02.3","SL-3-02.4"], "status": "planerad" },
+            { "id": "SL-3-02-11", "typ": "diagnos", "titel": "Diagnos: Från idé till färdig sak", "mal": ["SL-3-02.1","SL-3-02.2","SL-3-02.3","SL-3-02.4"], "status": "planerad" },
+            { "id": "SL-3-02-12", "typ": "repetition", "titel": "En gång till: Från idé till färdig sak", "mal": ["SL-3-02.1","SL-3-02.2","SL-3-02.3","SL-3-02.4"], "status": "planerad" },
+            { "id": "SL-3-02-13", "typ": "utmaning", "titel": "Utmaning: Från idé till färdig sak", "mal": ["SL-3-02.1","SL-3-02.2","SL-3-02.3","SL-3-02.4"], "status": "planerad" }
+          ] },
+        { "id": "SL-3-03", "titel": "Var kommer materialet ifrån?", "termin": "vt", "veckor": 4,
+          "laroplan": ["SL.1-3.3.2","SL.1-3.3.3","SL.1-3.2.2","SL.1-3.1.1"],
+          "forkunskaper": ["SL-1-01"],
+          "mal": [
+            {"id":"SL-3-03.1","text":"Jag kan berätta hur ull blir garn."},
+            {"id":"SL-3-03.2","text":"Jag kan berätta hur en tall blir en bräda."},
+            {"id":"SL-3-03.3","text":"Jag kan berätta att metall kommer ur berget."},
+            {"id":"SL-3-03.4","text":"Jag kan spara på material när jag slöjdar."}
+          ],
+          "missuppfattningar": ["Garn och tyg tillverkas i fabrik av \"ingenting\".","Spillbitar är skräp."],
+          "blad": [
+            { "id": "SL-3-03-01", "typ": "teori", "titel": "Från får till garn", "mal": ["SL-3-03.1"], "status": "planerad" },
+            { "id": "SL-3-03-02", "typ": "teori", "titel": "Från tall till bräda", "mal": ["SL-3-03.2"], "status": "planerad" },
+            { "id": "SL-3-03-03", "typ": "teori", "titel": "Från malm till ståltråd", "mal": ["SL-3-03.3"], "status": "planerad" },
+            { "id": "SL-3-03-04", "typ": "ovning", "titel": "Rätt väg: sortera stegen", "mal": ["SL-3-03.1","SL-3-03.2","SL-3-03.3"], "status": "planerad" },
+            { "id": "SL-3-03-05", "typ": "laboration", "titel": "Undersök tre trådar", "mal": ["SL-3-03.1"], "status": "planerad" },
+            { "id": "SL-3-03-06", "typ": "teori", "titel": "Slösa inte: lägg mallen smart", "mal": ["SL-3-03.4"], "status": "planerad" },
+            { "id": "SL-3-03-07", "typ": "ovning", "titel": "Var ska jag klippa?", "mal": ["SL-3-03.4"], "status": "planerad" },
+            { "id": "SL-3-03-08", "typ": "sammanfattning", "titel": "Sammanfattning: Var kommer materialet ifrån?", "mal": ["SL-3-03.1","SL-3-03.2","SL-3-03.3","SL-3-03.4"], "status": "planerad" },
+            { "id": "SL-3-03-09", "typ": "diagnos", "titel": "Diagnos: Var kommer materialet ifrån?", "mal": ["SL-3-03.1","SL-3-03.2","SL-3-03.3","SL-3-03.4"], "status": "planerad" },
+            { "id": "SL-3-03-10", "typ": "repetition", "titel": "En gång till: Var kommer materialet ifrån?", "mal": ["SL-3-03.1","SL-3-03.2","SL-3-03.3","SL-3-03.4"], "status": "planerad" },
+            { "id": "SL-3-03-11", "typ": "utmaning", "titel": "Utmaning: Var kommer materialet ifrån?", "mal": ["SL-3-03.1","SL-3-03.2","SL-3-03.3","SL-3-03.4"], "status": "planerad" }
+          ] }
+      ] },
+    { "ak": "4",
+      "oversikt": "Grundteknikerna: symaskinen och handsömnad, såga-fila-slipa i trä och slöjdprocessen som arbetssätt.",
+      "milstolpar": [
+        "Efter åk 4 kan eleven trä symaskinen, sy raksöm och sicksack och fästa tråden.",
+        "Efter åk 4 kan eleven mäta, märka ut, såga och ytbehandla ett enkelt föremål i trä.",
+        "Efter åk 4 kan eleven planera ett arbete med skiss, materiallista och arbetsordning och utvärdera det."
+      ],
+      "enheter": [
+        { "id": "SL-4-01", "titel": "Symaskinen och handsömnad", "termin": "ht", "veckor": 6,
+          "laroplan": ["SL.4-6.1.2","SL.4-6.1.3","SL.4-6.1.4"],
+          "forkunskaper": ["SL-2-01","SL-3-01"],
+          "mal": [
+            {"id":"SL-4-01.1","text":"Jag kan namnge symaskinens delar och trä över- och undertråd."},
+            {"id":"SL-4-01.2","text":"Jag kan sy raksöm och sicksack och fästa tråden."},
+            {"id":"SL-4-01.3","text":"Jag kan sy efterstygn, kaststygn och sy i en knapp för hand."},
+            {"id":"SL-4-01.4","text":"Jag kan använda sömsmån och nåla rätt."},
+            {"id":"SL-4-01.5","text":"Jag kan hitta felet när sömmen blir trasslig."}
+          ],
+          "missuppfattningar": ["Trassel på undersidan beror på undertråden.","Man styr tyget genom att dra i det."],
+          "blad": [
+            { "id": "SL-4-01-01", "typ": "teori", "titel": "Symaskinens delar", "mal": ["SL-4-01.1"], "status": "planerad" },
+            { "id": "SL-4-01-02", "typ": "ovning", "titel": "Sätt namn på symaskinen", "mal": ["SL-4-01.1"], "status": "planerad" },
+            { "id": "SL-4-01-03", "typ": "teori", "titel": "Trä maskinen: övertråd och undertråd", "mal": ["SL-4-01.1"], "status": "planerad" },
+            { "id": "SL-4-01-04", "typ": "teori", "titel": "Raksöm, sicksack och att fästa", "mal": ["SL-4-01.2"], "status": "planerad" },
+            { "id": "SL-4-01-05", "typ": "laboration", "titel": "Symaskinskörkortet", "mal": ["SL-4-01.1","SL-4-01.2"], "status": "planerad" },
+            { "id": "SL-4-01-06", "typ": "teori", "titel": "Tre handstygn och en knapp", "mal": ["SL-4-01.3"], "status": "planerad" },
+            { "id": "SL-4-01-07", "typ": "ovning", "titel": "Vilket stygn till vad?", "mal": ["SL-4-01.3"], "status": "planerad" },
+            { "id": "SL-4-01-08", "typ": "teori", "titel": "Sömsmån och knappnålar", "mal": ["SL-4-01.4"], "status": "planerad" },
+            { "id": "SL-4-01-09", "typ": "teori", "titel": "Felsökning: när maskinen krånglar", "mal": ["SL-4-01.5"], "status": "planerad" },
+            { "id": "SL-4-01-10", "typ": "ovning", "titel": "Vad är felet?", "mal": ["SL-4-01.5"], "status": "planerad" },
+            { "id": "SL-4-01-11", "typ": "projekt", "titel": "Min påse med dragsko", "mal": ["SL-4-01.2","SL-4-01.4"], "status": "planerad" },
+            { "id": "SL-4-01-12", "typ": "sammanfattning", "titel": "Sammanfattning: Symaskinen och handsömnad", "mal": ["SL-4-01.1","SL-4-01.2","SL-4-01.3","SL-4-01.4","SL-4-01.5"], "status": "planerad" },
+            { "id": "SL-4-01-13", "typ": "diagnos", "titel": "Diagnos: Symaskinen och handsömnad", "mal": ["SL-4-01.1","SL-4-01.2","SL-4-01.3","SL-4-01.4","SL-4-01.5"], "status": "planerad" },
+            { "id": "SL-4-01-14", "typ": "repetition", "titel": "En gång till: Symaskinen och handsömnad", "mal": ["SL-4-01.1","SL-4-01.2","SL-4-01.3","SL-4-01.4","SL-4-01.5"], "status": "planerad" },
+            { "id": "SL-4-01-15", "typ": "utmaning", "titel": "Utmaning: Symaskinen och handsömnad", "mal": ["SL-4-01.1","SL-4-01.2","SL-4-01.3","SL-4-01.4","SL-4-01.5"], "status": "planerad" }
+          ] },
+        { "id": "SL-4-02", "titel": "Trä: mäta, såga, forma", "termin": "vt", "veckor": 6,
+          "laroplan": ["SL.4-6.1.1","SL.4-6.1.2","SL.4-6.1.3"],
+          "forkunskaper": ["SL-3-01","SL-3-03"],
+          "mal": [
+            {"id":"SL-4-02.1","text":"Jag kan mäta och märka ut med linjal, vinkelhake och penna."},
+            {"id":"SL-4-02.2","text":"Jag kan välja rätt såg och såga rakt."},
+            {"id":"SL-4-02.3","text":"Jag kan forma med rasp, fil och sandpapper i rätt ordning."},
+            {"id":"SL-4-02.4","text":"Jag kan förklara fiberriktning och varför den spelar roll."},
+            {"id":"SL-4-02.5","text":"Jag kan ytbehandla med olja, vax eller färg."}
+          ],
+          "missuppfattningar": ["Man sågar på strecket – inte bredvid.","Det spelar ingen roll åt vilket håll man slipar."],
+          "blad": [
+            { "id": "SL-4-02-01", "typ": "teori", "titel": "Mät två gånger, såga en", "mal": ["SL-4-02.1"], "status": "planerad" },
+            { "id": "SL-4-02-02", "typ": "ovning", "titel": "Märk ut rätt", "mal": ["SL-4-02.1"], "status": "planerad" },
+            { "id": "SL-4-02-03", "typ": "teori", "titel": "Ryggsåg, fogsvans, kontursåg", "mal": ["SL-4-02.2"], "status": "planerad" },
+            { "id": "SL-4-02-04", "typ": "ovning", "titel": "Vilken såg?", "mal": ["SL-4-02.2"], "status": "planerad" },
+            { "id": "SL-4-02-05", "typ": "teori", "titel": "Rasp, fil, sandpapper", "mal": ["SL-4-02.3"], "status": "planerad" },
+            { "id": "SL-4-02-06", "typ": "teori", "titel": "Fiberriktningen", "mal": ["SL-4-02.4"], "status": "planerad" },
+            { "id": "SL-4-02-07", "typ": "laboration", "titel": "Bryt en pinne åt två håll", "mal": ["SL-4-02.4"], "status": "planerad" },
+            { "id": "SL-4-02-08", "typ": "teori", "titel": "Ytbehandling", "mal": ["SL-4-02.5"], "status": "planerad" },
+            { "id": "SL-4-02-09", "typ": "ovning", "titel": "Rätt ordning från bräda till smörkniv", "mal": ["SL-4-02.3","SL-4-02.5"], "status": "planerad" },
+            { "id": "SL-4-02-10", "typ": "projekt", "titel": "Min smörkniv", "mal": ["SL-4-02.1","SL-4-02.2","SL-4-02.3","SL-4-02.5"], "status": "planerad" },
+            { "id": "SL-4-02-11", "typ": "sammanfattning", "titel": "Sammanfattning: Trä: mäta, såga, forma", "mal": ["SL-4-02.1","SL-4-02.2","SL-4-02.3","SL-4-02.4","SL-4-02.5"], "status": "planerad" },
+            { "id": "SL-4-02-12", "typ": "diagnos", "titel": "Diagnos: Trä: mäta, såga, forma", "mal": ["SL-4-02.1","SL-4-02.2","SL-4-02.3","SL-4-02.4","SL-4-02.5"], "status": "planerad" },
+            { "id": "SL-4-02-13", "typ": "repetition", "titel": "En gång till: Trä: mäta, såga, forma", "mal": ["SL-4-02.1","SL-4-02.2","SL-4-02.3","SL-4-02.4","SL-4-02.5"], "status": "planerad" },
+            { "id": "SL-4-02-14", "typ": "utmaning", "titel": "Utmaning: Trä: mäta, såga, forma", "mal": ["SL-4-02.1","SL-4-02.2","SL-4-02.3","SL-4-02.4","SL-4-02.5"], "status": "planerad" }
+          ] },
+        { "id": "SL-4-03", "titel": "Slöjdprocessen", "termin": "vt", "veckor": 4,
+          "laroplan": ["SL.4-6.2.1","SL.4-6.1.4","SL.4-6.2.2"],
+          "forkunskaper": ["SL-3-02"],
+          "mal": [
+            {"id":"SL-4-03.1","text":"Jag kan beskriva hur slöjdprocessens delar hänger ihop."},
+            {"id":"SL-4-03.2","text":"Jag kan göra en skiss med mått och en materiallista."},
+            {"id":"SL-4-03.3","text":"Jag kan välja mellan två sätt att lösa ett problem och säga varför."},
+            {"id":"SL-4-03.4","text":"Jag kan beskriva hur mitt arbete påverkade resultatet."}
+          ],
+          "missuppfattningar": ["Processen går alltid rakt framåt – man går aldrig tillbaka.","Utvärdering är att säga om saken blev fin eller ful."],
+          "blad": [
+            { "id": "SL-4-03-01", "typ": "teori", "titel": "Processen är en cirkel", "mal": ["SL-4-03.1"], "status": "planerad" },
+            { "id": "SL-4-03-02", "typ": "ovning", "titel": "Var i processen?", "mal": ["SL-4-03.1"], "status": "planerad" },
+            { "id": "SL-4-03-03", "typ": "teori", "titel": "Skiss med mått och materiallista", "mal": ["SL-4-03.2"], "status": "planerad" },
+            { "id": "SL-4-03-04", "typ": "ovning", "titel": "Skriv materiallistan", "mal": ["SL-4-03.2"], "status": "planerad" },
+            { "id": "SL-4-03-05", "typ": "teori", "titel": "När det krånglar: två vägar", "mal": ["SL-4-03.3"], "status": "planerad" },
+            { "id": "SL-4-03-06", "typ": "ovning", "titel": "Välj väg och motivera", "mal": ["SL-4-03.3"], "status": "planerad" },
+            { "id": "SL-4-03-07", "typ": "teori", "titel": "Utvärdera: vad gjorde att det blev så?", "mal": ["SL-4-03.4"], "status": "planerad" },
+            { "id": "SL-4-03-08", "typ": "projekt", "titel": "Slöjdlogg: planering och utvärdering", "mal": ["SL-4-03.2","SL-4-03.4"], "status": "planerad" },
+            { "id": "SL-4-03-09", "typ": "sammanfattning", "titel": "Sammanfattning: Slöjdprocessen", "mal": ["SL-4-03.1","SL-4-03.2","SL-4-03.3","SL-4-03.4"], "status": "planerad" },
+            { "id": "SL-4-03-10", "typ": "diagnos", "titel": "Diagnos: Slöjdprocessen", "mal": ["SL-4-03.1","SL-4-03.2","SL-4-03.3","SL-4-03.4"], "status": "planerad" },
+            { "id": "SL-4-03-11", "typ": "repetition", "titel": "En gång till: Slöjdprocessen", "mal": ["SL-4-03.1","SL-4-03.2","SL-4-03.3","SL-4-03.4"], "status": "planerad" },
+            { "id": "SL-4-03-12", "typ": "utmaning", "titel": "Utmaning: Slöjdprocessen", "mal": ["SL-4-03.1","SL-4-03.2","SL-4-03.3","SL-4-03.4"], "status": "planerad" }
+          ] }
+      ] },
+    { "ak": "5",
+      "oversikt": "Vi lär oss läsa mönster och arbetsritningar, arbetar med garn och möter metall och läder.",
+      "milstolpar": [
+        "Efter åk 5 kan eleven läsa ett enkelt mönster och en arbetsritning i skala och följa en arbetsbeskrivning i flera steg.",
+        "Efter åk 5 kan eleven virka luftmaskor och fasta maskor eller sticka räta maskor och väva tuskaft.",
+        "Efter åk 5 kan eleven forma och foga i ståltråd och plåt och beskriva metallers egenskaper."
+      ],
+      "enheter": [
+        { "id": "SL-5-01", "titel": "Mönster, mått och arbetsritning", "termin": "ht", "veckor": 5,
+          "laroplan": ["SL.4-6.1.4","SL.4-6.1.3"],
+          "forkunskaper": ["SL-4-01","SL-4-03"],
+          "mal": [
+            {"id":"SL-5-01.1","text":"Jag kan läsa symbolerna på ett mönster: trådriktning, vikkant, sömsmån."},
+            {"id":"SL-5-01.2","text":"Jag kan lägga ut mönster på tyg så lite som möjligt går åt."},
+            {"id":"SL-5-01.3","text":"Jag kan läsa en arbetsritning med mått och skala."},
+            {"id":"SL-5-01.4","text":"Jag kan räkna om mått med skala 1:1, 1:2 och 1:5."}
+          ],
+          "missuppfattningar": ["Mönsterdelar kan läggas åt vilket håll som helst på tyget.","Skala 1:2 betyder att ritningen är dubbelt så stor som föremålet."],
+          "blad": [
+            { "id": "SL-5-01-01", "typ": "teori", "titel": "Mönstrets tecken", "mal": ["SL-5-01.1"], "status": "planerad" },
+            { "id": "SL-5-01-02", "typ": "ovning", "titel": "Läs mönstret", "mal": ["SL-5-01.1"], "status": "planerad" },
+            { "id": "SL-5-01-03", "typ": "teori", "titel": "Trådriktning och vikkant", "mal": ["SL-5-01.1","SL-5-01.2"], "status": "planerad" },
+            { "id": "SL-5-01-04", "typ": "laboration", "titel": "Lägg ut mönstret – pussla smart", "mal": ["SL-5-01.2"], "status": "planerad" },
+            { "id": "SL-5-01-05", "typ": "teori", "titel": "Arbetsritningen: mått och vyer", "mal": ["SL-5-01.3"], "status": "planerad" },
+            { "id": "SL-5-01-06", "typ": "ovning", "titel": "Läs ritningen", "mal": ["SL-5-01.3"], "status": "planerad" },
+            { "id": "SL-5-01-07", "typ": "teori", "titel": "Skala", "mal": ["SL-5-01.4"], "status": "planerad" },
+            { "id": "SL-5-01-08", "typ": "ovning", "titel": "Räkna med skala", "mal": ["SL-5-01.4"], "status": "planerad" },
+            { "id": "SL-5-01-09", "typ": "sammanfattning", "titel": "Sammanfattning: Mönster, mått och arbetsritning", "mal": ["SL-5-01.1","SL-5-01.2","SL-5-01.3","SL-5-01.4"], "status": "planerad" },
+            { "id": "SL-5-01-10", "typ": "diagnos", "titel": "Diagnos: Mönster, mått och arbetsritning", "mal": ["SL-5-01.1","SL-5-01.2","SL-5-01.3","SL-5-01.4"], "status": "planerad" },
+            { "id": "SL-5-01-11", "typ": "repetition", "titel": "En gång till: Mönster, mått och arbetsritning", "mal": ["SL-5-01.1","SL-5-01.2","SL-5-01.3","SL-5-01.4"], "status": "planerad" },
+            { "id": "SL-5-01-12", "typ": "utmaning", "titel": "Utmaning: Mönster, mått och arbetsritning", "mal": ["SL-5-01.1","SL-5-01.2","SL-5-01.3","SL-5-01.4"], "status": "planerad" }
+          ] },
+        { "id": "SL-5-02", "titel": "Garn: virka, sticka, väva", "termin": "ht", "veckor": 6,
+          "laroplan": ["SL.4-6.1.3","SL.4-6.1.1","SL.4-6.3.1"],
+          "forkunskaper": ["SL-2-01"],
+          "mal": [
+            {"id":"SL-5-02.1","text":"Jag kan förklara skillnaden mellan virkat, stickat och vävt."},
+            {"id":"SL-5-02.2","text":"Jag kan läsa en enkel virk- eller stickbeskrivning med förkortningar."},
+            {"id":"SL-5-02.3","text":"Jag kan förklara varp och inslag."},
+            {"id":"SL-5-02.4","text":"Jag kan berätta om garnhantverk i olika kulturer."}
+          ],
+          "missuppfattningar": ["Stickat och virkat är samma sak med olika redskap.","Vävt tyg töjer sig lika mycket som stickat."],
+          "blad": [
+            { "id": "SL-5-02-01", "typ": "teori", "titel": "Maskor eller trådar i kors?", "mal": ["SL-5-02.1"], "status": "planerad" },
+            { "id": "SL-5-02-02", "typ": "laboration", "titel": "Dra i tyget: vävt eller stickat?", "mal": ["SL-5-02.1"], "status": "planerad" },
+            { "id": "SL-5-02-03", "typ": "teori", "titel": "Virka: luftmaska och fast maska", "mal": ["SL-5-02.2"], "status": "planerad" },
+            { "id": "SL-5-02-04", "typ": "teori", "titel": "Sticka: lägga upp och räta maskor", "mal": ["SL-5-02.2"], "status": "planerad" },
+            { "id": "SL-5-02-05", "typ": "ovning", "titel": "Läs beskrivningen: lm, fm, rm, am", "mal": ["SL-5-02.2"], "status": "planerad" },
+            { "id": "SL-5-02-06", "typ": "teori", "titel": "Väva: varp och inslag", "mal": ["SL-5-02.3"], "status": "planerad" },
+            { "id": "SL-5-02-07", "typ": "ovning", "titel": "Rita tuskaft", "mal": ["SL-5-02.3"], "status": "planerad" },
+            { "id": "SL-5-02-08", "typ": "teori", "titel": "Mönster som reser: band, vantar och mattor", "mal": ["SL-5-02.4"], "status": "planerad" },
+            { "id": "SL-5-02-09", "typ": "projekt", "titel": "Mitt garnprojekt", "mal": ["SL-5-02.2","SL-5-02.3"], "status": "planerad" },
+            { "id": "SL-5-02-10", "typ": "sammanfattning", "titel": "Sammanfattning: Garn: virka, sticka, väva", "mal": ["SL-5-02.1","SL-5-02.2","SL-5-02.3","SL-5-02.4"], "status": "planerad" },
+            { "id": "SL-5-02-11", "typ": "diagnos", "titel": "Diagnos: Garn: virka, sticka, väva", "mal": ["SL-5-02.1","SL-5-02.2","SL-5-02.3","SL-5-02.4"], "status": "planerad" },
+            { "id": "SL-5-02-12", "typ": "repetition", "titel": "En gång till: Garn: virka, sticka, väva", "mal": ["SL-5-02.1","SL-5-02.2","SL-5-02.3","SL-5-02.4"], "status": "planerad" },
+            { "id": "SL-5-02-13", "typ": "utmaning", "titel": "Utmaning: Garn: virka, sticka, väva", "mal": ["SL-5-02.1","SL-5-02.2","SL-5-02.3","SL-5-02.4"], "status": "planerad" }
+          ] },
+        { "id": "SL-5-03", "titel": "Metall och läder", "termin": "vt", "veckor": 5,
+          "laroplan": ["SL.4-6.1.1","SL.4-6.1.3","SL.4-6.3.3","SL.4-6.2.2","SL.4-6.1.2"],
+          "forkunskaper": ["SL-3-03"],
+          "mal": [
+            {"id":"SL-5-03.1","text":"Jag kan beskriva egenskaper hos järn, koppar, aluminium och tenn."},
+            {"id":"SL-5-03.2","text":"Jag kan böja, klippa, fila och foga i ståltråd och plåt på ett säkert sätt."},
+            {"id":"SL-5-03.3","text":"Jag kan berätta hur metall och läder framställs och hur det påverkar miljön."},
+            {"id":"SL-5-03.4","text":"Jag kan välja material efter vad föremålet ska tåla."}
+          ],
+          "missuppfattningar": ["Alla metaller är magnetiska.","Alla metaller rostar."],
+          "blad": [
+            { "id": "SL-5-03-01", "typ": "teori", "titel": "Fyra metaller", "mal": ["SL-5-03.1"], "status": "planerad" },
+            { "id": "SL-5-03-02", "typ": "laboration", "titel": "Testa metallerna: magnet, böj, väg", "mal": ["SL-5-03.1"], "status": "planerad" },
+            { "id": "SL-5-03-03", "typ": "ovning", "titel": "Vilken metall?", "mal": ["SL-5-03.1"], "status": "planerad" },
+            { "id": "SL-5-03-04", "typ": "teori", "titel": "Böja, klippa, fila, löda", "mal": ["SL-5-03.2"], "status": "planerad" },
+            { "id": "SL-5-03-05", "typ": "ovning", "titel": "Säkert i metallslöjden", "mal": ["SL-5-03.2"], "status": "planerad" },
+            { "id": "SL-5-03-06", "typ": "teori", "titel": "Från gruva till tråd – och tillbaka", "mal": ["SL-5-03.3"], "status": "planerad" },
+            { "id": "SL-5-03-07", "typ": "teori", "titel": "Läder: hud som blir material", "mal": ["SL-5-03.3"], "status": "planerad" },
+            { "id": "SL-5-03-08", "typ": "ovning", "titel": "Välj material", "mal": ["SL-5-03.4"], "status": "planerad" },
+            { "id": "SL-5-03-09", "typ": "projekt", "titel": "Min ståltrådsfigur", "mal": ["SL-5-03.2","SL-5-03.4"], "status": "planerad" },
+            { "id": "SL-5-03-10", "typ": "sammanfattning", "titel": "Sammanfattning: Metall och läder", "mal": ["SL-5-03.1","SL-5-03.2","SL-5-03.3","SL-5-03.4"], "status": "planerad" },
+            { "id": "SL-5-03-11", "typ": "diagnos", "titel": "Diagnos: Metall och läder", "mal": ["SL-5-03.1","SL-5-03.2","SL-5-03.3","SL-5-03.4"], "status": "planerad" },
+            { "id": "SL-5-03-12", "typ": "repetition", "titel": "En gång till: Metall och läder", "mal": ["SL-5-03.1","SL-5-03.2","SL-5-03.3","SL-5-03.4"], "status": "planerad" },
+            { "id": "SL-5-03-13", "typ": "utmaning", "titel": "Utmaning: Metall och läder", "mal": ["SL-5-03.1","SL-5-03.2","SL-5-03.3","SL-5-03.4"], "status": "planerad" }
+          ] }
+      ] },
+    { "ak": "6",
+      "oversikt": "Året leder fram till betygskriterierna: sammanfogningar i trä, färg och form som uttryck, slöjdtraditioner och ett återbruksprojekt där hela processen beskrivs.",
+      "milstolpar": [
+        "Eleven formger och framställer enkla slöjdföremål i olika material med enkla hantverkstekniker på ett delvis genomarbetat sätt (bedöms i slutet av åk 6).",
+        "Eleven använder verktyg på ett säkert och i huvudsak fungerande sätt (bedöms i slutet av åk 6).",
+        "Eleven väljer utifrån syfte och idé ett fungerande tillvägagångssätt och bidrar till att formulera och välja handlingsalternativ (bedöms i slutet av åk 6).",
+        "Eleven beskriver arbetsprocessen och hur den har påverkat slöjdföremålets kvalitet (bedöms i slutet av åk 6)."
+      ],
+      "enheter": [
+        { "id": "SL-6-01", "titel": "Sammanfogningar och träslag", "termin": "ht", "veckor": 6,
+          "laroplan": ["SL.4-6.1.3","SL.4-6.1.2","SL.4-6.1.1"],
+          "forkunskaper": ["SL-4-02"],
+          "mal": [
+            {"id":"SL-6-01.1","text":"Jag kan välja mellan lim, spik, skruv och tapp och förklara valet."},
+            {"id":"SL-6-01.2","text":"Jag kan borra och skruva rätt: förborra och försänka."},
+            {"id":"SL-6-01.3","text":"Jag kan känna igen furu, gran, björk och ek och säga vad de passar till."},
+            {"id":"SL-6-01.4","text":"Jag kan använda pelarborrmaskin och bandputs enligt salens regler."}
+          ],
+          "missuppfattningar": ["Mer lim ger starkare fog.","Spik håller lika bra åt alla håll."],
+          "blad": [
+            { "id": "SL-6-01-01", "typ": "teori", "titel": "Fyra sätt att foga", "mal": ["SL-6-01.1"], "status": "utkast" },
+            { "id": "SL-6-01-02", "typ": "ovning", "titel": "Vilken fog?", "mal": ["SL-6-01.1"], "status": "utkast" },
+            { "id": "SL-6-01-03", "typ": "teori", "titel": "Limma rätt", "mal": ["SL-6-01.1"], "status": "utkast" },
+            { "id": "SL-6-01-04", "typ": "teori", "titel": "Borra och skruva", "mal": ["SL-6-01.2"], "status": "utkast" },
+            { "id": "SL-6-01-05", "typ": "ovning", "titel": "Rätt borr, rätt skruv", "mal": ["SL-6-01.2"], "status": "utkast" },
+            { "id": "SL-6-01-06", "typ": "teori", "titel": "Fyra träslag", "mal": ["SL-6-01.3"], "status": "utkast" },
+            { "id": "SL-6-01-07", "typ": "ovning", "titel": "Känn igen träslaget", "mal": ["SL-6-01.3"], "status": "utkast" },
+            { "id": "SL-6-01-08", "typ": "teori", "titel": "Maskiner: regler som räddar fingrar", "mal": ["SL-6-01.4"], "status": "utkast" },
+            { "id": "SL-6-01-09", "typ": "laboration", "titel": "Vilken fog håller bäst?", "mal": ["SL-6-01.1"], "status": "utkast" },
+            { "id": "SL-6-01-10", "typ": "projekt", "titel": "Min låda", "mal": ["SL-6-01.1","SL-6-01.2"], "status": "utkast" },
+            { "id": "SL-6-01-11", "typ": "sammanfattning", "titel": "Sammanfattning: Sammanfogningar och träslag", "mal": ["SL-6-01.1","SL-6-01.2","SL-6-01.3","SL-6-01.4"], "status": "utkast" },
+            { "id": "SL-6-01-12", "typ": "diagnos", "titel": "Diagnos: Sammanfogningar och träslag", "mal": ["SL-6-01.1","SL-6-01.2","SL-6-01.3","SL-6-01.4"], "status": "utkast" },
+            { "id": "SL-6-01-13", "typ": "repetition", "titel": "En gång till: Sammanfogningar och träslag", "mal": ["SL-6-01.1","SL-6-01.2","SL-6-01.3","SL-6-01.4"], "status": "utkast" },
+            { "id": "SL-6-01-14", "typ": "utmaning", "titel": "Utmaning: Sammanfogningar och träslag", "mal": ["SL-6-01.1","SL-6-01.2","SL-6-01.3","SL-6-01.4"], "status": "utkast" }
+          ] },
+        { "id": "SL-6-02", "titel": "Färg, form och tradition", "termin": "vt", "veckor": 5,
+          "laroplan": ["SL.4-6.3.2","SL.4-6.3.1"],
+          "forkunskaper": ["SL-5-02"],
+          "mal": [
+            {"id":"SL-6-02.1","text":"Jag kan beskriva hur färg, form och material ger ett föremål dess uttryck."},
+            {"id":"SL-6-02.2","text":"Jag kan berätta om några slöjdtraditioner: samisk slöjd, dalmålning, broderi och täljning."},
+            {"id":"SL-6-02.3","text":"Jag kan använda en tradition som inspiration till en egen idé."},
+            {"id":"SL-6-02.4","text":"Jag kan förklara skillnaden mellan att inspireras och att kopiera."}
+          ],
+          "missuppfattningar": ["Uttryck handlar bara om färgen.","Traditionell slöjd ser likadan ut överallt och förändras aldrig."],
+          "blad": [
+            { "id": "SL-6-02-01", "typ": "teori", "titel": "Vad säger föremålet? Färg, form, material", "mal": ["SL-6-02.1"], "status": "planerad" },
+            { "id": "SL-6-02-02", "typ": "ovning", "titel": "Beskriv uttrycket", "mal": ["SL-6-02.1"], "status": "planerad" },
+            { "id": "SL-6-02-03", "typ": "teori", "titel": "Duodji – samisk slöjd", "mal": ["SL-6-02.2"], "status": "planerad" },
+            { "id": "SL-6-02-04", "typ": "teori", "titel": "Kurbits, korsstygn och täljda hästar", "mal": ["SL-6-02.2"], "status": "planerad" },
+            { "id": "SL-6-02-05", "typ": "teori", "titel": "Mönster från världen", "mal": ["SL-6-02.2"], "status": "planerad" },
+            { "id": "SL-6-02-06", "typ": "ovning", "titel": "Vilken tradition?", "mal": ["SL-6-02.2"], "status": "planerad" },
+            { "id": "SL-6-02-07", "typ": "teori", "titel": "Inspireras – inte kopiera", "mal": ["SL-6-02.3","SL-6-02.4"], "status": "planerad" },
+            { "id": "SL-6-02-08", "typ": "projekt", "titel": "Från tradition till egen skiss", "mal": ["SL-6-02.3"], "status": "planerad" },
+            { "id": "SL-6-02-09", "typ": "sammanfattning", "titel": "Sammanfattning: Färg, form och tradition", "mal": ["SL-6-02.1","SL-6-02.2","SL-6-02.3","SL-6-02.4"], "status": "planerad" },
+            { "id": "SL-6-02-10", "typ": "diagnos", "titel": "Diagnos: Färg, form och tradition", "mal": ["SL-6-02.1","SL-6-02.2","SL-6-02.3","SL-6-02.4"], "status": "planerad" },
+            { "id": "SL-6-02-11", "typ": "repetition", "titel": "En gång till: Färg, form och tradition", "mal": ["SL-6-02.1","SL-6-02.2","SL-6-02.3","SL-6-02.4"], "status": "planerad" },
+            { "id": "SL-6-02-12", "typ": "utmaning", "titel": "Utmaning: Färg, form och tradition", "mal": ["SL-6-02.1","SL-6-02.2","SL-6-02.3","SL-6-02.4"], "status": "planerad" }
+          ] },
+        { "id": "SL-6-03", "titel": "Återbruk – nytt av gammalt", "termin": "vt", "veckor": 6,
+          "laroplan": ["SL.4-6.3.4","SL.4-6.3.3","SL.4-6.2.1","SL.4-6.2.2","SL.4-6.1.1"],
+          "forkunskaper": ["SL-4-03","SL-5-03"],
+          "mal": [
+            {"id":"SL-6-03.1","text":"Jag kan förklara vad återbruk är och varför det sparar resurser."},
+            {"id":"SL-6-03.2","text":"Jag kan berätta hur bomullstyg framställs och vad det kostar miljön."},
+            {"id":"SL-6-03.3","text":"Jag kan undersöka ett gammalt föremål: material, sömmar, vad som går att använda."},
+            {"id":"SL-6-03.4","text":"Jag kan planera, genomföra och utvärdera ett återbruksprojekt."}
+          ],
+          "missuppfattningar": ["Återbruk och återvinning är samma sak.","Bomull är alltid miljövänligt eftersom det är ett naturmaterial."],
+          "blad": [
+            { "id": "SL-6-03-01", "typ": "teori", "titel": "Återbruk, återvinning, reparation", "mal": ["SL-6-03.1"], "status": "planerad" },
+            { "id": "SL-6-03-02", "typ": "ovning", "titel": "Återbruk eller återvinning?", "mal": ["SL-6-03.1"], "status": "planerad" },
+            { "id": "SL-6-03-03", "typ": "teori", "titel": "Bomullens långa resa", "mal": ["SL-6-03.2"], "status": "planerad" },
+            { "id": "SL-6-03-04", "typ": "ovning", "titel": "Vad kostar en t-tröja?", "mal": ["SL-6-03.2"], "status": "planerad" },
+            { "id": "SL-6-03-05", "typ": "laboration", "titel": "Plocka isär ett plagg", "mal": ["SL-6-03.3"], "status": "planerad" },
+            { "id": "SL-6-03-06", "typ": "teori", "titel": "Kombinera material: tyg, trä, metall", "mal": ["SL-6-03.3"], "status": "planerad" },
+            { "id": "SL-6-03-07", "typ": "projekt", "titel": "Återbruksprojekt: planering", "mal": ["SL-6-03.4"], "status": "planerad" },
+            { "id": "SL-6-03-08", "typ": "projekt", "titel": "Återbruksprojekt: utvärdering", "mal": ["SL-6-03.4"], "status": "planerad" },
+            { "id": "SL-6-03-09", "typ": "sammanfattning", "titel": "Sammanfattning: Återbruk – nytt av gammalt", "mal": ["SL-6-03.1","SL-6-03.2","SL-6-03.3","SL-6-03.4"], "status": "planerad" },
+            { "id": "SL-6-03-10", "typ": "diagnos", "titel": "Diagnos: Återbruk – nytt av gammalt", "mal": ["SL-6-03.1","SL-6-03.2","SL-6-03.3","SL-6-03.4"], "status": "planerad" },
+            { "id": "SL-6-03-11", "typ": "repetition", "titel": "En gång till: Återbruk – nytt av gammalt", "mal": ["SL-6-03.1","SL-6-03.2","SL-6-03.3","SL-6-03.4"], "status": "planerad" },
+            { "id": "SL-6-03-12", "typ": "utmaning", "titel": "Utmaning: Återbruk – nytt av gammalt", "mal": ["SL-6-03.1","SL-6-03.2","SL-6-03.3","SL-6-03.4"], "status": "planerad" }
+          ] }
+      ] },
+    { "ak": "7",
+      "oversikt": "Högstadiet börjar med verktygen för egen konstruktion: ritteknik, textil materiallära och trä och metall med maskiner.",
+      "milstolpar": [
+        "Efter åk 7 kan eleven rita ett föremål som skiss och i vyer med mått och skala.",
+        "Efter åk 7 kan eleven beskriva textilfibrer och tygkonstruktioner och välja tyg efter användning.",
+        "Efter åk 7 kan eleven välja träslag och metall efter egenskaper och använda salens maskiner säkert."
+      ],
+      "enheter": [
+        { "id": "SL-7-01", "titel": "Rita för slöjd: skiss, vyer och skala", "termin": "ht", "veckor": 5,
+          "laroplan": ["SL.7-9.1.4","SL.7-9.2.1"],
+          "forkunskaper": ["SL-5-01"],
+          "mal": [
+            {"id":"SL-7-01.1","text":"Jag kan göra idéskisser och en perspektivskiss av ett föremål."},
+            {"id":"SL-7-01.2","text":"Jag kan rita ett föremål i tre vyer med mått."},
+            {"id":"SL-7-01.3","text":"Jag kan göra en modell i papp eller en digital modell."},
+            {"id":"SL-7-01.4","text":"Jag kan skriva en arbetsbeskrivning som någon annan kan följa."}
+          ],
+          "missuppfattningar": ["En arbetsritning är en snygg bild av föremålet.","Måtten kan mätas på ritningen – de behöver inte skrivas ut."],
+          "blad": [
+            { "id": "SL-7-01-01", "typ": "teori", "titel": "Idéskissen: många snabba", "mal": ["SL-7-01.1"], "status": "utkast" },
+            { "id": "SL-7-01-02", "typ": "teori", "titel": "Rita i sned projektion", "mal": ["SL-7-01.1"], "status": "utkast" },
+            { "id": "SL-7-01-03", "typ": "ovning", "titel": "Rita lådan i 3D", "mal": ["SL-7-01.1"], "status": "utkast" },
+            { "id": "SL-7-01-04", "typ": "teori", "titel": "Tre vyer: framifrån, från sidan, uppifrån", "mal": ["SL-7-01.2"], "status": "utkast" },
+            { "id": "SL-7-01-05", "typ": "ovning", "titel": "Vilken vy?", "mal": ["SL-7-01.2"], "status": "utkast" },
+            { "id": "SL-7-01-06", "typ": "teori", "titel": "Måttsättning", "mal": ["SL-7-01.2"], "status": "utkast" },
+            { "id": "SL-7-01-07", "typ": "teori", "titel": "Modell: prova i papp eller på skärm", "mal": ["SL-7-01.3"], "status": "utkast" },
+            { "id": "SL-7-01-08", "typ": "ovning", "titel": "Skriv arbetsbeskrivningen", "mal": ["SL-7-01.4"], "status": "utkast" },
+            { "id": "SL-7-01-09", "typ": "sammanfattning", "titel": "Sammanfattning: Rita för slöjd: skiss, vyer och skala", "mal": ["SL-7-01.1","SL-7-01.2","SL-7-01.3","SL-7-01.4"], "status": "utkast" },
+            { "id": "SL-7-01-10", "typ": "diagnos", "titel": "Diagnos: Rita för slöjd: skiss, vyer och skala", "mal": ["SL-7-01.1","SL-7-01.2","SL-7-01.3","SL-7-01.4"], "status": "utkast" },
+            { "id": "SL-7-01-11", "typ": "repetition", "titel": "En gång till: Rita för slöjd: skiss, vyer och skala", "mal": ["SL-7-01.1","SL-7-01.2","SL-7-01.3","SL-7-01.4"], "status": "utkast" },
+            { "id": "SL-7-01-12", "typ": "utmaning", "titel": "Utmaning: Rita för slöjd: skiss, vyer och skala", "mal": ["SL-7-01.1","SL-7-01.2","SL-7-01.3","SL-7-01.4"], "status": "utkast" }
+          ] },
+        { "id": "SL-7-02", "titel": "Textila material: från fiber till tyg", "termin": "ht", "veckor": 5,
+          "laroplan": ["SL.7-9.1.1","SL.7-9.3.3","SL.7-9.2.2"],
+          "forkunskaper": ["SL-5-02","SL-6-03"],
+          "mal": [
+            {"id":"SL-7-02.1","text":"Jag kan dela in fibrer i naturfibrer och konstfibrer och ge exempel."},
+            {"id":"SL-7-02.2","text":"Jag kan beskriva egenskaper hos bomull, ull, lin, polyester och viskos."},
+            {"id":"SL-7-02.3","text":"Jag kan skilja på vävt, trikå och fiberduk och på bindningarna tuskaft, kypert och satin."},
+            {"id":"SL-7-02.4","text":"Jag kan välja tyg efter användning och motivera valet."}
+          ],
+          "missuppfattningar": ["Konstfiber är alltid sämre än naturfiber.","Viskos är en syntetfiber av olja."],
+          "blad": [
+            { "id": "SL-7-02-01", "typ": "teori", "titel": "Fibrernas släktträd", "mal": ["SL-7-02.1"], "status": "planerad" },
+            { "id": "SL-7-02-02", "typ": "ovning", "titel": "Sortera fibrerna", "mal": ["SL-7-02.1"], "status": "planerad" },
+            { "id": "SL-7-02-03", "typ": "teori", "titel": "Fem fibrer – fem karaktärer", "mal": ["SL-7-02.2"], "status": "planerad" },
+            { "id": "SL-7-02-04", "typ": "laboration", "titel": "Fibertest: dra, skrynkla, droppa", "mal": ["SL-7-02.2"], "status": "planerad" },
+            { "id": "SL-7-02-05", "typ": "teori", "titel": "Vävt, trikå, fiberduk", "mal": ["SL-7-02.3"], "status": "planerad" },
+            { "id": "SL-7-02-06", "typ": "teori", "titel": "Tuskaft, kypert, satin", "mal": ["SL-7-02.3"], "status": "planerad" },
+            { "id": "SL-7-02-07", "typ": "ovning", "titel": "Rita bindningen", "mal": ["SL-7-02.3"], "status": "planerad" },
+            { "id": "SL-7-02-08", "typ": "ovning", "titel": "Välj tyg till plagget", "mal": ["SL-7-02.4"], "status": "planerad" },
+            { "id": "SL-7-02-09", "typ": "sammanfattning", "titel": "Sammanfattning: Textila material: från fiber till tyg", "mal": ["SL-7-02.1","SL-7-02.2","SL-7-02.3","SL-7-02.4"], "status": "planerad" },
+            { "id": "SL-7-02-10", "typ": "diagnos", "titel": "Diagnos: Textila material: från fiber till tyg", "mal": ["SL-7-02.1","SL-7-02.2","SL-7-02.3","SL-7-02.4"], "status": "planerad" },
+            { "id": "SL-7-02-11", "typ": "repetition", "titel": "En gång till: Textila material: från fiber till tyg", "mal": ["SL-7-02.1","SL-7-02.2","SL-7-02.3","SL-7-02.4"], "status": "planerad" },
+            { "id": "SL-7-02-12", "typ": "utmaning", "titel": "Utmaning: Textila material: från fiber till tyg", "mal": ["SL-7-02.1","SL-7-02.2","SL-7-02.3","SL-7-02.4"], "status": "planerad" }
+          ] },
+        { "id": "SL-7-03", "titel": "Trä och metall: egenskaper och maskiner", "termin": "vt", "veckor": 6,
+          "laroplan": ["SL.7-9.1.1","SL.7-9.1.2","SL.7-9.1.3"],
+          "forkunskaper": ["SL-6-01","SL-5-03"],
+          "mal": [
+            {"id":"SL-7-03.1","text":"Jag kan förklara hur trä rör sig med fukt och hur man bygger så att det håller."},
+            {"id":"SL-7-03.2","text":"Jag kan skilja på massivt trä, plywood, MDF och spånskiva."},
+            {"id":"SL-7-03.3","text":"Jag kan beskriva hur stål härdas och hur metaller formas varma och kalla."},
+            {"id":"SL-7-03.4","text":"Jag kan göra en riskbedömning före arbete vid maskin."},
+            {"id":"SL-7-03.5","text":"Jag kan svarva eller tälja med rätt teknik."}
+          ],
+          "missuppfattningar": ["Torrt trä slutar röra sig.","Plywood är svagare än massivt trä."],
+          "blad": [
+            { "id": "SL-7-03-01", "typ": "teori", "titel": "Trä lever: krympa och svälla", "mal": ["SL-7-03.1"], "status": "planerad" },
+            { "id": "SL-7-03-02", "typ": "ovning", "titel": "Hur kommer brädan att slå sig?", "mal": ["SL-7-03.1"], "status": "planerad" },
+            { "id": "SL-7-03-03", "typ": "teori", "titel": "Skivmaterial", "mal": ["SL-7-03.2"], "status": "planerad" },
+            { "id": "SL-7-03-04", "typ": "teori", "titel": "Smida, härda, anlöpa", "mal": ["SL-7-03.3"], "status": "planerad" },
+            { "id": "SL-7-03-05", "typ": "ovning", "titel": "Trä eller metall? Jämför egenskaper", "mal": ["SL-7-03.2","SL-7-03.3"], "status": "planerad" },
+            { "id": "SL-7-03-06", "typ": "teori", "titel": "Riskbedömning vid maskiner", "mal": ["SL-7-03.4"], "status": "planerad" },
+            { "id": "SL-7-03-07", "typ": "ovning", "titel": "Gör en riskbedömning", "mal": ["SL-7-03.4"], "status": "planerad" },
+            { "id": "SL-7-03-08", "typ": "teori", "titel": "Tälja och svarva", "mal": ["SL-7-03.5"], "status": "planerad" },
+            { "id": "SL-7-03-09", "typ": "projekt", "titel": "Mitt föremål i trä och metall", "mal": ["SL-7-03.1","SL-7-03.4","SL-7-03.5"], "status": "planerad" },
+            { "id": "SL-7-03-10", "typ": "sammanfattning", "titel": "Sammanfattning: Trä och metall: egenskaper och maskiner", "mal": ["SL-7-03.1","SL-7-03.2","SL-7-03.3","SL-7-03.4","SL-7-03.5"], "status": "planerad" },
+            { "id": "SL-7-03-11", "typ": "diagnos", "titel": "Diagnos: Trä och metall: egenskaper och maskiner", "mal": ["SL-7-03.1","SL-7-03.2","SL-7-03.3","SL-7-03.4","SL-7-03.5"], "status": "planerad" },
+            { "id": "SL-7-03-12", "typ": "repetition", "titel": "En gång till: Trä och metall: egenskaper och maskiner", "mal": ["SL-7-03.1","SL-7-03.2","SL-7-03.3","SL-7-03.4","SL-7-03.5"], "status": "planerad" },
+            { "id": "SL-7-03-13", "typ": "utmaning", "titel": "Utmaning: Trä och metall: egenskaper och maskiner", "mal": ["SL-7-03.1","SL-7-03.2","SL-7-03.3","SL-7-03.4","SL-7-03.5"], "status": "planerad" }
+          ] }
+      ] },
+    { "ak": "8",
+      "oversikt": "Vi syr kläder efter mönster, konstruerar fogar som håller och hämtar inspiration ur design, mode och hemslöjd.",
+      "milstolpar": [
+        "Efter åk 8 kan eleven ta mått, anpassa ett mönster och sy ett plagg med blixtlås eller resår.",
+        "Efter åk 8 kan eleven välja och göra en hållbar sammanfogning och kombinera hårda och mjuka material.",
+        "Efter åk 8 kan eleven använda design, mode eller hemslöjd som inspiration och beskriva sitt personliga uttryck."
+      ],
+      "enheter": [
+        { "id": "SL-8-01", "titel": "Kläder: mått, mönster och sömnad", "termin": "ht", "veckor": 7,
+          "laroplan": ["SL.7-9.1.3","SL.7-9.1.4","SL.7-9.1.2"],
+          "forkunskaper": ["SL-5-01","SL-4-01"],
+          "mal": [
+            {"id":"SL-8-01.1","text":"Jag kan ta kroppsmått och välja storlek i en måttabell."},
+            {"id":"SL-8-01.2","text":"Jag kan ändra ett mönster: längd och vidd."},
+            {"id":"SL-8-01.3","text":"Jag kan sy fållar, resårkanal och blixtlås."},
+            {"id":"SL-8-01.4","text":"Jag kan arbeta med trikå: stretchsöm, overlock och rätt nål."},
+            {"id":"SL-8-01.5","text":"Jag kan pressa och göra provplagg."}
+          ],
+          "missuppfattningar": ["Storlek S är samma i alla mönster.","Raksöm fungerar lika bra i trikå som i vävt."],
+          "blad": [
+            { "id": "SL-8-01-01", "typ": "teori", "titel": "Ta mått och läs måttabellen", "mal": ["SL-8-01.1"], "status": "planerad" },
+            { "id": "SL-8-01-02", "typ": "ovning", "titel": "Välj storlek", "mal": ["SL-8-01.1"], "status": "planerad" },
+            { "id": "SL-8-01-03", "typ": "teori", "titel": "Ändra mönstret", "mal": ["SL-8-01.2"], "status": "planerad" },
+            { "id": "SL-8-01-04", "typ": "ovning", "titel": "Förläng och förkorta", "mal": ["SL-8-01.2"], "status": "planerad" },
+            { "id": "SL-8-01-05", "typ": "teori", "titel": "Fåll, resår, blixtlås", "mal": ["SL-8-01.3"], "status": "planerad" },
+            { "id": "SL-8-01-06", "typ": "teori", "titel": "Sy i trikå", "mal": ["SL-8-01.4"], "status": "planerad" },
+            { "id": "SL-8-01-07", "typ": "ovning", "titel": "Vilken söm, vilken nål?", "mal": ["SL-8-01.3","SL-8-01.4"], "status": "planerad" },
+            { "id": "SL-8-01-08", "typ": "teori", "titel": "Pressa och prova", "mal": ["SL-8-01.5"], "status": "planerad" },
+            { "id": "SL-8-01-09", "typ": "projekt", "titel": "Mitt plagg: plan och logg", "mal": ["SL-8-01.1","SL-8-01.2","SL-8-01.3","SL-8-01.5"], "status": "planerad" },
+            { "id": "SL-8-01-10", "typ": "sammanfattning", "titel": "Sammanfattning: Kläder: mått, mönster och sömnad", "mal": ["SL-8-01.1","SL-8-01.2","SL-8-01.3","SL-8-01.4","SL-8-01.5"], "status": "planerad" },
+            { "id": "SL-8-01-11", "typ": "diagnos", "titel": "Diagnos: Kläder: mått, mönster och sömnad", "mal": ["SL-8-01.1","SL-8-01.2","SL-8-01.3","SL-8-01.4","SL-8-01.5"], "status": "planerad" },
+            { "id": "SL-8-01-12", "typ": "repetition", "titel": "En gång till: Kläder: mått, mönster och sömnad", "mal": ["SL-8-01.1","SL-8-01.2","SL-8-01.3","SL-8-01.4","SL-8-01.5"], "status": "planerad" },
+            { "id": "SL-8-01-13", "typ": "utmaning", "titel": "Utmaning: Kläder: mått, mönster och sömnad", "mal": ["SL-8-01.1","SL-8-01.2","SL-8-01.3","SL-8-01.4","SL-8-01.5"], "status": "planerad" }
+          ] },
+        { "id": "SL-8-02", "titel": "Konstruktion: fogar som håller", "termin": "vt", "veckor": 6,
+          "laroplan": ["SL.7-9.1.3","SL.7-9.2.2","SL.7-9.1.1"],
+          "forkunskaper": ["SL-6-01","SL-7-03"],
+          "mal": [
+            {"id":"SL-8-02.1","text":"Jag kan beskriva tappning, sinkning, laskning och plugg och när de används."},
+            {"id":"SL-8-02.2","text":"Jag kan nita, löda och skruva ihop metall."},
+            {"id":"SL-8-02.3","text":"Jag kan foga ihop olika material: trä mot metall, textil mot trä."},
+            {"id":"SL-8-02.4","text":"Jag kan undersöka och jämföra hållfasthet."}
+          ],
+          "missuppfattningar": ["Limmad ändträyta håller lika bra som limmad långsida.","En fog håller lika bra åt alla håll."],
+          "blad": [
+            { "id": "SL-8-02-01", "typ": "teori", "titel": "Träfogar: tapp, sinka, lask, plugg", "mal": ["SL-8-02.1"], "status": "planerad" },
+            { "id": "SL-8-02-02", "typ": "ovning", "titel": "Vilken fog passar?", "mal": ["SL-8-02.1"], "status": "planerad" },
+            { "id": "SL-8-02-03", "typ": "teori", "titel": "Metallfogar: nita, löda, skruva", "mal": ["SL-8-02.2"], "status": "planerad" },
+            { "id": "SL-8-02-04", "typ": "teori", "titel": "När material möts", "mal": ["SL-8-02.3"], "status": "planerad" },
+            { "id": "SL-8-02-05", "typ": "ovning", "titel": "Så sitter det ihop", "mal": ["SL-8-02.2","SL-8-02.3"], "status": "planerad" },
+            { "id": "SL-8-02-06", "typ": "laboration", "titel": "Dragprov: testa tre fogar", "mal": ["SL-8-02.4"], "status": "planerad" },
+            { "id": "SL-8-02-07", "typ": "projekt", "titel": "Min pall eller hylla", "mal": ["SL-8-02.1","SL-8-02.3"], "status": "planerad" },
+            { "id": "SL-8-02-08", "typ": "sammanfattning", "titel": "Sammanfattning: Konstruktion: fogar som håller", "mal": ["SL-8-02.1","SL-8-02.2","SL-8-02.3","SL-8-02.4"], "status": "planerad" },
+            { "id": "SL-8-02-09", "typ": "diagnos", "titel": "Diagnos: Konstruktion: fogar som håller", "mal": ["SL-8-02.1","SL-8-02.2","SL-8-02.3","SL-8-02.4"], "status": "planerad" },
+            { "id": "SL-8-02-10", "typ": "repetition", "titel": "En gång till: Konstruktion: fogar som håller", "mal": ["SL-8-02.1","SL-8-02.2","SL-8-02.3","SL-8-02.4"], "status": "planerad" },
+            { "id": "SL-8-02-11", "typ": "utmaning", "titel": "Utmaning: Konstruktion: fogar som håller", "mal": ["SL-8-02.1","SL-8-02.2","SL-8-02.3","SL-8-02.4"], "status": "planerad" }
+          ] },
+        { "id": "SL-8-03", "titel": "Design, mode och hemslöjd", "termin": "vt", "veckor": 5,
+          "laroplan": ["SL.7-9.3.1","SL.7-9.3.2"],
+          "forkunskaper": ["SL-6-02"],
+          "mal": [
+            {"id":"SL-8-03.1","text":"Jag kan beskriva några designstilar och vad som kännetecknar dem."},
+            {"id":"SL-8-03.2","text":"Jag kan förklara hur mode uppstår och förändras."},
+            {"id":"SL-8-03.3","text":"Jag kan beskriva hemslöjd och konsthantverk och ge exempel."},
+            {"id":"SL-8-03.4","text":"Jag kan utveckla ett personligt uttryck och motivera färg, form och material."}
+          ],
+          "missuppfattningar": ["Design är bara hur något ser ut.","Mode bestäms av några få designer och sprids uppifrån."],
+          "blad": [
+            { "id": "SL-8-03-01", "typ": "teori", "titel": "Form följer funktion: design under 1900-talet", "mal": ["SL-8-03.1"], "status": "planerad" },
+            { "id": "SL-8-03-02", "typ": "ovning", "titel": "Vilken stil?", "mal": ["SL-8-03.1"], "status": "planerad" },
+            { "id": "SL-8-03-03", "typ": "teori", "titel": "Modets kretslopp", "mal": ["SL-8-03.2"], "status": "planerad" },
+            { "id": "SL-8-03-04", "typ": "teori", "titel": "Hemslöjd och konsthantverk", "mal": ["SL-8-03.3"], "status": "planerad" },
+            { "id": "SL-8-03-05", "typ": "ovning", "titel": "Hantverk, design eller industri?", "mal": ["SL-8-03.3"], "status": "planerad" },
+            { "id": "SL-8-03-06", "typ": "teori", "titel": "Personligt uttryck: moodboard", "mal": ["SL-8-03.4"], "status": "planerad" },
+            { "id": "SL-8-03-07", "typ": "projekt", "titel": "Från moodboard till skiss", "mal": ["SL-8-03.4"], "status": "planerad" },
+            { "id": "SL-8-03-08", "typ": "sammanfattning", "titel": "Sammanfattning: Design, mode och hemslöjd", "mal": ["SL-8-03.1","SL-8-03.2","SL-8-03.3","SL-8-03.4"], "status": "planerad" },
+            { "id": "SL-8-03-09", "typ": "diagnos", "titel": "Diagnos: Design, mode och hemslöjd", "mal": ["SL-8-03.1","SL-8-03.2","SL-8-03.3","SL-8-03.4"], "status": "planerad" },
+            { "id": "SL-8-03-10", "typ": "repetition", "titel": "En gång till: Design, mode och hemslöjd", "mal": ["SL-8-03.1","SL-8-03.2","SL-8-03.3","SL-8-03.4"], "status": "planerad" },
+            { "id": "SL-8-03-11", "typ": "utmaning", "titel": "Utmaning: Design, mode och hemslöjd", "mal": ["SL-8-03.1","SL-8-03.2","SL-8-03.3","SL-8-03.4"], "status": "planerad" }
+          ] }
+      ] },
+    { "ak": "9",
+      "oversikt": "Sista året: laga och vårda, välja material med hänsyn till kvalitet och miljö, och ett slutprojekt som visar hela processen mot betygskriterierna.",
+      "milstolpar": [
+        "Eleven formger och framställer slöjdföremål på ett delvis genomarbetat sätt och använder verktyg säkert och fungerande (bedöms i slutet av åk 9).",
+        "Eleven utvecklar idéer utifrån inspirationskällor och prövar hur material och tekniker kan kombineras med hänsyn till form och funktion (bedöms i slutet av åk 9).",
+        "Eleven väljer tillvägagångssätt, motiverar sina val och formulerar handlingsalternativ under arbetet (bedöms i slutet av åk 9).",
+        "Eleven för resonemang om arbetsprocessen och resultatet och hur arbetet har påverkat kvaliteten, uttrycket och miljön (bedöms i slutet av åk 9)."
+      ],
+      "enheter": [
+        { "id": "SL-9-01", "titel": "Laga, vårda och återbruka", "termin": "ht", "veckor": 5,
+          "laroplan": ["SL.7-9.3.4","SL.7-9.1.3"],
+          "forkunskaper": ["SL-6-03"],
+          "mal": [
+            {"id":"SL-9-01.1","text":"Jag kan laga ett hål, en söm och en trasig fåll."},
+            {"id":"SL-9-01.2","text":"Jag kan vårda trä, metall, läder och ull."},
+            {"id":"SL-9-01.3","text":"Jag kan göra om ett plagg eller en möbel till något nytt."},
+            {"id":"SL-9-01.4","text":"Jag kan resonera om varför reparation sparar resurser."}
+          ],
+          "missuppfattningar": ["Det är billigare och bättre för miljön att köpa nytt än att laga.","Ull ska tvättas ofta."],
+          "blad": [
+            { "id": "SL-9-01-01", "typ": "teori", "titel": "Laga textil: stoppa, lappa, sy om", "mal": ["SL-9-01.1"], "status": "planerad" },
+            { "id": "SL-9-01-02", "typ": "ovning", "titel": "Vilken lagning?", "mal": ["SL-9-01.1"], "status": "planerad" },
+            { "id": "SL-9-01-03", "typ": "teori", "titel": "Synlig lagning som uttryck", "mal": ["SL-9-01.1","SL-9-01.3"], "status": "planerad" },
+            { "id": "SL-9-01-04", "typ": "teori", "titel": "Vårda trä, metall och läder", "mal": ["SL-9-01.2"], "status": "planerad" },
+            { "id": "SL-9-01-05", "typ": "teori", "titel": "Vårda textil: vädra, tvätta rätt", "mal": ["SL-9-01.2"], "status": "planerad" },
+            { "id": "SL-9-01-06", "typ": "ovning", "titel": "Skötselråd", "mal": ["SL-9-01.2"], "status": "planerad" },
+            { "id": "SL-9-01-07", "typ": "laboration", "titel": "Laga ett plagg och räkna på det", "mal": ["SL-9-01.1","SL-9-01.4"], "status": "planerad" },
+            { "id": "SL-9-01-08", "typ": "projekt", "titel": "Redesign: plan och resultat", "mal": ["SL-9-01.3"], "status": "planerad" },
+            { "id": "SL-9-01-09", "typ": "sammanfattning", "titel": "Sammanfattning: Laga, vårda och återbruka", "mal": ["SL-9-01.1","SL-9-01.2","SL-9-01.3","SL-9-01.4"], "status": "planerad" },
+            { "id": "SL-9-01-10", "typ": "diagnos", "titel": "Diagnos: Laga, vårda och återbruka", "mal": ["SL-9-01.1","SL-9-01.2","SL-9-01.3","SL-9-01.4"], "status": "planerad" },
+            { "id": "SL-9-01-11", "typ": "repetition", "titel": "En gång till: Laga, vårda och återbruka", "mal": ["SL-9-01.1","SL-9-01.2","SL-9-01.3","SL-9-01.4"], "status": "planerad" },
+            { "id": "SL-9-01-12", "typ": "utmaning", "titel": "Utmaning: Laga, vårda och återbruka", "mal": ["SL-9-01.1","SL-9-01.2","SL-9-01.3","SL-9-01.4"], "status": "planerad" }
+          ] },
+        { "id": "SL-9-02", "titel": "Välja material: kvalitet och miljö", "termin": "ht", "veckor": 5,
+          "laroplan": ["SL.7-9.3.3","SL.7-9.1.1","SL.7-9.2.2"],
+          "forkunskaper": ["SL-7-02","SL-7-03"],
+          "mal": [
+            {"id":"SL-9-02.1","text":"Jag kan jämföra förnybara och icke förnybara material."},
+            {"id":"SL-9-02.2","text":"Jag kan beskriva miljöpåverkan från bomull, polyester, ull, trä och metall genom livscykeln."},
+            {"id":"SL-9-02.3","text":"Jag kan bedöma kvaliteten i ett föremål: material, sömmar, fogar."},
+            {"id":"SL-9-02.4","text":"Jag kan väga kvalitet, pris och miljö i ett materialval."}
+          ],
+          "missuppfattningar": ["Naturmaterial är alltid bättre för miljön än konstmaterial.","Det billigaste plagget är billigast i längden."],
+          "blad": [
+            { "id": "SL-9-02-01", "typ": "teori", "titel": "Förnybart och icke förnybart", "mal": ["SL-9-02.1"], "status": "planerad" },
+            { "id": "SL-9-02-02", "typ": "ovning", "titel": "Sortera materialen", "mal": ["SL-9-02.1"], "status": "planerad" },
+            { "id": "SL-9-02-03", "typ": "teori", "titel": "Livscykeln: från råvara till avfall", "mal": ["SL-9-02.2"], "status": "planerad" },
+            { "id": "SL-9-02-04", "typ": "ovning", "titel": "Följ en tröja och en pall", "mal": ["SL-9-02.2"], "status": "planerad" },
+            { "id": "SL-9-02-05", "typ": "teori", "titel": "Kvalitetsdetektiven", "mal": ["SL-9-02.3"], "status": "planerad" },
+            { "id": "SL-9-02-06", "typ": "laboration", "titel": "Granska tre plagg eller föremål", "mal": ["SL-9-02.3"], "status": "planerad" },
+            { "id": "SL-9-02-07", "typ": "teori", "titel": "Kostnad per användning", "mal": ["SL-9-02.4"], "status": "planerad" },
+            { "id": "SL-9-02-08", "typ": "ovning", "titel": "Räkna och välj", "mal": ["SL-9-02.4"], "status": "planerad" },
+            { "id": "SL-9-02-09", "typ": "sammanfattning", "titel": "Sammanfattning: Välja material: kvalitet och miljö", "mal": ["SL-9-02.1","SL-9-02.2","SL-9-02.3","SL-9-02.4"], "status": "planerad" },
+            { "id": "SL-9-02-10", "typ": "diagnos", "titel": "Diagnos: Välja material: kvalitet och miljö", "mal": ["SL-9-02.1","SL-9-02.2","SL-9-02.3","SL-9-02.4"], "status": "planerad" },
+            { "id": "SL-9-02-11", "typ": "repetition", "titel": "En gång till: Välja material: kvalitet och miljö", "mal": ["SL-9-02.1","SL-9-02.2","SL-9-02.3","SL-9-02.4"], "status": "planerad" },
+            { "id": "SL-9-02-12", "typ": "utmaning", "titel": "Utmaning: Välja material: kvalitet och miljö", "mal": ["SL-9-02.1","SL-9-02.2","SL-9-02.3","SL-9-02.4"], "status": "planerad" }
+          ] },
+        { "id": "SL-9-03", "titel": "Slutprojekt: från idé till utvärdering", "termin": "vt", "veckor": 10,
+          "laroplan": ["SL.7-9.2.1","SL.7-9.3.2","SL.7-9.1.4","SL.7-9.1.2","SL.7-9.1.1","SL.7-9.3.1"],
+          "forkunskaper": ["SL-7-01","SL-8-03"],
+          "mal": [
+            {"id":"SL-9-03.1","text":"Jag kan utveckla en egen idé från inspirationskällor och visa den i skisser och modell."},
+            {"id":"SL-9-03.2","text":"Jag kan välja material och tekniker och motivera valen utifrån form, funktion och miljö."},
+            {"id":"SL-9-03.3","text":"Jag kan arbeta säkert och självständigt och formulera handlingsalternativ när problem uppstår."},
+            {"id":"SL-9-03.4","text":"Jag kan resonera om hur processen påverkade kvalitet, uttryck och miljö."}
+          ],
+          "missuppfattningar": ["En bra utvärdering berättar bara vad man gjorde, i tur och ordning.","Att be om hjälp eller byta plan visar att man misslyckats."],
+          "blad": [
+            { "id": "SL-9-03-01", "typ": "teori", "titel": "Så blir en idé ett projekt", "mal": ["SL-9-03.1"], "status": "planerad" },
+            { "id": "SL-9-03-02", "typ": "ovning", "titel": "Tre inspirationskällor – en idé", "mal": ["SL-9-03.1"], "status": "planerad" },
+            { "id": "SL-9-03-03", "typ": "teori", "titel": "Motivera dina val", "mal": ["SL-9-03.2"], "status": "planerad" },
+            { "id": "SL-9-03-04", "typ": "ovning", "titel": "Från \"för att det är fint\" till ett resonemang", "mal": ["SL-9-03.2"], "status": "planerad" },
+            { "id": "SL-9-03-05", "typ": "teori", "titel": "Handlingsalternativ: när planen spricker", "mal": ["SL-9-03.3"], "status": "planerad" },
+            { "id": "SL-9-03-06", "typ": "projekt", "titel": "Slutprojekt: idé och plan", "mal": ["SL-9-03.1","SL-9-03.2"], "status": "planerad" },
+            { "id": "SL-9-03-07", "typ": "projekt", "titel": "Slutprojekt: loggbok", "mal": ["SL-9-03.3"], "status": "planerad" },
+            { "id": "SL-9-03-08", "typ": "teori", "titel": "Resonera om resultatet: kvalitet, uttryck, miljö", "mal": ["SL-9-03.4"], "status": "planerad" },
+            { "id": "SL-9-03-09", "typ": "skriv", "titel": "Slutprojekt: skriftlig utvärdering", "mal": ["SL-9-03.4"], "status": "planerad" },
+            { "id": "SL-9-03-10", "typ": "sammanfattning", "titel": "Sammanfattning: Slutprojekt: från idé till utvärdering", "mal": ["SL-9-03.1","SL-9-03.2","SL-9-03.3","SL-9-03.4"], "status": "planerad" },
+            { "id": "SL-9-03-11", "typ": "diagnos", "titel": "Diagnos: Slutprojekt: från idé till utvärdering", "mal": ["SL-9-03.1","SL-9-03.2","SL-9-03.3","SL-9-03.4"], "status": "planerad" },
+            { "id": "SL-9-03-12", "typ": "repetition", "titel": "En gång till: Slutprojekt: från idé till utvärdering", "mal": ["SL-9-03.1","SL-9-03.2","SL-9-03.3","SL-9-03.4"], "status": "planerad" },
+            { "id": "SL-9-03-13", "typ": "utmaning", "titel": "Utmaning: Slutprojekt: från idé till utvärdering", "mal": ["SL-9-03.1","SL-9-03.2","SL-9-03.3","SL-9-03.4"], "status": "planerad" }
+          ] }
+      ] }
+  ]
+}

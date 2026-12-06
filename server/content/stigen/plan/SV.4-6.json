@@ -1,0 +1,5503 @@
+{
+ "amne": "SV",
+ "namn": "Svenska",
+ "laroplan": "LGR22",
+ "ide": "Svenska åk 4–6 är byggt som en spiral i fem spår som återkommer varje år, djupare för varje varv: läsa (strategier åk 4, mellan raderna åk 5, tema och budskap åk 6), skriva i genrer (berättande varje år, beskrivande och instruerande åk 4, förklarande åk 5, argumenterande åk 6 – alltid med modelltext, planeringsram och checklista), språklära (tre ordklasser, skiljetecken och stavning åk 4, alla ordklasser och ordbildning åk 5, satser, sambandsord och språkriktighet åk 6), tala och lyssna (berätta åk 4, presentera åk 5, argumentera och spela åk 6) samt språk, litteratur och källor (sagor och myter åk 4, dialekter, minoritetsspråk, poesi och källkritik åk 5, författare, grannspråk och medier åk 6). Bladens lästexter är nyskrivna för Stigen, så att eleven läser något varje vecka som är värt att läsa.",
+ "arskurser": [
+  {
+   "ak": "4",
+   "oversikt": "Eleven blir en läsare som använder strategier och en skribent som bygger meningar, stycken och hela texter. Året ger grunderna: tre ordklasser, de vanligaste stavningsreglerna, berättelsen, faktatexten och instruktionen.",
+   "milstolpar": [
+    "Efter åk 4 kan eleven förutspå, reda ut ord och ställa frågor till en text och hitta svar som står på raderna.",
+    "Efter åk 4 kan eleven skriva en berättelse med inledning, problem, lösning och avslutning och en faktatext i stycken med egna ord.",
+    "Efter åk 4 kan eleven använda stor bokstav, punkt, frågetecken, utropstecken och komma i uppräkning.",
+    "Efter åk 4 kan eleven känna igen och böja substantiv, verb och adjektiv och stava ord med dubbelteckning och de vanligaste sj-, tj- och j-stavningarna.",
+    "Efter åk 4 kan eleven berätta muntligt med stödord och lyssna aktivt i ett samtal."
+   ],
+   "enheter": [
+    {
+     "id": "SV-4-01",
+     "titel": "Läsdetektiven",
+     "termin": "ht",
+     "veckor": 4,
+     "laroplan": [
+      "SV.4-6.1.1",
+      "SV.4-6.1.3",
+      "SV.4-6.4.1"
+     ],
+     "mal": [
+      {
+       "id": "SV-4-01.1",
+       "text": "Jag kan förutspå vad en text handlar om med hjälp av rubrik, bilder och det jag redan vet."
+      },
+      {
+       "id": "SV-4-01.2",
+       "text": "Jag kan reda ut ord jag inte förstår genom att läsa om, läsa vidare och titta på ordets delar."
+      },
+      {
+       "id": "SV-4-01.3",
+       "text": "Jag kan ställa frågor till en text och hitta svar som står på raderna."
+      },
+      {
+       "id": "SV-4-01.4",
+       "text": "Jag kan berätta vad jag tycker om en text och koppla den till något jag själv har varit med om."
+      }
+     ],
+     "missuppfattningar": [
+      "Att läsa bra är att läsa fort.",
+      "Förstår jag inte ett ord måste jag hoppa över det eller fråga en vuxen.",
+      "Svaret står alltid med exakt samma ord som i frågan.",
+      "Att förutspå är att gissa rätt – en gissning som inte stämmer är ett misslyckande."
+     ],
+     "blad": [
+      {
+       "id": "SV-4-01-01",
+       "typ": "las",
+       "titel": "Ljudet utanför tältet",
+       "mal": [
+        "SV-4-01.1",
+        "SV-4-01.3"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-4-01-02",
+       "typ": "teori",
+       "titel": "Förutspå: titta innan du läser",
+       "mal": [
+        "SV-4-01.1"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-4-01-03",
+       "typ": "ovning",
+       "titel": "Vad tror du att texten handlar om?",
+       "mal": [
+        "SV-4-01.1"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-4-01-04",
+       "typ": "teori",
+       "titel": "Krångliga ord: tre knep",
+       "mal": [
+        "SV-4-01.2"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-4-01-05",
+       "typ": "ovning",
+       "titel": "Ordknäckaren",
+       "mal": [
+        "SV-4-01.2"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-4-01-06",
+       "typ": "las",
+       "titel": "Igelkotten – en taggig nattvandrare",
+       "mal": [
+        "SV-4-01.2",
+        "SV-4-01.3"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-4-01-07",
+       "typ": "teori",
+       "titel": "Fråga texten: svaren på raderna",
+       "mal": [
+        "SV-4-01.3"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-4-01-08",
+       "typ": "ovning",
+       "titel": "Hitta svaret på raderna",
+       "mal": [
+        "SV-4-01.3"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-4-01-09",
+       "typ": "teori",
+       "titel": "Texten och jag",
+       "mal": [
+        "SV-4-01.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-4-01-10",
+       "typ": "skriv",
+       "titel": "Min läslogg",
+       "mal": [
+        "SV-4-01.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-4-01-11",
+       "typ": "sammanfattning",
+       "titel": "Läsdetektiven på en sida",
+       "mal": [
+        "SV-4-01.1",
+        "SV-4-01.2",
+        "SV-4-01.3",
+        "SV-4-01.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-4-01-12",
+       "typ": "diagnos",
+       "titel": "Diagnos: Läsdetektiven",
+       "mal": [
+        "SV-4-01.1",
+        "SV-4-01.2",
+        "SV-4-01.3",
+        "SV-4-01.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-4-01-13",
+       "typ": "repetition",
+       "titel": "Repetition: Läsdetektivens verktyg",
+       "mal": [
+        "SV-4-01.1",
+        "SV-4-01.2",
+        "SV-4-01.3",
+        "SV-4-01.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-4-01-14",
+       "typ": "utmaning",
+       "titel": "Utmaning: Fallet med den försvunna maskoten",
+       "mal": [
+        "SV-4-01.1",
+        "SV-4-01.2",
+        "SV-4-01.3",
+        "SV-4-01.4"
+       ],
+       "status": "utkast"
+      }
+     ]
+    },
+    {
+     "id": "SV-4-02",
+     "titel": "Meningen håller ihop",
+     "termin": "ht",
+     "veckor": 3,
+     "laroplan": [
+      "SV.4-6.1.7"
+     ],
+     "mal": [
+      {
+       "id": "SV-4-02.1",
+       "text": "Jag kan dela upp en text i meningar som börjar med stor bokstav och slutar med punkt, frågetecken eller utropstecken."
+      },
+      {
+       "id": "SV-4-02.2",
+       "text": "Jag kan välja mellan punkt, frågetecken och utropstecken efter vad meningen gör."
+      },
+      {
+       "id": "SV-4-02.3",
+       "text": "Jag kan skriva stor bokstav i namn och liten bokstav i veckodagar, månader och högtider."
+      },
+      {
+       "id": "SV-4-02.4",
+       "text": "Jag kan sätta komma i en uppräkning."
+      }
+     ],
+     "missuppfattningar": [
+      "Man sätter punkt där raden tar slut.",
+      "Man sätter punkt eller komma där man behöver andas.",
+      "Alla viktiga ord, veckodagar och månader ska ha stor bokstav.",
+      "Det ska alltid vara komma före och i en uppräkning.",
+      "En mening blir bättre ju längre den är."
+     ],
+     "blad": [
+      {
+       "id": "SV-4-02-01",
+       "typ": "las",
+       "titel": "Vykortet utan punkter",
+       "mal": [
+        "SV-4-02.1"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-4-02-02",
+       "typ": "teori",
+       "titel": "Vad är en mening?",
+       "mal": [
+        "SV-4-02.1"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-4-02-03",
+       "typ": "ovning",
+       "titel": "Var tar meningen slut?",
+       "mal": [
+        "SV-4-02.1"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-4-02-04",
+       "typ": "teori",
+       "titel": "Punkt, frågetecken eller utropstecken?",
+       "mal": [
+        "SV-4-02.2"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-4-02-05",
+       "typ": "ovning",
+       "titel": "Välj rätt tecken",
+       "mal": [
+        "SV-4-02.2"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-4-02-06",
+       "typ": "teori",
+       "titel": "Stor bokstav i namn",
+       "mal": [
+        "SV-4-02.3"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-4-02-07",
+       "typ": "ovning",
+       "titel": "Stor eller liten bokstav?",
+       "mal": [
+        "SV-4-02.3"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-4-02-08",
+       "typ": "teori",
+       "titel": "Komma i uppräkning",
+       "mal": [
+        "SV-4-02.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-4-02-09",
+       "typ": "ovning",
+       "titel": "Sätt ut komma",
+       "mal": [
+        "SV-4-02.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-4-02-10",
+       "typ": "skriv",
+       "titel": "Rädda texten: skriv ett vykort",
+       "mal": [
+        "SV-4-02.1",
+        "SV-4-02.2",
+        "SV-4-02.3",
+        "SV-4-02.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-4-02-11",
+       "typ": "sammanfattning",
+       "titel": "Meningen på en sida",
+       "mal": [
+        "SV-4-02.1",
+        "SV-4-02.2",
+        "SV-4-02.3",
+        "SV-4-02.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-4-02-12",
+       "typ": "diagnos",
+       "titel": "Diagnos: Meningen håller ihop",
+       "mal": [
+        "SV-4-02.1",
+        "SV-4-02.2",
+        "SV-4-02.3",
+        "SV-4-02.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-4-02-13",
+       "typ": "repetition",
+       "titel": "Repetition: Stor bokstav och skiljetecken",
+       "mal": [
+        "SV-4-02.1",
+        "SV-4-02.2",
+        "SV-4-02.3",
+        "SV-4-02.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-4-02-14",
+       "typ": "utmaning",
+       "titel": "Utmaning: Kommat som ändrar allt",
+       "mal": [
+        "SV-4-02.1",
+        "SV-4-02.2",
+        "SV-4-02.3",
+        "SV-4-02.4"
+       ],
+       "status": "utkast"
+      }
+     ]
+    },
+    {
+     "id": "SV-4-03",
+     "titel": "Berättelsen: början, mitt och slut",
+     "termin": "ht",
+     "veckor": 5,
+     "laroplan": [
+      "SV.4-6.1.4",
+      "SV.4-6.1.5",
+      "SV.4-6.3.2"
+     ],
+     "forkunskaper": [
+      "SV-4-02"
+     ],
+     "mal": [
+      {
+       "id": "SV-4-03.1",
+       "text": "Jag kan planera en berättelse med inledning, problem, lösning och avslutning."
+      },
+      {
+       "id": "SV-4-03.2",
+       "text": "Jag kan skriva en inledning som gör läsaren nyfiken."
+      },
+      {
+       "id": "SV-4-03.3",
+       "text": "Jag kan beskriva en person så att läsaren ser den framför sig."
+      },
+      {
+       "id": "SV-4-03.4",
+       "text": "Jag kan ge en kamrat respons med två stjärnor och en önskan och förbättra min egen text."
+      }
+     ],
+     "missuppfattningar": [
+      "En berättelse blir bättre ju fler saker som händer.",
+      "En avslutning kan vara \"sedan vaknade jag\" eller bara \"Slut\".",
+      "En personbeskrivning är en lista med hårfärg, ålder och kläder.",
+      "Respons betyder att leta fel hos kompisen.",
+      "När jag har skrivit sista punkten är texten klar."
+     ],
+     "blad": [
+      {
+       "id": "SV-4-03-01",
+       "typ": "las",
+       "titel": "Nyckeln i snön",
+       "mal": [
+        "SV-4-03.1",
+        "SV-4-03.2"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-4-03-02",
+       "typ": "teori",
+       "titel": "Berättelsens berg: fyra delar",
+       "mal": [
+        "SV-4-03.1"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-4-03-03",
+       "typ": "ovning",
+       "titel": "Sortera berättelsen",
+       "mal": [
+        "SV-4-03.1"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-4-03-04",
+       "typ": "teori",
+       "titel": "Fyra sätt att börja",
+       "mal": [
+        "SV-4-03.2"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-4-03-05",
+       "typ": "ovning",
+       "titel": "Skriv om inledningen",
+       "mal": [
+        "SV-4-03.2"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-4-03-06",
+       "typ": "teori",
+       "titel": "Visa vem personen är",
+       "mal": [
+        "SV-4-03.3"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-4-03-07",
+       "typ": "ovning",
+       "titel": "Personporträttet",
+       "mal": [
+        "SV-4-03.3"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-4-03-08",
+       "typ": "skriv",
+       "titel": "Planera din berättelse",
+       "mal": [
+        "SV-4-03.1"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-4-03-09",
+       "typ": "skriv",
+       "titel": "Skriv din berättelse",
+       "mal": [
+        "SV-4-03.1",
+        "SV-4-03.2",
+        "SV-4-03.3"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-4-03-10",
+       "typ": "teori",
+       "titel": "Två stjärnor och en önskan",
+       "mal": [
+        "SV-4-03.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-4-03-11",
+       "typ": "ovning",
+       "titel": "Ge respons och bearbeta",
+       "mal": [
+        "SV-4-03.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-4-03-12",
+       "typ": "sammanfattning",
+       "titel": "Berättelsen på en sida",
+       "mal": [
+        "SV-4-03.1",
+        "SV-4-03.2",
+        "SV-4-03.3",
+        "SV-4-03.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-4-03-13",
+       "typ": "diagnos",
+       "titel": "Diagnos: Berättelsen",
+       "mal": [
+        "SV-4-03.1",
+        "SV-4-03.2",
+        "SV-4-03.3",
+        "SV-4-03.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-4-03-14",
+       "typ": "repetition",
+       "titel": "Repetition: Berättelsens delar",
+       "mal": [
+        "SV-4-03.1",
+        "SV-4-03.2",
+        "SV-4-03.3",
+        "SV-4-03.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-4-03-15",
+       "typ": "utmaning",
+       "titel": "Utmaning: Berättelsen baklänges",
+       "mal": [
+        "SV-4-03.1",
+        "SV-4-03.2",
+        "SV-4-03.3",
+        "SV-4-03.4"
+       ],
+       "status": "utkast"
+      }
+     ]
+    },
+    {
+     "id": "SV-4-04",
+     "titel": "Ordklasser: substantiv, verb och adjektiv",
+     "termin": "ht",
+     "veckor": 4,
+     "laroplan": [
+      "SV.4-6.1.7"
+     ],
+     "mal": [
+      {
+       "id": "SV-4-04.1",
+       "text": "Jag kan hitta substantiv och böja dem i ental och flertal, obestämd och bestämd form."
+      },
+      {
+       "id": "SV-4-04.2",
+       "text": "Jag kan hitta verb och böja dem i nutid (presens) och dåtid (preteritum)."
+      },
+      {
+       "id": "SV-4-04.3",
+       "text": "Jag kan hitta adjektiv och komparera dem (glad, gladare, gladast)."
+      },
+      {
+       "id": "SV-4-04.4",
+       "text": "Jag kan använda ordklasserna för att göra en text tydligare och mer levande."
+      }
+     ],
+     "missuppfattningar": [
+      "Substantiv är bara saker man kan ta på – glädje och fredag är inga substantiv.",
+      "Verb är bara ord för rörelse – är, har och sover är inga verb.",
+      "Ett ord tillhör alltid samma ordklass, hur det än används.",
+      "Alla adjektiv kompareras med -are och -ast (bra, braare).",
+      "Alla verb får -de i dåtid (springde, gådde)."
+     ],
+     "blad": [
+      {
+       "id": "SV-4-04-01",
+       "typ": "las",
+       "titel": "Staden där orden bor",
+       "mal": [
+        "SV-4-04.1",
+        "SV-4-04.2",
+        "SV-4-04.3"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-4-04-02",
+       "typ": "teori",
+       "titel": "Substantiv: namn på allt som finns",
+       "mal": [
+        "SV-4-04.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-4-04-03",
+       "typ": "ovning",
+       "titel": "Substantivjakten",
+       "mal": [
+        "SV-4-04.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-4-04-04",
+       "typ": "teori",
+       "titel": "En eller ett, en eller flera",
+       "mal": [
+        "SV-4-04.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-4-04-05",
+       "typ": "ovning",
+       "titel": "Böj substantiven",
+       "mal": [
+        "SV-4-04.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-4-04-06",
+       "typ": "teori",
+       "titel": "Verb: det någon gör eller det som händer",
+       "mal": [
+        "SV-4-04.2"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-4-04-07",
+       "typ": "ovning",
+       "titel": "Verbjakten",
+       "mal": [
+        "SV-4-04.2"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-4-04-08",
+       "typ": "teori",
+       "titel": "Verb i nutid och dåtid",
+       "mal": [
+        "SV-4-04.2"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-4-04-09",
+       "typ": "ovning",
+       "titel": "Igår och idag",
+       "mal": [
+        "SV-4-04.2"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-4-04-10",
+       "typ": "teori",
+       "titel": "Adjektiv: hur något är",
+       "mal": [
+        "SV-4-04.3"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-4-04-11",
+       "typ": "ovning",
+       "titel": "Adjektivjakten",
+       "mal": [
+        "SV-4-04.3"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-4-04-12",
+       "typ": "teori",
+       "titel": "Glad, gladare, gladast",
+       "mal": [
+        "SV-4-04.3"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-4-04-13",
+       "typ": "ovning",
+       "titel": "Komparera",
+       "mal": [
+        "SV-4-04.3"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-4-04-14",
+       "typ": "skriv",
+       "titel": "Måla med ord",
+       "mal": [
+        "SV-4-04.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-4-04-15",
+       "typ": "sammanfattning",
+       "titel": "Tre ordklasser på en sida",
+       "mal": [
+        "SV-4-04.1",
+        "SV-4-04.2",
+        "SV-4-04.3",
+        "SV-4-04.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-4-04-16",
+       "typ": "diagnos",
+       "titel": "Diagnos: Substantiv, verb och adjektiv",
+       "mal": [
+        "SV-4-04.1",
+        "SV-4-04.2",
+        "SV-4-04.3",
+        "SV-4-04.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-4-04-17",
+       "typ": "repetition",
+       "titel": "Repetition: Vilken ordklass?",
+       "mal": [
+        "SV-4-04.1",
+        "SV-4-04.2",
+        "SV-4-04.3",
+        "SV-4-04.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-4-04-18",
+       "typ": "utmaning",
+       "titel": "Utmaning: Ord som byter ordklass",
+       "mal": [
+        "SV-4-04.1",
+        "SV-4-04.2",
+        "SV-4-04.3",
+        "SV-4-04.4"
+       ],
+       "status": "planerad"
+      }
+     ]
+    },
+    {
+     "id": "SV-4-05",
+     "titel": "Stavning: ljud som luras",
+     "termin": "vt",
+     "veckor": 4,
+     "laroplan": [
+      "SV.4-6.1.7",
+      "SV.4-6.1.8"
+     ],
+     "mal": [
+      {
+       "id": "SV-4-05.1",
+       "text": "Jag kan avgöra om en konsonant ska dubbeltecknas genom att lyssna på om vokalen är kort eller lång."
+      },
+      {
+       "id": "SV-4-05.2",
+       "text": "Jag kan stava vanliga ord med sj-ljud, tj-ljud och j-ljud."
+      },
+      {
+       "id": "SV-4-05.3",
+       "text": "Jag kan stava ord med ng-ljud och välja mellan e och ä med hjälp av släktord."
+      },
+      {
+       "id": "SV-4-05.4",
+       "text": "Jag kan slå upp ett ord i en ordlista med hjälp av alfabetisk ordning."
+      }
+     ],
+     "missuppfattningar": [
+      "Man hör alltid hur ett ord stavas.",
+      "Efter en lång vokal kommer två konsonanter (matt i stället för mat).",
+      "Dubbelt k skrivs kk.",
+      "I ordlistan måste man bläddra från början varje gång.",
+      "Det finns ingen hjälp för sj-ljudet – man får chansa."
+     ],
+     "blad": [
+      {
+       "id": "SV-4-05-01",
+       "typ": "las",
+       "titel": "Lappen på kylskåpet",
+       "mal": [
+        "SV-4-05.1",
+        "SV-4-05.2"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-4-05-02",
+       "typ": "teori",
+       "titel": "Kort eller lång vokal?",
+       "mal": [
+        "SV-4-05.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-4-05-03",
+       "typ": "ovning",
+       "titel": "Dubbelteckna eller inte?",
+       "mal": [
+        "SV-4-05.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-4-05-04",
+       "typ": "teori",
+       "titel": "Ck, m och n: undantagen",
+       "mal": [
+        "SV-4-05.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-4-05-05",
+       "typ": "ovning",
+       "titel": "Tack, tak och takt",
+       "mal": [
+        "SV-4-05.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-4-05-06",
+       "typ": "teori",
+       "titel": "Sj-ljudet: de vanligaste stavningarna",
+       "mal": [
+        "SV-4-05.2"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-4-05-07",
+       "typ": "ovning",
+       "titel": "Sj-ljudsjakten",
+       "mal": [
+        "SV-4-05.2"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-4-05-08",
+       "typ": "teori",
+       "titel": "Tj-ljudet och j-ljudet",
+       "mal": [
+        "SV-4-05.2"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-4-05-09",
+       "typ": "ovning",
+       "titel": "Kjol, tjugo, hjul och ljus",
+       "mal": [
+        "SV-4-05.2"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-4-05-10",
+       "typ": "teori",
+       "titel": "Ng-ljudet",
+       "mal": [
+        "SV-4-05.3"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-4-05-11",
+       "typ": "teori",
+       "titel": "Släktord: e eller ä?",
+       "mal": [
+        "SV-4-05.3"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-4-05-12",
+       "typ": "ovning",
+       "titel": "Ng, e och ä",
+       "mal": [
+        "SV-4-05.3"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-4-05-13",
+       "typ": "teori",
+       "titel": "Ordlistan: hitta rätt på en halv minut",
+       "mal": [
+        "SV-4-05.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-4-05-14",
+       "typ": "ovning",
+       "titel": "Alfabetisk ordning",
+       "mal": [
+        "SV-4-05.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-4-05-15",
+       "typ": "sammanfattning",
+       "titel": "Stavningsknepen på en sida",
+       "mal": [
+        "SV-4-05.1",
+        "SV-4-05.2",
+        "SV-4-05.3",
+        "SV-4-05.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-4-05-16",
+       "typ": "diagnos",
+       "titel": "Diagnos: Ljud som luras",
+       "mal": [
+        "SV-4-05.1",
+        "SV-4-05.2",
+        "SV-4-05.3",
+        "SV-4-05.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-4-05-17",
+       "typ": "repetition",
+       "titel": "Repetition: Stavningsknepen",
+       "mal": [
+        "SV-4-05.1",
+        "SV-4-05.2",
+        "SV-4-05.3",
+        "SV-4-05.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-4-05-18",
+       "typ": "utmaning",
+       "titel": "Utmaning: Stavningsdetektiven",
+       "mal": [
+        "SV-4-05.1",
+        "SV-4-05.2",
+        "SV-4-05.3",
+        "SV-4-05.4"
+       ],
+       "status": "planerad"
+      }
+     ]
+    },
+    {
+     "id": "SV-4-06",
+     "titel": "Faktatexten",
+     "termin": "vt",
+     "veckor": 4,
+     "laroplan": [
+      "SV.4-6.1.4",
+      "SV.4-6.3.4",
+      "SV.4-6.4.1",
+      "SV.4-6.5.1"
+     ],
+     "forkunskaper": [
+      "SV-4-01"
+     ],
+     "mal": [
+      {
+       "id": "SV-4-06.1",
+       "text": "Jag kan känna igen en beskrivande faktatext: rubrik, inledning, stycken med underrubriker och ämnesord."
+      },
+      {
+       "id": "SV-4-06.2",
+       "text": "Jag kan plocka ut stödord ur en text och ordna dem i en tankekarta."
+      },
+      {
+       "id": "SV-4-06.3",
+       "text": "Jag kan skilja fakta från åsikter."
+      },
+      {
+       "id": "SV-4-06.4",
+       "text": "Jag kan söka fakta i en källa som läraren har valt och skriva en faktatext i stycken med egna ord."
+      }
+     ],
+     "missuppfattningar": [
+      "Att skriva faktatext är att skriva av källan.",
+      "En faktatext får innehålla vad jag tycker (det sötaste djuret i världen).",
+      "Stödord är hela meningar.",
+      "Ett nytt stycke gör man när det ser snyggt ut.",
+      "Egna ord betyder att byta ut ett ord i meningen."
+     ],
+     "blad": [
+      {
+       "id": "SV-4-06-01",
+       "typ": "las",
+       "titel": "Lodjuret – skogens tysta jägare",
+       "mal": [
+        "SV-4-06.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-4-06-02",
+       "typ": "teori",
+       "titel": "Så är en faktatext byggd",
+       "mal": [
+        "SV-4-06.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-4-06-03",
+       "typ": "ovning",
+       "titel": "Hitta faktatextens delar",
+       "mal": [
+        "SV-4-06.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-4-06-04",
+       "typ": "teori",
+       "titel": "Stödord och tankekarta",
+       "mal": [
+        "SV-4-06.2"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-4-06-05",
+       "typ": "ovning",
+       "titel": "Från text till tankekarta",
+       "mal": [
+        "SV-4-06.2"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-4-06-06",
+       "typ": "teori",
+       "titel": "Fakta eller åsikt?",
+       "mal": [
+        "SV-4-06.3"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-4-06-07",
+       "typ": "ovning",
+       "titel": "Sortera fakta och åsikter",
+       "mal": [
+        "SV-4-06.3"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-4-06-08",
+       "typ": "teori",
+       "titel": "Sök i en källa",
+       "mal": [
+        "SV-4-06.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-4-06-09",
+       "typ": "ovning",
+       "titel": "Hitta i innehållsförteckning och register",
+       "mal": [
+        "SV-4-06.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-4-06-10",
+       "typ": "teori",
+       "titel": "Från stödord till egna meningar",
+       "mal": [
+        "SV-4-06.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-4-06-11",
+       "typ": "skriv",
+       "titel": "Planera din faktatext",
+       "mal": [
+        "SV-4-06.2",
+        "SV-4-06.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-4-06-12",
+       "typ": "skriv",
+       "titel": "Skriv din faktatext",
+       "mal": [
+        "SV-4-06.1",
+        "SV-4-06.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-4-06-13",
+       "typ": "sammanfattning",
+       "titel": "Faktatexten på en sida",
+       "mal": [
+        "SV-4-06.1",
+        "SV-4-06.2",
+        "SV-4-06.3",
+        "SV-4-06.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-4-06-14",
+       "typ": "diagnos",
+       "titel": "Diagnos: Faktatexten",
+       "mal": [
+        "SV-4-06.1",
+        "SV-4-06.2",
+        "SV-4-06.3",
+        "SV-4-06.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-4-06-15",
+       "typ": "repetition",
+       "titel": "Repetition: Stödord och stycken",
+       "mal": [
+        "SV-4-06.1",
+        "SV-4-06.2",
+        "SV-4-06.3",
+        "SV-4-06.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-4-06-16",
+       "typ": "utmaning",
+       "titel": "Utmaning: Faktatext om ett djur som inte finns",
+       "mal": [
+        "SV-4-06.1",
+        "SV-4-06.2",
+        "SV-4-06.3",
+        "SV-4-06.4"
+       ],
+       "status": "planerad"
+      }
+     ]
+    },
+    {
+     "id": "SV-4-07",
+     "titel": "Sagor, fabler och myter",
+     "termin": "vt",
+     "veckor": 4,
+     "laroplan": [
+      "SV.4-6.3.1",
+      "SV.4-6.3.2",
+      "SV.4-6.3.3"
+     ],
+     "forkunskaper": [
+      "SV-4-03"
+     ],
+     "mal": [
+      {
+       "id": "SV-4-07.1",
+       "text": "Jag kan känna igen sagans drag: det var en gång, tretal, gott mot ont, magi och lyckligt slut."
+      },
+      {
+       "id": "SV-4-07.2",
+       "text": "Jag kan förklara skillnaden mellan folksaga, konstsaga, fabel och myt."
+      },
+      {
+       "id": "SV-4-07.3",
+       "text": "Jag kan återberätta en nordisk myt och säga vad den försökte förklara."
+      },
+      {
+       "id": "SV-4-07.4",
+       "text": "Jag kan skriva en egen saga med sagans drag."
+      }
+     ],
+     "missuppfattningar": [
+      "Sagor är bara för små barn.",
+      "Alla sagor har en författare – men folksagor berättades muntligt innan någon skrev ner dem.",
+      "Myt betyder lögn.",
+      "Djuren i en fabel är som riktiga djur – men de tänker och talar som människor."
+     ],
+     "blad": [
+      {
+       "id": "SV-4-07-01",
+       "typ": "las",
+       "titel": "De tre önskningarna",
+       "mal": [
+        "SV-4-07.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-4-07-02",
+       "typ": "teori",
+       "titel": "Sagans kännetecken",
+       "mal": [
+        "SV-4-07.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-4-07-03",
+       "typ": "ovning",
+       "titel": "Sagojakten",
+       "mal": [
+        "SV-4-07.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-4-07-04",
+       "typ": "teori",
+       "titel": "Folksaga och konstsaga",
+       "mal": [
+        "SV-4-07.2"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-4-07-05",
+       "typ": "las",
+       "titel": "Räven och storken",
+       "mal": [
+        "SV-4-07.2"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-4-07-06",
+       "typ": "teori",
+       "titel": "Fabeln: djur som lär oss något",
+       "mal": [
+        "SV-4-07.2"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-4-07-07",
+       "typ": "ovning",
+       "titel": "Vilken sorts berättelse?",
+       "mal": [
+        "SV-4-07.2"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-4-07-08",
+       "typ": "las",
+       "titel": "När Tor miste sin hammare",
+       "mal": [
+        "SV-4-07.3"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-4-07-09",
+       "typ": "teori",
+       "titel": "Myter: berättelser som förklarar världen",
+       "mal": [
+        "SV-4-07.3"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-4-07-10",
+       "typ": "ovning",
+       "titel": "Myternas värld",
+       "mal": [
+        "SV-4-07.3"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-4-07-11",
+       "typ": "skriv",
+       "titel": "Skriv en egen saga",
+       "mal": [
+        "SV-4-07.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-4-07-12",
+       "typ": "sammanfattning",
+       "titel": "Sagor, fabler och myter på en sida",
+       "mal": [
+        "SV-4-07.1",
+        "SV-4-07.2",
+        "SV-4-07.3",
+        "SV-4-07.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-4-07-13",
+       "typ": "diagnos",
+       "titel": "Diagnos: Sagor, fabler och myter",
+       "mal": [
+        "SV-4-07.1",
+        "SV-4-07.2",
+        "SV-4-07.3",
+        "SV-4-07.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-4-07-14",
+       "typ": "repetition",
+       "titel": "Repetition: Sagans drag",
+       "mal": [
+        "SV-4-07.1",
+        "SV-4-07.2",
+        "SV-4-07.3",
+        "SV-4-07.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-4-07-15",
+       "typ": "utmaning",
+       "titel": "Utmaning: Sagan från skurkens sida",
+       "mal": [
+        "SV-4-07.1",
+        "SV-4-07.2",
+        "SV-4-07.3",
+        "SV-4-07.4"
+       ],
+       "status": "planerad"
+      }
+     ]
+    },
+    {
+     "id": "SV-4-08",
+     "titel": "Berätta och lyssna",
+     "termin": "vt",
+     "veckor": 3,
+     "laroplan": [
+      "SV.4-6.2.1",
+      "SV.4-6.2.2"
+     ],
+     "mal": [
+      {
+       "id": "SV-4-08.1",
+       "text": "Jag kan lyssna aktivt: se på den som talar, vänta på min tur och ställa en följdfråga."
+      },
+      {
+       "id": "SV-4-08.2",
+       "text": "Jag kan berätta muntligt med inledning, händelser i ordning och avslutning."
+      },
+      {
+       "id": "SV-4-08.3",
+       "text": "Jag kan använda stödord i stället för att läsa innantill."
+      },
+      {
+       "id": "SV-4-08.4",
+       "text": "Jag kan säga vad jag tycker i ett samtal och hålla med eller säga emot på ett schyst sätt."
+      }
+     ],
+     "missuppfattningar": [
+      "Att lyssna är att vara tyst.",
+      "En bra berättare kan allt utantill eller läser från pappret.",
+      "I ett samtal vinner den som pratar mest.",
+      "Säger jag emot någon är jag ovän med den."
+     ],
+     "blad": [
+      {
+       "id": "SV-4-08-01",
+       "typ": "teori",
+       "titel": "Lyssna med öron, ögon och frågor",
+       "mal": [
+        "SV-4-08.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-4-08-02",
+       "typ": "laboration",
+       "titel": "Lyssnarexperimentet",
+       "mal": [
+        "SV-4-08.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-4-08-03",
+       "typ": "teori",
+       "titel": "Berätta så att andra vill lyssna",
+       "mal": [
+        "SV-4-08.2"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-4-08-04",
+       "typ": "ovning",
+       "titel": "Ordna berättarstunden",
+       "mal": [
+        "SV-4-08.2"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-4-08-05",
+       "typ": "teori",
+       "titel": "Stödord: din karta när du talar",
+       "mal": [
+        "SV-4-08.3"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-4-08-06",
+       "typ": "ovning",
+       "titel": "Från text till stödord",
+       "mal": [
+        "SV-4-08.3"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-4-08-07",
+       "typ": "teori",
+       "titel": "Samtalets spelregler",
+       "mal": [
+        "SV-4-08.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-4-08-08",
+       "typ": "ovning",
+       "titel": "Samtalskorten",
+       "mal": [
+        "SV-4-08.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-4-08-09",
+       "typ": "skriv",
+       "titel": "Planera din berättarstund",
+       "mal": [
+        "SV-4-08.2",
+        "SV-4-08.3"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-4-08-10",
+       "typ": "sammanfattning",
+       "titel": "Berätta och lyssna på en sida",
+       "mal": [
+        "SV-4-08.1",
+        "SV-4-08.2",
+        "SV-4-08.3",
+        "SV-4-08.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-4-08-11",
+       "typ": "diagnos",
+       "titel": "Diagnos: Berätta och lyssna",
+       "mal": [
+        "SV-4-08.1",
+        "SV-4-08.2",
+        "SV-4-08.3",
+        "SV-4-08.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-4-08-12",
+       "typ": "repetition",
+       "titel": "Repetition: Stödord och följdfrågor",
+       "mal": [
+        "SV-4-08.1",
+        "SV-4-08.2",
+        "SV-4-08.3",
+        "SV-4-08.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-4-08-13",
+       "typ": "utmaning",
+       "titel": "Utmaning: Berätta samma sak för tre olika lyssnare",
+       "mal": [
+        "SV-4-08.1",
+        "SV-4-08.2",
+        "SV-4-08.3",
+        "SV-4-08.4"
+       ],
+       "status": "planerad"
+      }
+     ]
+    },
+    {
+     "id": "SV-4-09",
+     "titel": "Instruktioner: gör så här",
+     "termin": "vt",
+     "veckor": 3,
+     "laroplan": [
+      "SV.4-6.1.4",
+      "SV.4-6.3.4",
+      "SV.4-6.3.5"
+     ],
+     "mal": [
+      {
+       "id": "SV-4-09.1",
+       "text": "Jag kan känna igen en instruktion: rubrik, det här behöver du och steg i ordning."
+      },
+      {
+       "id": "SV-4-09.2",
+       "text": "Jag kan skriva steg med uppmaningsform och tidsord (först, sedan, till sist)."
+      },
+      {
+       "id": "SV-4-09.3",
+       "text": "Jag kan låta bild och text hjälpa varandra i en instruktion."
+      },
+      {
+       "id": "SV-4-09.4",
+       "text": "Jag kan pröva en instruktion på någon annan och förbättra den."
+      }
+     ],
+     "missuppfattningar": [
+      "Läsaren förstår ändå vad jag menar.",
+      "Ordningen på stegen spelar ingen roll.",
+      "Ju längre meningar, desto tydligare instruktion.",
+      "Bilden är bara pynt."
+     ],
+     "blad": [
+      {
+       "id": "SV-4-09-01",
+       "typ": "laboration",
+       "titel": "Följ instruktionen: pappersflygplanet",
+       "mal": [
+        "SV-4-09.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-4-09-02",
+       "typ": "teori",
+       "titel": "Så är en instruktion byggd",
+       "mal": [
+        "SV-4-09.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-4-09-03",
+       "typ": "ovning",
+       "titel": "Hitta instruktionens delar",
+       "mal": [
+        "SV-4-09.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-4-09-04",
+       "typ": "teori",
+       "titel": "Uppmaningsform och tidsord",
+       "mal": [
+        "SV-4-09.2"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-4-09-05",
+       "typ": "ovning",
+       "titel": "Skriv om till steg",
+       "mal": [
+        "SV-4-09.2"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-4-09-06",
+       "typ": "teori",
+       "titel": "När bilden hjälper texten",
+       "mal": [
+        "SV-4-09.3"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-4-09-07",
+       "typ": "ovning",
+       "titel": "Para ihop bild och steg",
+       "mal": [
+        "SV-4-09.3"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-4-09-08",
+       "typ": "skriv",
+       "titel": "Skriv en instruktion",
+       "mal": [
+        "SV-4-09.1",
+        "SV-4-09.2",
+        "SV-4-09.3"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-4-09-09",
+       "typ": "laboration",
+       "titel": "Testa instruktionen på en kompis",
+       "mal": [
+        "SV-4-09.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-4-09-10",
+       "typ": "sammanfattning",
+       "titel": "Instruktionen på en sida",
+       "mal": [
+        "SV-4-09.1",
+        "SV-4-09.2",
+        "SV-4-09.3",
+        "SV-4-09.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-4-09-11",
+       "typ": "diagnos",
+       "titel": "Diagnos: Instruktioner",
+       "mal": [
+        "SV-4-09.1",
+        "SV-4-09.2",
+        "SV-4-09.3",
+        "SV-4-09.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-4-09-12",
+       "typ": "repetition",
+       "titel": "Repetition: Steg i rätt ordning",
+       "mal": [
+        "SV-4-09.1",
+        "SV-4-09.2",
+        "SV-4-09.3",
+        "SV-4-09.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-4-09-13",
+       "typ": "utmaning",
+       "titel": "Utmaning: Instruktion för en robot",
+       "mal": [
+        "SV-4-09.1",
+        "SV-4-09.2",
+        "SV-4-09.3",
+        "SV-4-09.4"
+       ],
+       "status": "planerad"
+      }
+     ]
+    },
+    {
+     "id": "SV-4-10",
+     "titel": "Handstil och tangentbord",
+     "termin": "vt",
+     "veckor": 2,
+     "laroplan": [
+      "SV.4-6.1.6",
+      "SV.4-6.1.8"
+     ],
+     "mal": [
+      {
+       "id": "SV-4-10.1",
+       "text": "Jag kan skriva läsligt för hand: jämn storlek, mellanrum mellan orden och bokstäver på raden."
+      },
+      {
+       "id": "SV-4-10.2",
+       "text": "Jag kan skriva och ändra en text på tangentbord: stor bokstav, radbyte, flytta och ta bort."
+      },
+      {
+       "id": "SV-4-10.3",
+       "text": "Jag kan använda stavningskontrollen med eftertanke och vet vilka fel den inte hittar."
+      }
+     ],
+     "missuppfattningar": [
+      "Snirklig handstil är samma sak som läslig handstil.",
+      "Stavningskontrollen har alltid rätt.",
+      "Finns det inget rött streck är texten rättstavad.",
+      "På datorn behöver man inte läsa igenom sin text."
+     ],
+     "blad": [
+      {
+       "id": "SV-4-10-01",
+       "typ": "teori",
+       "titel": "Läslig handstil: tre saker att titta på",
+       "mal": [
+        "SV-4-10.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-4-10-02",
+       "typ": "ovning",
+       "titel": "Skriv så att alla kan läsa",
+       "mal": [
+        "SV-4-10.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-4-10-03",
+       "typ": "teori",
+       "titel": "Tangentbordets viktigaste tangenter",
+       "mal": [
+        "SV-4-10.2"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-4-10-04",
+       "typ": "ovning",
+       "titel": "Skriv, flytta och ändra",
+       "mal": [
+        "SV-4-10.2"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-4-10-05",
+       "typ": "teori",
+       "titel": "Stavningskontrollen: en hjälp som inte ser allt",
+       "mal": [
+        "SV-4-10.3"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-4-10-06",
+       "typ": "ovning",
+       "titel": "Felen som programmet missar",
+       "mal": [
+        "SV-4-10.3"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-4-10-07",
+       "typ": "sammanfattning",
+       "titel": "Handstil och tangentbord på en sida",
+       "mal": [
+        "SV-4-10.1",
+        "SV-4-10.2",
+        "SV-4-10.3"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-4-10-08",
+       "typ": "diagnos",
+       "titel": "Diagnos: Handstil och tangentbord",
+       "mal": [
+        "SV-4-10.1",
+        "SV-4-10.2",
+        "SV-4-10.3"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-4-10-09",
+       "typ": "repetition",
+       "titel": "Repetition: Läsligt och rätt",
+       "mal": [
+        "SV-4-10.1",
+        "SV-4-10.2",
+        "SV-4-10.3"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-4-10-10",
+       "typ": "utmaning",
+       "titel": "Utmaning: Skriv som en skylt, ett brev och en lapp",
+       "mal": [
+        "SV-4-10.1",
+        "SV-4-10.2",
+        "SV-4-10.3"
+       ],
+       "status": "planerad"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ak": "5",
+   "oversikt": "Eleven läser mellan raderna, sammanfattar och söker och granskar information. Skrivandet växer med miljö, dialog och förklarande text, och språkläran med resten av ordklasserna, ordbildning och språken i Sverige.",
+   "milstolpar": [
+    "Efter åk 5 kan eleven dra slutsatser som har stöd i texten och säga vad en text vill säga.",
+    "Efter åk 5 kan eleven sammanfatta en text med egna ord och ordna kunskap i en tankekarta eller tabell.",
+    "Efter åk 5 kan eleven skriva en berättelse med miljöbeskrivning och rätt skriven dialog och en förklarande text med orsaksord.",
+    "Efter åk 5 kan eleven känna igen de nio ordklasserna i vanliga meningar och skriva sammansatta ord som ett ord.",
+    "Efter åk 5 kan eleven söka information med sökord, ställa källkritikens frågor och hålla en kort presentation med stödord.",
+    "Efter åk 5 kan eleven ge exempel på svenska dialekter och namnge de fem nationella minoritetsspråken."
+   ],
+   "enheter": [
+    {
+     "id": "SV-5-01",
+     "titel": "Läsa mellan raderna",
+     "termin": "ht",
+     "veckor": 4,
+     "laroplan": [
+      "SV.4-6.1.1",
+      "SV.4-6.1.3"
+     ],
+     "forkunskaper": [
+      "SV-4-01"
+     ],
+     "mal": [
+      {
+       "id": "SV-5-01.1",
+       "text": "Jag kan skilja på frågor där svaret står på raderna och frågor där jag måste räkna ut svaret själv."
+      },
+      {
+       "id": "SV-5-01.2",
+       "text": "Jag kan dra en slutsats om en person eller en händelse och visa vilka ledtrådar i texten jag bygger på."
+      },
+      {
+       "id": "SV-5-01.3",
+       "text": "Jag kan säga vad en text vill säga (budskapet) och förklara hur jag kom fram till det."
+      },
+      {
+       "id": "SV-5-01.4",
+       "text": "Jag kan visa något utan att säga det rakt ut när jag själv skriver."
+      }
+     ],
+     "missuppfattningar": [
+      "Står det inte i texten kan man inte veta det.",
+      "Mellan raderna betyder att man får hitta på vad som helst.",
+      "Budskapet är samma sak som handlingen.",
+      "Alla läsare måste komma fram till exakt samma sak."
+     ],
+     "blad": [
+      {
+       "id": "SV-5-01-01",
+       "typ": "las",
+       "titel": "Sista bussen",
+       "mal": [
+        "SV-5-01.1",
+        "SV-5-01.2"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-5-01-02",
+       "typ": "teori",
+       "titel": "På raderna och mellan raderna",
+       "mal": [
+        "SV-5-01.1"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-5-01-03",
+       "typ": "ovning",
+       "titel": "Två sorters frågor",
+       "mal": [
+        "SV-5-01.1"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-5-01-04",
+       "typ": "teori",
+       "titel": "Ledtråd + det du vet = slutsats",
+       "mal": [
+        "SV-5-01.2"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-5-01-05",
+       "typ": "ovning",
+       "titel": "Slutsatsjakten",
+       "mal": [
+        "SV-5-01.2"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-5-01-06",
+       "typ": "las",
+       "titel": "Brevet från mormor",
+       "mal": [
+        "SV-5-01.2"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-5-01-07",
+       "typ": "las",
+       "titel": "Kråkan och krukan",
+       "mal": [
+        "SV-5-01.3"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-5-01-08",
+       "typ": "teori",
+       "titel": "Vad vill texten säga?",
+       "mal": [
+        "SV-5-01.3"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-5-01-09",
+       "typ": "ovning",
+       "titel": "Handling eller budskap?",
+       "mal": [
+        "SV-5-01.3"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-5-01-10",
+       "typ": "skriv",
+       "titel": "Visa utan att säga",
+       "mal": [
+        "SV-5-01.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-5-01-11",
+       "typ": "sammanfattning",
+       "titel": "Läsa mellan raderna på en sida",
+       "mal": [
+        "SV-5-01.1",
+        "SV-5-01.2",
+        "SV-5-01.3",
+        "SV-5-01.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-5-01-12",
+       "typ": "diagnos",
+       "titel": "Diagnos: Läsa mellan raderna",
+       "mal": [
+        "SV-5-01.1",
+        "SV-5-01.2",
+        "SV-5-01.3",
+        "SV-5-01.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-5-01-13",
+       "typ": "repetition",
+       "titel": "Repetition: Ledtrådar och slutsatser",
+       "mal": [
+        "SV-5-01.1",
+        "SV-5-01.2",
+        "SV-5-01.3",
+        "SV-5-01.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-5-01-14",
+       "typ": "utmaning",
+       "titel": "Utmaning: Vem åt upp tårtan?",
+       "mal": [
+        "SV-5-01.1",
+        "SV-5-01.2",
+        "SV-5-01.3",
+        "SV-5-01.4"
+       ],
+       "status": "utkast"
+      }
+     ]
+    },
+    {
+     "id": "SV-5-02",
+     "titel": "Fler ordklasser",
+     "termin": "ht",
+     "veckor": 4,
+     "laroplan": [
+      "SV.4-6.1.7"
+     ],
+     "forkunskaper": [
+      "SV-4-04"
+     ],
+     "mal": [
+      {
+       "id": "SV-5-02.1",
+       "text": "Jag kan hitta pronomen och använda dem för att slippa upprepa substantiv."
+      },
+      {
+       "id": "SV-5-02.2",
+       "text": "Jag kan känna igen prepositioner och välja en preposition som passar."
+      },
+      {
+       "id": "SV-5-02.3",
+       "text": "Jag kan känna igen adverb och säga om de berättar hur, när eller var."
+      },
+      {
+       "id": "SV-5-02.4",
+       "text": "Jag kan känna igen konjunktioner, räkneord och interjektioner."
+      },
+      {
+       "id": "SV-5-02.5",
+       "text": "Jag kan avgöra ett ords ordklass genom att se hur det används i meningen."
+      }
+     ],
+     "missuppfattningar": [
+      "Pronomen är bara jag, du, han och hon.",
+      "Adverb är samma sak som adjektiv.",
+      "Prepositioner går att översätta ord för ord från andra språk.",
+      "Ett ord har samma ordklass i alla meningar.",
+      "Småorden är oviktiga – det är substantiven och verben som bär meningen."
+     ],
+     "blad": [
+      {
+       "id": "SV-5-02-01",
+       "typ": "las",
+       "titel": "Meningen som tappade sina småord",
+       "mal": [
+        "SV-5-02.1",
+        "SV-5-02.2",
+        "SV-5-02.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-5-02-02",
+       "typ": "teori",
+       "titel": "Pronomen: i stället för substantiv",
+       "mal": [
+        "SV-5-02.1"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-5-02-03",
+       "typ": "ovning",
+       "titel": "Byt ut och sätt in pronomen",
+       "mal": [
+        "SV-5-02.1"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-5-02-04",
+       "typ": "teori",
+       "titel": "Prepositioner: på, under, mellan",
+       "mal": [
+        "SV-5-02.2"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-5-02-05",
+       "typ": "ovning",
+       "titel": "Skattkartan",
+       "mal": [
+        "SV-5-02.2"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-5-02-06",
+       "typ": "teori",
+       "titel": "Adverb: hur, när och var",
+       "mal": [
+        "SV-5-02.3"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-5-02-07",
+       "typ": "ovning",
+       "titel": "Adverb eller adjektiv?",
+       "mal": [
+        "SV-5-02.3"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-5-02-08",
+       "typ": "teori",
+       "titel": "Konjunktioner: ord som binder ihop",
+       "mal": [
+        "SV-5-02.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-5-02-09",
+       "typ": "teori",
+       "titel": "Räkneord och interjektioner",
+       "mal": [
+        "SV-5-02.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-5-02-10",
+       "typ": "ovning",
+       "titel": "Bind ihop, räkna och ropa",
+       "mal": [
+        "SV-5-02.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-5-02-11",
+       "typ": "teori",
+       "titel": "Nio ordklasser: fråga hur ordet används",
+       "mal": [
+        "SV-5-02.5"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-5-02-12",
+       "typ": "ovning",
+       "titel": "Ordklassdetektiven",
+       "mal": [
+        "SV-5-02.5"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-5-02-13",
+       "typ": "sammanfattning",
+       "titel": "Nio ordklasser på en sida",
+       "mal": [
+        "SV-5-02.1",
+        "SV-5-02.2",
+        "SV-5-02.3",
+        "SV-5-02.4",
+        "SV-5-02.5"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-5-02-14",
+       "typ": "diagnos",
+       "titel": "Diagnos: Fler ordklasser",
+       "mal": [
+        "SV-5-02.1",
+        "SV-5-02.2",
+        "SV-5-02.3",
+        "SV-5-02.4",
+        "SV-5-02.5"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-5-02-15",
+       "typ": "repetition",
+       "titel": "Repetition: Småorden",
+       "mal": [
+        "SV-5-02.1",
+        "SV-5-02.2",
+        "SV-5-02.3",
+        "SV-5-02.4",
+        "SV-5-02.5"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-5-02-16",
+       "typ": "utmaning",
+       "titel": "Utmaning: Nonsensdikten",
+       "mal": [
+        "SV-5-02.1",
+        "SV-5-02.2",
+        "SV-5-02.3",
+        "SV-5-02.4",
+        "SV-5-02.5"
+       ],
+       "status": "utkast"
+      }
+     ]
+    },
+    {
+     "id": "SV-5-03",
+     "titel": "Berättelsen växer: miljö, dialog och spänning",
+     "termin": "ht",
+     "veckor": 4,
+     "laroplan": [
+      "SV.4-6.1.4",
+      "SV.4-6.1.5",
+      "SV.4-6.3.2"
+     ],
+     "forkunskaper": [
+      "SV-4-03"
+     ],
+     "mal": [
+      {
+       "id": "SV-5-03.1",
+       "text": "Jag kan beskriva en miljö med flera sinnen så att den skapar stämning."
+      },
+      {
+       "id": "SV-5-03.2",
+       "text": "Jag kan skriva dialog med talstreck eller citattecken, ny rad för ny talare och anföringssats."
+      },
+      {
+       "id": "SV-5-03.3",
+       "text": "Jag kan visa hur en person känner sig genom vad den gör och säger."
+      },
+      {
+       "id": "SV-5-03.4",
+       "text": "Jag kan bygga upp spänning mot en vändpunkt."
+      },
+      {
+       "id": "SV-5-03.5",
+       "text": "Jag kan bearbeta min berättelse efter respons."
+      }
+     ],
+     "missuppfattningar": [
+      "En miljöbeskrivning är en lista på vad som finns på platsen.",
+      "I en dialog ska allt som sägs vara med, också hej och hej då.",
+      "Talstreck och citattecken kan blandas hur som helst.",
+      "Spänning betyder att det ska hända mycket och fort.",
+      "Ordet sa ska alltid bytas ut."
+     ],
+     "blad": [
+      {
+       "id": "SV-5-03-01",
+       "typ": "las",
+       "titel": "Källardörren",
+       "mal": [
+        "SV-5-03.1",
+        "SV-5-03.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-5-03-02",
+       "typ": "teori",
+       "titel": "Miljö med alla sinnen",
+       "mal": [
+        "SV-5-03.1"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-5-03-03",
+       "typ": "ovning",
+       "titel": "Beskriv platsen",
+       "mal": [
+        "SV-5-03.1"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-5-03-04",
+       "typ": "teori",
+       "titel": "Så skriver du dialog",
+       "mal": [
+        "SV-5-03.2"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-5-03-05",
+       "typ": "ovning",
+       "titel": "Sätt ut talstreck och citattecken",
+       "mal": [
+        "SV-5-03.2"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-5-03-06",
+       "typ": "teori",
+       "titel": "Visa – berätta inte",
+       "mal": [
+        "SV-5-03.3"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-5-03-07",
+       "typ": "ovning",
+       "titel": "Från berätta till visa",
+       "mal": [
+        "SV-5-03.3"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-5-03-08",
+       "typ": "teori",
+       "titel": "Spänningens kurva",
+       "mal": [
+        "SV-5-03.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-5-03-09",
+       "typ": "ovning",
+       "titel": "Bromsa och gasa",
+       "mal": [
+        "SV-5-03.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-5-03-10",
+       "typ": "skriv",
+       "titel": "Planera din spänningsberättelse",
+       "mal": [
+        "SV-5-03.1",
+        "SV-5-03.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-5-03-11",
+       "typ": "skriv",
+       "titel": "Skriv din spänningsberättelse",
+       "mal": [
+        "SV-5-03.1",
+        "SV-5-03.2",
+        "SV-5-03.3",
+        "SV-5-03.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-5-03-12",
+       "typ": "ovning",
+       "titel": "Respons och bearbetning",
+       "mal": [
+        "SV-5-03.5"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-5-03-13",
+       "typ": "sammanfattning",
+       "titel": "Miljö, dialog och spänning på en sida",
+       "mal": [
+        "SV-5-03.1",
+        "SV-5-03.2",
+        "SV-5-03.3",
+        "SV-5-03.4",
+        "SV-5-03.5"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-5-03-14",
+       "typ": "diagnos",
+       "titel": "Diagnos: Berättelsen växer",
+       "mal": [
+        "SV-5-03.1",
+        "SV-5-03.2",
+        "SV-5-03.3",
+        "SV-5-03.4",
+        "SV-5-03.5"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-5-03-15",
+       "typ": "repetition",
+       "titel": "Repetition: Dialogens regler",
+       "mal": [
+        "SV-5-03.1",
+        "SV-5-03.2",
+        "SV-5-03.3",
+        "SV-5-03.4",
+        "SV-5-03.5"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-5-03-16",
+       "typ": "utmaning",
+       "titel": "Utmaning: Samma plats, två stämningar",
+       "mal": [
+        "SV-5-03.1",
+        "SV-5-03.2",
+        "SV-5-03.3",
+        "SV-5-03.4",
+        "SV-5-03.5"
+       ],
+       "status": "utkast"
+      }
+     ]
+    },
+    {
+     "id": "SV-5-04",
+     "titel": "Sammanfatta och minnas",
+     "termin": "ht",
+     "veckor": 3,
+     "laroplan": [
+      "SV.4-6.1.2",
+      "SV.4-6.4.1"
+     ],
+     "forkunskaper": [
+      "SV-4-06"
+     ],
+     "mal": [
+      {
+       "id": "SV-5-04.1",
+       "text": "Jag kan hitta nyckelord och huvudtanken i ett stycke."
+      },
+      {
+       "id": "SV-5-04.2",
+       "text": "Jag kan skriva en kort sammanfattning med egna ord."
+      },
+      {
+       "id": "SV-5-04.3",
+       "text": "Jag kan välja en grafisk modell som passar: tankekarta, tabell, venndiagram eller tidslinje."
+      }
+     ],
+     "missuppfattningar": [
+      "En sammanfattning är första meningen i varje stycke.",
+      "En bra sammanfattning har med alla detaljer och exempel.",
+      "Byter jag ut ett ord har jag skrivit med egna ord.",
+      "En tankekarta passar till allt."
+     ],
+     "blad": [
+      {
+       "id": "SV-5-04-01",
+       "typ": "las",
+       "titel": "Så hittar flyttfåglarna vägen",
+       "mal": [
+        "SV-5-04.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-5-04-02",
+       "typ": "teori",
+       "titel": "Nyckelord och huvudtanke",
+       "mal": [
+        "SV-5-04.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-5-04-03",
+       "typ": "ovning",
+       "titel": "Stryk under det viktigaste",
+       "mal": [
+        "SV-5-04.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-5-04-04",
+       "typ": "teori",
+       "titel": "Sammanfatta i tre steg",
+       "mal": [
+        "SV-5-04.2"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-5-04-05",
+       "typ": "ovning",
+       "titel": "Korta ner",
+       "mal": [
+        "SV-5-04.2"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-5-04-06",
+       "typ": "teori",
+       "titel": "Fyra sätt att rita kunskap",
+       "mal": [
+        "SV-5-04.3"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-5-04-07",
+       "typ": "ovning",
+       "titel": "Välj modell",
+       "mal": [
+        "SV-5-04.3"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-5-04-08",
+       "typ": "skriv",
+       "titel": "Sammanfatta en text",
+       "mal": [
+        "SV-5-04.1",
+        "SV-5-04.2"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-5-04-09",
+       "typ": "sammanfattning",
+       "titel": "Sammanfatta och minnas på en sida",
+       "mal": [
+        "SV-5-04.1",
+        "SV-5-04.2",
+        "SV-5-04.3"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-5-04-10",
+       "typ": "diagnos",
+       "titel": "Diagnos: Sammanfatta och minnas",
+       "mal": [
+        "SV-5-04.1",
+        "SV-5-04.2",
+        "SV-5-04.3"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-5-04-11",
+       "typ": "repetition",
+       "titel": "Repetition: Nyckelord",
+       "mal": [
+        "SV-5-04.1",
+        "SV-5-04.2",
+        "SV-5-04.3"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-5-04-12",
+       "typ": "utmaning",
+       "titel": "Utmaning: Sammanfatta i 50, 20 och 5 ord",
+       "mal": [
+        "SV-5-04.1",
+        "SV-5-04.2",
+        "SV-5-04.3"
+       ],
+       "status": "planerad"
+      }
+     ]
+    },
+    {
+     "id": "SV-5-05",
+     "titel": "Förklarande text: hur och varför",
+     "termin": "vt",
+     "veckor": 4,
+     "laroplan": [
+      "SV.4-6.1.4",
+      "SV.4-6.1.7",
+      "SV.4-6.3.4"
+     ],
+     "forkunskaper": [
+      "SV-4-06"
+     ],
+     "mal": [
+      {
+       "id": "SV-5-05.1",
+       "text": "Jag kan känna igen en förklarande text: en fråga om hur eller varför och ett svar i flera led."
+      },
+      {
+       "id": "SV-5-05.2",
+       "text": "Jag kan använda orsaksord som eftersom, därför och det leder till."
+      },
+      {
+       "id": "SV-5-05.3",
+       "text": "Jag kan rita en orsakskedja och skriva en förklarande text utifrån den."
+      },
+      {
+       "id": "SV-5-05.4",
+       "text": "Jag kan använda ämnesord och förklara dem för läsaren."
+      }
+     ],
+     "missuppfattningar": [
+      "En förklarande text är samma sak som en beskrivande.",
+      "Eftersom och därför kan byta plats utan att meningen ändras.",
+      "En förklaring är klar när man har sagt en orsak.",
+      "Svåra ord gör texten bättre även om de inte förklaras."
+     ],
+     "blad": [
+      {
+       "id": "SV-5-05-01",
+       "typ": "las",
+       "titel": "Varför fäller träden sina löv?",
+       "mal": [
+        "SV-5-05.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-5-05-02",
+       "typ": "teori",
+       "titel": "Så är en förklarande text byggd",
+       "mal": [
+        "SV-5-05.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-5-05-03",
+       "typ": "ovning",
+       "titel": "Beskriver eller förklarar?",
+       "mal": [
+        "SV-5-05.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-5-05-04",
+       "typ": "teori",
+       "titel": "Orsaksord: eftersom, därför, det leder till",
+       "mal": [
+        "SV-5-05.2"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-5-05-05",
+       "typ": "ovning",
+       "titel": "Bind ihop orsak och följd",
+       "mal": [
+        "SV-5-05.2"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-5-05-06",
+       "typ": "teori",
+       "titel": "Orsakskedjan",
+       "mal": [
+        "SV-5-05.3"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-5-05-07",
+       "typ": "ovning",
+       "titel": "Rita kedjan",
+       "mal": [
+        "SV-5-05.3"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-5-05-08",
+       "typ": "teori",
+       "titel": "Ämnesord som läsaren förstår",
+       "mal": [
+        "SV-5-05.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-5-05-09",
+       "typ": "ovning",
+       "titel": "Förklara ordet",
+       "mal": [
+        "SV-5-05.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-5-05-10",
+       "typ": "skriv",
+       "titel": "Planera din förklarande text",
+       "mal": [
+        "SV-5-05.3"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-5-05-11",
+       "typ": "skriv",
+       "titel": "Skriv din förklarande text",
+       "mal": [
+        "SV-5-05.1",
+        "SV-5-05.2",
+        "SV-5-05.3",
+        "SV-5-05.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-5-05-12",
+       "typ": "sammanfattning",
+       "titel": "Förklarande text på en sida",
+       "mal": [
+        "SV-5-05.1",
+        "SV-5-05.2",
+        "SV-5-05.3",
+        "SV-5-05.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-5-05-13",
+       "typ": "diagnos",
+       "titel": "Diagnos: Förklarande text",
+       "mal": [
+        "SV-5-05.1",
+        "SV-5-05.2",
+        "SV-5-05.3",
+        "SV-5-05.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-5-05-14",
+       "typ": "repetition",
+       "titel": "Repetition: Orsak och följd",
+       "mal": [
+        "SV-5-05.1",
+        "SV-5-05.2",
+        "SV-5-05.3",
+        "SV-5-05.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-5-05-15",
+       "typ": "utmaning",
+       "titel": "Utmaning: Förklara för en femåring och för en forskare",
+       "mal": [
+        "SV-5-05.1",
+        "SV-5-05.2",
+        "SV-5-05.3",
+        "SV-5-05.4"
+       ],
+       "status": "planerad"
+      }
+     ]
+    },
+    {
+     "id": "SV-5-06",
+     "titel": "Ordbildning och stavning",
+     "termin": "vt",
+     "veckor": 4,
+     "laroplan": [
+      "SV.4-6.1.7",
+      "SV.4-6.1.8",
+      "SV.4-6.4.2"
+     ],
+     "forkunskaper": [
+      "SV-4-05"
+     ],
+     "mal": [
+      {
+       "id": "SV-5-06.1",
+       "text": "Jag kan bilda sammansatta ord och skriva dem som ett ord."
+      },
+      {
+       "id": "SV-5-06.2",
+       "text": "Jag kan bilda nya ord med förled och efterled (o-, miss-, -het, -lig, -ning)."
+      },
+      {
+       "id": "SV-5-06.3",
+       "text": "Jag kan använda ordets delar och släktord för att förstå och stava nya ord."
+      },
+      {
+       "id": "SV-5-06.4",
+       "text": "Jag kan välja mellan o och å och använda en ordbok för stavning och betydelse."
+      }
+     ],
+     "missuppfattningar": [
+      "Långa ord ska delas upp för att bli lättare att läsa (sjuk sköterska).",
+      "Godkänner stavningsprogrammet båda orden är särskrivningen rätt.",
+      "Ett sammansatt ord betyder alltid summan av sina delar (jordgubbe).",
+      "Å-ljudet stavas alltid med å."
+     ],
+     "blad": [
+      {
+       "id": "SV-5-06-01",
+       "typ": "las",
+       "titel": "Skylten som skrämde kunderna",
+       "mal": [
+        "SV-5-06.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-5-06-02",
+       "typ": "teori",
+       "titel": "Sammansatta ord",
+       "mal": [
+        "SV-5-06.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-5-06-03",
+       "typ": "ovning",
+       "titel": "Bygg ord",
+       "mal": [
+        "SV-5-06.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-5-06-04",
+       "typ": "teori",
+       "titel": "Särskrivning: ett mellanrum som ändrar allt",
+       "mal": [
+        "SV-5-06.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-5-06-05",
+       "typ": "ovning",
+       "titel": "Skriv ihop",
+       "mal": [
+        "SV-5-06.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-5-06-06",
+       "typ": "teori",
+       "titel": "Förled och efterled",
+       "mal": [
+        "SV-5-06.2"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-5-06-07",
+       "typ": "ovning",
+       "titel": "Ordfabriken",
+       "mal": [
+        "SV-5-06.2"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-5-06-08",
+       "typ": "teori",
+       "titel": "Ordfamiljer och släktord",
+       "mal": [
+        "SV-5-06.3"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-5-06-09",
+       "typ": "ovning",
+       "titel": "Lista ut ordet",
+       "mal": [
+        "SV-5-06.3"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-5-06-10",
+       "typ": "teori",
+       "titel": "O eller å?",
+       "mal": [
+        "SV-5-06.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-5-06-11",
+       "typ": "ovning",
+       "titel": "Stava å-ljudet",
+       "mal": [
+        "SV-5-06.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-5-06-12",
+       "typ": "teori",
+       "titel": "Ordboken: mer än stavning",
+       "mal": [
+        "SV-5-06.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-5-06-13",
+       "typ": "ovning",
+       "titel": "Slå upp och välj betydelse",
+       "mal": [
+        "SV-5-06.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-5-06-14",
+       "typ": "sammanfattning",
+       "titel": "Ordbildning på en sida",
+       "mal": [
+        "SV-5-06.1",
+        "SV-5-06.2",
+        "SV-5-06.3",
+        "SV-5-06.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-5-06-15",
+       "typ": "diagnos",
+       "titel": "Diagnos: Ordbildning och stavning",
+       "mal": [
+        "SV-5-06.1",
+        "SV-5-06.2",
+        "SV-5-06.3",
+        "SV-5-06.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-5-06-16",
+       "typ": "repetition",
+       "titel": "Repetition: Skriv ihop",
+       "mal": [
+        "SV-5-06.1",
+        "SV-5-06.2",
+        "SV-5-06.3",
+        "SV-5-06.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-5-06-17",
+       "typ": "utmaning",
+       "titel": "Utmaning: Sveriges längsta ord",
+       "mal": [
+        "SV-5-06.1",
+        "SV-5-06.2",
+        "SV-5-06.3",
+        "SV-5-06.4"
+       ],
+       "status": "planerad"
+      }
+     ]
+    },
+    {
+     "id": "SV-5-07",
+     "titel": "Poesi: ord som dansar",
+     "termin": "vt",
+     "veckor": 3,
+     "laroplan": [
+      "SV.4-6.1.4",
+      "SV.4-6.3.1",
+      "SV.4-6.4.2"
+     ],
+     "mal": [
+      {
+       "id": "SV-5-07.1",
+       "text": "Jag kan känna igen vers, strof, rim och rytm i en dikt."
+      },
+      {
+       "id": "SV-5-07.2",
+       "text": "Jag kan hitta bildspråk som liknelse och besjälning och förklara vad det gör med texten."
+      },
+      {
+       "id": "SV-5-07.3",
+       "text": "Jag kan skriva dikter i olika former, med och utan rim."
+      },
+      {
+       "id": "SV-5-07.4",
+       "text": "Jag kan läsa upp en dikt så att rösten hjälper innehållet."
+      }
+     ],
+     "missuppfattningar": [
+      "En dikt måste rimma.",
+      "En dikt har en enda rätt tolkning.",
+      "En haiku räknas i ord, inte i stavelser.",
+      "Dikter handlar bara om kärlek och natur."
+     ],
+     "blad": [
+      {
+       "id": "SV-5-07-01",
+       "typ": "las",
+       "titel": "Fem dikter om en vanlig dag",
+       "mal": [
+        "SV-5-07.1",
+        "SV-5-07.2"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-5-07-02",
+       "typ": "teori",
+       "titel": "Vers, strof, rim och rytm",
+       "mal": [
+        "SV-5-07.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-5-07-03",
+       "typ": "ovning",
+       "titel": "Hitta rimmen och räkna stavelserna",
+       "mal": [
+        "SV-5-07.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-5-07-04",
+       "typ": "teori",
+       "titel": "Bildspråk: liknelse och besjälning",
+       "mal": [
+        "SV-5-07.2"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-5-07-05",
+       "typ": "ovning",
+       "titel": "Som en …",
+       "mal": [
+        "SV-5-07.2"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-5-07-06",
+       "typ": "teori",
+       "titel": "Dikter utan rim: haiku och formdikt",
+       "mal": [
+        "SV-5-07.3"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-5-07-07",
+       "typ": "skriv",
+       "titel": "Diktverkstaden",
+       "mal": [
+        "SV-5-07.3"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-5-07-08",
+       "typ": "laboration",
+       "titel": "Läs upp en dikt",
+       "mal": [
+        "SV-5-07.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-5-07-09",
+       "typ": "sammanfattning",
+       "titel": "Poesi på en sida",
+       "mal": [
+        "SV-5-07.1",
+        "SV-5-07.2",
+        "SV-5-07.3",
+        "SV-5-07.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-5-07-10",
+       "typ": "diagnos",
+       "titel": "Diagnos: Poesi",
+       "mal": [
+        "SV-5-07.1",
+        "SV-5-07.2",
+        "SV-5-07.3",
+        "SV-5-07.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-5-07-11",
+       "typ": "repetition",
+       "titel": "Repetition: Rim, rytm och bildspråk",
+       "mal": [
+        "SV-5-07.1",
+        "SV-5-07.2",
+        "SV-5-07.3",
+        "SV-5-07.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-5-07-12",
+       "typ": "utmaning",
+       "titel": "Utmaning: Dikten med hemlig regel",
+       "mal": [
+        "SV-5-07.1",
+        "SV-5-07.2",
+        "SV-5-07.3",
+        "SV-5-07.4"
+       ],
+       "status": "planerad"
+      }
+     ]
+    },
+    {
+     "id": "SV-5-08",
+     "titel": "Söka och granska",
+     "termin": "vt",
+     "veckor": 4,
+     "laroplan": [
+      "SV.4-6.3.5",
+      "SV.4-6.5.1",
+      "SV.4-6.5.2"
+     ],
+     "forkunskaper": [
+      "SV-4-06"
+     ],
+     "mal": [
+      {
+       "id": "SV-5-08.1",
+       "text": "Jag kan göra om en fråga till sökord."
+      },
+      {
+       "id": "SV-5-08.2",
+       "text": "Jag kan hitta det jag söker i en bok, ett uppslagsverk och på en webbsida."
+      },
+      {
+       "id": "SV-5-08.3",
+       "text": "Jag kan ställa källkritikens frågor: vem, vad, varför och när."
+      },
+      {
+       "id": "SV-5-08.4",
+       "text": "Jag kan jämföra två källor och säga vilken jag litar mest på och varför."
+      },
+      {
+       "id": "SV-5-08.5",
+       "text": "Jag kan förbereda och göra en intervju och använda den som källa."
+      }
+     ],
+     "missuppfattningar": [
+      "Den översta träffen är den bästa och sannaste.",
+      "Står samma sak på många sidor är det sant.",
+      "Bilder och filmer ljuger inte.",
+      "En källa jag gillar är pålitlig.",
+      "Källkritik betyder att inte lita på någonting."
+     ],
+     "blad": [
+      {
+       "id": "SV-5-08-01",
+       "typ": "las",
+       "titel": "Ryktet om matsalen",
+       "mal": [
+        "SV-5-08.3"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-5-08-02",
+       "typ": "teori",
+       "titel": "Från fråga till sökord",
+       "mal": [
+        "SV-5-08.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-5-08-03",
+       "typ": "ovning",
+       "titel": "Sökordsverkstaden",
+       "mal": [
+        "SV-5-08.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-5-08-04",
+       "typ": "teori",
+       "titel": "Hitta rätt i boken och på sidan",
+       "mal": [
+        "SV-5-08.2"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-5-08-05",
+       "typ": "ovning",
+       "titel": "Var står det?",
+       "mal": [
+        "SV-5-08.2"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-5-08-06",
+       "typ": "teori",
+       "titel": "Källkritikens fyra frågor",
+       "mal": [
+        "SV-5-08.3"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-5-08-07",
+       "typ": "ovning",
+       "titel": "Granska källan",
+       "mal": [
+        "SV-5-08.3"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-5-08-08",
+       "typ": "teori",
+       "titel": "När två källor säger olika",
+       "mal": [
+        "SV-5-08.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-5-08-09",
+       "typ": "ovning",
+       "titel": "Jämför källorna",
+       "mal": [
+        "SV-5-08.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-5-08-10",
+       "typ": "teori",
+       "titel": "Intervjun som källa",
+       "mal": [
+        "SV-5-08.5"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-5-08-11",
+       "typ": "laboration",
+       "titel": "Gör en intervju",
+       "mal": [
+        "SV-5-08.5"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-5-08-12",
+       "typ": "sammanfattning",
+       "titel": "Söka och granska på en sida",
+       "mal": [
+        "SV-5-08.1",
+        "SV-5-08.2",
+        "SV-5-08.3",
+        "SV-5-08.4",
+        "SV-5-08.5"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-5-08-13",
+       "typ": "diagnos",
+       "titel": "Diagnos: Söka och granska",
+       "mal": [
+        "SV-5-08.1",
+        "SV-5-08.2",
+        "SV-5-08.3",
+        "SV-5-08.4",
+        "SV-5-08.5"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-5-08-14",
+       "typ": "repetition",
+       "titel": "Repetition: Vem, vad, varför och när?",
+       "mal": [
+        "SV-5-08.1",
+        "SV-5-08.2",
+        "SV-5-08.3",
+        "SV-5-08.4",
+        "SV-5-08.5"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-5-08-15",
+       "typ": "utmaning",
+       "titel": "Utmaning: Sant, falskt eller mitt emellan?",
+       "mal": [
+        "SV-5-08.1",
+        "SV-5-08.2",
+        "SV-5-08.3",
+        "SV-5-08.4",
+        "SV-5-08.5"
+       ],
+       "status": "planerad"
+      }
+     ]
+    },
+    {
+     "id": "SV-5-09",
+     "titel": "Tala inför klassen",
+     "termin": "vt",
+     "veckor": 3,
+     "laroplan": [
+      "SV.4-6.2.1",
+      "SV.4-6.2.2"
+     ],
+     "forkunskaper": [
+      "SV-4-08"
+     ],
+     "mal": [
+      {
+       "id": "SV-5-09.1",
+       "text": "Jag kan planera en presentation med inledning, innehåll och avslutning."
+      },
+      {
+       "id": "SV-5-09.2",
+       "text": "Jag kan använda stödordskort och bilder som hjälper lyssnaren."
+      },
+      {
+       "id": "SV-5-09.3",
+       "text": "Jag kan använda rösten, blicken och kroppen när jag talar."
+      },
+      {
+       "id": "SV-5-09.4",
+       "text": "Jag kan ställa frågor och ge respons på en kamrats presentation."
+      }
+     ],
+     "missuppfattningar": [
+      "Den som är nervös är dålig på att tala.",
+      "Bilderna ska innehålla allt jag tänker säga.",
+      "Talar jag fort är det över snabbare och blir bättre.",
+      "Avslutningen är \"det var allt\"."
+     ],
+     "blad": [
+      {
+       "id": "SV-5-09-01",
+       "typ": "teori",
+       "titel": "Presentationens tre delar",
+       "mal": [
+        "SV-5-09.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-5-09-02",
+       "typ": "ovning",
+       "titel": "Bygg en presentation",
+       "mal": [
+        "SV-5-09.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-5-09-03",
+       "typ": "teori",
+       "titel": "Stödordskort och bilder",
+       "mal": [
+        "SV-5-09.2"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-5-09-04",
+       "typ": "ovning",
+       "titel": "Gör dina kort",
+       "mal": [
+        "SV-5-09.2"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-5-09-05",
+       "typ": "teori",
+       "titel": "Röst, blick och kropp",
+       "mal": [
+        "SV-5-09.3"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-5-09-06",
+       "typ": "laboration",
+       "titel": "Öva två och två",
+       "mal": [
+        "SV-5-09.3"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-5-09-07",
+       "typ": "skriv",
+       "titel": "Planera din presentation",
+       "mal": [
+        "SV-5-09.1",
+        "SV-5-09.2"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-5-09-08",
+       "typ": "ovning",
+       "titel": "Lyssna, fråga och ge respons",
+       "mal": [
+        "SV-5-09.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-5-09-09",
+       "typ": "sammanfattning",
+       "titel": "Tala inför klassen på en sida",
+       "mal": [
+        "SV-5-09.1",
+        "SV-5-09.2",
+        "SV-5-09.3",
+        "SV-5-09.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-5-09-10",
+       "typ": "diagnos",
+       "titel": "Diagnos: Tala inför klassen",
+       "mal": [
+        "SV-5-09.1",
+        "SV-5-09.2",
+        "SV-5-09.3",
+        "SV-5-09.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-5-09-11",
+       "typ": "repetition",
+       "titel": "Repetition: Inledning och avslutning",
+       "mal": [
+        "SV-5-09.1",
+        "SV-5-09.2",
+        "SV-5-09.3",
+        "SV-5-09.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-5-09-12",
+       "typ": "utmaning",
+       "titel": "Utmaning: Tala i en minut utan förberedelse",
+       "mal": [
+        "SV-5-09.1",
+        "SV-5-09.2",
+        "SV-5-09.3",
+        "SV-5-09.4"
+       ],
+       "status": "planerad"
+      }
+     ]
+    },
+    {
+     "id": "SV-5-10",
+     "titel": "Språken i Sverige: dialekter och minoritetsspråk",
+     "termin": "vt",
+     "veckor": 3,
+     "laroplan": [
+      "SV.4-6.4.4"
+     ],
+     "mal": [
+      {
+       "id": "SV-5-10.1",
+       "text": "Jag kan förklara vad en dialekt är och ge exempel på hur dialekter skiljer sig åt."
+      },
+      {
+       "id": "SV-5-10.2",
+       "text": "Jag kan namnge de fem nationella minoritetsspråken och berätta något om vart och ett."
+      },
+      {
+       "id": "SV-5-10.3",
+       "text": "Jag kan resonera om varför språket är viktigt för människor."
+      }
+     ],
+     "missuppfattningar": [
+      "Dialekt är felaktig svenska.",
+      "Minoritetsspråk är de språk som flest invandrare talar.",
+      "Samiska är ett enda språk.",
+      "Svenska har alltid varit Sveriges enda språk."
+     ],
+     "blad": [
+      {
+       "id": "SV-5-10-01",
+       "typ": "las",
+       "titel": "Sommaren då orden lät annorlunda",
+       "mal": [
+        "SV-5-10.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-5-10-02",
+       "typ": "teori",
+       "titel": "Vad är en dialekt?",
+       "mal": [
+        "SV-5-10.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-5-10-03",
+       "typ": "ovning",
+       "titel": "Dialektkartan",
+       "mal": [
+        "SV-5-10.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-5-10-04",
+       "typ": "teori",
+       "titel": "Fem nationella minoritetsspråk",
+       "mal": [
+        "SV-5-10.2"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-5-10-05",
+       "typ": "las",
+       "titel": "Fem språk, fem röster",
+       "mal": [
+        "SV-5-10.2"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-5-10-06",
+       "typ": "ovning",
+       "titel": "Vilket språk?",
+       "mal": [
+        "SV-5-10.2"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-5-10-07",
+       "typ": "teori",
+       "titel": "Varför spelar språket roll?",
+       "mal": [
+        "SV-5-10.3"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-5-10-08",
+       "typ": "ovning",
+       "titel": "Resonera om språk",
+       "mal": [
+        "SV-5-10.3"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-5-10-09",
+       "typ": "sammanfattning",
+       "titel": "Språken i Sverige på en sida",
+       "mal": [
+        "SV-5-10.1",
+        "SV-5-10.2",
+        "SV-5-10.3"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-5-10-10",
+       "typ": "diagnos",
+       "titel": "Diagnos: Språken i Sverige",
+       "mal": [
+        "SV-5-10.1",
+        "SV-5-10.2",
+        "SV-5-10.3"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-5-10-11",
+       "typ": "repetition",
+       "titel": "Repetition: Dialekter och minoritetsspråk",
+       "mal": [
+        "SV-5-10.1",
+        "SV-5-10.2",
+        "SV-5-10.3"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-5-10-12",
+       "typ": "utmaning",
+       "titel": "Utmaning: Ordens resa",
+       "mal": [
+        "SV-5-10.1",
+        "SV-5-10.2",
+        "SV-5-10.3"
+       ],
+       "status": "planerad"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ak": "6",
+   "oversikt": "Eleven läser på djupet, argumenterar, bygger meningar med huvudsatser och bisatser och anpassar språket efter mottagaren. Året samlar ihop mellanstadiet mot betygskriterierna för åk 6.",
+   "milstolpar": [
+    "Eleven läser skönlitteratur och sakprosatexter för barn och unga med flyt, visar läsförståelse, sammanfattar texter och resonerar om tydligt framträdande budskap (bedöms i slutet av åk 6).",
+    "Eleven skriver olika slags texter – berättande, beskrivande, förklarande, instruerande och argumenterande – med begripligt innehåll, fungerande struktur och språklig variation, och följer grundläggande regler för språkriktighet (bedöms i slutet av åk 6).",
+    "Eleven samtalar om bekanta ämnen så att samtalet hålls igång och förbereder och genomför en muntlig framställning med inledning, innehåll och avslutning, anpassad till syfte och mottagare (bedöms i slutet av åk 6).",
+    "Eleven söker och väljer information från ett avgränsat urval av källor, presenterar den med egna formuleringar och ämnesord och resonerar om informationens användbarhet (bedöms i slutet av åk 6).",
+    "Eleven resonerar utifrån givna exempel om språk och språkbruk i Sverige och Norden: dialekter, grannspråk och nationella minoritetsspråk (bedöms i slutet av åk 6)."
+   ],
+   "enheter": [
+    {
+     "id": "SV-6-01",
+     "titel": "Läsa på djupet",
+     "termin": "ht",
+     "veckor": 4,
+     "laroplan": [
+      "SV.4-6.1.1",
+      "SV.4-6.1.2",
+      "SV.4-6.1.3"
+     ],
+     "forkunskaper": [
+      "SV-5-01",
+      "SV-5-04"
+     ],
+     "mal": [
+      {
+       "id": "SV-6-01.1",
+       "text": "Jag kan skilja på en texts tema och budskap och visa dem med exempel ur texten."
+      },
+      {
+       "id": "SV-6-01.2",
+       "text": "Jag kan sammanfatta en berättelse och en sakprosatext kort med egna ord."
+      },
+      {
+       "id": "SV-6-01.3",
+       "text": "Jag kan välja sätt att läsa efter syftet: sökläsa, översiktsläsa eller djupläsa."
+      },
+      {
+       "id": "SV-6-01.4",
+       "text": "Jag kan resonera om en text genom att koppla den till mig själv, till andra texter och till världen omkring."
+      }
+     ],
+     "missuppfattningar": [
+      "Tema och budskap är samma sak.",
+      "En sammanfattning är att återberätta allt, fast lite kortare.",
+      "Man ska alltid läsa varje ord från början till slut.",
+      "Mitt resonemang är min åsikt och behöver inget stöd i texten."
+     ],
+     "blad": [
+      {
+       "id": "SV-6-01-01",
+       "typ": "las",
+       "titel": "Femman",
+       "mal": [
+        "SV-6-01.1",
+        "SV-6-01.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-6-01-02",
+       "typ": "teori",
+       "titel": "Tema och budskap",
+       "mal": [
+        "SV-6-01.1"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-6-01-03",
+       "typ": "ovning",
+       "titel": "Tema eller budskap?",
+       "mal": [
+        "SV-6-01.1"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-6-01-04",
+       "typ": "teori",
+       "titel": "Sammanfatta: det viktigaste, kort, med egna ord",
+       "mal": [
+        "SV-6-01.2"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-6-01-05",
+       "typ": "ovning",
+       "titel": "Sammanfatta på tre meningar",
+       "mal": [
+        "SV-6-01.2"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-6-01-06",
+       "typ": "las",
+       "titel": "Från idé till bokhylla",
+       "mal": [
+        "SV-6-01.2",
+        "SV-6-01.3"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-6-01-07",
+       "typ": "teori",
+       "titel": "Tre sätt att läsa",
+       "mal": [
+        "SV-6-01.3"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-6-01-08",
+       "typ": "ovning",
+       "titel": "Sökläs, översiktsläs, djupläs",
+       "mal": [
+        "SV-6-01.3"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-6-01-09",
+       "typ": "teori",
+       "titel": "Resonera om en text: tre kopplingar",
+       "mal": [
+        "SV-6-01.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-6-01-10",
+       "typ": "skriv",
+       "titel": "Skriv en läsrespons",
+       "mal": [
+        "SV-6-01.1",
+        "SV-6-01.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-6-01-11",
+       "typ": "sammanfattning",
+       "titel": "Läsa på djupet på en sida",
+       "mal": [
+        "SV-6-01.1",
+        "SV-6-01.2",
+        "SV-6-01.3",
+        "SV-6-01.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-6-01-12",
+       "typ": "diagnos",
+       "titel": "Diagnos: Läsa på djupet",
+       "mal": [
+        "SV-6-01.1",
+        "SV-6-01.2",
+        "SV-6-01.3",
+        "SV-6-01.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-6-01-13",
+       "typ": "repetition",
+       "titel": "Repetition: Tema, budskap och sammanfattning",
+       "mal": [
+        "SV-6-01.1",
+        "SV-6-01.2",
+        "SV-6-01.3",
+        "SV-6-01.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-6-01-14",
+       "typ": "utmaning",
+       "titel": "Utmaning: En text, tre läsare",
+       "mal": [
+        "SV-6-01.1",
+        "SV-6-01.2",
+        "SV-6-01.3",
+        "SV-6-01.4"
+       ],
+       "status": "utkast"
+      }
+     ]
+    },
+    {
+     "id": "SV-6-02",
+     "titel": "Satser och meningar",
+     "termin": "ht",
+     "veckor": 4,
+     "laroplan": [
+      "SV.4-6.1.7"
+     ],
+     "forkunskaper": [
+      "SV-5-02"
+     ],
+     "mal": [
+      {
+       "id": "SV-6-02.1",
+       "text": "Jag kan hitta predikat och subjekt i en sats."
+      },
+      {
+       "id": "SV-6-02.2",
+       "text": "Jag kan skilja på huvudsats och bisats."
+      },
+      {
+       "id": "SV-6-02.3",
+       "text": "Jag kan binda ihop satser med sambandsord och sätta komma där det hjälper läsaren."
+      },
+      {
+       "id": "SV-6-02.4",
+       "text": "Jag kan variera mina meningar: korta och långa, och med olika början."
+      }
+     ],
+     "missuppfattningar": [
+      "Subjektet är alltid det första ordet i meningen.",
+      "En bisats är en kort sats och en huvudsats en lång.",
+      "En mening med många ord är alltid flera satser.",
+      "Man kan sätta komma mellan två huvudsatser utan sambandsord (satsradning).",
+      "Det blir bäst om alla meningar börjar med subjektet."
+     ],
+     "blad": [
+      {
+       "id": "SV-6-02-01",
+       "typ": "las",
+       "titel": "Meningsbyggarna",
+       "mal": [
+        "SV-6-02.1",
+        "SV-6-02.2"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-6-02-02",
+       "typ": "teori",
+       "titel": "Predikatet: satsens motor",
+       "mal": [
+        "SV-6-02.1"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-6-02-03",
+       "typ": "teori",
+       "titel": "Subjektet: vem eller vad gör det?",
+       "mal": [
+        "SV-6-02.1"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-6-02-04",
+       "typ": "ovning",
+       "titel": "Hitta predikat och subjekt",
+       "mal": [
+        "SV-6-02.1"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-6-02-05",
+       "typ": "teori",
+       "titel": "Huvudsats och bisats",
+       "mal": [
+        "SV-6-02.2"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-6-02-06",
+       "typ": "ovning",
+       "titel": "Kan satsen stå ensam?",
+       "mal": [
+        "SV-6-02.2"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-6-02-07",
+       "typ": "teori",
+       "titel": "Sambandsord binder ihop",
+       "mal": [
+        "SV-6-02.3"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-6-02-08",
+       "typ": "ovning",
+       "titel": "Bygg ihop satserna",
+       "mal": [
+        "SV-6-02.3"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-6-02-09",
+       "typ": "teori",
+       "titel": "Komma mellan satser",
+       "mal": [
+        "SV-6-02.3"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-6-02-10",
+       "typ": "ovning",
+       "titel": "Punkt, komma eller sambandsord?",
+       "mal": [
+        "SV-6-02.3"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-6-02-11",
+       "typ": "teori",
+       "titel": "Variera dina meningar",
+       "mal": [
+        "SV-6-02.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-6-02-12",
+       "typ": "skriv",
+       "titel": "Bygg om texten",
+       "mal": [
+        "SV-6-02.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-6-02-13",
+       "typ": "sammanfattning",
+       "titel": "Satser och meningar på en sida",
+       "mal": [
+        "SV-6-02.1",
+        "SV-6-02.2",
+        "SV-6-02.3",
+        "SV-6-02.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-6-02-14",
+       "typ": "diagnos",
+       "titel": "Diagnos: Satser och meningar",
+       "mal": [
+        "SV-6-02.1",
+        "SV-6-02.2",
+        "SV-6-02.3",
+        "SV-6-02.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-6-02-15",
+       "typ": "repetition",
+       "titel": "Repetition: Subjekt, predikat och bisats",
+       "mal": [
+        "SV-6-02.1",
+        "SV-6-02.2",
+        "SV-6-02.3",
+        "SV-6-02.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-6-02-16",
+       "typ": "utmaning",
+       "titel": "Utmaning: Meningsmaskinen",
+       "mal": [
+        "SV-6-02.1",
+        "SV-6-02.2",
+        "SV-6-02.3",
+        "SV-6-02.4"
+       ],
+       "status": "utkast"
+      }
+     ]
+    },
+    {
+     "id": "SV-6-03",
+     "titel": "Argumentera: övertyga med ord",
+     "termin": "ht",
+     "veckor": 4,
+     "laroplan": [
+      "SV.4-6.1.4",
+      "SV.4-6.2.1",
+      "SV.4-6.3.4",
+      "SV.4-6.4.2"
+     ],
+     "mal": [
+      {
+       "id": "SV-6-03.1",
+       "text": "Jag kan hitta tes, argument och motargument i en argumenterande text."
+      },
+      {
+       "id": "SV-6-03.2",
+       "text": "Jag kan skilja starka argument från svaga och fakta från åsikter."
+      },
+      {
+       "id": "SV-6-03.3",
+       "text": "Jag kan använda värdeladdade ord och sambandsord för att övertyga."
+      },
+      {
+       "id": "SV-6-03.4",
+       "text": "Jag kan skriva en insändare med tes, argument, bemött motargument och uppmaning."
+      },
+      {
+       "id": "SV-6-03.5",
+       "text": "Jag kan argumentera muntligt, lyssna på andras argument och vara med och fatta ett beslut."
+      }
+     ],
+     "missuppfattningar": [
+      "Det starkaste argumentet är det man säger högst eller flest gånger.",
+      "Tar jag upp ett motargument blir min text svagare.",
+      "En åsikt behöver inga skäl – alla får tycka vad de vill.",
+      "Värdeladdade ord är fel att använda.",
+      "I en debatt gäller det att vinna, inte att lyssna."
+     ],
+     "blad": [
+      {
+       "id": "SV-6-03-01",
+       "typ": "las",
+       "titel": "Två insändare om läxor",
+       "mal": [
+        "SV-6-03.1"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-6-03-02",
+       "typ": "teori",
+       "titel": "Tes och argument",
+       "mal": [
+        "SV-6-03.1"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-6-03-03",
+       "typ": "ovning",
+       "titel": "Hitta tesen och argumenten",
+       "mal": [
+        "SV-6-03.1"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-6-03-04",
+       "typ": "teori",
+       "titel": "Starka och svaga argument",
+       "mal": [
+        "SV-6-03.2"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-6-03-05",
+       "typ": "ovning",
+       "titel": "Väg argumenten",
+       "mal": [
+        "SV-6-03.2"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-6-03-06",
+       "typ": "teori",
+       "titel": "Bemöt motargumentet",
+       "mal": [
+        "SV-6-03.1"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-6-03-07",
+       "typ": "ovning",
+       "titel": "Ja, men …",
+       "mal": [
+        "SV-6-03.1"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-6-03-08",
+       "typ": "teori",
+       "titel": "Ord som väger tungt",
+       "mal": [
+        "SV-6-03.3"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-6-03-09",
+       "typ": "ovning",
+       "titel": "Samma sak med olika laddning",
+       "mal": [
+        "SV-6-03.3"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-6-03-10",
+       "typ": "skriv",
+       "titel": "Planera din insändare",
+       "mal": [
+        "SV-6-03.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-6-03-11",
+       "typ": "skriv",
+       "titel": "Skriv din insändare",
+       "mal": [
+        "SV-6-03.3",
+        "SV-6-03.4"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-6-03-12",
+       "typ": "teori",
+       "titel": "Klassrådet: från åsikt till beslut",
+       "mal": [
+        "SV-6-03.5"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-6-03-13",
+       "typ": "laboration",
+       "titel": "Debattkorten",
+       "mal": [
+        "SV-6-03.5"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-6-03-14",
+       "typ": "sammanfattning",
+       "titel": "Argumentera på en sida",
+       "mal": [
+        "SV-6-03.1",
+        "SV-6-03.2",
+        "SV-6-03.3",
+        "SV-6-03.4",
+        "SV-6-03.5"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-6-03-15",
+       "typ": "diagnos",
+       "titel": "Diagnos: Argumentera",
+       "mal": [
+        "SV-6-03.1",
+        "SV-6-03.2",
+        "SV-6-03.3",
+        "SV-6-03.4",
+        "SV-6-03.5"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-6-03-16",
+       "typ": "repetition",
+       "titel": "Repetition: Tes, argument och motargument",
+       "mal": [
+        "SV-6-03.1",
+        "SV-6-03.2",
+        "SV-6-03.3",
+        "SV-6-03.4",
+        "SV-6-03.5"
+       ],
+       "status": "utkast"
+      },
+      {
+       "id": "SV-6-03-17",
+       "typ": "utmaning",
+       "titel": "Utmaning: Argumentera för det du inte tycker",
+       "mal": [
+        "SV-6-03.1",
+        "SV-6-03.2",
+        "SV-6-03.3",
+        "SV-6-03.4",
+        "SV-6-03.5"
+       ],
+       "status": "utkast"
+      }
+     ]
+    },
+    {
+     "id": "SV-6-04",
+     "titel": "Berättelsen: tillbakablick och berättare",
+     "termin": "ht",
+     "veckor": 4,
+     "laroplan": [
+      "SV.4-6.1.4",
+      "SV.4-6.1.5",
+      "SV.4-6.3.2"
+     ],
+     "forkunskaper": [
+      "SV-5-03"
+     ],
+     "mal": [
+      {
+       "id": "SV-6-04.1",
+       "text": "Jag kan känna igen och skriva en tillbakablick."
+      },
+      {
+       "id": "SV-6-04.2",
+       "text": "Jag kan välja berättare: jag-form eller tredje person."
+      },
+      {
+       "id": "SV-6-04.3",
+       "text": "Jag kan hålla samma tempus och dela in texten i stycken."
+      },
+      {
+       "id": "SV-6-04.4",
+       "text": "Jag kan bearbeta en text i flera steg: innehåll först, sedan språk."
+      }
+     ],
+     "missuppfattningar": [
+      "En berättelse måste berättas i den ordning saker hände.",
+      "I en tillbakablick byter man tempus i resten av texten också.",
+      "Berättaren och författaren är samma person.",
+      "Att bearbeta är att rätta stavfel."
+     ],
+     "blad": [
+      {
+       "id": "SV-6-04-01",
+       "typ": "las",
+       "titel": "Fotot i lådan",
+       "mal": [
+        "SV-6-04.1",
+        "SV-6-04.2"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-6-04-02",
+       "typ": "teori",
+       "titel": "Tillbakablick: ett hopp bakåt i tiden",
+       "mal": [
+        "SV-6-04.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-6-04-03",
+       "typ": "ovning",
+       "titel": "Hitta och skriv tillbakablicken",
+       "mal": [
+        "SV-6-04.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-6-04-04",
+       "typ": "teori",
+       "titel": "Vem berättar?",
+       "mal": [
+        "SV-6-04.2"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-6-04-05",
+       "typ": "ovning",
+       "titel": "Byt berättare",
+       "mal": [
+        "SV-6-04.2"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-6-04-06",
+       "typ": "teori",
+       "titel": "Håll tempus och byt stycke",
+       "mal": [
+        "SV-6-04.3"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-6-04-07",
+       "typ": "ovning",
+       "titel": "Rätta tempus, sätt ut stycken",
+       "mal": [
+        "SV-6-04.3"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-6-04-08",
+       "typ": "skriv",
+       "titel": "Planera din berättelse med tillbakablick",
+       "mal": [
+        "SV-6-04.1",
+        "SV-6-04.2"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-6-04-09",
+       "typ": "skriv",
+       "titel": "Skriv din berättelse med tillbakablick",
+       "mal": [
+        "SV-6-04.1",
+        "SV-6-04.2",
+        "SV-6-04.3"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-6-04-10",
+       "typ": "teori",
+       "titel": "Bearbeta i två varv",
+       "mal": [
+        "SV-6-04.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-6-04-11",
+       "typ": "ovning",
+       "titel": "Respons och bearbetning",
+       "mal": [
+        "SV-6-04.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-6-04-12",
+       "typ": "sammanfattning",
+       "titel": "Tillbakablick och berättare på en sida",
+       "mal": [
+        "SV-6-04.1",
+        "SV-6-04.2",
+        "SV-6-04.3",
+        "SV-6-04.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-6-04-13",
+       "typ": "diagnos",
+       "titel": "Diagnos: Tillbakablick och berättare",
+       "mal": [
+        "SV-6-04.1",
+        "SV-6-04.2",
+        "SV-6-04.3",
+        "SV-6-04.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-6-04-14",
+       "typ": "repetition",
+       "titel": "Repetition: Tempus och stycken",
+       "mal": [
+        "SV-6-04.1",
+        "SV-6-04.2",
+        "SV-6-04.3",
+        "SV-6-04.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-6-04-15",
+       "typ": "utmaning",
+       "titel": "Utmaning: Börja med slutet",
+       "mal": [
+        "SV-6-04.1",
+        "SV-6-04.2",
+        "SV-6-04.3",
+        "SV-6-04.4"
+       ],
+       "status": "planerad"
+      }
+     ]
+    },
+    {
+     "id": "SV-6-05",
+     "titel": "Författare och böcker",
+     "termin": "vt",
+     "veckor": 4,
+     "laroplan": [
+      "SV.4-6.3.1",
+      "SV.4-6.3.3"
+     ],
+     "forkunskaper": [
+      "SV-4-07"
+     ],
+     "mal": [
+      {
+       "id": "SV-6-05.1",
+       "text": "Jag kan berätta om några betydelsefulla barn- och ungdomsboksförfattare och deras verk."
+      },
+      {
+       "id": "SV-6-05.2",
+       "text": "Jag kan känna igen genrer som äventyr, deckare, fantasy, science fiction och realistisk skildring."
+      },
+      {
+       "id": "SV-6-05.3",
+       "text": "Jag kan samtala om hur böcker tar upp frågor om livet, identitet och människors villkor."
+      },
+      {
+       "id": "SV-6-05.4",
+       "text": "Jag kan skriva en bokrecension med kort handling, omdöme och skäl."
+      }
+     ],
+     "missuppfattningar": [
+      "Barnböcker är enkla och handlar inte om allvarliga saker.",
+      "Genren bestäms av bokens omslag eller längd.",
+      "En recension är en sammanfattning av hela boken, slutet också.",
+      "Gamla böcker har inget att säga oss i dag."
+     ],
+     "blad": [
+      {
+       "id": "SV-6-05-01",
+       "typ": "las",
+       "titel": "Astrid Lindgren: flickan från Näs",
+       "mal": [
+        "SV-6-05.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-6-05-02",
+       "typ": "las",
+       "titel": "Tove Jansson och Mumindalen",
+       "mal": [
+        "SV-6-05.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-6-05-03",
+       "typ": "las",
+       "titel": "Selma Lagerlöf och pojken på gåsryggen",
+       "mal": [
+        "SV-6-05.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-6-05-04",
+       "typ": "las",
+       "titel": "Berättare från hela världen",
+       "mal": [
+        "SV-6-05.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-6-05-05",
+       "typ": "ovning",
+       "titel": "Författarkortleken",
+       "mal": [
+        "SV-6-05.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-6-05-06",
+       "typ": "teori",
+       "titel": "Genrer: bokens familjer",
+       "mal": [
+        "SV-6-05.2"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-6-05-07",
+       "typ": "ovning",
+       "titel": "Vilken genre?",
+       "mal": [
+        "SV-6-05.2"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-6-05-08",
+       "typ": "teori",
+       "titel": "Böcker om livets stora frågor",
+       "mal": [
+        "SV-6-05.3"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-6-05-09",
+       "typ": "ovning",
+       "titel": "Boksamtalet",
+       "mal": [
+        "SV-6-05.3"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-6-05-10",
+       "typ": "teori",
+       "titel": "Så är en recension byggd",
+       "mal": [
+        "SV-6-05.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-6-05-11",
+       "typ": "skriv",
+       "titel": "Skriv en bokrecension",
+       "mal": [
+        "SV-6-05.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-6-05-12",
+       "typ": "sammanfattning",
+       "titel": "Författare och böcker på en sida",
+       "mal": [
+        "SV-6-05.1",
+        "SV-6-05.2",
+        "SV-6-05.3",
+        "SV-6-05.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-6-05-13",
+       "typ": "diagnos",
+       "titel": "Diagnos: Författare och böcker",
+       "mal": [
+        "SV-6-05.1",
+        "SV-6-05.2",
+        "SV-6-05.3",
+        "SV-6-05.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-6-05-14",
+       "typ": "repetition",
+       "titel": "Repetition: Författare, verk och genrer",
+       "mal": [
+        "SV-6-05.1",
+        "SV-6-05.2",
+        "SV-6-05.3",
+        "SV-6-05.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-6-05-15",
+       "typ": "utmaning",
+       "titel": "Utmaning: Barnbokens tidslinje",
+       "mal": [
+        "SV-6-05.1",
+        "SV-6-05.2",
+        "SV-6-05.3",
+        "SV-6-05.4"
+       ],
+       "status": "planerad"
+      }
+     ]
+    },
+    {
+     "id": "SV-6-06",
+     "titel": "Språken i Norden",
+     "termin": "vt",
+     "veckor": 3,
+     "laroplan": [
+      "SV.4-6.4.4"
+     ],
+     "forkunskaper": [
+      "SV-5-10"
+     ],
+     "mal": [
+      {
+       "id": "SV-6-06.1",
+       "text": "Jag kan förklara vilka språk i Norden som är släkt med svenskan och vilka som inte är det."
+      },
+      {
+       "id": "SV-6-06.2",
+       "text": "Jag kan förstå enkla texter på norska och danska med hjälp av några knep."
+      },
+      {
+       "id": "SV-6-06.3",
+       "text": "Jag kan resonera om språk och språkbruk i Sverige och Norden utifrån exempel."
+      }
+     ],
+     "missuppfattningar": [
+      "Finska är släkt med svenska eftersom länderna är grannar.",
+      "Norska och danska är dialekter av svenska.",
+      "Förstår jag inte ett ord i en dansk text förstår jag ingenting.",
+      "Ord som ser likadana ut betyder alltid samma sak (rolig, glass)."
+     ],
+     "blad": [
+      {
+       "id": "SV-6-06-01",
+       "typ": "las",
+       "titel": "Ett mejl från Bergen",
+       "mal": [
+        "SV-6-06.2"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-6-06-02",
+       "typ": "teori",
+       "titel": "Nordens språkträd",
+       "mal": [
+        "SV-6-06.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-6-06-03",
+       "typ": "ovning",
+       "titel": "Släkt eller inte släkt?",
+       "mal": [
+        "SV-6-06.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-6-06-04",
+       "typ": "teori",
+       "titel": "Läsa norska: tre knep",
+       "mal": [
+        "SV-6-06.2"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-6-06-05",
+       "typ": "ovning",
+       "titel": "Norska texter",
+       "mal": [
+        "SV-6-06.2"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-6-06-06",
+       "typ": "teori",
+       "titel": "Läsa danska: lyssna med ögonen",
+       "mal": [
+        "SV-6-06.2"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-6-06-07",
+       "typ": "ovning",
+       "titel": "Danska texter",
+       "mal": [
+        "SV-6-06.2"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-6-06-08",
+       "typ": "teori",
+       "titel": "Falska vänner",
+       "mal": [
+        "SV-6-06.2"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-6-06-09",
+       "typ": "teori",
+       "titel": "Resonera om språk i Sverige och Norden",
+       "mal": [
+        "SV-6-06.3"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-6-06-10",
+       "typ": "ovning",
+       "titel": "Resonera utifrån exempel",
+       "mal": [
+        "SV-6-06.3"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-6-06-11",
+       "typ": "sammanfattning",
+       "titel": "Språken i Norden på en sida",
+       "mal": [
+        "SV-6-06.1",
+        "SV-6-06.2",
+        "SV-6-06.3"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-6-06-12",
+       "typ": "diagnos",
+       "titel": "Diagnos: Språken i Norden",
+       "mal": [
+        "SV-6-06.1",
+        "SV-6-06.2",
+        "SV-6-06.3"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-6-06-13",
+       "typ": "repetition",
+       "titel": "Repetition: Grannspråken",
+       "mal": [
+        "SV-6-06.1",
+        "SV-6-06.2",
+        "SV-6-06.3"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-6-06-14",
+       "typ": "utmaning",
+       "titel": "Utmaning: Översätt åt ett nordiskt ungdomsläger",
+       "mal": [
+        "SV-6-06.1",
+        "SV-6-06.2",
+        "SV-6-06.3"
+       ],
+       "status": "planerad"
+      }
+     ]
+    },
+    {
+     "id": "SV-6-07",
+     "titel": "Rätt ton: formellt och informellt språk",
+     "termin": "vt",
+     "veckor": 3,
+     "laroplan": [
+      "SV.4-6.3.5",
+      "SV.4-6.4.2",
+      "SV.4-6.4.3"
+     ],
+     "mal": [
+      {
+       "id": "SV-6-07.1",
+       "text": "Jag kan skilja på formellt och informellt språk och välja ton efter mottagare och syfte."
+      },
+      {
+       "id": "SV-6-07.2",
+       "text": "Jag kan skriva ett mejl till en vuxen jag inte känner."
+      },
+      {
+       "id": "SV-6-07.3",
+       "text": "Jag kan välja bland synonymer med olika nyans."
+      },
+      {
+       "id": "SV-6-07.4",
+       "text": "Jag kan resonera om ansvar när man skriver och delar i digitala medier."
+      }
+     ],
+     "missuppfattningar": [
+      "Formellt språk är finare och därför alltid bättre.",
+      "På nätet gäller inga regler – det är bara på skoj.",
+      "Det jag skickar till en person stannar hos den personen.",
+      "Synonymer betyder exakt samma sak.",
+      "Versaler och många utropstecken gör budskapet tydligare."
+     ],
+     "blad": [
+      {
+       "id": "SV-6-07-01",
+       "typ": "las",
+       "titel": "Samma besked till tre mottagare",
+       "mal": [
+        "SV-6-07.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-6-07-02",
+       "typ": "teori",
+       "titel": "Formellt och informellt",
+       "mal": [
+        "SV-6-07.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-6-07-03",
+       "typ": "ovning",
+       "titel": "Vem är mottagaren?",
+       "mal": [
+        "SV-6-07.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-6-07-04",
+       "typ": "teori",
+       "titel": "Mejlet till någon du inte känner",
+       "mal": [
+        "SV-6-07.2"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-6-07-05",
+       "typ": "skriv",
+       "titel": "Skriv ett formellt mejl",
+       "mal": [
+        "SV-6-07.2"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-6-07-06",
+       "typ": "teori",
+       "titel": "Synonymer har olika nyans",
+       "mal": [
+        "SV-6-07.3"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-6-07-07",
+       "typ": "ovning",
+       "titel": "Ordtrappan",
+       "mal": [
+        "SV-6-07.3"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-6-07-08",
+       "typ": "teori",
+       "titel": "Tonen på nätet",
+       "mal": [
+        "SV-6-07.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-6-07-09",
+       "typ": "ovning",
+       "titel": "Vad gör du? Sex dilemman",
+       "mal": [
+        "SV-6-07.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-6-07-10",
+       "typ": "sammanfattning",
+       "titel": "Rätt ton på en sida",
+       "mal": [
+        "SV-6-07.1",
+        "SV-6-07.2",
+        "SV-6-07.3",
+        "SV-6-07.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-6-07-11",
+       "typ": "diagnos",
+       "titel": "Diagnos: Rätt ton",
+       "mal": [
+        "SV-6-07.1",
+        "SV-6-07.2",
+        "SV-6-07.3",
+        "SV-6-07.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-6-07-12",
+       "typ": "repetition",
+       "titel": "Repetition: Mottagare och ton",
+       "mal": [
+        "SV-6-07.1",
+        "SV-6-07.2",
+        "SV-6-07.3",
+        "SV-6-07.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-6-07-13",
+       "typ": "utmaning",
+       "titel": "Utmaning: Skriv om texten för fem mottagare",
+       "mal": [
+        "SV-6-07.1",
+        "SV-6-07.2",
+        "SV-6-07.3",
+        "SV-6-07.4"
+       ],
+       "status": "planerad"
+      }
+     ]
+    },
+    {
+     "id": "SV-6-08",
+     "titel": "Nyheter, reklam och källor",
+     "termin": "vt",
+     "veckor": 4,
+     "laroplan": [
+      "SV.4-6.1.4",
+      "SV.4-6.3.4",
+      "SV.4-6.3.5",
+      "SV.4-6.5.1",
+      "SV.4-6.5.2"
+     ],
+     "forkunskaper": [
+      "SV-5-08"
+     ],
+     "mal": [
+      {
+       "id": "SV-6-08.1",
+       "text": "Jag kan känna igen en nyhetsartikels delar och hitta svar på vem, vad, när, var, hur och varför."
+      },
+      {
+       "id": "SV-6-08.2",
+       "text": "Jag kan skilja på nyhet, åsiktstext och reklam."
+      },
+      {
+       "id": "SV-6-08.3",
+       "text": "Jag kan välja källor till en fråga och resonera om hur användbara och pålitliga de är."
+      },
+      {
+       "id": "SV-6-08.4",
+       "text": "Jag kan förklara hur rubrik, bild och bildtext samspelar och påverkar läsaren."
+      },
+      {
+       "id": "SV-6-08.5",
+       "text": "Jag kan skriva en nyhetsartikel och ange mina källor."
+      }
+     ],
+     "missuppfattningar": [
+      "Allt som ser ut som en nyhet är en nyhet.",
+      "Reklam känns alltid igen på att det står reklam.",
+      "En källa är antingen helt pålitlig eller helt opålitlig.",
+      "En källa som är bra för en fråga är bra för alla frågor.",
+      "Rubriken säger alltid det viktigaste i artikeln."
+     ],
+     "blad": [
+      {
+       "id": "SV-6-08-01",
+       "typ": "las",
+       "titel": "Nyhet: Bäver stoppade cykelvägen",
+       "mal": [
+        "SV-6-08.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-6-08-02",
+       "typ": "teori",
+       "titel": "Nyhetsartikelns delar",
+       "mal": [
+        "SV-6-08.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-6-08-03",
+       "typ": "ovning",
+       "titel": "Vem, vad, när, var, hur och varför?",
+       "mal": [
+        "SV-6-08.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-6-08-04",
+       "typ": "teori",
+       "titel": "Nyhet, åsikt eller reklam?",
+       "mal": [
+        "SV-6-08.2"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-6-08-05",
+       "typ": "ovning",
+       "titel": "Sortera texterna",
+       "mal": [
+        "SV-6-08.2"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-6-08-06",
+       "typ": "teori",
+       "titel": "Vilken källa passar frågan?",
+       "mal": [
+        "SV-6-08.3"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-6-08-07",
+       "typ": "ovning",
+       "titel": "Välj och motivera källa",
+       "mal": [
+        "SV-6-08.3"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-6-08-08",
+       "typ": "teori",
+       "titel": "Rubrik, bild och bildtext",
+       "mal": [
+        "SV-6-08.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-6-08-09",
+       "typ": "ovning",
+       "titel": "Samma bild, tre bildtexter",
+       "mal": [
+        "SV-6-08.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-6-08-10",
+       "typ": "skriv",
+       "titel": "Planera din nyhetsartikel",
+       "mal": [
+        "SV-6-08.5"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-6-08-11",
+       "typ": "skriv",
+       "titel": "Skriv din nyhetsartikel",
+       "mal": [
+        "SV-6-08.1",
+        "SV-6-08.5"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-6-08-12",
+       "typ": "sammanfattning",
+       "titel": "Nyheter, reklam och källor på en sida",
+       "mal": [
+        "SV-6-08.1",
+        "SV-6-08.2",
+        "SV-6-08.3",
+        "SV-6-08.4",
+        "SV-6-08.5"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-6-08-13",
+       "typ": "diagnos",
+       "titel": "Diagnos: Nyheter, reklam och källor",
+       "mal": [
+        "SV-6-08.1",
+        "SV-6-08.2",
+        "SV-6-08.3",
+        "SV-6-08.4",
+        "SV-6-08.5"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-6-08-14",
+       "typ": "repetition",
+       "titel": "Repetition: Artikelns delar och källans värde",
+       "mal": [
+        "SV-6-08.1",
+        "SV-6-08.2",
+        "SV-6-08.3",
+        "SV-6-08.4",
+        "SV-6-08.5"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-6-08-15",
+       "typ": "utmaning",
+       "titel": "Utmaning: Redaktionen",
+       "mal": [
+        "SV-6-08.1",
+        "SV-6-08.2",
+        "SV-6-08.3",
+        "SV-6-08.4",
+        "SV-6-08.5"
+       ],
+       "status": "planerad"
+      }
+     ]
+    },
+    {
+     "id": "SV-6-09",
+     "titel": "Drama, film och ljud",
+     "termin": "vt",
+     "veckor": 3,
+     "laroplan": [
+      "SV.4-6.1.4",
+      "SV.4-6.2.2",
+      "SV.4-6.3.1",
+      "SV.4-6.3.5"
+     ],
+     "mal": [
+      {
+       "id": "SV-6-09.1",
+       "text": "Jag kan läsa ett manus med roller, repliker och scenanvisningar."
+      },
+      {
+       "id": "SV-6-09.2",
+       "text": "Jag kan skriva om en berättelse till en scen."
+      },
+      {
+       "id": "SV-6-09.3",
+       "text": "Jag kan förklara hur ord, bild och ljud samspelar i film och ljudberättelser."
+      },
+      {
+       "id": "SV-6-09.4",
+       "text": "Jag kan framföra en roll med röst och kroppsspråk."
+      }
+     ],
+     "missuppfattningar": [
+      "Ett manus är en berättelse med talstreck.",
+      "I ett manus skriver man vad personerna tänker.",
+      "Musik och ljud i en film är bara bakgrund.",
+      "Att spela teater är att lära sig repliker utantill."
+     ],
+     "blad": [
+      {
+       "id": "SV-6-09-01",
+       "typ": "las",
+       "titel": "Hissen: en pjäs i en akt",
+       "mal": [
+        "SV-6-09.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-6-09-02",
+       "typ": "teori",
+       "titel": "Så läser du ett manus",
+       "mal": [
+        "SV-6-09.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-6-09-03",
+       "typ": "ovning",
+       "titel": "Replik eller scenanvisning?",
+       "mal": [
+        "SV-6-09.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-6-09-04",
+       "typ": "teori",
+       "titel": "Från berättelse till scen",
+       "mal": [
+        "SV-6-09.2"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-6-09-05",
+       "typ": "skriv",
+       "titel": "Skriv en scen",
+       "mal": [
+        "SV-6-09.2"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-6-09-06",
+       "typ": "teori",
+       "titel": "Ord, bild och ljud berättar tillsammans",
+       "mal": [
+        "SV-6-09.3"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-6-09-07",
+       "typ": "ovning",
+       "titel": "Rita ett bildmanus",
+       "mal": [
+        "SV-6-09.3"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-6-09-08",
+       "typ": "projekt",
+       "titel": "Radioteatern",
+       "mal": [
+        "SV-6-09.3",
+        "SV-6-09.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-6-09-09",
+       "typ": "sammanfattning",
+       "titel": "Drama, film och ljud på en sida",
+       "mal": [
+        "SV-6-09.1",
+        "SV-6-09.2",
+        "SV-6-09.3",
+        "SV-6-09.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-6-09-10",
+       "typ": "diagnos",
+       "titel": "Diagnos: Drama, film och ljud",
+       "mal": [
+        "SV-6-09.1",
+        "SV-6-09.2",
+        "SV-6-09.3",
+        "SV-6-09.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-6-09-11",
+       "typ": "repetition",
+       "titel": "Repetition: Manusets delar",
+       "mal": [
+        "SV-6-09.1",
+        "SV-6-09.2",
+        "SV-6-09.3",
+        "SV-6-09.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-6-09-12",
+       "typ": "utmaning",
+       "titel": "Utmaning: Samma scen i tre genrer",
+       "mal": [
+        "SV-6-09.1",
+        "SV-6-09.2",
+        "SV-6-09.3",
+        "SV-6-09.4"
+       ],
+       "status": "planerad"
+      }
+     ]
+    },
+    {
+     "id": "SV-6-10",
+     "titel": "Språkverkstaden: redo för sjuan",
+     "termin": "vt",
+     "veckor": 3,
+     "laroplan": [
+      "SV.4-6.1.5",
+      "SV.4-6.1.6",
+      "SV.4-6.1.7",
+      "SV.4-6.1.8"
+     ],
+     "forkunskaper": [
+      "SV-4-02",
+      "SV-5-06",
+      "SV-6-02"
+     ],
+     "mal": [
+      {
+       "id": "SV-6-10.1",
+       "text": "Jag kan välja rätt mellan de och dem, var och vart, sin och hans eller hennes."
+      },
+      {
+       "id": "SV-6-10.2",
+       "text": "Jag kan använda kolon, tankstreck, parentes och citattecken."
+      },
+      {
+       "id": "SV-6-10.3",
+       "text": "Jag kan bearbeta en text med checklista, ordbok och digitala verktyg."
+      },
+      {
+       "id": "SV-6-10.4",
+       "text": "Jag kan skriva en längre text läsligt för hand och snyggt uppställd på dator."
+      }
+     ],
+     "missuppfattningar": [
+      "Dem låter finare och är därför oftast rätt.",
+      "Var och vart betyder samma sak.",
+      "Stavningskontrollen gör bearbetningen åt mig.",
+      "Skiljetecken utöver punkt och komma är bara dekoration."
+     ],
+     "blad": [
+      {
+       "id": "SV-6-10-01",
+       "typ": "teori",
+       "titel": "De eller dem?",
+       "mal": [
+        "SV-6-10.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-6-10-02",
+       "typ": "ovning",
+       "titel": "Testa med vi och oss",
+       "mal": [
+        "SV-6-10.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-6-10-03",
+       "typ": "teori",
+       "titel": "Var eller vart, sin eller hans?",
+       "mal": [
+        "SV-6-10.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-6-10-04",
+       "typ": "ovning",
+       "titel": "Välj rätt småord",
+       "mal": [
+        "SV-6-10.1"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-6-10-05",
+       "typ": "teori",
+       "titel": "Kolon, tankstreck, parentes och citattecken",
+       "mal": [
+        "SV-6-10.2"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-6-10-06",
+       "typ": "ovning",
+       "titel": "Sätt ut tecknen",
+       "mal": [
+        "SV-6-10.2"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-6-10-07",
+       "typ": "teori",
+       "titel": "Bearbeta som ett proffs",
+       "mal": [
+        "SV-6-10.3"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-6-10-08",
+       "typ": "ovning",
+       "titel": "Korrekturläsaren",
+       "mal": [
+        "SV-6-10.3"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-6-10-09",
+       "typ": "skriv",
+       "titel": "Slutuppgiften: från utkast till färdig text",
+       "mal": [
+        "SV-6-10.3",
+        "SV-6-10.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-6-10-10",
+       "typ": "sammanfattning",
+       "titel": "Språkverkstaden på en sida",
+       "mal": [
+        "SV-6-10.1",
+        "SV-6-10.2",
+        "SV-6-10.3",
+        "SV-6-10.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-6-10-11",
+       "typ": "diagnos",
+       "titel": "Diagnos: Språkverkstaden",
+       "mal": [
+        "SV-6-10.1",
+        "SV-6-10.2",
+        "SV-6-10.3",
+        "SV-6-10.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-6-10-12",
+       "typ": "repetition",
+       "titel": "Repetition: Småord och skiljetecken",
+       "mal": [
+        "SV-6-10.1",
+        "SV-6-10.2",
+        "SV-6-10.3",
+        "SV-6-10.4"
+       ],
+       "status": "planerad"
+      },
+      {
+       "id": "SV-6-10-13",
+       "typ": "utmaning",
+       "titel": "Utmaning: Tjugo fel i en text",
+       "mal": [
+        "SV-6-10.1",
+        "SV-6-10.2",
+        "SV-6-10.3",
+        "SV-6-10.4"
+       ],
+       "status": "planerad"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
