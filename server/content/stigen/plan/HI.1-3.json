@@ -204,19 +204,19 @@
       "På stenåldern var allt gjort av sten."
      ],
      "blad": [
-      { "id": "HI-3-01-01", "typ": "teori", "titel": "Isen smälter – människorna kommer", "mal": ["HI-3-01.1"], "status": "planerad" },
-      { "id": "HI-3-01-02", "typ": "ovning", "titel": "Efter renarna", "mal": ["HI-3-01.1"], "status": "planerad" },
-      { "id": "HI-3-01-03", "typ": "teori", "titel": "Jägarnas boplats", "mal": ["HI-3-01.2"], "status": "planerad" },
-      { "id": "HI-3-01-04", "typ": "teori", "titel": "Flinta, ben och skinn", "mal": ["HI-3-01.2"], "status": "planerad" },
-      { "id": "HI-3-01-05", "typ": "ovning", "titel": "Vad användes det till?", "mal": ["HI-3-01.2"], "status": "planerad" },
-      { "id": "HI-3-01-06", "typ": "teori", "titel": "Bönder på stenåldern", "mal": ["HI-3-01.3"], "status": "planerad" },
-      { "id": "HI-3-01-07", "typ": "ovning", "titel": "Jägare eller bonde?", "mal": ["HI-3-01.3"], "status": "planerad" },
-      { "id": "HI-3-01-08", "typ": "las", "titel": "Arkeologen berättar", "mal": ["HI-3-01.4"], "status": "planerad" },
-      { "id": "HI-3-01-09", "typ": "ovning", "titel": "Fyndet i sanden", "mal": ["HI-3-01.4"], "status": "planerad" },
-      { "id": "HI-3-01-10", "typ": "sammanfattning", "titel": "Sammanfattning: Stenåldern", "mal": ["HI-3-01.1", "HI-3-01.2", "HI-3-01.3", "HI-3-01.4"], "status": "planerad" },
-      { "id": "HI-3-01-11", "typ": "diagnos", "titel": "Diagnos: Stenåldern", "mal": ["HI-3-01.1", "HI-3-01.2", "HI-3-01.3", "HI-3-01.4"], "status": "planerad" },
-      { "id": "HI-3-01-12", "typ": "repetition", "titel": "En gång till: stenåldern", "mal": ["HI-3-01.1", "HI-3-01.2", "HI-3-01.3", "HI-3-01.4"], "status": "planerad" },
-      { "id": "HI-3-01-13", "typ": "utmaning", "titel": "Utmaning: Packa för stenåldern", "mal": ["HI-3-01.1", "HI-3-01.2", "HI-3-01.3", "HI-3-01.4"], "status": "planerad" }
+      { "id": "HI-3-01-01", "typ": "teori", "titel": "Isen smälter – människorna kommer", "mal": ["HI-3-01.1"], "status": "utkast" },
+      { "id": "HI-3-01-02", "typ": "ovning", "titel": "Efter renarna", "mal": ["HI-3-01.1"], "status": "utkast" },
+      { "id": "HI-3-01-03", "typ": "teori", "titel": "Jägarnas boplats", "mal": ["HI-3-01.2"], "status": "utkast" },
+      { "id": "HI-3-01-04", "typ": "teori", "titel": "Flinta, ben och skinn", "mal": ["HI-3-01.2"], "status": "utkast" },
+      { "id": "HI-3-01-05", "typ": "ovning", "titel": "Vad användes det till?", "mal": ["HI-3-01.2"], "status": "utkast" },
+      { "id": "HI-3-01-06", "typ": "teori", "titel": "Bönder på stenåldern", "mal": ["HI-3-01.3"], "status": "utkast" },
+      { "id": "HI-3-01-07", "typ": "ovning", "titel": "Jägare eller bonde?", "mal": ["HI-3-01.3"], "status": "utkast" },
+      { "id": "HI-3-01-08", "typ": "las", "titel": "Arkeologen berättar", "mal": ["HI-3-01.4"], "status": "utkast" },
+      { "id": "HI-3-01-09", "typ": "ovning", "titel": "Fyndet i sanden", "mal": ["HI-3-01.4"], "status": "utkast" },
+      { "id": "HI-3-01-10", "typ": "sammanfattning", "titel": "Sammanfattning: Stenåldern", "mal": ["HI-3-01.1", "HI-3-01.2", "HI-3-01.3", "HI-3-01.4"], "status": "utkast" },
+      { "id": "HI-3-01-11", "typ": "diagnos", "titel": "Diagnos: Stenåldern", "mal": ["HI-3-01.1", "HI-3-01.2", "HI-3-01.3", "HI-3-01.4"], "status": "utkast" },
+      { "id": "HI-3-01-12", "typ": "repetition", "titel": "En gång till: stenåldern", "mal": ["HI-3-01.1", "HI-3-01.2", "HI-3-01.3", "HI-3-01.4"], "status": "utkast" },
+      { "id": "HI-3-01-13", "typ": "utmaning", "titel": "Utmaning: Packa för stenåldern", "mal": ["HI-3-01.1", "HI-3-01.2", "HI-3-01.3", "HI-3-01.4"], "status": "utkast" }
      ]
     },
     {
