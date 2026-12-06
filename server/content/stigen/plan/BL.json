@@ -188,17 +188,17 @@
           ],
           "missuppfattningar": ["Lerdelar sitter ihop av sig själva – de behöver inte rispas och fuktas."],
           "blad": [
-            { "id": "BL-2-03-01", "typ": "teori", "titel": "Platt bild eller form i rummet?", "mal": ["BL-2-03.3"], "status": "planerad" },
-            { "id": "BL-2-03-02", "typ": "ovning", "titel": "Platt eller rund om?", "mal": ["BL-2-03.3"], "status": "planerad" },
-            { "id": "BL-2-03-03", "typ": "teori", "titel": "Så formar du lera", "mal": ["BL-2-03.1"], "status": "planerad" },
-            { "id": "BL-2-03-04", "typ": "ovning", "titel": "Rätt ordning med leran", "mal": ["BL-2-03.1"], "status": "planerad" },
-            { "id": "BL-2-03-05", "typ": "teori", "titel": "Bygg så att det står", "mal": ["BL-2-03.2"], "status": "planerad" },
-            { "id": "BL-2-03-06", "typ": "laboration", "titel": "Tornet av papper", "mal": ["BL-2-03.2"], "status": "planerad" },
-            { "id": "BL-2-03-07", "typ": "projekt", "titel": "Mitt djur i lera", "mal": ["BL-2-03.1","BL-2-03.3"], "status": "planerad" },
-            { "id": "BL-2-03-08", "typ": "sammanfattning", "titel": "Sammanfattning: Lera och bygge – bilder man kan gå runt", "mal": ["BL-2-03.1","BL-2-03.2","BL-2-03.3"], "status": "planerad" },
-            { "id": "BL-2-03-09", "typ": "diagnos", "titel": "Diagnos: Lera och bygge – bilder man kan gå runt", "mal": ["BL-2-03.1","BL-2-03.2","BL-2-03.3"], "status": "planerad" },
-            { "id": "BL-2-03-10", "typ": "repetition", "titel": "En gång till: Lera och bygge – bilder man kan gå runt", "mal": ["BL-2-03.1","BL-2-03.2","BL-2-03.3"], "status": "planerad" },
-            { "id": "BL-2-03-11", "typ": "utmaning", "titel": "Utmaning: Lera och bygge – bilder man kan gå runt", "mal": ["BL-2-03.1","BL-2-03.2","BL-2-03.3"], "status": "planerad" }
+            { "id": "BL-2-03-01", "typ": "teori", "titel": "Platt bild eller form i rummet?", "mal": ["BL-2-03.3"], "status": "utkast" },
+            { "id": "BL-2-03-02", "typ": "ovning", "titel": "Platt eller rund om?", "mal": ["BL-2-03.3"], "status": "utkast" },
+            { "id": "BL-2-03-03", "typ": "teori", "titel": "Så formar du lera", "mal": ["BL-2-03.1"], "status": "utkast" },
+            { "id": "BL-2-03-04", "typ": "ovning", "titel": "Rätt ordning med leran", "mal": ["BL-2-03.1"], "status": "utkast" },
+            { "id": "BL-2-03-05", "typ": "teori", "titel": "Bygg så att det står", "mal": ["BL-2-03.2"], "status": "utkast" },
+            { "id": "BL-2-03-06", "typ": "laboration", "titel": "Tornet av papper", "mal": ["BL-2-03.2"], "status": "utkast" },
+            { "id": "BL-2-03-07", "typ": "projekt", "titel": "Mitt djur i lera", "mal": ["BL-2-03.1","BL-2-03.3"], "status": "utkast" },
+            { "id": "BL-2-03-08", "typ": "sammanfattning", "titel": "Sammanfattning: Lera och bygge – bilder man kan gå runt", "mal": ["BL-2-03.1","BL-2-03.2","BL-2-03.3"], "status": "utkast" },
+            { "id": "BL-2-03-09", "typ": "diagnos", "titel": "Diagnos: Lera och bygge – bilder man kan gå runt", "mal": ["BL-2-03.1","BL-2-03.2","BL-2-03.3"], "status": "utkast" },
+            { "id": "BL-2-03-10", "typ": "repetition", "titel": "En gång till: Lera och bygge – bilder man kan gå runt", "mal": ["BL-2-03.1","BL-2-03.2","BL-2-03.3"], "status": "utkast" },
+            { "id": "BL-2-03-11", "typ": "utmaning", "titel": "Utmaning: Lera och bygge – bilder man kan gå runt", "mal": ["BL-2-03.1","BL-2-03.2","BL-2-03.3"], "status": "utkast" }
           ] }
       ] },
     { "ak": "3",
