@@ -149,17 +149,17 @@
             "Batterier kan slängas i vanliga soppåsen."
           ],
           "blad": [
-            { "id": "KE-2-03-01", "typ": "teori", "titel": "Skräp eller material?", "mal": ["KE-2-03.1"], "status": "planerad" },
-            { "id": "KE-2-03-02", "typ": "ovning", "titel": "Sortera förpackningarna", "mal": ["KE-2-03.1"], "status": "planerad" },
-            { "id": "KE-2-03-03", "typ": "teori", "titel": "Återvinning – gammalt blir nytt", "mal": ["KE-2-03.2"], "status": "planerad" },
-            { "id": "KE-2-03-04", "typ": "ovning", "titel": "Vad blir det sen?", "mal": ["KE-2-03.2"], "status": "planerad" },
-            { "id": "KE-2-03-05", "typ": "laboration", "titel": "Gör eget papper", "mal": ["KE-2-03.2"], "status": "planerad" },
-            { "id": "KE-2-03-06", "typ": "teori", "titel": "Pant och farligt avfall", "mal": ["KE-2-03.3"], "status": "planerad" },
-            { "id": "KE-2-03-07", "typ": "ovning", "titel": "Var slänger jag det?", "mal": ["KE-2-03.3"], "status": "planerad" },
-            { "id": "KE-2-03-08", "typ": "sammanfattning", "titel": "Sammanfattning: sortera och återvinna", "mal": ["KE-2-03.1","KE-2-03.2","KE-2-03.3"], "status": "planerad" },
-            { "id": "KE-2-03-09", "typ": "diagnos", "titel": "Diagnos: sortera och återvinna", "mal": ["KE-2-03.1","KE-2-03.2","KE-2-03.3"], "status": "planerad" },
-            { "id": "KE-2-03-10", "typ": "repetition", "titel": "En gång till: sortera rätt", "mal": ["KE-2-03.1","KE-2-03.2","KE-2-03.3"], "status": "planerad" },
-            { "id": "KE-2-03-11", "typ": "utmaning", "titel": "Utmaning: klassens sopspaning", "mal": ["KE-2-03.1","KE-2-03.2","KE-2-03.3"], "status": "planerad" }
+            { "id": "KE-2-03-01", "typ": "teori", "titel": "Skräp eller material?", "mal": ["KE-2-03.1"], "status": "utkast" },
+            { "id": "KE-2-03-02", "typ": "ovning", "titel": "Sortera förpackningarna", "mal": ["KE-2-03.1"], "status": "utkast" },
+            { "id": "KE-2-03-03", "typ": "teori", "titel": "Återvinning – gammalt blir nytt", "mal": ["KE-2-03.2"], "status": "utkast" },
+            { "id": "KE-2-03-04", "typ": "ovning", "titel": "Vad blir det sen?", "mal": ["KE-2-03.2"], "status": "utkast" },
+            { "id": "KE-2-03-05", "typ": "laboration", "titel": "Gör eget papper", "mal": ["KE-2-03.2"], "status": "utkast" },
+            { "id": "KE-2-03-06", "typ": "teori", "titel": "Pant och farligt avfall", "mal": ["KE-2-03.3"], "status": "utkast" },
+            { "id": "KE-2-03-07", "typ": "ovning", "titel": "Var slänger jag det?", "mal": ["KE-2-03.3"], "status": "utkast" },
+            { "id": "KE-2-03-08", "typ": "sammanfattning", "titel": "Sammanfattning: sortera och återvinna", "mal": ["KE-2-03.1","KE-2-03.2","KE-2-03.3"], "status": "utkast" },
+            { "id": "KE-2-03-09", "typ": "diagnos", "titel": "Diagnos: sortera och återvinna", "mal": ["KE-2-03.1","KE-2-03.2","KE-2-03.3"], "status": "utkast" },
+            { "id": "KE-2-03-10", "typ": "repetition", "titel": "En gång till: sortera rätt", "mal": ["KE-2-03.1","KE-2-03.2","KE-2-03.3"], "status": "utkast" },
+            { "id": "KE-2-03-11", "typ": "utmaning", "titel": "Utmaning: klassens sopspaning", "mal": ["KE-2-03.1","KE-2-03.2","KE-2-03.3"], "status": "utkast" }
           ] }
       ] },
     { "ak": "3",
