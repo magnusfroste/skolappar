@@ -292,17 +292,17 @@
             "Datorn förstår vad jag menar, också när instruktionen är otydlig."
           ],
           "blad": [
-            {"id":"MA-7-10-01","typ":"teori","titel":"Mönster som växer","mal":["MA-7-10.1"],"status":"planerad"},
-            {"id":"MA-7-10-02","typ":"ovning","titel":"Talföljder och figurer","mal":["MA-7-10.1"],"status":"planerad"},
-            {"id":"MA-7-10-03","typ":"teori","titel":"Formeln för figur n","mal":["MA-7-10.2"],"status":"planerad"},
-            {"id":"MA-7-10-04","typ":"ovning","titel":"Hitta formeln","mal":["MA-7-10.2"],"status":"planerad"},
-            {"id":"MA-7-10-05","typ":"teori","titel":"Algoritmer: recept som en dator kan följa","mal":["MA-7-10.3"],"status":"planerad"},
-            {"id":"MA-7-10-06","typ":"ovning","titel":"Var datorn: följ programmet","mal":["MA-7-10.3"],"status":"planerad"},
-            {"id":"MA-7-10-07","typ":"laboration","titel":"Programmera en kompis","mal":["MA-7-10.3"],"status":"planerad"},
-            {"id":"MA-7-10-08","typ":"sammanfattning","titel":"Sammanfattning: mönster och algoritmer","mal":["MA-7-10.1","MA-7-10.2","MA-7-10.3"],"status":"planerad"},
-            {"id":"MA-7-10-09","typ":"diagnos","titel":"Diagnos: mönster och algoritmer","mal":["MA-7-10.1","MA-7-10.2","MA-7-10.3"],"status":"planerad"},
-            {"id":"MA-7-10-10","typ":"repetition","titel":"Repetition: mönster och algoritmer","mal":["MA-7-10.1","MA-7-10.2","MA-7-10.3"],"status":"planerad"},
-            {"id":"MA-7-10-11","typ":"utmaning","titel":"Utmaning: mönster och algoritmer","mal":["MA-7-10.1","MA-7-10.2","MA-7-10.3"],"status":"planerad"}
+            {"id":"MA-7-10-01","typ":"teori","titel":"Mönster som växer","mal":["MA-7-10.1"],"status":"utkast"},
+            {"id":"MA-7-10-02","typ":"ovning","titel":"Talföljder och figurer","mal":["MA-7-10.1"],"status":"utkast"},
+            {"id":"MA-7-10-03","typ":"teori","titel":"Formeln för figur n","mal":["MA-7-10.2"],"status":"utkast"},
+            {"id":"MA-7-10-04","typ":"ovning","titel":"Hitta formeln","mal":["MA-7-10.2"],"status":"utkast"},
+            {"id":"MA-7-10-05","typ":"teori","titel":"Algoritmer: recept som en dator kan följa","mal":["MA-7-10.3"],"status":"utkast"},
+            {"id":"MA-7-10-06","typ":"ovning","titel":"Var datorn: följ programmet","mal":["MA-7-10.3"],"status":"utkast"},
+            {"id":"MA-7-10-07","typ":"laboration","titel":"Programmera en kompis","mal":["MA-7-10.3"],"status":"utkast"},
+            {"id":"MA-7-10-08","typ":"sammanfattning","titel":"Sammanfattning: mönster och algoritmer","mal":["MA-7-10.1","MA-7-10.2","MA-7-10.3"],"status":"utkast"},
+            {"id":"MA-7-10-09","typ":"diagnos","titel":"Diagnos: mönster och algoritmer","mal":["MA-7-10.1","MA-7-10.2","MA-7-10.3"],"status":"utkast"},
+            {"id":"MA-7-10-10","typ":"repetition","titel":"Repetition: mönster och algoritmer","mal":["MA-7-10.1","MA-7-10.2","MA-7-10.3"],"status":"utkast"},
+            {"id":"MA-7-10-11","typ":"utmaning","titel":"Utmaning: mönster och algoritmer","mal":["MA-7-10.1","MA-7-10.2","MA-7-10.3"],"status":"utkast"}
           ] },
         { "id": "MA-7-11", "titel": "Problemlösarens verktygslåda", "termin": "vt", "veckor": 2,
           "laroplan": ["MA.7-9.6.1","MA.7-9.6.2","MA.7-9.1.6"], "forkunskaper": ["MA-7-04","MA-7-09"],
