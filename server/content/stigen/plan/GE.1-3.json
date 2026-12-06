@@ -351,17 +351,17 @@
       "Soporna försvinner när sopbilen har hämtat dem."
      ],
      "blad": [
-      { "id": "GE-3-03-01", "typ": "teori", "titel": "Matens resa", "mal": ["GE-3-03.1"], "status": "planerad" },
-      { "id": "GE-3-03-02", "typ": "ovning", "titel": "Från jord till bord", "mal": ["GE-3-03.1"], "status": "planerad" },
-      { "id": "GE-3-03-03", "typ": "teori", "titel": "Gå, cykla, åka buss eller bil?", "mal": ["GE-3-03.2"], "status": "planerad" },
-      { "id": "GE-3-03-04", "typ": "ovning", "titel": "Jämför resorna", "mal": ["GE-3-03.2"], "status": "planerad" },
-      { "id": "GE-3-03-05", "typ": "teori", "titel": "Varifrån kommer elen?", "mal": ["GE-3-03.3"], "status": "planerad" },
-      { "id": "GE-3-03-06", "typ": "laboration", "titel": "Energijakten", "mal": ["GE-3-03.3"], "status": "planerad" },
-      { "id": "GE-3-03-07", "typ": "ovning", "titel": "Spara energi", "mal": ["GE-3-03.3"], "status": "planerad" },
-      { "id": "GE-3-03-08", "typ": "sammanfattning", "titel": "Sammanfattning: Hållbart i vardagen", "mal": ["GE-3-03.1", "GE-3-03.2", "GE-3-03.3"], "status": "planerad" },
-      { "id": "GE-3-03-09", "typ": "diagnos", "titel": "Diagnos: Hållbart i vardagen", "mal": ["GE-3-03.1", "GE-3-03.2", "GE-3-03.3"], "status": "planerad" },
-      { "id": "GE-3-03-10", "typ": "repetition", "titel": "En gång till: hållbart i vardagen", "mal": ["GE-3-03.1", "GE-3-03.2", "GE-3-03.3"], "status": "planerad" },
-      { "id": "GE-3-03-11", "typ": "utmaning", "titel": "Utmaning: Klassens miljöråd", "mal": ["GE-3-03.1", "GE-3-03.2", "GE-3-03.3"], "status": "planerad" }
+      { "id": "GE-3-03-01", "typ": "teori", "titel": "Matens resa", "mal": ["GE-3-03.1"], "status": "utkast" },
+      { "id": "GE-3-03-02", "typ": "ovning", "titel": "Från jord till bord", "mal": ["GE-3-03.1"], "status": "utkast" },
+      { "id": "GE-3-03-03", "typ": "teori", "titel": "Gå, cykla, åka buss eller bil?", "mal": ["GE-3-03.2"], "status": "utkast" },
+      { "id": "GE-3-03-04", "typ": "ovning", "titel": "Jämför resorna", "mal": ["GE-3-03.2"], "status": "utkast" },
+      { "id": "GE-3-03-05", "typ": "teori", "titel": "Varifrån kommer elen?", "mal": ["GE-3-03.3"], "status": "utkast" },
+      { "id": "GE-3-03-06", "typ": "laboration", "titel": "Energijakten", "mal": ["GE-3-03.3"], "status": "utkast" },
+      { "id": "GE-3-03-07", "typ": "ovning", "titel": "Spara energi", "mal": ["GE-3-03.3"], "status": "utkast" },
+      { "id": "GE-3-03-08", "typ": "sammanfattning", "titel": "Sammanfattning: Hållbart i vardagen", "mal": ["GE-3-03.1", "GE-3-03.2", "GE-3-03.3"], "status": "utkast" },
+      { "id": "GE-3-03-09", "typ": "diagnos", "titel": "Diagnos: Hållbart i vardagen", "mal": ["GE-3-03.1", "GE-3-03.2", "GE-3-03.3"], "status": "utkast" },
+      { "id": "GE-3-03-10", "typ": "repetition", "titel": "En gång till: hållbart i vardagen", "mal": ["GE-3-03.1", "GE-3-03.2", "GE-3-03.3"], "status": "utkast" },
+      { "id": "GE-3-03-11", "typ": "utmaning", "titel": "Utmaning: Klassens miljöråd", "mal": ["GE-3-03.1", "GE-3-03.2", "GE-3-03.3"], "status": "utkast" }
      ]
     }
    ]
