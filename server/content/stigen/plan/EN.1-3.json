@@ -1,0 +1,508 @@
+{
+  "amne": "EN", "namn": "Engelska", "laroplan": "LGR22",
+  "ide": "Engelskan byggs som en spiral i tre varv. Åk 1–3: ord och fraser i teman, med bild, ramsa, lek och mycket tal – nästan ingen text. Åk 4–6: egna korta texter (dialoger, berättelser, faktatexter, brev), ordförråd i teman, grammatik i användning, skrivande med mall och checklista, samtal i par och den engelsktalande världen. Åk 7–9: längre texter i flera genrer, lässtrategier, språklig säkerhet, formellt och informellt skrivande, diskussion och strategier samt kultur och samhälle där engelska används. Varje enhet går samma väg: möta språket (läsa, lyssna genom högläsning) – förstå hur det fungerar – öva – använda det själv i tal och skrift.",
+  "arskurser": [
+    { "ak": "1",
+      "oversikt": "Första mötet med engelskan: hälsa, säga sitt namn, färger, talen 1–10, djur och familj. Allt lärs genom bild, ramsa, lek och härmning – eleven talar mer än den läser, och skriver bara enstaka ord.",
+      "milstolpar": [
+        "Efter åk 1 kan eleven hälsa, säga sitt namn och sin ålder och fråga en kompis samma sak.",
+        "Efter åk 1 kan eleven säga och känna igen omkring 50 ord: färger, talen 1–10, djur och familj.",
+        "Efter åk 1 kan eleven följa en kort muntlig eller skriven instruktion med bildstöd, till exempel \"Colour the cat black\".",
+        "Efter åk 1 kan eleven säga fyra ramsor utantill tillsammans med klassen."
+      ],
+      "enheter": [
+        { "id": "EN-1-01", "titel": "Hello! – hälsa och säga vad du heter", "termin": "ht", "veckor": 6,
+          "laroplan": ["EN.1-3.1.1","EN.1-3.2.2","EN.1-3.2.4","EN.1-3.3.2","EN.1-3.3.3"],
+          "forkunskaper": [],
+          "mal": [
+            {"id":"EN-1-01.1","text":"Jag kan hälsa och säga hej då på engelska."},
+            {"id":"EN-1-01.2","text":"Jag kan säga vad jag heter och fråga vad en kompis heter."},
+            {"id":"EN-1-01.3","text":"Jag kan säga yes, no, please och thank you."}
+          ],
+          "missuppfattningar": [
+            "Engelska ord uttalas som de stavas på svenska (\"hi\" blir \"hi\" i stället för \"haj\").",
+            "Man kan byta ord för ord från svenskan: \"I heter Ali\".",
+            "\"Please\" och \"thank you\" betyder samma sak."
+          ],
+          "blad": [
+            { "id": "EN-1-01-01", "typ": "teori", "titel": "Hello och goodbye", "mal": ["EN-1-01.1"], "status": "planerad" },
+            { "id": "EN-1-01-02", "typ": "ovning", "titel": "Vem säger vad?", "mal": ["EN-1-01.1"], "status": "planerad" },
+            { "id": "EN-1-01-03", "typ": "teori", "titel": "What's your name?", "mal": ["EN-1-01.2"], "status": "planerad" },
+            { "id": "EN-1-01-04", "typ": "ovning", "titel": "My name is …", "mal": ["EN-1-01.2"], "status": "planerad" },
+            { "id": "EN-1-01-05", "typ": "las", "titel": "Ramsa: Hello, hello, what's your name?", "mal": ["EN-1-01.1","EN-1-01.2"], "status": "planerad" },
+            { "id": "EN-1-01-06", "typ": "teori", "titel": "Yes, no, please och thank you", "mal": ["EN-1-01.3"], "status": "planerad" },
+            { "id": "EN-1-01-07", "typ": "ovning", "titel": "Tala: hälsa på fem kompisar", "mal": ["EN-1-01.1","EN-1-01.2","EN-1-01.3"], "status": "planerad" },
+            { "id": "EN-1-01-08", "typ": "sammanfattning", "titel": "Sammanfattning: Hello!", "mal": ["EN-1-01.1","EN-1-01.2","EN-1-01.3"], "status": "planerad" },
+            { "id": "EN-1-01-09", "typ": "diagnos", "titel": "Diagnos: Hello!", "mal": ["EN-1-01.1","EN-1-01.2","EN-1-01.3"], "status": "planerad" },
+            { "id": "EN-1-01-10", "typ": "repetition", "titel": "En gång till: hello och goodbye", "mal": ["EN-1-01.1","EN-1-01.2","EN-1-01.3"], "status": "planerad" },
+            { "id": "EN-1-01-11", "typ": "utmaning", "titel": "Utmaning: handdockan som bara kan engelska", "mal": ["EN-1-01.1","EN-1-01.2","EN-1-01.3"], "status": "planerad" }
+          ] },
+        { "id": "EN-1-02", "titel": "Colours – färger", "termin": "ht", "veckor": 6,
+          "laroplan": ["EN.1-3.1.1","EN.1-3.2.1","EN.1-3.2.4","EN.1-3.3.1","EN.1-3.3.3"],
+          "forkunskaper": ["EN-1-01"],
+          "mal": [
+            {"id":"EN-1-02.1","text":"Jag kan säga tio färger på engelska."},
+            {"id":"EN-1-02.2","text":"Jag kan följa en instruktion som \"Colour the ball red\"."},
+            {"id":"EN-1-02.3","text":"Jag kan säga vilken färg något har: \"It is blue.\""}
+          ],
+          "missuppfattningar": [
+            "Färgordet stavas som det låter på svenska (\"blu\", \"gren\", \"jello\").",
+            "\"Colour\" är bara ett ord för färg – inte en uppmaning att färglägga.",
+            "\"It is\" kan hoppas över: \"Ball red.\""
+          ],
+          "blad": [
+            { "id": "EN-1-02-01", "typ": "teori", "titel": "Red, blue, yellow, green", "mal": ["EN-1-02.1"], "status": "planerad" },
+            { "id": "EN-1-02-02", "typ": "ovning", "titel": "Måla och säg: fyra färger", "mal": ["EN-1-02.1"], "status": "planerad" },
+            { "id": "EN-1-02-03", "typ": "teori", "titel": "Sex färger till – och \"Colour the …\"", "mal": ["EN-1-02.1","EN-1-02.2"], "status": "planerad" },
+            { "id": "EN-1-02-04", "typ": "ovning", "titel": "Colour the picture – läs och måla", "mal": ["EN-1-02.2"], "status": "planerad" },
+            { "id": "EN-1-02-05", "typ": "las", "titel": "Ramsa: Red and yellow", "mal": ["EN-1-02.1"], "status": "planerad" },
+            { "id": "EN-1-02-06", "typ": "teori", "titel": "What colour is it?", "mal": ["EN-1-02.3"], "status": "planerad" },
+            { "id": "EN-1-02-07", "typ": "ovning", "titel": "It is blue – säg och skriv", "mal": ["EN-1-02.3"], "status": "planerad" },
+            { "id": "EN-1-02-08", "typ": "ovning", "titel": "Spel: färgbingo", "mal": ["EN-1-02.1","EN-1-02.2"], "status": "planerad" },
+            { "id": "EN-1-02-09", "typ": "sammanfattning", "titel": "Sammanfattning: Colours", "mal": ["EN-1-02.1","EN-1-02.2","EN-1-02.3"], "status": "planerad" },
+            { "id": "EN-1-02-10", "typ": "diagnos", "titel": "Diagnos: Colours", "mal": ["EN-1-02.1","EN-1-02.2","EN-1-02.3"], "status": "planerad" },
+            { "id": "EN-1-02-11", "typ": "repetition", "titel": "En gång till: färgerna", "mal": ["EN-1-02.1","EN-1-02.2","EN-1-02.3"], "status": "planerad" },
+            { "id": "EN-1-02-12", "typ": "utmaning", "titel": "Utmaning: blanda färger – red and yellow make orange", "mal": ["EN-1-02.1","EN-1-02.2","EN-1-02.3"], "status": "planerad" }
+          ] },
+        { "id": "EN-1-03", "titel": "Numbers 1–10 – räkna på engelska", "termin": "vt", "veckor": 6,
+          "laroplan": ["EN.1-3.1.1","EN.1-3.2.1","EN.1-3.2.4","EN.1-3.3.2","EN.1-3.3.3"],
+          "forkunskaper": ["EN-1-01"],
+          "mal": [
+            {"id":"EN-1-03.1","text":"Jag kan räkna från one till ten."},
+            {"id":"EN-1-03.2","text":"Jag kan läsa talorden one till ten."},
+            {"id":"EN-1-03.3","text":"Jag kan säga hur gammal jag är: \"I am seven.\""}
+          ],
+          "missuppfattningar": [
+            "Talorden stavas som de låter: \"to\" för two, \"for\" för four, \"ejt\" för eight.",
+            "\"Three\" uttalas \"tri\" – läspljudet th finns inte i svenskan.",
+            "Ålder sägs med \"years\" utan \"old\": \"I am seven years.\""
+          ],
+          "blad": [
+            { "id": "EN-1-03-01", "typ": "teori", "titel": "One, two, three, four, five", "mal": ["EN-1-03.1","EN-1-03.2"], "status": "planerad" },
+            { "id": "EN-1-03-02", "typ": "ovning", "titel": "Räkna och ringa in", "mal": ["EN-1-03.1","EN-1-03.2"], "status": "planerad" },
+            { "id": "EN-1-03-03", "typ": "teori", "titel": "Six, seven, eight, nine, ten", "mal": ["EN-1-03.1","EN-1-03.2"], "status": "planerad" },
+            { "id": "EN-1-03-04", "typ": "ovning", "titel": "Para ihop siffra och ord", "mal": ["EN-1-03.2"], "status": "planerad" },
+            { "id": "EN-1-03-05", "typ": "las", "titel": "Ramsa: One, two, look at you", "mal": ["EN-1-03.1"], "status": "planerad" },
+            { "id": "EN-1-03-06", "typ": "teori", "titel": "How old are you?", "mal": ["EN-1-03.3"], "status": "planerad" },
+            { "id": "EN-1-03-07", "typ": "ovning", "titel": "I am seven – fråga och svara", "mal": ["EN-1-03.3"], "status": "planerad" },
+            { "id": "EN-1-03-08", "typ": "ovning", "titel": "Spel: tärningen talar engelska", "mal": ["EN-1-03.1"], "status": "planerad" },
+            { "id": "EN-1-03-09", "typ": "sammanfattning", "titel": "Sammanfattning: Numbers 1–10", "mal": ["EN-1-03.1","EN-1-03.2","EN-1-03.3"], "status": "planerad" },
+            { "id": "EN-1-03-10", "typ": "diagnos", "titel": "Diagnos: Numbers 1–10", "mal": ["EN-1-03.1","EN-1-03.2","EN-1-03.3"], "status": "planerad" },
+            { "id": "EN-1-03-11", "typ": "repetition", "titel": "En gång till: one till ten", "mal": ["EN-1-03.1","EN-1-03.2","EN-1-03.3"], "status": "planerad" },
+            { "id": "EN-1-03-12", "typ": "utmaning", "titel": "Utmaning: den hemliga sifferkoden", "mal": ["EN-1-03.1","EN-1-03.2","EN-1-03.3"], "status": "planerad" }
+          ] },
+        { "id": "EN-1-04", "titel": "Animals – djur hemma och på gården", "termin": "vt", "veckor": 6,
+          "laroplan": ["EN.1-3.1.1","EN.1-3.1.2","EN.1-3.2.1","EN.1-3.2.4","EN.1-3.3.1","EN.1-3.3.3"],
+          "forkunskaper": ["EN-1-02"],
+          "mal": [
+            {"id":"EN-1-04.1","text":"Jag kan säga namnet på tio djur."},
+            {"id":"EN-1-04.2","text":"Jag kan säga vad det är för djur: \"It is a cat.\""},
+            {"id":"EN-1-04.3","text":"Jag kan säga vilka djur jag tycker om: \"I like dogs.\""}
+          ],
+          "missuppfattningar": [
+            "Det lilla ordet \"a\" behövs inte: \"It is cat.\"",
+            "Djur låter likadant på alla språk (en engelsk hund säger \"woof\", en tupp \"cock-a-doodle-doo\").",
+            "\"I like dog\" – ordet får inget -s när man menar alla hundar."
+          ],
+          "blad": [
+            { "id": "EN-1-04-01", "typ": "teori", "titel": "Pets: cat, dog, fish, bird, rabbit", "mal": ["EN-1-04.1"], "status": "planerad" },
+            { "id": "EN-1-04-02", "typ": "ovning", "titel": "Vilket djur är det?", "mal": ["EN-1-04.1","EN-1-04.2"], "status": "planerad" },
+            { "id": "EN-1-04-03", "typ": "teori", "titel": "On the farm – It is a cow", "mal": ["EN-1-04.1","EN-1-04.2"], "status": "planerad" },
+            { "id": "EN-1-04-04", "typ": "ovning", "titel": "It is a cow – titta och skriv", "mal": ["EN-1-04.2"], "status": "planerad" },
+            { "id": "EN-1-04-05", "typ": "las", "titel": "Ramsa: What does the cow say?", "mal": ["EN-1-04.1"], "status": "planerad" },
+            { "id": "EN-1-04-06", "typ": "teori", "titel": "I like …", "mal": ["EN-1-04.3"], "status": "planerad" },
+            { "id": "EN-1-04-07", "typ": "ovning", "titel": "I like cats – rita och säg", "mal": ["EN-1-04.3"], "status": "planerad" },
+            { "id": "EN-1-04-08", "typ": "ovning", "titel": "Spel: djurmemory att klippa ut", "mal": ["EN-1-04.1","EN-1-04.2"], "status": "planerad" },
+            { "id": "EN-1-04-09", "typ": "sammanfattning", "titel": "Sammanfattning: Animals", "mal": ["EN-1-04.1","EN-1-04.2","EN-1-04.3"], "status": "planerad" },
+            { "id": "EN-1-04-10", "typ": "diagnos", "titel": "Diagnos: Animals", "mal": ["EN-1-04.1","EN-1-04.2","EN-1-04.3"], "status": "planerad" },
+            { "id": "EN-1-04-11", "typ": "repetition", "titel": "En gång till: djuren", "mal": ["EN-1-04.1","EN-1-04.2","EN-1-04.3"], "status": "planerad" },
+            { "id": "EN-1-04-12", "typ": "utmaning", "titel": "Utmaning: gåtor – Who am I?", "mal": ["EN-1-04.1","EN-1-04.2","EN-1-04.3"], "status": "planerad" }
+          ] },
+        { "id": "EN-1-05", "titel": "My family – familjen", "termin": "vt", "veckor": 6,
+          "laroplan": ["EN.1-3.1.1","EN.1-3.1.2","EN.1-3.2.1","EN.1-3.2.2","EN.1-3.2.4","EN.1-3.3.1"],
+          "forkunskaper": ["EN-1-01"],
+          "mal": [
+            {"id":"EN-1-05.1","text":"Jag kan säga sju familjeord: mum, dad, sister, brother, grandma, grandpa och baby."},
+            {"id":"EN-1-05.2","text":"Jag kan presentera någon: \"This is my sister.\""},
+            {"id":"EN-1-05.3","text":"Jag kan läsa en mycket kort text om en familj med hjälp av bilder."}
+          ],
+          "missuppfattningar": [
+            "\"My\" ändras efter ordet som i svenskan (min, mitt, mina) – på engelska är det alltid \"my\".",
+            "\"Mum\" och \"mom\" är två olika ord (det är brittisk och amerikansk stavning av samma ord).",
+            "\"This is\" kan bara användas om saker, inte om människor."
+          ],
+          "blad": [
+            { "id": "EN-1-05-01", "typ": "teori", "titel": "The family: mum, dad, sister, brother", "mal": ["EN-1-05.1"], "status": "planerad" },
+            { "id": "EN-1-05-02", "typ": "ovning", "titel": "Vem är vem?", "mal": ["EN-1-05.1"], "status": "planerad" },
+            { "id": "EN-1-05-03", "typ": "teori", "titel": "Grandma, grandpa and the baby", "mal": ["EN-1-05.1"], "status": "planerad" },
+            { "id": "EN-1-05-04", "typ": "teori", "titel": "This is my …", "mal": ["EN-1-05.2"], "status": "planerad" },
+            { "id": "EN-1-05-05", "typ": "ovning", "titel": "Presentera familjen Green", "mal": ["EN-1-05.2"], "status": "planerad" },
+            { "id": "EN-1-05-06", "typ": "las", "titel": "Läs: Sam's family", "mal": ["EN-1-05.3"], "status": "planerad" },
+            { "id": "EN-1-05-07", "typ": "ovning", "titel": "Läs och rita: A family", "mal": ["EN-1-05.3"], "status": "planerad" },
+            { "id": "EN-1-05-08", "typ": "las", "titel": "Ramsa: Family fingers", "mal": ["EN-1-05.1"], "status": "planerad" },
+            { "id": "EN-1-05-09", "typ": "sammanfattning", "titel": "Sammanfattning: My family", "mal": ["EN-1-05.1","EN-1-05.2","EN-1-05.3"], "status": "planerad" },
+            { "id": "EN-1-05-10", "typ": "diagnos", "titel": "Diagnos: My family", "mal": ["EN-1-05.1","EN-1-05.2","EN-1-05.3"], "status": "planerad" },
+            { "id": "EN-1-05-11", "typ": "repetition", "titel": "En gång till: familjeorden", "mal": ["EN-1-05.1","EN-1-05.2","EN-1-05.3"], "status": "planerad" },
+            { "id": "EN-1-05-12", "typ": "utmaning", "titel": "Utmaning: gör en minibok – A family", "mal": ["EN-1-05.1","EN-1-05.2","EN-1-05.3"], "status": "planerad" }
+          ] }
+      ] },
+    { "ak": "2",
+      "oversikt": "Vardagens engelska: hur man mår, klassrumsfraser, talen till 20, kroppen och kläder, mat, saker i klassrummet, veckodagar och väder. Eleven läser och skriver ord och korta meningar med stöd av bild och mönster.",
+      "milstolpar": [
+        "Efter åk 2 kan eleven fråga och svara i korta samtal: How are you? How many? Where is …? Can I have …, please?",
+        "Efter åk 2 kan eleven säga och känna igen omkring 150 ord i välbekanta teman och räkna till 20.",
+        "Efter åk 2 kan eleven läsa korta meningar med bildstöd och skriva egna efter ett mönster: I like …, It is …, I have ….",
+        "Efter åk 2 kan eleven följa klassrumsfraser och enkla instruktioner på engelska."
+      ],
+      "enheter": [
+        { "id": "EN-2-01", "titel": "How are you? – känslor och fraser i klassrummet", "termin": "ht", "veckor": 5,
+          "laroplan": ["EN.1-3.1.1","EN.1-3.1.2","EN.1-3.2.1","EN.1-3.2.2","EN.1-3.2.4","EN.1-3.3.2","EN.1-3.3.3"],
+          "forkunskaper": ["EN-1-01"],
+          "mal": [
+            {"id":"EN-2-01.1","text":"Jag kan fråga \"How are you?\" och svara hur jag mår."},
+            {"id":"EN-2-01.2","text":"Jag kan säga sex känsloord: happy, sad, tired, hungry, angry och scared."},
+            {"id":"EN-2-01.3","text":"Jag kan förstå och följa klassrumsfraser som \"Sit down\" och \"Open your book\"."}
+          ],
+          "missuppfattningar": [
+            "\"How are you?\" kräver ett långt svar – på engelska är det oftast en hälsning med ett kort svar.",
+            "\"I'm\" och \"I am\" är två olika saker.",
+            "\"I have hungry\" eller \"I hungry\" i stället för \"I am hungry\"."
+          ],
+          "blad": [
+            { "id": "EN-2-01-01", "typ": "teori", "titel": "How are you? I'm fine, thanks", "mal": ["EN-2-01.1"], "status": "planerad" },
+            { "id": "EN-2-01-02", "typ": "ovning", "titel": "Fråga och svara", "mal": ["EN-2-01.1"], "status": "planerad" },
+            { "id": "EN-2-01-03", "typ": "teori", "titel": "Happy, sad, tired …", "mal": ["EN-2-01.2"], "status": "planerad" },
+            { "id": "EN-2-01-04", "typ": "ovning", "titel": "Läs och rita ansiktet", "mal": ["EN-2-01.2"], "status": "planerad" },
+            { "id": "EN-2-01-05", "typ": "las", "titel": "Dialog: Good morning, class!", "mal": ["EN-2-01.1","EN-2-01.3"], "status": "planerad" },
+            { "id": "EN-2-01-06", "typ": "teori", "titel": "Stand up, sit down – fraser i klassrummet", "mal": ["EN-2-01.3"], "status": "planerad" },
+            { "id": "EN-2-01-07", "typ": "ovning", "titel": "Gör som läraren säger", "mal": ["EN-2-01.3"], "status": "planerad" },
+            { "id": "EN-2-01-08", "typ": "las", "titel": "Ramsa: When I am happy", "mal": ["EN-2-01.2"], "status": "planerad" },
+            { "id": "EN-2-01-09", "typ": "sammanfattning", "titel": "Sammanfattning: How are you?", "mal": ["EN-2-01.1","EN-2-01.2","EN-2-01.3"], "status": "planerad" },
+            { "id": "EN-2-01-10", "typ": "diagnos", "titel": "Diagnos: How are you?", "mal": ["EN-2-01.1","EN-2-01.2","EN-2-01.3"], "status": "planerad" },
+            { "id": "EN-2-01-11", "typ": "repetition", "titel": "En gång till: How are you?", "mal": ["EN-2-01.1","EN-2-01.2","EN-2-01.3"], "status": "planerad" },
+            { "id": "EN-2-01-12", "typ": "utmaning", "titel": "Utmaning: gör en känslotärning", "mal": ["EN-2-01.1","EN-2-01.2","EN-2-01.3"], "status": "planerad" }
+          ] },
+        { "id": "EN-2-02", "titel": "Numbers 11–20 – How many?", "termin": "ht", "veckor": 5,
+          "laroplan": ["EN.1-3.1.1","EN.1-3.2.1","EN.1-3.2.4","EN.1-3.3.1","EN.1-3.3.2"],
+          "forkunskaper": ["EN-1-03"],
+          "mal": [
+            {"id":"EN-2-02.1","text":"Jag kan räkna från eleven till twenty."},
+            {"id":"EN-2-02.2","text":"Jag kan fråga \"How many?\" och svara med ett tal."},
+            {"id":"EN-2-02.3","text":"Jag kan sätta -s på ordet när det är flera: one cat, two cats."}
+          ],
+          "missuppfattningar": [
+            "Thirteen och thirty är samma tal (-teen och -ty hörs inte som olika).",
+            "Flertal glöms eller görs som på svenska: \"two cat\", \"two catter\".",
+            "\"Twelve\" och \"twenty\" blandas ihop."
+          ],
+          "blad": [
+            { "id": "EN-2-02-01", "typ": "teori", "titel": "Eleven to fifteen", "mal": ["EN-2-02.1"], "status": "planerad" },
+            { "id": "EN-2-02-02", "typ": "teori", "titel": "Sixteen to twenty", "mal": ["EN-2-02.1"], "status": "planerad" },
+            { "id": "EN-2-02-03", "typ": "ovning", "titel": "Tal och ord 11–20", "mal": ["EN-2-02.1"], "status": "planerad" },
+            { "id": "EN-2-02-04", "typ": "teori", "titel": "How many?", "mal": ["EN-2-02.2"], "status": "planerad" },
+            { "id": "EN-2-02-05", "typ": "ovning", "titel": "Räkna i bilden: How many apples?", "mal": ["EN-2-02.2"], "status": "planerad" },
+            { "id": "EN-2-02-06", "typ": "teori", "titel": "One cat, two cats", "mal": ["EN-2-02.3"], "status": "planerad" },
+            { "id": "EN-2-02-07", "typ": "ovning", "titel": "Sätt på -s", "mal": ["EN-2-02.3"], "status": "planerad" },
+            { "id": "EN-2-02-08", "typ": "las", "titel": "Ramsa: Ten and ten", "mal": ["EN-2-02.1"], "status": "planerad" },
+            { "id": "EN-2-02-09", "typ": "ovning", "titel": "Spel: bingo 1–20", "mal": ["EN-2-02.1","EN-2-02.2"], "status": "planerad" },
+            { "id": "EN-2-02-10", "typ": "sammanfattning", "titel": "Sammanfattning: Numbers 11–20", "mal": ["EN-2-02.1","EN-2-02.2","EN-2-02.3"], "status": "planerad" },
+            { "id": "EN-2-02-11", "typ": "diagnos", "titel": "Diagnos: Numbers 11–20", "mal": ["EN-2-02.1","EN-2-02.2","EN-2-02.3"], "status": "planerad" },
+            { "id": "EN-2-02-12", "typ": "repetition", "titel": "En gång till: 11 till 20", "mal": ["EN-2-02.1","EN-2-02.2","EN-2-02.3"], "status": "planerad" },
+            { "id": "EN-2-02-13", "typ": "utmaning", "titel": "Utmaning: räkna i klassrummet – How many chairs?", "mal": ["EN-2-02.1","EN-2-02.2","EN-2-02.3"], "status": "planerad" }
+          ] },
+        { "id": "EN-2-03", "titel": "My body and my clothes – kroppen och kläderna", "termin": "ht", "veckor": 5,
+          "laroplan": ["EN.1-3.1.1","EN.1-3.1.2","EN.1-3.2.1","EN.1-3.2.4","EN.1-3.3.1","EN.1-3.3.3"],
+          "forkunskaper": ["EN-1-02"],
+          "mal": [
+            {"id":"EN-2-03.1","text":"Jag kan säga tio ord för kroppen."},
+            {"id":"EN-2-03.2","text":"Jag kan säga åtta ord för kläder."},
+            {"id":"EN-2-03.3","text":"Jag kan beskriva med \"I have\" och \"I am wearing\"."}
+          ],
+          "missuppfattningar": [
+            "\"Hand\" och \"arm\" stavas som på svenska och ska därför uttalas som på svenska.",
+            "Flertal görs alltid med -s: \"two foots\", \"tooths\".",
+            "\"A trousers\" – trousers och jeans är alltid flertal på engelska."
+          ],
+          "blad": [
+            { "id": "EN-2-03-01", "typ": "teori", "titel": "Kroppen: head, arms, legs …", "mal": ["EN-2-03.1"], "status": "planerad" },
+            { "id": "EN-2-03-02", "typ": "ovning", "titel": "Sätt ord på kroppen", "mal": ["EN-2-03.1"], "status": "planerad" },
+            { "id": "EN-2-03-03", "typ": "las", "titel": "Ramsa: Touch your nose", "mal": ["EN-2-03.1"], "status": "planerad" },
+            { "id": "EN-2-03-04", "typ": "teori", "titel": "Kläder: T-shirt, jumper, trousers …", "mal": ["EN-2-03.2"], "status": "planerad" },
+            { "id": "EN-2-03-05", "typ": "ovning", "titel": "Klä på Robin – läs och måla", "mal": ["EN-2-03.2"], "status": "planerad" },
+            { "id": "EN-2-03-06", "typ": "teori", "titel": "I have … I am wearing …", "mal": ["EN-2-03.3"], "status": "planerad" },
+            { "id": "EN-2-03-07", "typ": "ovning", "titel": "Beskriv monstret", "mal": ["EN-2-03.1","EN-2-03.3"], "status": "planerad" },
+            { "id": "EN-2-03-08", "typ": "ovning", "titel": "Spel: rita ett monster med tärning", "mal": ["EN-2-03.1","EN-2-03.3"], "status": "planerad" },
+            { "id": "EN-2-03-09", "typ": "sammanfattning", "titel": "Sammanfattning: My body and my clothes", "mal": ["EN-2-03.1","EN-2-03.2","EN-2-03.3"], "status": "planerad" },
+            { "id": "EN-2-03-10", "typ": "diagnos", "titel": "Diagnos: My body and my clothes", "mal": ["EN-2-03.1","EN-2-03.2","EN-2-03.3"], "status": "planerad" },
+            { "id": "EN-2-03-11", "typ": "repetition", "titel": "En gång till: kroppen och kläderna", "mal": ["EN-2-03.1","EN-2-03.2","EN-2-03.3"], "status": "planerad" },
+            { "id": "EN-2-03-12", "typ": "utmaning", "titel": "Utmaning: Who is it? – beskriv och gissa", "mal": ["EN-2-03.1","EN-2-03.2","EN-2-03.3"], "status": "planerad" }
+          ] },
+        { "id": "EN-2-04", "titel": "Food – mat och dryck", "termin": "vt", "veckor": 5,
+          "laroplan": ["EN.1-3.1.1","EN.1-3.1.2","EN.1-3.1.3","EN.1-3.2.1","EN.1-3.2.2","EN.1-3.3.2"],
+          "forkunskaper": ["EN-1-04"],
+          "mal": [
+            {"id":"EN-2-04.1","text":"Jag kan säga tolv ord för mat och dryck."},
+            {"id":"EN-2-04.2","text":"Jag kan säga vad jag tycker om och inte tycker om: \"I like …\" och \"I don't like …\"."},
+            {"id":"EN-2-04.3","text":"Jag kan be om något artigt: \"Can I have …, please?\""}
+          ],
+          "missuppfattningar": [
+            "\"Inte\" byggs som på svenska: \"I like not fish.\"",
+            "\"Please\" behövs inte om man säger \"thank you\" efteråt.",
+            "Alla barn i världen äter lagad skollunch som i Sverige."
+          ],
+          "blad": [
+            { "id": "EN-2-04-01", "typ": "teori", "titel": "Fruit: apple, banana, orange, pear", "mal": ["EN-2-04.1"], "status": "planerad" },
+            { "id": "EN-2-04-02", "typ": "teori", "titel": "Lunch: bread, cheese, milk, water …", "mal": ["EN-2-04.1"], "status": "planerad" },
+            { "id": "EN-2-04-03", "typ": "ovning", "titel": "Matord: para ihop och skriv", "mal": ["EN-2-04.1"], "status": "planerad" },
+            { "id": "EN-2-04-04", "typ": "teori", "titel": "I like, I don't like", "mal": ["EN-2-04.2"], "status": "planerad" },
+            { "id": "EN-2-04-05", "typ": "ovning", "titel": "Vad tycker Mia om?", "mal": ["EN-2-04.2"], "status": "planerad" },
+            { "id": "EN-2-04-06", "typ": "las", "titel": "Dialog: At the café", "mal": ["EN-2-04.3"], "status": "planerad" },
+            { "id": "EN-2-04-07", "typ": "teori", "titel": "Can I have …, please?", "mal": ["EN-2-04.3"], "status": "planerad" },
+            { "id": "EN-2-04-08", "typ": "ovning", "titel": "Tala: lek affär med matkort", "mal": ["EN-2-04.1","EN-2-04.3"], "status": "planerad" },
+            { "id": "EN-2-04-09", "typ": "las", "titel": "Läs: A lunch box in England", "mal": ["EN-2-04.1"], "status": "planerad" },
+            { "id": "EN-2-04-10", "typ": "sammanfattning", "titel": "Sammanfattning: Food", "mal": ["EN-2-04.1","EN-2-04.2","EN-2-04.3"], "status": "planerad" },
+            { "id": "EN-2-04-11", "typ": "diagnos", "titel": "Diagnos: Food", "mal": ["EN-2-04.1","EN-2-04.2","EN-2-04.3"], "status": "planerad" },
+            { "id": "EN-2-04-12", "typ": "repetition", "titel": "En gång till: mat och I like", "mal": ["EN-2-04.1","EN-2-04.2","EN-2-04.3"], "status": "planerad" },
+            { "id": "EN-2-04-13", "typ": "utmaning", "titel": "Utmaning: skriv en meny", "mal": ["EN-2-04.1","EN-2-04.2","EN-2-04.3"], "status": "planerad" }
+          ] },
+        { "id": "EN-2-05", "titel": "In the classroom – saker och var de är", "termin": "vt", "veckor": 5,
+          "laroplan": ["EN.1-3.1.1","EN.1-3.1.2","EN.1-3.2.1","EN.1-3.2.5","EN.1-3.3.1","EN.1-3.3.2"],
+          "forkunskaper": ["EN-2-01"],
+          "mal": [
+            {"id":"EN-2-05.1","text":"Jag kan säga tio saker i klassrummet."},
+            {"id":"EN-2-05.2","text":"Jag kan fråga \"Where is …?\" och svara med in, on och under."},
+            {"id":"EN-2-05.3","text":"Jag kan fråga \"What is this?\" och svara \"It is a …\"."}
+          ],
+          "missuppfattningar": [
+            "\"A\" och \"an\" väljs hur som helst: \"a apple\", \"an book\".",
+            "\"On\" betyder alltid \"på\" och \"in\" alltid \"i\" – men katten på bilden är \"in the picture\".",
+            "\"Where is\" och \"what is\" blandas ihop."
+          ],
+          "blad": [
+            { "id": "EN-2-05-01", "typ": "teori", "titel": "Pen, pencil, book, bag …", "mal": ["EN-2-05.1"], "status": "planerad" },
+            { "id": "EN-2-05-02", "typ": "ovning", "titel": "Skriv lappar till klassrummet", "mal": ["EN-2-05.1"], "status": "planerad" },
+            { "id": "EN-2-05-03", "typ": "teori", "titel": "What is this? It is a …", "mal": ["EN-2-05.3"], "status": "planerad" },
+            { "id": "EN-2-05-04", "typ": "ovning", "titel": "Gissa saken", "mal": ["EN-2-05.3"], "status": "planerad" },
+            { "id": "EN-2-05-05", "typ": "teori", "titel": "In, on, under", "mal": ["EN-2-05.2"], "status": "planerad" },
+            { "id": "EN-2-05-06", "typ": "ovning", "titel": "Where is the cat?", "mal": ["EN-2-05.2"], "status": "planerad" },
+            { "id": "EN-2-05-07", "typ": "las", "titel": "Dialog: Where is my pencil?", "mal": ["EN-2-05.1","EN-2-05.2"], "status": "planerad" },
+            { "id": "EN-2-05-08", "typ": "ovning", "titel": "Läs och rita: The classroom", "mal": ["EN-2-05.2"], "status": "planerad" },
+            { "id": "EN-2-05-09", "typ": "sammanfattning", "titel": "Sammanfattning: In the classroom", "mal": ["EN-2-05.1","EN-2-05.2","EN-2-05.3"], "status": "planerad" },
+            { "id": "EN-2-05-10", "typ": "diagnos", "titel": "Diagnos: In the classroom", "mal": ["EN-2-05.1","EN-2-05.2","EN-2-05.3"], "status": "planerad" },
+            { "id": "EN-2-05-11", "typ": "repetition", "titel": "En gång till: saker och var de är", "mal": ["EN-2-05.1","EN-2-05.2","EN-2-05.3"], "status": "planerad" },
+            { "id": "EN-2-05-12", "typ": "utmaning", "titel": "Utmaning: skattjakt i klassrummet", "mal": ["EN-2-05.1","EN-2-05.2","EN-2-05.3"], "status": "planerad" }
+          ] },
+        { "id": "EN-2-06", "titel": "Days and weather – veckodagar och väder", "termin": "vt", "veckor": 5,
+          "laroplan": ["EN.1-3.1.1","EN.1-3.1.2","EN.1-3.2.1","EN.1-3.2.4","EN.1-3.3.1","EN.1-3.3.3"],
+          "forkunskaper": ["EN-2-01"],
+          "mal": [
+            {"id":"EN-2-06.1","text":"Jag kan säga veckans sju dagar."},
+            {"id":"EN-2-06.2","text":"Jag kan säga hur vädret är: \"It is sunny.\""},
+            {"id":"EN-2-06.3","text":"Jag kan säga vad någon gör en viss dag: \"On Monday I play football.\""}
+          ],
+          "missuppfattningar": [
+            "Veckodagar skrivs med liten bokstav som på svenska.",
+            "\"It is\" hoppas över eller byts mot substantivet: \"It rain\", \"It is sun\".",
+            "\"In Monday\" eller \"at Monday\" i stället för \"on Monday\"."
+          ],
+          "blad": [
+            { "id": "EN-2-06-01", "typ": "teori", "titel": "Monday to Sunday", "mal": ["EN-2-06.1"], "status": "planerad" },
+            { "id": "EN-2-06-02", "typ": "ovning", "titel": "Veckans dagar – ordna och skriv", "mal": ["EN-2-06.1"], "status": "planerad" },
+            { "id": "EN-2-06-03", "typ": "las", "titel": "Ramsa: Seven days", "mal": ["EN-2-06.1"], "status": "planerad" },
+            { "id": "EN-2-06-04", "typ": "teori", "titel": "What's the weather like?", "mal": ["EN-2-06.2"], "status": "planerad" },
+            { "id": "EN-2-06-05", "typ": "ovning", "titel": "Väderkartan – läs och rita", "mal": ["EN-2-06.2"], "status": "planerad" },
+            { "id": "EN-2-06-06", "typ": "teori", "titel": "On Monday I …", "mal": ["EN-2-06.3"], "status": "planerad" },
+            { "id": "EN-2-06-07", "typ": "ovning", "titel": "En vecka för Kotten", "mal": ["EN-2-06.3"], "status": "planerad" },
+            { "id": "EN-2-06-08", "typ": "las", "titel": "Läs: Kim's week", "mal": ["EN-2-06.1","EN-2-06.3"], "status": "planerad" },
+            { "id": "EN-2-06-09", "typ": "sammanfattning", "titel": "Sammanfattning: Days and weather", "mal": ["EN-2-06.1","EN-2-06.2","EN-2-06.3"], "status": "planerad" },
+            { "id": "EN-2-06-10", "typ": "diagnos", "titel": "Diagnos: Days and weather", "mal": ["EN-2-06.1","EN-2-06.2","EN-2-06.3"], "status": "planerad" },
+            { "id": "EN-2-06-11", "typ": "repetition", "titel": "En gång till: dagar och väder", "mal": ["EN-2-06.1","EN-2-06.2","EN-2-06.3"], "status": "planerad" },
+            { "id": "EN-2-06-12", "typ": "utmaning", "titel": "Utmaning: väderdagbok i en vecka", "mal": ["EN-2-06.1","EN-2-06.2","EN-2-06.3"], "status": "planerad" }
+          ] }
+      ] },
+    { "ak": "3",
+      "oversikt": "Eleven går från ord till sammanhang: berättar och skriver om sig själv, sitt hem, djur och sin dag, läser korta texter, en saga och en pjäs, och får en första bild av länder där engelska talas. Alfabetet, klockan (hel timme), tiotalen och skyltar i närmiljön hör till året.",
+      "milstolpar": [
+        "Efter åk 3 kan eleven presentera sig i tal och skrift med några meningar: namn, ålder, vad eleven har och tycker om.",
+        "Efter åk 3 kan eleven delta i ett enkelt samtal med inövade frågor och svar och bokstavera sitt namn.",
+        "Efter åk 3 kan eleven läsa en kort text, en saga eller en dialog med bildstöd och ordlista och visa att den förstått.",
+        "Efter åk 3 kan eleven skriva korta meddelanden och beskrivningar efter en mall, med omkring 300 ord i ordförrådet.",
+        "Efter åk 3 kan eleven nämna länder där engelska talas och berätta något om barns vardag där. (Engelska har inga kriterier för åk 3 i läroplanen – milstolparna är våra steg mot kriterierna i åk 6.)"
+      ],
+      "enheter": [
+        { "id": "EN-3-01", "titel": "All about me – berätta om dig själv", "termin": "ht", "veckor": 5,
+          "laroplan": ["EN.1-3.1.1","EN.1-3.1.2","EN.1-3.2.1","EN.1-3.2.2","EN.1-3.2.4","EN.1-3.3.1","EN.1-3.3.2"],
+          "forkunskaper": ["EN-2-01"],
+          "mal": [
+            {"id":"EN-3-01.1","text":"Jag kan alfabetet på engelska och kan bokstavera mitt namn."},
+            {"id":"EN-3-01.2","text":"Jag kan berätta och skriva om mig själv med I am, I have och I like."},
+            {"id":"EN-3-01.3","text":"Jag kan ställa tre frågor till en kompis och förstå svaren."}
+          ],
+          "missuppfattningar": [
+            "Bokstäverna heter som på svenska – men E låter \"i\", I låter \"aj\" och A låter \"ej\".",
+            "\"I am nine years\" utan \"old\", eller \"I have nine years\".",
+            "\"I\" kan skrivas med liten bokstav mitt i en mening."
+          ],
+          "blad": [
+            { "id": "EN-3-01-01", "typ": "teori", "titel": "The alphabet – ABC på engelska", "mal": ["EN-3-01.1"], "status": "planerad" },
+            { "id": "EN-3-01-02", "typ": "ovning", "titel": "Bokstavera: Can you spell it?", "mal": ["EN-3-01.1"], "status": "planerad" },
+            { "id": "EN-3-01-03", "typ": "las", "titel": "Ramsa: The ABC chant", "mal": ["EN-3-01.1"], "status": "planerad" },
+            { "id": "EN-3-01-04", "typ": "las", "titel": "Läs: Hello, I am Maya", "mal": ["EN-3-01.2"], "status": "planerad" },
+            { "id": "EN-3-01-05", "typ": "teori", "titel": "I am, I have, I like", "mal": ["EN-3-01.2"], "status": "planerad" },
+            { "id": "EN-3-01-06", "typ": "ovning", "titel": "Am, have eller like?", "mal": ["EN-3-01.2"], "status": "planerad" },
+            { "id": "EN-3-01-07", "typ": "teori", "titel": "Frågor: What …? How old …? Do you like …?", "mal": ["EN-3-01.3"], "status": "planerad" },
+            { "id": "EN-3-01-08", "typ": "ovning", "titel": "Tala: intervjua en kompis med rollkort", "mal": ["EN-3-01.3"], "status": "planerad" },
+            { "id": "EN-3-01-09", "typ": "skriv", "titel": "Skriv: All about me", "mal": ["EN-3-01.2"], "status": "planerad" },
+            { "id": "EN-3-01-10", "typ": "sammanfattning", "titel": "Sammanfattning: All about me", "mal": ["EN-3-01.1","EN-3-01.2","EN-3-01.3"], "status": "planerad" },
+            { "id": "EN-3-01-11", "typ": "diagnos", "titel": "Diagnos: All about me", "mal": ["EN-3-01.1","EN-3-01.2","EN-3-01.3"], "status": "planerad" },
+            { "id": "EN-3-01-12", "typ": "repetition", "titel": "En gång till: alfabetet och I am", "mal": ["EN-3-01.1","EN-3-01.2","EN-3-01.3"], "status": "planerad" },
+            { "id": "EN-3-01-13", "typ": "utmaning", "titel": "Utmaning: hemlig agent – gör ett pass på engelska", "mal": ["EN-3-01.1","EN-3-01.2","EN-3-01.3"], "status": "planerad" }
+          ] },
+        { "id": "EN-3-02", "titel": "My home and my town – hemma och i staden", "termin": "ht", "veckor": 5,
+          "laroplan": ["EN.1-3.1.1","EN.1-3.1.2","EN.1-3.2.1","EN.1-3.2.5","EN.1-3.3.1"],
+          "forkunskaper": ["EN-2-05"],
+          "mal": [
+            {"id":"EN-3-02.1","text":"Jag kan säga rummen i ett hem och åtta möbler."},
+            {"id":"EN-3-02.2","text":"Jag kan beskriva ett rum med \"There is\" och \"There are\"."},
+            {"id":"EN-3-02.3","text":"Jag kan säga åtta platser i en stad."},
+            {"id":"EN-3-02.4","text":"Jag kan läsa vanliga skyltar som OPEN, CLOSED, EXIT och PUSH."}
+          ],
+          "missuppfattningar": [
+            "\"There is two beds\" – is används också när det är flera.",
+            "\"Kitchen\" och \"chicken\" är samma ord.",
+            "Skylten EXIT betyder ingång, och PUSH betyder dra."
+          ],
+          "blad": [
+            { "id": "EN-3-02-01", "typ": "teori", "titel": "Rooms in a home", "mal": ["EN-3-02.1"], "status": "planerad" },
+            { "id": "EN-3-02-02", "typ": "ovning", "titel": "Vad finns i rummet?", "mal": ["EN-3-02.1"], "status": "planerad" },
+            { "id": "EN-3-02-03", "typ": "teori", "titel": "There is, there are", "mal": ["EN-3-02.2"], "status": "planerad" },
+            { "id": "EN-3-02-04", "typ": "ovning", "titel": "Beskriv rummet", "mal": ["EN-3-02.1","EN-3-02.2"], "status": "planerad" },
+            { "id": "EN-3-02-05", "typ": "las", "titel": "Läs: My room", "mal": ["EN-3-02.1","EN-3-02.2"], "status": "planerad" },
+            { "id": "EN-3-02-06", "typ": "teori", "titel": "In town: shop, park, school …", "mal": ["EN-3-02.3"], "status": "planerad" },
+            { "id": "EN-3-02-07", "typ": "ovning", "titel": "Kartan över Little Town", "mal": ["EN-3-02.3"], "status": "planerad" },
+            { "id": "EN-3-02-08", "typ": "teori", "titel": "Skyltar på engelska", "mal": ["EN-3-02.4"], "status": "planerad" },
+            { "id": "EN-3-02-09", "typ": "ovning", "titel": "Skyltjakt: vad betyder skylten?", "mal": ["EN-3-02.4"], "status": "planerad" },
+            { "id": "EN-3-02-10", "typ": "sammanfattning", "titel": "Sammanfattning: My home and my town", "mal": ["EN-3-02.1","EN-3-02.2","EN-3-02.3","EN-3-02.4"], "status": "planerad" },
+            { "id": "EN-3-02-11", "typ": "diagnos", "titel": "Diagnos: My home and my town", "mal": ["EN-3-02.1","EN-3-02.2","EN-3-02.3","EN-3-02.4"], "status": "planerad" },
+            { "id": "EN-3-02-12", "typ": "repetition", "titel": "En gång till: hemma och i staden", "mal": ["EN-3-02.1","EN-3-02.2","EN-3-02.3","EN-3-02.4"], "status": "planerad" },
+            { "id": "EN-3-02-13", "typ": "utmaning", "titel": "Utmaning: rita och beskriv ett drömhus", "mal": ["EN-3-02.1","EN-3-02.2","EN-3-02.3","EN-3-02.4"], "status": "planerad" }
+          ] },
+        { "id": "EN-3-03", "titel": "Wild animals – djur i världen", "termin": "ht", "veckor": 5,
+          "laroplan": ["EN.1-3.1.1","EN.1-3.1.2","EN.1-3.2.1","EN.1-3.2.4","EN.1-3.3.1"],
+          "forkunskaper": ["EN-1-04"],
+          "mal": [
+            {"id":"EN-3-03.1","text":"Jag kan säga tio vilda djur."},
+            {"id":"EN-3-03.2","text":"Jag kan beskriva ett djur: \"It is big. It has a long tail.\""},
+            {"id":"EN-3-03.3","text":"Jag kan säga vad ett djur kan och inte kan med can och can't."}
+          ],
+          "missuppfattningar": [
+            "\"It have\" i stället för \"It has\".",
+            "\"It can swims\" eller \"It cans swim\" – can får inget -s och verbet efter får inget -s.",
+            "\"Can't\" och \"can\" låter likadant, så det spelar ingen roll vilket man säger."
+          ],
+          "blad": [
+            { "id": "EN-3-03-01", "typ": "teori", "titel": "Lion, elephant, monkey …", "mal": ["EN-3-03.1"], "status": "planerad" },
+            { "id": "EN-3-03-02", "typ": "ovning", "titel": "Ordjakt: vilda djur", "mal": ["EN-3-03.1"], "status": "planerad" },
+            { "id": "EN-3-03-03", "typ": "teori", "titel": "It is … It has …", "mal": ["EN-3-03.2"], "status": "planerad" },
+            { "id": "EN-3-03-04", "typ": "ovning", "titel": "Beskriv djuret", "mal": ["EN-3-03.2"], "status": "planerad" },
+            { "id": "EN-3-03-05", "typ": "teori", "titel": "Can and can't", "mal": ["EN-3-03.3"], "status": "planerad" },
+            { "id": "EN-3-03-06", "typ": "ovning", "titel": "Vad kan djuret?", "mal": ["EN-3-03.3"], "status": "planerad" },
+            { "id": "EN-3-03-07", "typ": "las", "titel": "Läs: Who am I? – tre gåtor", "mal": ["EN-3-03.2","EN-3-03.3"], "status": "planerad" },
+            { "id": "EN-3-03-08", "typ": "las", "titel": "Dikt: The elephant walks", "mal": ["EN-3-03.1"], "status": "planerad" },
+            { "id": "EN-3-03-09", "typ": "skriv", "titel": "Skriv: ett faktakort om ett djur", "mal": ["EN-3-03.2","EN-3-03.3"], "status": "planerad" },
+            { "id": "EN-3-03-10", "typ": "sammanfattning", "titel": "Sammanfattning: Wild animals", "mal": ["EN-3-03.1","EN-3-03.2","EN-3-03.3"], "status": "planerad" },
+            { "id": "EN-3-03-11", "typ": "diagnos", "titel": "Diagnos: Wild animals", "mal": ["EN-3-03.1","EN-3-03.2","EN-3-03.3"], "status": "planerad" },
+            { "id": "EN-3-03-12", "typ": "repetition", "titel": "En gång till: beskriv ett djur", "mal": ["EN-3-03.1","EN-3-03.2","EN-3-03.3"], "status": "planerad" },
+            { "id": "EN-3-03-13", "typ": "utmaning", "titel": "Utmaning: uppfinn ett eget djur", "mal": ["EN-3-03.1","EN-3-03.2","EN-3-03.3"], "status": "planerad" }
+          ] },
+        { "id": "EN-3-04", "titel": "My day – klockan och dagen", "termin": "vt", "veckor": 6,
+          "laroplan": ["EN.1-3.1.1","EN.1-3.1.2","EN.1-3.2.1","EN.1-3.2.2","EN.1-3.2.4","EN.1-3.3.1","EN.1-3.3.2"],
+          "forkunskaper": ["EN-2-06","EN-2-02"],
+          "mal": [
+            {"id":"EN-3-04.1","text":"Jag kan räkna tiotalen till hundra: ten, twenty … a hundred."},
+            {"id":"EN-3-04.2","text":"Jag kan fråga vad klockan är och säga hel timme: \"It is three o'clock.\""},
+            {"id":"EN-3-04.3","text":"Jag kan berätta om en dag: \"I get up at seven o'clock.\""},
+            {"id":"EN-3-04.4","text":"Jag kan årets månader och årstider."}
+          ],
+          "missuppfattningar": [
+            "\"What is the clock?\" i stället för \"What time is it?\".",
+            "Thirty och thirteen, forty och fourteen är samma tal.",
+            "\"On seven o'clock\" eller \"in Monday\" – at för klockslag, on för dagar, in för månader."
+          ],
+          "blad": [
+            { "id": "EN-3-04-01", "typ": "teori", "titel": "Ten, twenty, thirty … a hundred", "mal": ["EN-3-04.1"], "status": "planerad" },
+            { "id": "EN-3-04-02", "typ": "ovning", "titel": "Tiotal – räkna och skriv", "mal": ["EN-3-04.1"], "status": "planerad" },
+            { "id": "EN-3-04-03", "typ": "teori", "titel": "What time is it?", "mal": ["EN-3-04.2"], "status": "planerad" },
+            { "id": "EN-3-04-04", "typ": "ovning", "titel": "Rita visarna", "mal": ["EN-3-04.2"], "status": "planerad" },
+            { "id": "EN-3-04-05", "typ": "las", "titel": "Ramsa: Tick-tock", "mal": ["EN-3-04.2"], "status": "planerad" },
+            { "id": "EN-3-04-06", "typ": "las", "titel": "Läs: Leo's day", "mal": ["EN-3-04.3"], "status": "planerad" },
+            { "id": "EN-3-04-07", "typ": "teori", "titel": "I get up, I eat, I go", "mal": ["EN-3-04.3"], "status": "planerad" },
+            { "id": "EN-3-04-08", "typ": "ovning", "titel": "En dag i rätt ordning", "mal": ["EN-3-04.2","EN-3-04.3"], "status": "planerad" },
+            { "id": "EN-3-04-09", "typ": "teori", "titel": "Months and seasons", "mal": ["EN-3-04.4"], "status": "planerad" },
+            { "id": "EN-3-04-10", "typ": "ovning", "titel": "Årets hjul", "mal": ["EN-3-04.4"], "status": "planerad" },
+            { "id": "EN-3-04-11", "typ": "sammanfattning", "titel": "Sammanfattning: My day", "mal": ["EN-3-04.1","EN-3-04.2","EN-3-04.3","EN-3-04.4"], "status": "planerad" },
+            { "id": "EN-3-04-12", "typ": "diagnos", "titel": "Diagnos: My day", "mal": ["EN-3-04.1","EN-3-04.2","EN-3-04.3","EN-3-04.4"], "status": "planerad" },
+            { "id": "EN-3-04-13", "typ": "repetition", "titel": "En gång till: klockan och dagen", "mal": ["EN-3-04.1","EN-3-04.2","EN-3-04.3","EN-3-04.4"], "status": "planerad" },
+            { "id": "EN-3-04-14", "typ": "utmaning", "titel": "Utmaning: en dag på en rymdstation – skriv schemat", "mal": ["EN-3-04.1","EN-3-04.2","EN-3-04.3","EN-3-04.4"], "status": "planerad" }
+          ] },
+        { "id": "EN-3-05", "titel": "Story time – saga, dikt och teater", "termin": "vt", "veckor": 5,
+          "laroplan": ["EN.1-3.1.1","EN.1-3.2.3","EN.1-3.2.4","EN.1-3.3.1","EN.1-3.3.3"],
+          "forkunskaper": ["EN-3-01"],
+          "mal": [
+            {"id":"EN-3-05.1","text":"Jag kan läsa en kort saga på engelska med hjälp av bilder och ordlista."},
+            {"id":"EN-3-05.2","text":"Jag kan återberätta en saga med first, then och in the end."},
+            {"id":"EN-3-05.3","text":"Jag kan spela en liten pjäs på engelska tillsammans med andra."}
+          ],
+          "missuppfattningar": [
+            "Man måste förstå varje ord för att förstå en saga.",
+            "\"Once upon a time\" kan översättas ord för ord.",
+            "På teatern räcker det att läsa sin replik – rösten och kroppen spelar ingen roll."
+          ],
+          "blad": [
+            { "id": "EN-3-05-01", "typ": "las", "titel": "Saga: The little red hen", "mal": ["EN-3-05.1"], "status": "planerad" },
+            { "id": "EN-3-05-02", "typ": "ovning", "titel": "Förstod du sagan?", "mal": ["EN-3-05.1"], "status": "planerad" },
+            { "id": "EN-3-05-03", "typ": "teori", "titel": "Sagans ord: once upon a time … the end", "mal": ["EN-3-05.1","EN-3-05.2"], "status": "planerad" },
+            { "id": "EN-3-05-04", "typ": "teori", "titel": "First, then, in the end", "mal": ["EN-3-05.2"], "status": "planerad" },
+            { "id": "EN-3-05-05", "typ": "ovning", "titel": "Ordna bilderna och berätta", "mal": ["EN-3-05.2"], "status": "planerad" },
+            { "id": "EN-3-05-06", "typ": "las", "titel": "Pjäs: The three goats and the troll", "mal": ["EN-3-05.3"], "status": "planerad" },
+            { "id": "EN-3-05-07", "typ": "ovning", "titel": "Öva pjäsen – roller och repliker", "mal": ["EN-3-05.3"], "status": "planerad" },
+            { "id": "EN-3-05-08", "typ": "las", "titel": "Dikt: My cat", "mal": ["EN-3-05.1"], "status": "planerad" },
+            { "id": "EN-3-05-09", "typ": "skriv", "titel": "Skriv: ett nytt slut på sagan", "mal": ["EN-3-05.2"], "status": "planerad" },
+            { "id": "EN-3-05-10", "typ": "sammanfattning", "titel": "Sammanfattning: Story time", "mal": ["EN-3-05.1","EN-3-05.2","EN-3-05.3"], "status": "planerad" },
+            { "id": "EN-3-05-11", "typ": "diagnos", "titel": "Diagnos: Story time", "mal": ["EN-3-05.1","EN-3-05.2","EN-3-05.3"], "status": "planerad" },
+            { "id": "EN-3-05-12", "typ": "repetition", "titel": "En gång till: sagans ord", "mal": ["EN-3-05.1","EN-3-05.2","EN-3-05.3"], "status": "planerad" },
+            { "id": "EN-3-05-13", "typ": "utmaning", "titel": "Utmaning: gör en egen fingerdocksteater", "mal": ["EN-3-05.1","EN-3-05.2","EN-3-05.3"], "status": "planerad" }
+          ] },
+        { "id": "EN-3-06", "titel": "English around us – engelska i världen och hos oss", "termin": "vt", "veckor": 5,
+          "laroplan": ["EN.1-3.1.2","EN.1-3.1.3","EN.1-3.2.1","EN.1-3.2.5","EN.1-3.3.1"],
+          "forkunskaper": ["EN-3-02"],
+          "mal": [
+            {"id":"EN-3-06.1","text":"Jag kan nämna fem länder där man talar engelska."},
+            {"id":"EN-3-06.2","text":"Jag kan berätta något om barns vardag i ett engelsktalande land."},
+            {"id":"EN-3-06.3","text":"Jag kan hitta engelska ord omkring mig och säga vad de betyder."},
+            {"id":"EN-3-06.4","text":"Jag kan läsa och skriva ett kort vykort på engelska."}
+          ],
+          "missuppfattningar": [
+            "Engelska talas bara i England.",
+            "England, Storbritannien och UK är samma sak.",
+            "Det är jul på vintern i hela världen."
+          ],
+          "blad": [
+            { "id": "EN-3-06-01", "typ": "teori", "titel": "Where do people speak English?", "mal": ["EN-3-06.1"], "status": "planerad" },
+            { "id": "EN-3-06-02", "typ": "ovning", "titel": "Kartan: hitta länderna", "mal": ["EN-3-06.1"], "status": "planerad" },
+            { "id": "EN-3-06-03", "typ": "las", "titel": "Läs: A school day in England", "mal": ["EN-3-06.2"], "status": "planerad" },
+            { "id": "EN-3-06-04", "typ": "las", "titel": "Läs: Christmas on the beach", "mal": ["EN-3-06.2"], "status": "planerad" },
+            { "id": "EN-3-06-05", "typ": "ovning", "titel": "Lika och olika – jämför med din skola", "mal": ["EN-3-06.2"], "status": "planerad" },
+            { "id": "EN-3-06-06", "typ": "teori", "titel": "Engelska ord i svenskan", "mal": ["EN-3-06.3"], "status": "planerad" },
+            { "id": "EN-3-06-07", "typ": "ovning", "titel": "Ordjakt: engelska omkring dig", "mal": ["EN-3-06.3"], "status": "planerad" },
+            { "id": "EN-3-06-08", "typ": "las", "titel": "Läs: A postcard from London", "mal": ["EN-3-06.4"], "status": "planerad" },
+            { "id": "EN-3-06-09", "typ": "ovning", "titel": "Vykortets delar", "mal": ["EN-3-06.4"], "status": "planerad" },
+            { "id": "EN-3-06-10", "typ": "skriv", "titel": "Skriv: ett vykort", "mal": ["EN-3-06.4"], "status": "planerad" },
+            { "id": "EN-3-06-11", "typ": "sammanfattning", "titel": "Sammanfattning: English around us", "mal": ["EN-3-06.1","EN-3-06.2","EN-3-06.3","EN-3-06.4"], "status": "planerad" },
+            { "id": "EN-3-06-12", "typ": "diagnos", "titel": "Diagnos: English around us", "mal": ["EN-3-06.1","EN-3-06.2","EN-3-06.3","EN-3-06.4"], "status": "planerad" },
+            { "id": "EN-3-06-13", "typ": "repetition", "titel": "En gång till: länder och vykort", "mal": ["EN-3-06.1","EN-3-06.2","EN-3-06.3","EN-3-06.4"], "status": "planerad" },
+            { "id": "EN-3-06-14", "typ": "utmaning", "titel": "Utmaning: packa väskan – en resa på engelska", "mal": ["EN-3-06.1","EN-3-06.2","EN-3-06.3","EN-3-06.4"], "status": "planerad" }
+          ] }
+      ] }
+  ]
+}
