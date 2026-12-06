@@ -381,20 +381,20 @@
       "Man ringer 112 för alla sorters frågor."
      ],
      "blad": [
-      { "id": "SH-2-02-01", "typ": "teori", "titel": "Alla jobb behövs", "mal": ["SH-2-02.1"], "status": "planerad" },
-      { "id": "SH-2-02-02", "typ": "ovning", "titel": "Vem gör vad?", "mal": ["SH-2-02.1"], "status": "planerad" },
-      { "id": "SH-2-02-03", "typ": "las", "titel": "En natt på brandstationen", "mal": ["SH-2-02.2"], "status": "planerad" },
-      { "id": "SH-2-02-04", "typ": "teori", "titel": "112 – när det är bråttom", "mal": ["SH-2-02.2"], "status": "planerad" },
-      { "id": "SH-2-02-05", "typ": "ovning", "titel": "Ringa 112 eller inte?", "mal": ["SH-2-02.2"], "status": "planerad" },
-      { "id": "SH-2-02-06", "typ": "teori", "titel": "Varor och tjänster", "mal": ["SH-2-02.3"], "status": "planerad" },
-      { "id": "SH-2-02-07", "typ": "ovning", "titel": "Vara eller tjänst?", "mal": ["SH-2-02.3"], "status": "planerad" },
-      { "id": "SH-2-02-08", "typ": "teori", "titel": "Så gör du en intervju", "mal": ["SH-2-02.4"], "status": "planerad" },
-      { "id": "SH-2-02-09", "typ": "skriv", "titel": "Intervjua en vuxen om jobbet", "mal": ["SH-2-02.4"], "status": "planerad" },
-      { "id": "SH-2-02-10", "typ": "ovning", "titel": "Bra frågor", "mal": ["SH-2-02.4"], "status": "planerad" },
-      { "id": "SH-2-02-11", "typ": "sammanfattning", "titel": "Sammanfattning: Yrken och de som hjälper oss", "mal": ["SH-2-02.1", "SH-2-02.2", "SH-2-02.3", "SH-2-02.4"], "status": "planerad" },
-      { "id": "SH-2-02-12", "typ": "diagnos", "titel": "Diagnos: Yrken och de som hjälper oss", "mal": ["SH-2-02.1", "SH-2-02.2", "SH-2-02.3", "SH-2-02.4"], "status": "planerad" },
-      { "id": "SH-2-02-13", "typ": "repetition", "titel": "En gång till: yrken och hjälpare", "mal": ["SH-2-02.1", "SH-2-02.2", "SH-2-02.3", "SH-2-02.4"], "status": "planerad" },
-      { "id": "SH-2-02-14", "typ": "utmaning", "titel": "Utmaning: Yrkesgåtor", "mal": ["SH-2-02.1", "SH-2-02.2", "SH-2-02.3", "SH-2-02.4"], "status": "planerad" }
+      { "id": "SH-2-02-01", "typ": "teori", "titel": "Alla jobb behövs", "mal": ["SH-2-02.1"], "status": "utkast" },
+      { "id": "SH-2-02-02", "typ": "ovning", "titel": "Vem gör vad?", "mal": ["SH-2-02.1"], "status": "utkast" },
+      { "id": "SH-2-02-03", "typ": "las", "titel": "En natt på brandstationen", "mal": ["SH-2-02.2"], "status": "utkast" },
+      { "id": "SH-2-02-04", "typ": "teori", "titel": "112 – när det är bråttom", "mal": ["SH-2-02.2"], "status": "utkast" },
+      { "id": "SH-2-02-05", "typ": "ovning", "titel": "Ringa 112 eller inte?", "mal": ["SH-2-02.2"], "status": "utkast" },
+      { "id": "SH-2-02-06", "typ": "teori", "titel": "Varor och tjänster", "mal": ["SH-2-02.3"], "status": "utkast" },
+      { "id": "SH-2-02-07", "typ": "ovning", "titel": "Vara eller tjänst?", "mal": ["SH-2-02.3"], "status": "utkast" },
+      { "id": "SH-2-02-08", "typ": "teori", "titel": "Så gör du en intervju", "mal": ["SH-2-02.4"], "status": "utkast" },
+      { "id": "SH-2-02-09", "typ": "skriv", "titel": "Intervjua en vuxen om jobbet", "mal": ["SH-2-02.4"], "status": "utkast" },
+      { "id": "SH-2-02-10", "typ": "ovning", "titel": "Bra frågor", "mal": ["SH-2-02.4"], "status": "utkast" },
+      { "id": "SH-2-02-11", "typ": "sammanfattning", "titel": "Sammanfattning: Yrken och de som hjälper oss", "mal": ["SH-2-02.1", "SH-2-02.2", "SH-2-02.3", "SH-2-02.4"], "status": "utkast" },
+      { "id": "SH-2-02-12", "typ": "diagnos", "titel": "Diagnos: Yrken och de som hjälper oss", "mal": ["SH-2-02.1", "SH-2-02.2", "SH-2-02.3", "SH-2-02.4"], "status": "utkast" },
+      { "id": "SH-2-02-13", "typ": "repetition", "titel": "En gång till: yrken och hjälpare", "mal": ["SH-2-02.1", "SH-2-02.2", "SH-2-02.3", "SH-2-02.4"], "status": "utkast" },
+      { "id": "SH-2-02-14", "typ": "utmaning", "titel": "Utmaning: Yrkesgåtor", "mal": ["SH-2-02.1", "SH-2-02.2", "SH-2-02.3", "SH-2-02.4"], "status": "utkast" }
      ]
     },
     {
