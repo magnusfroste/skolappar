@@ -626,16 +626,16 @@
             "Ett program som ger rätt svar en gång är rätt."
           ],
           "blad": [
-            {"id":"MA-8-10-01","typ":"teori","titel":"Variabler: lådor med namn","mal":["MA-8-10.1"],"status":"planerad"},
-            {"id":"MA-8-10-02","typ":"ovning","titel":"Vad skriver programmet ut?","mal":["MA-8-10.1"],"status":"planerad"},
-            {"id":"MA-8-10-03","typ":"teori","titel":"Upprepning och villkor","mal":["MA-8-10.2"],"status":"planerad"},
-            {"id":"MA-8-10-04","typ":"ovning","titel":"Loopar som bygger talföljder","mal":["MA-8-10.2"],"status":"planerad"},
-            {"id":"MA-8-10-05","typ":"teori","titel":"Buggjakt: testa och förbättra","mal":["MA-8-10.3"],"status":"planerad"},
-            {"id":"MA-8-10-06","typ":"ovning","titel":"Hitta felet","mal":["MA-8-10.3"],"status":"planerad"},
-            {"id":"MA-8-10-07","typ":"sammanfattning","titel":"Sammanfattning: programmering","mal":["MA-8-10.1","MA-8-10.2","MA-8-10.3"],"status":"planerad"},
-            {"id":"MA-8-10-08","typ":"diagnos","titel":"Diagnos: programmering","mal":["MA-8-10.1","MA-8-10.2","MA-8-10.3"],"status":"planerad"},
-            {"id":"MA-8-10-09","typ":"repetition","titel":"Repetition: programmering","mal":["MA-8-10.1","MA-8-10.2","MA-8-10.3"],"status":"planerad"},
-            {"id":"MA-8-10-10","typ":"utmaning","titel":"Utmaning: programmering","mal":["MA-8-10.1","MA-8-10.2","MA-8-10.3"],"status":"planerad"}
+            {"id":"MA-8-10-01","typ":"teori","titel":"Variabler: lådor med namn","mal":["MA-8-10.1"],"status":"utkast"},
+            {"id":"MA-8-10-02","typ":"ovning","titel":"Vad skriver programmet ut?","mal":["MA-8-10.1"],"status":"utkast"},
+            {"id":"MA-8-10-03","typ":"teori","titel":"Upprepning och villkor","mal":["MA-8-10.2"],"status":"utkast"},
+            {"id":"MA-8-10-04","typ":"ovning","titel":"Loopar som bygger talföljder","mal":["MA-8-10.2"],"status":"utkast"},
+            {"id":"MA-8-10-05","typ":"teori","titel":"Buggjakt: testa och förbättra","mal":["MA-8-10.3"],"status":"utkast"},
+            {"id":"MA-8-10-06","typ":"ovning","titel":"Hitta felet","mal":["MA-8-10.3"],"status":"utkast"},
+            {"id":"MA-8-10-07","typ":"sammanfattning","titel":"Sammanfattning: programmering","mal":["MA-8-10.1","MA-8-10.2","MA-8-10.3"],"status":"utkast"},
+            {"id":"MA-8-10-08","typ":"diagnos","titel":"Diagnos: programmering","mal":["MA-8-10.1","MA-8-10.2","MA-8-10.3"],"status":"utkast"},
+            {"id":"MA-8-10-09","typ":"repetition","titel":"Repetition: programmering","mal":["MA-8-10.1","MA-8-10.2","MA-8-10.3"],"status":"utkast"},
+            {"id":"MA-8-10-10","typ":"utmaning","titel":"Utmaning: programmering","mal":["MA-8-10.1","MA-8-10.2","MA-8-10.3"],"status":"utkast"}
           ] },
         { "id": "MA-8-11", "titel": "Problemlösning och modeller", "termin": "vt", "veckor": 2,
           "laroplan": ["MA.7-9.6.1","MA.7-9.6.2","MA.7-9.6.3"], "forkunskaper": ["MA-7-11","MA-8-07"],
