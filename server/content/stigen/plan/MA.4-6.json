@@ -1102,19 +1102,19 @@
           "En stor skillnad i ett diagram är alltid en stor skillnad i verkligheten."
         ],
         "blad": [
-          {"id":"MA-6-09-01","typ":"teori","titel":"Cirkeldiagram – delar av en helhet","mal":["MA-6-09.1"],"status":"planerad"},
-          {"id":"MA-6-09-02","typ":"ovning","titel":"Tolka tre sorters diagram","mal":["MA-6-09.1"],"status":"planerad"},
-          {"id":"MA-6-09-03","typ":"teori","titel":"Tre lägesmått – tre olika svar","mal":["MA-6-09.2"],"status":"planerad"},
-          {"id":"MA-6-09-04","typ":"ovning","titel":"Lägesmått i riktiga undersökningar","mal":["MA-6-09.2"],"status":"planerad"},
-          {"id":"MA-6-09-05","typ":"teori","titel":"Från fråga till redovisning","mal":["MA-6-09.3"],"status":"planerad"},
-          {"id":"MA-6-09-06","typ":"ovning","titel":"Tabellen blir diagram","mal":["MA-6-09.3"],"status":"planerad"},
-          {"id":"MA-6-09-07","typ":"laboration","titel":"Vår undersökning – på papper eller i kalkylblad","mal":["MA-6-09.3"],"status":"planerad"},
-          {"id":"MA-6-09-08","typ":"teori","titel":"Statistik som vilseleder","mal":["MA-6-09.4"],"status":"planerad"},
-          {"id":"MA-6-09-09","typ":"ovning","titel":"Granska påståendet","mal":["MA-6-09.4","MA-6-09.1"],"status":"planerad"},
-          {"id":"MA-6-09-10","typ":"sammanfattning","titel":"Statistik på en sida","mal":["MA-6-09.1","MA-6-09.2","MA-6-09.3","MA-6-09.4"],"status":"planerad"},
-          {"id":"MA-6-09-11","typ":"diagnos","titel":"Diagnos: statistik","mal":["MA-6-09.1","MA-6-09.2","MA-6-09.3","MA-6-09.4"],"status":"planerad"},
-          {"id":"MA-6-09-12","typ":"repetition","titel":"Repetition: statistik","mal":["MA-6-09.1","MA-6-09.2","MA-6-09.4"],"status":"planerad"},
-          {"id":"MA-6-09-13","typ":"utmaning","titel":"Utmaning: statistikdetektiven","mal":["MA-6-09.1","MA-6-09.2","MA-6-09.4"],"status":"planerad"}
+          {"id":"MA-6-09-01","typ":"teori","titel":"Cirkeldiagram – delar av en helhet","mal":["MA-6-09.1"],"status":"utkast"},
+          {"id":"MA-6-09-02","typ":"ovning","titel":"Tolka tre sorters diagram","mal":["MA-6-09.1"],"status":"utkast"},
+          {"id":"MA-6-09-03","typ":"teori","titel":"Tre lägesmått – tre olika svar","mal":["MA-6-09.2"],"status":"utkast"},
+          {"id":"MA-6-09-04","typ":"ovning","titel":"Lägesmått i riktiga undersökningar","mal":["MA-6-09.2"],"status":"utkast"},
+          {"id":"MA-6-09-05","typ":"teori","titel":"Från fråga till redovisning","mal":["MA-6-09.3"],"status":"utkast"},
+          {"id":"MA-6-09-06","typ":"ovning","titel":"Tabellen blir diagram","mal":["MA-6-09.3"],"status":"utkast"},
+          {"id":"MA-6-09-07","typ":"laboration","titel":"Vår undersökning – på papper eller i kalkylblad","mal":["MA-6-09.3"],"status":"utkast"},
+          {"id":"MA-6-09-08","typ":"teori","titel":"Statistik som vilseleder","mal":["MA-6-09.4"],"status":"utkast"},
+          {"id":"MA-6-09-09","typ":"ovning","titel":"Granska påståendet","mal":["MA-6-09.4","MA-6-09.1"],"status":"utkast"},
+          {"id":"MA-6-09-10","typ":"sammanfattning","titel":"Statistik på en sida","mal":["MA-6-09.1","MA-6-09.2","MA-6-09.3","MA-6-09.4"],"status":"utkast"},
+          {"id":"MA-6-09-11","typ":"diagnos","titel":"Diagnos: statistik","mal":["MA-6-09.1","MA-6-09.2","MA-6-09.3","MA-6-09.4"],"status":"utkast"},
+          {"id":"MA-6-09-12","typ":"repetition","titel":"Repetition: statistik","mal":["MA-6-09.1","MA-6-09.2","MA-6-09.4"],"status":"utkast"},
+          {"id":"MA-6-09-13","typ":"utmaning","titel":"Utmaning: statistikdetektiven","mal":["MA-6-09.1","MA-6-09.2","MA-6-09.4"],"status":"utkast"}
         ]
       },
       { "id": "MA-6-10", "titel": "Sannolikhet och kombinatorik", "termin": "vt", "veckor": 2,
