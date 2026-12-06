@@ -119,22 +119,22 @@
             "Vid kusten är det alltid varmare än i inlandet."
           ],
           "blad": [
-            { "id": "GE-7-03-01", "typ": "teori", "titel": "Väder eller klimat?", "mal": ["GE-7-03.1"], "status": "planerad" },
-            { "id": "GE-7-03-02", "typ": "ovning", "titel": "Läs ett klimatdiagram", "mal": ["GE-7-03.1"], "status": "planerad" },
-            { "id": "GE-7-03-03", "typ": "laboration", "titel": "Mät vädret i en vecka", "mal": ["GE-7-03.1"], "status": "planerad" },
-            { "id": "GE-7-03-04", "typ": "teori", "titel": "Solen värmer ojämnt: breddgrad och årstider", "mal": ["GE-7-03.2"], "status": "planerad" },
-            { "id": "GE-7-03-05", "typ": "teori", "titel": "Vindar och havsströmmar flyttar värmen", "mal": ["GE-7-03.2"], "status": "planerad" },
-            { "id": "GE-7-03-06", "typ": "teori", "titel": "Hav, höjd och berg ändrar klimatet", "mal": ["GE-7-03.2"], "status": "planerad" },
-            { "id": "GE-7-03-07", "typ": "ovning", "titel": "Varför har platsen det klimatet?", "mal": ["GE-7-03.2"], "status": "planerad" },
-            { "id": "GE-7-03-08", "typ": "teori", "titel": "Klimatzoner och växtlighet", "mal": ["GE-7-03.3"], "status": "planerad" },
-            { "id": "GE-7-03-09", "typ": "ovning", "titel": "Klimatzonerna på kartan", "mal": ["GE-7-03.3"], "status": "planerad" },
-            { "id": "GE-7-03-10", "typ": "teori", "titel": "Den naturliga växthuseffekten", "mal": ["GE-7-03.4"], "status": "planerad" },
-            { "id": "GE-7-03-11", "typ": "ovning", "titel": "Växthuseffekten steg för steg", "mal": ["GE-7-03.4"], "status": "planerad" },
-            { "id": "GE-7-03-12", "typ": "skriv", "titel": "Två städer på samma breddgrad – olika klimat", "mal": ["GE-7-03.2", "GE-7-03.3"], "status": "planerad" },
-            { "id": "GE-7-03-13", "typ": "sammanfattning", "titel": "Sammanfattning: väder och klimat", "mal": ["GE-7-03.1", "GE-7-03.2", "GE-7-03.3", "GE-7-03.4"], "status": "planerad" },
-            { "id": "GE-7-03-14", "typ": "diagnos", "titel": "Diagnos: väder och klimat", "mal": ["GE-7-03.1", "GE-7-03.2", "GE-7-03.3", "GE-7-03.4"], "status": "planerad" },
-            { "id": "GE-7-03-15", "typ": "repetition", "titel": "En gång till: klimatets fem faktorer", "mal": ["GE-7-03.1", "GE-7-03.2", "GE-7-03.3", "GE-7-03.4"], "status": "planerad" },
-            { "id": "GE-7-03-16", "typ": "utmaning", "titel": "Klimatgåtan: vilken stad är vilken?", "mal": ["GE-7-03.1", "GE-7-03.2", "GE-7-03.3", "GE-7-03.4"], "status": "planerad" }
+            { "id": "GE-7-03-01", "typ": "teori", "titel": "Väder eller klimat?", "mal": ["GE-7-03.1"], "status": "utkast" },
+            { "id": "GE-7-03-02", "typ": "ovning", "titel": "Läs ett klimatdiagram", "mal": ["GE-7-03.1"], "status": "utkast" },
+            { "id": "GE-7-03-03", "typ": "laboration", "titel": "Mät vädret i en vecka", "mal": ["GE-7-03.1"], "status": "utkast" },
+            { "id": "GE-7-03-04", "typ": "teori", "titel": "Solen värmer ojämnt: breddgrad och årstider", "mal": ["GE-7-03.2"], "status": "utkast" },
+            { "id": "GE-7-03-05", "typ": "teori", "titel": "Vindar och havsströmmar flyttar värmen", "mal": ["GE-7-03.2"], "status": "utkast" },
+            { "id": "GE-7-03-06", "typ": "teori", "titel": "Hav, höjd och berg ändrar klimatet", "mal": ["GE-7-03.2"], "status": "utkast" },
+            { "id": "GE-7-03-07", "typ": "ovning", "titel": "Varför har platsen det klimatet?", "mal": ["GE-7-03.2"], "status": "utkast" },
+            { "id": "GE-7-03-08", "typ": "teori", "titel": "Klimatzoner och växtlighet", "mal": ["GE-7-03.3"], "status": "utkast" },
+            { "id": "GE-7-03-09", "typ": "ovning", "titel": "Klimatzonerna på kartan", "mal": ["GE-7-03.3"], "status": "utkast" },
+            { "id": "GE-7-03-10", "typ": "teori", "titel": "Den naturliga växthuseffekten", "mal": ["GE-7-03.4"], "status": "utkast" },
+            { "id": "GE-7-03-11", "typ": "ovning", "titel": "Växthuseffekten steg för steg", "mal": ["GE-7-03.4"], "status": "utkast" },
+            { "id": "GE-7-03-12", "typ": "skriv", "titel": "Två städer på samma breddgrad – olika klimat", "mal": ["GE-7-03.2", "GE-7-03.3"], "status": "utkast" },
+            { "id": "GE-7-03-13", "typ": "sammanfattning", "titel": "Sammanfattning: väder och klimat", "mal": ["GE-7-03.1", "GE-7-03.2", "GE-7-03.3", "GE-7-03.4"], "status": "utkast" },
+            { "id": "GE-7-03-14", "typ": "diagnos", "titel": "Diagnos: väder och klimat", "mal": ["GE-7-03.1", "GE-7-03.2", "GE-7-03.3", "GE-7-03.4"], "status": "utkast" },
+            { "id": "GE-7-03-15", "typ": "repetition", "titel": "En gång till: klimatets fem faktorer", "mal": ["GE-7-03.1", "GE-7-03.2", "GE-7-03.3", "GE-7-03.4"], "status": "utkast" },
+            { "id": "GE-7-03-16", "typ": "utmaning", "titel": "Klimatgåtan: vilken stad är vilken?", "mal": ["GE-7-03.1", "GE-7-03.2", "GE-7-03.3", "GE-7-03.4"], "status": "utkast" }
           ]
         }
       ]
