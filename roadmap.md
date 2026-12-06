@@ -31,3 +31,14 @@
 - [ ] Kotten firar milstolpar (2026-12-01): "Du har spelat 10 appar! 🌟", lokalt på enheten – gamification för hela katalogen.
 - [ ] Katalogen i delar (2026-12-01): startsidan hämtar alla appar i ett anrop och visar fler när man scrollar. Vid omkring 1000 appar: hämta i delar (sidor) från /api/apps.
 - [ ] Shipholms 502 vid publicering (2026-11-30): publish_site svarade en gång 502 när skolappar startade om; andra försöket gick. Se om det upprepas.
+
+## Bladverket och läroplanen (2026-12-06)
+
+- [x] Bladverket: utskrivbara arbetsblad i matematik för åk 1–6, tolv mallar, tre nivåer, facit.
+- [ ] Bladverket: korta de mallar där texten krymper (mäta, omkrets, pengar nivå 3) och rätta fula radbrytningar.
+- [ ] Häften: ett arbetsområde som en följd av blad, utskrivet i ett svep.
+- [ ] Läroplanen i sin helhet från Skolverkets API: syfte, betygskriterier, versioner, kontroll varje natt.
+- [ ] "Vad ska man kunna?": fasta sidor per ämne och årskurs, ärliga om att läroplanen anger innehåll per stadium.
+- [ ] Fråga Kotten: svar med ordagranna citat ur läroplanen, som slutar i appar och blad.
+- [ ] Nya läroplaner 2028: spara remissförslagen (tas bort från Skolverkets webb efter 2027-01-20), "Vad ändras 2028?".
+- [ ] Långsiktigt: papper som svarar – `docs/papper-som-svarar.md`.
