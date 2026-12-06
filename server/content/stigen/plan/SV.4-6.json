@@ -5208,7 +5208,7 @@
        "mal": [
         "SV-6-09.1"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-6-09-02",
@@ -5217,7 +5217,7 @@
        "mal": [
         "SV-6-09.1"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-6-09-03",
@@ -5226,7 +5226,7 @@
        "mal": [
         "SV-6-09.1"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-6-09-04",
@@ -5235,7 +5235,7 @@
        "mal": [
         "SV-6-09.2"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-6-09-05",
@@ -5244,7 +5244,7 @@
        "mal": [
         "SV-6-09.2"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-6-09-06",
@@ -5253,7 +5253,7 @@
        "mal": [
         "SV-6-09.3"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-6-09-07",
@@ -5262,7 +5262,7 @@
        "mal": [
         "SV-6-09.3"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-6-09-08",
@@ -5272,7 +5272,7 @@
         "SV-6-09.3",
         "SV-6-09.4"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-6-09-09",
@@ -5284,7 +5284,7 @@
         "SV-6-09.3",
         "SV-6-09.4"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-6-09-10",
@@ -5296,7 +5296,7 @@
         "SV-6-09.3",
         "SV-6-09.4"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-6-09-11",
@@ -5308,7 +5308,7 @@
         "SV-6-09.3",
         "SV-6-09.4"
        ],
-       "status": "planerad"
+       "status": "utkast"
       },
       {
        "id": "SV-6-09-12",
@@ -5320,7 +5320,7 @@
         "SV-6-09.3",
         "SV-6-09.4"
        ],
-       "status": "planerad"
+       "status": "utkast"
       }
      ]
     },
