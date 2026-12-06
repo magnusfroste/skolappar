@@ -18,16 +18,16 @@
           ],
           "missuppfattningar": ["Allt som är hårt är metall.","Tyg och trä har inget med växter och djur att göra."],
           "blad": [
-            { "id": "SL-1-01-01", "typ": "teori", "titel": "Trä, tyg och metall", "mal": ["SL-1-01.1"], "status": "planerad" },
-            { "id": "SL-1-01-02", "typ": "ovning", "titel": "Vad är saken gjord av?", "mal": ["SL-1-01.1"], "status": "planerad" },
-            { "id": "SL-1-01-03", "typ": "teori", "titel": "Hårt, mjukt, böjligt", "mal": ["SL-1-01.2"], "status": "planerad" },
-            { "id": "SL-1-01-04", "typ": "laboration", "titel": "Känn, böj och knacka", "mal": ["SL-1-01.2"], "status": "planerad" },
-            { "id": "SL-1-01-05", "typ": "teori", "titel": "Rätt material till rätt sak", "mal": ["SL-1-01.3"], "status": "planerad" },
-            { "id": "SL-1-01-06", "typ": "ovning", "titel": "En stekpanna av tyg?", "mal": ["SL-1-01.3"], "status": "planerad" },
-            { "id": "SL-1-01-07", "typ": "sammanfattning", "titel": "Sammanfattning: Tre material: trä, tyg och metall", "mal": ["SL-1-01.1","SL-1-01.2","SL-1-01.3"], "status": "planerad" },
-            { "id": "SL-1-01-08", "typ": "diagnos", "titel": "Diagnos: Tre material: trä, tyg och metall", "mal": ["SL-1-01.1","SL-1-01.2","SL-1-01.3"], "status": "planerad" },
-            { "id": "SL-1-01-09", "typ": "repetition", "titel": "En gång till: Tre material: trä, tyg och metall", "mal": ["SL-1-01.1","SL-1-01.2","SL-1-01.3"], "status": "planerad" },
-            { "id": "SL-1-01-10", "typ": "utmaning", "titel": "Utmaning: Tre material: trä, tyg och metall", "mal": ["SL-1-01.1","SL-1-01.2","SL-1-01.3"], "status": "planerad" }
+            { "id": "SL-1-01-01", "typ": "teori", "titel": "Trä, tyg och metall", "mal": ["SL-1-01.1"], "status": "utkast" },
+            { "id": "SL-1-01-02", "typ": "ovning", "titel": "Vad är saken gjord av?", "mal": ["SL-1-01.1"], "status": "utkast" },
+            { "id": "SL-1-01-03", "typ": "teori", "titel": "Hårt, mjukt, böjligt", "mal": ["SL-1-01.2"], "status": "utkast" },
+            { "id": "SL-1-01-04", "typ": "laboration", "titel": "Känn, böj och knacka", "mal": ["SL-1-01.2"], "status": "utkast" },
+            { "id": "SL-1-01-05", "typ": "teori", "titel": "Rätt material till rätt sak", "mal": ["SL-1-01.3"], "status": "utkast" },
+            { "id": "SL-1-01-06", "typ": "ovning", "titel": "En stekpanna av tyg?", "mal": ["SL-1-01.3"], "status": "utkast" },
+            { "id": "SL-1-01-07", "typ": "sammanfattning", "titel": "Sammanfattning: Tre material: trä, tyg och metall", "mal": ["SL-1-01.1","SL-1-01.2","SL-1-01.3"], "status": "utkast" },
+            { "id": "SL-1-01-08", "typ": "diagnos", "titel": "Diagnos: Tre material: trä, tyg och metall", "mal": ["SL-1-01.1","SL-1-01.2","SL-1-01.3"], "status": "utkast" },
+            { "id": "SL-1-01-09", "typ": "repetition", "titel": "En gång till: Tre material: trä, tyg och metall", "mal": ["SL-1-01.1","SL-1-01.2","SL-1-01.3"], "status": "utkast" },
+            { "id": "SL-1-01-10", "typ": "utmaning", "titel": "Utmaning: Tre material: trä, tyg och metall", "mal": ["SL-1-01.1","SL-1-01.2","SL-1-01.3"], "status": "utkast" }
           ] }
       ] },
     { "ak": "2",
