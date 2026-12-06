@@ -394,16 +394,16 @@
       "Straff finns bara för att hämnas."
      ],
      "blad": [
-      { "id": "SH-6-03-01", "typ": "teori", "titel": "I rättssalen", "mal": ["SH-6-03.1"], "status": "planerad" },
-      { "id": "SH-6-03-02", "typ": "ovning", "titel": "Rollkort: rättegången om den stulna cykeln", "mal": ["SH-6-03.1"], "status": "planerad" },
-      { "id": "SH-6-03-03", "typ": "teori", "titel": "Påföljder – vad händer efter domen?", "mal": ["SH-6-03.2"], "status": "planerad" },
-      { "id": "SH-6-03-04", "typ": "ovning", "titel": "Vilken påföljd?", "mal": ["SH-6-03.2"], "status": "planerad" },
-      { "id": "SH-6-03-05", "typ": "teori", "titel": "Varför begår människor brott – och vad kostar det?", "mal": ["SH-6-03.3"], "status": "planerad" },
-      { "id": "SH-6-03-06", "typ": "ovning", "titel": "Brottets följder", "mal": ["SH-6-03.3"], "status": "planerad" },
-      { "id": "SH-6-03-07", "typ": "sammanfattning", "titel": "Sammanfattning: Brott och straff", "mal": ["SH-6-03.1", "SH-6-03.2", "SH-6-03.3"], "status": "planerad" },
-      { "id": "SH-6-03-08", "typ": "diagnos", "titel": "Diagnos: Brott och straff", "mal": ["SH-6-03.1", "SH-6-03.2", "SH-6-03.3"], "status": "planerad" },
-      { "id": "SH-6-03-09", "typ": "repetition", "titel": "En gång till: brott och straff", "mal": ["SH-6-03.1", "SH-6-03.2", "SH-6-03.3"], "status": "planerad" },
-      { "id": "SH-6-03-10", "typ": "utmaning", "titel": "Utmaning: Du är nämndeman", "mal": ["SH-6-03.1", "SH-6-03.2", "SH-6-03.3"], "status": "planerad" }
+      { "id": "SH-6-03-01", "typ": "teori", "titel": "I rättssalen", "mal": ["SH-6-03.1"], "status": "utkast" },
+      { "id": "SH-6-03-02", "typ": "ovning", "titel": "Rollkort: rättegången om den stulna cykeln", "mal": ["SH-6-03.1"], "status": "utkast" },
+      { "id": "SH-6-03-03", "typ": "teori", "titel": "Påföljder – vad händer efter domen?", "mal": ["SH-6-03.2"], "status": "utkast" },
+      { "id": "SH-6-03-04", "typ": "ovning", "titel": "Vilken påföljd?", "mal": ["SH-6-03.2"], "status": "utkast" },
+      { "id": "SH-6-03-05", "typ": "teori", "titel": "Varför begår människor brott – och vad kostar det?", "mal": ["SH-6-03.3"], "status": "utkast" },
+      { "id": "SH-6-03-06", "typ": "ovning", "titel": "Brottets följder", "mal": ["SH-6-03.3"], "status": "utkast" },
+      { "id": "SH-6-03-07", "typ": "sammanfattning", "titel": "Sammanfattning: Brott och straff", "mal": ["SH-6-03.1", "SH-6-03.2", "SH-6-03.3"], "status": "utkast" },
+      { "id": "SH-6-03-08", "typ": "diagnos", "titel": "Diagnos: Brott och straff", "mal": ["SH-6-03.1", "SH-6-03.2", "SH-6-03.3"], "status": "utkast" },
+      { "id": "SH-6-03-09", "typ": "repetition", "titel": "En gång till: brott och straff", "mal": ["SH-6-03.1", "SH-6-03.2", "SH-6-03.3"], "status": "utkast" },
+      { "id": "SH-6-03-10", "typ": "utmaning", "titel": "Utmaning: Du är nämndeman", "mal": ["SH-6-03.1", "SH-6-03.2", "SH-6-03.3"], "status": "utkast" }
      ]
     },
     {
