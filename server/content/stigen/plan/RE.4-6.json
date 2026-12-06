@@ -114,16 +114,16 @@
       "Det som är tillåtet är alltid rätt."
      ],
      "blad": [
-      { "id": "RE-4-03-01", "typ": "teori", "titel": "Etik och moral", "mal": ["RE-4-03.1"], "status": "planerad" },
-      { "id": "RE-4-03-02", "typ": "ovning", "titel": "Tanken och handlingen", "mal": ["RE-4-03.1"], "status": "planerad" },
-      { "id": "RE-4-03-03", "typ": "teori", "titel": "Dilemman – när inget svar är lätt", "mal": ["RE-4-03.2"], "status": "planerad" },
-      { "id": "RE-4-03-04", "typ": "ovning", "titel": "Dilemmakorten", "mal": ["RE-4-03.2"], "status": "planerad" },
-      { "id": "RE-4-03-05", "typ": "teori", "titel": "Samma regel i många religioner", "mal": ["RE-4-03.3"], "status": "planerad" },
-      { "id": "RE-4-03-06", "typ": "ovning", "titel": "Gyllene regeln på prov", "mal": ["RE-4-03.3"], "status": "planerad" },
-      { "id": "RE-4-03-07", "typ": "sammanfattning", "titel": "Sammanfattning: Vad är rätt?", "mal": ["RE-4-03.1", "RE-4-03.2", "RE-4-03.3"], "status": "planerad" },
-      { "id": "RE-4-03-08", "typ": "diagnos", "titel": "Diagnos: Vad är rätt?", "mal": ["RE-4-03.1", "RE-4-03.2", "RE-4-03.3"], "status": "planerad" },
-      { "id": "RE-4-03-09", "typ": "repetition", "titel": "En gång till: etik i vardagen", "mal": ["RE-4-03.1", "RE-4-03.2", "RE-4-03.3"], "status": "planerad" },
-      { "id": "RE-4-03-10", "typ": "utmaning", "titel": "Utmaning: Skeppsbrottet", "mal": ["RE-4-03.1", "RE-4-03.2", "RE-4-03.3"], "status": "planerad" }
+      { "id": "RE-4-03-01", "typ": "teori", "titel": "Etik och moral", "mal": ["RE-4-03.1"], "status": "utkast" },
+      { "id": "RE-4-03-02", "typ": "ovning", "titel": "Tanken och handlingen", "mal": ["RE-4-03.1"], "status": "utkast" },
+      { "id": "RE-4-03-03", "typ": "teori", "titel": "Dilemman – när inget svar är lätt", "mal": ["RE-4-03.2"], "status": "utkast" },
+      { "id": "RE-4-03-04", "typ": "ovning", "titel": "Dilemmakorten", "mal": ["RE-4-03.2"], "status": "utkast" },
+      { "id": "RE-4-03-05", "typ": "teori", "titel": "Samma regel i många religioner", "mal": ["RE-4-03.3"], "status": "utkast" },
+      { "id": "RE-4-03-06", "typ": "ovning", "titel": "Gyllene regeln på prov", "mal": ["RE-4-03.3"], "status": "utkast" },
+      { "id": "RE-4-03-07", "typ": "sammanfattning", "titel": "Sammanfattning: Vad är rätt?", "mal": ["RE-4-03.1", "RE-4-03.2", "RE-4-03.3"], "status": "utkast" },
+      { "id": "RE-4-03-08", "typ": "diagnos", "titel": "Diagnos: Vad är rätt?", "mal": ["RE-4-03.1", "RE-4-03.2", "RE-4-03.3"], "status": "utkast" },
+      { "id": "RE-4-03-09", "typ": "repetition", "titel": "En gång till: etik i vardagen", "mal": ["RE-4-03.1", "RE-4-03.2", "RE-4-03.3"], "status": "utkast" },
+      { "id": "RE-4-03-10", "typ": "utmaning", "titel": "Utmaning: Skeppsbrottet", "mal": ["RE-4-03.1", "RE-4-03.2", "RE-4-03.3"], "status": "utkast" }
      ]
     }
    ]
