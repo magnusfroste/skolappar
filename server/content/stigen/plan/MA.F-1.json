@@ -3326,7 +3326,7 @@
               "mal": [
                 "MA-1-10.1"
               ],
-              "status": "planerad"
+              "status": "utkast"
             },
             {
               "id": "MA-1-10-02",
@@ -3335,7 +3335,7 @@
               "mal": [
                 "MA-1-10.1"
               ],
-              "status": "planerad"
+              "status": "utkast"
             },
             {
               "id": "MA-1-10-03",
@@ -3344,7 +3344,7 @@
               "mal": [
                 "MA-1-10.2"
               ],
-              "status": "planerad"
+              "status": "utkast"
             },
             {
               "id": "MA-1-10-04",
@@ -3354,7 +3354,7 @@
                 "MA-1-10.1",
                 "MA-1-10.2"
               ],
-              "status": "planerad"
+              "status": "utkast"
             },
             {
               "id": "MA-1-10-05",
@@ -3364,7 +3364,7 @@
                 "MA-1-10.1",
                 "MA-1-10.2"
               ],
-              "status": "planerad"
+              "status": "utkast"
             },
             {
               "id": "MA-1-10-06",
@@ -3374,7 +3374,7 @@
                 "MA-1-10.1",
                 "MA-1-10.2"
               ],
-              "status": "planerad"
+              "status": "utkast"
             },
             {
               "id": "MA-1-10-07",
@@ -3383,7 +3383,7 @@
               "mal": [
                 "MA-1-10.3"
               ],
-              "status": "planerad"
+              "status": "utkast"
             },
             {
               "id": "MA-1-10-08",
@@ -3392,7 +3392,7 @@
               "mal": [
                 "MA-1-10.3"
               ],
-              "status": "planerad"
+              "status": "utkast"
             },
             {
               "id": "MA-1-10-09",
@@ -3403,7 +3403,7 @@
                 "MA-1-10.2",
                 "MA-1-10.3"
               ],
-              "status": "planerad"
+              "status": "utkast"
             },
             {
               "id": "MA-1-10-10",
@@ -3414,7 +3414,7 @@
                 "MA-1-10.2",
                 "MA-1-10.3"
               ],
-              "status": "planerad"
+              "status": "utkast"
             },
             {
               "id": "MA-1-10-11",
@@ -3425,7 +3425,7 @@
                 "MA-1-10.2",
                 "MA-1-10.3"
               ],
-              "status": "planerad"
+              "status": "utkast"
             },
             {
               "id": "MA-1-10-12",
@@ -3436,7 +3436,7 @@
                 "MA-1-10.2",
                 "MA-1-10.3"
               ],
-              "status": "planerad"
+              "status": "utkast"
             }
           ]
         },
