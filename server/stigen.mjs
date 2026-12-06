@@ -26,7 +26,6 @@ export const TYPES = {
   repetition: 'Repetition', utmaning: 'Utmaning', sammanfattning: 'Sammanfattning', projekt: 'Projekt',
 };
 export const STATUSES = { planerad: 'Planerat', utkast: 'Utkast', granskad: 'Granskat', utprovad: 'Utprovat i klass' };
-export const DRAFT_NOTE = 'Utkast – inte granskat av en lärare än';
 const WRITTEN = ['utkast', 'granskad', 'utprovad'];
 const TEACHING = ['teori', 'las', 'ovning', 'skriv', 'laboration', 'projekt'];
 const TERMS = { ht: 'höst', vt: 'vår' };
@@ -273,12 +272,11 @@ export function loadStigen({ curriculum, dir = defaultDir, siteUrl = 'https://ww
     return {
       kind: 'coverage', status: 200, path: `${STIGEN_BASE}/tackning`,
       title: 'Hur långt har vi kommit? Stigens täckning',
-      description: `Stigen i siffror, rakt ur filerna: ${sum.totalt || 0} blad i planerna, ${sum.skrivna || 0} skrivna, ${sum.granskade || 0} granskade av en person och ${sum.utprovade || 0} utprovade i en klass – och vad som återstår.`,
+      description: `Stigen i siffror, rakt ur filerna: ${sum.totalt || 0} blad i planerna, ${sum.skrivna || 0} skrivna, i ${sum.enheter || 0} arbetsområden – och vad som återstår.`,
       h1: 'Hur långt har vi kommit?',
       lead: 'Stigen ska räcka från förskoleklass till årskurs 9 i alla ämnen. Här står hur mycket som finns i dag – räknat rakt ur filerna, inget avrundat uppåt.',
       legend: [
         { status: 'planerad', namn: STATUSES.planerad, text: 'Bladet står i planen men är inte skrivet.' },
-        { status: 'utkast', namn: STATUSES.utkast, text: 'Bladet är skrivet, av en AI eller en person, men ingen lärare har granskat det.' },
         { status: 'granskad', namn: STATUSES.granskad, text: 'En person har kontrollerat fakta och språk.' },
         { status: 'utprovad', namn: STATUSES.utprovad, text: 'Bladet har använts i en klass och justerats efter det.' },
       ],
@@ -312,7 +310,7 @@ export function loadStigen({ curriculum, dir = defaultDir, siteUrl = 'https://ww
         : 'Målet är att en elev ska kunna gå hela vägen från F till 9 med bladen. Dit är det en bit kvar.',
       feedback: { text: 'Ser du något som kan bli bättre? Lämna gärna synpunkter, så rättar vi och blir bättre – tillsammans.', label: 'Skriv till oss', href: `mailto:info@skolappar.org?subject=${encodeURIComponent('Synpunkter på Stigen')}` },
       kotten: 'Från skärm till pärm! I apparna tränar du, med penna och papper visar du vad du kan. Det ena utesluter inte det andra.',
-      draft: 'Blad märkta Utkast är skrivna men inte granskade av en lärare än. Läs dem med den blicken – och rapportera gärna fel.',
+      free: 'Fritt att använda och fritt att dela – i klassen, hemma och vidare till andra. Lärande för en bättre framtid.',
       paper: 'Ingen inloggning, och ingenting sparas om någon elev. Vad eleven kan bockar hen av på papperet: i rutan vid varje mål och i checklistan på häftets framsida.',
       grades: GRADES.map((g) => ({ ak: g, namn: g === 'F' ? 'F' : g, long: gradeLabel(g) })),
       totals: total,
@@ -463,7 +461,7 @@ export function loadStigen({ curriculum, dir = defaultDir, siteUrl = 'https://ww
     const sources = (Array.isArray(sheet.meta.kallor) ? sheet.meta.kallor : sheet.meta.kallor ? [sheet.meta.kallor] : []).map(String);
     return {
       id: sheet.id, titel: sheet.titel, typ: sheet.typ, typ_namn: TYPES[sheet.typ] || sheet.typ,
-      status: sheet.status, status_namn: STATUSES[sheet.status], draft: sheet.status === 'utkast' ? DRAFT_NOTE : '',
+      status: sheet.status, status_namn: STATUSES[sheet.status],
       version: Number(sheet.meta.version) || 1, andrat: sheet.meta.andrat ? String(sheet.meta.andrat) : '', sidor: sheet.meta.sidor === 2 ? 2 : 1,
       subject: subjectView(s), ak: sheet.ak, ak_namn: gradeLabel(sheet.ak), young: ['F', '1', '2', '3'].includes(sheet.ak),
       band: ['F', '1'].includes(sheet.ak) ? 'f-1' : Number(sheet.ak) <= 3 ? '2-3' : Number(sheet.ak) <= 6 ? '4-6' : '7-9',
@@ -622,14 +620,14 @@ export function loadStigen({ curriculum, dir = defaultDir, siteUrl = 'https://ww
 const link = (path, text) => (path ? `<a href="${esc(path)}">${esc(text)}</a>` : esc(text));
 const quote = (text) => `<blockquote>${esc(text)}</blockquote>`;
 const cite = (ref) => (ref ? `<p><cite>${esc(ref.label)} (${esc(ref.regulation)})</cite></p>` : '');
-const sheetItem = (b) => `<li>${b.written ? link(b.path, b.titel) : esc(b.titel)} – ${esc(lc(b.typ_namn))}, ${esc(lc(b.status_namn))} (${esc(b.id)})</li>`;
+const sheetItem = (b) => `<li>${b.written ? link(b.path, b.titel) : esc(b.titel)} – ${esc(lc(b.typ_namn))}${b.status === 'utkast' ? '' : `, ${esc(lc(b.status_namn))}`} (${esc(b.id)})</li>`;
 const counts = (c) => `${c.skrivna} av ${c.totalt} blad skrivna${c.granskade ? `, ${c.granskade} granskade` : ''}`;
 
 /** The text of a page model for #root. Words of the curriculum stand in <blockquote>, exact. */
 export function stigenHtml(m) {
   let out = `<h1>${esc(m.h1)}</h1><p>${esc(m.lead)}</p>`;
   if (m.kind === 'overview') {
-    out += `<p>${esc(m.kotten)}</p><p>${esc(m.aim)} ${link(m.coverage.path, m.coverage.label)}</p><p>${esc(m.feedback.text)} <a href="${esc(m.feedback.href)}">${esc(m.feedback.label)}</a></p><p>${esc(m.draft)}</p><p>${esc(m.paper)}</p>`;
+    out += `<p>${esc(m.kotten)}</p><p>${esc(m.aim)} ${link(m.coverage.path, m.coverage.label)}</p><p>${esc(m.feedback.text)} <a href="${esc(m.feedback.href)}">${esc(m.feedback.label)}</a></p><p>${esc(m.free)}</p><p>${esc(m.paper)}</p>`;
     out += m.subjects.map((s) => `<h2>${link(s.planned ? s.path : null, s.namn)}</h2><p>${s.cells.filter(Boolean).map((c) => (c.path ? `${link(c.path, c.ak === 'F' ? 'Förskoleklass' : `Åk ${c.ak}`)} (${c.enheter} enheter, ${c.skrivna} av ${c.totalt} blad skrivna)` : `${c.ak === 'F' ? 'Förskoleklass' : `Åk ${c.ak}`} (ingen plan än)`)).join(' · ')}</p>`).join('');
   } else if (m.kind === 'subject') {
     if (m.ide) out += `<p>${esc(m.ide)}</p>`;
@@ -663,7 +661,6 @@ export function stigenHtml(m) {
   } else if (m.kind === 'sheet') {
     const s = m.sheet;
     out += `<p>${link(s.subject.path, s.subject.namn)} · ${link(s.grade.path, s.grade.namn)} · ${link(s.unit.path, s.unit.titel)} · blad ${s.number.index} av ${s.number.of} · ${esc(s.id)}, version ${s.version}</p>`;
-    if (s.draft) out += `<p><strong>${esc(s.draft)}.</strong></p>`;
     if (s.mal.length) out += `<ul>${s.mal.map((g) => `<li>${esc(g.text)}</li>`).join('')}</ul>`;
     out += `<article>${s.parts.filter((p) => p.kind === 'html').map((p) => p.html.replace(/<p class="sg-screen">.*?<\/p>/g, '')).join('')}</article>`;
     out += `<p>${[m.prev && link(m.prev.path, `Förra bladet: ${m.prev.titel}`), m.next && link(m.next.path, `Nästa blad: ${m.next.titel}`)].filter(Boolean).join(' · ')}</p>`;
@@ -671,8 +668,8 @@ export function stigenHtml(m) {
     out += `<p>${link(m.unit.path, m.unit.titel)}</p>`;
   } else if (m.kind === 'coverage') {
     const t = m.totals;
-    out += `<p>${t.totalt || 0} blad i planerna: ${t.skrivna || 0} skrivna, ${t.granskade || 0} granskade, ${t.utprovade || 0} utprovade i klass.</p>`;
-    out += `<table><thead><tr><th>Ämne</th><th>Årskurs</th><th>Enheter</th><th>Planerade</th><th>Skrivna</th><th>Granskade</th><th>Utprovade</th></tr></thead><tbody>${m.rows.map((r) => `<tr><td>${esc(r.amne_namn)}</td><td>${link(r.path, r.ak_namn)}</td><td>${r.enheter}</td><td>${r.totalt}</td><td>${r.skrivna}</td><td>${r.granskade}</td><td>${r.utprovade}</td></tr>`).join('')}</tbody></table>`;
+    out += `<p>${t.totalt || 0} blad i planerna: ${t.skrivna || 0} skrivna, i ${t.enheter || 0} arbetsområden.</p>`;
+    out += `<table><thead><tr><th>Ämne</th><th>Årskurs</th><th>Enheter</th><th>Planerade</th><th>Skrivna</th></tr></thead><tbody>${m.rows.map((r) => `<tr><td>${esc(r.amne_namn)}</td><td>${link(r.path, r.ak_namn)}</td><td>${r.enheter}</td><td>${r.totalt}</td><td>${r.skrivna}</td></tr>`).join('')}</tbody></table>`;
     if (m.subjects_without_plan.length) out += `<p>Ämnen utan plan än: ${m.subjects_without_plan.map((s) => esc(s.namn)).join(', ')}.</p>`;
     out += `<p>${link(STIGEN_BASE, 'Hela Stigen')}</p>`;
   }

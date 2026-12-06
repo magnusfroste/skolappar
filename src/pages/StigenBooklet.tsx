@@ -190,11 +190,6 @@ export default function StigenBooklet() {
               options={[{ value: 'sv', label: 'Svartvitt' }, { value: 'farg', label: 'Färg' }]} />
             <Link to={u.path} className="inline-flex items-center gap-1.5 text-sm font-semibold text-primary hover:underline"><ArrowLeft className="h-4 w-4" aria-hidden="true" /> Arbetsområdet</Link>
           </div>
-          {sheets.some((s) => s.draft) && (
-            <p data-draft className="mt-3 rounded-xl bg-amber-50 px-4 py-3 text-sm leading-relaxed text-amber-950 ring-1 ring-amber-300">
-              <b>{sheets.filter((s) => s.draft).length} av {sheets.length} blad är utkast</b> – inte granskade av en lärare än. Det står längst ner på varje sådant blad.
-            </p>
-          )}
         </div>
 
         <div className="sg-cols grid gap-6 lg:grid-cols-2" onClick={inner} data-booklet={u.id} data-ready={laidOut ? '1' : undefined} data-pages={total || undefined} data-key-pages={keyTotal || undefined}>

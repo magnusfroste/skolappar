@@ -57,7 +57,6 @@ article.st-sheet.sg-sheet[data-fit="3"] { --sg-fit: 0.85; --sg-linefit: 0.9; lin
 .sg-next-head .st-line { margin-bottom: 0.6mm; }
 .sg-foot { margin-top: auto; display: flex; align-items: baseline; justify-content: space-between; gap: 4mm; font-size: 7.5pt; font-weight: 700; color: var(--muted); border-top: 0.25mm solid var(--line); padding-top: 1.2mm; line-height: 1.25; }
 .sg-foot span:last-child { text-align: right; flex: none; }
-.sg-foot .sg-foot-draft { color: var(--ink); font-weight: 900; }
 
 /* ---------- the body: parts under each other ---------- */
 .sg-body { flex: 1 1 auto; min-height: 0; display: flex; flex-direction: column; gap: var(--sg-gap); }

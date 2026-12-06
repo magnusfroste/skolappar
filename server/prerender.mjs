@@ -263,7 +263,7 @@ export function pageFor(path, { store, siteUrl, laroplan, stigen }) {
         ...(m.kind === 'sheet' ? [{
           '@context': 'https://schema.org', '@type': 'LearningResource', name: s.titel, description: m.description, url: canonical(m.path), inLanguage: 'sv-SE',
           isAccessibleForFree: true, learningResourceType: s.typ_namn, about: s.subject.namn, educationalLevel: s.ak_namn, version: String(s.version),
-          creativeWorkStatus: s.status_namn, teaches: s.mal.map((g) => g.text), isPartOf: { '@type': 'Course', name: s.unit.titel, url: canonical(s.unit.path) },
+          ...(s.status === 'utkast' ? {} : { creativeWorkStatus: s.status_namn }), teaches: s.mal.map((g) => g.text), isPartOf: { '@type': 'Course', name: s.unit.titel, url: canonical(s.unit.path) },
           educationalAlignment: s.laroplan.filter((x) => x.text).map((x) => ({ '@type': 'AlignmentObject', alignmentType: 'teaches', educationalFramework: x.label, targetName: x.area, targetDescription: x.text })),
         }] : []),
       ],

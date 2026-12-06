@@ -10,7 +10,7 @@ import { join } from 'node:path';
 import { startServer, api } from './helpers.mjs';
 import { checkStigen } from '../../scripts/stigen-check.mjs';
 import { loadCurriculum } from '../curriculum.mjs';
-import { loadStigen, stigenHtml, GRADES, STIGEN_BASE, DRAFT_NOTE } from '../stigen.mjs';
+import { loadStigen, stigenHtml, GRADES, STIGEN_BASE } from '../stigen.mjs';
 import { parseSheet, parseTasks, GENERATOR_TEMPLATES } from '../stigen-format.mjs';
 import { renderSheet, inline } from '../stigen-render.mjs';
 import { sanitizeSvg } from '../stigen-svg.mjs';
@@ -63,7 +63,7 @@ describe('Stigen: the files', () => {
     for (const p of u.laroplan) assert.ok(curriculum.isQuote(p.text), p.id);
     const first = stigen.sheet('BI-5-02-01');
     assert.equal(first.status, 'utkast');
-    assert.equal(first.draft, DRAFT_NOTE);
+    assert.equal(first.draft, undefined, 'a written sheet carries no draft label');
     assert.equal(first.file, 'server/content/stigen/blad/BI/5/BI-5-02/BI-5-02-01.md');
     assert.equal(stigen.neighbours('BI-5-02-01').next.id, 'BI-5-02-02');
     assert.equal(stigen.neighbours('BI-5-02-02').prev.id, 'BI-5-02-01');
@@ -262,7 +262,7 @@ describe('Stigen: a plan and its sheets from files (a small tree of its own)', (
     assert.deepEqual([ma.cells[4].enheter, ma.cells[4].totalt, ma.cells[4].skrivna, ma.cells[4].path], [2, 6, 4, '/stigen/matematik/ak-4']);
     assert.equal(ma.cells[1].path, null, 'a grade of the subject without a plan yet');
     assert.equal(o.subjects[1].planned, false);
-    assert.match(o.draft, /Utkast.*inte granskade av en lärare/);
+    assert.match(o.free, /Fritt att använda och fritt att dela.*Lärande för en bättre framtid/);
     assert.match(o.paper, /ingenting sparas om någon elev/i);
 
     const g = st.page('/stigen/matematik/ak-4');
@@ -286,7 +286,7 @@ describe('Stigen: a plan and its sheets from files (a small tree of its own)', (
     assert.deepEqual([u.written, u.pages, u.number.index, u.number.of], [3, 4, 1, 2]);
     assert.deepEqual([u.prev.id, u.next.id], ['MA-3-01', 'MA-4-02']);
     const html = stigenHtml(u);
-    assert.match(html, /<li><a href="\/stigen\/blad\/MA-4-01-01">Vad är ett bråk\?<\/a> – teori, utkast \(MA-4-01-01\)<\/li>/);
+    assert.match(html, /<li><a href="\/stigen\/blad\/MA-4-01-01">Vad är ett bråk\?<\/a> – teori \(MA-4-01-01\)<\/li>/, 'no draft label');
     assert.match(html, /<li>Blad MA-4-01-03 – övning, planerat \(MA-4-01-03\)<\/li>/, 'a planned sheet is named, never linked');
 
     const b = st.page('/stigen/enhet/MA-4-01/hafte');
@@ -561,7 +561,7 @@ describe('Stigen: on the server', () => {
     const sheet = (await pub('GET', '/stigen/blad/BI-5-02-01')).text;
     assert.match(sheet, /<title>Fotosyntesen – teori i biologi, åk 5 \| Skolappar<\/title>/);
     assert.match(sheet, /"@type":"LearningResource"/);
-    assert.match(sheet, /Utkast – inte granskat av en lärare än/);
+    assert.doesNotMatch(sheet, /Utkast|inte granskat/);
     assert.match(sheet, /<h2>Växten gör sin egen mat<\/h2>/);
     assert.doesNotMatch(sheet.slice(sheet.indexOf('<main class="ssr">')), /solljus, vatten och koldioxid<\/span>|Till läraren|Bilden är inte ritad/, 'the pupil\'s text only');
     assert.match((await pub('GET', '/stigen')).text, /<h2><a href="\/stigen\/biologi">Biologi<\/a><\/h2>/);

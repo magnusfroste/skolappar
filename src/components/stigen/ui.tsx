@@ -28,6 +28,8 @@ const STATUS_STYLE: Record<Status, string> = {
   utprovad: 'border-emerald-300 bg-emerald-50 text-emerald-950',
 };
 export function StatusBadge({ status, name, className }: { status: Status; name: string; className?: string }) {
+  // a written sheet is shown as it is: no "Utkast" label – only planned, reviewed or tried in a class
+  if (status === 'utkast') return null;
   return <span data-status={status} className={cn('inline-flex h-6 flex-none items-center whitespace-nowrap rounded-full border px-2.5 text-xs font-bold', STATUS_STYLE[status], className)}>{name}</span>;
 }
 

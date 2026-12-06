@@ -25,7 +25,7 @@ export interface UnitModel extends Omit<UnitLine, 'blad'> {
 }
 
 export interface SheetModel {
-  id: string; titel: string; typ: string; typ_namn: string; status: Status; status_namn: string; draft: string;
+  id: string; titel: string; typ: string; typ_namn: string; status: Status; status_namn: string;
   version: number; andrat: string; sidor: number; subject: SubjectRef; ak: string; ak_namn: string; young: boolean;
   band: 'f-1' | '2-3' | '4-6' | '7-9'; unit: { id: string; titel: string; path: string }; grade: { ak: string; namn: string; path: string };
   number: { index: number; of: number; written: number; written_of: number }; mal: Goal[];
@@ -39,7 +39,7 @@ interface Nav { grades: { ak: string; namn: string; path: string | null; current
 interface Neighbour { id: string; titel: string; path: string; typ_namn?: string; planned_between?: number; same_unit?: boolean }
 
 export interface OverviewModel extends Base {
-  kind: 'overview'; aim: string; kotten: string; feedback: { text: string; label: string; href: string }; draft: string; paper: string;
+  kind: 'overview'; aim: string; kotten: string; feedback: { text: string; label: string; href: string }; free: string; paper: string;
   grades: { ak: string; namn: string; long: string }[];
   totals: { totalt: number; skrivna: number; granskade: number; enheter: number };
   subjects: (SubjectRef & { planned: boolean; cells: ({ ak: string; path: string | null; enheter: number; veckor: number; totalt: number; skrivna: number; granskade: number } | null)[] })[];

@@ -1,7 +1,7 @@
 import { useEffect, type ReactNode } from 'react';
 import { Link, Navigate, useLocation, useNavigate } from 'react-router-dom';
 import { useQuery } from '@tanstack/react-query';
-import { ArrowLeft, ArrowRight, BookOpenText, CheckCircle2, CircleDashed, Flag, GraduationCap, Printer, Route as RouteIcon, TriangleAlert } from 'lucide-react';
+import { ArrowLeft, ArrowRight, BookOpenText, CheckCircle2, CircleDashed, Flag, GraduationCap, Heart, Printer, Route as RouteIcon, TriangleAlert } from 'lucide-react';
 import { api } from '@/lib/api';
 import { cn } from '@/lib/utils';
 import { SEO } from '@/components/SEO';
@@ -77,8 +77,8 @@ function Overview({ m }: { m: OverviewModel }) {
         <p className="relative rounded-2xl bg-primary/10 px-4 py-3 text-[1rem] font-semibold leading-relaxed text-foreground">{m.kotten}</p>
       </div>
       <div className="mt-5 grid gap-3 md:grid-cols-2">
-        <p data-draft className="flex gap-2.5 rounded-xl bg-amber-50 px-4 py-3 text-[0.95rem] leading-relaxed text-amber-950 ring-1 ring-amber-300">
-          <TriangleAlert className="mt-0.5 h-5 w-5 flex-none text-amber-600" aria-hidden="true" /><span>{m.draft}</span>
+        <p data-free className="flex gap-2.5 rounded-xl bg-card px-4 py-3 text-[0.95rem] leading-relaxed ring-1 ring-border">
+          <Heart className="mt-0.5 h-5 w-5 flex-none text-primary" aria-hidden="true" /><span>{m.free}</span>
         </p>
         <p className="flex gap-2.5 rounded-xl bg-card px-4 py-3 text-[0.95rem] leading-relaxed ring-1 ring-border">
           <CheckCircle2 className="mt-0.5 h-5 w-5 flex-none text-primary" aria-hidden="true" /><span>{m.paper}</span>
@@ -487,12 +487,9 @@ function Coverage({ m }: { m: CoverageModel }) {
       <div className="mt-6 grid grid-cols-2 gap-3 md:grid-cols-4" data-totals>
         <Tile n={t.totalt} label="blad i planerna" hint={areas(t.enheter)} />
         <Tile n={t.skrivna} label="skrivna" hint={`${t.planerad} återstår att skriva`} />
-        <Tile n={t.granskade} label="granskade av en lärare" hint={`${t.utkast} är utkast`} />
-        <Tile n={t.utprovade} label="utprovade i en klass" />
+        <Tile n={t.enheter} label="arbetsområden" />
+        <Tile n={t.mal} label="mål i planerna" hint={`${t.mal_utan_skrivet_blad} utan skrivet blad`} />
       </div>
-      <ul className="mt-4 flex flex-wrap gap-x-5 gap-y-2 text-sm">
-        {m.legend.map((l) => <li key={l.status} className="flex items-center gap-2"><StatusBadge status={l.status} name={l.namn} /><span className="text-muted-foreground">{l.text}</span></li>)}
-      </ul>
 
       <section className="mt-10" aria-labelledby="tabell">
         <h2 id="tabell" className="text-2xl font-heading font-black">Per ämne och årskurs</h2>
@@ -502,7 +499,7 @@ function Coverage({ m }: { m: CoverageModel }) {
               <thead className="bg-muted/60">
                 <tr>
                   <th scope="col" className={th}>Ämne</th><th scope="col" className={th}>Årskurs</th><th scope="col" className={th}>Områden</th>
-                  <th scope="col" className={th}>Planerade blad</th><th scope="col" className={th}>Skrivna</th><th scope="col" className={th}>Granskade</th><th scope="col" className={th}>Utprovade</th>
+                  <th scope="col" className={th}>Planerade blad</th><th scope="col" className={th}>Skrivna</th>
                   <th scope="col" className={th} title="Mål som inget skrivet blad övar än">Mål utan skrivet blad</th><th scope="col" className={th} title="Figurer som bara är beskrivna">Bilder att rita</th>
                 </tr>
               </thead>
@@ -514,8 +511,6 @@ function Coverage({ m }: { m: CoverageModel }) {
                     <td className={td}>{r.enheter}</td>
                     <td className={td}>{r.totalt}</td>
                     <td className={td}><span className="inline-flex items-center justify-end gap-2">{r.skrivna}<Bar done={r.skrivna} of={r.totalt} className="w-14" /></span></td>
-                    <td className={td}>{r.granskade}</td>
-                    <td className={td}>{r.utprovade}</td>
                     <td className={td}>{r.mal_utan_skrivet_blad} <span className="text-muted-foreground">av {r.mal}</span></td>
                     <td className={td}>{r.rita}</td>
                   </tr>
@@ -524,7 +519,7 @@ function Coverage({ m }: { m: CoverageModel }) {
               <tfoot>
                 <tr className="border-t-2 border-border bg-muted/40 font-bold">
                   <th scope="row" colSpan={2} className="px-2.5 py-2 text-left">Alla</th>
-                  <td className={td}>{t.enheter}</td><td className={td}>{t.totalt}</td><td className={td}>{t.skrivna}</td><td className={td}>{t.granskade}</td><td className={td}>{t.utprovade}</td>
+                  <td className={td}>{t.enheter}</td><td className={td}>{t.totalt}</td><td className={td}>{t.skrivna}</td>
                   <td className={td}>{t.mal_utan_skrivet_blad} <span className="font-normal text-muted-foreground">av {t.mal}</span></td><td className={td}>{t.rita}</td>
                 </tr>
               </tfoot>

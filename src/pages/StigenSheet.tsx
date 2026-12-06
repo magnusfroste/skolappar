@@ -95,12 +95,6 @@ export default function StigenSheet() {
               <Button variant="outline" className="rounded-full" onClick={() => print('facit')}>Skriv ut facit</Button>
             </div>
           </div>
-          {s.draft && (
-            <p data-draft className="mt-4 flex items-start gap-2.5 rounded-xl bg-amber-50 px-4 py-3 text-[0.95rem] leading-relaxed text-amber-950 ring-1 ring-amber-300">
-              <MessageSquareWarning className="mt-0.5 h-5 w-5 flex-none text-amber-600" aria-hidden="true" />
-              <span><b>{s.draft}.</b> Läs bladet med den blicken, och <a href={data.report.href} className="font-semibold underline underline-offset-4">säg till om något är fel</a>.</span>
-            </p>
-          )}
           <div className="mt-4 flex flex-col gap-3 rounded-3xl border border-border bg-card p-4">
             <ul className="space-y-1.5">
               {s.mal.map((g) => (
