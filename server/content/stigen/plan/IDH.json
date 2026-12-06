@@ -486,17 +486,17 @@
           ],
           "missuppfattningar": ["Vissa idrotter är för tjejer och andra för killar.","Den som har en funktionsnedsättning kan inte delta i idrott."],
           "blad": [
-            { "id": "IDH-5-04-01", "typ": "teori", "titel": "Räkna till åtta", "mal": ["IDH-5-04.1"], "status": "planerad" },
-            { "id": "IDH-5-04-02", "typ": "teori", "titel": "Danser förr och nu", "mal": ["IDH-5-04.2"], "status": "planerad" },
-            { "id": "IDH-5-04-03", "typ": "ovning", "titel": "Läs dansbeskrivningen", "mal": ["IDH-5-04.2"], "status": "planerad" },
-            { "id": "IDH-5-04-04", "typ": "laboration", "titel": "Skapa en kombination", "mal": ["IDH-5-04.3"], "status": "planerad" },
-            { "id": "IDH-5-04-05", "typ": "teori", "titel": "Normer i idrott och dans", "mal": ["IDH-5-04.4"], "status": "planerad" },
-            { "id": "IDH-5-04-06", "typ": "ovning", "titel": "Vem får vara med?", "mal": ["IDH-5-04.4"], "status": "planerad" },
-            { "id": "IDH-5-04-07", "typ": "teori", "titel": "Paraidrott – idrott på fler sätt", "mal": ["IDH-5-04.4"], "status": "planerad" },
-            { "id": "IDH-5-04-08", "typ": "sammanfattning", "titel": "Sammanfattning: Dans, rörelse och vem som får vara med", "mal": ["IDH-5-04.1","IDH-5-04.2","IDH-5-04.3","IDH-5-04.4"], "status": "planerad" },
-            { "id": "IDH-5-04-09", "typ": "diagnos", "titel": "Diagnos: Dans, rörelse och vem som får vara med", "mal": ["IDH-5-04.1","IDH-5-04.2","IDH-5-04.3","IDH-5-04.4"], "status": "planerad" },
-            { "id": "IDH-5-04-10", "typ": "repetition", "titel": "En gång till: Dans, rörelse och vem som får vara med", "mal": ["IDH-5-04.1","IDH-5-04.2","IDH-5-04.3","IDH-5-04.4"], "status": "planerad" },
-            { "id": "IDH-5-04-11", "typ": "utmaning", "titel": "Utmaning: Dans, rörelse och vem som får vara med", "mal": ["IDH-5-04.1","IDH-5-04.2","IDH-5-04.3","IDH-5-04.4"], "status": "planerad" }
+            { "id": "IDH-5-04-01", "typ": "teori", "titel": "Räkna till åtta", "mal": ["IDH-5-04.1"], "status": "utkast" },
+            { "id": "IDH-5-04-02", "typ": "teori", "titel": "Danser förr och nu", "mal": ["IDH-5-04.2"], "status": "utkast" },
+            { "id": "IDH-5-04-03", "typ": "ovning", "titel": "Läs dansbeskrivningen", "mal": ["IDH-5-04.2"], "status": "utkast" },
+            { "id": "IDH-5-04-04", "typ": "laboration", "titel": "Skapa en kombination", "mal": ["IDH-5-04.3"], "status": "utkast" },
+            { "id": "IDH-5-04-05", "typ": "teori", "titel": "Normer i idrott och dans", "mal": ["IDH-5-04.4"], "status": "utkast" },
+            { "id": "IDH-5-04-06", "typ": "ovning", "titel": "Vem får vara med?", "mal": ["IDH-5-04.4"], "status": "utkast" },
+            { "id": "IDH-5-04-07", "typ": "teori", "titel": "Paraidrott – idrott på fler sätt", "mal": ["IDH-5-04.4"], "status": "utkast" },
+            { "id": "IDH-5-04-08", "typ": "sammanfattning", "titel": "Sammanfattning: Dans, rörelse och vem som får vara med", "mal": ["IDH-5-04.1","IDH-5-04.2","IDH-5-04.3","IDH-5-04.4"], "status": "utkast" },
+            { "id": "IDH-5-04-09", "typ": "diagnos", "titel": "Diagnos: Dans, rörelse och vem som får vara med", "mal": ["IDH-5-04.1","IDH-5-04.2","IDH-5-04.3","IDH-5-04.4"], "status": "utkast" },
+            { "id": "IDH-5-04-10", "typ": "repetition", "titel": "En gång till: Dans, rörelse och vem som får vara med", "mal": ["IDH-5-04.1","IDH-5-04.2","IDH-5-04.3","IDH-5-04.4"], "status": "utkast" },
+            { "id": "IDH-5-04-11", "typ": "utmaning", "titel": "Utmaning: Dans, rörelse och vem som får vara med", "mal": ["IDH-5-04.1","IDH-5-04.2","IDH-5-04.3","IDH-5-04.4"], "status": "utkast" }
           ] }
       ] },
     { "ak": "6",
