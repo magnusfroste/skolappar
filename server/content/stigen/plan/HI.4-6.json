@@ -380,16 +380,16 @@
       "Barn började arbeta först när fabrikerna kom."
      ],
      "blad": [
-      { "id": "HI-6-03-01", "typ": "teori", "titel": "Ångan sätter fart", "mal": ["HI-6-03.1"], "status": "planerad" },
-      { "id": "HI-6-03-02", "typ": "ovning", "titel": "Från hantverk till fabrik", "mal": ["HI-6-03.1"], "status": "planerad" },
-      { "id": "HI-6-03-03", "typ": "teori", "titel": "Järnvägen krymper Sverige", "mal": ["HI-6-03.2"], "status": "planerad" },
-      { "id": "HI-6-03-04", "typ": "ovning", "titel": "Före och efter järnvägen", "mal": ["HI-6-03.2"], "status": "planerad" },
-      { "id": "HI-6-03-05", "typ": "teori", "titel": "Livet i fabriken", "mal": ["HI-6-03.3"], "status": "planerad" },
-      { "id": "HI-6-03-06", "typ": "ovning", "titel": "Källuppgift: fotografiet från sågverket", "mal": ["HI-6-03.3"], "status": "planerad" },
-      { "id": "HI-6-03-07", "typ": "sammanfattning", "titel": "Sammanfattning: Fabriker och järnvägar", "mal": ["HI-6-03.1", "HI-6-03.2", "HI-6-03.3"], "status": "planerad" },
-      { "id": "HI-6-03-08", "typ": "diagnos", "titel": "Diagnos: Fabriker och järnvägar", "mal": ["HI-6-03.1", "HI-6-03.2", "HI-6-03.3"], "status": "planerad" },
-      { "id": "HI-6-03-09", "typ": "repetition", "titel": "En gång till: fabriker och järnvägar", "mal": ["HI-6-03.1", "HI-6-03.2", "HI-6-03.3"], "status": "planerad" },
-      { "id": "HI-6-03-10", "typ": "utmaning", "titel": "Utmaning: Brukspatronens och arbetarens dagbok", "mal": ["HI-6-03.1", "HI-6-03.2", "HI-6-03.3"], "status": "planerad" }
+      { "id": "HI-6-03-01", "typ": "teori", "titel": "Ångan sätter fart", "mal": ["HI-6-03.1"], "status": "utkast" },
+      { "id": "HI-6-03-02", "typ": "ovning", "titel": "Från hantverk till fabrik", "mal": ["HI-6-03.1"], "status": "utkast" },
+      { "id": "HI-6-03-03", "typ": "teori", "titel": "Järnvägen krymper Sverige", "mal": ["HI-6-03.2"], "status": "utkast" },
+      { "id": "HI-6-03-04", "typ": "ovning", "titel": "Före och efter järnvägen", "mal": ["HI-6-03.2"], "status": "utkast" },
+      { "id": "HI-6-03-05", "typ": "teori", "titel": "Livet i fabriken", "mal": ["HI-6-03.3"], "status": "utkast" },
+      { "id": "HI-6-03-06", "typ": "ovning", "titel": "Källuppgift: fotografiet från sågverket", "mal": ["HI-6-03.3"], "status": "utkast" },
+      { "id": "HI-6-03-07", "typ": "sammanfattning", "titel": "Sammanfattning: Fabriker och järnvägar", "mal": ["HI-6-03.1", "HI-6-03.2", "HI-6-03.3"], "status": "utkast" },
+      { "id": "HI-6-03-08", "typ": "diagnos", "titel": "Diagnos: Fabriker och järnvägar", "mal": ["HI-6-03.1", "HI-6-03.2", "HI-6-03.3"], "status": "utkast" },
+      { "id": "HI-6-03-09", "typ": "repetition", "titel": "En gång till: fabriker och järnvägar", "mal": ["HI-6-03.1", "HI-6-03.2", "HI-6-03.3"], "status": "utkast" },
+      { "id": "HI-6-03-10", "typ": "utmaning", "titel": "Utmaning: Brukspatronens och arbetarens dagbok", "mal": ["HI-6-03.1", "HI-6-03.2", "HI-6-03.3"], "status": "utkast" }
      ]
     },
     {
