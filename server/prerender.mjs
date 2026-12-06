@@ -27,7 +27,7 @@ export const FOR_SCHOOLS = {
 
 const CATEGORY_SLUGS = { platforms: 'plattformar', tips: 'tips', learn: 'lara', inspiration: 'inspiration' };
 const CATEGORY_TITLES = {
-  platforms: 'Populära vibe-plattformar', tips: 'Tips & tricks', learn: 'Lär dig vibe-coda', inspiration: 'Inspiration',
+  platforms: 'Verktyg för att bygga med AI', tips: 'Tips & tricks', learn: 'Lär dig bygga med AI', inspiration: 'Inspiration',
 };
 const SLUG_CATEGORIES = Object.fromEntries(Object.entries(CATEGORY_SLUGS).map(([k, v]) => [v, k]));
 
