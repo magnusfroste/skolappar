@@ -574,19 +574,19 @@
       "En bild kan inte ljuga."
      ],
      "blad": [
-      { "id": "SH-3-03-01", "typ": "teori", "titel": "Vad är en nyhet?", "mal": ["SH-3-03.1"], "status": "planerad" },
-      { "id": "SH-3-03-02", "typ": "ovning", "titel": "Nyhet eller inte?", "mal": ["SH-3-03.1"], "status": "planerad" },
-      { "id": "SH-3-03-03", "typ": "teori", "titel": "Vem säger det – och varför?", "mal": ["SH-3-03.2"], "status": "planerad" },
-      { "id": "SH-3-03-04", "typ": "ovning", "titel": "Granska källan", "mal": ["SH-3-03.2"], "status": "planerad" },
-      { "id": "SH-3-03-05", "typ": "teori", "titel": "Fakta eller åsikt?", "mal": ["SH-3-03.3"], "status": "planerad" },
-      { "id": "SH-3-03-06", "typ": "ovning", "titel": "Sortera fakta och åsikter", "mal": ["SH-3-03.3"], "status": "planerad" },
-      { "id": "SH-3-03-07", "typ": "teori", "titel": "Tre sätt att ta reda på saker", "mal": ["SH-3-03.4"], "status": "planerad" },
-      { "id": "SH-3-03-08", "typ": "laboration", "titel": "Vi undersöker: hur tar sig klassen till skolan?", "mal": ["SH-3-03.4"], "status": "planerad" },
-      { "id": "SH-3-03-09", "typ": "ovning", "titel": "Vilken metod passar?", "mal": ["SH-3-03.4"], "status": "planerad" },
-      { "id": "SH-3-03-10", "typ": "sammanfattning", "titel": "Sammanfattning: Nyheter och källor", "mal": ["SH-3-03.1", "SH-3-03.2", "SH-3-03.3", "SH-3-03.4"], "status": "planerad" },
-      { "id": "SH-3-03-11", "typ": "diagnos", "titel": "Diagnos: Nyheter och källor", "mal": ["SH-3-03.1", "SH-3-03.2", "SH-3-03.3", "SH-3-03.4"], "status": "planerad" },
-      { "id": "SH-3-03-12", "typ": "repetition", "titel": "En gång till: nyheter och källor", "mal": ["SH-3-03.1", "SH-3-03.2", "SH-3-03.3", "SH-3-03.4"], "status": "planerad" },
-      { "id": "SH-3-03-13", "typ": "utmaning", "titel": "Utmaning: Nyhetsredaktionen", "mal": ["SH-3-03.1", "SH-3-03.2", "SH-3-03.3", "SH-3-03.4"], "status": "planerad" }
+      { "id": "SH-3-03-01", "typ": "teori", "titel": "Vad är en nyhet?", "mal": ["SH-3-03.1"], "status": "utkast" },
+      { "id": "SH-3-03-02", "typ": "ovning", "titel": "Nyhet eller inte?", "mal": ["SH-3-03.1"], "status": "utkast" },
+      { "id": "SH-3-03-03", "typ": "teori", "titel": "Vem säger det – och varför?", "mal": ["SH-3-03.2"], "status": "utkast" },
+      { "id": "SH-3-03-04", "typ": "ovning", "titel": "Granska källan", "mal": ["SH-3-03.2"], "status": "utkast" },
+      { "id": "SH-3-03-05", "typ": "teori", "titel": "Fakta eller åsikt?", "mal": ["SH-3-03.3"], "status": "utkast" },
+      { "id": "SH-3-03-06", "typ": "ovning", "titel": "Sortera fakta och åsikter", "mal": ["SH-3-03.3"], "status": "utkast" },
+      { "id": "SH-3-03-07", "typ": "teori", "titel": "Tre sätt att ta reda på saker", "mal": ["SH-3-03.4"], "status": "utkast" },
+      { "id": "SH-3-03-08", "typ": "laboration", "titel": "Vi undersöker: hur tar sig klassen till skolan?", "mal": ["SH-3-03.4"], "status": "utkast" },
+      { "id": "SH-3-03-09", "typ": "ovning", "titel": "Vilken metod passar?", "mal": ["SH-3-03.4"], "status": "utkast" },
+      { "id": "SH-3-03-10", "typ": "sammanfattning", "titel": "Sammanfattning: Nyheter och källor", "mal": ["SH-3-03.1", "SH-3-03.2", "SH-3-03.3", "SH-3-03.4"], "status": "utkast" },
+      { "id": "SH-3-03-11", "typ": "diagnos", "titel": "Diagnos: Nyheter och källor", "mal": ["SH-3-03.1", "SH-3-03.2", "SH-3-03.3", "SH-3-03.4"], "status": "utkast" },
+      { "id": "SH-3-03-12", "typ": "repetition", "titel": "En gång till: nyheter och källor", "mal": ["SH-3-03.1", "SH-3-03.2", "SH-3-03.3", "SH-3-03.4"], "status": "utkast" },
+      { "id": "SH-3-03-13", "typ": "utmaning", "titel": "Utmaning: Nyhetsredaktionen", "mal": ["SH-3-03.1", "SH-3-03.2", "SH-3-03.3", "SH-3-03.4"], "status": "utkast" }
      ]
     },
     {
