@@ -68,17 +68,17 @@
       "En karta är samma sak som ett foto."
      ],
      "blad": [
-      { "id": "GE-1-02-01", "typ": "teori", "titel": "Som en fågel ser det", "mal": ["GE-1-02.1"], "status": "planerad" },
-      { "id": "GE-1-02-02", "typ": "ovning", "titel": "Från sidan eller uppifrån?", "mal": ["GE-1-02.1"], "status": "planerad" },
-      { "id": "GE-1-02-03", "typ": "teori", "titel": "Karttecken", "mal": ["GE-1-02.2"], "status": "planerad" },
-      { "id": "GE-1-02-04", "typ": "ovning", "titel": "Läs kartans tecken", "mal": ["GE-1-02.2"], "status": "planerad" },
-      { "id": "GE-1-02-05", "typ": "teori", "titel": "Rutor på kartan", "mal": ["GE-1-02.3"], "status": "planerad" },
-      { "id": "GE-1-02-06", "typ": "ovning", "titel": "Skattkartan", "mal": ["GE-1-02.3"], "status": "planerad" },
-      { "id": "GE-1-02-07", "typ": "laboration", "titel": "Rita klassrummet uppifrån", "mal": ["GE-1-02.1", "GE-1-02.2"], "status": "planerad" },
-      { "id": "GE-1-02-08", "typ": "sammanfattning", "titel": "Sammanfattning: Kartan – världen uppifrån", "mal": ["GE-1-02.1", "GE-1-02.2", "GE-1-02.3"], "status": "planerad" },
-      { "id": "GE-1-02-09", "typ": "diagnos", "titel": "Diagnos: Kartan – världen uppifrån", "mal": ["GE-1-02.1", "GE-1-02.2", "GE-1-02.3"], "status": "planerad" },
-      { "id": "GE-1-02-10", "typ": "repetition", "titel": "En gång till: kartan uppifrån", "mal": ["GE-1-02.1", "GE-1-02.2", "GE-1-02.3"], "status": "planerad" },
-      { "id": "GE-1-02-11", "typ": "utmaning", "titel": "Utmaning: Gör en skattkarta åt en kompis", "mal": ["GE-1-02.1", "GE-1-02.2", "GE-1-02.3"], "status": "planerad" }
+      { "id": "GE-1-02-01", "typ": "teori", "titel": "Som en fågel ser det", "mal": ["GE-1-02.1"], "status": "utkast" },
+      { "id": "GE-1-02-02", "typ": "ovning", "titel": "Från sidan eller uppifrån?", "mal": ["GE-1-02.1"], "status": "utkast" },
+      { "id": "GE-1-02-03", "typ": "teori", "titel": "Karttecken", "mal": ["GE-1-02.2"], "status": "utkast" },
+      { "id": "GE-1-02-04", "typ": "ovning", "titel": "Läs kartans tecken", "mal": ["GE-1-02.2"], "status": "utkast" },
+      { "id": "GE-1-02-05", "typ": "teori", "titel": "Rutor på kartan", "mal": ["GE-1-02.3"], "status": "utkast" },
+      { "id": "GE-1-02-06", "typ": "ovning", "titel": "Skattkartan", "mal": ["GE-1-02.3"], "status": "utkast" },
+      { "id": "GE-1-02-07", "typ": "laboration", "titel": "Rita klassrummet uppifrån", "mal": ["GE-1-02.1", "GE-1-02.2"], "status": "utkast" },
+      { "id": "GE-1-02-08", "typ": "sammanfattning", "titel": "Sammanfattning: Kartan – världen uppifrån", "mal": ["GE-1-02.1", "GE-1-02.2", "GE-1-02.3"], "status": "utkast" },
+      { "id": "GE-1-02-09", "typ": "diagnos", "titel": "Diagnos: Kartan – världen uppifrån", "mal": ["GE-1-02.1", "GE-1-02.2", "GE-1-02.3"], "status": "utkast" },
+      { "id": "GE-1-02-10", "typ": "repetition", "titel": "En gång till: kartan uppifrån", "mal": ["GE-1-02.1", "GE-1-02.2", "GE-1-02.3"], "status": "utkast" },
+      { "id": "GE-1-02-11", "typ": "utmaning", "titel": "Utmaning: Gör en skattkarta åt en kompis", "mal": ["GE-1-02.1", "GE-1-02.2", "GE-1-02.3"], "status": "utkast" }
      ]
     },
     {
