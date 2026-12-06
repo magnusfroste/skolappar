@@ -148,22 +148,22 @@
       "Alla som hör till en religion gör på precis samma sätt."
      ],
      "blad": [
-      { "id": "RE-2-02-01", "typ": "teori", "titel": "Tre religioner – en Gud", "mal": ["RE-2-02.4"], "status": "planerad" },
-      { "id": "RE-2-02-02", "typ": "teori", "titel": "Kyrkan", "mal": ["RE-2-02.2"], "status": "planerad" },
-      { "id": "RE-2-02-03", "typ": "ovning", "titel": "I kyrkan", "mal": ["RE-2-02.2"], "status": "planerad" },
-      { "id": "RE-2-02-04", "typ": "teori", "titel": "Moskén", "mal": ["RE-2-02.2"], "status": "planerad" },
-      { "id": "RE-2-02-05", "typ": "ovning", "titel": "I moskén", "mal": ["RE-2-02.2"], "status": "planerad" },
-      { "id": "RE-2-02-06", "typ": "teori", "titel": "Synagogan", "mal": ["RE-2-02.2"], "status": "planerad" },
-      { "id": "RE-2-02-07", "typ": "ovning", "titel": "I synagogan", "mal": ["RE-2-02.2"], "status": "planerad" },
-      { "id": "RE-2-02-08", "typ": "teori", "titel": "Symboler", "mal": ["RE-2-02.1"], "status": "planerad" },
-      { "id": "RE-2-02-09", "typ": "ovning", "titel": "Vilken symbol hör till?", "mal": ["RE-2-02.1"], "status": "planerad" },
-      { "id": "RE-2-02-10", "typ": "teori", "titel": "Tre högtider", "mal": ["RE-2-02.3"], "status": "planerad" },
-      { "id": "RE-2-02-11", "typ": "ovning", "titel": "Högtid, rum och symbol", "mal": ["RE-2-02.3"], "status": "planerad" },
-      { "id": "RE-2-02-12", "typ": "ovning", "titel": "Lika och olika", "mal": ["RE-2-02.4"], "status": "planerad" },
-      { "id": "RE-2-02-13", "typ": "sammanfattning", "titel": "Sammanfattning: Kyrka, moské och synagoga", "mal": ["RE-2-02.1", "RE-2-02.2", "RE-2-02.3", "RE-2-02.4"], "status": "planerad" },
-      { "id": "RE-2-02-14", "typ": "diagnos", "titel": "Diagnos: Kyrka, moské och synagoga", "mal": ["RE-2-02.1", "RE-2-02.2", "RE-2-02.3", "RE-2-02.4"], "status": "planerad" },
-      { "id": "RE-2-02-15", "typ": "repetition", "titel": "En gång till: tre religioner", "mal": ["RE-2-02.1", "RE-2-02.2", "RE-2-02.3", "RE-2-02.4"], "status": "planerad" },
-      { "id": "RE-2-02-16", "typ": "utmaning", "titel": "Utmaning: Guiden", "mal": ["RE-2-02.1", "RE-2-02.2", "RE-2-02.3", "RE-2-02.4"], "status": "planerad" }
+      { "id": "RE-2-02-01", "typ": "teori", "titel": "Tre religioner – en Gud", "mal": ["RE-2-02.4"], "status": "utkast" },
+      { "id": "RE-2-02-02", "typ": "teori", "titel": "Kyrkan", "mal": ["RE-2-02.2"], "status": "utkast" },
+      { "id": "RE-2-02-03", "typ": "ovning", "titel": "I kyrkan", "mal": ["RE-2-02.2"], "status": "utkast" },
+      { "id": "RE-2-02-04", "typ": "teori", "titel": "Moskén", "mal": ["RE-2-02.2"], "status": "utkast" },
+      { "id": "RE-2-02-05", "typ": "ovning", "titel": "I moskén", "mal": ["RE-2-02.2"], "status": "utkast" },
+      { "id": "RE-2-02-06", "typ": "teori", "titel": "Synagogan", "mal": ["RE-2-02.2"], "status": "utkast" },
+      { "id": "RE-2-02-07", "typ": "ovning", "titel": "I synagogan", "mal": ["RE-2-02.2"], "status": "utkast" },
+      { "id": "RE-2-02-08", "typ": "teori", "titel": "Symboler", "mal": ["RE-2-02.1"], "status": "utkast" },
+      { "id": "RE-2-02-09", "typ": "ovning", "titel": "Vilken symbol hör till?", "mal": ["RE-2-02.1"], "status": "utkast" },
+      { "id": "RE-2-02-10", "typ": "teori", "titel": "Tre högtider", "mal": ["RE-2-02.3"], "status": "utkast" },
+      { "id": "RE-2-02-11", "typ": "ovning", "titel": "Högtid, rum och symbol", "mal": ["RE-2-02.3"], "status": "utkast" },
+      { "id": "RE-2-02-12", "typ": "ovning", "titel": "Lika och olika", "mal": ["RE-2-02.4"], "status": "utkast" },
+      { "id": "RE-2-02-13", "typ": "sammanfattning", "titel": "Sammanfattning: Kyrka, moské och synagoga", "mal": ["RE-2-02.1", "RE-2-02.2", "RE-2-02.3", "RE-2-02.4"], "status": "utkast" },
+      { "id": "RE-2-02-14", "typ": "diagnos", "titel": "Diagnos: Kyrka, moské och synagoga", "mal": ["RE-2-02.1", "RE-2-02.2", "RE-2-02.3", "RE-2-02.4"], "status": "utkast" },
+      { "id": "RE-2-02-15", "typ": "repetition", "titel": "En gång till: tre religioner", "mal": ["RE-2-02.1", "RE-2-02.2", "RE-2-02.3", "RE-2-02.4"], "status": "utkast" },
+      { "id": "RE-2-02-16", "typ": "utmaning", "titel": "Utmaning: Guiden", "mal": ["RE-2-02.1", "RE-2-02.2", "RE-2-02.3", "RE-2-02.4"], "status": "utkast" }
      ]
     },
     {
