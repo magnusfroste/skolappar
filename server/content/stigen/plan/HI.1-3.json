@@ -32,17 +32,17 @@
       "Framtiden är bestämd, den kan man veta."
      ],
      "blad": [
-      { "id": "HI-1-01-01", "typ": "teori", "titel": "Igår, idag, imorgon", "mal": ["HI-1-01.1"], "status": "planerad" },
-      { "id": "HI-1-01-02", "typ": "ovning", "titel": "Dåtid, nutid eller framtid?", "mal": ["HI-1-01.1"], "status": "planerad" },
-      { "id": "HI-1-01-03", "typ": "teori", "titel": "Tidslinjen", "mal": ["HI-1-01.2"], "status": "planerad" },
-      { "id": "HI-1-01-04", "typ": "laboration", "titel": "Min tidslinje – klipp och sortera", "mal": ["HI-1-01.2"], "status": "planerad" },
-      { "id": "HI-1-01-05", "typ": "ovning", "titel": "Vad hände först?", "mal": ["HI-1-01.2"], "status": "planerad" },
-      { "id": "HI-1-01-06", "typ": "teori", "titel": "Minnen är också historia", "mal": ["HI-1-01.3"], "status": "planerad" },
-      { "id": "HI-1-01-07", "typ": "ovning", "titel": "Ett minne berättar", "mal": ["HI-1-01.3"], "status": "planerad" },
-      { "id": "HI-1-01-08", "typ": "sammanfattning", "titel": "Sammanfattning: Förr, nu och sen", "mal": ["HI-1-01.1", "HI-1-01.2", "HI-1-01.3"], "status": "planerad" },
-      { "id": "HI-1-01-09", "typ": "diagnos", "titel": "Diagnos: Förr, nu och sen", "mal": ["HI-1-01.1", "HI-1-01.2", "HI-1-01.3"], "status": "planerad" },
-      { "id": "HI-1-01-10", "typ": "repetition", "titel": "En gång till: tidens ord och tidslinjen", "mal": ["HI-1-01.1", "HI-1-01.2", "HI-1-01.3"], "status": "planerad" },
-      { "id": "HI-1-01-11", "typ": "utmaning", "titel": "Utmaning: Klassens tidskapsel", "mal": ["HI-1-01.1", "HI-1-01.2", "HI-1-01.3"], "status": "planerad" }
+      { "id": "HI-1-01-01", "typ": "teori", "titel": "Igår, idag, imorgon", "mal": ["HI-1-01.1"], "status": "utkast" },
+      { "id": "HI-1-01-02", "typ": "ovning", "titel": "Dåtid, nutid eller framtid?", "mal": ["HI-1-01.1"], "status": "utkast" },
+      { "id": "HI-1-01-03", "typ": "teori", "titel": "Tidslinjen", "mal": ["HI-1-01.2"], "status": "utkast" },
+      { "id": "HI-1-01-04", "typ": "laboration", "titel": "Min tidslinje – klipp och sortera", "mal": ["HI-1-01.2"], "status": "utkast" },
+      { "id": "HI-1-01-05", "typ": "ovning", "titel": "Vad hände först?", "mal": ["HI-1-01.2"], "status": "utkast" },
+      { "id": "HI-1-01-06", "typ": "teori", "titel": "Minnen är också historia", "mal": ["HI-1-01.3"], "status": "utkast" },
+      { "id": "HI-1-01-07", "typ": "ovning", "titel": "Ett minne berättar", "mal": ["HI-1-01.3"], "status": "utkast" },
+      { "id": "HI-1-01-08", "typ": "sammanfattning", "titel": "Sammanfattning: Förr, nu och sen", "mal": ["HI-1-01.1", "HI-1-01.2", "HI-1-01.3"], "status": "utkast" },
+      { "id": "HI-1-01-09", "typ": "diagnos", "titel": "Diagnos: Förr, nu och sen", "mal": ["HI-1-01.1", "HI-1-01.2", "HI-1-01.3"], "status": "utkast" },
+      { "id": "HI-1-01-10", "typ": "repetition", "titel": "En gång till: tidens ord och tidslinjen", "mal": ["HI-1-01.1", "HI-1-01.2", "HI-1-01.3"], "status": "utkast" },
+      { "id": "HI-1-01-11", "typ": "utmaning", "titel": "Utmaning: Klassens tidskapsel", "mal": ["HI-1-01.1", "HI-1-01.2", "HI-1-01.3"], "status": "utkast" }
      ]
     },
     {
