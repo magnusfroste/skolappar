@@ -381,19 +381,19 @@
             "Att rätta en text är att sudda allt och börja om."
           ],
           "blad": [
-            { "id": "SVA-2-07-01", "typ": "las", "titel": "Dagen då hunden åt upp läxan", "mal": ["SVA-2-07.1"], "status": "planerad" },
-            { "id": "SVA-2-07-02", "typ": "teori", "titel": "Början, mitten och slut", "mal": ["SVA-2-07.1","SVA-2-07.3"], "status": "planerad" },
-            { "id": "SVA-2-07-03", "typ": "ovning", "titel": "Lägg berättelsen i ordning", "mal": ["SVA-2-07.1"], "status": "planerad" },
-            { "id": "SVA-2-07-04", "typ": "teori", "titel": "Beskriv: hur ser det ut?", "mal": ["SVA-2-07.2"], "status": "planerad" },
-            { "id": "SVA-2-07-05", "typ": "ovning", "titel": "Ord som målar", "mal": ["SVA-2-07.2"], "status": "planerad" },
-            { "id": "SVA-2-07-06", "typ": "skriv", "titel": "Skriv med bildstöd: Det hände en dag", "mal": ["SVA-2-07.3"], "status": "planerad" },
-            { "id": "SVA-2-07-07", "typ": "teori", "titel": "Läs igenom: tre saker att kolla", "mal": ["SVA-2-07.4"], "status": "planerad" },
-            { "id": "SVA-2-07-08", "typ": "ovning", "titel": "Rätta texten", "mal": ["SVA-2-07.4"], "status": "planerad" },
-            { "id": "SVA-2-07-09", "typ": "ovning", "titel": "Berätta med bilder för en kompis", "mal": ["SVA-2-07.1"], "status": "planerad" },
-            { "id": "SVA-2-07-10", "typ": "sammanfattning", "titel": "Det här kan jag: berätta och skriva", "mal": ["SVA-2-07.1","SVA-2-07.2","SVA-2-07.3","SVA-2-07.4"], "status": "planerad" },
-            { "id": "SVA-2-07-11", "typ": "diagnos", "titel": "Diagnos: berätta och skriva", "mal": ["SVA-2-07.1","SVA-2-07.2","SVA-2-07.3","SVA-2-07.4"], "status": "planerad" },
-            { "id": "SVA-2-07-12", "typ": "repetition", "titel": "Träna mer: berätta och skriva", "mal": ["SVA-2-07.1","SVA-2-07.2","SVA-2-07.3","SVA-2-07.4"], "status": "planerad" },
-            { "id": "SVA-2-07-13", "typ": "utmaning", "titel": "Utmaning: berättaren", "mal": ["SVA-2-07.1","SVA-2-07.2","SVA-2-07.3","SVA-2-07.4"], "status": "planerad" }
+            { "id": "SVA-2-07-01", "typ": "las", "titel": "Dagen då hunden åt upp läxan", "mal": ["SVA-2-07.1"], "status": "utkast" },
+            { "id": "SVA-2-07-02", "typ": "teori", "titel": "Början, mitten och slut", "mal": ["SVA-2-07.1","SVA-2-07.3"], "status": "utkast" },
+            { "id": "SVA-2-07-03", "typ": "ovning", "titel": "Lägg berättelsen i ordning", "mal": ["SVA-2-07.1"], "status": "utkast" },
+            { "id": "SVA-2-07-04", "typ": "teori", "titel": "Beskriv: hur ser det ut?", "mal": ["SVA-2-07.2"], "status": "utkast" },
+            { "id": "SVA-2-07-05", "typ": "ovning", "titel": "Ord som målar", "mal": ["SVA-2-07.2"], "status": "utkast" },
+            { "id": "SVA-2-07-06", "typ": "skriv", "titel": "Skriv med bildstöd: Det hände en dag", "mal": ["SVA-2-07.3"], "status": "utkast" },
+            { "id": "SVA-2-07-07", "typ": "teori", "titel": "Läs igenom: tre saker att kolla", "mal": ["SVA-2-07.4"], "status": "utkast" },
+            { "id": "SVA-2-07-08", "typ": "ovning", "titel": "Rätta texten", "mal": ["SVA-2-07.4"], "status": "utkast" },
+            { "id": "SVA-2-07-09", "typ": "ovning", "titel": "Berätta med bilder för en kompis", "mal": ["SVA-2-07.1"], "status": "utkast" },
+            { "id": "SVA-2-07-10", "typ": "sammanfattning", "titel": "Det här kan jag: berätta och skriva", "mal": ["SVA-2-07.1","SVA-2-07.2","SVA-2-07.3","SVA-2-07.4"], "status": "utkast" },
+            { "id": "SVA-2-07-11", "typ": "diagnos", "titel": "Diagnos: berätta och skriva", "mal": ["SVA-2-07.1","SVA-2-07.2","SVA-2-07.3","SVA-2-07.4"], "status": "utkast" },
+            { "id": "SVA-2-07-12", "typ": "repetition", "titel": "Träna mer: berätta och skriva", "mal": ["SVA-2-07.1","SVA-2-07.2","SVA-2-07.3","SVA-2-07.4"], "status": "utkast" },
+            { "id": "SVA-2-07-13", "typ": "utmaning", "titel": "Utmaning: berättaren", "mal": ["SVA-2-07.1","SVA-2-07.2","SVA-2-07.3","SVA-2-07.4"], "status": "utkast" }
           ] }
       ] },
     { "ak": "3",
