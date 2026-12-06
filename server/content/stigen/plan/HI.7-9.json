@@ -125,21 +125,21 @@
             "Sverige hade inget med kolonier och slavhandel att göra."
           ],
           "blad": [
-            { "id": "HI-7-03-01", "typ": "teori", "titel": "Varför seglade de?", "mal": ["HI-7-03.1"], "status": "planerad" },
-            { "id": "HI-7-03-02", "typ": "ovning", "titel": "Drivkrafter och ny teknik", "mal": ["HI-7-03.1"], "status": "planerad" },
-            { "id": "HI-7-03-03", "typ": "teori", "titel": "Mötet som förändrade två världar", "mal": ["HI-7-03.2"], "status": "planerad" },
-            { "id": "HI-7-03-04", "typ": "teori", "titel": "Det stora utbytet: grödor, djur och sjukdomar", "mal": ["HI-7-03.2", "HI-7-03.4"], "status": "planerad" },
-            { "id": "HI-7-03-05", "typ": "ovning", "titel": "Konsekvenser för olika grupper", "mal": ["HI-7-03.2"], "status": "planerad" },
-            { "id": "HI-7-03-06", "typ": "teori", "titel": "Triangelhandeln", "mal": ["HI-7-03.3"], "status": "planerad" },
-            { "id": "HI-7-03-07", "typ": "teori", "titel": "Människor som handelsvara – och deras motstånd", "mal": ["HI-7-03.3"], "status": "planerad" },
-            { "id": "HI-7-03-08", "typ": "ovning", "titel": "Triangelhandeln på kartan", "mal": ["HI-7-03.3"], "status": "planerad" },
-            { "id": "HI-7-03-09", "typ": "las", "titel": "Källövning: Olaudah Equianos berättelse från 1789", "mal": ["HI-7-03.3"], "status": "planerad" },
-            { "id": "HI-7-03-10", "typ": "teori", "titel": "Världen binds ihop: handelskompanier och Sveriges del", "mal": ["HI-7-03.4"], "status": "planerad" },
-            { "id": "HI-7-03-11", "typ": "skriv", "titel": "Vem vann och vem förlorade? Resonera på E-, C- och A-nivå", "mal": ["HI-7-03.2", "HI-7-03.3", "HI-7-03.4"], "status": "planerad" },
-            { "id": "HI-7-03-12", "typ": "sammanfattning", "titel": "Sammanfattning: kolonisation och slavhandel", "mal": ["HI-7-03.1", "HI-7-03.2", "HI-7-03.3", "HI-7-03.4"], "status": "planerad" },
-            { "id": "HI-7-03-13", "typ": "diagnos", "titel": "Diagnos: kolonisation och slavhandel", "mal": ["HI-7-03.1", "HI-7-03.2", "HI-7-03.3", "HI-7-03.4"], "status": "planerad" },
-            { "id": "HI-7-03-14", "typ": "repetition", "titel": "En gång till: kolonier och triangelhandel", "mal": ["HI-7-03.1", "HI-7-03.2", "HI-7-03.3", "HI-7-03.4"], "status": "planerad" },
-            { "id": "HI-7-03-15", "typ": "utmaning", "titel": "Sockerbiten: följ en vara bakåt i tiden", "mal": ["HI-7-03.1", "HI-7-03.2", "HI-7-03.3", "HI-7-03.4"], "status": "planerad" }
+            { "id": "HI-7-03-01", "typ": "teori", "titel": "Varför seglade de?", "mal": ["HI-7-03.1"], "status": "utkast" },
+            { "id": "HI-7-03-02", "typ": "ovning", "titel": "Drivkrafter och ny teknik", "mal": ["HI-7-03.1"], "status": "utkast" },
+            { "id": "HI-7-03-03", "typ": "teori", "titel": "Mötet som förändrade två världar", "mal": ["HI-7-03.2"], "status": "utkast" },
+            { "id": "HI-7-03-04", "typ": "teori", "titel": "Det stora utbytet: grödor, djur och sjukdomar", "mal": ["HI-7-03.2", "HI-7-03.4"], "status": "utkast" },
+            { "id": "HI-7-03-05", "typ": "ovning", "titel": "Konsekvenser för olika grupper", "mal": ["HI-7-03.2"], "status": "utkast" },
+            { "id": "HI-7-03-06", "typ": "teori", "titel": "Triangelhandeln", "mal": ["HI-7-03.3"], "status": "utkast" },
+            { "id": "HI-7-03-07", "typ": "teori", "titel": "Människor som handelsvara – och deras motstånd", "mal": ["HI-7-03.3"], "status": "utkast" },
+            { "id": "HI-7-03-08", "typ": "ovning", "titel": "Triangelhandeln på kartan", "mal": ["HI-7-03.3"], "status": "utkast" },
+            { "id": "HI-7-03-09", "typ": "las", "titel": "Källövning: Olaudah Equianos berättelse från 1789", "mal": ["HI-7-03.3"], "status": "utkast" },
+            { "id": "HI-7-03-10", "typ": "teori", "titel": "Världen binds ihop: handelskompanier och Sveriges del", "mal": ["HI-7-03.4"], "status": "utkast" },
+            { "id": "HI-7-03-11", "typ": "skriv", "titel": "Vem vann och vem förlorade? Resonera på E-, C- och A-nivå", "mal": ["HI-7-03.2", "HI-7-03.3", "HI-7-03.4"], "status": "utkast" },
+            { "id": "HI-7-03-12", "typ": "sammanfattning", "titel": "Sammanfattning: kolonisation och slavhandel", "mal": ["HI-7-03.1", "HI-7-03.2", "HI-7-03.3", "HI-7-03.4"], "status": "utkast" },
+            { "id": "HI-7-03-13", "typ": "diagnos", "titel": "Diagnos: kolonisation och slavhandel", "mal": ["HI-7-03.1", "HI-7-03.2", "HI-7-03.3", "HI-7-03.4"], "status": "utkast" },
+            { "id": "HI-7-03-14", "typ": "repetition", "titel": "En gång till: kolonier och triangelhandel", "mal": ["HI-7-03.1", "HI-7-03.2", "HI-7-03.3", "HI-7-03.4"], "status": "utkast" },
+            { "id": "HI-7-03-15", "typ": "utmaning", "titel": "Sockerbiten: följ en vara bakåt i tiden", "mal": ["HI-7-03.1", "HI-7-03.2", "HI-7-03.3", "HI-7-03.4"], "status": "utkast" }
           ]
         },
         {
