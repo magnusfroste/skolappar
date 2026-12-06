@@ -55,18 +55,18 @@
             "Det vita som syns ovanför kastrullen är vattenånga."
           ],
           "blad": [
-            { "id": "KE-1-02-01", "typ": "teori", "titel": "Vattnets tre former", "mal": ["KE-1-02.1"], "status": "planerad" },
-            { "id": "KE-1-02-02", "typ": "ovning", "titel": "Fast, flytande eller gas?", "mal": ["KE-1-02.1"], "status": "planerad" },
-            { "id": "KE-1-02-03", "typ": "teori", "titel": "Smälta och frysa", "mal": ["KE-1-02.2"], "status": "planerad" },
-            { "id": "KE-1-02-04", "typ": "laboration", "titel": "Isbiten på fatet", "mal": ["KE-1-02.2"], "status": "planerad" },
-            { "id": "KE-1-02-05", "typ": "laboration", "titel": "Muggen i frysen", "mal": ["KE-1-02.2"], "status": "planerad" },
-            { "id": "KE-1-02-06", "typ": "teori", "titel": "Vart tog pölen vägen?", "mal": ["KE-1-02.3"], "status": "planerad" },
-            { "id": "KE-1-02-07", "typ": "laboration", "titel": "Två fat – ett i solen, ett i skuggan", "mal": ["KE-1-02.3"], "status": "planerad" },
-            { "id": "KE-1-02-08", "typ": "ovning", "titel": "Vattnets förvandlingar", "mal": ["KE-1-02.2","KE-1-02.3"], "status": "planerad" },
-            { "id": "KE-1-02-09", "typ": "sammanfattning", "titel": "Sammanfattning: vattnets tre former", "mal": ["KE-1-02.1","KE-1-02.2","KE-1-02.3"], "status": "planerad" },
-            { "id": "KE-1-02-10", "typ": "diagnos", "titel": "Diagnos: vattnets tre former", "mal": ["KE-1-02.1","KE-1-02.2","KE-1-02.3"], "status": "planerad" },
-            { "id": "KE-1-02-11", "typ": "repetition", "titel": "En gång till: is, vatten, ånga", "mal": ["KE-1-02.1","KE-1-02.2","KE-1-02.3"], "status": "planerad" },
-            { "id": "KE-1-02-12", "typ": "utmaning", "titel": "Utmaning: den försvunna snögubben", "mal": ["KE-1-02.1","KE-1-02.2","KE-1-02.3"], "status": "planerad" }
+            { "id": "KE-1-02-01", "typ": "teori", "titel": "Vattnets tre former", "mal": ["KE-1-02.1"], "status": "utkast" },
+            { "id": "KE-1-02-02", "typ": "ovning", "titel": "Fast, flytande eller gas?", "mal": ["KE-1-02.1"], "status": "utkast" },
+            { "id": "KE-1-02-03", "typ": "teori", "titel": "Smälta och frysa", "mal": ["KE-1-02.2"], "status": "utkast" },
+            { "id": "KE-1-02-04", "typ": "laboration", "titel": "Isbiten på fatet", "mal": ["KE-1-02.2"], "status": "utkast" },
+            { "id": "KE-1-02-05", "typ": "laboration", "titel": "Muggen i frysen", "mal": ["KE-1-02.2"], "status": "utkast" },
+            { "id": "KE-1-02-06", "typ": "teori", "titel": "Vart tog pölen vägen?", "mal": ["KE-1-02.3"], "status": "utkast" },
+            { "id": "KE-1-02-07", "typ": "laboration", "titel": "Två fat – ett i solen, ett i skuggan", "mal": ["KE-1-02.3"], "status": "utkast" },
+            { "id": "KE-1-02-08", "typ": "ovning", "titel": "Vattnets förvandlingar", "mal": ["KE-1-02.2","KE-1-02.3"], "status": "utkast" },
+            { "id": "KE-1-02-09", "typ": "sammanfattning", "titel": "Sammanfattning: vattnets tre former", "mal": ["KE-1-02.1","KE-1-02.2","KE-1-02.3"], "status": "utkast" },
+            { "id": "KE-1-02-10", "typ": "diagnos", "titel": "Diagnos: vattnets tre former", "mal": ["KE-1-02.1","KE-1-02.2","KE-1-02.3"], "status": "utkast" },
+            { "id": "KE-1-02-11", "typ": "repetition", "titel": "En gång till: is, vatten, ånga", "mal": ["KE-1-02.1","KE-1-02.2","KE-1-02.3"], "status": "utkast" },
+            { "id": "KE-1-02-12", "typ": "utmaning", "titel": "Utmaning: den försvunna snögubben", "mal": ["KE-1-02.1","KE-1-02.2","KE-1-02.3"], "status": "utkast" }
           ] }
       ] },
     { "ak": "2",
