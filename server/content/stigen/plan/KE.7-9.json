@@ -385,16 +385,16 @@
           ],
           "missuppfattningar": ["En formel räcker som förklaring.","Den källa som låter säkrast är mest trovärdig.","En hypotes som inte stämde är ett misslyckande."],
           "blad": [
-            { "id": "KE-9-05-01", "typ": "teori", "titel": "De tre förmågorna: så bedöms du", "mal": ["KE-9-05.1","KE-9-05.2","KE-9-05.3"], "status": "planerad" },
-            { "id": "KE-9-05-02", "typ": "ovning", "titel": "Begreppskartan: från atom till kretslopp", "mal": ["KE-9-05.1"], "status": "planerad" },
-            { "id": "KE-9-05-03", "typ": "ovning", "titel": "Förklara med partikelmodeller", "mal": ["KE-9-05.1"], "status": "planerad" },
-            { "id": "KE-9-05-04", "typ": "ovning", "titel": "Granska och argumentera", "mal": ["KE-9-05.2"], "status": "planerad" },
-            { "id": "KE-9-05-05", "typ": "laboration", "titel": "Planera en egen undersökning", "mal": ["KE-9-05.3"], "status": "planerad" },
-            { "id": "KE-9-05-06", "typ": "ovning", "titel": "Värdera en undersökning", "mal": ["KE-9-05.3"], "status": "planerad" },
-            { "id": "KE-9-05-07", "typ": "sammanfattning", "titel": "Sammanfattning: kemin åk 7–9", "mal": ["KE-9-05.1","KE-9-05.2","KE-9-05.3"], "status": "planerad" },
-            { "id": "KE-9-05-08", "typ": "diagnos", "titel": "Diagnos: kemins tre förmågor", "mal": ["KE-9-05.1","KE-9-05.2","KE-9-05.3"], "status": "planerad" },
-            { "id": "KE-9-05-09", "typ": "repetition", "titel": "En gång till: de stora modellerna", "mal": ["KE-9-05.1","KE-9-05.2","KE-9-05.3"], "status": "planerad" },
-            { "id": "KE-9-05-10", "typ": "utmaning", "titel": "Utmaning: ett svar på A-nivå", "mal": ["KE-9-05.1","KE-9-05.2","KE-9-05.3"], "status": "planerad" }
+            { "id": "KE-9-05-01", "typ": "teori", "titel": "De tre förmågorna: så bedöms du", "mal": ["KE-9-05.1","KE-9-05.2","KE-9-05.3"], "status": "utkast" },
+            { "id": "KE-9-05-02", "typ": "ovning", "titel": "Begreppskartan: från atom till kretslopp", "mal": ["KE-9-05.1"], "status": "utkast" },
+            { "id": "KE-9-05-03", "typ": "ovning", "titel": "Förklara med partikelmodeller", "mal": ["KE-9-05.1"], "status": "utkast" },
+            { "id": "KE-9-05-04", "typ": "ovning", "titel": "Granska och argumentera", "mal": ["KE-9-05.2"], "status": "utkast" },
+            { "id": "KE-9-05-05", "typ": "laboration", "titel": "Planera en egen undersökning", "mal": ["KE-9-05.3"], "status": "utkast" },
+            { "id": "KE-9-05-06", "typ": "ovning", "titel": "Värdera en undersökning", "mal": ["KE-9-05.3"], "status": "utkast" },
+            { "id": "KE-9-05-07", "typ": "sammanfattning", "titel": "Sammanfattning: kemin åk 7–9", "mal": ["KE-9-05.1","KE-9-05.2","KE-9-05.3"], "status": "utkast" },
+            { "id": "KE-9-05-08", "typ": "diagnos", "titel": "Diagnos: kemins tre förmågor", "mal": ["KE-9-05.1","KE-9-05.2","KE-9-05.3"], "status": "utkast" },
+            { "id": "KE-9-05-09", "typ": "repetition", "titel": "En gång till: de stora modellerna", "mal": ["KE-9-05.1","KE-9-05.2","KE-9-05.3"], "status": "utkast" },
+            { "id": "KE-9-05-10", "typ": "utmaning", "titel": "Utmaning: ett svar på A-nivå", "mal": ["KE-9-05.1","KE-9-05.2","KE-9-05.3"], "status": "utkast" }
           ] }
       ] }
   ]
