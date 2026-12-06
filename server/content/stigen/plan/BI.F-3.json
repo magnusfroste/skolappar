@@ -116,17 +116,17 @@
             "En växt behöver bara vatten – inte ljus."
           ],
           "blad": [
-            { "id": "BI-F-05-01", "typ": "teori", "titel": "Vad behöver ett frö?", "mal": ["BI-F-05.1"], "status": "planerad" },
-            { "id": "BI-F-05-02", "typ": "laboration", "titel": "Så en böna i en burk", "mal": ["BI-F-05.1"], "status": "planerad" },
-            { "id": "BI-F-05-03", "typ": "ovning", "titel": "Bönans dagbok", "mal": ["BI-F-05.1"], "status": "planerad" },
-            { "id": "BI-F-05-04", "typ": "teori", "titel": "Rot, stjälk, blad och blomma", "mal": ["BI-F-05.2"], "status": "planerad" },
-            { "id": "BI-F-05-05", "typ": "ovning", "titel": "Växtens delar", "mal": ["BI-F-05.2"], "status": "planerad" },
-            { "id": "BI-F-05-06", "typ": "teori", "titel": "Våren kommer!", "mal": ["BI-F-05.3"], "status": "planerad" },
-            { "id": "BI-F-05-07", "typ": "laboration", "titel": "Vårteckensjakt", "mal": ["BI-F-05.3"], "status": "planerad" },
-            { "id": "BI-F-05-08", "typ": "sammanfattning", "titel": "Det här har jag lärt mig om frön och vår", "mal": ["BI-F-05.1","BI-F-05.2","BI-F-05.3"], "status": "planerad" },
-            { "id": "BI-F-05-09", "typ": "diagnos", "titel": "Visa vad du kan: frön och vår", "mal": ["BI-F-05.1","BI-F-05.2","BI-F-05.3"], "status": "planerad" },
-            { "id": "BI-F-05-10", "typ": "repetition", "titel": "En gång till: från frö till planta", "mal": ["BI-F-05.1","BI-F-05.2","BI-F-05.3"], "status": "planerad" },
-            { "id": "BI-F-05-11", "typ": "utmaning", "titel": "Kluring: vad hände med bönan i skåpet?", "mal": ["BI-F-05.1","BI-F-05.2","BI-F-05.3"], "status": "planerad" }
+            { "id": "BI-F-05-01", "typ": "teori", "titel": "Vad behöver ett frö?", "mal": ["BI-F-05.1"], "status": "utkast" },
+            { "id": "BI-F-05-02", "typ": "laboration", "titel": "Så en böna i en burk", "mal": ["BI-F-05.1"], "status": "utkast" },
+            { "id": "BI-F-05-03", "typ": "ovning", "titel": "Bönans dagbok", "mal": ["BI-F-05.1"], "status": "utkast" },
+            { "id": "BI-F-05-04", "typ": "teori", "titel": "Rot, stjälk, blad och blomma", "mal": ["BI-F-05.2"], "status": "utkast" },
+            { "id": "BI-F-05-05", "typ": "ovning", "titel": "Växtens delar", "mal": ["BI-F-05.2"], "status": "utkast" },
+            { "id": "BI-F-05-06", "typ": "teori", "titel": "Våren kommer!", "mal": ["BI-F-05.3"], "status": "utkast" },
+            { "id": "BI-F-05-07", "typ": "laboration", "titel": "Vårteckensjakt", "mal": ["BI-F-05.3"], "status": "utkast" },
+            { "id": "BI-F-05-08", "typ": "sammanfattning", "titel": "Det här har jag lärt mig om frön och vår", "mal": ["BI-F-05.1","BI-F-05.2","BI-F-05.3"], "status": "utkast" },
+            { "id": "BI-F-05-09", "typ": "diagnos", "titel": "Visa vad du kan: frön och vår", "mal": ["BI-F-05.1","BI-F-05.2","BI-F-05.3"], "status": "utkast" },
+            { "id": "BI-F-05-10", "typ": "repetition", "titel": "En gång till: från frö till planta", "mal": ["BI-F-05.1","BI-F-05.2","BI-F-05.3"], "status": "utkast" },
+            { "id": "BI-F-05-11", "typ": "utmaning", "titel": "Kluring: vad hände med bönan i skåpet?", "mal": ["BI-F-05.1","BI-F-05.2","BI-F-05.3"], "status": "utkast" }
           ] },
         { "id": "BI-F-06", "titel": "Vi är rädda om naturen", "termin": "vt", "veckor": 2, "del": "forskoleklassen",
           "laroplan": [],
