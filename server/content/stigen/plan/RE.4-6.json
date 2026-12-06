@@ -162,21 +162,21 @@
       "Alla judar följer alla regler på samma sätt."
      ],
      "blad": [
-      { "id": "RE-5-01-01", "typ": "teori", "titel": "Abraham, Mose och förbundet", "mal": ["RE-5-01.1"], "status": "planerad" },
-      { "id": "RE-5-01-02", "typ": "ovning", "titel": "Berättelsen om uttåget", "mal": ["RE-5-01.1"], "status": "planerad" },
-      { "id": "RE-5-01-03", "typ": "teori", "titel": "Tora och de många reglerna", "mal": ["RE-5-01.2"], "status": "planerad" },
-      { "id": "RE-5-01-04", "typ": "teori", "titel": "Sabbaten – veckans vilodag", "mal": ["RE-5-01.2"], "status": "planerad" },
-      { "id": "RE-5-01-05", "typ": "ovning", "titel": "Kosher och sabbat", "mal": ["RE-5-01.2"], "status": "planerad" },
-      { "id": "RE-5-01-06", "typ": "teori", "titel": "Synagogan och Jerusalem", "mal": ["RE-5-01.3"], "status": "planerad" },
-      { "id": "RE-5-01-07", "typ": "ovning", "titel": "Hitta i synagogan", "mal": ["RE-5-01.3"], "status": "planerad" },
-      { "id": "RE-5-01-08", "typ": "teori", "titel": "Året och livet: högtider och ritualer", "mal": ["RE-5-01.4"], "status": "planerad" },
-      { "id": "RE-5-01-09", "typ": "ovning", "titel": "Vilken högtid?", "mal": ["RE-5-01.4"], "status": "planerad" },
-      { "id": "RE-5-01-10", "typ": "teori", "titel": "Jude på olika sätt", "mal": ["RE-5-01.5"], "status": "planerad" },
-      { "id": "RE-5-01-11", "typ": "ovning", "titel": "Tre röster", "mal": ["RE-5-01.5"], "status": "planerad" },
-      { "id": "RE-5-01-12", "typ": "sammanfattning", "titel": "Sammanfattning: Judendomen", "mal": ["RE-5-01.1", "RE-5-01.2", "RE-5-01.3", "RE-5-01.4", "RE-5-01.5"], "status": "planerad" },
-      { "id": "RE-5-01-13", "typ": "diagnos", "titel": "Diagnos: Judendomen", "mal": ["RE-5-01.1", "RE-5-01.2", "RE-5-01.3", "RE-5-01.4", "RE-5-01.5"], "status": "planerad" },
-      { "id": "RE-5-01-14", "typ": "repetition", "titel": "En gång till: judendomen", "mal": ["RE-5-01.1", "RE-5-01.2", "RE-5-01.3", "RE-5-01.4", "RE-5-01.5"], "status": "planerad" },
-      { "id": "RE-5-01-15", "typ": "utmaning", "titel": "Utmaning: Sederfatets gåta", "mal": ["RE-5-01.1", "RE-5-01.2", "RE-5-01.3", "RE-5-01.4", "RE-5-01.5"], "status": "planerad" }
+      { "id": "RE-5-01-01", "typ": "teori", "titel": "Abraham, Mose och förbundet", "mal": ["RE-5-01.1"], "status": "utkast" },
+      { "id": "RE-5-01-02", "typ": "ovning", "titel": "Berättelsen om uttåget", "mal": ["RE-5-01.1"], "status": "utkast" },
+      { "id": "RE-5-01-03", "typ": "teori", "titel": "Tora och de många reglerna", "mal": ["RE-5-01.2"], "status": "utkast" },
+      { "id": "RE-5-01-04", "typ": "teori", "titel": "Sabbaten – veckans vilodag", "mal": ["RE-5-01.2"], "status": "utkast" },
+      { "id": "RE-5-01-05", "typ": "ovning", "titel": "Kosher och sabbat", "mal": ["RE-5-01.2"], "status": "utkast" },
+      { "id": "RE-5-01-06", "typ": "teori", "titel": "Synagogan och Jerusalem", "mal": ["RE-5-01.3"], "status": "utkast" },
+      { "id": "RE-5-01-07", "typ": "ovning", "titel": "Hitta i synagogan", "mal": ["RE-5-01.3"], "status": "utkast" },
+      { "id": "RE-5-01-08", "typ": "teori", "titel": "Året och livet: högtider och ritualer", "mal": ["RE-5-01.4"], "status": "utkast" },
+      { "id": "RE-5-01-09", "typ": "ovning", "titel": "Vilken högtid?", "mal": ["RE-5-01.4"], "status": "utkast" },
+      { "id": "RE-5-01-10", "typ": "teori", "titel": "Jude på olika sätt", "mal": ["RE-5-01.5"], "status": "utkast" },
+      { "id": "RE-5-01-11", "typ": "ovning", "titel": "Tre röster", "mal": ["RE-5-01.5"], "status": "utkast" },
+      { "id": "RE-5-01-12", "typ": "sammanfattning", "titel": "Sammanfattning: Judendomen", "mal": ["RE-5-01.1", "RE-5-01.2", "RE-5-01.3", "RE-5-01.4", "RE-5-01.5"], "status": "utkast" },
+      { "id": "RE-5-01-13", "typ": "diagnos", "titel": "Diagnos: Judendomen", "mal": ["RE-5-01.1", "RE-5-01.2", "RE-5-01.3", "RE-5-01.4", "RE-5-01.5"], "status": "utkast" },
+      { "id": "RE-5-01-14", "typ": "repetition", "titel": "En gång till: judendomen", "mal": ["RE-5-01.1", "RE-5-01.2", "RE-5-01.3", "RE-5-01.4", "RE-5-01.5"], "status": "utkast" },
+      { "id": "RE-5-01-15", "typ": "utmaning", "titel": "Utmaning: Sederfatets gåta", "mal": ["RE-5-01.1", "RE-5-01.2", "RE-5-01.3", "RE-5-01.4", "RE-5-01.5"], "status": "utkast" }
      ]
     },
     {
