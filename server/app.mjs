@@ -27,6 +27,7 @@ import { TERMS, MAILINGS, PLACEHOLDERS } from './mailings.mjs';
 import { markdownToHtml } from './markdown.mjs';
 import { landing } from './landing.mjs';
 import { createLaroplan } from './laroplan.mjs';
+import { createIndexNow } from './indexnow.mjs';
 import { loadStigen } from './stigen.mjs';
 import { createSiffror } from './siffror.mjs';
 import { maybeCheckCurriculum } from './curriculum-check.mjs';
@@ -111,10 +112,11 @@ export function createApp(config, { fetchImpl = globalThis.fetch, fetchOutside, 
   const stigen = loadStigen({ curriculum, siteUrl: config.siteUrl, log });
   stigen.warm();
   const laroplan = createLaroplan({ curriculum, store, stigen });
+  const indexNow = createIndexNow({ store, siteUrl: config.siteUrl, laroplan, fetchImpl, log });
   // Siffror: anonymous public figures, linked from the site only once turned on in /admin (server/siffror.mjs)
   const siffror = createSiffror({ store, stigen, curriculum });
   const checkCurriculumNow = () => maybeCheckCurriculum({ store, log, force: true });
-  const mcp = createMcpHandler({ checkCurriculumNow, store, images: { ...images, download: (u) => images.download(u, { fetchImpl: fetchOutside }) }, checkApp, journey, content, curriculum, stigen, siteUrl: config.siteUrl, log });
+  const mcp = createMcpHandler({ checkCurriculumNow, indexNow, store, images: { ...images, download: (u) => images.download(u, { fetchImpl: fetchOutside }) }, checkApp, journey, content, curriculum, stigen, siteUrl: config.siteUrl, log });
   const statics = createStatic(config.distDir);
   const submitLimiter = createRateLimiter({ limit: config.submitLimit, windowMs: HOUR });
   const checkLimiter = createRateLimiter({ limit: config.checkLimit || 30, windowMs: HOUR });
@@ -325,7 +327,7 @@ export function createApp(config, { fetchImpl = globalThis.fetch, fetchOutside, 
   route('GET', '/api/apps/top', () => store.topApps(5));
   route('GET', '/api/apps/recent', () => store.recentApps(6));
   route('GET', '/api/apps/:id', ({ params }) => found(store.getApp(needId(params.id)), 'App not found'));
-  route('GET', '/api/apps/:id/related', ({ params }) => store.relatedApps(needId(params.id)));
+  route('GET', '/api/apps/:id/related', ({ params }) => store.relatedApps(store.appIdOf(needId(params.id))));
   // a search on the site that found no app: the words are counted (what the catalogue lacks), nothing else
   route('POST', '/api/search-miss', async ({ req }) => {
     const body = check({ type: 'object', properties: { q: { type: 'string', maxLength: 80 } }, required: ['q'] }, await readJson(req));
@@ -660,7 +662,9 @@ export function createApp(config, { fetchImpl = globalThis.fetch, fetchOutside, 
   admin('POST', '/api/admin/import', async ({ req }) => {
     const body = await readJson(req, 20 * MB);
     try {
-      return await importer.run(body);
+      const out = await importer.run(body);
+      store.fillSlugs();
+      return out;
     } catch (err) {
       if (err instanceof ImportError) throw new HttpError(400, err.message);
       throw err;
@@ -811,6 +815,8 @@ a.btn{display:inline-block;margin-top:16px;padding:12px 22px;border-radius:999px
     if (path === '/mcp') return handleMcp(req, res);
 
     if (path.startsWith('/api/')) {
+      // crawlers may fetch the API (a page renders from it) but never list it
+      res.setHeader('X-Robots-Tag', 'noindex');
       const candidates = routes.filter((r) => r.re.test(path));
       if (!candidates.length) throw new HttpError(404, 'Not found');
       const r = candidates.find((c) => c.method === req.method || (req.method === 'HEAD' && c.method === 'GET'));
@@ -903,8 +909,15 @@ a.btn{display:inline-block;margin-top:16px;padding:12px 22px;border-radius:999px
         'Cache-Control': 'public, max-age=3600', 'Access-Control-Allow-Origin': '*',
       });
     }
-    if (path === '/sitemap.xml') {
-      return sendText(res, 200, buildSitemap(store, config.siteUrl, laroplan, stigen), 'application/xml; charset=utf-8', { 'Cache-Control': 'public, max-age=3600' });
+    // IndexNow's key file: the search engines fetch it to know a ping is ours (server/indexnow.mjs)
+    const keyFile = /^\/([0-9a-f]{32})\.txt$/.exec(path);
+    if (keyFile && keyFile[1] === store.getSetting('indexnow_key')) {
+      return sendText(res, 200, keyFile[1], 'text/plain; charset=utf-8', { 'Cache-Control': 'public, max-age=3600' });
+    }
+    const sitemap = /^\/sitemap(?:-([a-z]+))?\.xml$/.exec(path);
+    if (sitemap) {
+      const body = buildSitemap(store, config.siteUrl, laroplan, stigen, sitemap[1] || null);
+      if (body) return sendText(res, 200, body, 'application/xml; charset=utf-8', { 'Cache-Control': 'public, max-age=3600' });
     }
     // new app keys: the mailed link shows a button first (a mail scanner opening it changes nothing)
     const keys = /^\/nyckel\/([^/]+)\/?$/.exec(path);
@@ -948,7 +961,10 @@ a.btn{display:inline-block;margin-top:16px;padding:12px 22px;border-radius:999px
     // (server/prerender.mjs); an address that is no page answers 404 with the app's "finns inte".
     const page = pageFor(path, { store, siteUrl: config.siteUrl, laroplan, stigen, siffror });
     if (page.location) {
-      res.writeHead(page.status, { Location: page.location, 'Cache-Control': 'public, max-age=3600' });
+      // the query (?klass=…, utm_…) goes along, unless the new address has its own
+      const query = new URL(req.url, 'http://x').search;
+      const location = page.location.includes('?') ? page.location : page.location + query;
+      res.writeHead(page.status, { Location: location, 'Cache-Control': 'public, max-age=3600' });
       return res.end();
     }
     return statics.serveIndex(req, res, (html) => applyPage(html, page), page.status);
@@ -974,6 +990,7 @@ a.btn{display:inline-block;margin-top:16px;padding:12px 22px;border-radius:999px
   const digestTimer = setInterval(() => {
     cleanLessons();
     // once a day: did Skolverket change the curriculum we store? (reads only; the answer is the setting curriculum_check)
+    indexNow.maybeRun().catch((err) => log.warn?.(`indexnow failed: ${err?.message || err}`));
     if (config.env?.CURRICULUM_CHECK !== 'off') maybeCheckCurriculum({ store, log }).catch((err) => log.warn?.(`curriculum check failed: ${err?.message || err}`));
     if (config.env?.DIGEST === 'off') return;
     store.maybeSendWeeklyDigest().catch((err) => log.warn?.(`weekly letter failed: ${err?.message || err}`));

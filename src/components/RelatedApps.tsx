@@ -4,6 +4,7 @@ import { Badge } from '@/components/ui/badge';
 import { Skeleton } from '@/components/ui/skeleton';
 import { AppThumbnail } from '@/components/AppThumbnail';
 import { useRelatedApps } from '@/hooks/useRelatedApps';
+import { appPath } from '@/lib/appPath';
 
 interface RelatedAppsProps {
   appId: string;
@@ -41,7 +42,7 @@ export function RelatedApps({ appId, categoryIds }: RelatedAppsProps) {
       <h3 className="font-heading font-semibold text-lg">Liknande appar</h3>
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
         {apps.map((app) => (
-          <Link key={app.id} to={`/app/${app.id}`}>
+          <Link key={app.id} to={appPath(app)}>
             <Card className="overflow-hidden hover:shadow-playful transition-shadow group">
               <div className="aspect-video overflow-hidden">
                 <AppThumbnail

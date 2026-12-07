@@ -8,6 +8,7 @@ import { useRecentApps } from '@/hooks/useRecentApps';
 import { useSetting } from '@/hooks/useSettings';
 import { formatDistanceToNow } from 'date-fns';
 import { sv } from 'date-fns/locale';
+import { appPath } from '@/lib/appPath';
 
 export function RecentAppsSection() {
   const { data: showRecentApps } = useSetting('show_recent_apps');
@@ -51,7 +52,7 @@ export function RecentAppsSection() {
         ) : (
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
             {recentApps?.slice(0, 3).map((app) => (
-              <Link key={app.id} to={`/app/${app.id}`}>
+              <Link key={app.id} to={appPath(app)}>
                 <Card className="group relative overflow-hidden rounded-2xl border-0 bg-card/80 backdrop-blur-sm shadow-playful hover:shadow-playful-lg transition-all duration-300 hover:-translate-y-1">
                   {/* New badge */}
                   <div className="absolute top-3 left-3 z-10 px-2 py-1 rounded-full bg-accent text-accent-foreground text-xs font-medium shadow-lg">

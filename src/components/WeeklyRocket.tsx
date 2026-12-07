@@ -5,6 +5,7 @@ import { AppThumbnail } from '@/components/AppThumbnail';
 import { Kotten } from '@/components/Kotten';
 import { useSetting } from '@/hooks/useSettings';
 import { useAppDetails } from '@/hooks/useAppDetails';
+import { appPath } from '@/lib/appPath';
 
 /**
  * "Veckans spelraket": one app picked by the reviewer (the setting weekly_app_id, set with
@@ -39,7 +40,7 @@ export function WeeklyRocket({ onPlay }: { onPlay: (app: { id: string; url: stri
               <Play className="h-4 w-4" /> Spela
             </Button>
             <Button variant="outline" className="h-11 rounded-full" asChild>
-              <Link to={`/app/${app.id}`}>Om appen</Link>
+              <Link to={appPath(app)}>Om appen</Link>
             </Button>
           </div>
         </div>

@@ -25,6 +25,11 @@ It follows the build guide at https://www.skolappar.org/bygg:
 4. Change the `<title>` and description in `index.html`, the name in `manifest.webmanifest`
    and the icon in `icon.svg`.
 
+Found and shared: `index.html` has a description, a canonical address and `og:` tags with `og.png`
+(1200 × 630 px). Write whole addresses – the one the app is listed with – and make your own `og.png`.
+Once the app is approved, the box "För dig som är vuxen" links to its page in the catalogue
+(`page` from `app_status`).
+
 Then check and submit the app over MCP at https://www.skolappar.org/mcp (`check_app`, `submit_app`).
 
 The template is free to use and change, with or without saying where it came from.

@@ -205,7 +205,7 @@ export function weeklyDigestMail({ siteUrl, apps, stopToken }) {
             : null;
       if (idea) lines.push(`Idé till nästa version: ${idea}`);
     }
-    lines.push(`${siteUrl}/app/${a.id}`);
+    lines.push(`${siteUrl}/app/${a.slug || a.id}`);
     return lines.join('\n');
   });
   const subject = apps.length === 1 ? `Veckan för ${apps[0].title} – Skolappar` : 'Veckan för era appar – Skolappar';

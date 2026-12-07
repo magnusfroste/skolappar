@@ -6,6 +6,7 @@ import { classModeOpen } from './klass.mjs';
 import { statsOpen, SIFFROR_PATH } from './siffror.mjs';
 
 const xml = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+const lastmod = (iso) => (iso ? day(iso) : null);
 const day = (iso) => (iso ? new Date(iso).toISOString().slice(0, 10) : new Date().toISOString().slice(0, 10));
 
 export function buildLlmsTxt(store, siteUrl) {
@@ -31,7 +32,7 @@ export function buildLlmsTxt(store, siteUrl) {
   }
   if (apps.length) {
     out += `## Educational Apps (${apps.length} listed)\n\n`;
-    for (const a of apps) out += `- [${a.title}](${siteUrl}/app/${a.id}): ${a.description}\n`;
+    for (const a of apps) out += `- [${a.title}](${siteUrl}/app/${a.slug || a.id}): ${a.description}\n`;
     out += '\n';
   }
   const subjects = landingPages(store);
@@ -62,48 +63,59 @@ export function buildLlmsTxt(store, siteUrl) {
   return out;
 }
 
+// Paths only: Google reads <loc> and a true <lastmod>; changefreq and priority it ignores
 const STATIC_PAGES = [
-  ['/', 'daily', '1.0'],
-  ['/apps', 'daily', '0.9'],
-  ['/ideer', 'daily', '0.8'],
-  ['/resurser', 'weekly', '0.8'],
-  ['/bygg', 'monthly', '0.8'],
-  ['/tipsa', 'monthly', '0.6'],
-  ['/startmall', 'monthly', '0.6'],
-  ['/testa-din-app', 'monthly', '0.5'],
-  ['/klass', 'monthly', '0.7'],
-  [SIFFROR_PATH, 'weekly', '0.5'],
-  ['/bladverket', 'monthly', '0.8'],
-  ['/bladverket/haften', 'monthly', '0.7'],
-  ...SHEET_TEMPLATES.map((t) => [`/bladverket/${t.id}`, 'monthly', '0.6']),
-  ['/for-skolor', 'monthly', '0.6'],
-  ['/villkor', 'yearly', '0.3'],
-  ['/integritet', 'yearly', '0.3'],
+  '/',
+  '/apps',
+  '/ideer',
+  '/resurser',
+  '/bygg',
+  '/tipsa',
+  '/startmall',
+  '/testa-din-app',
+  '/klass',
+  SIFFROR_PATH,
+  '/bladverket',
+  '/bladverket/haften',
+  ...SHEET_TEMPLATES.map((t) => `/bladverket/${t.id}`),
+  '/for-skolor',
+  '/villkor',
+  '/integritet',
 ];
 
-export function buildSitemap(store, siteUrl, laroplan = null, stigen = null) {
-  const today = day();
-  const urls = STATIC_PAGES.filter(([path]) => (path !== '/klass' || classModeOpen(store)) && (path !== SIFFROR_PATH || statsOpen(store))).map(([path, freq, prio]) =>
-    `  <url>\n    <loc>${xml(siteUrl + path)}</loc>\n    <lastmod>${today}</lastmod>\n    <changefreq>${freq}</changefreq>\n    <priority>${prio}</priority>\n  </url>`
-  );
-  for (const a of store.listPublicApps({ sort: 'newest' })) {
-    urls.push(`  <url>\n    <loc>${xml(`${siteUrl}/app/${a.id}`)}</loc>\n    <lastmod>${day(a.updated_at)}</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.7</priority>\n  </url>`);
+// /sitemap.xml is an index of four parts, so Search Console can say per part what is indexed
+export const SITEMAP_PARTS = ['pages', 'apps', 'laroplan', 'stigen'];
+
+const urlEntry = (siteUrl, path, lastmod) =>
+  `  <url><loc>${xml(siteUrl + path)}</loc>${lastmod ? `<lastmod>${lastmod}</lastmod>` : ''}</url>`;
+const urlset = (urls) => `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.join('\n')}\n</urlset>\n`;
+
+/** One part's addresses as { path, lastmod } (lastmod only where a date is known); null for a part that does not exist. */
+export function sitemapPaths(part, store, laroplan = null, stigen = null) {
+  const bare = (path) => ({ path, lastmod: null });
+  if (part === 'pages') {
+    return [
+      ...STATIC_PAGES.filter((path) => (path !== '/klass' || classModeOpen(store)) && (path !== SIFFROR_PATH || statsOpen(store))).map(bare),
+      ...store.listResources({ withContent: false }).map((r) => ({ path: resourcePath(r), lastmod: lastmod(r.updated_at) })),
+      ...landingPages(store).map((l) => bare(landingPath(l.subject, l.age))),
+    ];
   }
-  for (const r of store.listResources({ withContent: false })) {
-    urls.push(`  <url>\n    <loc>${xml(siteUrl + resourcePath(r))}</loc>\n    <lastmod>${day(r.updated_at)}</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.6</priority>\n  </url>`);
-  }
-  for (const l of landingPages(store)) {
-    urls.push(`  <url>\n    <loc>${xml(siteUrl + landingPath(l.subject, l.age))}</loc>\n    <lastmod>${today}</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>${l.age ? '0.7' : '0.8'}</priority>\n  </url>`);
-  }
+  if (part === 'apps') return store.listPublicApps({ sort: 'newest' }).map((a) => ({ path: `/app/${a.slug || a.id}`, lastmod: lastmod(a.updated_at) }));
   // "Vad ska man kunna?": the overview, each subject and each subject × grade
-  for (const path of laroplan?.paths() || []) {
-    const depth = path.split('/').length;
-    urls.push(`  <url>\n    <loc>${xml(siteUrl + path)}</loc>\n    <lastmod>${today}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>${depth <= 3 ? '0.8' : '0.7'}</priority>\n  </url>`);
-  }
+  if (part === 'laroplan') return (laroplan?.paths() || []).map(bare);
   // Stigen: the path, each subject and grade with a plan, each unit and each written sheet
-  for (const path of stigen?.paths() || []) {
-    const depth = path.split('/').length;
-    urls.push(`  <url>\n    <loc>${xml(siteUrl + path)}</loc>\n    <lastmod>${today}</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>${depth <= 3 ? '0.8' : '0.6'}</priority>\n  </url>`);
+  if (part === 'stigen') return (stigen?.paths() || []).map(bare);
+  return null;
+}
+
+/** The index without a part, one part's urlset with one; null for a part that does not exist. */
+export function buildSitemap(store, siteUrl, laroplan = null, stigen = null, part = null) {
+  if (part) {
+    const paths = sitemapPaths(part, store, laroplan, stigen);
+    return paths && urlset(paths.map((p) => urlEntry(siteUrl, p.path, p.lastmod)));
   }
-  return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.join('\n')}\n</urlset>\n`;
+  const newestApp = store.listPublicApps({ sort: 'newest' }).reduce((m, a) => (a.updated_at && a.updated_at > m ? a.updated_at : m), '');
+  const parts = SITEMAP_PARTS.map((p) =>
+    `  <sitemap><loc>${xml(`${siteUrl}/sitemap-${p}.xml`)}</loc>${p === 'apps' && newestApp ? `<lastmod>${day(newestApp)}</lastmod>` : ''}</sitemap>`);
+  return `<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${parts.join('\n')}\n</sitemapindex>\n`;
 }

@@ -18,6 +18,8 @@ interface Category {
 
 interface AppCardProps {
   id: string;
+  /** the readable address: /app/<slug> */
+  slug?: string | null;
   title: string;
   description: string;
   url: string;
@@ -34,6 +36,7 @@ interface AppCardProps {
 
 export function AppCard({
   id,
+  slug,
   title,
   description,
   url,
@@ -53,7 +56,7 @@ export function AppCard({
       <CardContent className="p-0">
         <div className="flex flex-col sm:flex-row gap-4 p-4">
           {/* Image */}
-          <Link to={`/app/${id}`} className="flex-shrink-0">
+          <Link to={`/app/${slug || id}`} className="flex-shrink-0">
             <div className="relative w-full sm:w-32 h-32 rounded-xl overflow-hidden bg-muted">
               <AppThumbnail
                 title={title}
@@ -69,7 +72,7 @@ export function AppCard({
           <div className="flex-1 min-w-0 flex flex-col">
             <div className="flex items-start justify-between gap-2">
               <div className="min-w-0">
-                <Link to={`/app/${id}`}>
+                <Link to={`/app/${slug || id}`}>
                   <h3 className="font-heading font-bold text-lg truncate hover:text-primary transition-colors">
                     {title}
                   </h3>

@@ -169,6 +169,18 @@ Exempel: Gentekniken (gentekniken.skolappar.org). Båda startmallarna har upplä
 - Prova på en riktig iPad eller i webbläsarens enhetsläge (1024 × 768 och 768 × 1024) innan du skickar in.`,
   },
   {
+    id: 'hittas',
+    title: 'Så hittas appen: sök och delning',
+    body: `En förälder som delar appen i en chatt och en sökmotor som läser den ser samma sak: sidans \`<head>\`, inte spelet. Några rader där gör att appen syns med namn, en mening och en bild – och hittas av den som söker på det den tränar.
+
+- \`<meta name="description" content="…">\`: appens korta beskrivning, en eller två meningar.
+- \`<link rel="canonical" href="https://<namn>.skolappar.org/">\`: **hela adressen** du vill synas med. Appen nås ofta på flera adresser (\`<namn>.shipholm.dev\` och, när den är godkänd, \`<namn>.skolappar.org\`); utan canonical gissar sökmotorn och delar upp appen på dem. Byt till skolappar.org-adressen när appen har fått den och publicera igen.
+- \`<meta property="og:title">\`, \`og:description\`, \`og:url\` (samma som canonical) och \`og:image\` med en bild på 1200 × 630 px – **som hel adress**, \`https://…/og.png\`. En relativ adress (\`og.png\`) läser varken chattar, sociala medier eller sökmotorer.
+- **En länk till appens sida i katalogen** i rutan "För dig som är vuxen": "Mer om appen på Skolappar" med adressen ur \`app_status\` (\`page\`), till exempel \`https://www.skolappar.org/app/klockjakten\`. Den vuxna hittar fler appar och lärarens verktyg, och sökmotorn ser vilken katalog appen hör till. Den räknas inte som en länk ut ur appen.
+
+\`check_app\` säger till om någon av dem saknas. Båda startmallarna har raderna – byt adresserna och texten.`,
+  },
+  {
     id: 'natet',
     title: 'Internet',
     body: `Appar räknar med internet, som allt annat på webben. Några saker går över nätet varje gång de används – AI, uppläsning av text barnet själv skrivit och taligenkänning – och för dem gäller bara:
@@ -297,6 +309,7 @@ Exempel: Gentekniken (gentekniken.skolappar.org). Båda startmallarna har upplä
 - Allt som läses upp är inspelat (rösten omni eller nst) – ingen \`speechSynthesis\` i koden.
 - AI och uppläsning visar ett vänligt besked om de inte svarar.
 - Sidan har titel, ikon och rätt viewport.
+- Sidan har beskrivning, canonical och og:image med hela adresser (avsnittet \`hittas\`) – och, när appen är godkänd, en länk till sin sida i katalogen.
 - Startskärmen följer avsnittet \`startskarm\`: namn, en mening, Spela, raden med årskurs och tid, "För dig som är vuxen" (hopfälld) med Lgr22, vad appen tränar, hur den fungerar, källor, credits och versionen.
 - Startskärmen visar "Version N · uppdaterad ÅÅÅÅ-MM-DD", och \`skolappar:version\` och \`skolappar:updated\` står i \`<head>\` – höjda vid varje ändring.
 - Varje sak som ritas känns igen av ett barn i den åldern och ser ut som det den heter i appen (avsnittet \`utseende\`).

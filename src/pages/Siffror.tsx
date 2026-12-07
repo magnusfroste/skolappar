@@ -7,6 +7,7 @@ import { PublicNav } from "@/components/PublicNav";
 import { PublicFooter } from "@/components/PublicFooter";
 import { AppThumbnail } from "@/components/AppThumbnail";
 import { Skeleton } from "@/components/ui/skeleton";
+import { appPath } from '@/lib/appPath';
 
 /**
  * "Skolappar i siffror" (/siffror): anonymous figures – the model comes from the server
@@ -16,7 +17,7 @@ import { Skeleton } from "@/components/ui/skeleton";
 
 interface Num { key: string; label: string; value: number | null }
 interface Week { week: string; label: string; opens: number | null; rounds: number | null; minutes: number | null }
-interface TopApp { id: string; title: string; image_url: string | null }
+interface TopApp { id: string; slug?: string | null; title: string; image_url: string | null }
 interface Top { slug: string; name: string; apps: TopApp[] }
 interface Cover { key: string; label: string; value: number; of?: number }
 interface Model {
@@ -105,7 +106,7 @@ export default function Siffror() {
                       <ol className="space-y-2">
                         {age.apps.map((a) => (
                           <li key={a.id}>
-                            <Link to={`/app/${a.id}`} className="flex items-center gap-3 rounded-lg p-1 hover:bg-muted">
+                            <Link to={appPath(a)} className="flex items-center gap-3 rounded-lg p-1 hover:bg-muted">
                               <AppThumbnail title={a.title} imageUrl={a.image_url ?? undefined} className="h-12 w-16 shrink-0 rounded-md" />
                               <span className="font-medium">{a.title}</span>
                             </Link>

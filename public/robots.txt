@@ -1,32 +1,29 @@
-# Skolappar.com robots.txt
+# Skolappar – robots.txt
+# One group for every crawler: a crawler follows only the most specific group
+# that names it, so a group of its own would make it skip these rules.
+# /api/ stays open: pages render from it (its answers carry X-Robots-Tag: noindex).
 User-agent: *
 Allow: /
-
-# Sitemap
-Sitemap: https://www.skolappar.org/sitemap.xml
-
-# LLMs.txt för AI-sökmotorer
-# https://llmstxt.org
-LLMsTxt: https://www.skolappar.org/llms.txt
-
-# Crawl-delay for polite crawling
-Crawl-delay: 1
-
-# Specific bot allowances
-User-agent: Googlebot
-Allow: /
-
-User-agent: Bingbot
-Allow: /
-
-User-agent: Twitterbot
-Allow: /
-
-User-agent: facebookexternalhit
-Allow: /
-
-# Disallow admin and auth pages from indexing
-User-agent: *
-Disallow: /bekrafta/
-Disallow: /api/
 Disallow: /admin
+Disallow: /bekrafta/
+Disallow: /nyckel/
+Disallow: /brev/av/
+
+# AI search and assistants are welcome (answers that cite and link to us)
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: GPTBot
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+Allow: /
+Disallow: /admin
+Disallow: /bekrafta/
+Disallow: /nyckel/
+Disallow: /brev/av/
+
+Sitemap: https://www.skolappar.org/sitemap.xml

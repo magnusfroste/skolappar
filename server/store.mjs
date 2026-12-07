@@ -3,6 +3,7 @@
 import { randomUUID, randomBytes, createHash, timingSafeEqual } from 'node:crypto';
 import { transaction, serverSecret } from './db.mjs';
 import { createSearch, fold } from './search.mjs';
+import { wantedSlug, freeSlug, isUuidLike } from './slug.mjs';
 import { lessonCode, newLessonCode, LESSON_HOURS, LESSON_KEEP_HOURS, LESSON_MAX_APPS, LESSON_EVENTS, LESSON_MIN_ROUNDS_FOR_AVERAGE } from './klass.mjs';
 import { appKeysMail, confirmSubmissionMail, weeklyDigestMail } from './mailer.mjs';
 import { MAILINGS, mailing, render, appsPhrase, TERMS, onShipholm, shipholmOffer } from './mailings.mjs';
@@ -208,7 +209,7 @@ export function createStore(db, { mailer, curriculum, shipholm, siteUrl = 'https
         const app = getApp(r.id, { admin: true });
         const change = parseChange(db.prepare('SELECT proposed_change FROM apps WHERE id = ?').get(r.id).proposed_change);
         const listed = Object.fromEntries(Object.keys(change.fields).map((f) => [f, app[f] ?? null]));
-        return { id: app.id, title: app.title, url: app.url, status: app.status, page: `${siteUrl}/app/${app.id}`, listed, proposed: change };
+        return { id: app.id, title: app.title, url: app.url, status: app.status, page: `${siteUrl}/app/${app.slug || app.id}`, listed, proposed: change };
       });
   }
 
@@ -425,10 +426,10 @@ export function createStore(db, { mailer, curriculum, shipholm, siteUrl = 'https
 
   function lessonApps(code) {
     return db.prepare(
-      `SELECT a.id, a.title, a.url, a.image_url FROM lesson_apps la JOIN apps a ON a.id = la.app_id
+      `SELECT a.id, a.slug, a.title, a.url, a.image_url FROM lesson_apps la JOIN apps a ON a.id = la.app_id
        WHERE la.code = ? AND a.status IN ('approved','featured') ORDER BY la.position`
     ).all(code).map((a) => ({
-      id: a.id, title: a.title, url: a.url, image_url: a.image_url || null,
+      id: a.id, slug: a.slug ?? null, title: a.title, url: a.url, image_url: a.image_url || null,
       // the subject, for the card's colour and symbol
       categories: db.prepare(`SELECT c.type, c.slug, c.icon, c.name FROM app_categories ac JOIN categories c ON c.id = ac.category_id WHERE ac.app_id = ? AND c.type = 'subject'`).all(a.id).map((c) => ({ ...c })),
     }));
@@ -617,7 +618,7 @@ export function createStore(db, { mailer, curriculum, shipholm, siteUrl = 'https
       const key = r.submitter_email.toLowerCase();
       if (!byAddress.has(key)) byAddress.set(key, { to: r.submitter_email, apps: [] });
       byAddress.get(key).apps.push({
-        id: r.id, title: r.title,
+        id: r.id, slug: r.slug ?? null, title: r.title,
         opens: opensBetween(r.id, weekAgo, new Date(nowMs + 1000).toISOString()),
         opens_before: opensBetween(r.id, twoWeeksAgo, weekAgo),
         in_app: inAppStats(r.id, 7),
@@ -676,7 +677,7 @@ export function createStore(db, { mailer, curriculum, shipholm, siteUrl = 'https
   function appVars(row) {
     return {
       namn: row.creator_name || '', app: row.title, appar: appsPhrase([row.title]),
-      lank: `${siteUrl}/app/${row.id}`, webbplats: siteUrl, av: `${siteUrl}/brev/av/${digestToken(row.id)}`,
+      lank: `${siteUrl}/app/${row.slug || row.id}`, webbplats: siteUrl, av: `${siteUrl}/brev/av/${digestToken(row.id)}`,
       shipholm: onShipholm(row.url, row.origin_url) ? '' : shipholmOffer({ app: row.title }),
     };
   }
@@ -892,7 +893,7 @@ export function createStore(db, { mailer, curriculum, shipholm, siteUrl = 'https
     const r = listReports({ status: 'all', limit: 500 }).find((x) => x.id === reportId);
     if (!r) return { sent: false };
     const text = `Någon har rapporterat en app på Skolappar.\n\n` +
-      `App: ${r.app.title}\n${siteUrl}/app/${r.app.id}\n${r.app.url}\n\n` +
+      `App: ${r.app.title}\n${siteUrl}/app/${r.app.slug || r.app.id}\n${r.app.url}\n\n` +
       `Skäl: ${r.reason_name}\n${r.message ? `Meddelande: ${r.message}\n` : ''}${r.email ? `Svar till: ${r.email}\n` : ''}` +
       `Öppna rapporter för appen: ${r.open_reports_for_app}\n\n` +
       `Hantera: ${siteUrl}/admin?tab=reports (eller list_reports / handle_report över MCP)\n\n– Skolappar`;
@@ -993,6 +994,8 @@ export function createStore(db, { mailer, curriculum, shipholm, siteUrl = 'https
   function appRow(r, { admin = false } = {}) {
     const app = {
       id: r.id,
+      // the readable address: /app/<slug> (server/slug.mjs)
+      slug: r.slug ?? null,
       user_id: r.user_id,
       title: r.title,
       description: r.description,
@@ -1226,8 +1229,8 @@ export function createStore(db, { mailer, curriculum, shipholm, siteUrl = 'https
     return withCategories(rows.map((r) => appRow(r, { admin: true })));
   }
 
-  function getApp(id, { admin = false } = {}) {
-    const r = db.prepare('SELECT * FROM apps WHERE id = ?').get(id);
+  function getApp(ref, { admin = false } = {}) {
+    const r = db.prepare('SELECT * FROM apps WHERE id = ?').get(appIdOf(ref));
     if (!r) return null;
     if (!admin && !PUBLIC_STATUSES.includes(r.status)) return null;
     return withCategories([appRow(r, { admin })])[0];
@@ -1272,7 +1275,7 @@ export function createStore(db, { mailer, curriculum, shipholm, siteUrl = 'https
     const value = (r) => RELATED_CLOSE * r.shared + (scores.get(r.id) || 0);
     const rows = candidates.sort((a, b) => value(b) - value(a) || String(b.created_at).localeCompare(String(a.created_at))).slice(0, limit);
     return withCategories(rows.map((r) => appRow(r))).map((a) => ({
-      id: a.id, title: a.title, description: a.description, image_url: a.image_url, url: a.url,
+      id: a.id, slug: a.slug, title: a.title, description: a.description, image_url: a.image_url, url: a.url,
       categories: a.categories.filter((c) => c.type !== 'device').map((c) => ({ id: c.id, name: c.name, icon: c.icon, slug: c.slug, type: c.type })),
     }));
   }
@@ -1292,6 +1295,22 @@ export function createStore(db, { mailer, curriculum, shipholm, siteUrl = 'https
   const APP_FIELDS = ['title', 'description', 'long_description', 'url', 'image_url', 'source_url', 'status', 'is_featured',
     'delist_reason', 'creator_name', 'user_id'];
 
+  /** Gives every app without one its readable address (/app/<slug>); a slug, once set, never changes. */
+  function fillSlugs() {
+    const taken = (slug) => Boolean(db.prepare('SELECT 1 FROM apps WHERE slug = ?').get(slug));
+    const set = db.prepare('UPDATE apps SET slug = ? WHERE id = ?');
+    for (const r of db.prepare('SELECT id, title, url, origin_url FROM apps WHERE slug IS NULL ORDER BY created_at, id').all()) {
+      set.run(freeSlug(wantedSlug({ title: r.title, url: [r.url, r.origin_url] }), taken), r.id);
+    }
+  }
+
+  /** An app's id from its id or its slug (null when neither is known). */
+  function appIdOf(ref) {
+    if (!ref) return null;
+    if (isUuidLike(ref)) return ref;
+    return db.prepare('SELECT id FROM apps WHERE slug = ?').get(String(ref).toLowerCase())?.id || null;
+  }
+
   function createApp(fields, categoryIds) {
     const id = randomUUID();
     const t = now();
@@ -1303,6 +1322,7 @@ export function createStore(db, { mailer, curriculum, shipholm, siteUrl = 'https
       ).run(id, nul(fields.user_id), nul(fields.creator_name), fields.title, fields.description ?? '',
         nul(fields.long_description), fields.url, nul(fields.image_url), nul(fields.source_url), fields.status || 'approved',
         bool(fields.is_featured), t, t);
+      fillSlugs();
       const unknown = categoryIds?.length ? setAppCategories(id, categoryIds) : [];
       return { app: getApp(id, { admin: true }), unknown_category_ids: unknown };
     });
@@ -1521,6 +1541,7 @@ export function createStore(db, { mailer, curriculum, shipholm, siteUrl = 'https
          VALUES (?, ?, ?, ?, ?, ?, 'pending', ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`
       ).run(id, title || fallbackTitle, description || '', nul(long_description), url, nul(source_url), nul(creator_name), email, nul(note),
         emailVerified ? 1 : 0, token, nul(keyHash), nul(source), nul(termsVersion), termsVersion ? t : null, t, t);
+      fillSlugs();
       const unknown = categoryIds?.length ? setAppCategories(id, categoryIds) : [];
       return { id, token, unknown_category_ids: unknown, already_confirmed: Boolean(known) };
     });
@@ -1557,13 +1578,13 @@ export function createStore(db, { mailer, curriculum, shipholm, siteUrl = 'https
 
   /** Where a submitted app is in the review – open to anyone who has its id, nothing about the submitter. */
   function appStatus(id) {
-    const r = db.prepare('SELECT id, title, url, status, email_confirmed, delist_reason, created_at, updated_at, check_result, check_passed, checked_at, proposed_change, change_note FROM apps WHERE id = ?').get(id);
+    const r = db.prepare('SELECT id, slug, title, url, status, email_confirmed, delist_reason, created_at, updated_at, check_result, check_passed, checked_at, proposed_change, change_note FROM apps WHERE id = ?').get(id);
     if (!r) return null;
     const live = PUBLIC_STATUSES.includes(r.status);
     return {
       id: r.id, title: r.title, url: r.url, status: r.status, status_text: STATUS_TEXT[r.status] || null, published: live,
       email_confirmed: Boolean(r.email_confirmed),
-      page: live ? `${siteUrl}/app/${r.id}` : null,
+      page: live ? `${siteUrl}/app/${r.slug || r.id}` : null,
       reason: live ? null : r.delist_reason || null,
       ...(r.status === 'needs_work' ? { next: NEEDS_WORK_NEXT } : {}),
       check: checkSummary(r),
@@ -1576,7 +1597,7 @@ export function createStore(db, { mailer, curriculum, shipholm, siteUrl = 'https
 
   /** How a public app is used: opens and likes as plain counts, never anything about a visitor. */
   function appStats(id) {
-    const r = db.prepare(`SELECT id, title, clicks_count, upvotes_count FROM apps WHERE id = ? AND status IN ('approved','featured')`).get(id);
+    const r = db.prepare(`SELECT id, slug, title, clicks_count, upvotes_count FROM apps WHERE id = ? AND status IN ('approved','featured')`).get(id);
     if (!r) return null;
     const end = new Date();
     const dayStart = (back) => new Date(Date.UTC(end.getUTCFullYear(), end.getUTCMonth(), end.getUTCDate() - back)).toISOString();
@@ -1603,7 +1624,7 @@ export function createStore(db, { mailer, curriculum, shipholm, siteUrl = 'https
       rank = { subject: subject.name, place: 1 + peers.filter((p) => p.n > r.clicks_count).length, of: peers.length };
     }
     return {
-      id: r.id, title: r.title, page: `${siteUrl}/app/${r.id}`,
+      id: r.id, title: r.title, page: `${siteUrl}/app/${r.slug || r.id}`,
       opens: { today: opensSince(dayStart(0)), last_7_days: opensSince(dayStart(6)), last_30_days: opensSince(dayStart(29)), total: r.clicks_count || 0 },
       likes: r.upvotes_count || 0,
       in_app: inAppStats(r.id),
@@ -1914,7 +1935,7 @@ export function createStore(db, { mailer, curriculum, shipholm, siteUrl = 'https
   /** The most opened listed apps between two ISO times per age category: [{ slug, name, apps: [{ id, title, image_url, opens }] }]. */
   function statsTopByAge(from, to, { min = 1, limit = 3 } = {}) {
     const rows = db.prepare(
-      `SELECT c.slug, c.name, c.sort_order, a.id, a.title, a.image_url, COUNT(*) AS opens
+      `SELECT c.slug, c.name, c.sort_order, a.id, a.slug AS app_slug, a.title, a.image_url, COUNT(*) AS opens
        FROM app_open_events e
        JOIN apps a ON a.id = e.app_id AND a.status IN ('approved','featured')
        JOIN app_categories ac ON ac.app_id = a.id
@@ -1928,7 +1949,7 @@ export function createStore(db, { mailer, curriculum, shipholm, siteUrl = 'https
     for (const r of rows) {
       if (!ages.has(r.slug)) ages.set(r.slug, { slug: r.slug, name: r.name, apps: [] });
       const age = ages.get(r.slug);
-      if (age.apps.length < limit) age.apps.push({ id: r.id, title: r.title, image_url: r.image_url, opens: r.opens });
+      if (age.apps.length < limit) age.apps.push({ id: r.id, slug: r.app_slug, title: r.title, image_url: r.image_url, opens: r.opens });
     }
     return [...ages.values()];
   }
@@ -1976,7 +1997,7 @@ export function createStore(db, { mailer, curriculum, shipholm, siteUrl = 'https
   return {
     db, voterHash,
     listCategories, getCategory, createCategory, updateCategory, deleteCategory,
-    listPublicApps, listAdminApps, countAdminApps, getApp, recordSearchMiss, searchMisses, topApps, recentApps, relatedApps, statsTotals, statsTopByAge,
+    listPublicApps, listAdminApps, countAdminApps, getApp, appIdOf, fillSlugs, recordSearchMiss, searchMisses, topApps, recentApps, relatedApps, statsTotals, statsTopByAge,
     createApp, updateApp, deleteApp, setAppCategories, trackClick,
     createSubmission, confirmEmail, sendConfirmation, resendMail,
     appKeyMatches, appByKey, appKeyState, saveCheck, emailConfirmed, appAtHost, findApp, matchApps, recordEvents, inAppStats, stopDigest, digestApp, weeklyDigests, sendWeeklyDigest, maybeSendWeeklyDigest, sendBroadcast, confirmAddress, recordMcp, mcpUsage, attestedEmail, createReport, listReports, openReportCount, handleReport, notifyReport, dueFollowUps, maybeSendFollowUps, previewMailing, mailingsOverview, proposeChange, listChanges, reviewChange, startKeyRecovery, keyRecoveryValid, finishKeyRecovery, setOwnImage, setCurriculum, curriculumUsed, syncAddress, releaseAddress, listedAt, needsWorkAt, backToReview, appStatus, appStats,

@@ -11,6 +11,7 @@ import { AppThumbnail, type ThumbnailCategory } from "@/components/AppThumbnail"
 import { Button } from "@/components/ui/button";
 import { Skeleton } from "@/components/ui/skeleton";
 import NotFound from "./NotFound";
+import { appPath } from '@/lib/appPath';
 
 /**
  * "Vad ska man kunna?" (/vad-ska-man-kunna…): what the curriculum says per subject and grade. The model comes
@@ -26,7 +27,7 @@ interface ChangeBox { title: string; points: string[]; checked: string; path: st
 interface Point { id: string; text: string; explain?: { term: string; text: string }[] }
 interface Area {
   id: string; name: string; points: Point[]; count?: number; more?: string;
-  apps?: { id: string; title: string; description: string; image_url: string | null; categories?: ThumbnailCategory[] }[];
+  apps?: { id: string; slug?: string | null; title: string; description: string; image_url: string | null; categories?: ThumbnailCategory[] }[];
   sheets?: { id: string; title: string; subtitle: string; path: string }[];
   /** Stigen's units that take up a point of this area (server/stigen.mjs) */
   units?: { id: string; titel: string; ak_namn: string; path: string }[];
@@ -226,7 +227,7 @@ function AreaCard({ area }: { area: Area }) {
             <ul className="mt-2.5 grid grid-cols-2 gap-2.5 sm:grid-cols-4">
               {area.apps.map((a) => (
                 <li key={a.id}>
-                  <Link to={`/app/${a.id}`} className="group block">
+                  <Link to={appPath(a)} className="group block">
                     <div className="aspect-[4/3] overflow-hidden rounded-lg"><AppThumbnail title={a.title} imageUrl={a.image_url || undefined} categories={a.categories} /></div>
                     <span className="mt-1 block truncate text-sm font-medium text-emerald-950 group-hover:underline">{a.title}</span>
                   </Link>

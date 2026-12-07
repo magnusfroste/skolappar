@@ -544,7 +544,7 @@ describe('Stigen: on the server', () => {
   after(() => s.stop());
 
   test('the pages are prerendered with their own title, description and canonical address, and are in the sitemap', async () => {
-    const sitemap = (await pub('GET', '/sitemap.xml')).text;
+    const sitemap = (await pub('GET', '/sitemap-stigen.xml')).text;
     const paths = stigen.paths();
     // every page when there are few; a spread of them when the path has grown
     const step = Math.max(1, Math.floor(paths.length / 60));
@@ -576,13 +576,13 @@ describe('Stigen: on the server', () => {
     assert.equal(booklet.status, 200);
     assert.match(booklet.text, /<meta name="robots" content="noindex, follow" \/>/);
     assert.doesNotMatch(booklet.text, /rel="canonical"/);
-    assert.doesNotMatch((await pub('GET', '/sitemap.xml')).text, /\/stigen\/[^<]*\/hafte/); // Bladverket's /bladverket/haften is a page of its own
+    assert.doesNotMatch((await pub('GET', '/sitemap-stigen.xml')).text, /\/stigen\/[^<]*\/hafte/); // Bladverket's /bladverket/haften is a page of its own
     const planned = stigen.sheetIds({ written: false }).find((id) => !stigen.sheet(id));
     if (planned) {
       const r = await pub('GET', `/stigen/blad/${planned}`);
       assert.equal(r.status, 404);
       assert.match(r.text, /står i planen men är inte skrivet än/);
-      assert.ok(!(await pub('GET', '/sitemap.xml')).text.includes(`/stigen/blad/${planned}<`));
+      assert.ok(!(await pub('GET', '/sitemap-stigen.xml')).text.includes(`/stigen/blad/${planned}<`));
       assert.equal((await pub('GET', `/api/stigen/blad/${planned}`)).json.kind, 'planned');
     }
     for (const [from, to] of [['/stigen/blad/bi-5-02-01', '/stigen/blad/BI-5-02-01'], ['/stigen/BI/ak-5', '/stigen/biologi/ak-5'], ['/stigen/matte', '/stigen/matematik']]) {

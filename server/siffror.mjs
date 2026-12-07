@@ -93,7 +93,7 @@ export function createSiffror({ store, stigen = null, curriculum = null, now = (
 
     const top = store.statsTopByAge(weekAgo, nowIso, { min: TOP_MIN, limit: TOP_LIMIT })
       .filter((a) => a.slug !== 'larare')
-      .map((a) => ({ slug: a.slug, name: a.name, apps: a.apps.map(({ id, title, image_url }) => ({ id, title, image_url })) }));
+      .map((a) => ({ slug: a.slug, name: a.name, apps: a.apps.map(({ id, slug, title, image_url }) => ({ id, slug, title, image_url })) }));
 
     const cov = curriculumCoverage(stigen, curriculum);
     const coverage = cov ? [
@@ -132,7 +132,7 @@ const num = (n) => (n == null ? `under ${STATS_MIN}` : n.toLocaleString('sv-SE')
 export function siffrorHtml(m) {
   return `<h1>${esc(m.title)}</h1><p>${esc(m.description)}</p>` +
     `<h2>${esc(m.period[0].toUpperCase() + m.period.slice(1))}</h2><ul>${m.numbers.map((n) => `<li>${esc(num(n.value))} ${esc(n.label)}</li>`).join('')}</ul>` +
-    (m.top.length ? `<h2>Mest spelat</h2>${m.top.map((a) => `<h3>${esc(a.name)}</h3><ul>${a.apps.map((x) => `<li><a href="/app/${esc(x.id)}">${esc(x.title)}</a></li>`).join('')}</ul>`).join('')}` : '') +
+    (m.top.length ? `<h2>Mest spelat</h2>${m.top.map((a) => `<h3>${esc(a.name)}</h3><ul>${a.apps.map((x) => `<li><a href="/app/${esc(x.slug || x.id)}">${esc(x.title)}</a></li>`).join('')}</ul>`).join('')}` : '') +
     (m.coverage.length ? `<h2>Läroplanen</h2><ul>${m.coverage.map((c) => `<li>${esc(num(c.value))}${c.of ? ` av ${esc(num(c.of))}` : ''} ${esc(c.label)}</li>`).join('')}</ul>` : '') +
     `<h2>Så räknar vi</h2>${m.method.map((t) => `<p>${esc(t)}</p>`).join('')}`;
 }

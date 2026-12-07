@@ -22,12 +22,14 @@ function fakeWeb(pages) {
 }
 
 const GOOD = `<!doctype html><html lang="sv"><head><meta charset="utf-8"><title>Klockjakten</title>
+<meta name="description" content="Läs klockan."><link rel="canonical" href="https://klockjakten.skolappar.org/">
+<meta property="og:image" content="https://klockjakten.skolappar.org/og.png">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <link rel="icon" href="/icon.png"><link rel="manifest" href="/app.webmanifest">
 <meta name="skolappar:version" content="3"><meta name="skolappar:updated" content="2026-12-02">
 <link rel="stylesheet" href="/app.css"><script type="module" src="/app.js"></script>
 <script src="https://www.skolappar.com/kotten.js" defer></script></head><body><div id="root"></div>
-<details><summary>För dig som är vuxen</summary><p>Lgr22 …</p></details></body></html>`;
+<details><summary>För dig som är vuxen</summary><p>Lgr22 …</p><a href="https://www.skolappar.org/app/klockjakten">Mer om appen</a></details></body></html>`;
 
 const status = (result, id) => result.checks.find((c) => c.id === id)?.status;
 
@@ -46,6 +48,20 @@ describe('check_app', () => {
     assert.deepEqual([r.version, r.updated], ['3', '2026-12-02']);
     assert.ok(r.not_checked.length >= 3);
     assert.ok(r.checks.every((c) => c.guide_section));
+  });
+
+  test('found and shared: description, a whole og:image and canonical, a link to the catalogue', async () => {
+    const page = GOOD.replace(/<meta name="description"[^>]*><link rel="canonical"[^>]*>\n<meta property="og:image"[^>]*>/, '<meta property="og:image" content="og.png">')
+      .replace(/<a href="https:\/\/www\.skolappar\.org\/app\/klockjakten">Mer om appen<\/a>/, '');
+    const r = await createChecker({ fetchPage: fakeWeb({
+      'https://f.example/': { body: page },
+      'https://f.example/app.css': { type: 'text/css', body: '.board{touch-action:manipulation}' },
+      'https://f.example/app.js': { type: 'text/javascript', body: 'skolappar.event("round_done",80)' },
+    }) })('https://f.example/');
+    for (const id of ['description', 'share_image', 'canonical', 'catalogue_link']) assert.equal(status(r, id), 'warn', id);
+    assert.match(r.checks.find((c) => c.id === 'share_image').message, /https:\/\/f\.example\/og\.png/);
+    assert.equal(r.passed, true, 'warnings, not failures');
+    assert.ok(r.checks.filter((c) => ['description', 'share_image', 'canonical', 'catalogue_link'].includes(c.id)).every((c) => c.guide_section === 'hittas'));
   });
 
   test('the revision: read from skolappar:version and skolappar:updated, a warning when missing or malformed', async () => {

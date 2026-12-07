@@ -63,6 +63,7 @@ export default function SubjectApps() {
                 <AppLaunchTile
                   key={app.id}
                   id={app.id}
+                  slug={app.slug}
                   title={app.title}
                   url={app.url}
                   imageUrl={app.image_url || undefined}
