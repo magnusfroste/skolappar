@@ -38,6 +38,7 @@ const BladverketSheet = lazy(() => import("./pages/BladverketSheet"));
 const BladverketHaften = lazy(() => import("./pages/BladverketHaften"));
 const WhatToKnow = lazy(() => import("./pages/WhatToKnow"));
 const Stigen = lazy(() => import("./pages/Stigen"));
+const Siffror = lazy(() => import("./pages/Siffror"));
 const StigenSheet = lazy(() => import("./pages/StigenSheet"));
 const StigenBooklet = lazy(() => import("./pages/StigenBooklet"));
 
@@ -89,6 +90,7 @@ const App = () => (
             <Route path="/vad-ska-man-kunna" element={<WhatToKnow />} />
             <Route path="/vad-ska-man-kunna/:subject" element={<WhatToKnow />} />
             <Route path="/vad-ska-man-kunna/:subject/:grade" element={<WhatToKnow />} />
+            <Route path="/siffror" element={<Siffror />} />
             <Route path="/stigen" element={<Stigen />} />
             <Route path="/stigen/tackning" element={<Stigen />} />
             <Route path="/stigen/blad/:id" element={<StigenSheet />} />

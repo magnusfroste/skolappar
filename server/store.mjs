@@ -1254,18 +1254,23 @@ export function createStore(db, { mailer, curriculum, shipholm, siteUrl = 'https
   }
 
   /** Up to 4 public apps sharing the most (non-device) categories with the app. */
+  // "Liknande appar": apps that share categories with this one, in the start page's order (what is
+  // played, liked and finished) – how close an app is still counts most (RELATED_CLOSE per shared
+  // category, against the score's 3.65 at most), so a played app of another subject never wins.
+  const RELATED_CLOSE = 1.5;
   function relatedApps(id, limit = 4) {
-    const rows = db.prepare(
+    const candidates = db.prepare(
       `SELECT a.*, COUNT(*) AS shared
        FROM app_categories mine
        JOIN categories c ON c.id = mine.category_id AND c.type <> 'device'
        JOIN app_categories other ON other.category_id = mine.category_id AND other.app_id <> mine.app_id
        JOIN apps a ON a.id = other.app_id AND a.status IN ('approved','featured')
        WHERE mine.app_id = ?
-       GROUP BY a.id
-       ORDER BY shared DESC, a.upvotes_count DESC, a.created_at DESC
-       LIMIT ?`
-    ).all(id, limit);
+       GROUP BY a.id`
+    ).all(id);
+    const scores = rankScores(candidates);
+    const value = (r) => RELATED_CLOSE * r.shared + (scores.get(r.id) || 0);
+    const rows = candidates.sort((a, b) => value(b) - value(a) || String(b.created_at).localeCompare(String(a.created_at))).slice(0, limit);
     return withCategories(rows.map((r) => appRow(r))).map((a) => ({
       id: a.id, title: a.title, description: a.description, image_url: a.image_url, url: a.url,
       categories: a.categories.filter((c) => c.type !== 'device').map((c) => ({ id: c.id, name: c.name, icon: c.icon, slug: c.slug, type: c.type })),
@@ -1895,6 +1900,39 @@ export function createStore(db, { mailer, curriculum, shipholm, siteUrl = 'https
     };
   }
 
+  /**
+   * Anonymous totals for the public figures (/siffror, server/siffror.mjs) between two ISO times:
+   * opens from the catalogue, finished rounds and minutes played (from the snippet's day counters).
+   */
+  function statsTotals(from, to) {
+    const opens = db.prepare('SELECT COUNT(*) AS n FROM app_open_events WHERE opened_at >= ? AND opened_at < ?').get(from, to).n;
+    const ev = (event) => db.prepare('SELECT COALESCE(SUM(n), 0) AS n, COALESCE(SUM(total), 0) AS total FROM app_events_daily WHERE event = ? AND day >= ? AND day < ?')
+      .get(event, from.slice(0, 10), to.slice(0, 10));
+    return { opens, rounds: ev('round_done').n, minutes: Math.floor(ev('play_seconds').total / 60) };
+  }
+
+  /** The most opened listed apps between two ISO times per age category: [{ slug, name, apps: [{ id, title, image_url, opens }] }]. */
+  function statsTopByAge(from, to, { min = 1, limit = 3 } = {}) {
+    const rows = db.prepare(
+      `SELECT c.slug, c.name, c.sort_order, a.id, a.title, a.image_url, COUNT(*) AS opens
+       FROM app_open_events e
+       JOIN apps a ON a.id = e.app_id AND a.status IN ('approved','featured')
+       JOIN app_categories ac ON ac.app_id = a.id
+       JOIN categories c ON c.id = ac.category_id AND c.type = 'age'
+       WHERE e.opened_at >= ? AND e.opened_at < ?
+       GROUP BY c.id, a.id
+       HAVING COUNT(*) >= ?
+       ORDER BY c.sort_order, opens DESC, a.title`
+    ).all(from, to, min);
+    const ages = new Map();
+    for (const r of rows) {
+      if (!ages.has(r.slug)) ages.set(r.slug, { slug: r.slug, name: r.name, apps: [] });
+      const age = ages.get(r.slug);
+      if (age.apps.length < limit) age.apps.push({ id: r.id, title: r.title, image_url: r.image_url, opens: r.opens });
+    }
+    return [...ages.values()];
+  }
+
   /** Same report as the old app_open_analytics RPC (UTC calendar days including today). */
   function appAnalytics(days = 7) {
     if (![7, 30, 90].includes(days)) throw new Error('days must be 7, 30 or 90');
@@ -1938,7 +1976,7 @@ export function createStore(db, { mailer, curriculum, shipholm, siteUrl = 'https
   return {
     db, voterHash,
     listCategories, getCategory, createCategory, updateCategory, deleteCategory,
-    listPublicApps, listAdminApps, countAdminApps, getApp, recordSearchMiss, searchMisses, topApps, recentApps, relatedApps,
+    listPublicApps, listAdminApps, countAdminApps, getApp, recordSearchMiss, searchMisses, topApps, recentApps, relatedApps, statsTotals, statsTopByAge,
     createApp, updateApp, deleteApp, setAppCategories, trackClick,
     createSubmission, confirmEmail, sendConfirmation, resendMail,
     appKeyMatches, appByKey, appKeyState, saveCheck, emailConfirmed, appAtHost, findApp, matchApps, recordEvents, inAppStats, stopDigest, digestApp, weeklyDigests, sendWeeklyDigest, maybeSendWeeklyDigest, sendBroadcast, confirmAddress, recordMcp, mcpUsage, attestedEmail, createReport, listReports, openReportCount, handleReport, notifyReport, dueFollowUps, maybeSendFollowUps, previewMailing, mailingsOverview, proposeChange, listChanges, reviewChange, startKeyRecovery, keyRecoveryValid, finishKeyRecovery, setOwnImage, setCurriculum, curriculumUsed, syncAddress, releaseAddress, listedAt, needsWorkAt, backToReview, appStatus, appStats,

@@ -32,3 +32,7 @@ export const useUpdateSetting = () => {
 /** Class mode works for anyone with the address; the site links to it only once an admin turns it on. */
 export const CLASS_MODE_SETTING = "class_mode_public";
 export const useClassModeOpen = () => useSetting(CLASS_MODE_SETTING).data === true;
+
+/** The public figures (/siffror) work for anyone with the address; the site links to them only once an admin turns them on. */
+export const STATS_SETTING = "stats_public";
+export const useStatsOpen = () => useSetting(STATS_SETTING).data === true;

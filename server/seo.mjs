@@ -3,6 +3,7 @@ import { resourcePath } from './prerender.mjs';
 import { landingPages, landingPath } from './landing.mjs';
 import { SHEET_TEMPLATES } from './content/bladverket.mjs';
 import { classModeOpen } from './klass.mjs';
+import { statsOpen, SIFFROR_PATH } from './siffror.mjs';
 
 const xml = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const day = (iso) => (iso ? new Date(iso).toISOString().slice(0, 10) : new Date().toISOString().slice(0, 10));
@@ -71,6 +72,7 @@ const STATIC_PAGES = [
   ['/startmall', 'monthly', '0.6'],
   ['/testa-din-app', 'monthly', '0.5'],
   ['/klass', 'monthly', '0.7'],
+  [SIFFROR_PATH, 'weekly', '0.5'],
   ['/bladverket', 'monthly', '0.8'],
   ['/bladverket/haften', 'monthly', '0.7'],
   ...SHEET_TEMPLATES.map((t) => [`/bladverket/${t.id}`, 'monthly', '0.6']),
@@ -81,7 +83,7 @@ const STATIC_PAGES = [
 
 export function buildSitemap(store, siteUrl, laroplan = null, stigen = null) {
   const today = day();
-  const urls = STATIC_PAGES.filter(([path]) => path !== '/klass' || classModeOpen(store)).map(([path, freq, prio]) =>
+  const urls = STATIC_PAGES.filter(([path]) => (path !== '/klass' || classModeOpen(store)) && (path !== SIFFROR_PATH || statsOpen(store))).map(([path, freq, prio]) =>
     `  <url>\n    <loc>${xml(siteUrl + path)}</loc>\n    <lastmod>${today}</lastmod>\n    <changefreq>${freq}</changefreq>\n    <priority>${prio}</priority>\n  </url>`
   );
   for (const a of store.listPublicApps({ sort: 'newest' })) {
