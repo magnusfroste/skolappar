@@ -28,6 +28,7 @@ import { markdownToHtml } from './markdown.mjs';
 import { landing } from './landing.mjs';
 import { createLaroplan } from './laroplan.mjs';
 import { loadStigen } from './stigen.mjs';
+import { createSiffror } from './siffror.mjs';
 import { maybeCheckCurriculum } from './curriculum-check.mjs';
 import { validate, ValidationError, isUuid, SOURCE_URL } from './validate.mjs';
 import { HttpError, MB, readBody, readJson, sendJson, sendText, sendError, clientIp, escapeHtml } from './http.mjs';
@@ -110,6 +111,8 @@ export function createApp(config, { fetchImpl = globalThis.fetch, fetchOutside, 
   const stigen = loadStigen({ curriculum, siteUrl: config.siteUrl, log });
   stigen.warm();
   const laroplan = createLaroplan({ curriculum, store, stigen });
+  // Siffror: anonymous public figures, linked from the site only once turned on in /admin (server/siffror.mjs)
+  const siffror = createSiffror({ store, stigen, curriculum });
   const checkCurriculumNow = () => maybeCheckCurriculum({ store, log, force: true });
   const mcp = createMcpHandler({ checkCurriculumNow, store, images: { ...images, download: (u) => images.download(u, { fetchImpl: fetchOutside }) }, checkApp, journey, content, curriculum, stigen, siteUrl: config.siteUrl, log });
   const statics = createStatic(config.distDir);
@@ -364,6 +367,7 @@ export function createApp(config, { fetchImpl = globalThis.fetch, fetchOutside, 
     return found(page, 'Page not found');
   };
   const part = (v) => String(v).replace(/\//g, '');
+  route('GET', '/api/siffror', () => siffror.page());
   route('GET', '/api/stigen', () => stigenPage('/stigen'));
   route('GET', '/api/stigen/tackning', () => stigenPage('/stigen/tackning'));
   route('GET', '/api/stigen/amne/:subject', ({ params }) => stigenPage(`/stigen/${part(params.subject)}`));
@@ -942,7 +946,7 @@ a.btn{display:inline-block;margin-top:16px;padding:12px 22px;border-radius:999px
     if (path.startsWith('/assets/')) throw new HttpError(404, 'Not found');
     // Every page gets its own title, description, canonical address and text in the HTML itself
     // (server/prerender.mjs); an address that is no page answers 404 with the app's "finns inte".
-    const page = pageFor(path, { store, siteUrl: config.siteUrl, laroplan, stigen });
+    const page = pageFor(path, { store, siteUrl: config.siteUrl, laroplan, stigen, siffror });
     if (page.location) {
       res.writeHead(page.status, { Location: page.location, 'Cache-Control': 'public, max-age=3600' });
       return res.end();

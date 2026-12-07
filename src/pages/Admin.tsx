@@ -61,7 +61,7 @@ import {
   useDeleteIdeaAdmin
 } from '@/hooks/useAdmin';
 import { IdeaStatusBadge } from '@/components/IdeaStatusBadge';
-import { useSetting, useUpdateSetting, CLASS_MODE_SETTING } from '@/hooks/useSettings';
+import { useSetting, useUpdateSetting, CLASS_MODE_SETTING, STATS_SETTING } from '@/hooks/useSettings';
 import { SeoSettingsPanel } from '@/components/SeoSettingsPanel';
 import { BrandingSettingsPanel } from '@/components/BrandingSettingsPanel';
 import { ThemeSettingsPanel } from '@/components/ThemeSettingsPanel';
@@ -165,6 +165,7 @@ function AdminContent() {
   const { data: showRecentApps } = useSetting('show_recent_apps');
   const { data: showTopIdeas } = useSetting('show_top_ideas');
   const { data: classModeOpen } = useSetting(CLASS_MODE_SETTING);
+  const { data: statsOpen } = useSetting(STATS_SETTING);
   const { data: gaId } = useSetting('google_analytics_id');
   const updateSetting = useUpdateSetting();
   const [gaInput, setGaInput] = useState('');
@@ -1461,6 +1462,24 @@ function AdminContent() {
                     onCheckedChange={(checked) => {
                       updateSetting.mutate({ key: CLASS_MODE_SETTING, value: checked });
                       toast({ title: checked ? 'Klassläget visas på sajten' : 'Klassläget är dolt (fungerar via /klass)' });
+                    }}
+                  />
+                </div>
+
+                <div className="flex items-center justify-between p-4 rounded-lg border">
+                  <div className="space-y-1">
+                    <Label htmlFor="stats-open" className="text-base font-medium">Visa siffrorna</Label>
+                    <p className="text-sm text-muted-foreground">
+                      Anonyma siffror (spelade omgångar, minuter, mest spelat, läroplanen) finns alltid på <a href="/siffror" className="underline underline-offset-4">/siffror</a> för den som har adressen.
+                      Påslaget länkar sidfoten dit och sökmotorer får hitta sidan. Slå på när det finns något att vara stolt över.
+                    </p>
+                  </div>
+                  <Switch
+                    id="stats-open"
+                    checked={statsOpen === true}
+                    onCheckedChange={(checked) => {
+                      updateSetting.mutate({ key: STATS_SETTING, value: checked });
+                      toast({ title: checked ? 'Siffrorna visas på sajten' : 'Siffrorna är dolda (fungerar via /siffror)' });
                     }}
                   />
                 </div>

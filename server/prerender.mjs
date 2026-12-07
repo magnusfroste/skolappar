@@ -12,6 +12,7 @@ import { SHEET_TEMPLATES, BLADVERKET_TITLE, BLADVERKET_SUBTITLE, BLADVERKET_DESC
 
 import { laroplanHtml, LAROPLAN_BASE } from './laroplan.mjs';
 import { stigenHtml, STIGEN_BASE } from './stigen.mjs';
+import { siffrorHtml, SIFFROR_PATH } from './siffror.mjs';
 
 import { readFileSync } from 'node:fs';
 
@@ -61,7 +62,7 @@ const NOINDEX = /^\/(admin|min-sida|auth|reset-password|profil|ideer\/ny)(\/|$)/
  * The page at this path: {status, title, description, canonical, image, jsonLd[], body, noindex}.
  * status 404 when nothing lives there (the browser still gets the app, which shows "finns inte").
  */
-export function pageFor(path, { store, siteUrl, laroplan, stigen }) {
+export function pageFor(path, { store, siteUrl, laroplan, stigen, siffror }) {
   const p = path.replace(/\/+$/, '') || '/';
   const canonical = (x) => siteUrl + (x === '/' ? '/' : x);
 
@@ -196,6 +197,11 @@ export function pageFor(path, { store, siteUrl, laroplan, stigen }) {
     if (!l) return { status: 404, noindex: true };
     return { status: 200, noindex: true, title: fullTitle(lesson[1] === 'k' ? 'Lektionens appar' : 'Klassläget'),
       description: 'En lektion i Skolappars klassläge.' };
+  }
+  if (siffror && p === SIFFROR_PATH) {
+    // before the figures are opened in /admin the page works but is kept out of search engines
+    const m = siffror.page();
+    return { status: 200, ...(m.open ? { canonical: canonical(p) } : { noindex: true }), title: fullTitle(m.title), description: m.description, body: siffrorHtml(m) };
   }
   if (p === '/klass') {
     // before class mode is opened in /admin the page works but is kept out of search engines

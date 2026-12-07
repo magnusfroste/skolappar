@@ -1,11 +1,13 @@
 import { Link } from "react-router-dom";
 import { Heart } from "lucide-react";
 import { useBranding } from '@/hooks/useBranding';
+import { useStatsOpen } from '@/hooks/useSettings';
 import kottenMark from '@/assets/kotten-mark.svg';
 
 export function PublicFooter() {
   const currentYear = new Date().getFullYear();
   const branding = useBranding();
+  const statsOpen = useStatsOpen();
 
   return (
     <footer className="relative z-10 border-t border-border/50 bg-card/50 backdrop-blur-sm">
@@ -38,6 +40,11 @@ export function PublicFooter() {
             <Link to="/for-skolor" className="text-muted-foreground hover:text-foreground transition-colors">
               För skolor
             </Link>
+            {statsOpen && (
+              <Link to="/siffror" className="text-muted-foreground hover:text-foreground transition-colors">
+                Siffror
+              </Link>
+            )}
             <Link to="/villkor" className="text-muted-foreground hover:text-foreground transition-colors">
               Villkor
             </Link>
