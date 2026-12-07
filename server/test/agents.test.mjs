@@ -373,6 +373,10 @@ describe('what agent_usage showed failing (2026-12-04)', () => {
     const none = await call(admin, 'create_app', { title: 'Epost saknas', description: 'Utan e-post.', url: 'https://epost-c.skolappar.test/', source_url: 'https://github.com/annan/epost-c' });
     assert.ok(!none.data.app.submitter_email);
     assert.match(none.data.email_note, /submitter_email/);
+    const bare = await call(admin, 'create_app', { title: 'Epost bar', description: 'Utan källa.', url: 'https://epost-d.skolappar.test/' });
+    assert.match(bare.data.email_note, /source_url/);
+    const later = await call(admin, 'update_app', { id: bare.data.app.id, source_url: 'https://github.com/someowner/epost-d' });
+    assert.equal(later.data.app.submitter_email, 'owner@example.test');
   });
 
   test('get_curriculum takes grade as a number, "åk 7" or a range, and says when it fits no stage', async () => {

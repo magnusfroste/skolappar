@@ -132,15 +132,15 @@ export function createTools({ store, images, checkApp, journey, curriculum, chec
       name: 'create_app',
       title: 'Skapa app',
       description: 'Lägg till en ny app i galleriet (publiceras direkt som approved om inte status anges), valfritt med kategorier. En listad app som ligger på Shipholm (<namn>.shipholm.dev) får adressen <namn>.skolappar.org direkt; svaret har då address: {url, changed, note}. ' +
-        'Ange skaparens e-post (submitter_email) – utan den får skaparen varken veckobrev, rapporter eller besked. Saknas den tas den från inställningen submitter_by_owner ' +
-        '(GitHub-konto i source_url → e-post); finns ingen säger svaret det i email_note.',
+        'Ange alltid source_url när koden ligger i ett repo, och skaparens e-post (submitter_email) – utan den får skaparen varken veckobrev, rapporter eller besked. ' +
+        'Saknas e-posten tas den från inställningen submitter_by_owner (GitHub-kontot i source_url → e-post); utan båda säger svaret det i email_note.',
       inputSchema: obj({
         title: { type: 'string', minLength: 2, maxLength: 120 },
         description: { type: 'string', minLength: 5, maxLength: 500 },
         url: { type: 'string', format: 'uri', maxLength: 2048 },
         long_description: { type: 'string', maxLength: 10000 },
         image_url: { type: 'string', format: 'uri', maxLength: 2048, description: `${IMAGE_HINT} Bilden laddas ner och sparas lokalt.` },
-        source_url: { ...SOURCE_URL, description: 'Valfri länk till appens källkod (https, t.ex. ett publikt GitHub-repo). Visas på appens sida.' },
+        source_url: { ...SOURCE_URL, description: 'Länk till appens källkod (https, t.ex. GitHub-repot den byggs från). Ange den alltid när koden ligger i ett repo: den visas på appens sida och ger skaparens e-post ur submitter_by_owner.' },
         creator_name: { type: 'string', maxLength: 120, description: 'Namnet som visas som skapare.' },
         submitter_email: { type: 'string', format: 'email', maxLength: 254, description: 'Skaparens e-postadress (för veckobrev, uppföljningar, rapporter). Räknas som bekräftad. Inget mejl skickas.' },
         status: { type: 'string', enum: APP_STATUSES, default: 'approved' },
@@ -164,7 +164,9 @@ export function createTools({ store, images, checkApp, journey, curriculum, chec
         // the maker's address: given, or the one set for the GitHub account the source lives in
         const email = submitter_email || ownerEmail(fields.source_url);
         if (email) result.app = store.updateApp(result.app.id, { submitter_email: email }).app;
-        else result.email_note = 'Appen har ingen skapar-e-post: ange submitter_email med update_app, annars får skaparen inga veckobrev, rapporter eller besked.';
+        else result.email_note = fields.source_url
+          ? 'Appen har ingen skapar-e-post: ange submitter_email med update_app, annars får skaparen inga veckobrev, rapporter eller besked.'
+          : 'Appen har varken källa eller skapar-e-post: ange source_url (repot koden ligger i) och/eller submitter_email med update_app, annars får skaparen inga veckobrev, rapporter eller besked.';
         // listed at once (the default): an app on Shipholm gets its skolappar address now, as at an approval
         const address = await store.syncAddress(result.app.id);
         return address?.changed || address?.note ? { ...result, app: store.getApp(result.app.id, { admin: true }), address } : result;
@@ -208,6 +210,11 @@ export function createTools({ store, images, checkApp, journey, curriculum, chec
         }
         const result = store.updateApp(id, defined(fields), category_ids);
         if (!result) return fail('Appen hittades inte.');
+        // a source given later still finds the maker's address, when the app has none
+        if (fields.source_url && !fields.submitter_email && !result.app.submitter_email) {
+          const email = ownerEmail(fields.source_url);
+          if (email) result.app = store.updateApp(id, { submitter_email: email }).app;
+        }
         // listed or no longer listed: an app on Shipholm gets, or gives back, its skolappar address
         const address = fields.status ? await store.syncAddress(id) : null;
         return address?.changed || address?.note ? { ...result, app: store.getApp(id, { admin: true }), address } : result;
