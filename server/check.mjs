@@ -138,16 +138,34 @@ export function createChecker({ fetchPage, now = () => Date.now() }) {
 
     let weight = Buffer.byteLength(html);
     let text = html;
-    let partial = own.length > MAX_ASSETS;
-    await Promise.all(own.slice(0, MAX_ASSETS).map(async (u) => {
-      try {
-        const r = await get(u.href, 10_000);
-        const { buf, truncated } = await readUpTo(r, MAX_ASSET);
-        weight += buf.length;
-        if (truncated) partial = true;
-        text += `\n${buf.toString('utf8')}`;
-      } catch { partial = true; }
-    }));
+    let partial = false;
+    // own scripts may be ES modules: what they import from the app's own address is read too, a
+    // round at a time, within the same MAX_ASSETS (a link or a tracker in views.js counts as well)
+    const seen = new Set();
+    let round = own;
+    while (round.length) {
+      const next = round.filter((u) => !seen.has(u.href)).slice(0, MAX_ASSETS - seen.size);
+      if (next.length < round.filter((u) => !seen.has(u.href)).length) partial = true;
+      for (const u of next) seen.add(u.href);
+      const imported = [];
+      await Promise.all(next.map(async (u) => {
+        try {
+          const r = await get(u.href, 10_000);
+          const { buf, truncated } = await readUpTo(r, MAX_ASSET);
+          weight += buf.length;
+          if (truncated) partial = true;
+          const body = buf.toString('utf8');
+          text += `\n${body}`;
+          if (/\.m?js$/i.test(u.pathname)) {
+            for (const m of body.matchAll(/(?:\bimport\b[^'"`;()]*?\bfrom\s*|\bimport\s*\(?\s*)['"]([^'"]+\.m?js)['"]/g)) {
+              try { const v = new URL(m[1], u); if (v.host === final.host) imported.push(v); } catch { /* not an address */ }
+            }
+          }
+        } catch { partial = true; }
+      }));
+      round = seen.size >= MAX_ASSETS ? [] : imported;
+      if (seen.size >= MAX_ASSETS && imported.some((u) => !seen.has(u.href))) partial = true;
+    }
 
     const found = [...new Set(TRACKERS.filter((t) => text.includes(t)))];
     if (found.length) add('no_tracking', 'fail', `Appen laddar reklam eller spårning: ${found.join(', ')}. Ta bort det; ingenting om barnet ska lämna enheten.`, 'barnet');
