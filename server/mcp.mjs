@@ -24,7 +24,7 @@ const DESTRUCTIVE = { readOnlyHint: false, destructiveHint: true, openWorldHint:
 
 const defined = (o) => Object.fromEntries(Object.entries(o).filter(([, v]) => v !== undefined));
 
-export function createTools({ store, images, checkApp, journey, curriculum, checkCurriculumNow }) {
+export function createTools({ store, images, checkApp, journey, curriculum, checkCurriculumNow, indexNow }) {
   // setting submitter_by_owner: { "<github account>": "<e-mail>" } – the maker of apps whose source lives there
   const ownerEmail = (sourceUrl) => {
     const owner = /^https:\/\/github\.com\/([^/]+)\//i.exec(sourceUrl || '')?.[1]?.toLowerCase();
@@ -535,6 +535,21 @@ export function createTools({ store, images, checkApp, journey, curriculum, chec
       },
     },
     {
+      name: 'indexnow',
+      title: 'IndexNow: säg till Bing att något är nytt',
+      description: 'Med inställningen indexnow = true skickar servern en gång i timmen adresserna som ändrats (godkända och ändrade appar, resurser) ' +
+        'till IndexNow, som Bing, Yandex, Seznam och Naver delar. Google är inte med (den läser sitemap.xml). Första körningen skickar alla appar, sidorna och ' +
+        '"Vad ska man kunna?". Nyckeln (inställningen indexnow_key) visas på /<nyckel>.txt. Utan argument: senaste körningen. run: true kör nu; ' +
+        'urls: skicka just de adresserna (sökvägar som /app/klockan eller hela adresser på sajten).',
+      inputSchema: obj({ run: { type: 'boolean', default: false }, urls: { type: 'array', items: { type: 'string' }, maxItems: 1000 } }),
+      annotations: { readOnlyHint: false, destructiveHint: false, idempotentHint: true, openWorldHint: true },
+      handler: async ({ run = false, urls }) => {
+        if (!indexNow) fail('IndexNow finns inte här.');
+        if (urls?.length) return indexNow.submit(urls);
+        return run ? indexNow.run() : (indexNow.last() || { note: 'Ingen körning än. Sätt indexnow = true eller kör med run: true.', on: store.getSetting('indexnow') === true });
+      },
+    },
+    {
       name: 'recheck_apps',
       title: 'Kontrollera alla publicerade appar igen',
       description: 'Kör den automatiska kontrollen (check_app) på varje publicerad app igen, en i taget, och sparar resultatet – ' +
@@ -666,8 +681,8 @@ function fail(message) {
   throw new ToolFailure(message);
 }
 
-export function createMcpHandler({ store, images, checkApp, journey, content, curriculum, stigen, checkCurriculumNow, siteUrl = 'https://www.skolappar.org', log = console }) {
-  const adminTools = createTools({ store, images, checkApp, journey, curriculum, checkCurriculumNow });
+export function createMcpHandler({ store, images, checkApp, journey, content, curriculum, stigen, checkCurriculumNow, indexNow, siteUrl = 'https://www.skolappar.org', log = console }) {
+  const adminTools = createTools({ store, images, checkApp, journey, curriculum, checkCurriculumNow, indexNow });
   const publicTools = createPublicTools({ store, images, checkApp, content, curriculum, stigen, siteUrl, fail, imageHint: IMAGE_HINT, categoryHint: CATEGORY_HINT });
   // With a key: the administration, plus the open tools it has no version of (submit_app, app_status …).
   const adminNames = new Set(adminTools.map((t) => t.name));

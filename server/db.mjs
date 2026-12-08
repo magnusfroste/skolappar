@@ -3,6 +3,7 @@ import { DatabaseSync } from 'node:sqlite';
 import { mkdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { randomBytes } from 'node:crypto';
+import { wantedSlug, freeSlug } from './slug.mjs';
 
 /**
  * Migrations run in order; each one moves the schema to version index + 1. A migration is SQL, or a
@@ -336,6 +337,18 @@ const MIGRATIONS = [
     started INTEGER NOT NULL DEFAULT 0
   );
   `,
+  // 19: a readable address per app, /app/<slug> (server/slug.mjs) – oldest apps choose first.
+  (db) => {
+    db.exec('ALTER TABLE apps ADD COLUMN slug TEXT');
+    const taken = new Set();
+    const set = db.prepare('UPDATE apps SET slug = ? WHERE id = ?');
+    for (const r of db.prepare('SELECT id, title, url, origin_url FROM apps ORDER BY created_at, id').all()) {
+      const slug = freeSlug(wantedSlug({ title: r.title, url: [r.url, r.origin_url] }), (s) => taken.has(s));
+      taken.add(slug);
+      set.run(slug, r.id);
+    }
+    db.exec('CREATE UNIQUE INDEX apps_slug_idx ON apps(slug)');
+  },
 ];
 
 export function openDatabase(dataDir) {

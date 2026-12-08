@@ -6,6 +6,7 @@ import { Skeleton } from '@/components/ui/skeleton';
 import { useTopAppsThisWeek } from '@/hooks/useTopApps';
 import { useSetting } from '@/hooks/useSettings';
 import { AppThumbnail } from '@/components/AppThumbnail';
+import { appPath } from '@/lib/appPath';
 
 export function TopAppsSection() {
   const { data: showTopApps } = useSetting('show_top_apps');
@@ -49,7 +50,7 @@ export function TopAppsSection() {
         ) : (
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
             {topApps?.slice(0, 3).map((app, index) => (
-              <Link key={app.id} to={`/app/${app.id}`}>
+              <Link key={app.id} to={appPath(app)}>
                 <Card className="group relative overflow-hidden rounded-2xl border-0 bg-card/80 backdrop-blur-sm shadow-playful hover:shadow-playful-lg transition-all duration-300 hover:-translate-y-1">
                   {/* Rank badge */}
                   <div className="absolute top-3 left-3 z-10 w-8 h-8 rounded-full bg-primary text-primary-foreground flex items-center justify-center font-bold text-sm shadow-lg">

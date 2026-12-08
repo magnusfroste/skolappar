@@ -77,7 +77,7 @@ describe('class mode', () => {
     assert.equal(pupil.status, 200);
     assert.equal(pupil.json.active, true);
     assert.deepEqual(Object.keys(pupil.json).sort(), ['active', 'apps', 'code', 'ends_at']);
-    assert.deepEqual(Object.keys(pupil.json.apps[0]).sort(), ['categories', 'id', 'image_url', 'title', 'url']);
+    assert.deepEqual(Object.keys(pupil.json.apps[0]).sort(), ['categories', 'id', 'image_url', 'slug', 'title', 'url']);
     assert.deepEqual(pupil.json.apps[0].categories.map((c) => c.slug), ['matte']);
     assert.equal((await pub('GET', '/api/lessons/ZZZZZZ')).status, 404);
 
@@ -88,7 +88,7 @@ describe('class mode', () => {
     const v = await view(code, key);
     assert.equal(v.status, 200);
     assert.deepEqual(v.json.apps[0], {
-      id: APP2, title: 'Minus', url: 'https://minus.example', image_url: v.json.apps[0].image_url, categories: v.json.apps[0].categories,
+      id: APP2, slug: 'minus', title: 'Minus', url: 'https://minus.example', image_url: v.json.apps[0].image_url, categories: v.json.apps[0].categories,
       opened: 0, rounds_started: 0, rounds_done: 0, average_result: null, hints: 0, events_last_minute: 0, reports_rounds: false,
     });
   });
@@ -164,7 +164,7 @@ describe('class mode', () => {
     assert.equal(page.status, 200);
     assert.match(page.text, /noindex/);
     assert.doesNotMatch(page.text, /rel="canonical"/);
-    assert.doesNotMatch((await pub('GET', '/sitemap.xml')).text, /\/klass</);
+    assert.doesNotMatch((await pub('GET', '/sitemap-pages.xml')).text, /\/klass</);
     assert.doesNotMatch((await pub('GET', '/')).text, /href="\/klass"/);
     assert.equal((await pub('GET', '/k')).status, 200);
     assert.equal((await admin('PUT', '/api/admin/settings/class_mode_public', { value: true })).status, 200);
@@ -185,8 +185,8 @@ describe('class mode', () => {
     }
     assert.equal((await pub('GET', '/k/ZZZZZZ')).status, 404);
     assert.equal((await pub('GET', '/klass/not-a-code')).status, 404);
-    assert.match((await pub('GET', '/sitemap.xml')).text, /\/klass</);
-    assert.doesNotMatch((await pub('GET', '/sitemap.xml')).text, new RegExp(code));
+    assert.match((await pub('GET', '/sitemap-pages.xml')).text, /\/klass</);
+    assert.doesNotMatch((await pub('GET', '/sitemap-pages.xml')).text, new RegExp(code));
   });
 
   test('admin sees how many lessons were started – counts only', async () => {

@@ -61,7 +61,7 @@ export function createLaroplan({ curriculum, store, stigen = null }) {
   const listed = () => store.listPublicApps({ sort: 'recommended' });
   const appsFor = (apps, areaId) => {
     const hits = apps.filter((a) => (a.curriculum || []).some((p) => p.area_id === areaId));
-    return { count: hits.length, more: `/apps?lgr=${encodeURIComponent(areaId)}`, apps: hits.slice(0, 4).map((a) => ({ id: a.id, title: a.title, description: a.description || '', image_url: a.image_url || null, categories: (a.categories || []).map((c) => ({ type: c.type, slug: c.slug, name: c.name, color: c.color })) })) };
+    return { count: hits.length, more: `/apps?lgr=${encodeURIComponent(areaId)}`, apps: hits.slice(0, 4).map((a) => ({ id: a.id, slug: a.slug, title: a.title, description: a.description || '', image_url: a.image_url || null, categories: (a.categories || []).map((c) => ({ type: c.type, slug: c.slug, name: c.name, color: c.color })) })) };
   };
   const sheetsFor = (area, stage, grade) => SHEET_TEMPLATES
     .filter((t) => t.grades.includes(grade) && (t.lgr[stage] || []).some((id) => id.startsWith(`${area.id}.`)))
@@ -273,7 +273,7 @@ export function laroplanHtml(m) {
     out += `<h2>${esc(m.content.heading)}</h2>${cite(m.content.ref)}`;
     for (const a of m.content.areas) {
       out += `<h3>${esc(a.name)}</h3>${a.points.map((p) => quote(p.text) + (p.explain || []).map((e) => `<p>Det betyder: ${esc(e.text)}</p>`).join('')).join('')}`;
-      if (a.apps.length) out += `<p>Öva med en app: ${a.apps.map((x) => link(`/app/${x.id}`, x.title)).join(' · ')}</p>`;
+      if (a.apps.length) out += `<p>Öva med en app: ${a.apps.map((x) => link(`/app/${x.slug || x.id}`, x.title)).join(' · ')}</p>`;
       if (a.units?.length) out += `<p>Arbetsområden i Stigen: ${a.units.map((x) => link(x.path, `${x.titel} (${lc(x.ak_namn)})`)).join(' · ')}</p>`;
       if (a.sheets.length) out += `<p>Skriv ut ett blad: ${a.sheets.map((x) => link(x.path, `${x.title} (${x.subtitle})`)).join(' · ')}</p>`;
     }

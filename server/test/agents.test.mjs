@@ -242,11 +242,11 @@ describe('Kotten as pictures, and the starter with stations (2026-11-30)', () =>
   test('get_starter variant stationer: its files, served live, and every file it refers to is there', async () => {
     const st = (await call('get_starter', { variant: 'stationer' })).data;
     assert.equal(st.variant, 'stationer');
-    for (const f of ['index.html', 'core.js', 'app.js', 'style.css', 'README.md', 'manifest.webmanifest', 'icon.svg']) assert.ok(st.files_list.includes(f), f);
+    for (const f of ['index.html', 'core.js', 'app.js', 'style.css', 'README.md', 'manifest.webmanifest', 'icon.svg', 'og.png']) assert.ok(st.files_list.includes(f), f);
     const index = await pub('GET', '/starter/stationer/');
     assert.equal(index.status, 200);
     assert.equal(index.text, st.files.find((f) => f.path === 'index.html').content);
-    for (const [, ref] of index.text.matchAll(/(?:href|src)="([^"]+)"/g)) assert.ok(st.files_list.includes(ref) || ref === 'https://www.skolappar.org/kotten.js', ref);
+    for (const [, ref] of index.text.matchAll(/(?:href|src)="([^"]+)"/g)) assert.ok(st.files_list.includes(ref) || /^https:\/\/([a-z0-9-]+\.)?skolappar\.org\//.test(ref), ref);
     assert.doesNotMatch(st.files.map((f) => f.content).join('\n'), /speechSynthesis/);
     for (const [, id] of index.text.matchAll(/data-go="([\w-]+)"/g)) assert.match(index.text, new RegExp(`<section class="screen" id="${id}"`), id);
     assert.equal((await call('get_starter', {})).data.variant, 'grund');

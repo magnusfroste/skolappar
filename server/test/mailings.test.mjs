@@ -105,7 +105,7 @@ describe('mails to makers', () => {
     const m = mail.sent.at(-1);
     assert.equal(m.subject, 'Nu finns Klockjakten på Skolappar');
     assert.match(m.text, /^Hej Anna!/);
-    assert.match(m.text, new RegExp(`/app/${id}`));
+    assert.match(m.text, /\/app\/klockjakten\n/);
     const overview = (await admin('GET', '/api/admin/mailings')).json;
     assert.deepEqual(overview.log.filter((l) => l.kind === 'godkand').map((l) => [l.address, l.result, l.app_title]), [['anna@example.com', 'sent', 'Klockjakten']]);
     assert.equal(overview.templates.find((t) => t.id === 'godkand').sent, 1);

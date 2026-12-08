@@ -198,17 +198,26 @@ test('addresses given under skolappar.com are kept under skolappar.org (migratio
     };
     for (const [id, [before]] of Object.entries(cases)) insert(id, before, id === 'given' ? 'https://klockan.shipholm.dev/' : null);
     // run the move on this data, and the migrations after it (search_misses 2026-11-29, needs_work 2026-12-01,
-    // source_url 2026-12-04, lessons 2026-12-05)
+    // source_url 2026-12-04, lessons 2026-12-05, slugs 2026-12-08)
+    db.exec('DROP INDEX apps_slug_idx');
+    db.exec('ALTER TABLE apps DROP COLUMN slug');
     db.exec('DROP TABLE search_misses');
     db.exec('ALTER TABLE apps DROP COLUMN source_url');
     for (const t of ['lesson_events', 'lesson_apps', 'lessons', 'lessons_daily']) db.exec(`DROP TABLE ${t}`);
-    db.prepare('UPDATE schema_version SET version = ?').run(LATEST_SCHEMA_VERSION - 5);
+    db.prepare('UPDATE schema_version SET version = ?').run(LATEST_SCHEMA_VERSION - 6);
     migrate(db);
     assert.equal(schemaVersion(db), LATEST_SCHEMA_VERSION);
     for (const [id, [, after]] of Object.entries(cases)) {
       assert.equal(db.prepare('SELECT url FROM apps WHERE id = ?').get(id).url, after, id);
     }
     assert.equal(db.prepare("SELECT origin_url FROM apps WHERE id = 'given'").get().origin_url, 'https://klockan.shipholm.dev/');
+    // every app got a readable address: its own name on its address, otherwise its title, never twice
+    const slugs = Object.fromEntries(db.prepare('SELECT id, slug FROM apps').all().map((r) => [r.id, r.slug]));
+    assert.equal(slugs.given, 'klockan');
+    assert.equal(slugs.shipholm, 'klockan2');
+    assert.equal(slugs.path, 'lasresan');
+    assert.equal(new Set(Object.values(slugs)).size, Object.keys(cases).length);
+    assert.ok(Object.values(slugs).every((x) => /^[a-z0-9-]+$/.test(x)));
     db.close();
   } finally {
     rmSync(dir, { recursive: true, force: true });

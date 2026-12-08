@@ -17,6 +17,7 @@ export function MoreLikeThis({ apps, played, onPlay }: { apps?: App[]; played: s
           <AppLaunchTile
             key={app.id}
             id={app.id}
+            slug={app.slug}
             title={app.title}
             url={app.url}
             imageUrl={app.image_url || undefined}

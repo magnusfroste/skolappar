@@ -3,6 +3,8 @@ import { api, voterHeaders } from '@/lib/api';
 
 export interface App {
   id: string;
+  /** the readable address: /app/<slug> */
+  slug?: string | null;
   title: string;
   description: string;
   long_description?: string;

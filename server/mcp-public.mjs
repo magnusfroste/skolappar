@@ -147,7 +147,7 @@ export function createPublicTools({ store, images, checkApp, content, curriculum
       'Tappad nyckel: recover_app_keys med förälderns e-postadress.');
   };
   const publicView = (a) => a && {
-    id: a.id, title: a.title, description: a.description, long_description: a.long_description, url: a.url,
+    id: a.id, slug: a.slug, title: a.title, description: a.description, long_description: a.long_description, url: a.url,
     curriculum: a.curriculum,
     image_url: a.image_url, source_url: a.source_url, creator_name: a.creator_name, opens: a.clicks_count, likes: a.upvotes_count,
     categories: a.categories, created_at: a.created_at,

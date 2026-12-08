@@ -41,7 +41,7 @@ const abs = (siteUrl, u) => (!u ? '' : u.startsWith('/') ? siteUrl + u : u);
 const esc = escapeHtml;
 
 function appList(apps, siteUrl, limit = 60) {
-  return `<ul>${apps.slice(0, limit).map((a) => `<li><a href="${esc(`/app/${a.id}`)}">${esc(a.title)}</a> – ${esc(a.description || '')}</li>`).join('')}</ul>`;
+  return `<ul>${apps.slice(0, limit).map((a) => `<li><a href="${esc(`/app/${a.slug || a.id}`)}">${esc(a.title)}</a> – ${esc(a.description || '')}</li>`).join('')}</ul>`;
 }
 
 const STATIC = {
@@ -81,16 +81,18 @@ export function pageFor(path, { store, siteUrl, laroplan, stigen, siffror }) {
   if (app) {
     const a = store.getApp(app[1]);
     if (!a) return { status: 404, noindex: true };
+    // the readable address is the one address: /app/<id> (and any other spelling) answers with a redirect
+    if (a.slug && app[1] !== a.slug) return { status: 301, location: `/app/${a.slug}` };
     const subject = a.categories.find((c) => c.type === 'subject');
     const age = a.categories.find((c) => c.type === 'age');
     const desc = (a.description || a.long_description || '').slice(0, 300);
     const lgr = (a.curriculum || []).map((c) => `<li>${esc(`${c.subject_name} ${c.stage}: ${c.area}`)} – ${esc(c.text)}</li>`).join('');
     return {
-      status: 200, canonical: canonical(`/app/${a.id}`), title: fullTitle(a.title), description: desc,
+      status: 200, canonical: canonical(`/app/${a.slug || a.id}`), title: fullTitle(a.title), description: desc,
       image: abs(siteUrl, a.image_url),
       jsonLd: [{
         '@context': 'https://schema.org', '@type': 'LearningResource', name: a.title, description: desc,
-        url: canonical(`/app/${a.id}`), inLanguage: 'sv-SE', isAccessibleForFree: true,
+        url: canonical(`/app/${a.slug || a.id}`), inLanguage: 'sv-SE', isAccessibleForFree: true,
         learningResourceType: a.categories.find((c) => c.type === 'app_type')?.name,
         ...(subject ? { about: subject.name } : {}),
         ...(age ? { educationalLevel: age.name } : {}),
@@ -118,7 +120,7 @@ export function pageFor(path, { store, siteUrl, laroplan, stigen, siffror }) {
       jsonLd: [{
         '@context': 'https://schema.org', '@type': 'CollectionPage', name: l.title, description: l.description, url: canonical(l.path),
         inLanguage: 'sv-SE',
-        mainEntity: { '@type': 'ItemList', itemListElement: l.apps.map((a, i) => ({ '@type': 'ListItem', position: i + 1, url: canonical(`/app/${a.id}`), name: a.title })) },
+        mainEntity: { '@type': 'ItemList', itemListElement: l.apps.map((a, i) => ({ '@type': 'ListItem', position: i + 1, url: canonical(`/app/${a.slug || a.id}`), name: a.title })) },
       }],
       body: `<h1>${esc(l.title)}</h1><p>${esc(l.intro)}</p>${appList(l.apps, siteUrl)}` +
         (l.curriculum.length ? `<h2>Det här tränar apparna i Lgr22</h2><ul>${l.curriculum.map((c) => `<li>${esc(c.name)}</li>`).join('')}</ul>` : '') +

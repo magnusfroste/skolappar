@@ -319,7 +319,7 @@ describe('the pages on the server', () => {
     assert.match(html, /<blockquote>Positionssystemet och hur det används för att beskriva naturliga tal\.<\/blockquote>/);
     assert.match(html, /Skriv ut ett blad: <a href="\/bladverket\/[a-z-]+\?ak=3">/);
     assert.match(html, /gäller till och med vårterminen 2028/);
-    const sitemap = await (await fetch(`${s.base}/sitemap.xml`)).text();
+    const sitemap = await (await fetch(`${s.base}/sitemap-laroplan.xml`)).text();
     const laroplan = createLaroplan({ curriculum, store: noApps });
     for (const path of laroplan.paths()) assert.ok(sitemap.includes(`<loc>https://skolappar.test${path}</loc>`), path);
     assert.equal((await fetch(`${s.base}/vad-ska-man-kunna/franska`)).status, 404);

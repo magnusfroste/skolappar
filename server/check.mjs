@@ -206,6 +206,23 @@ export function createChecker({ fetchPage, now = () => Date.now() }) {
       add('voice', 'ok', 'Ingen webbläsartalsyntes.', 'resurser');
     }
 
+    // found and shared (guide section hittas): a search engine and a link in a chat read the head, not the game
+    const metaContent = (key) => metas.map((m) => (((attr(m, 'name') || attr(m, 'property') || '').toLowerCase() === key) ? decode(attr(m, 'content') || '').trim() : null)).find((v) => v !== null);
+    const absolute = (href) => /^https:\/\//i.test(href || '');
+    const description = metaContent('description');
+    if (description) add('description', 'ok', 'Sidan har en beskrivning (<meta name="description">).', 'hittas');
+    else add('description', 'warn', 'Sidan saknar <meta name="description">. Skriv appens korta beskrivning där – den visas i sökresultaten.', 'hittas');
+    const ogImage = metaContent('og:image');
+    if (!ogImage) add('share_image', 'warn', 'Sidan saknar og:image. Lägg <meta property="og:image" content="https://…/og.png"> (1200 × 630 px, hel adress) så får en delad länk en bild.', 'hittas');
+    else if (!absolute(ogImage)) add('share_image', 'warn', `og:image är "${ogImage}" – en relativ adress. Chattar, sociala medier och sökmotorer läser bara en hel adress: skriv https://${final.host}/${ogImage.replace(/^\.?\//, '')}.`, 'hittas');
+    else add('share_image', 'ok', 'og:image är en hel adress: en delad länk får en bild.', 'hittas');
+    const canonical = links.find((l) => l.rel === 'canonical')?.href;
+    if (!canonical) add('canonical', 'warn', `Sidan saknar <link rel="canonical">. Appen nås på flera adresser (till exempel både .shipholm.dev och .skolappar.org); sätt den du vill synas med, hel: <link rel="canonical" href="https://${final.host}/">.`, 'hittas');
+    else if (!absolute(canonical)) add('canonical', 'warn', `canonical är "${canonical}" – skriv hela adressen: https://${final.host}/.`, 'hittas');
+    else add('canonical', 'ok', `Sidans adress för sökmotorer (canonical): ${canonical}.`, 'hittas');
+    if (/https:\/\/(www\.)?skolappar\.(org|com)\/app\/[a-z0-9-]+/i.test(text)) add('catalogue_link', 'ok', 'Appen länkar till sin sida i katalogen.', 'hittas');
+    else add('catalogue_link', 'warn', 'Appen länkar inte till sin sida i katalogen. När den är godkänd: lägg "Mer om appen på Skolappar" med adressen från app_status (page) i rutan "För dig som är vuxen".', 'hittas');
+
     const mb = (weight / 1024 / 1024).toFixed(1);
     add('weight', weight > HEAVY ? 'warn' : 'ok',
       `Sidan, dess skript och stilmallar väger ${partial ? 'minst ' : ''}${mb} MB${weight > HEAVY ? '. Det är tungt för en platta på skolans nät; komprimera och ladda bara det som behövs' : ''}.`, 'teknik');

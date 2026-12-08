@@ -16,6 +16,8 @@ interface Category {
 
 interface AppCardVisualProps {
   id: string;
+  /** the readable address: /app/<slug> */
+  slug?: string | null;
   title: string;
   description: string;
   url: string;
@@ -33,6 +35,7 @@ interface AppCardVisualProps {
 
 export function AppCardVisual({
   id,
+  slug,
   title,
   description,
   url,
@@ -50,7 +53,7 @@ export function AppCardVisual({
   const navigate = useNavigate();
 
   return (
-    <Link to={`/app/${id}`} className="block group">
+    <Link to={`/app/${slug || id}`} className="block group">
       <Card className="overflow-hidden border-0 bg-card/90 backdrop-blur-sm shadow-playful hover:shadow-playful-lg transition-all duration-300 hover:-translate-y-2 hover:border-primary/20">
         {/* Thumbnail */}
         <div className="relative aspect-video overflow-hidden">

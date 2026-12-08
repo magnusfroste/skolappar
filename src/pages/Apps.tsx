@@ -363,6 +363,7 @@ export default function Apps() {
                     <CompactAppCard
                       key={app.id}
                       id={app.id}
+                      slug={app.slug}
                       title={app.title}
                       imageUrl={app.image_url || undefined}
                       url={app.url}
@@ -372,6 +373,7 @@ export default function Apps() {
                     <AppCardVisual
                       key={app.id}
                       id={app.id}
+                      slug={app.slug}
                       title={app.title}
                       description={app.description}
                       url={app.url}

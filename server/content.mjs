@@ -15,8 +15,9 @@ const TYPES = {
   '.md': 'text/markdown; charset=utf-8',
   '.json': 'application/json; charset=utf-8',
   '.mp3': 'audio/mpeg',
+  '.png': 'image/png',
 };
-const BINARY = new Set(['.mp3']);
+const BINARY = new Set(['.mp3', '.png']);
 
 /** Every file under dir (one level of folders, e.g. ljud/), path relative to dir; recordings as Buffers. */
 function readDir(dir, prefix = '') {

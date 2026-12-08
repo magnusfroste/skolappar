@@ -4,6 +4,8 @@ import { CategoryIcon } from "@/components/CategoryIcon";
 
 interface AppLaunchTileProps {
   id: string;
+  /** the readable address: /app/<slug> */
+  slug?: string | null;
   title: string;
   url: string;
   imageUrl?: string;
@@ -19,7 +21,7 @@ interface AppLaunchTileProps {
 }
 
 /** App Store-läge: ett tryck på bilden startar appen, titelraden med symboler går till detaljer. */
-export function AppLaunchTile({ id, title, url, imageUrl, age, ageIcon, ageColor, subjectIcon, subjectColor, typeIcon, typeColor, categories, onLaunch }: AppLaunchTileProps) {
+export function AppLaunchTile({ id, slug, title, url, imageUrl, age, ageIcon, ageColor, subjectIcon, subjectColor, typeIcon, typeColor, categories, onLaunch }: AppLaunchTileProps) {
   return (
     <div className="group">
       <button
@@ -31,7 +33,7 @@ export function AppLaunchTile({ id, title, url, imageUrl, age, ageIcon, ageColor
         <AppThumbnail title={title} imageUrl={imageUrl} appUrl={url} categories={categories} imageClassName="transition-transform duration-500 group-hover:scale-105" />
       </button>
       <Link
-        to={`/app/${id}`}
+        to={`/app/${slug || id}`}
         aria-label={`Läs mer om ${title}`}
         className="mt-2 flex items-center justify-between gap-2 px-1 py-1 rounded-lg group/title"
       >

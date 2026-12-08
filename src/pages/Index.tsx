@@ -235,6 +235,7 @@ export default function Index() {
               <AppLaunchTile
                 key={app.id}
                 id={app.id}
+                slug={app.slug}
                 title={app.title}
                 url={app.url}
                 imageUrl={app.image_url}

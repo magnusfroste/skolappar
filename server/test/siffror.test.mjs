@@ -65,11 +65,11 @@ describe('siffror on the site', () => {
     assert.equal(page.status, 200);
     assert.match(page.text, /<title>Skolappar i siffror \| Skolappar<\/title>/);
     assert.match(page.text, /noindex/);
-    assert.doesNotMatch((await pub('GET', '/sitemap.xml')).text, /\/siffror</);
+    assert.doesNotMatch((await pub('GET', '/sitemap-pages.xml')).text, /\/siffror</);
     assert.equal((await admin('PUT', '/api/admin/settings/stats_public', { value: true })).status, 200);
     assert.equal((await pub('GET', '/api/siffror')).json.open, true);
     assert.doesNotMatch((await pub('GET', '/siffror')).text, /noindex/);
-    assert.match((await pub('GET', '/sitemap.xml')).text, /\/siffror</);
+    assert.match((await pub('GET', '/sitemap-pages.xml')).text, /\/siffror</);
   });
 
   test('"Liknande appar" puts the played app first among equally close ones', async () => {

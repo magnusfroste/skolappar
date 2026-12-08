@@ -363,6 +363,16 @@ describe('with ADMIN_KEY', () => {
     assert.equal(unknown.json.error.code, -32601);
   });
 
+  test('an app has one readable address: /app/<slug>; its id redirects there with the query', async () => {
+    const old = await fetch(`${s.base}/app/${APP1}?klass=ABC234`, { redirect: 'manual' });
+    assert.equal(old.status, 301);
+    assert.equal(old.headers.get('location'), '/app/plusspelet?klass=ABC234');
+    assert.equal((await pub('GET', '/api/apps/plusspelet')).json.id, APP1);
+    assert.equal((await pub('GET', `/api/apps/${APP1}`)).json.slug, 'plusspelet');
+    assert.ok(Array.isArray((await pub('GET', '/api/apps/plusspelet/related')).json));
+    assert.equal((await pub('GET', '/app/finns-inte-alls')).status, 404);
+  });
+
   test('app pages, llms.txt and sitemap.xml', async () => {
     const page = await pub('GET', `/app/${APP1}`);
     assert.equal(page.status, 200);
@@ -373,13 +383,18 @@ describe('with ADMIN_KEY', () => {
 
     const llms = await pub('GET', '/llms.txt');
     assert.equal(llms.status, 200);
-    assert.match(llms.text, new RegExp(`https://skolappar\\.test/app/${APP1}`));
+    assert.match(llms.text, /https:\/\/skolappar\.test\/app\/plusspelet\)/);
     assert.doesNotMatch(llms.text, /Hemlig/);
-    const sitemap = await pub('GET', '/sitemap.xml');
-    assert.match(sitemap.headers.get('content-type'), /application\/xml/);
-    assert.match(sitemap.text, new RegExp(`<loc>https://skolappar\\.test/app/${APP1}</loc>`));
-    assert.match(sitemap.text, /resurser\/tips\/kom-igang/);
-    assert.doesNotMatch(sitemap.text, /utkast/);
+    const index = await pub('GET', '/sitemap.xml');
+    assert.match(index.headers.get('content-type'), /application\/xml/);
+    assert.match(index.text, /<sitemapindex /);
+    for (const part of ['pages', 'apps', 'laroplan', 'stigen']) assert.match(index.text, new RegExp(`<loc>https://skolappar\\.test/sitemap-${part}\\.xml</loc>`));
+    const apps = await pub('GET', '/sitemap-apps.xml');
+    assert.match(apps.text, /<url><loc>https:\/\/skolappar\.test\/app\/plusspelet<\/loc><lastmod>\d{4}-\d\d-\d\d<\/lastmod><\/url>/);
+    const pages = (await pub('GET', '/sitemap-pages.xml')).text;
+    assert.match(pages, /resurser\/tips\/kom-igang/);
+    assert.doesNotMatch(pages, /utkast|changefreq|priority/);
+    assert.equal((await pub('GET', '/sitemap-nope.xml')).status, 404);
   });
 
   test('/for-skolor is prerendered from its Markdown file and in the sitemap', async () => {
@@ -391,7 +406,7 @@ describe('with ADMIN_KEY', () => {
     assert.match(page.text, /<h2>Personuppgiftsbiträdesavtal<\/h2>/);
     assert.match(page.text, /<blockquote>/, 'the short answer in a box at the top');
     assert.doesNotMatch(page.text, /^---/m, 'no front matter in the text');
-    assert.match((await pub('GET', '/sitemap.xml')).text, /<loc>https:\/\/skolappar\.test\/for-skolor<\/loc>/);
+    assert.match((await pub('GET', '/sitemap-pages.xml')).text, /<loc>https:\/\/skolappar\.test\/for-skolor<\/loc>/);
   });
 
   test('an agent edits parts of an article over MCP', async () => {
@@ -419,7 +434,7 @@ describe('with ADMIN_KEY', () => {
     const canonical = (html) => meta(html, /<link rel="canonical" href="([^"]+)"/);
 
     const app = await pub('GET', `/app/${APP1}`);
-    assert.equal(canonical(app.text), `https://skolappar.test/app/${APP1}`, 'an app page is not a copy of the start page');
+    assert.equal(canonical(app.text), 'https://skolappar.test/app/plusspelet', 'an app page is not a copy of the start page');
     assert.match(app.text, /<main class="ssr"><h1>Plusspelet<\/h1>/);
     assert.match(app.text, /"@type":"LearningResource"/);
     assert.ok(app.text.indexOf('class="ssr"') > app.text.indexOf('app-loading'), 'the text comes after the loading screen');
@@ -439,7 +454,7 @@ describe('with ADMIN_KEY', () => {
 
     const home = await pub('GET', '/');
     assert.equal(canonical(home.text), 'https://skolappar.test/');
-    assert.match(home.text, new RegExp(`href="/app/${APP1}"`));
+    assert.match(home.text, /href="\/app\/plusspelet"/);
     assert.doesNotMatch(home.text, /Hemlig/, 'nothing unreviewed');
 
     // subject pages: a subject with apps; a subject or grade without enough apps is no page
@@ -451,7 +466,7 @@ describe('with ADMIN_KEY', () => {
     assert.equal((await pub('GET', '/appar/kreativt')).status, 404);
     assert.equal((await pub('GET', '/appar/matte/7-9')).status, 404);
     assert.equal((await pub('GET', '/api/landing/nope')).status, 404);
-    assert.match((await pub('GET', '/sitemap.xml')).text, /<loc>https:\/\/skolappar\.test\/appar\/matte<\/loc>/);
+    assert.match((await pub('GET', '/sitemap-pages.xml')).text, /<loc>https:\/\/skolappar\.test\/appar\/matte<\/loc>/);
 
     // a hidden article goes where the setting says; an article under another category moves to its own
     const manual = (path) => fetch(s.base + path, { redirect: 'manual' });
@@ -613,7 +628,7 @@ describe('the open MCP: an agent submits an app and follows it', () => {
     const open = (await rpc(pub, 'tools/list')).json.result.tools.map((t) => t.name);
     for (const [, name] of md.text.matchAll(/`([a-z]+(?:_[a-z]+)+)`/g)) if (!['app_key', 'curriculum_ids', 'in_app', ...SHIPHOLM_NAMES, ...FIELD_NAMES].includes(name)) assert.ok(open.includes(name), name);
     assert.match((await pub('GET', '/llms.txt')).text, /https:\/\/skolappar\.test\/guide\.md/);
-    assert.match((await pub('GET', '/sitemap.xml')).text, /\/bygg</);
+    assert.match((await pub('GET', '/sitemap-pages.xml')).text, /\/bygg</);
   });
 
   test('the starter template and the skills: as files and over MCP, and they name only what exists', async () => {
@@ -629,13 +644,13 @@ describe('the open MCP: an agent submits an app and follows it', () => {
     assert.match(index.headers.get('content-security-policy'), /connect-src 'self'/);
     assert.equal(index.text, starter.files.find((f) => f.path === 'index.html').content);
     // the starter follows the guide it ships with: every file it refers to is there, nothing from elsewhere
-    for (const [, ref] of index.text.matchAll(/(?:href|src)="([^"]+)"/g)) assert.ok(names.includes(ref) || ref === 'https://www.skolappar.org/kotten.js', ref);
+    for (const [, ref] of index.text.matchAll(/(?:href|src)="([^"]+)"/g)) assert.ok(names.includes(ref) || /^https:\/\/([a-z0-9-]+\.)?skolappar\.org\//.test(ref), ref);
     assert.match(index.text, /<html lang="sv">/);
     assert.match(index.text, /viewport-fit=cover/);
     assert.match((await pub('GET', '/starter/style.css')).text, /touch-action: manipulation/);
     assert.match((await pub('GET', '/starter/app.js')).headers.get('content-type'), /javascript/);
     assert.equal((await pub('GET', '/starter/../app.mjs')).status === 200 && /createApp/.test((await pub('GET', '/starter/../app.mjs')).text), false);
-    for (const f of starter.files.filter((x) => x.content !== undefined)) assert.doesNotMatch(f.content, /https?:\/\/(?!www\.skolappar\.org|www\.w3\.org)/, f.path);
+    for (const f of starter.files.filter((x) => x.content !== undefined)) assert.doesNotMatch(f.content, /https?:\/\/(?!([a-z0-9-]+\.)?skolappar\.org|www\.w3\.org)/, f.path);
     // the recorded lines: every line in ljud/lines.json has its file, served as audio and listed with a url
     const lines = JSON.parse(starter.files.find((f) => f.path === 'ljud/lines.json').content);
     assert.ok(lines.length >= 9);
@@ -811,7 +826,8 @@ describe('the open MCP: an agent submits an app and follows it', () => {
     assert.equal((await call(pub, 'app_status', { id })).data.email_confirmed, true);
     assert.equal((await call(admin, 'update_app', { id, status: 'approved' })).ok, true);
     status = (await call(pub, 'app_status', { id })).data;
-    assert.deepEqual([status.status, status.published, status.page], ['approved', true, `https://skolappar.test/app/${id}`]);
+    const { slug } = (await call(pub, 'get_app', { id })).data;
+    assert.deepEqual([status.status, status.published, status.page], ['approved', true, `https://skolappar.test/app/${slug}`]);
     assert.equal((await call(pub, 'get_app', { id })).data.creator_name, 'Anna-Karin');
 
     // published: a change waits for review while the listed version stays

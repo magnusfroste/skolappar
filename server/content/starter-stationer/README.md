@@ -17,6 +17,7 @@ En skolapp med **stationer**, **stjärnor** och ett **quiz på slutet** – samm
 ## Det som redan stämmer med guiden
 - Uppe till vänster är tomt (Kottens hörn): raden högst upp börjar 88 px in.
 - Kodsnutten `kotten.js` finns i `<head>`, och `core.js` rapporterar `round_start`, `round_done`, `level` och `hint`.
+- Hittas och delas (guidens avsnitt `hittas`): `index.html` har beskrivning, canonical och `og:`-taggar med `og.png` (1200 × 630 px). Skriv hela adresser – den appen listas med – och gör en egen `og.png`. När appen är godkänd länkar rutan "För dig som är vuxen" till dess sida i katalogen (`page` ur `app_status`).
 - Ingen talsyntes. Behöver appen en röst: inspelade repliker med Shipholms `speak` (rösten `omni`).
 - Kotten som figur är för de yngsta. För åk 4–6 kan en liten Kotten jubla vid resultatet: ladda ner `https://www.skolappar.org/kotten/jublar.svg` till appen (`get_kotten` över MCP). För åk 7–9: ingen figur.
 

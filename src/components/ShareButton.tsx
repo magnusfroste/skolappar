@@ -13,14 +13,16 @@ import { QRCodeModal } from './QRCodeModal';
 
 interface ShareButtonProps {
   appId: string;
+  /** the app's page (/app/<slug>); /app/<id> without it */
+  appPath?: string;
   appTitle: string;
 }
 
-export function ShareButton({ appId, appTitle }: ShareButtonProps) {
+export function ShareButton({ appId, appPath, appTitle }: ShareButtonProps) {
   const [copied, setCopied] = useState(false);
   const [qrOpen, setQrOpen] = useState(false);
   
-  const shareUrl = `${window.location.origin}/app/${appId}`;
+  const shareUrl = `${window.location.origin}${appPath || `/app/${appId}`}`;
   const shareText = `Kolla in "${appTitle}" på Skolappar!`;
   
   const handleCopyLink = async () => {

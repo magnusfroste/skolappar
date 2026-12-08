@@ -728,12 +728,12 @@ describe('Bladverket pages', () => {
     assert.match(await (await get('/bladverket')).text(), /href="\/bladverket\/haften"/);
     // a booklet's address with its settings is the same page (the settings are read in the browser)
     assert.equal((await get('/bladverket/haften?omrade=brak&ak=4&blad=6&s=abc')).status, 200);
-    assert.match(await (await get('/sitemap.xml')).text(), /<loc>https:\/\/skolappar\.test\/bladverket\/haften<\/loc>/);
+    assert.match(await (await get('/sitemap-pages.xml')).text(), /<loc>https:\/\/skolappar\.test\/bladverket\/haften<\/loc>/);
     assert.match(await (await get('/llms.txt')).text(), /bladverket\/haften/);
   });
 
   test('the sitemap and llms.txt know Bladverket', async () => {
-    const map = await (await get('/sitemap.xml')).text();
+    const map = await (await get('/sitemap-pages.xml')).text();
     assert.match(map, /<loc>https:\/\/skolappar\.test\/bladverket<\/loc>/);
     for (const t of SHEET_TEMPLATES) assert.match(map, new RegExp(`<loc>https://skolappar\\.test/bladverket/${t.id}</loc>`));
     assert.match(await (await get('/llms.txt')).text(), /bladverket/);

@@ -5,6 +5,7 @@ import { stageOf } from '../../../server/content/bladverket.mjs';
 import { cleanSeed } from '@/lib/bladverket/rng';
 import type { Level } from '@/lib/bladverket/types';
 import type { Extra } from './Sheet';
+import { appPath } from '@/lib/appPath';
 
 export interface Settings { grade: number | null; template: string | null; level: Level; theme: string; color: boolean; extra: Extra }
 
@@ -56,7 +57,7 @@ export function useAppFor(template: string | null, grade: number | null): App | 
   return listed.find((a) => (a.curriculum || []).some((p) => points.has(p.id))) || null;
 }
 
-export const appLink = (app: App | null) => (app ? { title: app.title.split(' – ')[0], url: `${window.location.origin}/app/${app.id}` } : null);
+export const appLink = (app: App | null) => (app ? { title: app.title.split(' – ')[0], url: `${window.location.origin}${appPath(app)}` } : null);
 
 /** The query for one booklet: /bladverket/haften?omrade=brak&ak=4&blad=6&tema=rymd&s=… */
 export function bookletQuery(b: { area: string; grade: number; length: number; theme: string; color: boolean; seed: string }): string {

@@ -83,7 +83,7 @@ export function landing(store, subject, age = null) {
     intro: `${s.intro} Alla appar är gratis, utan inloggning och utan reklam, och fungerar på iPad och dator.` +
       (grades.length && !g ? ` Här finns appar för ${grades.join(', ')}.` : ''),
     apps: apps.map((a) => ({
-      id: a.id, title: a.title, description: a.description, url: a.url, image_url: a.image_url,
+      id: a.id, slug: a.slug, title: a.title, description: a.description, url: a.url, image_url: a.image_url,
       categories: a.categories,
     })),
     curriculum: [...areas.values()].sort((x, y) => y.apps - x.apps).slice(0, 8),

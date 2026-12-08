@@ -1,8 +1,9 @@
 import { AppThumbnail } from '@/components/AppThumbnail';
-import { useParams, Link, useNavigate } from 'react-router-dom';
+import { useParams, Link, useNavigate, useLocation } from 'react-router-dom';
+import { appPath } from '@/lib/appPath';
 import { BadgeCheck, ArrowLeft, ExternalLink, ChevronUp, Eye, Monitor, Tablet, Smartphone, Layers, Play, Flag, CodeXml, Users } from 'lucide-react';
 import { AppPlayer } from '@/components/AppPlayer';
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { format } from 'date-fns';
 import { sv } from 'date-fns/locale';
 import { Button } from '@/components/ui/button';
@@ -41,11 +42,17 @@ export default function AppDetail() {
   const toggleUpvote = useToggleUpvote();
   const trackClick = useTrackClick();
 
-  const hasUpvoted = userUpvotes?.includes(id || '');
+  const hasUpvoted = !!app && !!userUpvotes?.includes(app.id);
 
   const handleUpvote = () => {
-    if (id) toggleUpvote.mutate({ appId: id, hasUpvoted: !!hasUpvoted });
+    if (app) toggleUpvote.mutate({ appId: app.id, hasUpvoted });
   };
+
+  // the readable address is the one address: an old link (/app/<id>) is shown as /app/<slug>
+  const location = useLocation();
+  useEffect(() => {
+    if (app?.slug && id !== app.slug) navigate(`/app/${app.slug}${location.search}`, { replace: true });
+  }, [app?.slug, id, location.search, navigate]);
 
   if (appLoading) {
     return (
@@ -75,7 +82,7 @@ export default function AppDetail() {
     title: app.title,
     description: app.long_description || app.description,
     url: app.url,
-    pageUrl: `/app/${app.id}`,
+    pageUrl: appPath(app),
     image: app.image_url || undefined,
     creator: app.profile?.display_name,
     datePublished: app.created_at,
@@ -87,7 +94,7 @@ export default function AppDetail() {
         title={app.title}
         description={app.long_description || app.description}
         image={app.image_url || undefined}
-        url={`/app/${app.id}`}
+        url={appPath(app)}
         type="product"
         jsonLd={appSchema}
       />
@@ -268,7 +275,7 @@ export default function AppDetail() {
             <span className="font-bold">{app.upvotes_count}</span>
             <span>Gilla</span>
           </Button>
-          <ShareButton appId={app.id} appTitle={app.title} />
+          <ShareButton appId={app.id} appPath={appPath(app)} appTitle={app.title} />
           {classOpen && (app.status === 'approved' || app.status === 'featured') && (
             <Button variant="secondary" size="sm" className="gap-2" asChild>
               <Link to={`/klass?app=${app.id}`}><Users className="w-4 h-4" /> Använd i klassen</Link>
