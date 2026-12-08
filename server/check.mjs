@@ -221,7 +221,7 @@ export function createChecker({ fetchPage, now = () => Date.now() }) {
     else if (!absolute(canonical)) add('canonical', 'warn', `canonical är "${canonical}" – skriv hela adressen: https://${final.host}/.`, 'hittas');
     else add('canonical', 'ok', `Sidans adress för sökmotorer (canonical): ${canonical}.`, 'hittas');
     if (/https:\/\/(www\.)?skolappar\.(org|com)\/app\/[a-z0-9-]+/i.test(text)) add('catalogue_link', 'ok', 'Appen länkar till sin sida i katalogen.', 'hittas');
-    else add('catalogue_link', 'warn', 'Appen länkar inte till sin sida i katalogen. När den är godkänd: lägg "Mer om appen på Skolappar" med adressen från app_status (page) i rutan "För dig som är vuxen".', 'hittas');
+    else add('catalogue_link', 'warn', 'Appen länkar inte till sin sida i katalogen. När den är godkänd: lägg en liten länk till adressen från app_status (page), till exempel https://www.skolappar.org/app/<namn> – i rutan "För dig som är vuxen" om appen har en, annars i ett hörn bredvid Lgr22 eller versionsraden, inte i Kottens hörn uppe till vänster. En länk till bara skolappar.org räcker inte.', 'hittas');
 
     const mb = (weight / 1024 / 1024).toFixed(1);
     add('weight', weight > HEAVY ? 'warn' : 'ok',
