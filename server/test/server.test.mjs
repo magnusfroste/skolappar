@@ -111,6 +111,26 @@ describe('with ADMIN_KEY', () => {
     assert.equal((await api(s.base, { key: AGENT_KEY })('GET', '/api/admin/check')).status, 401);
   });
 
+  test('approval: kept with time and who, through MCP with an agent key', async () => {
+    const agent = api(s.base, { key: AGENT_KEY });
+    const call = (name, args) => agent('POST', '/mcp', { jsonrpc: '2.0', id: 1, method: 'tools/call', params: { name, arguments: args } },
+      { 'User-Agent': 'claude-code/1.0' });
+    const made = await call('create_app', { title: 'Godkännandeprov', description: 'Ett prov av godkännandet.', url: 'https://godkannande.example.org', status: 'pending' });
+    const id = made.json.result.structuredContent.result.app.id;
+    assert.equal(made.json.result.structuredContent.result.app.approved_at, null, 'a pending app is not approved');
+    const hash = createHash('sha256').update(AGENT_KEY).digest('hex').slice(0, 8);
+    const up = (await call('update_app', { id, status: 'approved' })).json.result.structuredContent.result.app;
+    assert.ok(up.approved_at);
+    assert.equal(up.approved_by, `agentnyckel ${hash} (MCP, claude-code)`);
+    const featured = (await call('update_app', { id, status: 'featured' })).json.result.structuredContent.result.app;
+    assert.equal(featured.approved_at, up.approved_at, 'approved to featured is not a new approval');
+    const listedAtOnce = (await call('create_app', { title: 'Direktlistad', description: 'Listas direkt av admin.', url: 'https://direkt.example.org' })).json.result.structuredContent.result.app;
+    assert.ok(listedAtOnce.approved_at);
+    assert.equal(listedAtOnce.approved_by, `agentnyckel ${hash} (MCP, claude-code)`);
+    // leave the catalogue as the later tests count it
+    for (const app of [id, listedAtOnce.id]) assert.equal((await call('delete_app', { id: app })).status, 200);
+  });
+
   test('import stores rows and downloads images', async () => {
     assert.equal(importResult.status, 200, importResult.text);
     const { imported, images: img } = importResult.json;
@@ -301,6 +321,8 @@ describe('with ADMIN_KEY', () => {
     const approved = await admin('PATCH', `/api/admin/apps/${pending.id}`, { status: 'approved' });
     assert.equal(approved.json.app.status, 'approved');
     assert.ok(approved.json.app.published_notified_at);
+    assert.ok(approved.json.app.approved_at, 'the approval time is kept');
+    assert.equal(approved.json.app.approved_by, 'admin-nyckeln (admin-API)');
     assert.ok(s.log.lines.slice(before).some((l) => l.includes('would send "Nu finns')));
     const afterApproval = (await admin('GET', `/api/admin/apps/${pending.id}`)).json;
     assert.equal(afterApproval.mail.published.status, 'not_configured');

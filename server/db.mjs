@@ -349,6 +349,14 @@ const MIGRATIONS = [
     }
     db.exec('CREATE UNIQUE INDEX apps_slug_idx ON apps(slug)');
   },
+  // 20: when an app was last approved (became listed) and by whom. A listed app from before gets the
+  // time its approval mail went out, where one did; who approved it is not known.
+  `
+  ALTER TABLE apps ADD COLUMN approved_at TEXT;
+  ALTER TABLE apps ADD COLUMN approved_by TEXT;
+  UPDATE apps SET approved_at = published_notified_at
+    WHERE status IN ('approved','featured') AND published_notified_at IS NOT NULL;
+  `,
 ];
 
 export function openDatabase(dataDir) {

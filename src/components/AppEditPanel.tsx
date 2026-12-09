@@ -398,6 +398,13 @@ export function AppEditPanel({ appId }: AppEditPanelProps) {
             />
           </div>
 
+          {app.approved_at && (
+            <p className="text-sm text-muted-foreground">
+              Godkänd {new Date(app.approved_at).toLocaleString('sv-SE', { dateStyle: 'short', timeStyle: 'short' })}
+              {app.approved_by ? ` av ${app.approved_by}` : ''}
+            </p>
+          )}
+
           {app.submitter_email && (
             <div className="rounded-lg border p-3 text-sm space-y-1">
               <p>

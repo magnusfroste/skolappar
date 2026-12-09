@@ -23,6 +23,8 @@ const RW = { readOnlyHint: false, openWorldHint: false };
 const DESTRUCTIVE = { readOnlyHint: false, destructiveHint: true, openWorldHint: false };
 
 const defined = (o) => Object.fromEntries(Object.entries(o).filter(([, v]) => v !== undefined));
+/** Who an admin call is, as kept with an approval: the key and the client, e.g. "admin-nyckeln (MCP, claude-code)". */
+const approver = (ctx) => (ctx?.actor ? `${ctx.actor} (MCP${ctx.client ? `, ${ctx.client}` : ''})` : null);
 
 export function createTools({ store, images, checkApp, journey, curriculum, checkCurriculumNow, indexNow }) {
   // setting submitter_by_owner: { "<github account>": "<e-mail>" } – the maker of apps whose source lives there
@@ -83,9 +85,9 @@ export function createTools({ store, images, checkApp, journey, curriculum, chec
       description: 'approve true: ändringen ersätter den publicerade versionen. approve false: ändringen kastas och reason visas för skaparens agent i app_status.',
       inputSchema: obj({ id: uuid, approve: { type: 'boolean' }, reason: { type: 'string', maxLength: 500 } }, ['id', 'approve']),
       annotations: RW,
-      handler: ({ id, approve, reason }) => {
+      handler: ({ id, approve, reason }, ctx) => {
         if (!approve && !reason) return fail('Ange reason när en ändring avslås: skaparens agent behöver veta vad som ska rättas.');
-        return store.reviewChange(id, approve, reason) ?? fail('Ingen ändring väntar för den appen.');
+        return store.reviewChange(id, approve, reason, approver(ctx)) ?? fail('Ingen ändring väntar för den appen.');
       },
     },
     {
@@ -148,11 +150,11 @@ export function createTools({ store, images, checkApp, journey, curriculum, chec
         curriculum_ids: { type: 'array', items: { type: 'string', pattern: POINT_ID }, maxItems: 8, description: 'Appens koppling till Lgr22: id för de punkter i det centrala innehållet som appen tränar (get_curriculum).' },
       }, ['title', 'description', 'url']),
       annotations: RW,
-      handler: async ({ category_ids, curriculum_ids, image_url, submitter_email, ...fields }) => {
+      handler: async ({ category_ids, curriculum_ids, image_url, submitter_email, ...fields }, ctx) => {
         // checked before anything is created, so a wrong point does not leave half an app behind
         const unknown = curriculum_ids?.length ? (curriculum?.sort(curriculum_ids).unknown || []) : [];
         if (unknown.length) return fail(`Okända punkter i Lgr22: ${unknown.join(', ')}. Hämta id med get_curriculum. Ingen app skapades.`);
-        const result = store.createApp(fields, category_ids);
+        const result = store.createApp(fields, category_ids, approver(ctx));
         if (curriculum_ids?.length) {
           store.setCurriculum(result.app.id, curriculum_ids);
           result.app = store.getApp(result.app.id, { admin: true });
@@ -180,7 +182,8 @@ export function createTools({ store, images, checkApp, journey, curriculum, chec
         'needs_work = behöver förbättras – hellre request_improvements), ' +
         'utvald-flagga och kategorier. När ett tips godkänns för första gången får tipsaren (om e-posten är bekräftad) ett mejl. ' +
         'En app som ligger på Shipholm (<namn>.shipholm.dev) får adressen <namn>.skolappar.org när den godkänns och lämnar tillbaka den när den avlistas; ' +
-        'svaret har då address: {url, changed, note}. note säger varför en adress inte kunde ges.',
+        'svaret har då address: {url, changed, note}. note säger varför en adress inte kunde ges. ' +
+        'När appen blir publicerad (approved/featured från en annan status) sparas approved_at och approved_by (vilken nyckel och klient).',
       inputSchema: obj({
         id: appRefId,
         title: { type: 'string', minLength: 2, maxLength: 120 },
@@ -198,7 +201,7 @@ export function createTools({ store, images, checkApp, journey, curriculum, chec
         curriculum_ids: { type: 'array', items: { type: 'string', pattern: POINT_ID }, maxItems: 8, description: 'Ersätter appens koppling till Lgr22: id för de punkter i det centrala innehållet som appen tränar (get_curriculum). Tom lista tar bort kopplingen.' },
       }, ['id']),
       annotations: RW,
-      handler: async ({ id, category_ids, curriculum_ids, ...fields }) => {
+      handler: async ({ id, category_ids, curriculum_ids, ...fields }, ctx) => {
         if (curriculum_ids) {
           if (!store.getApp(id, { admin: true })) return fail('Appen hittades inte.');
           const unknown = store.setCurriculum(id, curriculum_ids);
@@ -208,7 +211,7 @@ export function createTools({ store, images, checkApp, journey, curriculum, chec
         if (fields.image_url && !fields.image_url.startsWith('/images/') && !/^https?:\/\//.test(fields.image_url)) {
           return fail('image_url måste vara en http(s)-URL eller /images/…');
         }
-        const result = store.updateApp(id, defined(fields), category_ids);
+        const result = store.updateApp(id, defined(fields), category_ids, approver(ctx));
         if (!result) return fail('Appen hittades inte.');
         // a source given later still finds the maker's address, when the app has none
         if (fields.source_url && !fields.submitter_email && !result.app.submitter_email) {
