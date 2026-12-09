@@ -162,9 +162,20 @@ export default function Index() {
 
         {(subjects.length > 0 || ages.length > 0) && (
           <div id="appar" className="mt-8 flex flex-wrap items-center gap-2 scroll-mt-24">
-            {subjects.length > 0 && (
+            {/* Årskurs först: det man oftast väljer. Ämnen till höger, sökrutan sist. */}
+            {ages.length > 0 && (
               <div className="flex gap-2 overflow-x-auto scrollbar-none w-full md:w-auto md:flex-wrap md:overflow-visible">
-                <Chip active={!subject} onClick={() => setSubject(null)}>Alla</Chip>
+                <Chip active={!age} onClick={() => setAge(null)}>Alla årskurser</Chip>
+                {ages.map((a) => (
+                  <Chip key={a.id} active={age === a.slug} onClick={() => setAge(age === a.slug ? null : a.slug)}>
+                    <CategoryIcon icon={a.icon} /> {a.name}
+                  </Chip>
+                ))}
+              </div>
+            )}
+            {subjects.length > 0 && (
+              <div className="flex gap-2 overflow-x-auto scrollbar-none w-full md:w-auto md:ml-auto md:flex-wrap md:overflow-visible">
+                <Chip active={!subject} onClick={() => setSubject(null)}>Alla ämnen</Chip>
                 {subjects.map((s) => (
                   <Chip key={s.id} active={subject === s.slug} onClick={() => setSubject(subject === s.slug ? null : s.slug)}>
                     <CategoryIcon icon={s.icon} /> {s.name}
@@ -192,16 +203,6 @@ export default function Index() {
                 </button>
               )}
             </label>
-            {ages.length > 0 && (
-              <div className="flex gap-2 overflow-x-auto scrollbar-none w-full md:w-auto md:ml-auto md:flex-wrap md:overflow-visible">
-                <Chip active={!age} onClick={() => setAge(null)}>Alla årskurser</Chip>
-                {ages.map((a) => (
-                  <Chip key={a.id} active={age === a.slug} onClick={() => setAge(age === a.slug ? null : a.slug)}>
-                    <CategoryIcon icon={a.icon} /> {a.name}
-                  </Chip>
-                ))}
-              </div>
-            )}
           </div>
         )}
       </section>
