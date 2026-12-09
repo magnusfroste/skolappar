@@ -198,13 +198,15 @@ test('addresses given under skolappar.com are kept under skolappar.org (migratio
     };
     for (const [id, [before]] of Object.entries(cases)) insert(id, before, id === 'given' ? 'https://klockan.shipholm.dev/' : null);
     // run the move on this data, and the migrations after it (search_misses 2026-11-29, needs_work 2026-12-01,
-    // source_url 2026-12-04, lessons 2026-12-05, slugs 2026-12-08)
+    // source_url 2026-12-04, lessons 2026-12-05, slugs 2026-12-08, approvals 2026-12-09)
+    db.exec('ALTER TABLE apps DROP COLUMN approved_by');
+    db.exec('ALTER TABLE apps DROP COLUMN approved_at');
     db.exec('DROP INDEX apps_slug_idx');
     db.exec('ALTER TABLE apps DROP COLUMN slug');
     db.exec('DROP TABLE search_misses');
     db.exec('ALTER TABLE apps DROP COLUMN source_url');
     for (const t of ['lesson_events', 'lesson_apps', 'lessons', 'lessons_daily']) db.exec(`DROP TABLE ${t}`);
-    db.prepare('UPDATE schema_version SET version = ?').run(LATEST_SCHEMA_VERSION - 6);
+    db.prepare('UPDATE schema_version SET version = ?').run(LATEST_SCHEMA_VERSION - 7);
     migrate(db);
     assert.equal(schemaVersion(db), LATEST_SCHEMA_VERSION);
     for (const [id, [, after]] of Object.entries(cases)) {

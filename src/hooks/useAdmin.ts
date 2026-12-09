@@ -24,6 +24,9 @@ export interface AdminApp extends App {
   submitter_note: string | null;
   email_confirmed: boolean;
   published_notified_at: string | null;
+  /** The last time the app became listed, and who did it (null: before this was kept, or not known). */
+  approved_at?: string | null;
+  approved_by?: string | null;
   /** The terms version the submitter accepted (null: submitted before acceptance was asked for). */
   terms_version?: string | null;
   terms_accepted_at?: string | null;

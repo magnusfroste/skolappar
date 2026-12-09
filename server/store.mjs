@@ -214,13 +214,13 @@ export function createStore(db, { mailer, curriculum, shipholm, siteUrl = 'https
   }
 
   /** Approve (apply) or turn down a waiting change. Returns the app, or null when nothing waits. */
-  function reviewChange(id, approve, reason = null) {
+  function reviewChange(id, approve, reason = null, by = null) {
     const r = db.prepare('SELECT proposed_change FROM apps WHERE id = ?').get(id);
     const change = parseChange(r?.proposed_change);
     if (!change) return null;
     if (approve) {
       transaction(db, () => {
-        updateApp(id, change.fields, change.category_ids);
+        updateApp(id, change.fields, change.category_ids, by);
         if (change.curriculum_ids) setCurriculum(id, change.curriculum_ids);
         db.prepare('UPDATE apps SET proposed_change = NULL, change_note = NULL WHERE id = ?').run(id);
       });
@@ -1033,6 +1033,9 @@ export function createStore(db, { mailer, curriculum, shipholm, siteUrl = 'https
       app.submitter_note = r.submitter_note;
       app.email_confirmed = Boolean(r.email_confirmed);
       app.published_notified_at = r.published_notified_at;
+      // the last time it became listed, and who did it (null: before this was kept, or not known)
+      app.approved_at = r.approved_at ?? null;
+      app.approved_by = r.approved_by ?? null;
       app.terms_version = r.terms_version;
       app.terms_accepted_at = r.terms_accepted_at;
       app.mail = {
@@ -1311,17 +1314,23 @@ export function createStore(db, { mailer, curriculum, shipholm, siteUrl = 'https
     return db.prepare('SELECT id FROM apps WHERE slug = ?').get(String(ref).toLowerCase())?.id || null;
   }
 
-  function createApp(fields, categoryIds) {
+  /**
+   * Add an app as an admin. `by` names who did it (e.g. "admin-nyckeln (MCP, claude-code)"); an app
+   * listed at once counts as approved then, by them.
+   */
+  function createApp(fields, categoryIds, by = null) {
     const id = randomUUID();
     const t = now();
+    const status = fields.status || 'approved';
+    const listed = PUBLIC_STATUSES.includes(status);
     return transaction(db, () => {
       db.prepare(
         `INSERT INTO apps (id, user_id, creator_name, title, description, long_description, url, image_url, source_url,
-           status, is_featured, created_at, updated_at)
-         VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`
+           status, is_featured, approved_at, approved_by, created_at, updated_at)
+         VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`
       ).run(id, nul(fields.user_id), nul(fields.creator_name), fields.title, fields.description ?? '',
-        nul(fields.long_description), fields.url, nul(fields.image_url), nul(fields.source_url), fields.status || 'approved',
-        bool(fields.is_featured), t, t);
+        nul(fields.long_description), fields.url, nul(fields.image_url), nul(fields.source_url), status,
+        bool(fields.is_featured), listed ? t : null, listed ? nul(by) : null, t, t);
       fillSlugs();
       const unknown = categoryIds?.length ? setAppCategories(id, categoryIds) : [];
       return { app: getApp(id, { admin: true }), unknown_category_ids: unknown };
@@ -1331,9 +1340,10 @@ export function createStore(db, { mailer, curriculum, shipholm, siteUrl = 'https
   /**
    * Update an app. `patch` may hold any of APP_FIELDS; categoryIds (if given)
    * replaces all categories. Sends the "published" mail when a submission is
-   * approved for the first time.
+   * approved for the first time. When the app becomes listed (approved or featured from any
+   * other status) approved_at and approved_by are set: now, and `by` (who did it; null = not known).
    */
-  function updateApp(id, patch, categoryIds) {
+  function updateApp(id, patch, categoryIds, by = null) {
     const before = db.prepare('SELECT * FROM apps WHERE id = ?').get(id);
     if (!before) return null;
     const fields = { ...patch };
@@ -1351,6 +1361,9 @@ export function createStore(db, { mailer, curriculum, shipholm, siteUrl = 'https
       if (sets.length) {
         db.prepare(`UPDATE apps SET ${sets.map((f) => `${f} = ?`).join(', ')}, updated_at = ? WHERE id = ?`)
           .run(...sets.map((f) => nul(fields[f])), now(), id);
+      }
+      if (PUBLIC_STATUSES.includes(fields.status) && !PUBLIC_STATUSES.includes(before.status)) {
+        db.prepare('UPDATE apps SET approved_at = ?, approved_by = ? WHERE id = ?').run(now(), nul(by), id);
       }
       if (categoryIds) {
         unknown = setAppCategories(id, categoryIds);

@@ -141,6 +141,9 @@ export function createApp(config, { fetchImpl = globalThis.fetch, fetchOutside, 
 
   // ---------- helpers ----------
 
+  // who an approval through /api/admin (the /admin page) is recorded as
+  const ADMIN_API = 'admin-nyckeln (admin-API)';
+
   function requireAdmin(req) {
     if (!config.adminKey) throw new HttpError(503, 'ADMIN_KEY not set');
     const m = /^Bearer\s+(\S+)\s*$/i.exec(String(req.headers.authorization || ''));
@@ -169,6 +172,15 @@ export function createApp(config, { fetchImpl = globalThis.fetch, fetchOutside, 
     for (const h of config.agentKeyHashes || []) if (timingSafeEqual(presented, Buffer.from(h, 'hex'))) ok = true;
     if (!ok) throw new HttpError(401, 'Unauthorized');
     return 'admin';
+  }
+
+  /** Which key called, for the record of who approved an app: the admin key, or an agent key by the start of its hash. */
+  function keyName(req) {
+    const m = /^Bearer\s+(\S+)\s*$/i.exec(String(req.headers.authorization || ''));
+    const key = m ? m[1] : String(req.headers['x-api-key'] || '').trim();
+    if (!key) return null;
+    if (config.adminKey && keyMatches(key, config.adminKey)) return 'admin-nyckeln';
+    return `agentnyckel ${digest(key).toString('hex').slice(0, 8)}`;
   }
 
   /**
@@ -534,7 +546,7 @@ export function createApp(config, { fetchImpl = globalThis.fetch, fetchOutside, 
     const body = check({ ...APP_PATCH, required: ['title', 'url'] }, await readJson(req));
     checkImageUrl(body.image_url);
     const { category_ids, ...fields } = body;
-    const created = store.createApp(fields, category_ids);
+    const created = store.createApp(fields, category_ids, ADMIN_API);
     // listed at once: an app on Shipholm gets its skolappar address now, as at an approval
     const address = await store.syncAddress(created.app.id);
     return { status: 201, body: address?.changed || address?.note ? { ...created, app: store.getApp(created.app.id, { admin: true }), address } : created };
@@ -544,7 +556,7 @@ export function createApp(config, { fetchImpl = globalThis.fetch, fetchOutside, 
     const body = check(APP_PATCH, await readJson(req));
     checkImageUrl(body.image_url);
     const { category_ids, ...fields } = body;
-    const out = found(store.updateApp(needId(params.id), fields, category_ids), 'App not found');
+    const out = found(store.updateApp(needId(params.id), fields, category_ids, ADMIN_API), 'App not found');
     // listed or no longer listed: an app on Shipholm gets, or gives back, its skolappar address
     const address = fields.status ? await store.syncAddress(params.id) : null;
     return address?.changed || address?.note ? { ...out, app: store.getApp(params.id, { admin: true }), address } : out;
@@ -694,6 +706,8 @@ export function createApp(config, { fetchImpl = globalThis.fetch, fetchOutside, 
     const out = await mcp.handle(body, {
       role,
       partner,
+      // who an admin call is, kept with an approval (approved_by)
+      actor: role === 'admin' ? keyName(req) : null,
       // the client's own name from its User-Agent (e.g. claude-code/1.2 -> claude-code); initialize also gives clientInfo
       client: String(req.headers['user-agent'] || '').split(/[\s/]/)[0],
       submitAllowed: () => (partner ? partnerSubmitLimiter.hit(partner) : submitLimiter.hit(clientIp(req))),
