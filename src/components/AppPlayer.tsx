@@ -43,6 +43,8 @@ export function AppPlayer({ url, title, onClose, kotten }: AppPlayerProps) {
   const [spot, setSpot] = useState<Spot>(() => readSpot(url, null));
   const [drag, setDrag] = useState<{ x: number; y: number } | null>(null);
   const press = useRef<{ x: number; y: number; moved: boolean } | null>(null);
+  // A drag also ends in a click on some browsers: that one must not take the child home.
+  const dragged = useRef(false);
 
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => e.key === "Escape" && onClose();
@@ -59,6 +61,7 @@ export function AppPlayer({ url, title, onClose, kotten }: AppPlayerProps) {
   const onPointerDown = (e: React.PointerEvent<HTMLButtonElement>) => {
     e.currentTarget.setPointerCapture(e.pointerId);
     press.current = { x: e.clientX, y: e.clientY, moved: false };
+    dragged.current = false; // a drag that ended without a click must not swallow this tap
   };
   const onPointerMove = (e: React.PointerEvent<HTMLButtonElement>) => {
     const p = press.current;
@@ -71,8 +74,11 @@ export function AppPlayer({ url, title, onClose, kotten }: AppPlayerProps) {
   const onPointerUp = (e: React.PointerEvent<HTMLButtonElement>) => {
     const p = press.current;
     press.current = null;
-    if (!p) return;
-    if (!p.moved) { onClose(); return; }
+    // A tap goes home in onClick, not here: on an iPad the browser sends a click to the same spot
+    // after the finger lifts. Closing here took Kotten away first, so that click landed on the
+    // game tile under it and opened another game ("it jumps to other games").
+    if (!p || !p.moved) return;
+    dragged.current = true;
     const box = stage.current?.getBoundingClientRect();
     if (box) {
       const next: Spot = {
@@ -118,7 +124,10 @@ export function AppPlayer({ url, title, onClose, kotten }: AppPlayerProps) {
           onPointerMove={onPointerMove}
           onPointerUp={onPointerUp}
           onPointerCancel={() => { press.current = null; setDrag(null); }}
-          onKeyDown={(e) => (e.key === "Enter" || e.key === " ") && (e.preventDefault(), onClose())}
+          onClick={() => {
+            if (dragged.current) { dragged.current = false; return; }
+            onClose();
+          }}
           style={{ width: SIZE, height: SIZE, touchAction: "none", ...place }}
           className={`absolute z-10 flex items-center justify-center rounded-full border-2 border-white bg-primary shadow-lg transition-[top,left,right,opacity] duration-300 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary ${drag ? "opacity-100 scale-110" : "opacity-70 hover:opacity-100 active:opacity-100"}`}
         >
