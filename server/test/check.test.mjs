@@ -64,6 +64,22 @@ describe('check_app', () => {
     assert.ok(r.checks.filter((c) => ['description', 'share_image', 'canonical', 'catalogue_link'].includes(c.id)).every((c) => c.guide_section === 'hittas'));
   });
 
+  test('modules the page imports from its own address are read too: a link drawn by views.js counts', async () => {
+    const page = GOOD.replace(/<a href="https:\/\/www\.skolappar\.org\/app\/klockjakten">Mer om appen<\/a>/, '');
+    const run = (extra) => createChecker({ fetchPage: fakeWeb({
+      'https://m.example/': { body: page },
+      'https://m.example/app.css': { type: 'text/css', body: '.board{touch-action:manipulation}' },
+      'https://m.example/app.js': { type: 'text/javascript', body: 'import { draw } from "./js/views.js";\nimport("https://elsewhere.example/x.js");skolappar.event("round_done",80)' },
+      ...extra,
+    }) })('https://m.example/');
+    const linked = await run({ 'https://m.example/js/views.js': { type: 'text/javascript', body: 'import "./more.js"; h("a",{href:"https://www.skolappar.org/app/klockjakten"})' },
+      'https://m.example/js/more.js': { type: 'text/javascript', body: '' } });
+    assert.equal(status(linked, 'catalogue_link'), 'ok');
+    const tracked = await run({ 'https://m.example/js/views.js': { type: 'text/javascript', body: 'fetch("https://www.google-analytics.com/collect")' } });
+    assert.equal(status(tracked, 'no_tracking'), 'fail');
+    assert.equal(status(tracked, 'catalogue_link'), 'warn');
+  });
+
   test('the revision: read from skolappar:version and skolappar:updated, a warning when missing or malformed', async () => {
     const run = (head) => createChecker({ fetchPage: fakeWeb({
       'https://v.example/': { body: GOOD.replace(/<meta name="skolappar:version"[^>]*><meta name="skolappar:updated"[^>]*>/, head) },
