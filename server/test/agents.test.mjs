@@ -1,6 +1,6 @@
 import { test, describe, before, after } from 'node:test';
 import assert from 'node:assert/strict';
-import { startServer, api } from './helpers.mjs';
+import { startServer, startImageServer, samplePayload, api, APP1, APP2 } from './helpers.mjs';
 
 describe('how agents use /mcp', () => {
   let s; let pub; let admin; let n = 0;
@@ -424,5 +424,85 @@ describe('what agent_usage showed failing (2026-12-04)', () => {
     assert.match((await call(admin, 'get_setting', { key: 'finns_inte' })).text, /Ingen inställning med nyckeln "finns_inte"/);
     const u = (await call(admin, 'agent_usage', { days: 1, role: 'public' })).data;
     assert.ok(u.tools.find((t) => t.tool === 'journey').top_messages[0].message.startsWith('journey är bara för'), 'counted with its message');
+  });
+});
+
+describe('play_overview: every app\'s play numbers in one answer (2026-12-12)', () => {
+  // Found in agent_usage: a reviewing agent read app_stats once per listed app, every day – some
+  // 360 calls for what is one question. And nothing said which client made them.
+  let s; let images; let pub; let admin; let n = 0;
+  const ua = { 'User-Agent': 'hermes-agent/1.0' };
+  const call = async (who, name, args, headers) => {
+    const r = await who('POST', '/mcp', { jsonrpc: '2.0', id: ++n, method: 'tools/call', params: { name, arguments: args } }, headers);
+    const result = r.json.result;
+    return result ? { ok: !result.isError, text: result.content[0].text, data: result.structuredContent?.result ?? result.structuredContent } : { ok: false, error: r.json.error };
+  };
+  const send = (origin, events, seconds) =>
+    pub('POST', '/api/events', JSON.stringify({ events, seconds }), { 'Content-Type': 'text/plain', Origin: origin });
+  before(async () => {
+    images = await startImageServer();
+    s = await startServer({ adminKey: 'k-play' }); pub = api(s.base); admin = api(s.base, { key: 'k-play' });
+    await admin('POST', '/api/admin/import', samplePayload(images.base));
+  });
+  after(async () => { await s.stop(); await images.stop(); });
+
+  test('one call: a row per app, and what a weekly review looks for already worked out', async () => {
+    // Minus: six visits that all end on level 1
+    for (let i = 0; i < 6; i++) await send('https://minus.example', [{ e: 'start' }, { e: 'round_start' }, { e: 'level', v: 1 }, { e: 'stop', v: 1 }], 60);
+    // Plusspelet: five visits, every round finished with a high result, five minutes each
+    for (let i = 0; i < 5; i++) await send('https://plus.example', [{ e: 'start' }, { e: 'round_start' }, { e: 'round_done', v: 95 }, { e: 'round_start' }, { e: 'round_done', v: 95 }, { e: 'round_start' }, { e: 'round_done', v: 95 }], 300);
+    // an app that is not listed reports too: never in the overview
+    await send('https://pending.example', [{ e: 'start' }], 30);
+
+    const o = (await call(admin, 'play_overview', {}, ua)).data;
+    assert.equal(o.period, 'last_30_days');
+    assert.deepEqual([o.listed, o.reporting, o.silent, o.under_min_starts, o.more], [2, 2, 0, 0, 0]);
+    assert.deepEqual(o.apps.map((a) => a.title), ['Minus', 'Plusspelet'], 'most played first');
+    const [minus, plus] = o.apps;
+    assert.deepEqual([minus.starts, minus.stopped_at_level_1, minus.share_of_rounds_finished, minus.average_minutes_played], [6, 6, 0, 1]);
+    assert.deepEqual(minus.flags, ['stops_early']);
+    assert.deepEqual([plus.starts, plus.rounds_started, plus.rounds_done, plus.share_of_rounds_finished, plus.average_result, plus.average_minutes_played], [5, 15, 15, 1, 95, 5]);
+    assert.deepEqual(plus.flags, ['too_easy']);
+    assert.match(plus.page, /\/app\//);
+    assert.deepEqual(o.stops_early, [{ id: APP2, title: 'Minus' }]);
+    assert.deepEqual(o.too_easy, [{ id: APP1, title: 'Plusspelet' }]);
+    assert.deepEqual(o.longest_played.map((a) => [a.id, a.average_minutes_played]), [[APP1, 5], [APP2, 1]]);
+    assert.ok(o.rules.stops_early && o.rules.too_easy && o.rules.longest_played);
+    assert.doesNotMatch(JSON.stringify(o), /Hemlig|pending\.example/, 'only listed apps');
+    // the same numbers as app_stats gives for one app
+    const one = (await call(pub, 'app_stats', { id: APP1 })).data.in_app;
+    assert.deepEqual([plus.starts, plus.rounds_done, plus.average_result], [one.starts, one.rounds_done, one.average_result]);
+  });
+
+  test('min_starts and limit shorten the rows, never the flags', async () => {
+    const few = (await call(admin, 'play_overview', { min_starts: 6 }, ua)).data;
+    assert.deepEqual(few.apps.map((a) => a.title), ['Minus']);
+    assert.equal(few.under_min_starts, 1);
+    assert.deepEqual(few.too_easy, [{ id: APP1, title: 'Plusspelet' }]);
+    const short = (await call(admin, 'play_overview', { limit: 1 }, ua)).data;
+    assert.deepEqual([short.apps.length, short.more], [1, 1]);
+    assert.equal((await call(admin, 'play_overview', { days: 14 }, ua)).ok, false, 'days is 7, 30 or 90');
+  });
+
+  test('more rounds done than started is an app that never says round_start – not too easy', async () => {
+    const done = [];
+    for (let i = 0; i < 30; i++) done.push({ e: 'round_done', v: 100 });
+    await send('https://plus.example', done);
+    const plus = (await call(admin, 'play_overview', {}, ua)).data.apps.find((a) => a.id === APP1);
+    assert.equal(plus.share_of_rounds_finished, null);
+    assert.deepEqual(plus.flags, []);
+  });
+
+  test('it is an administrator\'s tool, and agent_usage says who calls what', async () => {
+    const refused = await call(pub, 'play_overview', {});
+    assert.equal(refused.ok, false);
+    assert.match(refused.text || refused.error?.message || '', /app_stats/);
+    const u = (await call(admin, 'agent_usage', { days: 1 }, ua)).data;
+    const hermes = u.callers.find((c) => c.client === 'hermes-agent');
+    assert.ok(hermes && hermes.calls >= 5);
+    assert.equal(hermes.top_tools[0].tool, 'play_overview');
+    const init = (await admin('POST', '/mcp', { jsonrpc: '2.0', id: ++n, method: 'initialize', params: { protocolVersion: '2025-06-18' } })).json.result;
+    assert.match(init.instructions, /play_overview/);
+    assert.doesNotMatch(init.instructions, /in_app i app_stats/);
   });
 });
