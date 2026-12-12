@@ -130,7 +130,8 @@ npm test            # node --test: server tests in server/test/
   branding/theme/font/SEO/AEO settings.
 - MCP, administration: `POST /mcp` with `Authorization: Bearer $ADMIN_KEY` (or an agent key, see `AGENT_KEY_HASHES`). Tools: `list_submissions`, `resend_mail`, `list_apps`, `get_app`,
   `create_app`, `update_app`, `set_app_image`, `delete_app`, ideas, resources, categories, settings,
-  `platform_stats` and `app_analytics` – plus the open tools below. A wrong key is 401, never the open part.
+  `platform_stats`, `app_analytics` and `play_overview` (the snippet's numbers for every listed app in one
+  answer, with what a weekly review looks for already worked out) – plus the open tools below. A wrong key is 401, never the open part.
   Called without a key, an administration tool answers that it is for administrators and names the open tool
   to use instead; a misspelt tool name gets "Menade du …?". `list_apps` (both parts) pages: at most 200 apps a
   call, `offset` or `page`, and the answer has `total` and `next_offset`. Where an app is asked for, its id,

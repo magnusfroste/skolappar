@@ -383,7 +383,9 @@ export function createStore(db, { mailer, curriculum, shipholm, siteUrl = 'https
     const since = new Date(Date.now() - (days - 1) * 86400000).toISOString().slice(0, 10);
     const rows = db.prepare('SELECT event, SUM(n) AS n, SUM(total) AS total FROM app_events_daily WHERE app_id = ? AND day >= ? GROUP BY event').all(appId, since);
     if (!rows.length) return null;
-    const by = Object.fromEntries(rows.map((r) => [r.event, r]));
+    return inAppFrom(Object.fromEntries(rows.map((r) => [r.event, r])), days);
+  }
+  function inAppFrom(by, days) {
     const n = (e) => by[e]?.n || 0;
     const avg = (e) => (by[e]?.n ? Math.round((by[e].total / by[e].n) * 10) / 10 : null);
     return {
@@ -406,6 +408,72 @@ export function createStore(db, { mailer, curriculum, shipholm, siteUrl = 'https
         return recorded + browser ? { recorded, browser, share_recorded: recorded + browser >= 5 ? Math.round((recorded / (recorded + browser)) * 100) / 100 : null } : null;
       })(),
       note: 'Från kodsnutten i appen (kotten.js). Antal per dag, inget om enskilda barn.',
+    };
+  }
+
+  // What the weekly review looks for (play_overview). An app is judged from PLAY_MIN_STARTS starts.
+  const PLAY_MIN_STARTS = 5;
+  const PLAY_RULES = {
+    stops_early: `minst ${PLAY_MIN_STARTS} starter, och mer än hälften av besöken slutar på nivå 1 eller färre än 30 % av påbörjade omgångar blir klara`,
+    too_easy: 'minst 10 klara omgångar, mer än 90 % av påbörjade omgångar blir klara och snittresultatet är över 90',
+    longest_played: `de tre med flest minuter per besök bland appar med minst ${PLAY_MIN_STARTS} starter`,
+  };
+
+  /**
+   * The snippet's numbers for every listed app in one answer – what a reviewer otherwise reads with
+   * one app_stats call per app. One row per app with at least `minStarts` starts, most played first;
+   * the flags are worked out over all of them, not only the rows that fit in `limit`.
+   */
+  function playOverview({ days = 30, minStarts = PLAY_MIN_STARTS, limit = 100 } = {}) {
+    if (![7, 30, 90].includes(days)) throw new Error('days must be 7, 30 or 90');
+    const since = new Date(Date.now() - (days - 1) * 86400000).toISOString().slice(0, 10);
+    const apps = db.prepare(`SELECT id, slug, title FROM apps WHERE status IN ('approved','featured')`).all();
+    const events = new Map();
+    for (const r of db.prepare('SELECT app_id, event, SUM(n) AS n, SUM(total) AS total FROM app_events_daily WHERE day >= ? GROUP BY app_id, event').all(since)) {
+      if (!events.has(r.app_id)) events.set(r.app_id, {});
+      events.get(r.app_id)[r.event] = r;
+    }
+    const rows = [];
+    let reporting = 0;
+    for (const a of apps) {
+      const by = events.get(a.id);
+      if (!by) continue;
+      reporting++;
+      const s = inAppFrom(by, days);
+      const stoppedAt1 = by.stop_1?.n || 0;
+      // more rounds done than started is an app that never says round_start, not children who finish everything
+      const roundsOk = s.rounds_started > 0 && s.rounds_done <= s.rounds_started;
+      const flags = [];
+      if (s.starts >= PLAY_MIN_STARTS && (stoppedAt1 > s.starts / 2 || (roundsOk && s.share_of_rounds_finished < 0.3))) flags.push('stops_early');
+      if (roundsOk && s.rounds_done >= 10 && s.share_of_rounds_finished > 0.9 && s.average_result > 90) flags.push('too_easy');
+      rows.push({
+        id: a.id, title: a.title, page: `${siteUrl}/app/${a.slug || a.id}`,
+        starts: s.starts, average_minutes_played: s.average_minutes_played,
+        rounds_started: s.rounds_started, rounds_done: s.rounds_done,
+        share_of_rounds_finished: roundsOk ? s.share_of_rounds_finished : null,
+        average_result: s.average_result, average_level_reached: s.average_level_reached, stopped_at_level_1: stoppedAt1,
+        flags,
+      });
+    }
+    rows.sort((a, b) => b.starts - a.starts || a.title.localeCompare(b.title, 'sv'));
+    const judged = rows.filter((r) => r.starts >= PLAY_MIN_STARTS);
+    const shown = rows.filter((r) => r.starts >= minStarts);
+    const name = (r) => ({ id: r.id, title: r.title });
+    return {
+      period: `last_${days}_days`,
+      listed: apps.length,
+      reporting,                                   // listed apps the snippet reported from in the period
+      silent: apps.length - reporting,             // no snippet, or nobody played
+      under_min_starts: rows.length - shown.length,
+      rules: PLAY_RULES,
+      stops_early: judged.filter((r) => r.flags.includes('stops_early')).map(name),
+      too_easy: rows.filter((r) => r.flags.includes('too_easy')).map(name),
+      longest_played: judged.filter((r) => r.average_minutes_played != null)
+        .sort((a, b) => b.average_minutes_played - a.average_minutes_played || b.starts - a.starts).slice(0, 3)
+        .map((r) => ({ ...name(r), average_minutes_played: r.average_minutes_played, starts: r.starts })),
+      apps: shown.slice(0, limit),
+      more: Math.max(0, shown.length - limit),
+      note: 'Från kodsnutten i apparna (kotten.js). Antal per app, inget om enskilda barn. En apps nivåer och dagar: app_stats.',
     };
   }
 
@@ -941,6 +1009,14 @@ export function createStore(db, { mailer, curriculum, shipholm, siteUrl = 'https
       }
       tools.set(r.name, t);
     }
+    // who calls: the client of each call (what it says it is), with the tool it calls most
+    const callers = new Map();
+    for (const r of rows.filter((r) => r.kind === 'call')) {
+      const c = callers.get(r.client) || { client: r.client, calls: 0, tools: new Map() };
+      c.calls += r.n;
+      c.tools.set(r.name, (c.tools.get(r.name) || 0) + r.n);
+      callers.set(r.client, c);
+    }
     const unknown = new Map();
     for (const r of rows.filter((r) => r.outcome === 'unknown_tool')) unknown.set(r.name, (unknown.get(r.name) || 0) + r.n);
     const top = (m, k = 5) => [...m].sort((a, b) => b[1] - a[1]).slice(0, k);
@@ -950,6 +1026,8 @@ export function createStore(db, { mailer, curriculum, shipholm, siteUrl = 'https
       connections: sum((r) => r.kind === 'connect'),
       clients: top(clients, 20).map(([client, n]) => ({ client, connections: n })),
       calls: sum((r) => r.kind === 'call'),
+      callers: [...callers.values()].sort((a, b) => b.calls - a.calls).slice(0, 20)
+        .map((c) => ({ client: c.client, calls: c.calls, top_tools: top(c.tools, 3).map(([tool, n]) => ({ tool, n })) })),
       tools: [...tools.values()].sort((a, b) => b.calls - a.calls).map((t) => ({
         tool: t.tool, calls: t.calls, errors: t.errors, invalid: t.invalid,
         error_share: t.calls ? Math.round(((t.errors + t.invalid) / t.calls) * 100) / 100 : 0,
@@ -2013,7 +2091,7 @@ export function createStore(db, { mailer, curriculum, shipholm, siteUrl = 'https
     listPublicApps, listAdminApps, countAdminApps, getApp, appIdOf, fillSlugs, recordSearchMiss, searchMisses, topApps, recentApps, relatedApps, statsTotals, statsTopByAge,
     createApp, updateApp, deleteApp, setAppCategories, trackClick,
     createSubmission, confirmEmail, sendConfirmation, resendMail,
-    appKeyMatches, appByKey, appKeyState, saveCheck, emailConfirmed, appAtHost, findApp, matchApps, recordEvents, inAppStats, stopDigest, digestApp, weeklyDigests, sendWeeklyDigest, maybeSendWeeklyDigest, sendBroadcast, confirmAddress, recordMcp, mcpUsage, attestedEmail, createReport, listReports, openReportCount, handleReport, notifyReport, dueFollowUps, maybeSendFollowUps, previewMailing, mailingsOverview, proposeChange, listChanges, reviewChange, startKeyRecovery, keyRecoveryValid, finishKeyRecovery, setOwnImage, setCurriculum, curriculumUsed, syncAddress, releaseAddress, listedAt, needsWorkAt, backToReview, appStatus, appStats,
+    appKeyMatches, appByKey, appKeyState, saveCheck, emailConfirmed, appAtHost, findApp, matchApps, recordEvents, inAppStats, playOverview, stopDigest, digestApp, weeklyDigests, sendWeeklyDigest, maybeSendWeeklyDigest, sendBroadcast, confirmAddress, recordMcp, mcpUsage, attestedEmail, createReport, listReports, openReportCount, handleReport, notifyReport, dueFollowUps, maybeSendFollowUps, previewMailing, mailingsOverview, proposeChange, listChanges, reviewChange, startKeyRecovery, keyRecoveryValid, finishKeyRecovery, setOwnImage, setCurriculum, curriculumUsed, syncAddress, releaseAddress, listedAt, needsWorkAt, backToReview, appStatus, appStats,
     toggleUpvote, myUpvotes,
     listResources, getResource, getResourceBySlug, createResource, updateResource, deleteResource,
     allSettings, listSettings, getSetting, setSetting,

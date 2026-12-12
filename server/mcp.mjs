@@ -56,6 +56,23 @@ export function createTools({ store, images, checkApp, journey, curriculum, chec
       handler: ({ days }) => store.appAnalytics(days),
     },
     {
+      name: 'play_overview',
+      title: 'Spelsiffror för alla appar',
+      description:
+        'Kodsnuttens siffror för alla publicerade appar i ett svar – använd det i stället för app_stats app för app. ' +
+        'En rad per app med minst min_starts starter, mest spelad först: starter, minuter per besök, påbörjade och klara omgångar, snittresultat, ' +
+        'hur många besök som slutade på nivå 1 och flags. Överst det en genomgång letar efter, uträknat över alla appar: ' +
+        'stops_early (fastnar tidigt), too_easy (för lätt) och longest_played (där barnen stannar längst); rules säger hur de räknas. ' +
+        'listed, reporting och silent säger hur många appar som alls rapporterar. En apps nivåer och dagar: app_stats.',
+      inputSchema: obj({
+        days: { type: 'integer', enum: [7, 30, 90], default: 30, description: 'Antal dagar bakåt, inklusive idag.' },
+        min_starts: { type: 'integer', minimum: 0, maximum: 1000, default: 5, description: 'Appar med färre starter får ingen rad (de räknas i under_min_starts).' },
+        limit: { type: 'integer', minimum: 1, maximum: 500, default: 100, description: 'Högst så många rader; more säger hur många som inte fick plats.' },
+      }),
+      annotations: { ...RO, idempotentHint: true },
+      handler: ({ days = 30, min_starts = 5, limit = 100 }) => store.playOverview({ days, minStarts: min_starts, limit }),
+    },
+    {
       name: 'list_submissions',
       title: 'Lista inskickade tips',
       description:
@@ -508,7 +525,7 @@ export function createTools({ store, images, checkApp, journey, curriculum, chec
     {
       name: 'agent_usage',
       title: 'Hur agenter använder /mcp',
-      description: 'Per dag de senaste `days` dagarna: vilka klienter som ansluter (Claude Code, Cursor, Hermes …), anrop per verktyg med fel och de vanligaste felmeddelandena, ' +
+      description: 'Per dag de senaste `days` dagarna: vilka klienter som ansluter (Claude Code, Cursor, Hermes …), vilka som anropar mest och vad (callers), anrop per verktyg med fel och de vanligaste felmeddelandena, ' +
         'verktyg agenter letar efter som inte finns, och vägen guide → kontroll → inskick → kortbild. Inga argument eller personuppgifter. ' +
         'Använd det för att förbättra verktygens namn, beskrivningar och felmeddelanden. role: public, partner eller admin (standard: alla).',
       inputSchema: obj({ days: { type: 'integer', minimum: 1, maximum: 90, default: 30 }, role: { type: 'string', enum: ['public', 'partner', 'admin'] } }),
@@ -777,6 +794,7 @@ export function createMcpHandler({ store, images, checkApp, journey, content, cu
     review_change: 'En ändring av din egen app syns som change i app_status.',
     resend_mail: 'Tappad app_key: recover_app_keys.',
     app_analytics: 'Statistik för en app: app_stats.',
+    play_overview: 'Statistik för en app: app_stats.',
     platform_stats: 'Apparna i katalogen: list_apps (svaret har total).',
   };
   const ALIASES = { apps_status: 'app_status', app_state: 'app_status', status: 'app_status', my_app: 'my_apps', list_app: 'list_apps', get_apps: 'list_apps',
@@ -872,7 +890,7 @@ export function createMcpHandler({ store, images, checkApp, journey, content, cu
                 'godkänn (update_app status approved, bara när e-postadressen är bekräftad), be om förbättringar (request_improvements: brister skaparens agent kan rätta – ' +
                 'det vanliga när en app inte är tillräckligt bra än) eller avslå (rejected: hör inte hemma i katalogen). ' +
                 'Hantera även idéer, resurser, kategorier och inställningar. Veckans spelraket på startsidan väljs med set_setting weekly_app_id (en publicerad apps id; tom sträng döljer platsen) – ' +
-                'helst en app där barnen stannar enligt in_app i app_stats (andel klara omgångar, minuter per besök). ' +
+                'helst en app där barnen stannar enligt play_overview (alla appars spelsiffror i ett anrop: longest_played, andel klara omgångar; läs inte app_stats app för app). ' +
                 'Artiklar (resurser, Markdown): läs med get_resource, ändra delar med edit_resource (exakt text eller ett helt avsnitt), skapa eller ändra titel och publicering med upsert_resource; ' +
                 'en dold eller flyttad artikel pekas vidare med set_setting resource_redirects ({slug: sökväg}). ' +
                 'Veckobrevet till skaparna går ut av sig självt på måndagar kl. 08; send_weekly_letter visar vad som skulle skickas. ' +
