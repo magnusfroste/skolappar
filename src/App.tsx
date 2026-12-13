@@ -68,6 +68,7 @@ const App = () => (
             <Route path="/ideer/:id" element={<IdeaDetail />} />
             <Route path="/admin" element={<Admin />} />
             <Route path="/admin/app/:id" element={<AdminAppEdit />} />
+            <Route path="/admin/app/:id/sida" element={<AppDetail preview />} />
             <Route path="/app/:id" element={<AppDetail />} />
             <Route path="/resurser" element={<Resources />} />
             <Route path="/resurser/:category" element={<ResourceList />} />

@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
-import { ArrowLeft, ExternalLink, Trash2, Loader2 } from 'lucide-react';
+import { ArrowLeft, Trash2, Loader2 } from 'lucide-react';
+import { AppReviewLinks } from '@/components/admin/AppReviewLinks';
 import { useForm } from 'react-hook-form';
 import { zodResolver } from '@hookform/resolvers/zod';
 import { z } from 'zod';
@@ -200,15 +201,8 @@ export function AppEditPanel({ appId }: AppEditPanelProps) {
             <h1 className="text-xl font-bold">Redigera app</h1>
             <div className="flex items-center gap-2 mt-1">
               <AppStatusBadge status={app.status} />
-              <a
-                href={app.url}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-xs text-muted-foreground hover:text-primary flex items-center gap-1"
-              >
-                Öppna app <ExternalLink className="h-3 w-3" />
-              </a>
             </div>
+            <AppReviewLinks app={app} />
           </div>
         </div>
       </div>
