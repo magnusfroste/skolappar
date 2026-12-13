@@ -1,5 +1,5 @@
 import { useQuery } from '@tanstack/react-query';
-import { api, ApiError } from '@/lib/api';
+import { adminApi, api, ApiError } from '@/lib/api';
 
 interface Profile {
   display_name: string | null;
@@ -17,6 +17,8 @@ interface Category {
 
 export interface AppDetails {
   id: string;
+  /** the readable address: /app/<slug> */
+  slug?: string | null;
   title: string;
   description: string;
   long_description: string | null;
@@ -42,15 +44,20 @@ export interface AppDetails {
   curriculum?: import('./useApps').CurriculumPoint[];
 }
 
-export function useAppDetails(appId: string | undefined) {
+/**
+ * An app's details for its page. `preview` reads it with the admin key (/api/admin/apps/:id), so an app that is
+ * not listed yet can be shown as its page will look (the admin route /admin/app/:id/sida).
+ */
+export function useAppDetails(appId: string | undefined, { preview = false }: { preview?: boolean } = {}) {
   return useQuery({
-    queryKey: ['app', appId],
+    queryKey: ['app', appId, preview],
     queryFn: async (): Promise<AppDetails | null> => {
       if (!appId) return null;
+      const path = `${preview ? '/api/admin/apps' : '/api/apps'}/${encodeURIComponent(appId)}`;
       try {
-        return await api.get<AppDetails>(`/api/apps/${encodeURIComponent(appId)}`);
+        return preview ? await adminApi.get<AppDetails>(path) : await api.get<AppDetails>(path);
       } catch (err) {
-        if (err instanceof ApiError && err.status === 404) return null;
+        if (err instanceof ApiError && (err.status === 404 || (preview && err.status === 401))) return null;
         throw err;
       }
     },

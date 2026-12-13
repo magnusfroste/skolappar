@@ -1,6 +1,6 @@
 import { useQuery, useMutation, useQueryClient } from '@tanstack/react-query';
 import { adminApi, ApiError, getAdminKey } from '@/lib/api';
-import type { App, Category } from './useApps';
+import type { App, Category, CurriculumPoint } from './useApps';
 import type { Idea } from './useIdeas';
 import type { Resource } from './useResources';
 
@@ -31,6 +31,10 @@ export interface AdminApp extends App {
   terms_version?: string | null;
   terms_accepted_at?: string | null;
   source?: string | null;
+  /** The address the app was submitted with (its own address, before a skolappar.org name). */
+  origin_url?: string | null;
+  /** The points of Lgr22 the catalogue links the app to. */
+  curriculum?: CurriculumPoint[];
   mail?: { confirm: MailState | null; published: MailState | null };
 }
 

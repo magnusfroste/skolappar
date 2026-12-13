@@ -6,7 +6,8 @@ import { MailingsPanel } from '@/components/admin/MailingsPanel';
 import { ReportsPanel } from '@/components/admin/ReportsPanel';
 import { AgentsPanel } from '@/components/admin/AgentsPanel';
 import { ChangesReview } from '@/components/admin/ChangesReview';
-import { Wrench, Check, X, Star, Clock, ExternalLink, Trash2, Plus, Edit2, Shield, Settings, FileText, Eye, EyeOff, Lightbulb, MessageSquare, ThumbsUp, TrendingUp, Search } from 'lucide-react';
+import { AppReviewLinks } from '@/components/admin/AppReviewLinks';
+import { Wrench, Check, X, Star, Clock, Trash2, Plus, Edit2, Shield, Settings, FileText, Eye, EyeOff, Lightbulb, MessageSquare, ThumbsUp, TrendingUp, Search } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
@@ -445,12 +446,8 @@ function AdminContent() {
                                 <Edit2 className="h-3 w-3" />
                                 Redigera
                               </Link>
-                              <span>•</span>
-                              <a href={app.url} target="_blank" rel="noopener noreferrer" className="text-primary hover:underline flex items-center gap-1">
-                                <ExternalLink className="h-3 w-3" />
-                                Besök
-                              </a>
                             </div>
+                            <AppReviewLinks app={app} />
                             <div className="mt-2">
                               <SubmissionMailStatus app={app} />
                             </div>
@@ -637,6 +634,7 @@ function AdminContent() {
                             {app.source && ` · via ${app.source}`}
                           </p>
                           <AppCategoryChips app={app} />
+                          <AppReviewLinks app={app} compact />
                           {app.status !== 'approved' && app.status !== 'featured' && app.delist_reason && (
                             <p className="text-xs text-slate-500 mt-1 italic">📝 {app.delist_reason}</p>
                           )}

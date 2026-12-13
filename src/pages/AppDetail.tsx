@@ -30,29 +30,37 @@ const deviceConfig: Record<string, { icon: React.ReactNode; label: string }> = {
   'all-devices': { icon: <Layers className="h-4 w-4" />, label: 'Alla enheter' },
 };
 
-export default function AppDetail() {
+/**
+ * An app's page in the catalogue. With `preview` (the admin route /admin/app/:id/sida) it shows an app that is
+ * not listed yet, read with the admin key, as its page will look once it is approved – nothing is counted.
+ */
+export default function AppDetail({ preview = false }: { preview?: boolean } = {}) {
   const { id } = useParams<{ id: string }>();
   const classOpen = useClassModeOpen();
   const navigate = useNavigate();
   const [playing, setPlaying] = useState(false);
   const config = useSiteConfig();
 
-  const { data: app, isLoading: appLoading } = useAppDetails(id);
+  const { data: app, isLoading: appLoading } = useAppDetails(id, { preview });
   const { data: userUpvotes } = useUserUpvotes();
   const toggleUpvote = useToggleUpvote();
   const trackClick = useTrackClick();
 
   const hasUpvoted = !!app && !!userUpvotes?.includes(app.id);
 
+  // a preview counts nothing: no opening, no like
+  const countOpen = (appId: string) => {
+    if (!preview) trackClick.mutate(appId);
+  };
   const handleUpvote = () => {
-    if (app) toggleUpvote.mutate({ appId: app.id, hasUpvoted });
+    if (app && !preview) toggleUpvote.mutate({ appId: app.id, hasUpvoted });
   };
 
   // the readable address is the one address: an old link (/app/<id>) is shown as /app/<slug>
   const location = useLocation();
   useEffect(() => {
-    if (app?.slug && id !== app.slug) navigate(`/app/${app.slug}${location.search}`, { replace: true });
-  }, [app?.slug, id, location.search, navigate]);
+    if (!preview && app?.slug && id !== app.slug) navigate(`/app/${app.slug}${location.search}`, { replace: true });
+  }, [preview, app?.slug, id, location.search, navigate]);
 
   if (appLoading) {
     return (
@@ -90,19 +98,33 @@ export default function AppDetail() {
 
   return (
     <div className="min-h-screen bg-gradient-hero">
-      <SEO 
-        title={app.title}
-        description={app.long_description || app.description}
-        image={app.image_url || undefined}
-        url={appPath(app)}
-        type="product"
-        jsonLd={appSchema}
-      />
+      {!preview && (
+        <SEO
+          title={app.title}
+          description={app.long_description || app.description}
+          image={app.image_url || undefined}
+          url={appPath(app)}
+          type="product"
+          jsonLd={appSchema}
+        />
+      )}
       
       {playing && <AppPlayer url={app.url} title={app.title} kotten={app.kotten} onClose={() => setPlaying(false)} />}
 
       {/* Navigation */}
       <PublicNav variant="solid" />
+      {preview && (
+        <div className="bg-amber-100 text-amber-900 text-sm">
+          <div className="container max-w-3xl mx-auto px-4 py-2 flex flex-wrap items-center gap-x-3 gap-y-1">
+            <span>
+              <strong>Förhandsvisning.</strong> Så här ser appsidan ut när appen är godkänd
+              {app.slug ? <> – på <code>{appPath(app)}</code></> : null}. Bara du ser den här.
+            </span>
+            <Link to={`/admin/app/${app.id}`} className="underline underline-offset-2">Redigera</Link>
+            <Link to="/admin" className="underline underline-offset-2">Till granskningen</Link>
+          </div>
+        </div>
+      )}
 
       <div className="container max-w-3xl mx-auto px-4 py-6 space-y-6">
         {/* Back button */}
@@ -117,7 +139,7 @@ export default function AppDetail() {
             type="button"
             aria-label={`Starta ${app.title}`}
             onClick={() => {
-              trackClick.mutate(app.id);
+              countOpen(app.id);
               setPlaying(true);
             }}
             className="w-full sm:w-64 shrink-0 aspect-[4/3] rounded-2xl overflow-hidden shadow-playful-lg bg-card"
@@ -144,7 +166,7 @@ export default function AppDetail() {
               size="lg"
               className="h-12 gap-2 rounded-full"
               onClick={() => {
-                trackClick.mutate(app.id);
+                countOpen(app.id);
                 setPlaying(true);
               }}
             >
@@ -157,7 +179,7 @@ export default function AppDetail() {
               className="h-12 w-12 rounded-full"
               aria-label="Öppna i ny flik"
               onClick={() => {
-                trackClick.mutate(app.id);
+                countOpen(app.id);
                 window.open(app.url, '_blank', 'noopener,noreferrer');
               }}
             >
