@@ -45,7 +45,8 @@ innehåll ligger på `https://www.skolappar.org/guide.md` och `https://www.skola
    i förväg (barnets egen saga) läses medan appen används med `POST https://api.shipholm.com/speak`
    och `"voice": "omni"`. **Ingen `speechSynthesis` – inte ens som reserv**: saknas en fil, visa texten
    och var tyst. Sök efter `speechSynthesis` innan du är klar; det ska ge noll träffar. Guidens avsnitt `resurser`.
-   **Bilder**: Shipholms verktyg draw ritar illustrationer som SVG i en och samma bilderboksstil
+   **Bilder**: sök först i Bildstöd för alla (`find_symbol` på `https://bildstod.skolappar.org/mcp`) – färdiga bilder med
+   inläst ord, CC0 (ljudet CC BY-NC). Det som saknas ritar Shipholms verktyg draw som SVG i en och samma bilderboksstil
    (skill shipholm-draw) – figurer, djur, saker att räkna. En läsapp kan låta barnet läsa högt och
    kontrollera orden med Shipholms taligenkänning (skill shipholm-listen); inget sparas, och appen säger det.
    **AI**: en app med egen server på Shipholm får AI utan egen nyckel med verktyget enable_ai (skill
