@@ -154,7 +154,7 @@ export default function Index() {
         <ForestEdge className="mt-4 block h-10 w-full rounded-b-3xl md:h-16" />
       </section>
 
-      <WeeklyRocket onPlay={play} />
+      <WeeklyRocket onPlay={play} age={age} fallback={apps?.[0]} />
 
       <MoreLikeThis apps={allApps} played={played.ids} onPlay={play} />
 

@@ -16,6 +16,18 @@ Kortbilden är det första ett barn ser av appen. Den ska visa **ett ögonblick 
 - Ingen egen ram eller bakgrund runt: kortet lägger själv en ram i ämnets färg.
 - Utan bild får kortet ämnets färg och symbol. Det är bättre än en dålig bild.
 
+## Efter ålder
+
+- **Förskola till åk 6:** en lekfull bild – en skärmdump ur spelet eller en ritad bild i bilderboksstil
+  (Shipholms `draw`).
+- **Åk 7–9 och lärare:** bilden ska se ut som något man lär sig av, värt tiden – inte som en leksak.
+  Tonåringar väljer bort bilderboksfigurer. Rita **kunskapen, inte eleven**: det appen lär ut som ett
+  tydligt föremål, en modell eller en scen, som omslaget till en bra lärobok (vattnets väg genom
+  filtren till kranen, en termometer bredvid en lång skala, staplar som sorteras). Använd `draw` med
+  `kind: "editorial"` – lugna färger, inga ansikten nära – eller en inzoomad skärmdump när appens egen
+  spelyta är grafisk (ett matrispussel, ett diagram). Inga leende figurer som tittar på betraktaren,
+  ingen Kotten.
+
 ## Två sätt att göra den
 
 **Skärmdump ur spelet.** Öppna appen i 1200 × 900, spela fram till ett bra läge mitt i en uppgift
