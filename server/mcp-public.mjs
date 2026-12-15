@@ -1,6 +1,7 @@
 // The open part of the MCP endpoint: what any agent may do without a key. A parent's agent reads
 // the catalogue, submits the app it built, follows the review and reads how the app is used.
 // submit_app hands out a key for that one app; update_my_app and withdraw_my_app take it.
+import { unreachableOnly } from './recheck.mjs';
 import { createHash, randomBytes } from 'node:crypto';
 import { POINT_ID, AREA_ID } from './curriculum.mjs';
 import { GUIDE_SECTIONS, guideMarkdown, guideSectionIds } from './guide.mjs';
@@ -482,6 +483,11 @@ export function createPublicTools({ store, images, checkApp, content, curriculum
         const limit = ctx.checkAllowed?.();
         if (limit && !limit.ok) fail(`För många kontroller härifrån just nu. Försök igen om ${Math.ceil((limit.retryAfter || 3600) / 60)} minuter.`);
         const result = await checkApp(url);
+        // the same check as the catalogue's own: for a listed app's address, keep it on the app, so
+        // a fix shows in the catalogue at once instead of at the next round (server/recheck.mjs)
+        // (not when it only did not answer: that is for the catalogue's own round to decide)
+        const listed = store.listedAppAtUrl(url);
+        if (listed && !unreachableOnly(result)) store.saveCheck(listed, result);
         // an app the reviewer sent back: what they asked for comes first, the check after
         const sentBack = store.needsWorkAt(url);
         return sentBack ? { needs_work: { id: sentBack.id, reason: sentBack.reason, next: 'Rätta det granskaren bad om, kör check_app igen och anropa update_my_app – då granskas appen igen.' }, ...result } : result;

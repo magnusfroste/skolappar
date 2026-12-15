@@ -6,6 +6,7 @@ import { loadCurriculum } from './curriculum.mjs';
 import { loadContent } from './content.mjs';
 import { createSafeFetch } from './safefetch.mjs';
 import { createChecker } from './check.mjs';
+import { createRechecker, RECHECK_EVERY } from './recheck.mjs';
 import { guide, guideMarkdown } from './guide.mjs';
 import http from 'node:http';
 import { createHash, timingSafeEqual } from 'node:crypto';
@@ -1013,11 +1014,20 @@ a.btn{display:inline-block;margin-top:16px;padding:12px 22px;border-radius:999px
   }, HOUR);
   digestTimer.unref?.();
 
+  // the saved guide check of listed apps follows the live apps: a few of the oldest each round
+  // (server/recheck.mjs; RECHECK=off stops it)
+  const rechecker = createRechecker({ store, checkApp, log });
+  const recheckTimer = config.env?.RECHECK === 'off' ? null : setInterval(() => {
+    rechecker.runOnce().catch((err) => log.warn?.(`recheck failed: ${err?.message || err}`));
+  }, RECHECK_EVERY);
+  recheckTimer?.unref?.();
+
   server.requestTimeout = 120_000;
   server.headersTimeout = 30_000;
 
   function close() {
     clearInterval(digestTimer);
+    if (recheckTimer) clearInterval(recheckTimer);
     eventLimiter.stop();
     lessonEventLimiter.stop();
     lessonLimiter.stop();
@@ -1041,5 +1051,5 @@ a.btn{display:inline-block;margin-top:16px;padding:12px 22px;border-radius:999px
     });
   }
 
-  return { server, store, db, images, mailer, close, limiters: { submitLimiter, ideaLimiter, voteLimiter, lessonLimiter, lessonMissLimiter } };
+  return { server, store, db, images, mailer, close, rechecker, limiters: { submitLimiter, ideaLimiter, voteLimiter, lessonLimiter, lessonMissLimiter } };
 }

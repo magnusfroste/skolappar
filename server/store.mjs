@@ -1069,6 +1069,28 @@ export function createStore(db, { mailer, curriculum, shipholm, siteUrl = 'https
       .run(JSON.stringify(result), result.passed ? 1 : 0, result.checked_at, id);
   }
 
+  /** Listed apps whose saved check is the oldest (never checked first): [{id, url, checked_at}]. */
+  function appsToRecheck(limit) {
+    return db.prepare(`SELECT id, url, checked_at FROM apps WHERE status IN ('approved','featured')
+      ORDER BY checked_at IS NOT NULL, checked_at ASC LIMIT ?`).all(Math.max(0, Math.floor(limit) || 0));
+  }
+
+  /** The listed app whose catalogue address is exactly this one (same host and path, no query), or null. */
+  function listedAppAtUrl(url) {
+    const key = (u) => {
+      const x = new URL(u);
+      if (x.search || x.hash) return null;
+      return `${x.protocol}//${x.host.toLowerCase()}${x.pathname.replace(/\/+$/, '')}`;
+    };
+    let want;
+    try { want = key(url); } catch { return null; }
+    if (!want) return null;
+    for (const r of db.prepare(`SELECT id, url FROM apps WHERE status IN ('approved','featured')`).all()) {
+      try { if (key(r.url) === want) return r.id; } catch { /* skip */ }
+    }
+    return null;
+  }
+
   function appRow(r, { admin = false } = {}) {
     const app = {
       id: r.id,
@@ -2091,7 +2113,7 @@ export function createStore(db, { mailer, curriculum, shipholm, siteUrl = 'https
     listPublicApps, listAdminApps, countAdminApps, getApp, appIdOf, fillSlugs, recordSearchMiss, searchMisses, topApps, recentApps, relatedApps, statsTotals, statsTopByAge,
     createApp, updateApp, deleteApp, setAppCategories, trackClick,
     createSubmission, confirmEmail, sendConfirmation, resendMail,
-    appKeyMatches, appByKey, appKeyState, saveCheck, emailConfirmed, appAtHost, findApp, matchApps, recordEvents, inAppStats, playOverview, stopDigest, digestApp, weeklyDigests, sendWeeklyDigest, maybeSendWeeklyDigest, sendBroadcast, confirmAddress, recordMcp, mcpUsage, attestedEmail, createReport, listReports, openReportCount, handleReport, notifyReport, dueFollowUps, maybeSendFollowUps, previewMailing, mailingsOverview, proposeChange, listChanges, reviewChange, startKeyRecovery, keyRecoveryValid, finishKeyRecovery, setOwnImage, setCurriculum, curriculumUsed, syncAddress, releaseAddress, listedAt, needsWorkAt, backToReview, appStatus, appStats,
+    appKeyMatches, appByKey, appKeyState, saveCheck, appsToRecheck, listedAppAtUrl, emailConfirmed, appAtHost, findApp, matchApps, recordEvents, inAppStats, playOverview, stopDigest, digestApp, weeklyDigests, sendWeeklyDigest, maybeSendWeeklyDigest, sendBroadcast, confirmAddress, recordMcp, mcpUsage, attestedEmail, createReport, listReports, openReportCount, handleReport, notifyReport, dueFollowUps, maybeSendFollowUps, previewMailing, mailingsOverview, proposeChange, listChanges, reviewChange, startKeyRecovery, keyRecoveryValid, finishKeyRecovery, setOwnImage, setCurriculum, curriculumUsed, syncAddress, releaseAddress, listedAt, needsWorkAt, backToReview, appStatus, appStats,
     toggleUpvote, myUpvotes,
     listResources, getResource, getResourceBySlug, createResource, updateResource, deleteResource,
     allSettings, listSettings, getSetting, setSetting,
