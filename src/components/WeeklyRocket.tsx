@@ -26,7 +26,9 @@ export function WeeklyRocket({ onPlay, age, fallback }: {
   const id = typeof picked === 'string' && picked ? picked : undefined;
   const { data: weekly } = useAppDetails(id);
   const fits = (a: { categories: { type: string; slug: string }[] }) => !age || a.categories.some((c) => c.type === 'age' && c.slug === age);
-  const app = weekly && fits(weekly) ? weekly : age ? fallback : undefined;
+  // while the gallery fetches another grade it still holds the previous one's apps: keep the pick until then
+  const loading = Boolean(fallback) && !fits(fallback!);
+  const app = !weekly || fits(weekly) || loading ? weekly : fallback;
   if (!app) return null;
   const withKotten = app.categories.some((c) => c.type === 'age' && KOTTEN_AGES.has(c.slug));
   const subject = app.categories.find((c) => c.type === 'subject');
