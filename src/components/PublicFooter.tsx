@@ -34,6 +34,9 @@ export function PublicFooter() {
             <Link to="/bladverket" className="text-muted-foreground hover:text-foreground transition-colors">
               Arbetsblad
             </Link>
+            <a href="https://bildstod.skolappar.org/" className="text-muted-foreground hover:text-foreground transition-colors">
+              Bildstöd
+            </a>
             <Link to="/vad-ska-man-kunna" className="text-muted-foreground hover:text-foreground transition-colors">
               Vad ska man kunna?
             </Link>
