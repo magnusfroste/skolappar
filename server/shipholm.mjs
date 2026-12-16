@@ -95,6 +95,20 @@ export function createShipholm(env = process.env, { fetchImpl = globalThis.fetch
     async verifyAttestation(attestation) {
       return call('verify_attestation', { attestation });
     },
+    /** The organisation the catalogue keeps listed apps' code in (SOURCE_HOME_ORG); '' = it keeps none. */
+    sourceOrg: (env.SOURCE_HOME_ORG || '').trim(),
+    /** Take the code of the app at <label>.shipholm.dev into `repository` (its owner offered it). {url, …} */
+    async adoptSource(label, repository, readme) {
+      const out = await call('adopt_source', { host: `${label}.${platformDomain}`, repository, files: { 'README.md': readme } });
+      log.info?.(`shipholm: the code of ${label} kept in ${repository}`);
+      return out;
+    },
+    /** The app leaves: its repository is archived (never deleted). */
+    async releaseSource(label) {
+      const out = await call('release_source', { host: `${label}.${platformDomain}` });
+      log.info?.(`shipholm: the code of ${label} let go`);
+      return out;
+    },
     /** domain: the one the address was given under (an app listed before a move keeps its old one). */
     async revoke(label, domain = ownDomain) {
       const out = await call('revoke_subdomain', { domain: `${label}.${domain}` });

@@ -357,6 +357,12 @@ const MIGRATIONS = [
   UPDATE apps SET approved_at = published_notified_at
     WHERE status IN ('approved','featured') AND published_notified_at IS NOT NULL;
   `,
+  // 21: the repository the catalogue keeps a listed app's code in (Shipholm's adopt_source, server/
+  // sourcehome.mjs), and why it could not be kept when that failed.
+  `
+  ALTER TABLE apps ADD COLUMN source_home TEXT;
+  ALTER TABLE apps ADD COLUMN source_note TEXT;
+  `,
 ];
 
 export function openDatabase(dataDir) {

@@ -7,6 +7,7 @@ import { wantedSlug, freeSlug, isUuidLike } from './slug.mjs';
 import { lessonCode, newLessonCode, LESSON_HOURS, LESSON_KEEP_HOURS, LESSON_MAX_APPS, LESSON_EVENTS, LESSON_MIN_ROUNDS_FOR_AVERAGE } from './klass.mjs';
 import { appKeysMail, confirmSubmissionMail, weeklyDigestMail } from './mailer.mjs';
 import { MAILINGS, mailing, render, appsPhrase, TERMS, onShipholm, shipholmOffer } from './mailings.mjs';
+import { sourceReadme, homeRepository, inOrganisation } from './sourcehome.mjs';
 
 export const APP_STATUSES = ['pending', 'approved', 'rejected', 'featured', 'delisted', 'needs_work'];
 /** What each status means, in the words an agent passes on to the family (app_status, my_apps). */
@@ -1129,6 +1130,9 @@ export function createStore(db, { mailer, curriculum, shipholm, siteUrl = 'https
       app.source = r.source;
       app.proposed_change = parseChange(r.proposed_change);
       app.address_note = r.address_note;
+      // the repository the catalogue keeps its code in (server/sourcehome.mjs), and why not when it failed
+      app.source_home = r.source_home ?? null;
+      app.source_note = r.source_note ?? null;
       app.submitter_email = r.submitter_email;
       app.submitter_note = r.submitter_note;
       app.email_confirmed = Boolean(r.email_confirmed);
@@ -1486,6 +1490,61 @@ export function createStore(db, { mailer, curriculum, shipholm, siteUrl = 'https
    * with. Safe to call at any time and more than once. Returns {url, changed, note}.
    */
   async function syncAddress(id) {
+    const out = await syncAddressOnly(id);
+    if (out) await syncSource(id);
+    return out;
+  }
+
+  /**
+   * The catalogue keeps a listed app's code (server/sourcehome.mjs): at approval Shipholm makes
+   * github.com/<SOURCE_HOME_ORG>/<name> from the newest version its owner offered, and the app's
+   * link to its code points there; when it leaves, the repository is archived. An app whose owner
+   * did not offer the code, or whose code is in the organisation already, is left as it is. A
+   * failure never stops the approval: source_note says why for the reviewer.
+   */
+  async function syncSource(id) {
+    const org = shipholm?.sourceOrg;
+    if (!org || !shipholm.configured) return null;
+    const r = db.prepare('SELECT id, title, description, slug, url, status, origin_url, source_url, source_home FROM apps WHERE id = ?').get(id);
+    if (!r) return null;
+    const live = PUBLIC_STATUSES.includes(r.status);
+    if (!live) return r.source_home ? releaseSource(id) : null;
+    if (r.source_home) return null;
+    const label = shipholm.labelOf(r.origin_url || r.url);
+    if (!label || RESERVED_LABELS.has(label) || inOrganisation(r.source_url, org)) return null;
+    const repository = homeRepository(org, label);
+    const readme = sourceReadme({ title: r.title, description: r.description, playUrl: r.url,
+      pageUrl: `${siteUrl}/app/${r.slug || r.id}`, siteUrl });
+    try {
+      const out = await shipholm.adoptSource(label, repository, readme);
+      const url = out?.url || `https://github.com/${repository}`;
+      db.prepare('UPDATE apps SET source_home = ?, source_url = ?, source_note = NULL, updated_at = ? WHERE id = ?').run(repository, url, now(), id);
+      return { repository, url };
+    } catch (err) {
+      // most owners have not offered their code: that is no fault, and nothing to note
+      const quiet = /has not offered/i.test(err.message);
+      if (!quiet) log.warn?.(`source for ${id}: ${err.message}`);
+      db.prepare('UPDATE apps SET source_note = ? WHERE id = ?').run(quiet ? null : `Koden kunde inte sparas i ${repository}: ${err.message}`, id);
+      return null;
+    }
+  }
+
+  /** The app leaves the catalogue (or is deleted): its repository is archived, its link kept – it stays readable. */
+  async function releaseSource(id) {
+    const r = db.prepare('SELECT origin_url, url, source_home FROM apps WHERE id = ?').get(id);
+    if (!r?.source_home) return null;
+    const label = shipholm?.labelOf(r.origin_url || r.url) || r.source_home.split('/')[1];
+    try {
+      if (shipholm?.configured) await shipholm.releaseSource(label);
+      db.prepare('UPDATE apps SET source_home = NULL, source_note = NULL WHERE id = ?').run(id);
+    } catch (err) {
+      log.warn?.(`source for ${id}: ${err.message}`);
+      db.prepare('UPDATE apps SET source_note = ? WHERE id = ?').run(`${r.source_home} kunde inte arkiveras: ${err.message}`, id);
+    }
+    return { repository: r.source_home, released: true };
+  }
+
+  async function syncAddressOnly(id) {
     const r = db.prepare('SELECT id, url, status, origin_url FROM apps WHERE id = ?').get(id);
     if (!r) return null;
     const live = PUBLIC_STATUSES.includes(r.status);
@@ -1511,6 +1570,7 @@ export function createStore(db, { mailer, curriculum, shipholm, siteUrl = 'https
 
   /** Take the skolappar address back (before an app is deleted, or when it leaves the catalogue). */
   async function releaseAddress(id) {
+    await releaseSource(id);
     const r = db.prepare('SELECT url, origin_url FROM apps WHERE id = ?').get(id);
     if (!r?.origin_url) return r ? { url: r.url, changed: false, note: null } : null;
     const label = shipholm?.labelOf(r.origin_url);
