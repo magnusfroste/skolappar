@@ -11,10 +11,10 @@ import { startServer, startImageServer, api, samplePayload, CAT, APP1, APP2, PEN
 
 // Shipholm's own tools and fields, which the guide and skills point to (called on api.shipholm.com/mcp)
 const SHIPHOLM_NAMES = ['enable_ai', 'app_attestation', 'shipholm_attestation', 'rebuild_app'];
-// tools on Bildstöd's own MCP (bildstod.skolappar.org/mcp), the sister site's picture library
-const BILDSTOD_NAMES = ['find_symbol', 'get_symbol'];
 // submit_app's fields and answers, which the guide and skills name too
 const FIELD_NAMES = ['app_type', 'unknown_curriculum_ids', 'curriculum_suggestions', 'needs_internet', 'dry_run', 'needs_work', 'source_url'];
+// tools on Bildstöd's own MCP (bildstod.skolappar.org/mcp), the sister site's picture library
+const BILDSTOD_NAMES = ['find_symbol', 'get_symbol'];
 
 const KEY = 'test-admin-key';
 const AGENT_KEY = 'skol_test-agent-key';
