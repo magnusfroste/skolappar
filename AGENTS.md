@@ -20,6 +20,9 @@
   with plain `fetch`: the open MCP part must not be a way into the cluster's network.
 - An app's address in the catalogue follows its status: call `store.syncAddress(id)` after a status change and
   `store.releaseAddress(id)` before a delete, or a `<name>.skolappar.org` address is left behind at Shipholm.
+- The code of a listed app on Shipholm is kept in the catalogue's organisation when its owner offered it
+  (`syncSource` in the store, after `syncAddress`; `releaseSource` before `releaseAddress` takes the address back).
+  It never stops an approval, and a refusal other than "not offered" goes in `source_note`, which only admins see.
 - Opening counts: `POST /api/apps/:id/click` counts only listed apps and logs a timestamped event without
   visitor identity; the admin view and the `app_analytics` MCP tool read the same report.
 - The snippet (`server/content/kotten.js`, served at `/kotten.js`) runs inside other people's apps, for children:
