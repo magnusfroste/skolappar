@@ -30,7 +30,8 @@ export function WeeklyRocket({ onPlay, age, fallback }: {
   const loading = Boolean(fallback) && !fits(fallback!);
   const app = !weekly || fits(weekly) || loading ? weekly : fallback;
   if (!app) return null;
-  const withKotten = app.categories.some((c) => c.type === 'age' && KOTTEN_AGES.has(c.slug));
+  // a chosen grade decides, also for an app made for several
+  const withKotten = age ? KOTTEN_AGES.has(age) : app.categories.some((c) => c.type === 'age' && KOTTEN_AGES.has(c.slug));
   const subject = app.categories.find((c) => c.type === 'subject');
   const grade = app.categories.find((c) => c.type === 'age' && c.slug === age) ?? app.categories.find((c) => c.type === 'age');
 
