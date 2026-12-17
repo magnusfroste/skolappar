@@ -69,3 +69,13 @@ export function inOrganisation(sourceUrl, org) {
     return u.hostname.toLowerCase() === 'github.com' && u.pathname.split('/')[1]?.toLowerCase() === String(org).toLowerCase();
   } catch { return false; }
 }
+
+/** Shipholm's refusal of a second adoption names the repository the first one made: "skolappar/klockan", or null. */
+export function homeAlready(message) {
+  return /has a home already: github\.com\/([\w.-]+\/[\w.-]*\w)/.exec(String(message || ''))?.[1] ?? null;
+}
+
+/** True when Shipholm says the catalogue keeps no code of the app: there is nothing (left) to let go. */
+export function keepsNothing(message) {
+  return /you keep no code of/i.test(String(message || ''));
+}
