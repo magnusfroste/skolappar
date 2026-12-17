@@ -7,7 +7,7 @@ import { wantedSlug, freeSlug, isUuidLike } from './slug.mjs';
 import { lessonCode, newLessonCode, LESSON_HOURS, LESSON_KEEP_HOURS, LESSON_MAX_APPS, LESSON_EVENTS, LESSON_MIN_ROUNDS_FOR_AVERAGE } from './klass.mjs';
 import { appKeysMail, confirmSubmissionMail, weeklyDigestMail } from './mailer.mjs';
 import { MAILINGS, mailing, render, appsPhrase, TERMS, onShipholm, shipholmOffer } from './mailings.mjs';
-import { sourceReadme, homeRepository, inOrganisation } from './sourcehome.mjs';
+import { sourceReadme, homeRepository, inOrganisation, homeAlready, keepsNothing } from './sourcehome.mjs';
 
 export const APP_STATUSES = ['pending', 'approved', 'rejected', 'featured', 'delisted', 'needs_work'];
 /** What each status means, in the words an agent passes on to the family (app_status, my_apps). */
@@ -1500,27 +1500,34 @@ export function createStore(db, { mailer, curriculum, shipholm, siteUrl = 'https
    * github.com/<SOURCE_HOME_ORG>/<name> from the newest version its owner offered, and the app's
    * link to its code points there; when it leaves, the repository is archived. An app whose owner
    * did not offer the code, or whose code is in the organisation already, is left as it is. A
-   * failure never stops the approval: source_note says why for the reviewer.
+   * failure never stops the approval: source_note says why for the reviewer, and retrySources tries
+   * again every hour. An answer that came too late (the call is given up after a minute, Shipholm goes
+   * on) is found then: Shipholm says which repository it made.
    */
   async function syncSource(id) {
     const org = shipholm?.sourceOrg;
     if (!org || !shipholm.configured) return null;
-    const r = db.prepare('SELECT id, title, description, slug, url, status, origin_url, source_url, source_home FROM apps WHERE id = ?').get(id);
+    const r = db.prepare('SELECT id, title, description, slug, url, status, origin_url, source_url, source_home, source_note FROM apps WHERE id = ?').get(id);
     if (!r) return null;
     const live = PUBLIC_STATUSES.includes(r.status);
-    if (!live) return r.source_home ? releaseSource(id) : null;
+    if (!live) return r.source_home || r.source_note ? releaseSource(id) : null;
     if (r.source_home) return null;
     const label = shipholm.labelOf(r.origin_url || r.url);
     if (!label || RESERVED_LABELS.has(label) || inOrganisation(r.source_url, org)) return null;
     const repository = homeRepository(org, label);
     const readme = sourceReadme({ title: r.title, description: r.description, playUrl: r.url,
       pageUrl: `${siteUrl}/app/${r.slug || r.id}`, siteUrl });
+    const keep = (home, url) => {
+      db.prepare('UPDATE apps SET source_home = ?, source_url = ?, source_note = NULL, updated_at = ? WHERE id = ?').run(home, url, now(), id);
+      return { repository: home, url };
+    };
     try {
       const out = await shipholm.adoptSource(label, repository, readme);
-      const url = out?.url || `https://github.com/${repository}`;
-      db.prepare('UPDATE apps SET source_home = ?, source_url = ?, source_note = NULL, updated_at = ? WHERE id = ?').run(repository, url, now(), id);
-      return { repository, url };
+      return keep(repository, out?.url || `https://github.com/${repository}`);
     } catch (err) {
+      // made by an earlier call whose answer never came: it is ours already
+      const made = homeAlready(err.message);
+      if (made && inOrganisation(`https://github.com/${made}`, org)) return keep(made, `https://github.com/${made}`);
       // most owners have not offered their code: that is no fault, and nothing to note
       const quiet = /has not offered/i.test(err.message);
       if (!quiet) log.warn?.(`source for ${id}: ${err.message}`);
@@ -1529,19 +1536,39 @@ export function createStore(db, { mailer, curriculum, shipholm, siteUrl = 'https
     }
   }
 
-  /** The app leaves the catalogue (or is deleted): its repository is archived, its link kept – it stays readable. */
+  /**
+   * The app leaves the catalogue (or is deleted): its repository is archived, its link kept – it
+   * stays readable. Asked for an app with only a note too: its repository may have been made by a
+   * call whose answer never came.
+   */
   async function releaseSource(id) {
-    const r = db.prepare('SELECT origin_url, url, source_home FROM apps WHERE id = ?').get(id);
-    if (!r?.source_home) return null;
-    const label = shipholm?.labelOf(r.origin_url || r.url) || r.source_home.split('/')[1];
+    const r = db.prepare('SELECT origin_url, url, source_home, source_note FROM apps WHERE id = ?').get(id);
+    if (!r?.source_home && !r?.source_note) return null;
+    const label = shipholm?.labelOf(r.origin_url || r.url) || r.source_home?.split('/')[1];
+    const repository = r.source_home || homeRepository(shipholm?.sourceOrg, label);
+    const gone = () => db.prepare('UPDATE apps SET source_home = NULL, source_note = NULL WHERE id = ?').run(id);
     try {
-      if (shipholm?.configured) await shipholm.releaseSource(label);
-      db.prepare('UPDATE apps SET source_home = NULL, source_note = NULL WHERE id = ?').run(id);
+      if (shipholm?.configured && label) await shipholm.releaseSource(label);
+      gone();
     } catch (err) {
-      log.warn?.(`source for ${id}: ${err.message}`);
-      db.prepare('UPDATE apps SET source_note = ? WHERE id = ?').run(`${r.source_home} kunde inte arkiveras: ${err.message}`, id);
+      if (keepsNothing(err.message)) gone();        // let go already, or never made
+      else {
+        log.warn?.(`source for ${id}: ${err.message}`);
+        db.prepare('UPDATE apps SET source_note = ? WHERE id = ?').run(`${repository || 'Koden'} kunde inte arkiveras: ${err.message}`, id);
+      }
     }
-    return { repository: r.source_home, released: true };
+    return { repository, released: true };
+  }
+
+  /**
+   * The apps whose code could not be kept or let go (source_note) are tried again, a few an hour. Not
+   * those that are gone from Shipholm: there is nothing left to ask about. Returns how many were tried.
+   */
+  async function retrySources(limit = 5) {
+    if (!shipholm?.sourceOrg || !shipholm.configured) return 0;
+    const ids = db.prepare("SELECT id FROM apps WHERE source_note IS NOT NULL AND source_note NOT LIKE '%no app answers at%' ORDER BY RANDOM() LIMIT ?").all(limit);
+    for (const { id } of ids) await syncSource(id);
+    return ids.length;
   }
 
   async function syncAddressOnly(id) {
@@ -2173,7 +2200,7 @@ export function createStore(db, { mailer, curriculum, shipholm, siteUrl = 'https
     listPublicApps, listAdminApps, countAdminApps, getApp, appIdOf, fillSlugs, recordSearchMiss, searchMisses, topApps, recentApps, relatedApps, statsTotals, statsTopByAge,
     createApp, updateApp, deleteApp, setAppCategories, trackClick,
     createSubmission, confirmEmail, sendConfirmation, resendMail,
-    appKeyMatches, appByKey, appKeyState, saveCheck, appsToRecheck, listedAppAtUrl, emailConfirmed, appAtHost, findApp, matchApps, recordEvents, inAppStats, playOverview, stopDigest, digestApp, weeklyDigests, sendWeeklyDigest, maybeSendWeeklyDigest, sendBroadcast, confirmAddress, recordMcp, mcpUsage, attestedEmail, createReport, listReports, openReportCount, handleReport, notifyReport, dueFollowUps, maybeSendFollowUps, previewMailing, mailingsOverview, proposeChange, listChanges, reviewChange, startKeyRecovery, keyRecoveryValid, finishKeyRecovery, setOwnImage, setCurriculum, curriculumUsed, syncAddress, releaseAddress, listedAt, needsWorkAt, backToReview, appStatus, appStats,
+    appKeyMatches, appByKey, appKeyState, saveCheck, appsToRecheck, listedAppAtUrl, emailConfirmed, appAtHost, findApp, matchApps, recordEvents, inAppStats, playOverview, stopDigest, digestApp, weeklyDigests, sendWeeklyDigest, maybeSendWeeklyDigest, sendBroadcast, confirmAddress, recordMcp, mcpUsage, attestedEmail, createReport, listReports, openReportCount, handleReport, notifyReport, dueFollowUps, maybeSendFollowUps, previewMailing, mailingsOverview, proposeChange, listChanges, reviewChange, startKeyRecovery, keyRecoveryValid, finishKeyRecovery, setOwnImage, setCurriculum, curriculumUsed, syncAddress, releaseAddress, retrySources, listedAt, needsWorkAt, backToReview, appStatus, appStats,
     toggleUpvote, myUpvotes,
     listResources, getResource, getResourceBySlug, createResource, updateResource, deleteResource,
     allSettings, listSettings, getSetting, setSetting,

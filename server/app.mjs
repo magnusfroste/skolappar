@@ -1006,6 +1006,7 @@ a.btn{display:inline-block;margin-top:16px;padding:12px 22px;border-radius:999px
     cleanLessons();
     // once a day: did Skolverket change the curriculum we store? (reads only; the answer is the setting curriculum_check)
     indexNow.maybeRun().catch((err) => log.warn?.(`indexnow failed: ${err?.message || err}`));
+    store.retrySources().catch((err) => log.warn?.(`keeping code failed: ${err?.message || err}`));
     if (config.env?.CURRICULUM_CHECK !== 'off') maybeCheckCurriculum({ store, log }).catch((err) => log.warn?.(`curriculum check failed: ${err?.message || err}`));
     if (config.env?.DIGEST === 'off') return;
     store.maybeSendWeeklyDigest().catch((err) => log.warn?.(`weekly letter failed: ${err?.message || err}`));
